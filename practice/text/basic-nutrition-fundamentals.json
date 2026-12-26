@@ -1,0 +1,191 @@
+{
+ "title": "What food does for you",
+ "intro": "You are learning what food does in the body. You also learn to tell a fact from a judgment or an ad.",
+ "errors": {
+  "one-job-only": {
+   "means": "You may be giving each food one job only, as lists often do.",
+   "next": "Most foods do several jobs. Ask which job is meant here."
+  },
+  "good-food-bad-food": {
+   "means": "You may be calling a food or a person good or bad, as one often hears.",
+   "next": "Ask what the food does. Leave “good” and “bad” out."
+  },
+  "believes-the-label": {
+   "means": "A large word on a pack may have decided it for you.",
+   "next": "Ask what exactly it says, and what it leaves out."
+  },
+  "one-food-does-it-all": {
+   "means": "You may think that one food or pill is enough, since super words promise it.",
+   "next": "Ask what this food does not have."
+  },
+  "one-rule-for-all": {
+   "means": "You may be making one rule for everybody, because rules feel safe.",
+   "next": "Think of a baby, a runner and somebody with an allergy."
+  },
+  "one-story-as-proof": {
+   "means": "One person’s story may have stuck and felt like proof.",
+   "next": "Ask how many people were compared, and with whom."
+  }
+ },
+ "tasks": {
+  "three-jobs": {
+   "title": "Three jobs",
+   "about": "This checks that you can say which job a part of food does."
+  },
+  "fact-judgment-or-ad": {
+   "title": "Fact, judgment or ad?",
+   "about": "This checks that you can tell a fact from a judgment and from an ad."
+  },
+  "where-is-the-weak-step": {
+   "title": "Where is the weak step?",
+   "about": "This checks that you can find the weak step in a claim about food."
+  },
+  "the-missing-piece": {
+   "title": "The missing piece",
+   "materials": "paper cut into strips, and a pencil",
+   "setup": "A character in a story says that one food is enough: {one}.",
+   "say": "Write on strips what it brings: {has}.\nOn other strips, write what it leaves open: {gap}.\nFind partners for it, for example: {pal}. Lay the strips so that you can see how the gaps close.\nNow explain in one minute why people eat many things. Do not use “good,” “bad,” “healthy” or “unhealthy.”\nThen change one partner for somebody who cannot or does not eat it.",
+   "watch": [
+    {
+     "see": "If “good” or “bad” slips in:",
+     "means": "These words are everywhere.",
+     "next": "Say what the food does instead."
+    },
+    {
+     "see": "If you think of your own plate:",
+     "means": "This task is about a made-up person, and your food is private.",
+     "next": "Stay with the person in the story."
+    },
+    {
+     "see": "If you are not sure what a food contains:",
+     "means": "Nobody knows it all by heart.",
+     "next": "Look at a label or ask at a library."
+    },
+    {
+     "see": "If somebody has a question about their own body:",
+     "means": "A page cannot answer it.",
+     "next": "Ask a doctor or a dietitian, a trained food expert."
+    }
+   ],
+   "safety": "Do no weighing, no counting and no lists of what anybody eats.\nIf thoughts about food or your body worry you often, tell a grown-up you trust or a doctor. It is common, and there is help.\nThis is a plan on paper, with no tasting needed."
+  }
+ },
+ "lines": {
+  "job": "Which job is this about? Tap one. Then tap the check mark.",
+  "job.e": "it is about fuel",
+  "job.b": "it is about parts of the body",
+  "job.r": "it is about work inside the body",
+  "job.r1": "Muscles burn sugar for work.",
+  "job.r2": "Thinking needs fuel all day.",
+  "job.r3": "Stored fat is fuel for later.",
+  "job.r4": "Bread brings starch, a fuel.",
+  "job.r5": "The body uses energy all the time.",
+  "job.r6": "Muscles turn energy into warmth.",
+  "job.r7": "Oats bring starch.",
+  "job.r8": "A calorie is a unit of energy.",
+  "job.r9": "Hovering needs much fuel.",
+  "job.r10": "It goes into the blood and on to the cells.",
+  "job.r11": "Muscle is largely protein and water.",
+  "job.r12": "It makes them hard.",
+  "job.r13": "Repair needs material.",
+  "job.r14": "Both are made of it.",
+  "job.r15": "Cells need fat for their walls.",
+  "job.r16": "Growing bone takes up minerals.",
+  "job.r17": "Bone is built from protein and minerals.",
+  "job.r18": "All three bring protein.",
+  "job.r19": "It is built into the blood.",
+  "job.r20": "It is part of every cell.",
+  "job.r21": "It helps, and is not bone itself.",
+  "job.r22": "It passes through and helps on the way.",
+  "job.r23": "Sweating cools the body.",
+  "job.r24": "A cut stops bleeding.",
+  "job.r25": "The eye uses it to sense light.",
+  "job.r26": "The body uses it to join the new parts.",
+  "job.r27": "These four travel with fat.",
+  "job.r28": "They help, and hold no fuel themselves.",
+  "job.r29": "The signals run on them.",
+  "job.r30": "The hormones steer the whole body.",
+  "claim": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "claim.f": "a label, a lab or a study could show it",
+  "claim.j": "no measurement can show it, and it can hurt",
+  "claim.a": "nobody can say what exactly is promised",
+  "claim.r1": "A lab can measure it.",
+  "claim.r2": "A lab can measure both.",
+  "claim.r3": "It is on the label and can be tested.",
+  "claim.r4": "Anybody can read the list. It goes by weight.",
+  "claim.r5": "Experiments have shown it.",
+  "claim.r6": "Some cannot digest milk sugar, others are allergic.",
+  "claim.r7": "Plants hardly contain any.",
+  "claim.r8": "The bran is still in it.",
+  "claim.r9": "The amount can be measured.",
+  "claim.r10": "In the US the word has rules.",
+  "claim.r11": "Bad is a verdict. Say what they contain.",
+  "claim.r12": "Eating does not make anybody good.",
+  "claim.r13": "It judges a person without knowing them.",
+  "claim.r14": "A verdict in fun, but a verdict.",
+  "claim.r15": "It says who counts as real.",
+  "claim.r16": "Weird means only: not mine.",
+  "claim.r17": "Food is no prize for good behavior.",
+  "claim.r18": "A verdict on the daily food of billions.",
+  "claim.r19": "It turns one food into a test.",
+  "claim.r20": "It judges a person and proves nothing.",
+  "claim.r21": "Super has no fixed meaning.",
+  "claim.r22": "Which poison? it does not say.",
+  "claim.r23": "Three nice words, no fact.",
+  "claim.r24": "Clean is never explained.",
+  "claim.r25": "Nobody can measure that.",
+  "claim.r26": "A snack cannot be smart.",
+  "claim.r27": "It says nothing about what is in it.",
+  "claim.r28": "It sells by hinting that cookies are a crime.",
+  "claim.r29": "Which doctors, and what did they test?",
+  "claim.r30": "Nobody could check it.",
+  "weak.i1": "Where is the weak step? Tap one. Then tap the check mark.",
+  "weak.i1.why": "Spinach has, for example, almost no vitamin B12 and little energy.",
+  "weak.i2": "What does the body use fat for? Tap one. Then tap the check mark.",
+  "weak.i2.why": "Fat is in the wall of every cell.",
+  "weak.i3": "What is missing? Tap one. Then tap the check mark.",
+  "weak.i3.why": "Many things change in one life at the same time.",
+  "weak.i4": "What is wrong? Tap one. Then tap the check mark.",
+  "weak.i4.why": "Too much of some vitamins can make you ill. Ask a doctor before taking any.",
+  "weak.i5": "What does it not tell you? Tap one. Then tap the check mark.",
+  "weak.i5.why": "The list of ingredients on the side tells more.",
+  "weak.i6": "What is a calorie? Tap one. Then tap the check mark.",
+  "weak.i6.why": "Energy is what growing, thinking and moving need.",
+  "weak.i7": "Which answer is right? Tap one. Then tap the check mark.",
+  "weak.i7.why": "Many foods bring protein.",
+  "weak.i8": "Which word should make you careful? Tap one. Then tap the check mark.",
+  "weak.i8.why": "People differ, and one rule for all needs strong proof.",
+  "weak.i9": "Where is the weak step? Tap one. Then tap the check mark.",
+  "weak.i9.why": "The body leaves the rest unused, and a large amount can upset the belly.",
+  "weak.i10": "What is true? Tap one. Then tap the check mark.",
+  "weak.i10.why": "Tell a parent or another grown-up you trust: this is bad advice.",
+  "weak.i11": "What does it mean? Tap one. Then tap the check mark.",
+  "weak.i11.why": "The guide is one number for a whole country, and people differ. Other foods bring calcium too.",
+  "weak.i12": "Where is the weak step? Tap one. Then tap the check mark.",
+  "weak.i12.why": "Each word on a pack is about one thing only.",
+  "weak.i13": "What are the two weak points? Tap one. Then tap the check mark.",
+  "weak.i13.why": "It may still be true, but this does not show it.",
+  "weak.i14": "What fits better? Tap one. Then tap the check mark.",
+  "weak.i14.why": "Foods fill one another’s gaps.",
+  "weak.i15": "What follows? Tap one. Then tap the check mark.",
+  "weak.i15.why": "Hunger, growth and activity change from person to person and day to day.",
+  "weak.i16": "What is left out? Tap one. Then tap the check mark.",
+  "weak.i16.why": "Sugar, starch and fiber are all carbohydrates.",
+  "weak.i17": "What is a sensible step? Tap one. Then tap the check mark.",
+  "weak.i17.why": "B12 is added to some plant drinks and cereals. A doctor can advise on the rest.",
+  "weak.i18": "What should you ask first? Tap one. Then tap the check mark.",
+  "weak.i18.why": "The claim makes people buy the powder.",
+  "weak.i19": "Where is the weak step? Tap one. Then tap the check mark.",
+  "weak.i19.why": "Water carries, cools and is part of every cell.",
+  "weak.i20": "Which statement is fair? Tap one. Then tap the check mark.",
+  "weak.i20.why": "Energy, protein, fiber, vitamins, and a good evening.",
+  "weak.i21": "What is a calmer view? Tap one. Then tap the check mark.",
+  "weak.i21.why": "One day changes little, and nothing has to be made up for.",
+  "weak.i22": "What does the claim leave out? Tap one. Then tap the check mark.",
+  "weak.i22.why": "Tests find that frozen vegetables keep most vitamins.",
+  "weak.i23": "What helps most? Tap one. Then tap the check mark.",
+  "weak.i23.why": "It may be an illness that doctors can treat. It is nobody’s fault.",
+  "weak.i24": "What gets lost? Tap one. Then tap the check mark.",
+  "weak.i24.why": "No single food has to do everything."
+ }
+}

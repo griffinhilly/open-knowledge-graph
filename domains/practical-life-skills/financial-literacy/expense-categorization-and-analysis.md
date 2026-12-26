@@ -28,59 +28,107 @@ status: validated
 # Expense Categorization and Analysis
 
 ## Core Idea
-Systematically categorizing expenses—fixed vs. variable, needs vs. wants, essential vs. discretionary—reveals spending patterns and opportunities for targeted optimization. Granular expense tracking enables data-driven budget adjustments rather than arbitrary cuts.
+A list of costs becomes useful when you sort it. Two questions help most: does the amount stay the same (a fixed expense) or change (a variable expense)? and is it a need or a want? The two are separate: a streaming service is the same each month and can still go. Sorting shows; it does not judge.
 
 ## How It's Best Learned
-Sort 3+ months of actual spending into multiple classification schemes and compare what each reveals. Experiment with different category structures until one shows actionable insights.
+1. Invent a person with eight to ten costs for one month.
+2. Write each cost on a slip.
+3. Sort by: same each time, or changing.
+4. Sort the same slips again by: needed, or wanted.
+5. Turn a monthly cost into a yearly one: times 12. A weekly one: times 52.
+6. Make up two more months and look what stays, what jumps, and why.
+Stuck on needed or wanted: ask what would happen to this person without it.
 
 ## Common Misconceptions
-All spending decisions are individual and disconnected; small expenses don't matter; budgeting is about deprivation rather than clarity.
+- “Fixed means that it cannot be ended.” It means the amount stays the same.
+- “Everything fixed is needed.” A game pass is fixed and wanted.
+- “Small sums do not count.” 9 dollars a month are 108 a year.
+- “One high month shows a habit.” Look for the reason and for more months.
+- “The aim is to spend less.” The aim is to see, and then to choose.
 
 ## Questions
 
 ```yaml
-- question: "A friend is trying to cut $300/month from their budget. They decide to skip coffee and pack lunch every day, saving about $150 total. They never review their $90/month gym membership (unused), $25/month cloud storage upgrade, and $40/month streaming services. What does expense categorization suggest about this strategy?"
+- question: "Ending an unused club saves 25 dollars a month. The club takes 30 dollars once for ending it. What is saved in the first 12 months?"
   type: multiple-choice
   options:
-    - "It is the right approach — variable expenses like coffee are always the best target for cuts"
-    - "It is roughly equivalent to reviewing fixed expenses, since both categories save the same amount"
-    - "It misses higher-leverage savings: fixed expenses, once reduced, save automatically every month without ongoing willpower"
-    - "Small recurring subscriptions never add up to meaningful savings and aren't worth tracking"
-  answer: 2
-  explanation: "This illustrates the strategic advantage of targeting fixed expenses. The unused gym membership + cloud storage + streaming = $155/month in fixed recurring charges that, once cancelled, save automatically every month with zero ongoing effort. The coffee/lunch savings require daily willpower and consistent behavior. Expense categorization reveals this asymmetry: variable cuts are harder to sustain; fixed cuts are permanent. This is 'subscription creep' — small recurring charges that add up unnoticed."
+    - "300 dollars"
+    - "330 dollars"
+    - "25 dollars"
+    - "270 dollars"
+  answer: 3
+  explanation: "12 times 25 is 300, less 30 is 270. 300 forgets the fee. 330 adds it. 25 is one month."
 
-- question: "After 3 months of tracking, a person notices their restaurant spending is $75 in January, $210 in February (which had three birthday dinners), and $80 in March. The most useful insight from this pattern is:"
+- question: "Eating out cost 75, then 210 with three birthdays, then 80. What does this show?"
   type: multiple-choice
   options:
-    - "Restaurant spending should be reclassified as a 'need' since eating is essential"
-    - "Restaurant spending functions partly as a social cost, not just a food cost — it spikes with social activity"
-    - "February is an outlier and should be removed from the analysis"
-    - "Variable expenses are too unpredictable to budget for accurately"
+    - "a cost that rises in each and every month"
+    - "a high month with a clear reason"
+    - "a mistake in the list"
+    - "a need, since people must eat"
   answer: 1
-  explanation: "This is 'spending clustering' — the pattern reveals that restaurant spending is driven partly by social context (birthdays, events), not just hunger. This matters practically: budgeting for restaurant food as a standalone food category will miss this social dimension. The real budget variable is social activity, and restaurant spending is a downstream consequence. Recognizing this allows targeted planning (e.g., suggesting cheaper social alternatives). Option C loses the informative pattern by treating February as noise."
+  explanation: "The first and the last month are close. The birthdays explain the middle one."
 
-- question: "The primary purpose of categorizing expenses is to identify which spending you should eliminate in order to spend less overall."
+- question: "The point of sorting costs is to find what must be cut."
   type: true-false
   answer: false
-  explanation: "Categorization's purpose is clarity — to see clearly what your money is actually doing so you can decide whether it matches your intentions. The explainer is explicit: 'The goal of categorization is not judgment but clarity.' Some categories you'll choose to keep; others you'll choose to cut; others you'll restructure. Deprivation-as-goal is a misconception that makes budgeting feel punitive. What categorization actually produces is information — data-driven decisions rather than arbitrary cuts."
+  explanation: "The point is to see where money goes. What changes is a second question, and nothing may need to change."
 
-- question: "A 'fixed' expense is impossible to reduce because its amount is fixed by contract and cannot be changed."
+- question: "A fixed cost can never be changed."
   type: true-false
   answer: false
-  explanation: "'Fixed' means the expense is the same amount every month, not that it is permanently unalterable. Fixed expenses can often be renegotiated, downgraded, or cancelled — rent can be reduced when leases end, insurance premiums can be shopped, subscriptions can be cancelled. The distinction is temporal: fixed expenses are hard to reduce *in the short run* but yield permanent automatic savings when you do reduce them. They cannot be cut with daily willpower alone — they require a one-time decision with ongoing effect."
+  explanation: "Fixed means the same amount each time. A plan can be ended or changed, often only at a certain date."
 
-- question: "Why is knowing your essential (non-discretionary) monthly expenses especially important for financial planning?"
+- question: "A family spends 400 of 1,600 dollars on food, another 500 of 2,500. Which spends the larger share?"
   type: short-answer
-  answer: "Essential expenses define your financial floor — the minimum monthly outlay you cannot avoid even in a genuine emergency. Knowing this number tells you how large your emergency fund needs to be, how long you could survive on reduced income, and which expenses must be protected before any discretionary spending. Without this baseline, you cannot accurately assess financial resilience."
-  explanation: "Your financial floor is your true survival budget: housing, utilities, minimum debt payments, food, transportation to work. Expressing this as a concrete number (and as a percentage of income) gives you real information about your margin of safety. Someone with $3,000/month in essential expenses needs a different emergency fund than someone with $1,500/month. The floor also clarifies which budget cuts are optional and which are impossible — critical for planning during income disruptions."
+  answer: "The first: 25% against 20%."
+  explanation: "400 of 1,600 is a quarter. 500 of 2,500 is a fifth. More dollars, but a smaller share."
 ```
 
 ## Explainer
 
-A budget without categorized expenses is like trying to manage your weight without knowing what you eat. The raw number — total spending — tells you very little. Categorization is what converts a transaction list into information you can actually act on. And as your prerequisite work on income classification showed, the distinctions you draw matter: different categories reveal different problems and point toward different solutions.
+A list of forty payments tells you little. Sorted, it begins to answer questions.
 
-The most fundamental distinction is **fixed vs. variable expenses**. Fixed expenses — rent, loan payments, insurance premiums, subscriptions — are the same amount every month. Variable expenses — groceries, gas, dining, entertainment — fluctuate. This matters because fixed and variable expenses require different strategies. Fixed costs are hard to reduce in the short run (your rent is your rent until the lease ends) but when you do reduce them, the savings are permanent and automatic. Variable costs are easier to reduce immediately but require ongoing willpower and monitoring. A budget under pressure should usually target fixed costs first — one renegotiated expense saves you automatically every month; dozens of individual spending decisions require ongoing effort.
+The first question: does the amount stay the same? Rent, a bus pass and a monthly service do. They are fixed expenses. Food, heating and gifts change. They are variable expenses.
 
-The second axis is **needs vs. wants**, or more precisely, **essential vs. discretionary**. Essential expenses are those with significant consequences for failing to pay — housing, utilities, minimum debt payments, food, transportation to work. Discretionary expenses are everything else. This classification exposes your true financial floor: the minimum monthly outlay you cannot avoid even in a genuine emergency. Knowing that number tells you how large your emergency fund needs to be and how long you could survive on a reduced income. Your prerequisite work on percentages becomes useful here — expressing each category as a percent of income is far more informative than raw dollar amounts, since it scales across income levels and allows comparison against benchmarks like the 50/30/20 rule (50% needs, 30% wants, 20% savings).
+The second question: what happens without it? If real harm follows, it is needed. If not, it is wanted. The answer depends on the person. A gym can be fun for one and medical care for another.
 
-The power of granular tracking emerges when you run it for 3+ months and look for patterns. One month of data shows what happened; three months shows what tends to happen. Common discoveries include **spending clustering** (restaurant spending is highest in months with high social activity — it is a social cost, not just a food cost) and **subscription creep** (small recurring charges that accumulated unnoticed add up to meaningful monthly totals). The goal of categorization is not judgment but clarity: to see clearly what your money is actually doing, so you can decide whether that matches what you want it to do.
+The two questions cross, so there are four boxes.
+
+Here is one invented month. Mina works in a hotel.
+
+- Rent: 700
+- Bus pass: 55
+- Food: 290
+- Streaming service: 12
+- Shoes: 60
+- Pizza out: 48
+- Phone: 30
+- Gift: 25
+
+Together that is 1,220 dollars.
+
+Fixed are rent, bus pass, streaming service and phone.
+
+700 and 55 and 12 and 30 are 797.
+
+That much leaves each month before Mina decides anything.
+
+Needed are rent, bus pass, food, phone and shoes.
+
+700 and 55 and 290 and 30 and 60 are 1,135.
+1,220 less 1,135 is 85.
+
+So 85 dollars went on things Mina wanted.
+
+Now Mina asks two questions. What does the streaming service cost in a year?
+
+12 times 12 is 144.
+
+How large is the share for food? It is 290 of 1,220, almost 24%.
+
+One month is only one month. The shoes will not come again in June. Three months show what comes back.
+
+A jump has a reason: a birthday, a cold January or a broken thing. Look for the reason before you call it a habit.
+
+Sorting only shows. Whether the pizza was worth 48 dollars, only Mina can say.

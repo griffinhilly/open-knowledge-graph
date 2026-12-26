@@ -1,0 +1,817 @@
+{
+ "topic": "pantry-staples-and-stocking",
+ "learner": "self",
+ "understand": {
+  "staple": "a staple keeps for a long time without cold, goes into many meals, and gets used in this home",
+  "own": "there is no list that fits all homes: start from the meals you really eat",
+  "audit": "look first, then shop: what is here, what is open, what must be used soon",
+  "front": "new things go behind, older ones in front, so that they are used first",
+  "date": "best if used by is about quality, not safety, except for baby formula; food kept cold and ready-to-eat has other rules",
+  "can": "a can or jar that bulges, leaks or is cracked: do not open it, do not taste it, tell a grown-up, who throws it out unopened; if it spurts as it opens: hands off, get a grown-up",
+  "opened": "many things belong in the refrigerator once they are open: read the label",
+  "space": "a big pack is cheaper only if it is used before it goes stale; little money or space is a reason to buy small"
+ },
+ "can": {
+  "where": {
+   "claim": "recognize",
+   "does": "says where a food belongs, closed or open"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "decides what to buy, use first or throw out, and why"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "finds the staples behind real meals"
+  },
+  "list": {
+   "claim": "produce",
+   "does": "makes a stock card that others can use"
+  }
+ },
+ "errors": {
+  "goes-by-the-pack": {
+   "looks": "thinks a can, jar or bag keeps for ever",
+   "suggests": "it stood on a shelf in the shop",
+   "next": "ask: is it still closed? what does the label say?"
+  },
+  "trusts-the-look": {
+   "looks": "takes looks, smell or taste as proof that food is safe",
+   "suggests": "bad food often does smell",
+   "next": "the worst germs give no sign; never taste to find out"
+  },
+  "bigger-is-cheaper": {
+   "looks": "buys the big pack without asking who will use it",
+   "suggests": "the price for each ounce is lower",
+   "next": "ask how much of it will be thrown away"
+  },
+  "somebody-elses-list": {
+   "looks": "stocks what a list says",
+   "suggests": "lists look official",
+   "next": "name three meals at home that need it"
+  },
+  "date-is-safety": {
+   "looks": "throws food out on the day after a quality date",
+   "suggests": "a date looks like a border",
+   "next": "read the words before the date"
+  },
+  "buys-before-looking": {
+   "looks": "shops first and looks later",
+   "suggests": "the shelf at the back is easy to forget",
+   "next": "say: look, list, shop"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-go",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shelf",
+    "groups": {
+     "p": "on a cool, dark, dry shelf",
+     "r": "in the refrigerator",
+     "n": "nowhere: tell a grown-up, it goes out"
+    },
+    "items": [
+     {
+      "t": "a closed bag of rice",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "dry lentils in a jar",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "a closed can of tomatoes",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "dry spaghetti, bag closed with a clip",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a jar of sugar",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "white vinegar, open since May",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "whole peppercorns in a tin",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "salt",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "oats in a box with a lid",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "an unopened jar of peanut butter",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "an unopened can of chickpeas, flat and dry",
+      "g": "p",
+      "e": {
+       "r": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "half a can of beans, moved to a box",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "an open jar of tomato sauce",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "eggs from the cold case",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "cooked rice from an hour ago",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "an open carton of broth",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "homemade garlic oil, made today",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "cut melon",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "fresh pasta from the cold case",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "open coconut milk in a jar",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "tofu in water, pack opened",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "open jar of pickles",
+      "g": "r",
+      "e": {
+       "p": "goes-by-the-pack",
+       "n": "date-is-safety"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "a can with swollen ends",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "a jar that spurts when it is opened",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "a can that leaks at the seam",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "soup that stood on the counter all night",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "flour with small moths in it",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "bread with one green spot",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "homemade garlic oil, two weeks old",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "a cracked jar of jam",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "milk left in a hot car for 3 hours",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "home-canned beans with a bulging lid",
+      "g": "n",
+      "e": {
+       "p": "trusts-the-look",
+       "r": "trusts-the-look"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-stock-keeper",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stock",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two bags of the same rice. One says best if used by March, the other September.",
+      "a": "the March bag",
+      "no": {
+       "the September bag": "date-is-safety",
+       "the fuller bag": "bigger-is-cheaper"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A box of dry pasta says best if used by last week. It was closed and dry.",
+      "a": "it was best before then",
+      "no": {
+       "it is dangerous now": "date-is-safety",
+       "the shop must take it back": "date-is-safety"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A can of soup bulges at both ends. The date is next year.",
+      "a": "leave it shut and tell a grown-up",
+      "no": {
+       "open it and smell it": "trusts-the-look",
+       "use it today, the date is fine": "date-is-safety"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A 10-pound bag of flour costs less for each pound. This home bakes twice a year.",
+      "a": "a small bag",
+      "no": {
+       "the big bag": "bigger-is-cheaper",
+       "two small bags, to be safe": "bigger-is-cheaper"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A blog says: ten things every kitchen must have. One is fish sauce. Nobody here eats fish.",
+      "a": "leave it out",
+      "no": {
+       "buy it, it is on the list": "somebody-elses-list",
+       "buy it in a small size": "somebody-elses-list"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Meals at Ravi’s: lentil curry, lentil soup, rice with peas.",
+      "a": "lentils and rice",
+      "no": {
+       "curry paste and noodles": "somebody-elses-list",
+       "peas and pasta": "somebody-elses-list"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mara buys rice, comes home and finds three open bags of rice.",
+      "a": "looking before shopping",
+      "no": {
+       "buying a bigger bag": "bigger-is-cheaper",
+       "comparing the prices": "bigger-is-cheaper"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The last can of tomatoes is used today.",
+      "a": "now",
+      "no": {
+       "on shopping day": "buys-before-looking",
+       "when a recipe needs it": "buys-before-looking"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A shelf hangs right over the stove. It is handy for oil and spices.",
+      "a": "heat and light age them faster",
+      "no": {
+       "the smell of food gets into the jars": "goes-by-the-pack",
+       "none, warm oil keeps longer": "goes-by-the-pack"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Half a can of beans is left over.",
+      "a": "into a closed box, and cold",
+      "no": {
+       "back on the shelf in the can": "goes-by-the-pack",
+       "on the counter until tomorrow": "goes-by-the-pack"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A family has very little storage: one box under the bed.",
+      "a": "few things, bought often",
+      "no": {
+       "one large pack of everything": "bigger-is-cheaper",
+       "no staples at all": "somebody-elses-list"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Rice, beans, canned tomatoes. The meals taste alike every day.",
+      "a": "two or three spices",
+      "no": {
+       "a second kind of rice": "somebody-elses-list",
+       "a larger bag of beans": "bigger-is-cheaper"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Soy sauce, vinegar, mustard and nothing else.",
+      "a": "a base such as rice or beans",
+      "no": {
+       "a stronger sauce": "somebody-elses-list",
+       "a sweeter sauce": "somebody-elses-list"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Jar A: “beans”. Jar B: “black beans, bought June 2”.",
+      "a": "others know what and how old",
+      "no": {
+       "B will keep for longer": "goes-by-the-pack",
+       "B is a better kind of bean": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A jar of sauce smells fine. It stood open on the shelf for two weeks. The label says: refrigerate after opening.",
+      "a": "no, and smell cannot tell",
+      "no": {
+       "yes, because it smells fine": "trusts-the-look",
+       "yes, after a small taste": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Aunt Lu keeps kosher, and cousin Bo cannot have gluten.",
+      "a": "closed boxes with clear labels",
+      "no": {
+       "one big box for all grains": "somebody-elses-list",
+       "trust that they will ask": "goes-by-the-pack"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Baby formula, one day past its use-by date.",
+      "a": "do not use it",
+      "no": {
+       "use it, dates are about taste": "date-is-safety",
+       "use it after a smell test": "trusts-the-look"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Canned beans cost 90 cents. Dry beans for the same amount cost 30 cents and need two hours of cooking.",
+      "a": "it depends on time and stove",
+      "no": {
+       "dry beans are always better": "bigger-is-cheaper",
+       "canned beans are a waste": "somebody-elses-list"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Oil in a big bottle, open for two years. It smells like old crayons.",
+      "a": "air has made it rancid",
+      "no": {
+       "it has turned to vinegar": "goes-by-the-pack",
+       "nothing, oil never ages": "goes-by-the-pack"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Kofi puts new cans in front, because it is quicker.",
+      "a": "old cans are left at the back",
+      "no": {
+       "all cans will be equally old": "buys-before-looking",
+       "the new cans will spoil first": "date-is-safety"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A food bank box holds chickpeas, rice, tuna and a jar of beets nobody at home likes.",
+      "a": "pass the closed jar on",
+      "no": {
+       "open it, so that it gets eaten": "goes-by-the-pack",
+       "keep it for years, just in case": "goes-by-the-pack"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ten meals are on a list. Canned tomatoes are in six, rice in five, capers in one.",
+      "a": "capers",
+      "no": {
+       "rice": "somebody-elses-list",
+       "canned tomatoes": "somebody-elses-list"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A can has a small dent in its side. It is not swollen, not leaking, and the seam is smooth.",
+      "a": "show it to a grown-up",
+      "no": {
+       "taste a little first": "trusts-the-look",
+       "hammer it flat again": "goes-by-the-pack"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Sale: buy 8 jars, pay for 6. The home uses one jar a year.",
+      "a": "most will get old",
+      "no": {
+       "six is an odd number": "bigger-is-cheaper",
+       "the jars may be smaller": "bigger-is-cheaper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-meals-to-shelf",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "meals": "lentil soup; rice and beans; pasta with tomato sauce; chili without meat",
+      "shared": "canned tomatoes and beans come up most, then onions and rice"
+     },
+     {
+      "meals": "chicken noodle soup; egg fried rice; peanut noodles; vegetable stir-fry",
+      "shared": "noodles, rice and soy sauce"
+     },
+     {
+      "meals": "chickpea curry; hummus with bread; couscous with vegetables; chickpea salad",
+      "shared": "chickpeas, then olive oil and lemon"
+     },
+     {
+      "meals": "five meals that you like, or would like to try",
+      "shared": "count and see"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a home eats these: {meals}",
+   "ask": "under each meal write what is in it that keeps on a shelf | make a mark each time a thing comes up again | what comes up most? | here perhaps: {shared} | you can carry six things home and there is one small shelf: choose, and say what you leave out and why | then add one flavor that would turn two of the meals into something new",
+   "watch": [
+    {
+     "see": "when fresh food gets onto the shelf list",
+     "means": "it is part of the meal, but it will not keep",
+     "next": "make a second list for fresh things"
+    },
+    {
+     "see": "when all six are flavors",
+     "means": "then there is nothing to put them on",
+     "next": "choose a base first"
+    },
+    {
+     "see": "when a recipe differs from yours",
+     "means": "every home cooks its own",
+     "next": "use yours"
+    },
+    {
+     "see": "when you can name the meal that each thing serves",
+     "means": "that is a stock and not a heap",
+     "next": "try it with four things"
+    }
+   ],
+   "safety": "a plan on paper | what a home has or can afford is private: use the made-up home if you like"
+  },
+  {
+   "id": "a-card-for-the-shelf",
+   "can": "list",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a home where three people cook",
+      "need": "who used the last one?"
+     },
+     {
+      "who": "a camp kitchen with ten helpers",
+      "need": "what is here, and where?"
+     },
+     {
+      "who": "a grandfather who sees poorly",
+      "need": "large letters, few words"
+     },
+     {
+      "who": "a home with a nut allergy",
+      "need": "a sign for what must never stand here"
+     }
+    ]
+   },
+   "materials": "paper and a thick pen",
+   "setup": "for {who}",
+   "ask": "make a card that hangs on the shelf | columns: what, how many we want, how many are here, oldest date | think of this need: {need} | fill in five things as an example | test it: could a stranger write the shopping list from your card alone?",
+   "watch": [
+    {
+     "see": "when the card has too many columns",
+     "means": "nobody will fill them in",
+     "next": "keep the three that lead to an action"
+    },
+    {
+     "see": "when only you understand the signs",
+     "means": "short signs need a key",
+     "next": "write the key at the bottom"
+    },
+    {
+     "see": "when the date column is empty",
+     "means": "dates are the part that saves food",
+     "next": "write only the oldest one"
+    },
+    {
+     "see": "when somebody can use it without asking",
+     "means": "the card works",
+     "next": "hang it up, if the others agree"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "prices and budget": "cooking-on-a-budget and the shopping pages",
+  "cold food rules in full": "food-safety-storage-and-handling",
+  "what a home should have": "no home is judged"
+ },
+ "sources": [
+  "https://www.fda.gov/food/consumers/how-cut-food-waste-and-maintain-food-safety",
+  "https://www.cdc.gov/botulism/prevention/home-canned-foods.html",
+  "https://www.cdc.gov/botulism/prevention/index.html",
+  "https://extension.psu.edu/storing-staple-ingredients-in-the-kitchen",
+  "https://www.cdc.gov/food-safety/prevention/index.html"
+ ],
+ "lines": {
+  "shelf": "where does it keep best at home?",
+  "shelf.p": "dry or sealed food keeps without cold",
+  "shelf.r": "it is open, moist or fresh, so germs could grow",
+  "shelf.n": "the pack is damaged or the food has gone bad",
+  "shelf.r1": "dry grains give germs no water",
+  "shelf.r2": "dry seeds keep for a year and more",
+  "shelf.r3": "sealed and heated, it needs no cold",
+  "shelf.r4": "it is dry",
+  "shelf.r5": "sugar holds no free water for germs",
+  "shelf.r6": "it is too sour for germs",
+  "shelf.r7": "dry, dark and closed keeps the smell in",
+  "shelf.r8": "salt does not spoil",
+  "shelf.r9": "dry, and safe from insects",
+  "shelf.r10": "closed, it keeps for months",
+  "shelf.r11": "the can is whole",
+  "shelf.r12": "once it is open, germs can get in",
+  "shelf.r13": "the label says: refrigerate after opening",
+  "shelf.r14": "sold cold, kept cold",
+  "shelf.r15": "cooked, it is moist: into the cold soon",
+  "shelf.r16": "it is moist and no longer sealed",
+  "shelf.r17": "garlic in oil can grow a deadly poison; cold, and gone after 4 days",
+  "shelf.r18": "cut fruit is moist and open",
+  "shelf.r19": "it holds water and often egg",
+  "shelf.r20": "open and moist",
+  "shelf.r21": "moist and open",
+  "shelf.r22": "jars like this go cold once they are open",
+  "shelf.r23": "gas inside: germs may be at work",
+  "shelf.r24": "pressure from inside is a warning sign",
+  "shelf.r25": "if something gets out, germs get in",
+  "shelf.r26": "far more than 2 hours: smell proves nothing",
+  "shelf.r27": "insects are in the whole bag",
+  "shelf.r28": "mold sends threads where you cannot see them",
+  "shelf.r29": "after 4 days it goes out; the poison has no smell",
+  "shelf.r30": "glass splinters and germs",
+  "shelf.r31": "above 90°F one hour is the limit",
+  "shelf.r32": "a sign of a deadly poison: nobody tastes it",
+  "stock.i1": "which goes in front?",
+  "stock.i1.why": "what is older gets used first",
+  "stock.i2": "what does the date mean?",
+  "stock.i2.why": "on dry food this date is about quality; look for insects or damp, then use it",
+  "stock.i3": "what do you do?",
+  "stock.i3.why": "the poison of botulism has no smell or taste, and a tiny bit can kill",
+  "stock.i4": "which is the better buy?",
+  "stock.i4.why": "flour that gets old and is thrown away costs the full price",
+  "stock.i5": "what about fish sauce?",
+  "stock.i5.why": "a staple is what this home uses",
+  "stock.i6": "which two staples come first?",
+  "stock.i6.why": "lentils are in two meals, and rice is a whole meal’s base",
+  "stock.i7": "which step did she skip?",
+  "stock.i7.why": "look, list, shop",
+  "stock.i8": "when does it go on the list?",
+  "stock.i8.why": "nobody remembers it later",
+  "stock.i9": "what is the trouble with it?",
+  "stock.i9.why": "and nobody should reach over a hot burner",
+  "stock.i10": "what now?",
+  "stock.i10.why": "the seal is broken, so the shelf is no longer enough",
+  "stock.i11": "which plan fits?",
+  "stock.i11.why": "even four staples make several meals",
+  "stock.i12": "what would change most for little money?",
+  "stock.i12.why": "the base stays, the flavor changes",
+  "stock.i13": "what does this shelf lack?",
+  "stock.i13.why": "flavor needs something to go on",
+  "stock.i14": "why is B better?",
+  "stock.i14.why": "a label does not change the food, only what people know",
+  "stock.i15": "is it safe?",
+  "stock.i15.why": "germs that make people ill often give no sign",
+  "stock.i16": "what helps both when the shelf is stocked?",
+  "stock.i16.why": "each can see what is in it, and crumbs do not mix",
+  "stock.i17": "what is right?",
+  "stock.i17.why": "baby formula is the exception: here the date counts",
+  "stock.i18": "what follows?",
+  "stock.i18.why": "one saves money, the other saves time and fuel",
+  "stock.i19": "what has happened?",
+  "stock.i19.why": "old oil tastes bad; a smaller bottle would have been used in time",
+  "stock.i20": "what will happen in a year?",
+  "stock.i20.why": "what stands in front is used; the rest is forgotten",
+  "stock.i21": "what is a fair way with the beets?",
+  "stock.i21.why": "closed and in date, it can be a meal for somebody else",
+  "stock.i22": "which does the stock need least?",
+  "stock.i22.why": "count the meals, then fill the shelf",
+  "stock.i23": "what do you do?",
+  "stock.i23.why": "a grown-up decides; a sharp dent, or one on the seam, is a reason to throw it out",
+  "stock.i24": "what is the catch?",
+  "stock.i24.why": "a price is good only for what gets used"
+ }
+}

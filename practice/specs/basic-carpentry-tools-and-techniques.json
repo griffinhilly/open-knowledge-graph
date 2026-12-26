@@ -1,0 +1,829 @@
+{
+ "topic": "basic-carpentry-tools-and-techniques",
+ "learner": "self",
+ "understand": {
+  "order": "measure, mark, cut, fit, fasten: each step rests on the one before",
+  "kerf": "a saw turns a thin strip of wood into dust, the kerf; plan it in and cut on the waste side of the line",
+  "error": "small errors add up; measure each piece from the drawing or the place, not from the last piece",
+  "joint": "glue holds broad faces together, a screw pulls parts together, a brace stops a frame from leaning",
+  "who": "you draw, measure, mark and write the cut list; a trained grown-up or the store saws and drills; you learn a hand saw only in person with a grown-up beside you"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "names the step in which a piece of work went wrong"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "explains a rule of measuring, cutting or joining with numbers"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the steps of building in order"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "writes a cut list with the kerf counted"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way around",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-step-failed",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "groups": {
+     "m": "measuring or marking",
+     "c": "cutting",
+     "j": "joining"
+    },
+    "items": [
+     {
+      "t": "The tape hook hung on a splinter. All shelves are 1/8 inch too short.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Somebody read 14 3/8 as 14 5/8. The piece matches the pencil line exactly.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The line was drawn without a square, and the saw followed it. The end is slanted.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Each piece was measured from the piece before. The last one is 1/2 inch too long.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The plan is in inches, and the ruler was read in centimeters.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A thick, blunt pencil made a line as wide as a match. Nobody knew which edge counts.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The shelf was measured at the front. The wall is not straight, and it sticks at the back.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The thickness of the two side boards was forgotten. The shelf is too long to go between them.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The marks were made on the wrong face, and the holes sit on the outside.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The tape sagged in the air across the room, so the board was marked too long.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The line was right. The saw ran on the side of the piece to be kept, and it is short by the width of the blade.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The pencil line is still there at one end and gone at the other.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The line is square, but the end leans when you look from the side.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The board was not clamped. It slipped, and the cut has a step in it.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The end of the board split off in the last stroke, with a long splinter.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The board was cut halfway from each side. The two cuts do not meet, and a step is left.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The marked line was straight. The edge looks like a wave.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A deep scratch beside the line shows where the saw jumped at the start.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The right length was marked, but the saw stopped on the next mark over.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The cut was rushed, and the good face of the plywood is torn along the line.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "j": "jumps-to-the-end"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "All parts measure right. The frame leans like a pushed box, because it has no brace.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The end of the shelf split when the screw went in with no pilot hole.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The glue was wiped on, and nobody clamped it. The parts slid.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The screw is longer than both boards together. Its tip sticks out.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The glued joint was used after ten minutes and came apart.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Two boards of the right size were glued end to end with no plate and snapped.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The screws were turned until their heads sank through the soft board.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The box is out of square: one diagonal is 20 inches, the other 20 1/2. All sides are right.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "One nail holds the shelf at each end. The shelf turns around it like a wheel.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Glue was put on a dusty, painted edge. It peeled off with the paint.",
+      "g": "j",
+      "e": {
+       "m": "jumps-to-the-end",
+       "c": "jumps-to-the-end"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "think-before-the-cut",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cut",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A board is 48 inches long. You want three pieces of 16 inches. The saw takes 1/8 inch with each cut.",
+      "a": "No, 1/4 inch is missing",
+      "no": {
+       "Yes, 3 × 16 is exactly 48": "wrong-number",
+       "Yes, if the saw is sharp": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "From a 36-inch board come two pieces of 10 inches. The kerf is 1/8 inch.",
+      "a": "15 3/4 inches",
+      "no": {
+       "16 inches": "wrong-number",
+       "26 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A shelf goes between two sides. The case is 30 inches wide outside. Each side is 3/4 inch thick.",
+      "a": "28 1/2 inches",
+      "no": {
+       "30 inches, like the case": "wrong-number",
+       "29 1/4 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "You measure 22 1/4, then 22 3/4 at the same place.",
+      "a": "Measure a third time, more slowly",
+      "no": {
+       "Take 22 1/2, the middle of both": "wrong-number",
+       "Take the longer one, one can always cut": "old-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Measure twice, cut once.”",
+      "a": "A cut cannot be undone",
+      "no": {
+       "Tapes get longer": "does-not-know-it-yet",
+       "Wood is cheap": "goes-by-price"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Both diagonals of a frame are 25 inches. The sides are 15 and 20.",
+      "a": "The four corners are square",
+      "no": {
+       "The frame is strong": "more-is-better",
+       "The wood is dry": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A square frame of four sticks leans to one side when you push it.",
+      "a": "One stick from corner to corner",
+      "no": {
+       "Four thicker sticks": "more-is-better",
+       "A coat of paint": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A screw goes into the edge of a hard board, close to its end.",
+      "a": "So that the wood does not split",
+      "no": {
+       "So that it comes out again": "does-not-know-it-yet",
+       "So that the screw gets warm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The stronger the screw, the stronger the joint. I use the biggest one.”",
+      "a": "It can split the board",
+      "no": {
+       "Big screws are made of softer metal": "does-not-know-it-yet",
+       "Nothing, bigger holds more": "more-is-better"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You are 13. The board must be cut, and the grown-up is out. The hand saw hangs on the wall.",
+      "a": "Mark the line and wait",
+      "no": {
+       "Saw slowly and hold the board with your knee": "does-too-much",
+       "Take the power saw, it is quicker": "does-too-much"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The store cuts boards for free or for a small fee.",
+      "a": "An exact cut list",
+      "no": {
+       "Your own saw and a pair of clamps": "does-not-know-it-yet",
+       "The finished shelf": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Four shelves need 24 inches each. Boards come in 96 inches. The kerf is 1/8 inch.",
+      "a": "2",
+      "no": {
+       "4": "wrong-number",
+       "1, because 4 × 24 = 96": "wrong-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The plan says: 5 pieces of 12 inches, marked one after another with no gap for the kerf of 1/8.",
+      "a": "It loses a strip to the cut before",
+      "no": {
+       "It gets 5 inches shorter than all the others": "wrong-number",
+       "It stays exact, saws take nothing": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Old painted boards from a house of 1920 are free. Somebody wants to sand them for a shelf.",
+      "a": "Stop: the paint may hold lead",
+      "no": {
+       "Sand them outdoors, the wind takes the dust away": "stays-in-danger",
+       "Sand them wet and fast": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The drill bit is on a line straight above an outlet in the wall.",
+      "a": "Wires often run up from there",
+      "no": {
+       "Walls are thinner there": "does-not-know-it-yet",
+       "The outlet might get dusty": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A glued joint feels dry on the outside after 10 minutes. The bottle says: clamp for 30 minutes, no load for 24 hours.",
+      "a": "Tomorrow",
+      "no": {
+       "Now, because the outside is dry": "goes-by-the-look",
+       "In 30 minutes": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A power saw stands in the garage. A video says: “Take the guard off, you see the line better.”",
+      "a": "The surest way to lose fingers",
+      "no": {
+       "A trick for daily use": "stays-in-danger",
+       "A way to save the blade": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The table wobbles. One leg is 1/4 inch short.",
+      "a": "A pad of 1/4 inch under that leg",
+      "no": {
+       "Cutting the other three legs a little shorter": "more-is-better",
+       "Throwing the table away": "too-careful"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A board is 3/4 inch thick, and it is screwed onto one that is 3/4 inch thick too.",
+      "a": "1 1/4 inches",
+      "no": {
+       "1 3/4 inches": "wrong-number",
+       "2 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two ways to measure a window for a shade: once in the middle, or at three heights.",
+      "a": "Frames are often not quite even",
+      "no": {
+       "Three numbers can be added up to one": "wrong-number",
+       "The tape gets warm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cut list says: “2 sides 36, 3 shelves 22, 1 back 36 × 24.”",
+      "a": "Unit, width and thickness",
+      "no": {
+       "The builder's name": "does-not-know-it-yet",
+       "The color of the shelf": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ella cuts all five pieces and then tests if the first one fits. It is too long.",
+      "a": "Test one, then cut the rest",
+      "no": {
+       "Cut ten and choose the best five of them": "more-is-better",
+       "Test none": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The board bends in the middle under the books. Its ends are held well.",
+      "a": "A support in the middle",
+      "no": {
+       "Longer screws at both ends": "treats-the-sign",
+       "A second coat of varnish": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A plan from another country says 600 mm. You have a tape in inches. 1 inch is 25.4 mm.",
+      "a": "23 5/8 inches",
+      "no": {
+       "60 inches": "wrong-number",
+       "15 inches": "wrong-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "You measure the place.",
+       "You draw a plan with all sizes.",
+       "You write the cut list.",
+       "The wood is cut.",
+       "The parts are put together without glue.",
+       "They are glued and screwed.",
+       "The shelf rests until the glue is hard."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "You check that the end of the board is straight.",
+       "You hook the tape on that end.",
+       "You make a small sharp mark.",
+       "You lay the square on the mark.",
+       "You draw the line.",
+       "You put an X on the waste side."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "The dry boards are clamped together.",
+       "A thin pilot hole is drilled.",
+       "The boards come apart, and glue goes on.",
+       "They are clamped again, and the screw is turned in.",
+       "The extra glue is wiped off.",
+       "The joint is left alone overnight."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-cut-list",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "3 shelves of 30 inches",
+      "key": "one board. 3 × 30 = 90. Three cuts take 3/8. Left: 96 − 90 3/8 = 5 5/8 inches"
+     },
+     {
+      "job": "4 shelves of 24 inches",
+      "key": "two boards. 4 × 24 = 96, but three cuts would take 3/8. Three on the first board: 72 + 3/8, left 23 5/8. One on the second: 24 + 1/8, left 71 7/8"
+     },
+     {
+      "job": "2 sides of 40 inches and 3 shelves of 28 inches",
+      "key": "two boards. First: 40 + 40 with two cuts, left 15 3/4. Second: 84 with three cuts, left 11 5/8"
+     },
+     {
+      "job": "5 pieces of 19 inches",
+      "key": "one board. 5 × 19 = 95, and five cuts take 5/8. Left: 3/8 inch, very tight. A careful builder buys a spare"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a ruler; a strip of paper as the board, 1 inch for each foot, if you like",
+   "setup": "boards are 96 inches long and all the same width and thickness | each cut turns 1/8 inch to dust | the job: {job}",
+   "ask": "make a cut list for a stranger in a store: how many, how long, which unit | draw how the pieces lie on the boards | count the cuts and the dust | how many boards, and how much is left on each? | compare: {key}",
+   "watch": [
+    {
+     "see": "If your list has number, length and unit",
+     "means": "A stranger can work with it.",
+     "next": "Add width and thickness."
+    },
+    {
+     "see": "If the pieces fill the board exactly",
+     "means": "The saw needs its share.",
+     "next": "Count the cuts, times 1/8 inch."
+    },
+    {
+     "see": "If you found another way to lay the pieces",
+     "means": "There can be several good ones.",
+     "next": "Compare how much is left in one piece."
+    },
+    {
+     "see": "If the fractions got in the way",
+     "means": "Turn all into eighths.",
+     "next": "5/8 is five of the small marks on a tape."
+    }
+   ],
+   "safety": "paper and a tape only | the store or a trained grown-up cuts the wood; nobody your age uses a power saw"
+  }
+ ],
+ "left_out": {
+  "sawing, drilling and nailing real wood": "in person with a trained grown-up beside the learner",
+  "names of tools": "in basic-hand-tools and hand-tools-identification-and-basic-use"
+ },
+ "lines": {
+  "step": "Something in the work does not fit. In which step did it go wrong?",
+  "step.m": "the wrong length or line was on the wood before any saw touched it",
+  "step.c": "the line was right, but the saw did not follow it or took too much",
+  "step.j": "the pieces were right, but they were put together badly",
+  "step.w1": "the tape did not start at the end of the board",
+  "step.w2": "the line itself was wrong",
+  "step.w3": "the slant was in the line",
+  "step.w4": "tiny errors were added up",
+  "step.w5": "two units were mixed",
+  "step.w6": "the line did not say where to cut",
+  "step.w7": "one measure in one place was not enough",
+  "step.w8": "the number on the list was wrong",
+  "step.w9": "the mark stood in the wrong place",
+  "step.w10": "a slack tape shows more than the true distance",
+  "step.w11": "the kerf came out of the good piece",
+  "step.w12": "the saw wandered off the line",
+  "step.w13": "the blade was held at a slant",
+  "step.w14": "the wood moved under the saw",
+  "step.w15": "the falling part was not held up",
+  "step.w16": "the saw came in from two sides and did not meet its own line",
+  "step.w17": "the saw was forced and bent to and fro",
+  "step.w18": "the first stroke missed the line",
+  "step.w19": "the wrong mark was cut",
+  "step.w20": "a coarse, fast cut rips the thin top layer",
+  "step.w21": "four sides alone can lean; a brace or a back holds them",
+  "step.w22": "the wood had no room for the screw",
+  "step.w23": "glue needs pressure until it sets",
+  "step.w24": "the screw was too long for the parts",
+  "step.w25": "it had not set yet",
+  "step.w26": "the ends of boards hold glue badly",
+  "step.w27": "too much force crushed the wood",
+  "step.w28": "it was not checked before the glue set",
+  "step.w29": "one point lets it turn, two do not",
+  "step.w30": "the glue held the paint, and the paint did not hold the wood",
+  "cut.i1": "Does it work?",
+  "cut.i1.why": "two cuts turn 2 × 1/8 = 1/4 inch to dust, and 48 + 1/4 is more than 48",
+  "cut.i2": "How much is left?",
+  "cut.i2.why": "36 − 20 = 16, and two cuts take 1/4: 16 − 1/4 = 15 3/4",
+  "cut.i3": "How long is the shelf?",
+  "cut.i3.why": "two sides take 2 × 3/4 = 1 1/2; 30 − 1 1/2 = 28 1/2",
+  "cut.i4": "What do you do?",
+  "cut.i4.why": "the two do not agree, so one is a mistake; the middle of a mistake is no measure",
+  "cut.i5": "Which fact makes this rule necessary?",
+  "cut.i5.why": "a mark can be erased, a short board stays short",
+  "cut.i6": "What does that prove?",
+  "cut.i6.why": "in a frame with equal opposite sides, equal diagonals mean square corners; 15, 20 and 25 fit the rule of Pythagoras",
+  "cut.i7": "What stops that best?",
+  "cut.i7.why": "a triangle cannot change its shape, a square can",
+  "cut.i8": "Why drill a thin hole first?",
+  "cut.i8.why": "a grown-up drills it a little thinner than the screw",
+  "cut.i9": "What is wrong for a thin board?",
+  "cut.i9.why": "the joint fails where the weakest part is, and that is now the wood",
+  "cut.i10": "What do you do?",
+  "cut.i10.why": "a hand saw is learned with a grown-up beside you, the board clamped, eye protection on; marking is real work too",
+  "cut.i11": "What do you have to bring?",
+  "cut.i11.why": "the store cuts what the list says, right or wrong",
+  "cut.i12": "How many boards?",
+  "cut.i12.why": "three cuts take 3/8 inch, so the fourth piece would be short",
+  "cut.i13": "How short may the last piece get, if every cut goes on the far side of its line?",
+  "cut.i13.why": "each strip of dust comes out of the piece behind the line; so mark and cut one at a time",
+  "cut.i14": "What do you say?",
+  "cut.i14.why": "lead dust harms the brain; no sawing, sanding or drilling of old painted wood",
+  "cut.i15": "Why does the grown-up stop?",
+  "cut.i15.why": "a bit that hits a wire can shock or start a fire",
+  "cut.i16": "When may books go on it?",
+  "cut.i16.why": "30 minutes is the time in the clamp, 24 hours the time without load",
+  "cut.i17": "What is that?",
+  "cut.i17.why": "the guard is never taken off or tied back; you stay in another room while the saw runs",
+  "cut.i18": "What is the smallest repair?",
+  "cut.i18.why": "adding is easy to undo; three new cuts are three new chances for error",
+  "cut.i19": "Which screw does not come out on the other side?",
+  "cut.i19.why": "both boards together are 1 1/2 inches",
+  "cut.i20": "Why three heights?",
+  "cut.i20.why": "the smallest of the three decides what fits",
+  "cut.i21": "What is missing for the store?",
+  "cut.i21.why": "36 what? and from which board? a list has to work for a stranger",
+  "cut.i22": "What was the better order?",
+  "cut.i22.why": "one test piece shows an error while it is still cheap",
+  "cut.i23": "What helps?",
+  "cut.i23.why": "the ends are not the weak part; half the length bends far less",
+  "cut.i24": "About how long is that?",
+  "cut.i24.why": "600 / 25.4 is about 23.6",
+  "order1": "From idea to shelf",
+  "order1.why": "a dry fit comes before glue, because glue cannot be undone",
+  "order2": "Marking one cut",
+  "order2.why": "the mark tells where, the square makes the line true, the X tells the saw which side to take",
+  "order3": "A grown-up joins two boards with a screw",
+  "order3.why": "drill while the wood is dry and held; the wipe must come while the glue is wet"
+ },
+ "sources": [
+  "https://www.fpl.fs.usda.gov/documnts/fplgtr/fplgtr282/chapter_08_fpl_gtr282.pdf (summary only: nails, screws, splitting)",
+  "https://www.osha.gov/etools/woodworking/production/machines-tools/handheld-circular-saws (from power-tool-safety)",
+  "from memory, please check: end grain takes glue badly; kerf of about 1/8 inch for a power saw"
+ ]
+}

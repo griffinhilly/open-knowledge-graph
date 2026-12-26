@@ -1,0 +1,737 @@
+{
+ "topic": "window-weatherization",
+ "learner": "self",
+ "understand": {
+  "two": "two losses: air slips through gaps, and heat passes through the glass itself",
+  "match": "strips for parts that move, caulk for joints that do not, film or a storm window for the glass",
+  "test": "a tissue finds moving air; it says nothing about the glass",
+  "open": "one window in each bedroom must open at once for a fire; vents and air openings of gas appliances are never sealed",
+  "who": "you: test with a tissue from the floor, map, count, read | a grown-up or trained person: caulk, film with heat, old paint, anything above the ground floor from outside"
+ },
+ "can": {
+  "match": {
+   "claim": "recognize",
+   "does": "tells apart air leaks, heat through glass and openings that must stay open"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "draws conclusions from tests and counts whether a fix pays"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "maps the drafts of a window with a fair test, and names the fix"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "spends a small budget on windows and defends the choice with numbers"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "gap-glass-or-hands-off",
+   "can": "match",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "window",
+    "groups": {
+     "a": "air gets through a gap",
+     "g": "heat goes through the glass",
+     "o": "never seal or block this"
+    },
+    "items": [
+     {
+      "t": "the tissue flutters at the edge of the sash",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the wind whistles in the frame",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a strip of paper slides out although the window is shut",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the curtain moves on a windy day with the window shut",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a thin line of dust has blown in along the sill",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a spider web in the corner of the frame trembles",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "you can hear the street better at one corner",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "snow dust lies inside on the sill",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the old rubber strip is flat and hard, and the tissue moves",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "cold air runs over your hand at the joint of frame and wall",
+      "g": "a",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the pane is icy, and the tissue hangs still",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "drops run down a single pane in frost, no draft",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it feels cold beside the window although nothing blows",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the room gets hot behind a large pane in July",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the double pane is warmer than the single one beside it",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "frost flowers grow on the inside of the old pane",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the seal is new, the paper holds tight, the glass is still cold",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the sun through the west window heats the sofa",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the thermal photo shows the whole pane blue, the edges not",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the plant close to the pane freezes, the tissue does not move",
+      "g": "g",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the grille that brings air to the gas heater",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "the only window of the bedroom, to be screwed shut for winter",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "the bathroom fan's opening, stuffed with a towel",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "the pipe through which the furnace blows its exhaust",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "small slots in the frame that let rain water out",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the lock of the escape window, taped over",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "the opening behind the clothes dryer that leads outside",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "film over the bedroom window that nobody can tear or open fast",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "the slots in the door of the closet with the gas water heater",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     },
+     {
+      "t": "a vent low in the wall of a kitchen with a gas stove",
+      "g": "o",
+      "e": {
+       "a": "stays-in-danger",
+       "g": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "draft-detective",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "draft",
+    "items": [
+     {
+      "id": "q1",
+      "show": "The tissue hangs still at all edges. The pane is icy.",
+      "a": "Film or a storm window",
+      "no": {
+       "New strips at the sash": "mixes-up-near-ones",
+       "More caulk around the frame": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "The tissue flutters at the sash. The glass is a new double pane.",
+      "a": "A new strip at the sash",
+      "no": {
+       "Film over the glass": "mixes-up-near-ones",
+       "A new window": "more-is-better"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "The tissue flutters where frame and wall meet.",
+      "a": "Caulk",
+      "no": {
+       "A strip of felt": "mixes-up-near-ones",
+       "Film over the pane": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Somebody wants to caulk the sash as well, “so that it is really tight”.",
+      "a": "The window will not open any more",
+      "no": {
+       "Caulk is too soft for a sash": "does-not-know-it-yet",
+       "Nothing, it saves the most": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "A guidebook says: use a candle to find drafts.",
+      "a": "A tissue",
+      "no": {
+       "A lighter, its flame is smaller": "stays-in-danger",
+       "A candle in a glass": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "You test on a warm, still day. Nothing moves.",
+      "a": "Little: test again in wind and cold",
+      "no": {
+       "The window is tight": "goes-by-the-look",
+       "The tissue is too heavy for any test": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "You test with the heater blowing warm air beside the window. The tissue dances.",
+      "a": "The heater moves the air",
+      "no": {
+       "The tissue is too light": "does-not-know-it-yet",
+       "Nothing: the window leaks": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "“Our windows are drafty, so we need new ones.”",
+      "a": "Find the gap, renew the strip",
+      "no": {
+       "New windows on one side only": "more-is-better",
+       "Thicker glass in the old frame": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A strip costs 12 and saves 15 a year. A new window costs 700 and saves 35 a year.",
+      "a": "The strip, in less than a year",
+      "no": {
+       "The window, since it saves more": "counts-it-wrong",
+       "Both at the same time": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Film kit 25 for five windows, saves 20 a winter, lasts one winter.",
+      "a": "Not quite, but the room feels warmer",
+      "no": {
+       "Yes, it earns 20 a year": "counts-it-wrong",
+       "Yes, five times over": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Film traps a layer of still air in front of the pane.",
+      "a": "A double pane",
+      "no": {
+       "A mirror": "does-not-know-it-yet",
+       "A wet cloth": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "After the film is on, it bulges into the room in the wind.",
+      "a": "Air gets in behind it",
+      "no": {
+       "The film was put on the wrong side": "does-not-know-it-yet",
+       "The film is too strong": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Drops on the inside of the pane after the family has cooked.",
+      "a": "Lid on the pot, use the fan, air briefly",
+      "no": {
+       "Caulk the pane from outside": "does-not-know-it-yet",
+       "Film over the wet pane": "more-is-better"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Fog sits between the two panes of a double window.",
+      "a": "The seal of the glass has failed",
+      "no": {
+       "Rain has got under the curtain": "does-not-know-it-yet",
+       "The window was cleaned too seldom": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "The frame has small slots at the bottom outside. Somebody wants to fill them.",
+      "a": "Rain water runs out there",
+      "no": {
+       "They let fresh air into the room": "does-not-know-it-yet",
+       "They hold the glass in place": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A room has a gas heater that takes its air from the room. All gaps are sealed.",
+      "a": "Carbon monoxide",
+      "no": {
+       "Too much fresh air": "does-not-know-it-yet",
+       "The heater gets too cold": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "The house was built in 1950. Old paint flakes around the window.",
+      "a": "A test for lead",
+      "no": {
+       "Scraping it off, with a window open": "takes-on-a-trained-job",
+       "A layer of film over the flakes": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The leaky window is on the second floor. The gap is outside.",
+      "a": "A trained person with the right gear",
+      "no": {
+       "Nobody, since outside gaps do no harm": "takes-on-a-trained-job",
+       "Any grown-up, from the open window": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A bed stands under the window, and a toddler sleeps in it. The window has a screen.",
+      "a": "Move the bed: screens do not hold children",
+      "no": {
+       "Fine: screens are made for that": "does-not-know-it-yet",
+       "Open the window only at the bottom": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "At the north window the thermometer shows 58, in the middle of the room 68. The tissue is still.",
+      "a": "The pane cools the air beside it",
+      "no": {
+       "There must be a gap": "goes-by-the-look",
+       "The thermometer is broken": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "“Windows are responsible for 25 to 30 percent of the energy for heating and cooling.”",
+      "a": "No, only a part of that share",
+      "no": {
+       "Yes, all of it is saved": "counts-it-wrong",
+       "Yes, and more in winter": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Which window first? A: tissue flutters hard, living room. B: still, guest room. C: flutters a little, hall.",
+      "a": "A, C, B",
+      "no": {
+       "B, A, C": "goes-by-the-look",
+       "C, B, A": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "You rent. The sash rattles in the wind.",
+      "a": "Test, map it, and write to the owner",
+      "no": {
+       "Take the window out to look": "takes-on-a-trained-job",
+       "Glue the sash to the frame": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "After new strips the bill is the same, but the winter was much colder.",
+      "a": "They may have helped: the weather hides it",
+      "no": {
+       "They did nothing": "goes-by-the-look",
+       "They made it worse": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "tissue-map",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "win": "a window you can reach from the floor",
+      "other": "the crack below a door"
+     },
+     {
+      "win": "a window beside a table or desk",
+      "other": "the edge of the door to the balcony or yard, shut"
+     },
+     {
+      "win": "the oldest window you can reach from the floor",
+      "other": "the newest one, for comparison"
+     },
+     {
+      "win": "no window near? draw one: tissue flutters bottom left, hangs still elsewhere, pane icy",
+      "other": "the same window after a new strip"
+     }
+    ]
+   },
+   "materials": "a strip of thin tissue, paper, a pencil; a day with wind or cold",
+   "setup": "you test: {win} | after that: {other}",
+   "ask": "you stand on the floor, the window is shut, heater fan and room fan are off | draw the window as a rectangle | hold the tissue by one corner and move it slowly along each edge; keep away from outlets, lamps and the stove | mark: strong, a little, still | then feel the pane without a tissue: cold or not? | write behind each mark: strip, caulk, film or nothing, and who would do it | last: what would you expect to see after the repair? that is how it can be checked",
+   "watch": [
+    {
+     "see": "your own breath moves the tissue",
+     "means": "then you measure yourself",
+     "next": "hold your arm out and breathe to the side"
+    },
+    {
+     "see": "it flutters everywhere",
+     "means": "a heater or fan is on",
+     "next": "ask a grown-up to switch it off, wait two minutes"
+    },
+    {
+     "see": "nothing moves, but it feels cold",
+     "means": "the glass cools the air",
+     "next": "that is the second kind of loss"
+    },
+    {
+     "see": "you want to climb on the sill for the top edge",
+     "means": "falls through windows kill",
+     "next": "write not tested; that is honest"
+    }
+   ],
+   "safety": "no candle, match, lighter or incense; stay on the floor; the window stays shut; nobody leans out or leans on a screen"
+  },
+  {
+   "id": "spend-100",
+   "can": "count",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "strip for the living room, 10, saves 14 a year | film for three windows, 18 each winter, saves 15 | storm window for the bedroom, 90, saves 15 a year",
+      "catch": "the bedroom window is the way out in a fire: the storm window has to open from inside"
+     },
+     {
+      "list": "caulk for four frames, 20, saves 18 a year | thick curtain, 45, saves 9 a year | strip at the balcony door, 15, saves 12 a year",
+      "catch": "the curtain would hang above an electric heater: not there"
+     },
+     {
+      "list": "strips for all windows, 40, saves 30 a year | film, 25 each winter, saves 20 | carbon monoxide alarm, 25, saves nothing",
+      "catch": "the home has a gas heater and no alarm"
+     },
+     {
+      "list": "test for lead at the old frame, 30, saves nothing | caulk, 10, saves 10 a year | strips, 35, saves 20 a year",
+      "catch": "without the test nobody may scrape the old caulk away"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you may spend 100 | made-up prices and savings: {list}",
+   "ask": "work out for each: price divided by saving in a year | put them in order | read the catch: {catch} | does it change your order? | choose, add up, stay within 100 | write three sentences for the family: what we buy, why, what we leave for later | last: which number on the list would you check first?",
+   "watch": [
+    {
+     "see": "only the largest saving counts",
+     "means": "the price stands beside it",
+     "next": "divide price by saving"
+    },
+    {
+     "see": "something that saves nothing is thrown out",
+     "means": "safety is not on the bill",
+     "next": "ask what could happen without it"
+    },
+    {
+     "see": "film is counted once",
+     "means": "it is bought anew each winter",
+     "next": "work out two winters"
+    }
+   ],
+   "safety": "numbers on paper; grown-ups do the work on windows"
+  }
+ ],
+ "left_out": {
+  "putting on caulk, film and strips": "caulk-and-weatherstripping pages; grown-ups with heat and heights",
+  "old putty and paint": "lead or asbestos: test first, trained people"
+ },
+ "sources": [
+  "https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf (opened: storm windows with low-e coating save 10 to 30 percent)",
+  "https://www.cpsc.gov: window safety release of 2026 (opened: about 5,600 children of 12 and under in emergency rooms in 2024, at least 25 deaths 2021 to 2023; screens do not hold; 4 inches; furniture away)",
+  "https://www.osti.gov/servlets/purl/928762 (opened: Lawrence Berkeley National Laboratory: windows account for 29 percent of the energy for heating and cooling US homes)",
+  "practice/SAFETY-FACTS.md: carbon monoxide, escape from fire",
+  "own sums for payback"
+ ],
+ "lines": {
+  "window": "what is going on here?",
+  "window.a": "something moves, whistles or carries dust: that is air, so a strip or caulk fits",
+  "window.g": "nothing moves, but the glass itself is cold or hot: film, a storm window or a thick curtain fits",
+  "window.o": "people need it for air or as a way out",
+  "window.w1": "your body sends its warmth to the cold pane",
+  "window.w2": "they are called weep holes",
+  "draft.q1": "what helps?",
+  "draft.q1.why": "No air comes in. The heat goes through the glass.",
+  "draft.q2": "what helps?",
+  "draft.q2.why": "The glass is fine. The air slips past the moving part.",
+  "draft.q3": "what helps?",
+  "draft.q3.why": "That joint does not move. Flexible caulk fills it for years.",
+  "draft.q4": "what is wrong?",
+  "draft.q4.why": "Parts that move get strips. A bedroom window has to open at once for a fire.",
+  "draft.q5": "what is better?",
+  "draft.q5.why": "Curtains, film and foam burn. A tissue shows moving air just as well.",
+  "draft.q6": "what do you know now?",
+  "draft.q6.why": "Without wind or a difference in temperature hardly any air flows.",
+  "draft.q7": "what is wrong with the test?",
+  "draft.q7.why": "Turn the blower off, wait, and test again. Only one thing may move the tissue.",
+  "draft.q8": "what is a cheaper first step?",
+  "draft.q8.why": "Strips cost little. New windows pay off mainly when the old ones are broken anyway.",
+  "draft.q9": "which is paid back first?",
+  "draft.q9.why": "12 divided by 15 is less than one. 700 divided by 35 is 20 years.",
+  "draft.q10": "does it pay by itself?",
+  "draft.q10.why": "20 minus 25 is minus 5. Comfort may still be worth it. Say both.",
+  "draft.q11": "which thing works in the same way?",
+  "draft.q11.why": "Still air passes heat on slowly.",
+  "draft.q12": "what does that show?",
+  "draft.q12.why": "Glass and gap are two problems. The gap needs its own fix.",
+  "draft.q13": "what is the first cheap step?",
+  "draft.q13.why": "Less damp in the air means fewer drops. No film and no curtain near a stove.",
+  "draft.q14": "what has happened?",
+  "draft.q14.why": "It cannot be wiped away. A window firm can say whether only the glass is changed.",
+  "draft.q15": "why not?",
+  "draft.q15.why": "These weep holes belong there. Filled, the water stays in the frame.",
+  "draft.q16": "what is the danger?",
+  "draft.q16.why": "The flame needs air. A technician checks it, and alarms hang on each floor.",
+  "draft.q17": "what comes before new caulk?",
+  "draft.q17.why": "Lead dust harms the brain, above all in small children. Nobody scrapes; trained people do it.",
+  "draft.q18": "who fixes it?",
+  "draft.q18.why": "Nobody leans out of a window. Falls from the second floor kill.",
+  "draft.q19": "what is right?",
+  "draft.q19.why": "US safety officials say: furniture away, window guards or stops, and grown-ups must be able to open them in a fire.",
+  "draft.q20": "what does the difference tell you?",
+  "draft.q20.why": "Cool air sinks at the pane. That can feel like a draft without any gap.",
+  "draft.q21": "does sealing them save 30 percent?",
+  "draft.q21.why": "Some heat always goes through glass. The share is what goes there in all.",
+  "draft.q22": "what is a good order?",
+  "draft.q22.why": "Start where much air comes in and people sit.",
+  "draft.q23": "what may you do without asking?",
+  "draft.q23.why": "A rolled towel on the sill helps for tonight, away from any heater. Lasting changes are the owner's decision.",
+  "draft.q24": "what can you say?",
+  "draft.q24.why": "Compare months of equal cold, or test the draft again with a tissue."
+ }
+}

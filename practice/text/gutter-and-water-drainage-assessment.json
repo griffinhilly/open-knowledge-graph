@@ -1,0 +1,161 @@
+{
+ "title": "Where does the water come from?",
+ "intro": "You are learning to find out why a wall gets wet, one cause at a time. You work out amounts and draw where water goes.",
+ "errors": {
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": {
+  "where-is-the-water-from": {
+   "title": "Which water is it?",
+   "about": "This checks that you can use a clue to say where the water at a wall comes from."
+  },
+  "rain-sums-and-tests": {
+   "title": "Rain sums and tests",
+   "about": "This checks that you can work out amounts of water and choose the next test."
+  },
+  "model-yard": {
+   "title": "A yard on a tray",
+   "materials": "a tray with a rim, damp sand or a thick folded towel under kitchen wrap as the ground, a small box wrapped in paper towel as the house, a spoon, a cup of cold water, two pencils, a cloth",
+   "setup": "Compare two yards.\nFirst: {a}.\nThen: {b}.\nChange nothing else.",
+   "say": "Before each try, write your bet: how many spoons until the wall gets wet?\nPour ten slow spoons at the same place and speed. Count and write it down. Likely result: {out}.\nPut on fresh paper towel for the second try.\nWrite the result as one sentence with “because.” Then plan a third test that could prove you wrong.",
+   "watch": [
+    {
+     "see": "If you pour faster the second time:",
+     "means": "Then two things have changed.",
+     "next": "Do both again, one spoon each two seconds."
+    },
+    {
+     "see": "If both walls get wet:",
+     "means": "The slope is too small, or there is too much water.",
+     "next": "Make the difference larger."
+    },
+    {
+     "see": "If the result is the opposite of your bet:",
+     "means": "Good, you have learned something.",
+     "next": "Look for a groove or a fold under the wrap."
+    },
+    {
+     "see": "If you say this proves it for each house:",
+     "means": "A tray is not a yard.",
+     "next": "Name what is missing: soil, pipes, hills."
+    }
+   ],
+   "safety": "Use only cold water and a tray. Wash your hands after touching sand. Wipe the floor. Keep everything electric away.",
+   "values": {
+    "toward: the paper wall is wet at once; away: it stays dry much longer": "toward the house, the paper wall is wet at once; away, it stays dry much longer",
+    "the near one wets the wall; the far one mostly does not": "the near one wets the wall, and the far one mostly does not",
+    "level: water spreads and reaches the wall; sloped: it runs off": "on level ground water spreads to the wall; on a slope it runs off"
+   }
+  },
+  "site-plan": {
+   "title": "A water plan",
+   "materials": "paper, a pencil, a blue pencil",
+   "setup": "Draw this home from above.\n{site}",
+   "say": "Draw the house, the pipes, and mark high and low ground. Use blue arrows to show where the water goes.\nMark the spot where most arrows meet.\nWrite two possible causes, and for each one a test that would rule it out.\nWhich do you test first, and why? One good answer: {key}.\nLast, who does the work that may follow, such as digging or a new pipe?",
+   "watch": [
+    {
+     "see": "If an arrow points uphill:",
+     "means": "You may have mixed up the marks.",
+     "next": "Check that water goes from high to low."
+    },
+    {
+     "see": "If you name a cause and no test:",
+     "means": "Then it stays a guess.",
+     "next": "Ask what you would see if you were wrong."
+    },
+    {
+     "see": "If digging is on your own list:",
+     "means": "Pipes and cables lie in the ground.",
+     "next": "Leave it to a grown-up who has had the lines marked first."
+    }
+   ],
+   "safety": "Draw a made-up home only. In rain you look from a window. You do no digging: cables and pipes can lie there.",
+   "values": {
+    "ground water from the street side comes first": "test the ground water from the street side first",
+    "the left pipe comes first, then the level ground": "test the left pipe first, then the level ground",
+    "that buried drain may be blocked; the manager calls a drain service": "that buried drain may be blocked, so the manager calls a drain service",
+    "roof water falls at the wall; gutters or a sloped strip of stone": "roof water falls at the wall, so gutters or a sloped strip of stone may help"
+   }
+  }
+ },
+ "lines": {
+  "src": "The wall of a basement is damp. Which water does the clue point to? Tap one. Then tap the check mark.",
+  "src.r": "The clue ties the damp to gutter or downspout.",
+  "src.g": "The clue ties the damp to the slope or the soil around the house.",
+  "src.o": "The damp comes without rain: from the air or from a pipe.",
+  "src.w1": "Water that falls from the edge digs a line below it.",
+  "src.w2": "Warm, damp air meets the cool wall.",
+  "src.w3": "A turning meter with closed taps means a pipe leaks.",
+  "test.q1": "How much is it here? Tap one. Then tap the check mark.",
+  "test.q1.why": "Twice the roof catches twice the water.",
+  "test.q2": "How much is that? Tap one. Then tap the check mark.",
+  "test.q2.why": "Half the rain is half the water.",
+  "test.q3": "How much is that? Tap one. Then tap the check mark.",
+  "test.q3.why": "1.5 times 620 is 930; two inches make it 1,860.",
+  "test.q4": "How much is that? Tap one. Then tap the check mark.",
+  "test.q4.why": "100 times 20 is 2,000. That is two metric tons of water.",
+  "test.q5": "After how much rain is it full? Tap one. Then tap the check mark.",
+  "test.q5.why": "120 divided by 6 is 20.",
+  "test.q6": "How much lower is it 6 feet away? Tap one. Then tap the check mark.",
+  "test.q6.why": "One inch for each of six feet.",
+  "test.q7": "Which way does rain run? Tap one. Then tap the check mark.",
+  "test.q7.why": "Water runs to the lower place, and that is the wall.",
+  "test.q8": "How much is that for each meter? Tap one. Then tap the check mark.",
+  "test.q8.why": "16 divided by 2 is 8.",
+  "test.q9": "What is the next test? Tap one. Then tap the check mark.",
+  "test.q9.why": "Two causes are ruled out. The slope is the next one that can be seen from outside.",
+  "test.q10": "What does this rule out? Tap one. Then tap the check mark.",
+  "test.q10.why": "If rain were the cause, October would be wet. Damp summer air on cool walls fits.",
+  "test.q11": "What do you not know? Tap one. Then tap the check mark.",
+  "test.q11.why": "One change at a time tells you the cause. Two at once are fine if you only want it dry.",
+  "test.q12": "What is missing most? Tap one. Then tap the check mark.",
+  "test.q12.why": "Without date and weather nobody can tell rain from damp air.",
+  "test.q13": "What does it prove? Tap one. Then tap the check mark.",
+  "test.q13.why": "A block, a wrong slope or too much rain can all do that. The video shows the place, not the cause.",
+  "test.q14": "Will that stop the spilling? Tap one. Then tap the check mark.",
+  "test.q14.why": "Where the water goes afterward cannot change why it spills up there.",
+  "test.q15": "What do you do? Tap one. Then tap the check mark.",
+  "test.q15.why": "Lightning can strike before and after the rain. The puddle will still be there.",
+  "test.q16": "What now? Tap one. Then tap the check mark.",
+  "test.q16.why": "Water and electricity together can kill. The power is cut first, by somebody who can do it from a dry place.",
+  "test.q17": "What does it do? Tap one. Then tap the check mark.",
+  "test.q17.why": "The tilt decides. The same stone turned around would help.",
+  "test.q18": "Is that good enough? Tap one. Then tap the check mark.",
+  "test.q18.why": "Without a slope the water has no reason to leave. A small fall is enough.",
+  "test.q19": "What does he overlook? Tap one. Then tap the check mark.",
+  "test.q19.why": "Leading water away means to a place where it can soak in or drain. Many towns have rules for this.",
+  "test.q20": "What may explain it? Tap one. Then tap the check mark.",
+  "test.q20.why": "Sand drains fast. On clay the slope and the distance matter more.",
+  "test.q21": "Which case breaks this? Tap one. Then tap the check mark.",
+  "test.q21.why": "One clean link does not make the chain whole.",
+  "test.q22": "What does that tell you? Tap one. Then tap the check mark.",
+  "test.q22.why": "Where two waters meet, the load is largest.",
+  "test.q23": "Does the slope still matter? Tap one. Then tap the check mark.",
+  "test.q23.why": "Water that stands against a slab can wet floors and walls.",
+  "test.q24": "What can you assess? Tap one. Then tap the check mark.",
+  "test.q24.why": "Every building has a chain of water. A photo from the window helps the manager."
+ }
+}

@@ -25,59 +25,73 @@ status: validated
 # Whole Steps and Half Steps
 
 ## Core Idea
-Whole steps and half steps are the two smallest distances between pitches in Western music. A half step is the smallest interval in the chromatic scale (one fret, one piano key, or one semitone), while a whole step is double that distance (two frets or two semitones). Understanding these building blocks is essential for constructing scales and recognizing melodic patterns.
+A half step is the distance from one key of a piano to the very next, black or white. A whole step is two half steps. Between E and F and between B and C there is no black key, so these are half steps. A major scale goes whole, whole, half, whole, whole, whole, half. Other music uses other distances too, also smaller ones.
 
 ## How It's Best Learned
-Start by comparing adjacent pitches on a keyboard or fingerboard to feel the distance. Sing or play patterns of whole and half steps in isolation, then identify them in familiar melodies.
+You can do this alone or with any partner. No sound is needed.
+
+1. Draw boxes in a row: C, C sharp, D, D sharp, E, F, F sharp, G, G sharp, A, A sharp, B, then C again.
+2. One box on is a half step, and two are a whole step.
+3. Go from E one whole step. You reach F sharp.
+4. Build a major scale from G: 2, 2, 1, 2, 2, 2, 1.
+5. Check that the moves add up to 12 and that each letter comes once.
+6. On a guitar, one fret is one half step.
+
+If you are stuck, count the moves, not the boxes you touch.
 
 ## Common Misconceptions
-Students often confuse the visual distance on the staff with the actual distance in sound. A whole step might look like two spaces, but the acoustic distance depends on which pitches are involved. Also, some assume all white keys on a piano are a whole step apart (not true between E-F and B-C).
+- “White key to white key is a whole step.” Not from E to F, and not from B to C.
+- Count the moves and not the first key: C to E is 4.
+- “F sharp and G flat are two keys.” They are one key with two names, and the scale decides which fits.
+- “Every music divides the octave in twelve.” It is one system among others.
 
 ## Questions
 
 ```yaml
-- question: "Starting on E, you want to go up exactly one whole step. What note do you land on?"
+- question: "You start on E and go up one whole step. Where are you?"
   type: multiple-choice
-  options:
-    - "F, because F is the next letter above E"
-    - "F#, because E to F is only a half step, so one more half step is needed to complete a whole step"
-    - "Eb, because a whole step below E is D, so a whole step above must go the other direction"
-    - "G, because you skip one white key to make a whole step"
+  options: ["On F", "On F sharp", "On G", "On G sharp"]
   answer: 1
-  explanation: "E to F is only a half step — there is no black key between them on the piano. A whole step equals two half steps, so you must go one half step further: E to F (half step) to F# (second half step). Landing on F would give you only a half step. This is the most important exception to memorize: E–F and B–C are half steps, even though they look like 'just one letter apart,' just like any other adjacent notes."
+  explanation: "E to F is only a half step, as there is no black key between them. One more half step brings you to F sharp. G is 3 half steps away, G sharp 4."
 
 - question: "How many half steps are there from C up to E?"
   type: multiple-choice
-  options:
-    - "Two, because C and E are two letter names apart"
-    - "Five, because you count every key from C to E, including both ends"
-    - "Four, because C–D is a whole step (two half steps) and D–E is a whole step (two more half steps)"
-    - "Three, because there are three black keys between C and E"
+  options: ["Two", "Three", "Four", "Five"]
   answer: 2
-  explanation: "C to D is a whole step = 2 half steps (C → C# → D). D to E is a whole step = 2 half steps (D → D# → E). Total: 4 half steps. This illustrates why counting letter names is unreliable for measuring intervals: 'two letters apart' does not mean 'two half steps.' The acoustic distance depends on which specific notes are involved."
+  explanation: "C, C sharp, D, D sharp, E: that is four moves. Five counts the first key as well. Two counts whole steps."
 
-- question: "On a standard piano keyboard, E to F is a half step because there is no black key between them."
+- question: "On a piano, E to F is a half step because no black key lies between them."
   type: true-false
   answer: true
-  explanation: "E and F are adjacent keys with no black key between them, making them exactly one half step apart. The same is true of B and C. On the keyboard, a half step is always the distance from any key to the immediately adjacent key — color doesn't matter. Because E–F and B–C have no intervening black key, they are half steps rather than whole steps. This is one of the most important facts in Western pitch organization."
+  explanation: "A half step goes to the very next key, black or white. From E the next key is F."
 
-- question: "All adjacent white keys on the piano are a whole step apart."
+- question: "All white keys that are next to each other are a whole step apart."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception about the piano keyboard. While most adjacent white-key pairs are a whole step apart (C–D, D–E, F–G, G–A, A–B), two pairs are only a half step apart: E–F and B–C. These pairs have no black key between them. Assuming all white-key pairs are whole steps will cause errors when constructing scales — especially when E or B is a starting point or falls in a critical position within a scale pattern."
+  explanation: "E to F and B to C are half steps, as no black key lies between. The other neighbors among the white keys are whole steps."
 
-- question: "Explain why E–F and B–C are half steps while other adjacent white-key pairs like C–D and F–G are whole steps. What does this tell you about how the piano keyboard is organized?"
+- question: "Which note breaks this major scale on D, and what must it be: D, E, F, G, A, B, C sharp, D?"
   type: short-answer
-  answer: "The piano keyboard maps the chromatic scale — twelve equally spaced pitches per octave — onto a layout of white and black keys. Black keys fill the gap between most adjacent white keys, providing the intermediate half step. But between E and F, and between B and C, there is no intermediate pitch — no black key was inserted. These pairs are already adjacent in the chromatic scale. The keyboard's uneven visual layout reflects the fact that the seven natural notes are not evenly spaced acoustically."
-  explanation: "Understanding this requires distinguishing visual appearance (two white keys next to each other) from acoustic reality (how many half steps separate them). The chromatic scale has 12 equal half steps per octave; the diatonic (natural) notes span 7 of those 12, but not evenly. Two of the seven gaps between adjacent natural notes are half steps rather than whole steps. This asymmetry is why scale construction requires specifying the exact pattern of whole and half steps rather than just naming letters."
+  answer: "The F. From E to F is a half step, but the pattern asks for a whole step there. It must be F sharp: D, E, F sharp, G, A, B, C sharp, D."
+  explanation: "Check with 2 2 1 2 2 2 1. The mistake shows at the second gap."
 ```
 
 ## Explainer
 
-The piano keyboard is the clearest map of pitch in Western music, and the first thing to notice is that its keys are not evenly spaced in terms of sound. The white keys and black keys together form the **chromatic scale** — twelve pitches within an octave, each separated by the smallest possible distance: a **half step** (also called a **semitone**). If you sit at a piano and press any key, then press the very next key — white or black — you have moved exactly one half step. C to C♯ is a half step. E to F is a half step (no black key intervenes there). B to C is a half step (same reason). Every adjacent key on the keyboard, no matter the color, is one half step from its neighbor.
+Picture a row of twelve boxes: C, C sharp, D, D sharp, E, F, F sharp, G, G sharp, A, A sharp, B. After B the row starts again with C. Each box is one key of a piano, black or white.
 
-A **whole step** is simply two half steps in a row. C to D is a whole step: you cross over C♯ to get there. F to G is a whole step, crossing over F♯. The whole step is the larger of the two basic distances and forms the backbone of most scales — but not all steps in a scale are whole steps, and knowing where the half steps fall is what distinguishes one scale type from another. The pattern W-W-H-W-W-W-H (whole-whole-half-whole-whole-whole-half) is the major scale formula. Every major scale follows exactly this pattern of steps, and the unique intervals between steps are what give each scale its characteristic sound.
+A half step goes from one box to the very next. A whole step is two half steps, so it moves two boxes. Look at E and F, and at B and C. No black key lies between them. So each of these pairs is a half step.
 
-Two pairs of natural notes require special attention: **E-F** and **B-C**. Unlike all other adjacent natural notes, these pairs have no black key between them — they are already only a half step apart. This surprises many beginners because on the staff they look like "just one letter apart," the same as any other adjacent notes. But the acoustic distance depends on the actual frequency ratio, not the visual spacing. E and F are half-step neighbors. B and C are half-step neighbors. All other natural-note pairs that are adjacent (C-D, D-E, F-G, G-A, A-B) are whole steps. Knowing these exceptions by heart is essential for constructing scales correctly.
+A major scale follows one pattern: whole, whole, half, whole, whole, whole, half. Counted in half steps, that is 2, 2, 1, 2, 2, 2, 1.
 
-These two building blocks — whole step and half step — are the atoms of Western pitch organization. Every scale, mode, and melodic pattern is built by arranging them in a specific sequence. When you encounter the major scale, natural minor, harmonic minor, or modal scales in future topics, you will immediately translate them into their whole-step/half-step patterns. The ability to fluently "read" and construct those patterns — to look at any scale formula and hear its sound, or to hear a scale and write out its steps — is the fundamental skill that everything else builds on.
+Here is one worked example, B flat major. Start on B flat. Go up 2 to C. Go up 2 to D. Go up 1 to E flat. Go up 2 to F. Go up 2 to G. Go up 2 to A. Go up 1 to B flat. The moves add up to 12, so you are home.
+
+Why is it E flat and not D sharp? Both names mean the same key. But in a major scale each letter comes once. You already have a D, so the next letter must be E.
+
+The natural minor scale uses another pattern: 2, 1, 2, 2, 1, 2, 2.
+
+Count moves, not boxes: from C up to E there are four half steps, though you touch five boxes.
+
+With these steps you can move a tune to another starting note. You can build chords and find frets on a guitar.
+
+The piano is not the whole story. Singers and violinists can take distances in between. Arabic, Turkish and Indian music, for example, have steps that the piano does not have.

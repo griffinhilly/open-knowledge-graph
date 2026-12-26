@@ -1,0 +1,738 @@
+{
+ "topic": "gutter-and-water-drainage-assessment",
+ "learner": "self",
+ "understand": {
+  "amount": "rain on a roof is a lot of water: 1 inch on 1,000 square feet is about 620 gallons; 1 millimeter on 1 square meter is 1 liter",
+  "two": "two waters reach a wall: from the roof, and over the ground",
+  "slope": "the ground should fall away from the house: about 1 inch per foot for at least 6 feet",
+  "test": "an assessment rules causes out one by one, with time and weather noted",
+  "who": "you read signs from a window or after the rain; digging, ladders and pipes are for others"
+ },
+ "can": {
+  "source": {
+   "claim": "recognize",
+   "does": "uses a clue to say where the water at a wall comes from"
+  },
+  "assess": {
+   "claim": "explain",
+   "does": "works out amounts and chooses the next test"
+  },
+  "yard": {
+   "claim": "transfer",
+   "does": "tests slope and distance on a tray and explains the result"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "draws a water plan of a described home and orders the tests"
+  }
+ },
+ "errors": {
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-is-the-water-from",
+   "can": "source",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "src",
+    "groups": {
+     "r": "rain from the roof",
+     "g": "rain over the ground",
+     "o": "not rain at all"
+    },
+    "items": [
+     {
+      "t": "it is wet only below the spot where the gutter spills over",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the puddle starts at the end of the downspout",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "it began when the pipe lost its lower end",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the wall dried out after a longer end was put on the downspout",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "a groove in the soil runs right under the roof edge",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "it is worst at the corner where two roof slopes meet",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the outlet is blocked, and the wall below it is streaked",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the neighbor's twin house has the same soil, clear gutters and dry walls",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "half the roof drains to one pipe, and that corner is wet",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "splashes of soil on the wall, straight under the gutter's leak",
+      "g": "r",
+      "e": {
+       "g": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the yard falls toward the house from the street",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "water runs down the driveway to the wall",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the flower bed at the wall lies lower than the lawn",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the wet side faces the hill; there is no gutter fault on it",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "after rain a stream crosses the yard and ends at the steps",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "soil has sunk along the wall and left a dip",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the patio stones tilt toward the door",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the field above is soaked for days, then the wall gets wet",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the walkway was laid last year and tilts to the house",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "a path next to the wall acts like a channel",
+      "g": "g",
+      "e": {
+       "r": "one-reason-for-all",
+       "o": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "it is wet in a dry summer, when the basement window stands open",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "drops hang on the cold water pipe all along its length",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the water meter turns while every tap is shut",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "it began when the clothes dryer started to blow into the basement",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the spot is below the bathroom and grows after each shower",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "it has not rained for five weeks, and the patch grows",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "it is damp behind a stack of boxes, dry where air can move",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the patch is warm, and a heating pipe runs there",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "a dehumidifier dries it, whatever the weather",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     },
+     {
+      "t": "the washing machine hose drips onto the floor",
+      "g": "o",
+      "e": {
+       "r": "one-reason-for-all",
+       "g": "one-reason-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rain-sums-and-tests",
+   "can": "assess",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "test",
+    "items": [
+     {
+      "id": "q1",
+      "show": "1 inch of rain on 1,000 square feet of roof is about 620 gallons. The roof has 2,000 square feet.",
+      "a": "About 1,240 gallons",
+      "no": {
+       "About 310 gallons": "counts-it-wrong",
+       "About 620 gallons": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "1 inch on 1,000 square feet is about 620 gallons. Tonight half an inch falls.",
+      "a": "About 310 gallons",
+      "no": {
+       "About 1,240 gallons": "counts-it-wrong",
+       "About 620.5 gallons": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "1 inch on 1,000 square feet is about 620 gallons. The roof has 1,500 square feet, and 2 inches fall.",
+      "a": "About 1,860 gallons",
+      "no": {
+       "About 930 gallons": "counts-it-wrong",
+       "About 1,240 gallons": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "1 millimeter of rain on 1 square meter is 1 liter. The roof has 100 square meters, and 20 millimeters fall.",
+      "a": "2,000 liters",
+      "no": {
+       "200 liters": "counts-it-wrong",
+       "120 liters": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "1 millimeter on 1 square meter is 1 liter. The shed roof has 6 square meters. The barrel holds 120 liters.",
+      "a": "20 millimeters",
+      "no": {
+       "720 millimeters": "counts-it-wrong",
+       "6 millimeters": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "The ground should fall 1 inch for each foot over the first 6 feet.",
+      "a": "6 inches",
+      "no": {
+       "1 inch": "counts-it-wrong",
+       "6 feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Level at the wall: 0. Six feet away the ground is 2 inches higher.",
+      "a": "Toward the house",
+      "no": {
+       "Away from the house": "mixes-up-near-ones",
+       "It stays where it falls": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Over 2 meters the ground falls 16 centimeters away from the house.",
+      "a": "8 centimeters",
+      "no": {
+       "32 centimeters": "counts-it-wrong",
+       "18 centimeters": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Gutters clean, pipes end 6 feet out. The basement is still wet after rain.",
+      "a": "Which way the ground slopes",
+      "no": {
+       "Whether the gutters are really clean": "one-reason-for-all",
+       "Whether a shingle is missing": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "The basement is wet in July without rain, and dry in October with rain.",
+      "a": "Rain as the main cause",
+      "no": {
+       "Warm air that meets a cool wall": "does-not-know-it-yet",
+       "Any kind of water in the basement": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "You change two things at once: a longer pipe and a new slope. The wall dries.",
+      "a": "Which of the two did it",
+      "no": {
+       "Whether the wall is dry": "does-not-know-it-yet",
+       "How long the pipe is": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A note says: “Basement wet.”",
+      "a": "When, where, and after what weather",
+      "no": {
+       "The color of the basement door": "does-not-know-it-yet",
+       "The name of the last owner": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A video taken from the window shows water falling over the gutter in the middle.",
+      "a": "Water does not reach the pipe fast enough",
+      "no": {
+       "The gutter was hung only last year by a firm": "does-not-know-it-yet",
+       "The basement must be full of water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Water spills over the gutter. Somebody wants a longer end on the downspout.",
+      "a": "No, the fault lies before the pipe",
+      "no": {
+       "Yes, longer ends help against everything": "one-reason-for-all",
+       "Yes, if the end is long enough": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Thunder rumbles while you want to see where the puddle forms.",
+      "a": "Stay in, look 30 minutes after the last thunder",
+      "no": {
+       "Go out quickly between two rumbles": "stays-in-danger",
+       "Watch from under the big tree": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "The puddle reaches an extension cord that lies in the yard.",
+      "a": "Keep out of it and fetch a grown-up",
+      "no": {
+       "Lift the cord with rubber gloves": "stays-in-danger",
+       "Step over it with dry shoes": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "A splash stone lies under the pipe, tilted toward the wall.",
+      "a": "It leads the water back to the house",
+      "no": {
+       "It slows the water down, so all is well there": "does-not-know-it-yet",
+       "It keeps the pipe from freezing": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The lawn is level. No slope at all.",
+      "a": "Not quite: water soaks in right at the wall",
+      "no": {
+       "Yes, level ground is always the driest ground": "does-not-know-it-yet",
+       "Yes, water only moves on hills": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A neighbor wants to lead his roof water onto your side.",
+      "a": "The water is then another wall's problem",
+      "no": {
+       "Water cannot cross a fence at all": "does-not-know-it-yet",
+       "Roof water is cleaner than rain": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "House A has gutters and sandy soil. House B has gutters and clay. Same rain, only B is wet.",
+      "a": "Clay lets water through slowly",
+      "no": {
+       "Clay pushes water away from the wall": "does-not-know-it-yet",
+       "Gutters do not work above clay": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Somebody says: gutters clean, so drainage is fine.",
+      "a": "Clean gutters, pipe ends at the wall",
+      "no": {
+       "Full gutters, and a wet wall right below them": "does-not-know-it-yet",
+       "Clean gutters, dry basement": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A plan shows arrows for the water. Two arrows point to the same basement window.",
+      "a": "That window needs the first look",
+      "no": {
+       "The plan was drawn upside down": "does-not-know-it-yet",
+       "Two arrows cancel each other out": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The house has no basement, only a slab on the ground.",
+      "a": "Yes, water can get in at the edge",
+      "no": {
+       "No, slabs are above all water": "does-not-know-it-yet",
+       "No, only basements have walls": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "You live on the fourth floor.",
+      "a": "The courtyard: puddles, drains, pipe ends",
+      "no": {
+       "Nothing, since water is a thing of single houses": "does-not-know-it-yet",
+       "The roof, by going up to it": "takes-on-a-trained-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "model-yard",
+   "can": "yard",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "the ground falls toward the house",
+      "b": "the ground falls away from it",
+      "out": "toward: the paper wall is wet at once; away: it stays dry much longer"
+     },
+     {
+      "a": "the rain is let go one finger from the wall",
+      "b": "one hand from it",
+      "out": "the near one wets the wall; the far one mostly does not"
+     },
+     {
+      "a": "the ground is level",
+      "b": "it falls away by the height of two pencils",
+      "out": "level: water spreads and reaches the wall; sloped: it runs off"
+     },
+     {
+      "a": "a groove along the wall",
+      "b": "the same groove filled in",
+      "out": "the groove leads water along the wall like a channel"
+     }
+    ]
+   },
+   "materials": "a tray with a rim, damp sand or a thick folded towel under kitchen wrap as the ground, a small box wrapped in paper towel as the house, a spoon, a cup of cold water, two pencils, a cloth",
+   "setup": "compare two yards | first: {a} | then: {b} | change nothing else",
+   "ask": "before each try write your bet: how many spoons until the wall gets wet? | pour ten slow spoons at the same place and with the same speed | count and write it down | likely: {out} | put on fresh paper towel for the second try | write the result as one sentence with because | then plan a third test that could prove you wrong",
+   "watch": [
+    {
+     "see": "you pour faster the second time",
+     "means": "then two things have changed",
+     "next": "do both again, one spoon each two seconds"
+    },
+    {
+     "see": "both walls get wet",
+     "means": "the slope is too small, or there is too much water",
+     "next": "make the difference larger"
+    },
+    {
+     "see": "the result is the opposite of the bet",
+     "means": "good: you have learned something",
+     "next": "look for a groove or a fold under the wrap"
+    },
+    {
+     "see": "you say this proves it for each house",
+     "means": "a tray is not a yard",
+     "next": "name what is missing: soil, pipes, hills"
+    }
+   ],
+   "safety": "cold water and a tray only; wash hands after sand; wipe the floor; nothing electric nearby"
+  },
+  {
+   "id": "site-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "site": "A house on a slope. The street is higher than the front door. One pipe at each corner, all six feet long. The front wall is wet after rain.",
+      "key": "ground water from the street side comes first"
+     },
+     {
+      "site": "A house on level ground. The left pipe ends at the wall, the right one in the lawn. The basement is wet on the left.",
+      "key": "the left pipe comes first, then the level ground"
+     },
+     {
+      "site": "An apartment building. Four pipes go into the ground. After heavy rain water stands around one of them.",
+      "key": "that buried drain may be blocked; the manager calls a drain service"
+     },
+     {
+      "site": "A small house in a dry region without gutters. A groove runs along the wall under the roof edge. The wall has soil splashes.",
+      "key": "roof water falls at the wall; gutters or a sloped strip of stone"
+     }
+    ]
+   },
+   "materials": "paper, a pencil, a blue pencil",
+   "setup": "draw this home from above | {site}",
+   "ask": "draw house, pipes and high and low ground (write high and low) | blue arrows: where does the water go? | mark the spot where most arrows meet | write two possible causes and for each the test that would rule it out | which one is tested first, and why? (one good answer: {key}) | last: who does the work that may follow, such as digging or a new pipe?",
+   "watch": [
+    {
+     "see": "an arrow points uphill",
+     "means": "you may have mixed up the marks",
+     "next": "check: water goes from high to low"
+    },
+    {
+     "see": "you name a cause and no test",
+     "means": "then it stays a guess",
+     "next": "ask what you would see if you were wrong"
+    },
+    {
+     "see": "digging is on your list",
+     "means": "pipes and cables lie in the ground",
+     "next": "that is for a grown-up who has had the lines marked first"
+    }
+   ],
+   "safety": "a drawing of a made-up home; in rain you look from a window; no digging: cables and pipes can lie there"
+  }
+ ],
+ "left_out": {
+  "slope and size of the gutter itself": "gutter-downspout-systems",
+  "repair or replace": "gutter-repair-and-replacement",
+  "a generator for rain on a roof": "does not exist; the sums stand as fixed items"
+ },
+ "sources": [
+  "https://extension.umn.edu/moisture-and-mold-indoors/moisture-basements-causes-and-solutions (opened: slope of at least 1 inch per foot for at least 6 feet; downspouts at least 4 feet; other sources of basement damp)",
+  "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts (opened: at least 5 feet)",
+  "https://www.weather.gov/safety/lightning-safety-overview (from practice/SAFETY-FACTS.md, not opened again)",
+  "own sum: 1,000 square feet times 1/12 foot is 83.3 cubic feet; times 7.48 is 623 gallons"
+ ],
+ "lines": {
+  "src": "the wall of a basement is damp. Which water does the clue point to?",
+  "src.r": "the clue ties the damp to gutter or downspout",
+  "src.g": "the clue ties the damp to the slope or the soil around the house",
+  "src.o": "the damp comes without rain: from the air or from a pipe",
+  "src.w1": "water that falls from the edge digs a line below it",
+  "src.w2": "warm, damp air meets the cool wall",
+  "src.w3": "a turning meter with closed taps means a pipe leaks",
+  "test.q1": "how much is it here?",
+  "test.q1.why": "Twice the roof catches twice the water.",
+  "test.q2": "how much is that?",
+  "test.q2.why": "Half the rain is half the water.",
+  "test.q3": "how much is that?",
+  "test.q3.why": "1.5 times 620 is 930; two inches make it 1,860.",
+  "test.q4": "how much is that?",
+  "test.q4.why": "100 times 20 is 2,000. That is two metric tons of water.",
+  "test.q5": "after how much rain is it full?",
+  "test.q5.why": "120 divided by 6 is 20.",
+  "test.q6": "how much lower is it 6 feet away?",
+  "test.q6.why": "One inch for each of six feet.",
+  "test.q7": "which way does rain run?",
+  "test.q7.why": "Water runs to the lower place, and that is the wall.",
+  "test.q8": "how much is that for each meter?",
+  "test.q8.why": "16 divided by 2 is 8.",
+  "test.q9": "what is the next test?",
+  "test.q9.why": "Two causes are ruled out. The slope is the next one that can be seen from outside.",
+  "test.q10": "what does this rule out?",
+  "test.q10.why": "If rain were the cause, October would be wet. Damp summer air on cool walls fits.",
+  "test.q11": "what do you not know?",
+  "test.q11.why": "One change at a time tells you the cause. Two at once are fine if you only want it dry.",
+  "test.q12": "what is missing most?",
+  "test.q12.why": "Without date and weather nobody can tell rain from damp air.",
+  "test.q13": "what does it prove?",
+  "test.q13.why": "A block, a wrong slope or too much rain can all do that. The video shows the place, not the cause.",
+  "test.q14": "will that stop the spilling?",
+  "test.q14.why": "Where the water goes afterward cannot change why it spills up there.",
+  "test.q15": "what do you do?",
+  "test.q15.why": "Lightning can strike before and after the rain. The puddle will still be there.",
+  "test.q16": "what now?",
+  "test.q16.why": "Water and electricity together can kill. The power is cut first, by somebody who can do it from a dry place.",
+  "test.q17": "what does it do?",
+  "test.q17.why": "The tilt decides. The same stone turned around would help.",
+  "test.q18": "is that good enough?",
+  "test.q18.why": "Without a slope the water has no reason to leave. A small fall is enough.",
+  "test.q19": "what does he overlook?",
+  "test.q19.why": "Leading water away means to a place where it can soak in or drain. Many towns have rules for this.",
+  "test.q20": "what may explain it?",
+  "test.q20.why": "Sand drains fast. On clay the slope and the distance matter more.",
+  "test.q21": "which case breaks this?",
+  "test.q21.why": "One clean link does not make the chain whole.",
+  "test.q22": "what does that tell you?",
+  "test.q22.why": "Where two waters meet, the load is largest.",
+  "test.q23": "does the slope still matter?",
+  "test.q23.why": "Water that stands against a slab can wet floors and walls.",
+  "test.q24": "what can you assess?",
+  "test.q24.why": "Every building has a chain of water. A photo from the window helps the manager."
+ }
+}

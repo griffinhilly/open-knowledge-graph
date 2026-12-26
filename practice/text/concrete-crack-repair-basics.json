@@ -1,0 +1,203 @@
+{
+ "title": "Cracks in concrete",
+ "intro": "You are learning to read a crack: whether to watch it, have it filled or call an engineer. You measure, draw and date.",
+ "errors": {
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "bigger-bottom-is-bigger": {
+   "means": "You took the fraction with the bigger bottom number. More parts do not mean more.",
+   "next": "Cut one strip into 8 and one into 16, and look at a single part."
+  },
+  "looks-at-one-number": {
+   "means": "You looked at only one of the two numbers. A fraction is one amount, not two.",
+   "next": "Ask of each fraction whether it is more or less than a half."
+  },
+  "counts-the-missing-parts": {
+   "means": "You took the fraction with the fewest parts missing. The parts differ in size.",
+   "next": "Compare both with a half."
+  }
+ },
+ "tasks": {
+  "watch-fill-or-call": {
+   "title": "Watch, fill or call?",
+   "about": "This checks that you can sort cracks by what they need."
+  },
+  "wrong-step": {
+   "title": "Find the wrong step",
+   "about": "This checks that you can spot the wrong step in a reading or a repair."
+  },
+  "which-is-wider": {
+   "title": "Which is wider?",
+   "about": "This checks that you can compare widths written as fractions."
+  },
+  "gauge-and-record": {
+   "title": "Make a gauge and record",
+   "materials": "White card or stiff paper, a sharp pencil, a ruler with sixteenths of an inch or with millimeters.",
+   "setup": "On a card, draw five short bars: 1/16, 1/8, 3/16, 1/4 and 1/2 inch wide. Write the width beside each.\nSomebody kept this crack record:\n{record}",
+   "say": "Draw the crack at its first and last date, with the right widths. Write how much it changed. Decide: watch, fill or engineer, and give the sign that decided it.\nThen compare:\n{key}\nNow use your gauge on a crack that you may touch, away from cars.",
+   "watch": [
+    {
+     "see": "If your record has width, place and date:",
+     "means": "The next look has something to compare with.",
+     "next": "Add whether both sides are level."
+    },
+    {
+     "see": "If you looked at the width only:",
+     "means": "Height and growth can weigh more.",
+     "next": "Lay a pencil across the crack: does it rock?"
+    },
+    {
+     "see": "If your bars are not exact:",
+     "means": "A blunt pencil adds its own width.",
+     "next": "Draw two thin lines and fill between them."
+    },
+    {
+     "see": "If you can say which sign decided:",
+     "means": "You read the crack like a professional.",
+     "next": "Ask what would change your mind."
+    }
+   ],
+   "safety": "Look and measure only, on level ground, away from cars. Keep away from a wall that bows or leans. No brushing, chipping or mixing. Tile, mortar, grout and concrete hold silica: cutting, grinding or drilling them makes a fine dust that scars the lungs for good and can cause cancer. No power tool on them, except by a trained worker who has water or a vacuum on the tool and a respirator.",
+   "values": {
+    "patio, level: March 1/16 inch, September 1/16 inch, March 1/16 inch": "Patio, level:\nMarch: 1/16 inch.\nSeptember: 1/16 inch.\nMarch: 1/16 inch.",
+    "no change in a year. Watch it": "No change in a year. Watch it.",
+    "basement wall, upright: April 1/16 inch, July 1/8 inch, October 3/16 inch": "Basement wall, upright:\nApril: 1/16 inch.\nJuly: 1/8 inch.\nOctober: 3/16 inch.",
+    "it grew by 1/8 inch and is three times as wide. An engineer looks, whatever the width": "It grew by 1/8 inch and is three times as wide. An engineer looks, whatever the width.",
+    "driveway, level: June 1/4 inch, June next year 1/4 inch, weeds in it": "Driveway, level, with weeds in the crack:\nJune: 1/4 inch.\nJune next year: 1/4 inch.",
+    "wide but steady. A grown-up fills it in dry, warm weather": "Wide but steady. A grown-up fills it in dry, warm weather.",
+    "front walk: May 1/8 inch, level; May next year 1/8 inch, one side 1/2 inch higher": "Front walk:\nMay: 1/8 inch, level.\nMay next year: 1/8 inch, one side 1/2 inch higher.",
+    "the width stayed, the height changed. The ground has moved, and people can trip. A grown-up marks it at once and asks a professional": "The width stayed, the height changed. The ground has moved, and people can trip. A grown-up marks it at once and asks a professional."
+   }
+  }
+ },
+ "lines": {
+  "crack": "A crack in concrete. What fits best? Tap one. Then tap the check mark.",
+  "crack.w": "It is thin, level, dry and not known to grow.",
+  "crack.f": "It is level and does not grow, but it is wide enough for water, dirt or weeds.",
+  "crack.e": "Height, bend, growth or water in a wall says that something moves or pushes.",
+  "crack.w1": "Thin and unchanged.",
+  "crack.w2": "The surface shrank as it hardened.",
+  "crack.w3": "Corners are where new concrete usually cracks.",
+  "crack.w4": "The groove is there so that it cracks in that place.",
+  "crack.w5": "No height difference and no water.",
+  "crack.w6": "Upright, thin, dry and still.",
+  "crack.w7": "Nobody knows yet if it grows, so today is the first date.",
+  "crack.w8": "Paper does not go in, so hardly any water does.",
+  "crack.w9": "Small, level and carries no load.",
+  "crack.w10": "Three years with no growth.",
+  "crack.w11": "Wide enough for water and roots, and it is not growing.",
+  "crack.w12": "Frost would push it apart.",
+  "crack.w13": "Water runs down beside the porch.",
+  "crack.w14": "Salt water eats at the edges.",
+  "crack.w15": "The edges break further when nothing protects them.",
+  "crack.w16": "Each wheel breaks off a little more.",
+  "crack.w17": "Sand washes out from below if it stays open.",
+  "crack.w18": "Full of water, it would be wider in spring.",
+  "crack.w19": "Water and grit get in, and nothing moves.",
+  "crack.w20": "The crack is quiet, only the filling is worn out.",
+  "crack.w21": "The ground under one part has sunk or lifted.",
+  "crack.w22": "Wet soil pushes from outside; keep away from that wall.",
+  "crack.w23": "Four times as wide in five months.",
+  "crack.w24": "One end of the house may be sinking.",
+  "crack.w25": "The wall has to be made tight from the right side.",
+  "crack.w26": "It leads rain to the basement and shows that the soil sinks.",
+  "crack.w27": "The whole corner may be moving.",
+  "crack.w28": "The post holds weight; nobody stands on or under the balcony.",
+  "crack.w29": "Wide and stepped: the ground has moved.",
+  "crack.w30": "Tons of soil push on it; keep people away.",
+  "step.i1": "Which fact calms this down? Tap one. Then tap the check mark.",
+  "step.i1.why": "Thin, level cracks come from shrinking and are common.",
+  "step.i2": "Which one worries an engineer more? Tap one. Then tap the check mark.",
+  "step.i2.why": "Growth shows that something is moving now.",
+  "step.i3": "What will happen? Tap one. Then tap the check mark.",
+  "step.i3.why": "The patch lies on ground that still moves.",
+  "step.i4": "How many rules were broken? Tap one. Then tap the check mark.",
+  "step.i4.why": "Wet and too cold: each alone can ruin the hold.",
+  "step.i5": "What does the ice do? Tap one. Then tap the check mark.",
+  "step.i5.why": "Water grows by about 9 percent when it freezes.",
+  "step.i6": "What have you learned? Tap one. Then tap the check mark.",
+  "step.i6.why": "The mark shows growth, not the reason.",
+  "step.i7": "How much did it grow? Tap one. Then tap the check mark.",
+  "step.i7.why": "1/8 = 2/16, and 3/16 − 2/16 = 1/16.",
+  "step.i8": "Who should stay? Tap one. Then tap the check mark.",
+  "step.i8.why": "The dust holds silica. The saw needs water or a vacuum, and other people keep far away.",
+  "step.i9": "What is right? Tap one. Then tap the check mark.",
+  "step.i9.why": "Cement burns; the pain can come hours later.",
+  "step.i10": "What would you say? Tap one. Then tap the check mark.",
+  "step.i10.why": "Most thin, level cracks are harmless; a few signs change that.",
+  "step.i11": "What comes next? Tap one. Then tap the check mark.",
+  "step.i11.why": "Soil pushes the wall in, and it can give way.",
+  "step.i12": "What is the problem today, before any repair? Tap one. Then tap the check mark.",
+  "step.i12.why": "Mark the edge at once with something bright; then plan.",
+  "step.i13": "What should the next step be? Tap one. Then tap the check mark.",
+  "step.i13.why": "The same patch in the same place fails for the same reason.",
+  "step.i14": "Why is that useful? Tap one. Then tap the check mark.",
+  "step.i14.why": "A photo without a known size can fool everybody.",
+  "step.i15": "What should change first? Tap one. Then tap the check mark.",
+  "step.i15.why": "A longer pipe leads it away; else each rain washes soil out from below.",
+  "step.i16": "What do you ask? Tap one. Then tap the check mark.",
+  "step.i16.why": "The honest note tells you what is missing.",
+  "step.i17": "What is the rope for? Tap one. Then tap the check mark.",
+  "step.i17.why": "The sealant then has the right depth and can stretch.",
+  "step.i18": "What does that show? Tap one. Then tap the check mark.",
+  "step.i18.why": "The groove is a planned weak line; the crack hides there.",
+  "step.i19": "What is weak here? Tap one. Then tap the check mark.",
+  "step.i19.why": "One dry day is no test.",
+  "step.i20": "What do you write? Tap one. Then tap the check mark.",
+  "step.i20.why": "A number and a date can be compared next year.",
+  "step.i21": "When, where winters freeze? Tap one. Then tap the check mark.",
+  "step.i21.why": "Dry and warm lets the filling hold, and it is ready before the frost.",
+  "step.i22": "Whose job is this? Tap one. Then tap the check mark.",
+  "step.i22.why": "Wall and ceiling carry the house; go out of the room and tell a grown-up.",
+  "step.i23": "Which crack breaks this promise? Tap one. Then tap the check mark.",
+  "step.i23.why": "Foam can stop water; it does not hold a wall that is being pushed.",
+  "step.i24": "What do you do? Tap one. Then tap the check mark.",
+  "step.i24.why": "New and wet are two signs that should not wait."
+ }
+}

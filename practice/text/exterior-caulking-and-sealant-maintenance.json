@@ -1,0 +1,209 @@
+{
+ "title": "Outside caulk and sealant",
+ "intro": "You are learning to check the outside joints of a house from the ground. You also learn which openings stay open.",
+ "errors": {
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "seal-leave-or-call": {
+   "title": "Seal, leave or call?",
+   "about": "This checks that you can tell a joint to seal from an open vent and a fault."
+  },
+  "why-outside": {
+   "title": "Why outside joints fail",
+   "about": "This checks that you can say why a joint failed and what comes first."
+  },
+  "walk-and-mend": {
+   "title": "Walk and mend",
+   "about": "This checks that you can put an inspection, a repair and a failure in order."
+  },
+  "rank-the-findings": {
+   "title": "Rank the findings",
+   "materials": "Paper and a pencil.",
+   "setup": "These are notes from a walk around a house, made from the ground:\n{notes}",
+   "say": "Number the notes from most to least urgent. Write beside each who does it, and what has to be known first. Give one reason for your number one.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If danger to people stands before water, and water before looks:",
+     "means": "That order holds for most houses.",
+     "next": "Test it on another set of notes."
+    },
+    {
+     "see": "If you put the easiest job first:",
+     "means": "It feels good, and the wall stays wet.",
+     "next": "Ask what gets worse by itself."
+    },
+    {
+     "see": "If you gave the high or the old joint to yourself:",
+     "means": "Those are not jobs for a beginner.",
+     "next": "Write who is trained for it."
+    },
+    {
+     "see": "If your order differs and you have a reason:",
+     "means": "Two good lists can differ in the lower places.",
+     "next": "Say what fact would settle it."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. On a real walk you stay on the ground, touch no wire, pipe or old paint, and keep away from a leaning wall.",
+   "values": {
+    "a) bead split beside a window under a deep porch; b) bead gone below a roof corner that pours in rain; c) exhaust pipe of the furnace half covered by a bush": "a) bead split beside a window under a deep porch\nb) bead gone below a roof corner that pours in rain\nc) exhaust pipe of the furnace half covered by a bush",
+    "c first: a grown-up calls a heating professional and clears the bush, since blocked exhaust can poison people. Then b, because water runs in. Then a": "C first: a grown-up calls a heating professional and clears the bush, since blocked exhaust can poison people. Then b, because water runs in. Then a.",
+    "a) soft, dark sill on the north side; b) gap at the door trim, wood hard; c) yellow bead, both edges tight": "a) soft, dark sill on the north side\nb) gap at the door trim, wood hard\nc) yellow bead, both edges tight",
+    "a first: a carpenter looks before anybody seals. Then b, by a grown-up on a dry day. c is only written down with its date": "A first: a carpenter looks before anybody seals. Then b, by a grown-up on a dry day. c is only written down with its date.",
+    "a) gap by the second-floor window; b) old, crumbling putty, house from 1940; c) drain holes in a window frame filled with paint": "a) gap by the second-floor window\nb) old, crumbling putty, house from 1940\nc) drain holes in a window frame filled with paint",
+    "b is not touched until it is tested. a is for a professional. c has to be freed, also only after the paint test. The test comes first for all three": "B is not touched until it is tested. a is for a professional. c has to be freed, also only after the paint test. The test comes first for all three.",
+    "a) crack in the brick like stairs, wider than last year; b) old cable hole; c) loose outdoor faucet": "a) crack in the brick like stairs, wider than last year\nb) old cable hole\nc) loose outdoor faucet",
+    "a first: an engineer. Then c, because it opens its joint each time somebody uses it. b is quick work for a grown-up": "A first: an engineer. Then c, because it opens its joint each time somebody uses it. b is quick work for a grown-up."
+   }
+  }
+ },
+ "lines": {
+  "out": "A place on the outside of a newer home. What belongs there? Tap one. Then tap the check mark.",
+  "out.s": "Two fixed parts meet there, the gap lets rain in, and nothing has to get out.",
+  "out.o": "Something has to get out here: water, damp air or exhaust gas.",
+  "out.c": "The gap is only a sign. Sealant would hide a bigger fault.",
+  "out.w1": "Two fixed parts, rain blows in.",
+  "out.w2": "It can be reached from the ground, and nothing leaves there.",
+  "out.w3": "The pipe is cold, and water could run in.",
+  "out.w4": "The joint still needs a seal, and the wall is sound.",
+  "out.w5": "Nothing uses it any more.",
+  "out.w6": "Rain and wind come in at the side.",
+  "out.w7": "The plate is fixed; water runs down the wall there.",
+  "out.w8": "Water that stands there would soak the wall.",
+  "out.w9": "The side joint is meant to be closed.",
+  "out.w10": "Rain hits it, and nothing has to get out.",
+  "out.w11": "Rain that gets into the frame runs out there.",
+  "out.w12": "They let water out from behind the brick.",
+  "out.w13": "Damp air and lint must leave, or they can burn.",
+  "out.w14": "Exhaust gas leaves here; blocked, it can poison people.",
+  "out.w15": "Air keeps the space below the roof dry.",
+  "out.w16": "Shower damp goes out here.",
+  "out.w17": "Water that gets behind the boards drips out.",
+  "out.w18": "The flame needs that air.",
+  "out.w19": "Steam and grease leave here.",
+  "out.w20": "It carries water away on purpose.",
+  "out.w21": "Soft wood is rotten; a carpenter opens it up.",
+  "out.w22": "The wall is moving; an engineer looks.",
+  "out.w23": "Something sinks or bends.",
+  "out.w24": "Water is already inside, and its way in is unknown.",
+  "out.w25": "Roof work and hot gas are for trained people.",
+  "out.w26": "Water pushes from inside.",
+  "out.w27": "Nobody goes near; stay at least 35 feet away and call 911.",
+  "out.w28": "They may live in the wood; a pest professional looks.",
+  "out.w29": "That is a matter of weight, not of rain; keep away from it.",
+  "out.w30": "The wall itself is failing. A mason looks, and people keep away.",
+  "outs.i1": "Why did it crack? Tap one. Then tap the check mark.",
+  "outs.i1.why": "Metal and brick change size by different amounts, and a stiff bead cannot follow.",
+  "outs.i2": "What makes the difference? Tap one. Then tap the check mark.",
+  "outs.i2.why": "In the northern half of the world the south side gets the most sun, and sun breaks sealants down.",
+  "outs.i3": "What does that tell you about the sealant? Tap one. Then tap the check mark.",
+  "outs.i3.why": "The joint moves all year, twice as wide in the cold.",
+  "outs.i4": "Which hole shows that this is a bad rule? Tap one. Then tap the check mark.",
+  "outs.i4.why": "Blocked exhaust can fill the home with carbon monoxide.",
+  "outs.i5": "Why wait with the sealant? Tap one. Then tap the check mark.",
+  "outs.i5.why": "Brick soaks up water; sealant on a damp surface lets go.",
+  "outs.i6": "What was the mistake? Tap one. Then tap the check mark.",
+  "outs.i6.why": "The water that gets into the frame could no longer run out.",
+  "outs.i7": "What do you do? Tap one. Then tap the check mark.",
+  "outs.i7.why": "Dust and crumbs from old paint and caulk may hold lead or asbestos.",
+  "outs.i8": "Who closes it? Tap one. Then tap the check mark.",
+  "outs.i8.why": "Work above your reach from the ground is for a professional.",
+  "outs.i9": "Which is more urgent? Tap one. Then tap the check mark.",
+  "outs.i9.why": "The gap that gets the water does the damage.",
+  "outs.i10": "Why the same spot? Tap one. Then tap the check mark.",
+  "outs.i10.why": "From another angle a gap can look wider or thinner.",
+  "outs.i11": "Does it fit? Tap one. Then tap the check mark.",
+  "outs.i11.why": "From 3 in the afternoon to noon are 21 hours, less than 24.",
+  "outs.i12": "Which line on the tube matters most? Tap one. Then tap the check mark.",
+  "outs.i12.why": "It says that paint sticks, and when.",
+  "outs.i13": "What should be done first? Tap one. Then tap the check mark.",
+  "outs.i13.why": "No bead can hold a part that wobbles.",
+  "outs.i14": "What were the slots for? Tap one. Then tap the check mark.",
+  "outs.i14.why": "Rain gets behind brick, and the slots drain it.",
+  "outs.i15": "Why in this order? Tap one. Then tap the check mark.",
+  "outs.i15.why": "On soft wood the bead lets go, and the rot goes on below.",
+  "outs.i16": "Which time is best where winters are cold? Tap one. Then tap the check mark.",
+  "outs.i16.why": "There is still time and warmth for repairs before the frost.",
+  "outs.i17": "What follows? Tap one. Then tap the check mark.",
+  "outs.i17.why": "Water runs down inside a wall before it shows.",
+  "outs.i18": "Is that worth a note? Tap one. Then tap the check mark.",
+  "outs.i18.why": "A thin gap even draws water in.",
+  "outs.i19": "Why not simply fill it with sealant? Tap one. Then tap the check mark.",
+  "outs.i19.why": "The label names the widest joint; wider gaps need a filler behind.",
+  "outs.i20": "What share is the material? Tap one. Then tap the check mark.",
+  "outs.i20.why": "40 of 220 dollars; 40 / 220 = 0.18.",
+  "outs.i21": "How do you order the list? Tap one. Then tap the check mark.",
+  "outs.i21.why": "Water does the damage; height decides who does the work.",
+  "outs.i22": "What do you say? Tap one. Then tap the check mark.",
+  "outs.i22.why": "A falling person or tool hits whoever stands below. A grown-up sets the ladder up safely, or a professional comes.",
+  "outs.i23": "What could still have changed? Tap one. Then tap the check mark.",
+  "outs.i23.why": "Storms, sun and settling go on, and other joints age too.",
+  "outs.i24": "What helps most? Tap one. Then tap the check mark.",
+  "outs.i24.why": "The outside belongs to the owner's care, and dates show how often it happens.",
+  "order1": "A yearly walk around the house. Tap them in order. Then tap the check mark.",
+  "order1.why": "Look at everything first, sort then, and decide last.",
+  "order2": "A grown-up renews a joint on a newer home. Tap them in order. Then tap the check mark.",
+  "order2.why": "Dry comes after clean, and smoothing must be done before a skin forms.",
+  "order3": "How a bad joint rots a wall. Tap them in order. Then tap the check mark.",
+  "order3.why": "Each step makes the next one possible; a yearly look can stop it in the middle."
+ }
+}

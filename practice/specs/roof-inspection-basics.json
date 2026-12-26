@@ -1,0 +1,748 @@
+{
+ "topic": "roof-inspection-basics",
+ "learner": "self",
+ "understand": {
+  "where": "three places show a roof: from the ground, inside the home, and close up; only the first two are for people who live there",
+  "signs": "missing or curled shingles, grit under a downspout, bent metal at a chimney, stains on a ceiling",
+  "limit": "looks fine from the ground is not the same as is fine",
+  "report": "a useful report says where, since when, how big, and what changed",
+  "who": "you look from the ground; a roofer goes up"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "knows from which place a sign can be seen"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "says what a sign shows and what it does not"
+  },
+  "report": {
+   "claim": "produce",
+   "does": "writes a report from a described photo that a roofer can use"
+  },
+  "pressure": {
+   "claim": "transfer",
+   "does": "answers a hurried roof offer with questions that a serious roofer can answer"
+  }
+ },
+ "errors": {
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  },
+  "sees-the-sign-not-the-cause": {
+   "looks": "treats the mark and leaves what made it",
+   "suggests": "may stop at the first thing that can be seen",
+   "next": "ask: and what caused that?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-would-you-see-it",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "spot",
+    "groups": {
+     "g": "from the ground outside",
+     "i": "inside the home, in a room",
+     "r": "only close up: a roofer"
+    },
+    "items": [
+     {
+      "t": "a gap in the rows of shingles",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a branch lies across the ridge",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "grit has washed out under the downspout",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "shingle edges curl up along the whole south side",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "green moss covers the shady side",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "the ridge sags in the middle like an old horse",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a tile lies broken on the lawn",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "black streaks run down the shingles",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a strip of metal at the chimney sticks out and bends in the wind",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "thick icicles hang along the edge",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a chimney cap is missing, and photos from last year show it",
+      "g": "g",
+      "e": {
+       "i": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a brown ring on the bedroom ceiling",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "paint blisters above the shower after each storm",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a drip falls into the hall when it rains",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "wallpaper peels at the top corner of the chimney wall",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a closet under the roof smells musty",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a yellow line runs down the wall beside the skylight",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "the ceiling board has begun to sag",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "a damp spot grows a little with each rain",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "a crumbly patch on the top-floor ceiling",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      }
+     },
+     {
+      "t": "white, bubbled plaster around a ceiling lamp",
+      "g": "i",
+      "e": {
+       "g": "does-not-know-it-yet",
+       "r": "does-not-know-it-yet"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the seal around a vent pipe has hairline cracks",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "one nail has worked its way up under a shingle",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "the layer under the shingles has turned brittle",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "a shingle looks whole but has lost its grip on the one below",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "hail has bruised shingles without breaking them",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "rust has eaten a pinhole into the metal of a valley",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "wood under the shingles gives way when pressed",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "old sealant has let go of the skylight frame by a hair",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "a screw in a metal roof has lost its rubber ring",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "two layers of old shingles lie under the new ones",
+      "g": "r",
+      "e": {
+       "g": "goes-by-the-look",
+       "i": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-prove",
+   "can": "prove",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "items": [
+     {
+      "id": "q1",
+      "show": "From the lawn a roof of 18 years looks perfect.",
+      "a": "Nothing sure: many faults cannot be seen from there",
+      "no": {
+       "It is in good order for years to come": "goes-by-the-look",
+       "It must be replaced this month, since 18 years are too many": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Cups of black grit lie under the downspout of an old shingle roof.",
+      "a": "The shingles are wearing thin",
+      "no": {
+       "The gutter is made of sand": "does-not-know-it-yet",
+       "The chimney is falling apart from the inside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "A few grains of grit show up a week after a new shingle roof.",
+      "a": "Loose extra grit from new shingles washes off",
+      "no": {
+       "The roof is worn out already": "one-reason-for-all",
+       "The rain was too strong for the new shingles this week": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "A ceiling stain sits six feet from the chimney.",
+      "a": "Uphill from it, maybe at the chimney",
+      "no": {
+       "Exactly above the stain": "sees-the-sign-not-the-cause",
+       "Through the floor of the room that lies below": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "One shingle is missing after a storm.",
+      "a": "A roofer should close the gap soon",
+      "no": {
+       "It can wait until a few more of them are gone": "goes-by-the-look",
+       "The whole roof is lost": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Dark streaks run down a north side. No shingle is loose.",
+      "a": "Algae, most likely",
+      "no": {
+       "A fire in the attic": "does-not-know-it-yet",
+       "Rust from the shingles": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Photo from spring: flat shingles. Photo from fall: the edges curl.",
+      "a": "Something has changed, so ask a roofer",
+      "no": {
+       "The camera was tilted": "does-not-know-it-yet",
+       "It is normal, since photos always differ a little": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A ceiling stain is dry today. It has not rained for three weeks.",
+      "a": "It may be wet again after the next rain",
+      "no": {
+       "The leak has mended itself": "goes-by-the-look",
+       "A coat of paint is all it needs": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "“I walked on the roof, and it felt solid.” A roofer shakes her head.",
+      "a": "Feet can break shingles, and a fall can kill",
+      "no": {
+       "Solid roofs are always too heavy": "does-not-know-it-yet",
+       "Only wet roofs may be walked on": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A seller at the door: “Your roof is about to fall in! Sign today.”",
+      "a": "No signature today: ask two other roofers",
+      "no": {
+       "Sign, because danger cannot wait": "stays-in-danger",
+       "Let him up to loosen a few shingles": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "You are in the yard after a storm. A black cable lies over the gutter.",
+      "a": "Stay 35 feet away and call for help",
+      "no": {
+       "Take a close photo of it": "stays-in-danger",
+       "Push it off with a dry broom": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "You want to photograph the roof. The sun stands right above it.",
+      "a": "Come back when the sun is behind you",
+      "no": {
+       "Look quickly through the binoculars": "stays-in-danger",
+       "Zoom in until the sun is in the corner": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Two reports. A: “The roof is bad.” B: “Left of the chimney, three shingles gone since the storm on May 3.”",
+      "a": "B: place, number and date",
+      "no": {
+       "A: it is short and clear": "does-not-know-it-yet",
+       "Both say the same thing": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Somebody says: every roof older than 15 years must be replaced.",
+      "a": "A slate roof of 80 years, still tight",
+      "no": {
+       "A shingle roof of 25 years that leaks": "does-not-know-it-yet",
+       "A new roof with a hole": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Somebody says: no stain inside means no leak.",
+      "a": "Water runs down inside a wall",
+      "no": {
+       "A stain that has dried": "does-not-know-it-yet",
+       "A ceiling that was painted blue": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "The metal strip where roof and chimney meet has bent up.",
+      "a": "To lead water over the joint",
+      "no": {
+       "To hold the chimney upright": "does-not-know-it-yet",
+       "To keep birds away from the warm chimney": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Icicles as thick as an arm hang over the front door.",
+      "a": "Use another door and tell a grown-up",
+      "no": {
+       "Knock them down with a broom": "takes-on-a-trained-job",
+       "Walk through quickly": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "An apartment in a tall building has a stain on the top-floor ceiling. The family rents.",
+      "a": "The landlord or building manager",
+      "no": {
+       "The neighbors downstairs": "does-not-know-it-yet",
+       "Nobody: the family mends the roof": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The roofer writes: “flashing at vent pipe failed, 20 minutes, replace”.",
+      "a": "The metal around a pipe",
+      "no": {
+       "The shingles near the gutter": "does-not-know-it-yet",
+       "The pipe was too full": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Your photos show a sag in the ridge that was not there last year.",
+      "a": "Today",
+      "no": {
+       "At the next spring check": "does-not-know-it-yet",
+       "Only if it leaks": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "A check list has: “gutters, windows, front door, ridge, chimney, valleys”.",
+      "a": "Front door",
+      "no": {
+       "Valleys": "does-not-know-it-yet",
+       "Ridge": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Hail the size of golf balls fell last night. The roof looks whole.",
+      "a": "Bruises may be there: ask for a check",
+      "no": {
+       "Looking whole from the lawn means being whole": "goes-by-the-look",
+       "Hail harms only cars": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Your neighbor of 14 says: I will quickly get the frisbee off the roof.",
+      "a": "Leave it, a fall can kill",
+      "no": {
+       "Take off your shoes first": "stays-in-danger",
+       "I will hold the ladder for you": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "You looked at the roof in April and in October.",
+      "a": "To see what winter and summer have done",
+      "no": {
+       "Roofs grow in summer": "does-not-know-it-yet",
+       "Shingles are changed twice a year": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "roof-reporter",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "photo": "A photo from the lawn, October 12. Shingle roof, 17 years old. Left of the chimney there is a dark gap as big as a door mat. A strip of metal stands up beside the chimney.",
+      "key": "gap left of chimney, metal bent up, age 17, date"
+     },
+     {
+      "photo": "Two photos from the same spot, a year apart. In the first the ridge is a straight line. In the second it dips in the middle.",
+      "key": "new dip in the ridge within one year: a professional soon"
+     },
+     {
+      "photo": "A photo of the ground under a downspout: a cone of black grit, two fingers high. The roof above looks even. It is 21 years old.",
+      "key": "much grit, age 21, nothing missing that can be seen"
+     },
+     {
+      "photo": "A ceiling in a top-floor apartment: a brown ring, two hands wide, 3 feet from the outer wall. The family wrote: bigger after the rain of March 3 and March 9.",
+      "key": "stain grows with rain; landlord; dates"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "this is what a photo shows | {photo}",
+   "ask": "write a report of four lines: where exactly | what you see, with a size | since when, or what has changed | what you do not know | compare with the main points: {key} | then write one more line: who should get it | read it as the roofer: which question is left open?",
+   "watch": [
+    {
+     "see": "the report says the roof is broken",
+     "means": "that is a verdict, not a sight",
+     "next": "write only what a camera would show"
+    },
+    {
+     "see": "the size is missing",
+     "means": "it is hard from a photo",
+     "next": "compare it with something: a door mat, a window"
+    },
+    {
+     "see": "you write what you do not know",
+     "means": "that makes a report honest",
+     "next": "turn it into a question for the roofer"
+    },
+    {
+     "see": "the cause is given as sure",
+     "means": "a photo shows signs",
+     "next": "write may"
+    }
+   ],
+   "safety": "made-up photos; if you ever look at a real roof, you stand on the ground, away from wires, ice and streets, and binoculars never point toward the sun"
+  },
+  {
+   "id": "door-to-door-roofer",
+   "can": "pressure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "says": "I was working next door and saw your roof. It will not survive the winter.",
+      "ask": "Can you show us a dated photo and the exact place?"
+     },
+     {
+      "says": "This price is only good until tonight.",
+      "ask": "Will you put the offer in writing so that we can compare it?"
+     },
+     {
+      "says": "You need a whole new roof. A repair is never worth it.",
+      "ask": "What would a repair cost, and how long would it hold?"
+     },
+     {
+      "says": "Give me half the money in cash now, and I start tomorrow.",
+      "ask": "What is your license number, and who insures your work?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a stranger rings and tells the grown-up of the house: “{says}”",
+   "ask": "write what the sentence does: fear, hurry, all or nothing, or cash first | write one calm question back | a good one: {ask} | then write what an honest roofer would answer, and what a dishonest one would do | last: write a rule in one line for the family board; for example: no signature on the first day",
+   "watch": [
+    {
+     "see": "the answer is an insult",
+     "means": "easy to write, hard to use",
+     "next": "turn it into a question"
+    },
+    {
+     "see": "you trust the offer because the roof is old",
+     "means": "the roof may really need work",
+     "next": "that is why two more roofers look"
+    },
+    {
+     "see": "you find an honest reason for hurry too",
+     "means": "a storm can be on its way",
+     "next": "even then a cover for the gap is the first step, not a new roof"
+    }
+   ],
+   "safety": "a grown-up speaks with strangers at the door, never you alone"
+  }
+ ],
+ "left_out": {
+  "materials and life spans": "roof-system-types-and-inspection-basics",
+  "the yearly round of roof, gutter and downspout": "exterior-maintenance-roofing-and-gutters",
+  "the attic": "an attic floor can break, and old insulation may hold asbestos; a grown-up or a roofer looks"
+ },
+ "sources": [
+  "https://mycentral.coop/power-line-safety (opened: a fallen line near your home, stay inside unless told to evacuate, call 911)",
+  "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture (opened: roofing and all work on or about a roof is barred under 18 in paid work)",
+  "https://www.thisoldhouse.com/roofing/how-long-does-a-roof-last (opened: signs and life spans)",
+  "https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams (opened: work on a snowy roof is for professionals)",
+  "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation (opened)",
+  "https://www.thisoldhouse.com/roofing/how-to-find-a-roof-leak (summary only: stains far from the leak)"
+ ],
+ "lines": {
+  "spot": "where would this show?",
+  "spot.g": "it is big or bright enough to see from the lawn or in a zoom photo",
+  "spot.i": "water has come through and marks a ceiling or a wall",
+  "spot.r": "it is small, hidden or soft, so somebody trained has to go up",
+  "spot.w1": "grit from shingles comes down with the rain, so it lies where you can see it",
+  "spot.w2": "the broken tile is down here; where it came from shows as a gap",
+  "spot.w3": "a sagging ceiling can hold water; everybody leaves that room, and a grown-up calls for help",
+  "spot.w4": "water near a lamp: nobody touches lamp or switch; a grown-up calls an electrician",
+  "spot.w5": "a bruise is soft to the touch and has no hole; a trained eye finds it",
+  "sign.q1": "what follows from this?",
+  "sign.q1.why": "No sign seen is not the same as no fault. Age is one more reason for a roofer to look.",
+  "sign.q2": "what follows from this?",
+  "sign.q2.why": "The grit guards shingles from the sun. When much of it washes off, their time is running out.",
+  "sign.q3": "what follows from this?",
+  "sign.q3.why": "The same sign means another thing on a new roof. Ask how old the roof is before you judge.",
+  "sign.q4": "where may the water have come in?",
+  "sign.q4.why": "Water runs along wood before it drips. The way in is often higher up and to the side.",
+  "sign.q5": "what follows from this?",
+  "sign.q5.why": "The layer below holds water off for a while, but sun and wind wear it out.",
+  "sign.q6": "what follows from this?",
+  "sign.q6.why": "Streaks are mostly a matter of looks. They do say that this side stays damp.",
+  "sign.q7": "what follows from this?",
+  "sign.q7.why": "Two photos from the same place show change. That is why you keep the old one.",
+  "sign.q8": "what follows from this?",
+  "sign.q8.why": "Dry weather hides a leak. Mark the date and look again after rain.",
+  "sign.q9": "why?",
+  "sign.q9.why": "Walking on it adds damage and risk, and it shows little that a photo does not.",
+  "sign.q10": "what is a sound reply?",
+  "sign.q10.why": "Real damage can be shown in photos and confirmed by somebody else. Hurry is a sales trick.",
+  "sign.q11": "what comes first?",
+  "sign.q11.why": "Any wire can be live, and it can make a gutter live. Call 911 and the power company from a safe place. If you are inside, stay in and touch no metal.",
+  "sign.q12": "what do you do?",
+  "sign.q12.why": "The sun seen through binoculars can blind an eye for good.",
+  "sign.q13": "which helps a roofer more, and why?",
+  "sign.q13.why": "With B the roofer knows where to look and what to bring.",
+  "sign.q14": "which case breaks this rule?",
+  "sign.q14.why": "One sound old roof is enough to break “every”. Age is a hint, not a verdict.",
+  "sign.q15": "which case breaks this rule?",
+  "sign.q15.why": "Water can soak wood for months before a room shows it.",
+  "sign.q16": "what is its job?",
+  "sign.q16.why": "That strip is called flashing. Shingles cannot bend around a corner, so metal covers the gap.",
+  "sign.q17": "what is wise?",
+  "sign.q17.why": "Heavy ice falls without warning. Thick ice at the edge can also mean that heat leaks from the house.",
+  "sign.q18": "who gets the report?",
+  "sign.q18.why": "The roof belongs to the whole building. A dated photo with a message is a good start.",
+  "sign.q19": "what was the cause of the stain?",
+  "sign.q19.why": "Joints and openings leak more often than the wide field of shingles.",
+  "sign.q20": "how quickly does this go to a grown-up?",
+  "sign.q20.why": "A new sag can mean that wood is giving way. A professional has to see it soon.",
+  "sign.q21": "which part does not belong on a roof list?",
+  "sign.q21.why": "A valley is the inner fold where two roof slopes meet. Much water runs there.",
+  "sign.q22": "what follows from this?",
+  "sign.q22.why": "Hail can weaken shingles without a hole. Many insurers set a date for reports.",
+  "sign.q23": "what do you say?",
+  "sign.q23.why": "In the US even paid roof work is barred under 18. A frisbee costs a few dollars.",
+  "sign.q24": "why twice?",
+  "sign.q24.why": "Between two looks you can see change. After a big storm you add one more."
+ }
+}

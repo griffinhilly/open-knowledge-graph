@@ -1,0 +1,213 @@
+{
+ "title": "Looking over a home",
+ "intro": "You are learning to look over a home slowly and write what you see. You also learn what a look cannot show.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "seen-or-guessed": {
+   "title": "Seen, guessed or job?",
+   "about": "This checks that you can tell an observation from a guess and a job."
+  },
+  "what-does-it-show": {
+   "title": "What does it show?",
+   "about": "This checks that you can say what a finding shows and what it leaves open."
+  },
+  "inspect-in-order": {
+   "title": "Inspect in order",
+   "about": "This checks that you can put an inspection and its follow-up in order."
+  },
+  "one-good-finding": {
+   "title": "Write one good finding",
+   "materials": "Paper, a pencil, a ruler or coin, a phone if you may use one.",
+   "setup": "Your place:\n{place}\nSomeone wrote this about another home:\n“{bad}”",
+   "say": "Rewrite that bad note so that a stranger could check it, and make up what is missing. Then walk through your place from the door. Write three observations and one thing that you could not see. Mark each guess with “maybe”.\nThen compare your rewritten note:\n{key}",
+   "watch": [
+    {
+     "see": "If a stranger could find each place:",
+     "means": "Your note works without you.",
+     "next": "Add the date."
+    },
+    {
+     "see": "If a cause slipped in among the facts:",
+     "means": "That happens to professionals too.",
+     "next": "Put “maybe” in front of it."
+    },
+    {
+     "see": "If you wrote what you could not see:",
+     "means": "That is honest and useful.",
+     "next": "Write who could look there."
+    },
+    {
+     "see": "If you found nothing at all:",
+     "means": "Then today's photos are the start.",
+     "next": "Take one of each wall."
+    }
+   ],
+   "safety": "Stay on the floor and on the ground: no ladder, roof, attic or crawl space. Touch no panel, wire, meter or gas part, nothing hot and no old paint. A smell of gas, smoke, or a burning smell that stays: everybody goes out, touches no switch and calls 911 from outside. A hanging ceiling: leave the room and tell a grown-up.",
+   "values": {
+    "your own room": "Your own room.",
+    "ceiling looks weird, roof is leaking": "Ceiling looks weird, roof is leaking.",
+    "for example: “June 3. Ceiling by the window: yellow ring, 6 inches. Maybe the roof. Look after the next rain.”": "For example: “June 3. Ceiling by the window: yellow ring, 6 inches. Maybe the roof. Look after the next rain.”",
+    "a hall or stairs": "A hall or stairs.",
+    "alarm broken, somebody took the battery": "Alarm broken, somebody took the battery.",
+    "for example: “June 3. Alarm in the hall: button pressed from the floor with a broom handle, no sound. Maybe the battery. A grown-up puts in a new one today.”": "For example: “June 3. Alarm in the hall: button pressed from the floor with a broom handle, no sound. Maybe the battery. A grown-up puts in a new one today.”",
+    "the kitchen, from the middle of the room": "The kitchen, from the middle of the room.",
+    "old fridge, will die soon": "Old fridge, will die soon.",
+    "for example: “June 3. Fridge: label says 2012, runs, door seal has a gap of 2 inches. Look up how long such fridges last.”": "For example: “June 3. Fridge: label says 2012, runs, door seal has a gap of 2 inches. Look up how long such fridges last.”",
+    "the outside of the building, from the ground": "The outside of the building, from the ground.",
+    "wall is cracked, house is sinking": "Wall is cracked, house is sinking.",
+    "for example: “June 3. North wall, beside the door: crack, 20 inches long, as wide as a coin is thick, both sides level. Same photo in September.”": "For example: “June 3. North wall, beside the door: crack, 20 inches long, as wide as a coin is thick, both sides level. Same photo in September.”"
+   }
+  }
+ },
+ "lines": {
+  "note": "A line from somebody's inspection notes. What is it? Tap one. Then tap the check mark.",
+  "note.o": "Anybody who stands there can see, hear, smell or measure the same.",
+  "note.g": "It may be right, but nobody has seen it.",
+  "note.j": "It says what somebody should do.",
+  "note.w1": "Place and size can be checked.",
+  "note.w2": "Anybody can read it.",
+  "note.w3": "A nose is a tool too.",
+  "note.w4": "You can see and hear it.",
+  "note.w5": "Counted and tried.",
+  "note.w6": "Measured.",
+  "note.w7": "Counted with a clock.",
+  "note.w8": "What happened, and not why.",
+  "note.w9": "Color and place, no reason given.",
+  "note.w10": "Felt under the foot.",
+  "note.w11": "Nobody has been on it or looked below it.",
+  "note.w12": "Perhaps, but the ring may be older.",
+  "note.w13": "Nobody saw who did it.",
+  "note.w14": "A guess that sounds calm is still a guess.",
+  "note.w15": "Nobody can see behind the wall.",
+  "note.w16": "Other things scratch as well.",
+  "note.w17": "One crack does not show that.",
+  "note.w18": "Likely, and not yet tested.",
+  "note.w19": "Nobody can know that.",
+  "note.w20": "It may have been sealed and failed.",
+  "note.w21": "It names who and when.",
+  "note.w22": "A next step with a date.",
+  "note.w23": "What to do.",
+  "note.w24": "A question to be asked.",
+  "note.w25": "Work for a repair person.",
+  "note.w26": "A task that shows growth.",
+  "note.w27": "Something to be done.",
+  "note.w28": "A rule for today.",
+  "note.w29": "A step for a grown-up.",
+  "note.w30": "A search, not a finding.",
+  "shows.i1": "What belongs in the log? Tap one. Then tap the check mark.",
+  "shows.i1.why": "It is no fault, but it is a reason to save money for the next one.",
+  "shows.i2": "What does this suggest? Tap one. Then tap the check mark.",
+  "shows.i2.why": "No growth in wet months is a good sign. Somebody should still find out where it came from.",
+  "shows.i3": "What changes? Tap one. Then tap the check mark.",
+  "shows.i3.why": "It grew by 5 inches; a grown-up calls somebody now.",
+  "shows.i4": "What does that tell you? Tap one. Then tap the check mark.",
+  "shows.i4.why": "A good report names what it did not see, so that somebody can look later.",
+  "shows.i5": "What is wrong here? Tap one. Then tap the check mark.",
+  "shows.i5.why": "It means that no sign was seen on that day.",
+  "shows.i6": "What is missing? Tap one. Then tap the check mark.",
+  "shows.i6.why": "A coin or a ruler, the place and the date make it useful.",
+  "shows.i7": "What will she probably miss? Tap one. Then tap the check mark.",
+  "shows.i7.why": "A fixed route brings you to the dull corners too.",
+  "shows.i8": "What is a fair note? Tap one. Then tap the check mark.",
+  "shows.i8.why": "Age and look together, and the limit of the view.",
+  "shows.i9": "What do you do? Tap one. Then tap the check mark.",
+  "shows.i9.why": "You stay on the ground; what cannot be seen goes on the list as “not seen”.",
+  "shows.i10": "What about the inspection? Tap one. Then tap the check mark.",
+  "shows.i10.why": "From a safe place call 911 or the gas company; touch no switch and no flame.",
+  "shows.i11": "What is it? Tap one. Then tap the check mark.",
+  "shows.i11.why": "Heat there can become a fire; a grown-up switches off that breaker and calls an electrician.",
+  "shows.i12": "What would have helped? Tap one. Then tap the check mark.",
+  "shows.i12.why": "Place, size and kind can be found again.",
+  "shows.i13": "How many different things are there? Tap one. Then tap the check mark.",
+  "shows.i13.why": "4 + 7 − 3 = 8; two pairs of eyes see more.",
+  "shows.i14": "How many drops in an hour? Tap one. Then tap the check mark.",
+  "shows.i14.why": "20 × 60 = 1,200.",
+  "shows.i15": "What should they do with it? Tap one. Then tap the check mark.",
+  "shows.i15.why": "Every home has points; a loose knob and a bad panel are not the same.",
+  "shows.i16": "Who else gains from one? Tap one. Then tap the check mark.",
+  "shows.i16.why": "You find small things while they are small.",
+  "shows.i17": "Why take 30 photos on the first day? Tap one. Then tap the check mark.",
+  "shows.i17.why": "At the end nobody can charge you for an old scratch; send a copy to the landlord.",
+  "shows.i18": "What do you note? Tap one. Then tap the check mark.",
+  "shows.i18.why": "The button tests the sound; the part that senses smoke ages.",
+  "shows.i19": "What is a good next look? Tap one. Then tap the check mark.",
+  "shows.i19.why": "One question that can split the causes.",
+  "shows.i20": "How much did it grow? Tap one. Then tap the check mark.",
+  "shows.i20.why": "1/4 = 4/16, and 4/16 − 3/16 = 1/16.",
+  "shows.i21": "What will be missing next year? Tap one. Then tap the check mark.",
+  "shows.i21.why": "A photo of a whole ceiling makes a new stain easy to date.",
+  "shows.i22": "What do you ask yourself? Tap one. Then tap the check mark.",
+  "shows.i22.why": "Finder and seller in one person is a reason for a second opinion.",
+  "shows.i23": "Which word makes this note strong? Tap one. Then tap the check mark.",
+  "shows.i23.why": "It ties the finding to a cause that can be tested.",
+  "shows.i24": "What can it do that one report cannot? Tap one. Then tap the check mark.",
+  "shows.i24.why": "Speed tells you what is urgent.",
+  "order1": "A walk through the home. Tap them in order. Then tap the check mark.",
+  "order1.why": "Look first, sort at the end.",
+  "order2": "From a stain to a repair. Tap them in order. Then tap the check mark.",
+  "order2.why": "Paint comes last, or the stain comes back.",
+  "order3": "A yearly check, year two. Tap them in order. Then tap the check mark.",
+  "order3.why": "Without the old list there is nothing to compare."
+ }
+}

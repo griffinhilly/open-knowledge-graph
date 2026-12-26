@@ -26,60 +26,85 @@ status: validated
 # Garden and Planting Basics
 
 ## Core Idea
-Successful gardening starts with understanding your soil, sun exposure, and hardiness zone — the USDA zone map tells you which plants survive your winters. Amending soil with compost before planting improves drainage in clay soils and water retention in sandy soils. Planting depth, spacing, and sun requirements are printed on seed packets and plant tags and should be followed, not guessed.
+A plant does well where light, winter cold and soil fit it. The tag gives hours of sun, zone, depth and distance. A zone number shows how cold the coldest winter nights usually are: the lower, the colder. Compost helps heavy soil to drain and light soil to hold water. Feel the soil an inch down before you water, because wilting can mean too wet or too dry.
 
 ## How It's Best Learned
-Begin with a small raised bed or container — these provide controlled soil conditions and reduce weeding. Choose plants rated for your hardiness zone and match sun requirements to your actual yard exposure.
+1. Look at light and shadows on the ground, never at the sun. Write down when light reaches your spot and when it leaves. Count the hours.
+2. Look up your zone by zip code on the USDA map, with a grown-up if you like.
+3. Read three plant tags or seed packets: sun, zone, depth and distance.
+4. Cross out what does not fit.
+5. Draw the bed with each plant at its grown size.
+6. Start with a pot that has a hole, clean soil from a bag and one plant. Keep it where it cannot fall from a window.
+
+Soil beside old painted walls or busy roads can hold lead. Stay out of it until a grown-up has had it tested. Before any digging, also for a small bed, an adult in the US calls 811 at least three working days ahead; it is free, and gas pipes and cables get marked. A pot needs no call. Wear gloves, put nothing in your mouth and wash your hands after.
+
+Stuck? Put a finger an inch into the soil before you do anything else.
 
 ## Common Misconceptions
-- More water always helps struggling plants — overwatering is the most common cause of houseplant and garden plant death, causing root rot.
-- Fertilizer fixes all plant problems — fertilizer feeds healthy plants; it cannot compensate for wrong sun, poor drainage, or disease.
+- “Limp leaves always want water.” Wet roots rot, and then the plant hangs too.
+- “Fertilizer is plant food that helps everywhere.” Plants make their food from light.
+- “A higher zone number is a colder place.” It is milder.
+- “Closer plants give more.” They take light and air from each other.
 
 ## Questions
 
 ```yaml
-- question: "A gardener's tomato plants are yellowing and producing almost no fruit despite weekly fertilizer applications. The plants are in a bed that gets only 2 hours of sunlight per day. What is most likely causing the problem and what should the gardener do?"
+- question: "Tomatoes stand in a bed with 2 hours of sun. They are fed each week and still bear almost nothing. What would help most?"
   type: multiple-choice
   options:
-    - "The plants need more fertilizer — increase the application rate for better nutrient uptake"
-    - "The plants are overwatered — reduce watering frequency to once per week"
-    - "The plants lack adequate sunlight — tomatoes need 6–8 hours of direct sun, and no amount of fertilizer compensates for insufficient photosynthesis"
-    - "The soil needs more compost to improve drainage and nutrient availability"
+    - "Much more fertilizer each week"
+    - "Much more water"
+    - "Many more hours of sun"
+    - "Much more compost dug into the bed"
   answer: 2
-  explanation: "Sun is a biological requirement, not an aesthetic preference. Tomatoes need 6–8 hours of direct sunlight for photosynthesis; without it, they cannot produce the energy for fruit regardless of soil nutrition. Fertilizer feeds healthy, photosynthesizing plants — it cannot substitute for light. This is the core principle: match the plant to the conditions, or no input will rescue it."
+  explanation: "Tomatoes need about 6 to 8 hours of direct sun. Plants make their food with light. Fertilizer, water and compost cannot take its place."
 
-- question: "A gardener in USDA Zone 5 wants to plant a flowering shrub that will return each spring. Which factor is most important when selecting the shrub at the nursery?"
+- question: "A garden lies in zone 5. Which shrub can stay outside there all winter?"
   type: multiple-choice
   options:
-    - "Whether the shrub's bloom color matches the garden's existing color palette"
-    - "Whether the shrub is rated hardy to Zone 5 or a colder zone, so it will survive winter minimum temperatures"
-    - "Whether the shrub performed well in the nursery's climate-controlled greenhouse"
-    - "Whether the shrub was grown using organic methods"
-  answer: 1
-  explanation: "Hardiness zone rating is the primary filter for any perennial plant. A shrub rated only to Zone 7 will die in a Zone 5 winter no matter how healthy it looks at purchase. The USDA zone map exists precisely for this decision: it encodes whether a plant's biological cold tolerance matches your climate. Greenhouse performance is meaningless; what matters is survival through your winter minimum."
+    - "One that is hardy to zone 7"
+    - "One that is hardy to zone 9"
+    - "One that is hardy to zone 8"
+    - "One that is hardy to zone 4"
+  answer: 3
+  explanation: "Lower numbers mean colder winters. A plant for zone 4 stands more cold than zone 5 usually brings. The others are made for milder places."
 
-- question: "When a garden plant is wilting or struggling, increasing watering frequency is usually the safest and most effective first response."
+- question: "Limp leaves are a sure sign that a plant needs water."
   type: true-false
   answer: false
-  explanation: "Overwatering is the most common cause of plant failure, not underwatering. Wilting can be caused by either too little or too much water — overwatered roots rot and lose their ability to take up water, causing the same wilting symptom as drought. The correct diagnosis is to check soil moisture (push a finger an inch into the soil) before adding more water. Reflexively watering a struggling plant often makes the problem worse."
+  explanation: "Too much water rots the roots, and then the leaves hang too. Push a finger an inch into the soil: dry means water, wet means wait."
 
-- question: "Adding compost to garden soil improves both clay soil (which drains too slowly) and sandy soil (which drains too quickly), moving both toward better growing conditions."
+- question: "Compost can help both heavy clay and loose sand."
   type: true-false
   answer: true
-  explanation: "Compost improves soil structure in both directions: in clay, it opens up the dense matrix to improve drainage and root penetration; in sand, it adds organic matter that retains water and nutrients longer. This makes compost the universal soil amendment — not because it's magic, but because it moves almost any soil toward the loamy middle ground that most plants prefer."
+  explanation: "It opens up clay, so water can leave, and it helps sand to hold water. More is not better: extension offices advise 3 to 4 inches for a new bed and at most 1 inch a year later on."
 
-- question: "Why do most garden plants benefit from deep, infrequent watering rather than frequent shallow watering?"
+- question: "Your bed is 8 feet long and 3 feet wide. You want 3 inches of compost. How many cubic feet do you need, and how do you know?"
   type: short-answer
-  answer: "Deep watering pushes moisture deep into the soil, encouraging roots to grow downward to reach it. This produces a deeper root system that can access moisture even during dry spells, making plants more drought-tolerant. Frequent shallow watering keeps moisture near the surface, so roots stay shallow. Shallow-rooted plants are more vulnerable to heat and drought and require constant attention to survive."
-  explanation: "The practical implication: water less often but more thoroughly, and check moisture by probing an inch into the soil rather than watering on a fixed schedule. This single habit reduces overwatering, encourages deeper roots, and makes plants more resilient — and it applies equally to lawns, vegetable gardens, and container plants."
+  answer: "6 cubic feet. 3 inches are 1/4 of a foot. 8 × 3 = 24 square feet, and 24 × 1/4 = 6."
+  explanation: "The bag gives cubic feet, so all three sizes must be in feet. The common slip is 8 × 3 × 3 = 72."
 ```
 
 ## Explainer
 
-Gardening rewards people who work with conditions rather than against them. The first step is understanding the three variables that determine whether a plant thrives or struggles: **soil quality**, **sun exposure**, and **climate compatibility**. These aren't aesthetic preferences — they're biological requirements. A shade-loving plant placed in full sun will burn and wilt regardless of how well you water it. A sun-loving tomato planted in a shaded corner will produce almost nothing. Reading the label on a plant or seed packet and matching it to your actual yard conditions is the single most predictive factor in success.
+Three things decide before you buy a plant: light, winter and soil.
 
-**Hardiness zones** are a formal system for communicating climate compatibility. The USDA Plant Hardiness Zone Map divides North America into zones based on average annual minimum winter temperatures — Zone 5 gets colder than Zone 8, for example. A plant labeled "hardy to Zone 6" will survive winter in Zone 6 or warmer, but not in Zone 5. You can look up your zone by zip code. This matters primarily for **perennials** (plants that come back each year) — annuals are replanted each season and zone hardiness is less relevant. When buying perennial plants or shrubs for a permanent garden, only choose plants rated for your zone or hardier.
+**Light.** Count the hours of direct sun. Full sun means at least 6.
 
-Soil is the foundation that determines drainage, nutrient availability, and root development. The two most common soil problems are **clay soil** (dense, drains slowly, roots struggle to penetrate, compacts when wet) and **sandy soil** (drains too fast, doesn't hold water or nutrients long enough for roots to absorb them). The solution to both is the same: **compost**. Incorporating 2–4 inches of compost into the top 6–12 inches of soil before planting improves drainage in clay and water retention in sand, while adding nutrients and supporting beneficial soil microbes. You don't need to understand soil chemistry deeply — adding compost reliably moves almost any soil toward a better middle ground. Your measurement skills apply here: knowing your bed's area lets you calculate how many bags of compost to buy.
+**Winter.** A zone map moves in steps of 10°F. A lower number means a colder winter. The zone matters for plants that come back each year. It says nothing about summer heat or rain.
 
-**Planting depth and spacing** are the two instructions most often ignored. Planting too deep buries the crown (where stem meets root), causing rot in some plants. Planting too shallow leaves roots exposed. Spacing too closely creates competition for water and nutrients, reduces airflow (inviting fungal disease), and produces smaller yields. The information is printed on the seed packet or plant tag and reflects the plant's mature size, not its size at planting. **Watering** follows a consistent principle: most garden plants prefer deep, infrequent watering (which encourages roots to grow deeper, making plants more drought-tolerant) over frequent shallow watering (which keeps roots near the surface). Check soil moisture by pushing your finger an inch into the soil — water when it's dry at that depth, not on a fixed schedule. This one habit prevents overwatering, which is the most common cause of plant failure.
+**Soil.** Clay holds water too long, and sand lets it go too fast. Compost helps both. A new bed takes 3 to 4 inches, and a year later at most 1 inch.
+
+On a tag, depth and distance are for the grown plant. Before you water, push a finger into the soil.
+
+Frost matters too. Tomatoes, beans and other tender plants die in it, even in a mild zone. So look up the usual date of the last spring frost where you live. Tender plants go outside only after that date. A seed packet often says so.
+
+**A worked example.** A new bed is 8 feet by 3 feet. It has sun from 9 to 4, in zone 6. That makes 7 hours of sun, so tomatoes can go in. The tag says 24 inches apart. The bed is 96 inches long. With half a gap at each end, 96 / 24 = 4 plants fit in one row. Compost: 8 × 3 × 1/4 = 6 cubic feet, which is 6 bags of 1 cubic foot.
+
+Soil beside old painted walls or busy roads can hold lead. Test it first, or use clean soil in a raised bed or pots. Children stay out until the result is known.
+
+Before any digging, also for a small bed, an adult in the US calls 811 at least three working days ahead; it is free, and gas pipes and cables get marked. A pot needs no call.
+
+Wash your hands and your vegetables. Put no unknown plant, berry or mushroom in your mouth.
+
+Gray-green deck wood from before 2004 may hold arsenic. It does not go into a bed, and nobody saws or burns it.

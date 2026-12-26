@@ -1,0 +1,254 @@
+{
+ "title": "Spot fraud and stop it",
+ "intro": "You are learning four signs that many tricks share. You also learn how to stop, check and report.",
+ "errors": {
+  "whichofthefour-as-a": {
+   "means": "You may hear a trusted name in every message.",
+   "next": "Whose name do they borrow?"
+  },
+  "whichofthefour-as-b": {
+   "means": "You may have heard hurry in it.",
+   "next": "Is there news of trouble or of luck?"
+  },
+  "whichofthefour-as-c": {
+   "means": "You may have looked at the news.",
+   "next": "Does it give you no time, or forbid you to talk?"
+  },
+  "whichofthefour-as-d": {
+   "means": "You may have heard only that money is wanted.",
+   "next": "How should it be paid?"
+  },
+  "canthispromise-as-n": {
+   "means": "You may take each risk for a trick.",
+   "next": "Does it hide the risk, or name it?"
+  },
+  "canthispromise-as-r": {
+   "means": "You may see an honest risk where none is named.",
+   "next": "Does it say openly that the money can shrink?"
+  },
+  "canthispromise-as-f": {
+   "means": "You may take a firm tone for a firm sum.",
+   "next": "Can you work out where the money comes from?"
+  },
+  "goes-along": {
+   "means": "You may be moved by hurry or a kind voice.",
+   "next": "Stop; nothing true is lost by waiting an hour."
+  },
+  "checks-by-their-way": {
+   "means": "You may think that any check is enough.",
+   "next": "Use a number you had before."
+  },
+  "keeps-quiet": {
+   "means": "You may be ashamed.",
+   "next": "Telling quickly can save money, and it is not your fault."
+  },
+  "blames-the-victim": {
+   "means": "You may think only careless people are cheated.",
+   "next": "These people do this as a trade, every day."
+  },
+  "counts-only-the-promise": {
+   "means": "You may have stopped early.",
+   "next": "Compare what is in the box with what is promised."
+  },
+  "gives-what-is-there": {
+   "means": "You may have answered another question.",
+   "next": "How much is missing?"
+  },
+  "forgets-the-first-group": {
+   "means": "You may have lost a line.",
+   "next": "Everybody who paid in wants money back."
+  },
+  "forgets-what-was-taken": {
+   "means": "You may think that all is still there.",
+   "next": "Take it out of the box."
+  }
+ },
+ "tasks": {
+  "which-of-the-four-signs": {
+   "title": "Which of the four signs?",
+   "about": "This checks that you can name the sign in a message."
+  },
+  "can-this-promise-hold": {
+   "title": "Can this promise hold?",
+   "about": "This checks that you can say why a promise of gain cannot hold."
+  },
+  "what-now": {
+   "title": "What now?",
+   "about": "This checks that you can choose the next step."
+  },
+  "the-box-runs-empty": {
+   "title": "The box runs empty",
+   "about": "This checks that you can show with numbers that such a scheme runs dry."
+  },
+  "a-poster-that-helps": {
+   "title": "A poster that helps",
+   "materials": "Paper and pens, or a blank page.",
+   "setup": "The poster is for:\n{w}",
+   "say": "1. Write one line that names the sign.\n2. Write one line that says what to do in the first minute.\n3. Write where to report: in the United States, ReportFraud.ftc.gov.\n4. Strike each word that blames.\n5. Read it aloud in ten seconds. If you need longer, cut.\n6. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If your poster says “do not be stupid”:",
+     "means": "Then nobody who was cheated will ask for help.",
+     "next": "Write what to do, not what people are."
+    },
+    {
+     "see": "If it only describes the trick:",
+     "means": "A reader then knows it but not what to do.",
+     "next": "Add one act: hang up, call back, ask somebody."
+    },
+    {
+     "see": "If it says “check whether it is real”:",
+     "means": "How? Many would ask the caller.",
+     "next": "Name your own way: the number on the card."
+    },
+    {
+     "see": "If something like this has happened to you or at home:",
+     "means": "It is a crime, and not your fault.",
+     "next": "Tell a parent or another adult you trust today. Call the bank or card company at once."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. Show how to notice and stop a trick. Do not write a script for one.",
+   "values": {
+    "older neighbors who get calls about a grandchild in trouble": "Older neighbors who get calls about a grandchild in trouble.",
+    "one sentence to say: “I will call you back,” and then the old number of the family": "One sentence to say: “I will call you back,” and then the old number of the family.",
+    "people who look for a first job on the web": "People who look for a first job on the web.",
+    "a job pays you; no fee, no lending of your account": "A job pays you.\nNo fee, no lending of your account.",
+    "players who are offered free coins for signing in": "Players who are offered free coins for signing in.",
+    "type the password only on the page you opened yourself": "Type the password only on the page you opened yourself.",
+    "people who were already cheated once": "People who were already cheated once.",
+    "whoever offers to bring the money back for a fee is the next cheat; reporting is free": "Whoever offers to bring the money back for a fee is the next cheat.\nReporting is free."
+   }
+  }
+ },
+ "lines": {
+  "whichofthefour": "Which sign is clearest in this line? Tap one. Then tap the check mark.",
+  "whichofthefour.a": "The line uses a trusted name or office.",
+  "whichofthefour.b": "The line brings bad or wonderful news to stir you up.",
+  "whichofthefour.c": "The line takes away time or somebody to ask.",
+  "whichofthefour.d": "The line names a way of paying that is hard to get back.",
+  "canthispromise": "What do you know about this promise of money? Tap one. Then tap the check mark.",
+  "canthispromise.n": "It promises gain without risk, asks for a fee first, pays only for new people, or hides what is done with the money.",
+  "canthispromise.r": "It says openly that the money can shrink.",
+  "canthispromise.f": "The sum follows from a contract or from work, and can be checked.",
+  "whatnow.i1": "What is the best first step? Tap one. Then tap the check mark.",
+  "whatnow.i1.why": "Who pays is asked again. It is a crime, and the one who is threatened is not at fault.",
+  "whatnow.i2": "Why is this way of paying a risk? Tap one. Then tap the check mark.",
+  "whatnow.i2.why": "Such apps are made for people who know each other. A credit card gives more protection.",
+  "whatnow.i3": "What is true about real banks? Tap one. Then tap the check mark.",
+  "whatnow.i3.why": "Money moved to a “safe” account goes to the thief.",
+  "whatnow.i4": "How can she check? Tap one. Then tap the check mark.",
+  "whatnow.i4.why": "He may have bought these facts. The number on the card he cannot change.",
+  "whatnow.i5": "What first? Tap one. Then tap the check mark.",
+  "whatnow.i5.why": "Sometimes the money can still be stopped. The chat is proof.",
+  "whatnow.i6": "What is the most sensible thought? Tap one. Then tap the check mark.",
+  "whatnow.i6.why": "Pictures can be copied. A price that makes no sense is a warning.",
+  "whatnow.i7": "What helps most? Tap one. Then tap the check mark.",
+  "whatnow.i7.why": "People who cheat build trust for weeks. A photo proves nothing.",
+  "whatnow.i8": "What is the trap? Tap one. Then tap the check mark.",
+  "whatnow.i8.why": "The bank can take the 900 back weeks later.\nThe 200 are gone.",
+  "whatnow.i9": "What now? Tap one. Then tap the check mark.",
+  "whatnow.i9.why": "With the code he may already be inside. Minutes count.",
+  "whatnow.i10": "What is the danger? Tap one. Then tap the check mark.",
+  "whatnow.i10.why": "Whoever lends an account can get into trouble with the law.",
+  "whatnow.i11": "What would help the uncle more? Tap one. Then tap the check mark.",
+  "whatnow.i11.why": "Shame keeps people from reporting, and time counts.",
+  "whatnow.i12": "Choose the official place. Tap one. Then tap the check mark.",
+  "whatnow.i12.why": "The report helps to find patterns and to warn others.",
+  "whatnow.i13": "In the US, when is the possible loss by law smallest, counted from the day you notice? Tap one. Then tap the check mark.",
+  "whatnow.i13.why": "Up to 50 dollars then.\nUp to 500 later.\nAfter 60 days it can be everything.",
+  "whatnow.i14": "What does the hurry do? Tap one. Then tap the check mark.",
+  "whatnow.i14.why": "Real offices write letters and give time.",
+  "whatnow.i15": "What is the mistake? Tap one. Then tap the check mark.",
+  "whatnow.i15.why": "A check counts only if the way is her own.",
+  "whatnow.i16": "How can Lars still help? Tap one. Then tap the check mark.",
+  "whatnow.i16.why": "The flood may be real and the caller false.",
+  "whatnow.i17": "What is right? Tap one. Then tap the check mark.",
+  "whatnow.i17.why": "Nobody can see from outside that a computer is ill.",
+  "whatnow.i18": "What is odd? Tap one. Then tap the check mark.",
+  "whatnow.i18.why": "Whoever asks for money before the work often vanishes with it.",
+  "whatnow.i19": "What does this show? Tap one. Then tap the check mark.",
+  "whatnow.i19.why": "The tricks work on hurry, fear and trust, and everybody has those.",
+  "whatnow.i20": "What is this? Tap one. Then tap the check mark.",
+  "whatnow.i20.why": "Lists of victims are sold. Whoever wants money first is not a helper.",
+  "whatnow.i21": "What does Pia do? Tap one. Then tap the check mark.",
+  "whatnow.i21.why": "A number can be faked and a phone stolen. The text would reach the same person.",
+  "whatnow.i22": "What are they worth? Tap one. Then tap the check mark.",
+  "whatnow.i22.why": "Nobody knows who wrote them.",
+  "whatnow.i23": "What is the plainest sign? Tap one. Then tap the check mark.",
+  "whatnow.i23.why": "Nobody wins where they did not play.",
+  "whatnow.i24": "What does waiting cost her? Tap one. Then tap the check mark.",
+  "whatnow.i24.why": "What is true today is true tomorrow. Only a cheat needs the hurry.",
+  "theboxrunsempt.i1": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i1.why": "Promised: 9 times 80 is 720.\nIn the box: 450 less 50 is 400.\nMissing: 320.",
+  "theboxrunsempt.i2": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i2.why": "4 times 300 is 1,200.\n1,200 shared by 50 is 24.\nAnd these 24 people will want even more.",
+  "theboxrunsempt.i3": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i3.why": "Promised: 10 times 70 is 700.\nIn the box: 500 less 50 is 450.\nMissing: 250.",
+  "theboxrunsempt.i4": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i4.why": "8 times 150 is 1,200.\n1,200 shared by 50 is 24.\nAnd these 24 people will want even more.",
+  "theboxrunsempt.i5": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i5.why": "Promised: 7 times 200 is 1,400.\nIn the box: 700 less 500 is 200.\nMissing: 1,200.",
+  "theboxrunsempt.i6": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i6.why": "9 times 100 is 900.\n900 shared by 50 is 18.\nAnd these 18 people will want even more.",
+  "theboxrunsempt.i7": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i7.why": "Promised: 12 times 150 is 1,800.\nIn the box: 1,200 less 400 is 800.\nMissing: 1,000.",
+  "theboxrunsempt.i8": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i8.why": "6 times 75 is 450.\n450 shared by 50 is 9.\nAnd these 9 people will want even more.",
+  "theboxrunsempt.i9": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i9.why": "Promised: 11 times 320 is 3,520.\nIn the box: 2,200 less 200 is 2,000.\nMissing: 1,520.",
+  "theboxrunsempt.i10": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i10.why": "8 times 250 is 2,000.\n2,000 shared by 200 is 10.\nAnd these 10 people will want even more.",
+  "theboxrunsempt.i11": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i11.why": "Promised: 9 times 90 is 810.\nIn the box: 450 less 50 is 400.\nMissing: 410.",
+  "theboxrunsempt.i12": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i12.why": "4 times 250 is 1,000.\n1,000 shared by 100 is 10.\nAnd these 10 people will want even more.",
+  "theboxrunsempt.i13": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i13.why": "Promised: 7 times 280 is 1,960.\nIn the box: 1,400 less 200 is 1,200.\nMissing: 760.",
+  "theboxrunsempt.i14": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i14.why": "4 times 300 is 1,200.\n1,200 shared by 200 is 6.\nAnd these 6 people will want even more.",
+  "theboxrunsempt.i15": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i15.why": "Promised: 10 times 160 is 1,600.\nIn the box: 1,000 less 100 is 900.\nMissing: 700.",
+  "theboxrunsempt.i16": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i16.why": "3 times 300 is 900.\n900 shared by 50 is 18.\nAnd these 18 people will want even more.",
+  "theboxrunsempt.i17": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i17.why": "Promised: 5 times 90 is 450.\nIn the box: 250 less 200 is 50.\nMissing: 400.",
+  "theboxrunsempt.i18": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i18.why": "6 times 150 is 900.\n900 shared by 100 is 9.\nAnd these 9 people will want even more.",
+  "theboxrunsempt.i19": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i19.why": "Promised: 6 times 360 is 2,160.\nIn the box: 1,200 less 200 is 1,000.\nMissing: 1,160.",
+  "theboxrunsempt.i20": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i20.why": "9 times 300 is 2,700.\n2,700 shared by 50 is 54.\nAnd these 54 people will want even more.",
+  "theboxrunsempt.i21": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i21.why": "Promised: 7 times 80 is 560.\nIn the box: 350 less 100 is 250.\nMissing: 310.",
+  "theboxrunsempt.i22": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i22.why": "5 times 300 is 1,500.\n1,500 shared by 50 is 30.\nAnd these 30 people will want even more.",
+  "theboxrunsempt.i23": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i23.why": "Promised: 7 times 70 is 490.\nIn the box: 350 less 200 is 150.\nMissing: 340.",
+  "theboxrunsempt.i24": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i24.why": "6 times 250 is 1,500.\n1,500 shared by 50 is 30.\nAnd these 30 people will want even more.",
+  "theboxrunsempt.i25": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i25.why": "Promised: 6 times 320 is 1,920.\nIn the box: 1,200 less 400 is 800.\nMissing: 1,120.",
+  "theboxrunsempt.i26": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i26.why": "6 times 100 is 600.\n600 shared by 50 is 12.\nAnd these 12 people will want even more.",
+  "theboxrunsempt.i27": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i27.why": "Promised: 7 times 180 is 1,260.\nIn the box: 700 less 200 is 500.\nMissing: 760.",
+  "theboxrunsempt.i28": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i28.why": "6 times 300 is 1,800.\n1,800 shared by 200 is 9.\nAnd these 9 people will want even more.",
+  "theboxrunsempt.i29": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i29.why": "Promised: 12 times 240 is 2,880.\nIn the box: 2,400 less 800 is 1,600.\nMissing: 1,280.",
+  "theboxrunsempt.i30": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i30.why": "3 times 100 is 300.\n300 shared by 50 is 6.\nAnd these 6 people will want even more.",
+  "theboxrunsempt.i31": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i31.why": "Promised: 12 times 180 is 2,160.\nIn the box: 1,200 less 200 is 1,000.\nMissing: 1,160.",
+  "theboxrunsempt.i32": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i32.why": "9 times 150 is 1,350.\n1,350 shared by 50 is 27.\nAnd these 27 people will want even more.",
+  "theboxrunsempt.i33": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i33.why": "Promised: 5 times 160 is 800.\nIn the box: 500 less 200 is 300.\nMissing: 500.",
+  "theboxrunsempt.i34": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i34.why": "4 times 250 is 1,000.\n1,000 shared by 200 is 5.\nAnd these 5 people will want even more.",
+  "theboxrunsempt.i35": "How many dollars are missing on the day of paying out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i35.why": "Promised: 9 times 140 is 1,260.\nIn the box: 900 less 300 is 600.\nMissing: 660.",
+  "theboxrunsempt.i36": "How many new people are needed to pay these out? Tap one. Then tap the check mark.",
+  "theboxrunsempt.i36.why": "6 times 300 is 1,800.\n1,800 shared by 100 is 18.\nAnd these 18 people will want even more."
+ }
+}

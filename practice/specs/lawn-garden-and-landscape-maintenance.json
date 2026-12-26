@@ -1,0 +1,830 @@
+{
+ "topic": "lawn-garden-and-landscape-maintenance",
+ "learner": "self",
+ "understand": {
+  "living": "a yard is alive: the right day depends on growth, weather and season, not only on the calendar",
+  "third": "never take off more than one third of the grass blade at once",
+  "deep": "water seldom and deep, so that roots grow down; about 1 inch a week with the rain counted",
+  "mulch": "2 to 4 inches keep damp in and weeds down, but a pile against a trunk rots the bark",
+  "who": "you look, measure, plan, rake and gather; mowing, spraying, ladders and digging have rules about age, training and calls"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "tells which yard jobs are for you, for a trained grown-up or for specialists"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "gives the reason for a rule of yard care and spots where it does not fit"
+  },
+  "year": {
+   "claim": "produce",
+   "does": "puts the steps of a yard job in order"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans a week for a yard from a list of notes"
+  }
+ },
+ "errors": {
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way around",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-yard-job",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "yard",
+    "groups": {
+     "y": "you",
+     "g": "a trained grown-up",
+     "t": "specialists"
+    },
+    "items": [
+     {
+      "t": "measure the grass in five places with a ruler, the mower in the shed",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "set out a straight-sided can and read how much rain fell",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "rake dry leaves off the grass, gloves on",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "draw a map that shows where the sun is at 9, 12 and 3",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "gather sticks and toys from the lawn long before the mower comes out",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "write down which plants look dry each morning",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "work out how many bags of mulch a bed needs",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "water a pot of herbs with a small can",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "keep the list of what was done in which month",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "carry empty plant pots to the shed",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "mow the grass with a push mower",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "clear wet grass out of the mower",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "fill the mower with gasoline",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "spray a weed killer that the label allows for this grass",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "cut finger-thin dead twigs with hand pruners from the ground",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "trim the edge of the lawn with a string trimmer",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "dig out a small shrub after the call to 811",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "cut the hedge at chest height with an electric trimmer",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "carry the leaking bottle of old lawn chemicals to the town's collection",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "pick up broken glass from the flower bed",
+      "g": "g",
+      "e": {
+       "y": "does-too-much",
+       "t": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "saw off a thick branch that hangs over the roof",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "free a branch that touches the power line",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "take out a wasp nest as big as a football",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "fell the dead tree beside the driveway",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "mend a gas pipe that a shovel has hit",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "cut the top of a tall tree",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "lift a fallen cable off the lawn",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "take down a large branch that has cracked and hangs by the bark",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "mark where the buried cables run",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "grind a tree stump out of the ground",
+      "g": "t",
+      "e": {
+       "y": "does-too-much",
+       "g": "does-too-much"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-this-rule",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The grass is 6 inches tall. The goal is 3 inches.",
+      "a": "To 4 inches",
+      "no": {
+       "To 3 inches, since that is the goal": "more-is-better",
+       "To 2 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lawn A gets 10 minutes of water each day. Lawn B gets one long soak a week. A dry month comes.",
+      "a": "B, its roots go deeper",
+      "no": {
+       "A, because it is used to water every day": "old-rule",
+       "Both are the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The label says half a cup for each 100 square feet. Dad takes two cups “so that it works”.",
+      "a": "More than the label says can do harm",
+      "no": {
+       "It is too little for a real effect": "more-is-better",
+       "Nothing, labels are only advice": "old-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A neighbor cuts the lawn as short as a carpet to mow less often.",
+      "a": "Weeds, because light reaches the soil",
+      "no": {
+       "Roots, because the leaves are gone": "does-not-know-it-yet",
+       "Nothing at all": "too-careful"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Mulch lies against a trunk like a volcano.",
+      "a": "It stays damp and rots",
+      "no": {
+       "It gets thicker and stronger under the pile": "more-is-better",
+       "It turns into soil": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A bed is 12 feet long and 4 feet wide. It gets 3 inches of mulch.",
+      "a": "12",
+      "no": {
+       "19": "wrong-number",
+       "144": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mulch comes in bags of 2 cubic feet. You need 12 cubic feet.",
+      "a": "6",
+      "no": {
+       "10": "wrong-number",
+       "24": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The can in the grass shows 1/4 inch after 20 minutes of sprinkler.",
+      "a": "80 minutes",
+      "no": {
+       "40 minutes": "wrong-number",
+       "25 minutes": "wrong-number"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "It rained 3/4 inch this week. The lawn needs about 1 inch.",
+      "a": "1/4 inch",
+      "no": {
+       "A full inch, rain does not count": "old-rule",
+       "3/4 inch": "wrong-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tim wants to dig a hole for a post, “only a foot deep”.",
+      "a": "An adult calls 811 and waits for the marks",
+      "no": {
+       "A quick test with the shovel, slowly": "stays-in-danger",
+       "A look at the grass for wires": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A sprayed lawn has a small flag on it. The grass looks dry. Your ball is on it.",
+      "a": "Leave it and read the flag with a grown-up",
+      "no": {
+       "Run across fast in shoes": "stays-in-danger",
+       "Pick it up with two fingers": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Water runs off the lawn into the street after ten minutes.",
+      "a": "Two short turns with an hour between",
+      "no": {
+       "Twice as much water at once": "more-is-better",
+       "No water until fall": "waits-too-long"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The grass is brown in a dry August. The blades break, but the base is still pale green.",
+      "a": "It is resting and may turn green again",
+      "no": {
+       "It is dead, so new grass must come today": "jumps-to-the-end",
+       "It needs more fertilizer now": "more-is-better"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A plant tag says “full sun”. The bed has shade from 11 on.",
+      "a": "A plant for part shade",
+      "no": {
+       "The same plant with more water": "treats-the-sign",
+       "The same plant with more fertilizer": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The dandelion is pulled off at the top. In two weeks it is back.",
+      "a": "The root stayed in the ground",
+      "no": {
+       "The leaves were pulled too slowly": "does-not-know-it-yet",
+       "Somebody planted a new one": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You do not know the vine on the fence. Its leaves come in threes.",
+      "a": "Hands off, and ask a grown-up",
+      "no": {
+       "Pull it out by the root with bare hands": "does-too-much",
+       "Smell it to find out": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A family has no yard. Their building has a strip of soil by the door.",
+      "a": "Ask who owns and looks after the strip",
+      "no": {
+       "Dig it up on Sunday morning": "does-too-much",
+       "Sow and tell nobody": "does-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Leaves lie on the lawn as thick as a blanket in November.",
+      "a": "The grass below gets no light",
+      "no": {
+       "The grass below grows twice as fast": "does-not-know-it-yet",
+       "Nothing, leaves weigh nothing": "waits-too-long"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The plan says “mow every Saturday”. It has not rained for four weeks, and the grass has not grown.",
+      "a": "Skip it until the grass grows",
+      "no": {
+       "Mow it, because a plan is a plan": "old-rule",
+       "Mow it twice as short, to save time": "more-is-better"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Soil test: “Phosphorus high. Add none.” The bag on sale is full of phosphorus.",
+      "a": "Another bag, or none",
+      "no": {
+       "This bag, because it is half price": "goes-by-price",
+       "Half of this bag": "wrong-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A child's toy lies in the grass. The mower is already running at the other end.",
+      "a": "The engine goes off first",
+      "no": {
+       "Somebody runs in and grabs it": "stays-in-danger",
+       "The mower goes around it, close by": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In spring the hedge has a bird on eggs in it. The trimmer is ready.",
+      "a": "After the young have left",
+      "no": {
+       "Today, but quietly": "does-too-much",
+       "Today, and move the nest": "does-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“More compost is always better,” says an uncle, and puts a foot of it on the bed.",
+      "a": "Too much can slow plants down",
+      "no": {
+       "A foot is just enough for every bed": "more-is-better",
+       "Compost has no effect": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two estimates to cut the lawn. One adds: “Insured. Clippings taken away.” It costs 10 dollars more.",
+      "a": "List what each price includes",
+      "no": {
+       "Take the lower number and be glad": "goes-by-price",
+       "Take the higher one, it must be better": "goes-by-price"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "jobs-in-order",
+   "can": "year",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "You gather sticks and toys.",
+       "Children and pets go indoors.",
+       "The engine starts.",
+       "The grass is cut.",
+       "The engine stops, and the blade stands still.",
+       "The children come out again."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "An adult calls 811.",
+       "The marks appear on the grass.",
+       "A hole is dug, as deep as the root ball.",
+       "The shrub is set in level with the ground.",
+       "Soil goes back around the roots.",
+       "The shrub gets a long drink.",
+       "Mulch goes around it, away from the stem."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "Rain softens the soil.",
+       "A grown-up names the weeds that are safe to touch.",
+       "You pull them with gloves, root and all.",
+       "The bed gets a layer of mulch.",
+       "The mulch keeps light from new seeds."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-a-week",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "notes": "grass 4 1/2 inches, goal 3; sticks everywhere; the can shows no rain for ten days",
+      "key": "you gather sticks before the mowing. A grown-up mows on a dry day before Thursday, down to 3 inches, which is one third. After Thursday 1/2 inch is still missing, so one long watering on the weekend"
+     },
+     {
+      "notes": "grass 2 1/2 inches, goal 3; weeds in the bed; two bags of mulch in the shed",
+      "key": "no mowing this week. Weeds come out after the rain, on Friday, when the soil is soft. Then the mulch goes on"
+     },
+     {
+      "notes": "a new tree is to be planted; nobody has called 811; the hose leaks",
+      "key": "the tree cannot go in this week, since the call comes at least three working days ahead. A grown-up calls on Monday. The hose is repaired meanwhile"
+     },
+     {
+      "notes": "a branch hangs over the wire; the lawn was sprayed on Sunday; grass 3 1/2 inches, goal 3",
+      "key": "a grown-up calls the power company today, and nobody goes under the branch. Everybody stays off the grass as long as the label says. Mowing can wait"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a real or an invented yard",
+   "setup": "notes about a yard on Monday: {notes} | rain is expected on Thursday, 1/2 inch",
+   "ask": "make a plan from Monday to Sunday: what, on which day, by whom | give a reason for each day | cross out one job that need not be done this week | compare: {key}",
+   "watch": [
+    {
+     "see": "If each job has a day, a person and a reason",
+     "means": "That is a plan, not a wish list.",
+     "next": "Ask what you would do if Thursday stays dry."
+    },
+    {
+     "see": "If you mow on Saturday because it is Saturday",
+     "means": "The grass does not know the day.",
+     "next": "Look at the height and at the rain."
+    },
+    {
+     "see": "If you gave yourself the mower",
+     "means": "Learning it takes an adult who teaches you and stays, and an age of at least 12.",
+     "next": "Give yourself the raking and the measuring."
+    },
+    {
+     "see": "If you found a job that can wait",
+     "means": "Good plans leave things out.",
+     "next": "Write the sign that would make it urgent."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | in a real yard: closed shoes, gloves, only plants that a grown-up has named as safe, hands washed after, look for ticks after tall grass"
+  }
+ ],
+ "left_out": {
+  "how to mow": "learned in person from an adult with the manual; rules stay in the lesson",
+  "choosing plants, soil and compost for a bed": "in garden-and-planting-basics"
+ },
+ "lines": {
+  "yard": "You are 12, and this has to be done in a yard. Who does it?",
+  "yard.y": "no engine, blade, chemical, ladder or digging, only looking, measuring, planning or light handwork",
+  "yard.g": "it needs an engine, a sharp tool, a spray or a shovel, and somebody who has learned it",
+  "yard.t": "wires, gas pipes, heavy wood, great height or wild stings are in play",
+  "yard.w1": "a ruler cannot hurt you while no engine is near",
+  "yard.w2": "you only read a number",
+  "yard.w3": "light work with a light rake",
+  "yard.w4": "paper, a pencil and a look at the shadows",
+  "yard.w5": "this keeps the blade from throwing them",
+  "yard.w6": "looking is the first half of the work",
+  "yard.w7": "length, width and depth are all you need",
+  "yard.w8": "a small can, no cord and no spray",
+  "yard.w9": "next year's plan starts with it",
+  "yard.w10": "light and with no edges",
+  "yard.w11": "a 12-year-old may learn it only from an adult who stays; the job stays a grown-up's until then",
+  "yard.w12": "engine off, blade still, spark plug wire or battery off, and a stick, never a hand",
+  "yard.w13": "outdoors, with a cool engine and no flame",
+  "yard.w14": "people and pets stay away until it is dry, and longer if the label says so",
+  "yard.w15": "sharp blades, gloves and eye protection",
+  "yard.w16": "the string throws stones as hard as a mower does",
+  "yard.w17": "first the marks for pipes and cables, then the shovel",
+  "yard.w18": "a moving blade and a cord",
+  "yard.w19": "gloves, the bottle upright, the label still on",
+  "yard.w20": "thick gloves and a hard box",
+  "yard.w21": "it is heavy, and nobody knows which way it falls",
+  "yard.w22": "only the power company goes near a line",
+  "yard.w23": "many stings can kill; a pest professional has the clothes for it",
+  "yard.w24": "tree workers use ropes and know where it will land",
+  "yard.w25": "everybody goes far away and calls 911 from there",
+  "yard.w26": "height and a chain saw together",
+  "yard.w27": "stay at least 35 feet away and call 911",
+  "yard.w28": "it can drop at any moment, so nobody walks below",
+  "yard.w29": "the call to 811 brings the people who know",
+  "yard.w30": "a big machine with teeth, run by trained people",
+  "rule.i1": "How far down may the first cut go?",
+  "rule.i1.why": "one third of 6 is 2, and 6 − 2 = 4; the rest comes some days later",
+  "rule.i2": "Which lawn copes better?",
+  "rule.i2.why": "roots grow where the soil is damp; a long soak reaches further down",
+  "rule.i3": "What is wrong?",
+  "rule.i3.why": "EPA: follow the label to the letter; twice as much does not work twice as well",
+  "rule.i4": "What grows better now?",
+  "rule.i4.why": "tall grass shades the soil, and many weed seeds need light",
+  "rule.i5": "What happens to the bark?",
+  "rule.i5.why": "extension offices say to keep mulch about 6 inches away from the trunk",
+  "rule.i6": "How many cubic feet?",
+  "rule.i6.why": "3 inches are 1/4 foot; 12 × 4 × 1/4 = 12",
+  "rule.i7": "How many bags?",
+  "rule.i7.why": "12 / 2 = 6",
+  "rule.i8": "How long for a whole inch?",
+  "rule.i8.why": "four times 1/4 inch is 1 inch, and 4 × 20 = 80",
+  "rule.i9": "What is left for the sprinkler?",
+  "rule.i9.why": "1 − 3/4 = 1/4",
+  "rule.i10": "What comes first?",
+  "rule.i10.why": "cables can lie shallow; the call is free and comes at least three working days ahead",
+  "rule.i11": "What do you do?",
+  "rule.i11.why": "the label says how long to stay off, and a look does not",
+  "rule.i12": "What is a better plan?",
+  "rule.i12.why": "the soil takes it in slowly; the pause lets it sink",
+  "rule.i13": "What is likely?",
+  "rule.i13.why": "many grasses rest in dry heat; fertilizer would push them at the wrong time",
+  "rule.i14": "What fits better there?",
+  "rule.i14.why": "water and food do not take the place of light",
+  "rule.i15": "Why?",
+  "rule.i15.why": "the long root pushes up new leaves; damp soil lets it come out whole",
+  "rule.i16": "What now?",
+  "rule.i16.why": "it may be poison ivy, which gives a bad rash, also when it is dead",
+  "rule.i17": "What is the first step to plant there?",
+  "rule.i17.why": "it belongs to somebody, and pipes may run below",
+  "rule.i18": "What happens if they stay?",
+  "rule.i18.why": "a thick, wet layer shuts out light and air",
+  "rule.i19": "What is right?",
+  "rule.i19.why": "the height decides, not the day",
+  "rule.i20": "What do you advise?",
+  "rule.i20.why": "what the plants do not need washes into streams",
+  "rule.i21": "What should happen?",
+  "rule.i21.why": "the blade throws things far; nobody walks on the grass while it runs",
+  "rule.i22": "What is the better day?",
+  "rule.i22.why": "many nests are protected by law, and a moved nest is mostly lost",
+  "rule.i23": "What does the extension office say?",
+  "rule.i23.why": "for a bed that is already in use, up to 1 inch a year is enough",
+  "rule.i24": "What is a fair way to compare?",
+  "rule.i24.why": "the two prices are for two different jobs",
+  "order1": "A grown-up mows; what happens around it?",
+  "order1.why": "the grass is empty before the engine starts and stays empty until the blade stands still",
+  "order2": "A shrub is planted",
+  "order2.why": "no shovel before the marks, and mulch last, on damp soil",
+  "order3": "Weeds under control by hand",
+  "order3.why": "soft soil lets go of the root; mulch only stops what has not come up yet"
+ },
+ "sources": [
+  "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/Lawnmower-Safety.aspx (from SAFETY-FACTS.md)",
+  "https://yardandgarden.extension.iastate.edu/how-to/tree-planting-basics",
+  "https://19january2025snapshot.epa.gov/pesticide-incidents/pesticide-safety-tips",
+  "https://extension.oregonstate.edu/catalog/em-9308-how-use-compost-gardens-landscapes",
+  "http://811beforeyoudig.com/ (a few business days ahead; the days differ by state)"
+ ]
+}

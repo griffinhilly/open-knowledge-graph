@@ -1,0 +1,1437 @@
+{
+ "topic": "financial-fraud-types-and-prevention",
+ "learner": "self",
+ "understand": {
+  "signs": "four signs (FTC): they PRETEND to be somebody you know, name a PROBLEM or a PRIZE, PRESSURE you to act at once, want you to PAY in a special way",
+  "slow": "the best defense is to stop and to check by your own way",
+  "gain": "high gain without risk is a sign of fraud; with a Ponzi scheme early people are paid with the money of new ones, until no new ones come",
+  "never": "no real office or bank tells you to move money to keep it safe, to pay with gift cards, or to read out a code",
+  "blame": "careful and clever people are cheated too; it is a crime and not the victim's fault",
+  "report": "paid or told something? call the bank or card company at once; US report: ReportFraud.ftc.gov",
+  "law": "US debit card, card lost or stolen: up to 50 dollars if reported within 2 business days, up to 500 later; credit card at most 50"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "names the sign in a message"
+  },
+  "gain": {
+   "claim": "explain",
+   "does": "says why a promise of gain cannot hold"
+  },
+  "next": {
+   "claim": "produce",
+   "does": "chooses the next step"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "shows with numbers that a scheme runs dry"
+  },
+  "warn": {
+   "claim": "transfer",
+   "does": "writes a warning that helps and does not blame"
+  }
+ },
+ "errors": {
+  "whichofthefour-as-a": {
+   "looks": "puts something else under \"they pretend\"",
+   "suggests": "may hear a trusted name in every message",
+   "next": "whose name do they borrow?"
+  },
+  "whichofthefour-as-b": {
+   "looks": "puts something else under \"a problem or a prize\"",
+   "suggests": "may have heard hurry in it",
+   "next": "is there news of trouble or of luck?"
+  },
+  "whichofthefour-as-c": {
+   "looks": "puts something else under \"pressure\"",
+   "suggests": "may have looked at the news",
+   "next": "does it give you no time, or forbid you to talk?"
+  },
+  "whichofthefour-as-d": {
+   "looks": "puts something else under \"pay in a special way\"",
+   "suggests": "may have heard only that money is wanted",
+   "next": "how should it be paid?"
+  },
+  "canthispromise-as-n": {
+   "looks": "puts something else under \"a sign of fraud\"",
+   "suggests": "may take each risk for a trick",
+   "next": "does it hide the risk, or name it?"
+  },
+  "canthispromise-as-r": {
+   "looks": "puts something else under \"a real thing with a risk\"",
+   "suggests": "may see an honest risk where none is named",
+   "next": "does it say openly that the money can shrink?"
+  },
+  "canthispromise-as-f": {
+   "looks": "puts something else under \"a clear agreement without gain magic\"",
+   "suggests": "may take a firm tone for a firm sum",
+   "next": "can you work out where the money comes from?"
+  },
+  "goes-along": {
+   "looks": "does what the message wants",
+   "suggests": "may be moved by hurry or a kind voice",
+   "next": "stop; nothing true is lost by waiting an hour"
+  },
+  "checks-by-their-way": {
+   "looks": "checks with the number or link they gave",
+   "suggests": "may think that any check is enough",
+   "next": "use a number you had before"
+  },
+  "keeps-quiet": {
+   "looks": "says nothing to anybody",
+   "suggests": "may be ashamed",
+   "next": "telling quickly can save money, and it is not your fault"
+  },
+  "blames-the-victim": {
+   "looks": "looks for the fault in the victim",
+   "suggests": "may think only careless people are cheated",
+   "next": "these people do this as a trade, every day"
+  },
+  "counts-only-the-promise": {
+   "looks": "gives what is promised",
+   "suggests": "may have stopped early",
+   "next": "what is in the box, and what is promised? compare"
+  },
+  "gives-what-is-there": {
+   "looks": "gives what is in the box",
+   "suggests": "may have answered another question",
+   "next": "how much is missing?"
+  },
+  "forgets-the-first-group": {
+   "looks": "leaves out one group",
+   "suggests": "may have lost a line",
+   "next": "everybody who paid in wants money back"
+  },
+  "forgets-what-was-taken": {
+   "looks": "leaves out what the organizer took",
+   "suggests": "may think that all is still there",
+   "next": "take it out of the box"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-four-signs",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichofthefour",
+    "groups": {
+     "a": "they pretend",
+     "b": "a problem or a prize",
+     "c": "pressure",
+     "d": "pay in a special way"
+    },
+    "items": [
+     {
+      "t": "“This is your bank's safety team speaking.”",
+      "g": "a",
+      "e": {
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Hello, it is me, your grandson. My voice sounds odd, I have a cold.”",
+      "g": "a",
+      "e": {
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“I am calling from the tax office.”",
+      "g": "a",
+      "e": {
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“We are the company that made your computer.”",
+      "g": "a",
+      "e": {
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“I am your new boss; write to me at this private address.”",
+      "g": "a",
+      "e": {
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Your school's office here, we need your parents' card.”",
+      "g": "a",
+      "e": {
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“I am from the power company, and here is my badge number.”",
+      "g": "a",
+      "e": {
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Somebody has used your account for a crime.”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“You have won a car!”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“There is a virus on your phone.”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“An unknown uncle has left you two million dollars.”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Your package is stuck at the border.”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“You were chosen out of 9,000 for a free trip.”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“You still owe a fine from last year.”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“You may collect a prize of 1,000 dollars.”",
+      "g": "b",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "c": "whichofthefour-as-c",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“You have ten minutes left.”",
+      "g": "c",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Do not hang up, whatever you do.”",
+      "g": "c",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Tell nobody at the bank why you are taking out the money.”",
+      "g": "c",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“If you ask others first, the chance is gone.”",
+      "g": "c",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“It must be done before the doors close today.”",
+      "g": "c",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Stay on the line while you walk to the shop.”",
+      "g": "c",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Decide now. I will not call again.”",
+      "g": "c",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "d": "whichofthefour-as-d"
+      }
+     },
+     {
+      "t": "“Buy gift cards and read me the numbers on the back.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     },
+     {
+      "t": "“Send it by wire transfer; a card is not possible.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     },
+     {
+      "t": "“We take payment only in cryptocurrency.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     },
+     {
+      "t": "“Put the cash into a box and mail it to this street.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     },
+     {
+      "t": "“Use the payment app, and mark it as a gift to a friend.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     },
+     {
+      "t": "“Here is a check for 900. Keep 100 and send us 800 back.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     },
+     {
+      "t": "“Pay the fine with a prepaid card, nothing else.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     },
+     {
+      "t": "“Send the money in digital coins to this code.”",
+      "g": "d",
+      "e": {
+       "a": "whichofthefour-as-a",
+       "b": "whichofthefour-as-b",
+       "c": "whichofthefour-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "can-this-promise-hold",
+   "can": "gain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "canthispromise",
+    "groups": {
+     "n": "a sign of fraud",
+     "r": "a real thing with a risk",
+     "f": "a clear agreement without gain magic"
+    },
+    "items": [
+     {
+      "t": "“Ten percent every week, guaranteed, no risk.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“You earn when three friends join, and more when they bring friends.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“How we do it is secret, but no one has ever lost a cent.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“Pay a fee of 200 first, then the loan of 10,000 is yours.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“Your money doubles by Friday; look how happy these people are.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“You cannot take it out just now, but if you add 500, everything will be free again.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“A famous actor made millions with it; the video proves it.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“For a small fee we get back the money that others stole from you.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“Nobody can lose here. We pay 5% each day.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“Bring in two new members, and your first payment comes on Monday.”",
+      "g": "n",
+      "e": {
+       "r": "canthispromise-as-r",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“The value of this fund can fall as well as rise.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“If the harvest is bad, the shares in this farm pay nothing.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“Whoever backs our band may never see the money again.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“This share cost 40 last year; today it is 31.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“The loan to the small shop may not be paid back; that is why the interest is higher.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“We hope for a profit, but the last two years brought a loss.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“Old coins are fun to collect; nobody knows what they will bring.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“A new business: about half do not last five years, says the leaflet.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“The price of this metal has gone up and down for years.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“If the film finds no audience, those who paid for it get nothing.”",
+      "g": "r",
+      "e": {
+       "n": "canthispromise-as-n",
+       "f": "canthispromise-as-f"
+      }
+     },
+     {
+      "t": "“12 dollars for each hour you water the plants, paid on Saturday.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“The bank adds 2% a year to this account, as the contract says.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“You lend me 50 dollars today; I give back 50 on the first.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“Bring the bottles back, and you get 10 cents for each.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“If the package is late, you get the postage back.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“Your class sold 80 cakes at 2 dollars; that is 160.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“The club pays half of the train ticket if you hand in the receipt.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“Work on Sunday brings one and a half times the hourly pay.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“You rent out your bike for 8 dollars a day, paid when it comes back.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     },
+     {
+      "t": "“The library gives the deposit of 10 dollars back when you return the key.”",
+      "g": "f",
+      "e": {
+       "n": "canthispromise-as-n",
+       "r": "canthispromise-as-r"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-now",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatnow",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A classmate is told in a chat: “Pay 50, or I will show the pictures.”",
+      "a": "not pay, keep the messages, tell an adult",
+      "no": {
+       "pay once, so that it surely comes to an end": "goes-along",
+       "tell nobody, since it is so embarrassing": "keeps-quiet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An offer reads: “Pay with the app, then I will send the tickets.” The seller is a stranger.",
+      "a": "It is like cash: hard to get back.",
+      "no": {
+       "Apps are slower than letters are.": "goes-along",
+       "It is not, apps check each seller.": "goes-along"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Your account is in danger. Move your money to this safe account.”",
+      "a": "They never ask for that.",
+      "no": {
+       "They ask only by phone, not by mail.": "goes-along",
+       "They ask if it is urgent.": "goes-along"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A caller knows Ida's name, street and bank.",
+      "a": "hang up, then call the number on her card",
+      "no": {
+       "ask for the number of his boss": "checks-by-their-way",
+       "ask what else he knows": "checks-by-their-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Malik sent gift card numbers to a stranger an hour ago.",
+      "a": "call the card company, with card and receipt",
+      "no": {
+       "send another card, to get it all back": "goes-along",
+       "delete the chat, out of shame": "keeps-quiet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A shop on the web sells the new phone at a tenth of the price.",
+      "a": "Why would anybody sell so cheaply?",
+      "no": {
+       "Quick, before others see it.": "goes-along",
+       "The pictures look real, so it is safe.": "goes-along"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Somebody from a chat, never met, needs 300 dollars for a hospital.",
+      "a": "send nothing and talk to somebody you trust",
+      "no": {
+       "send half of it, that is a fair middle": "goes-along",
+       "ask for a photo of the hospital": "checks-by-their-way"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A check for 900 came for a sold guitar worth 700. The buyer wants 200 back.",
+      "a": "The check may turn out to be false later.",
+      "no": {
+       "The guitar is worth more than 700 dollars.": "goes-along",
+       "There is none, he made a small mistake.": "goes-along"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The false caller got the code from Rosa's phone.",
+      "a": "She calls her bank and changes the password.",
+      "no": {
+       "She waits to see whether anything is missing.": "keeps-quiet",
+       "She calls him back and asks for the code.": "checks-by-their-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A classmate offers 20 dollars to use Ben's bank account for one payment.",
+      "a": "Ben may be helping to move stolen money.",
+      "no": {
+       "20 dollars is too little; it should be 50.": "goes-along",
+       "None, it is only one payment.": "goes-along"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An uncle lost 4,000 dollars. A cousin says: “How stupid.”",
+      "a": "help with calls and reports",
+      "no": {
+       "a list of his mistakes": "blames-the-victim",
+       "silence, so he forgets it": "keeps-quiet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Where is a fraud reported in the US?",
+      "a": "ReportFraud.ftc.gov",
+      "no": {
+       "the page in the false message": "checks-by-their-way",
+       "nowhere, the money is gone": "keeps-quiet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A debit card was stolen on Monday. The owner notices it on Wednesday.",
+      "a": "right away, within two business days",
+      "no": {
+       "at the end of the month": "keeps-quiet",
+       "after the second statement": "keeps-quiet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A message says that a fine must be paid by phone within the hour.",
+      "a": "It stops people from checking.",
+      "no": {
+       "It shows that the office is well run.": "goes-along",
+       "It makes the fine smaller.": "goes-along"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Vera checks a caller with the number that he sent her. A friendly voice confirms it.",
+      "a": "The number may belong to his helper.",
+      "no": {
+       "Friendly voices are never honest.": "blames-the-victim",
+       "None, two people said the same.": "checks-by-their-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A charity calls after a flood and wants money by gift card.",
+      "a": "look up the group himself and give there",
+      "no": {
+       "buy the card but only for ten dollars": "goes-along",
+       "ask the caller if the flood is real": "checks-by-their-way"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A helper on the phone wants to steer Jan's computer to remove a virus.",
+      "a": "He hangs up and lets nobody in.",
+      "no": {
+       "He lets him in and watches closely.": "goes-along",
+       "He asks for the name of the virus.": "checks-by-their-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A job on the web: first pay 150 for the training papers.",
+      "a": "A job pays you, not the other way round.",
+      "no": {
+       "150 is too cheap for good training papers.": "goes-along",
+       "Nothing, each job costs something.": "goes-along"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two people were cheated: a judge and a student.",
+      "a": "It can happen to anybody.",
+      "no": {
+       "Judges are not clever.": "blames-the-victim",
+       "Students should not own phones.": "blames-the-victim"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The victim gets a call: “We are lawyers. For 300 we bring your money back.”",
+      "a": "very likely the next trick",
+      "no": {
+       "a service of the state": "goes-along",
+       "a fair price for such work": "goes-along"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A text from Mom's number: “I lost my card, send me the code.” Mom is at work.",
+      "a": "She calls her mother and hears her voice.",
+      "no": {
+       "She sends it, since the number is right.": "goes-along",
+       "She answers by text: “Is it you?”": "checks-by-their-way"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A page shows 5,000 happy comments about a coin.",
+      "a": "little; comments can be bought",
+      "no": {
+       "much, so many cannot be wrong": "goes-along",
+       "much, if they have photos": "goes-along"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A letter says that Theo has won a contest he never entered. It asks for a fee to send the prize.",
+      "a": "He never took part.",
+      "no": {
+       "The letter has a stamp.": "goes-along",
+       "The fee is a round number.": "goes-along"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Nora is not sure whether the mail is real. Her brother says: “Wait a day.”",
+      "a": "almost always nothing",
+      "no": {
+       "the whole prize, most likely": "goes-along",
+       "her account, at midnight": "goes-along"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-box-runs-empty",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "theboxrunsempt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "9 people pay in $50 each. The organizer promises everybody $80 back, does nothing with the money, and keeps $50 for himself.",
+      "a": "$320",
+      "no": {
+       "$720": "counts-only-the-promise",
+       "$450": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "4 people are to get $300 each. The box is empty. New people pay in $50 each.",
+      "a": "24",
+      "no": {
+       "4": "forgets-the-first-group",
+       "20": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "10 people pay in $50 each. The organizer promises everybody $70 back, does nothing with the money, and keeps $50 for himself.",
+      "a": "$250",
+      "no": {
+       "$700": "counts-only-the-promise",
+       "$450": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "8 people are to get $150 each. The box is empty. New people pay in $50 each.",
+      "a": "24",
+      "no": {
+       "8": "forgets-the-first-group",
+       "16": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "7 people pay in $100 each. The organizer promises everybody $200 back, does nothing with the money, and keeps $500 for himself.",
+      "a": "$1,200",
+      "no": {
+       "$700": "forgets-what-was-taken",
+       "$200": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "9 people are to get $100 each. The box is empty. New people pay in $50 each.",
+      "a": "18",
+      "no": {
+       "9": "forgets-the-first-group",
+       "2": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "12 people pay in $100 each. The organizer promises everybody $150 back, does nothing with the money, and keeps $400 for himself.",
+      "a": "$1,000",
+      "no": {
+       "$1,800": "counts-only-the-promise",
+       "$1,200": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "6 people are to get $75 each. The box is empty. New people pay in $50 each.",
+      "a": "9",
+      "no": {
+       "6": "forgets-the-first-group",
+       "3": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "11 people pay in $200 each. The organizer promises everybody $320 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$1,520",
+      "no": {
+       "$1,320": "forgets-what-was-taken",
+       "$2,200": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "8 people are to get $250 each. The box is empty. New people pay in $200 each.",
+      "a": "10",
+      "no": {
+       "2": "forgets-the-first-group",
+       "8": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "9 people pay in $50 each. The organizer promises everybody $90 back, does nothing with the money, and keeps $50 for himself.",
+      "a": "$410",
+      "no": {
+       "$360": "forgets-what-was-taken",
+       "$400": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "4 people are to get $250 each. The box is empty. New people pay in $100 each.",
+      "a": "10",
+      "no": {
+       "4": "forgets-the-first-group",
+       "6": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "7 people pay in $200 each. The organizer promises everybody $280 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$760",
+      "no": {
+       "$1,960": "counts-only-the-promise",
+       "$1,400": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "4 people are to get $300 each. The box is empty. New people pay in $200 each.",
+      "a": "6",
+      "no": {
+       "4": "forgets-the-first-group",
+       "2": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "10 people pay in $100 each. The organizer promises everybody $160 back, does nothing with the money, and keeps $100 for himself.",
+      "a": "$700",
+      "no": {
+       "$1,600": "counts-only-the-promise",
+       "$900": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "3 people are to get $300 each. The box is empty. New people pay in $50 each.",
+      "a": "18",
+      "no": {
+       "3": "forgets-the-first-group",
+       "15": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "5 people pay in $50 each. The organizer promises everybody $90 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$400",
+      "no": {
+       "$50": "gives-what-is-there",
+       "$250": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "6 people are to get $150 each. The box is empty. New people pay in $100 each.",
+      "a": "9",
+      "no": {
+       "3": "forgets-the-first-group",
+       "6": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "6 people pay in $200 each. The organizer promises everybody $360 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$1,160",
+      "no": {
+       "$2,160": "counts-only-the-promise",
+       "$1,200": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "9 people are to get $300 each. The box is empty. New people pay in $50 each.",
+      "a": "54",
+      "no": {
+       "9": "forgets-the-first-group",
+       "45": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "7 people pay in $50 each. The organizer promises everybody $80 back, does nothing with the money, and keeps $100 for himself.",
+      "a": "$310",
+      "no": {
+       "$560": "counts-only-the-promise",
+       "$350": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "5 people are to get $300 each. The box is empty. New people pay in $50 each.",
+      "a": "30",
+      "no": {
+       "25": "forgets-the-first-group",
+       "6": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "7 people pay in $50 each. The organizer promises everybody $70 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$340",
+      "no": {
+       "$140": "forgets-what-was-taken",
+       "$490": "counts-only-the-promise"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "6 people are to get $250 each. The box is empty. New people pay in $50 each.",
+      "a": "30",
+      "no": {
+       "24": "forgets-the-first-group",
+       "6": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "6 people pay in $200 each. The organizer promises everybody $320 back, does nothing with the money, and keeps $400 for himself.",
+      "a": "$1,120",
+      "no": {
+       "$1,920": "counts-only-the-promise",
+       "$1,200": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "6 people are to get $100 each. The box is empty. New people pay in $50 each.",
+      "a": "12",
+      "no": {
+       "6": "forgets-the-first-group",
+       "2": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "7 people pay in $100 each. The organizer promises everybody $180 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$760",
+      "no": {
+       "$1,260": "counts-only-the-promise",
+       "$700": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "6 people are to get $300 each. The box is empty. New people pay in $200 each.",
+      "a": "9",
+      "no": {
+       "6": "forgets-the-first-group",
+       "3": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "12 people pay in $200 each. The organizer promises everybody $240 back, does nothing with the money, and keeps $800 for himself.",
+      "a": "$1,280",
+      "no": {
+       "$480": "forgets-what-was-taken",
+       "$2,880": "counts-only-the-promise"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "3 people are to get $100 each. The box is empty. New people pay in $50 each.",
+      "a": "6",
+      "no": {
+       "3": "forgets-the-first-group",
+       "2": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "12 people pay in $100 each. The organizer promises everybody $180 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$1,160",
+      "no": {
+       "$2,160": "counts-only-the-promise",
+       "$1,200": "gives-what-is-there"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "9 people are to get $150 each. The box is empty. New people pay in $50 each.",
+      "a": "27",
+      "no": {
+       "18": "forgets-the-first-group",
+       "3": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "5 people pay in $100 each. The organizer promises everybody $160 back, does nothing with the money, and keeps $200 for himself.",
+      "a": "$500",
+      "no": {
+       "$300": "forgets-what-was-taken",
+       "$800": "counts-only-the-promise"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "4 people are to get $250 each. The box is empty. New people pay in $200 each.",
+      "a": "5",
+      "no": {
+       "4": "forgets-the-first-group",
+       "1": "forgets-the-first-group"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "9 people pay in $100 each. The organizer promises everybody $140 back, does nothing with the money, and keeps $300 for himself.",
+      "a": "$660",
+      "no": {
+       "$600": "gives-what-is-there",
+       "$1,260": "counts-only-the-promise"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "6 people are to get $300 each. The box is empty. New people pay in $100 each.",
+      "a": "18",
+      "no": {
+       "6": "forgets-the-first-group",
+       "12": "forgets-the-first-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-poster-that-helps",
+   "can": "warn",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "older neighbors who get calls about a grandchild in trouble",
+      "k": "one sentence to say: “I will call you back,” and then the old number of the family"
+     },
+     {
+      "w": "people who look for a first job on the web",
+      "k": "a job pays you; no fee, no lending of your account"
+     },
+     {
+      "w": "players who are offered free coins for signing in",
+      "k": "type the password only on the page you opened yourself"
+     },
+     {
+      "w": "people who were already cheated once",
+      "k": "whoever offers to bring the money back for a fee is the next cheat; reporting is free"
+     }
+    ]
+   },
+   "materials": "paper and pens, or a blank page",
+   "setup": "for whom: {w}",
+   "ask": "write one line that names the sign | write one line that says what to do in the first minute | write where to report: in the US ReportFraud.ftc.gov | strike each word that blames | read it aloud in ten seconds; if you need longer, cut | compare: {k}",
+   "watch": [
+    {
+     "see": "your poster says: do not be stupid",
+     "means": "then nobody who was cheated will ask for help",
+     "next": "write what to do, not what people are"
+    },
+    {
+     "see": "it only describes the trick",
+     "means": "a reader then knows it but not what to do",
+     "next": "add one act: hang up, call back, ask somebody"
+    },
+    {
+     "see": "it says: check whether it is real",
+     "means": "how? many would ask the caller",
+     "next": "name the own way: the number on the card"
+    },
+    {
+     "see": "something like this has happened to you or at home",
+     "means": "it is a crime, and not your fault",
+     "next": "tell a parent or another adult you trust today; call the bank or card company at once"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | show how to notice and stop a trick; do not write a script for one"
+  }
+ ],
+ "left_out": {
+  "after data are stolen: freeze, reports, plan": "identity-theft-and-financial-security-protection",
+  "false messages for younger learners": "phishing-and-scams",
+  "how a fraud is set up": "left out on purpose"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-avoid-scam",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards",
+  "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/"
+ ],
+ "lines": {
+  "whichofthefour": "which sign is clearest in this line?",
+  "whichofthefour.a": "the line uses a trusted name or office",
+  "whichofthefour.b": "the line brings bad or wonderful news to stir you up",
+  "whichofthefour.c": "the line takes away time or somebody to ask",
+  "whichofthefour.d": "the line names a way of paying that is hard to get back",
+  "canthispromise": "what do you know about this promise of money?",
+  "canthispromise.n": "it promises gain without risk, asks for a fee first, pays only for new people, or hides what is done with the money",
+  "canthispromise.r": "it says openly that the money can shrink",
+  "canthispromise.f": "the sum follows from a contract or from work, and can be checked",
+  "whatnow.i1": "What is the best first step?",
+  "whatnow.i1.why": "who pays is asked again; it is a crime, and the one who is threatened is not at fault",
+  "whatnow.i2": "Why is this way of paying a risk?",
+  "whatnow.i2.why": "such apps are made for people who know each other; a credit card gives more protection",
+  "whatnow.i3": "What is true about real banks?",
+  "whatnow.i3.why": "money moved to a “safe” account goes to the thief",
+  "whatnow.i4": "How can she check?",
+  "whatnow.i4.why": "he may have bought these facts; the number on the card he cannot change",
+  "whatnow.i5": "What first?",
+  "whatnow.i5.why": "sometimes the money can still be stopped; the chat is proof",
+  "whatnow.i6": "What is the most sensible thought?",
+  "whatnow.i6.why": "pictures can be copied; a price that makes no sense is a warning",
+  "whatnow.i7": "What helps most?",
+  "whatnow.i7.why": "people who cheat build trust for weeks; a photo proves nothing",
+  "whatnow.i8": "What is the trap?",
+  "whatnow.i8.why": "the bank can take the 900 back weeks later; the 200 are gone",
+  "whatnow.i9": "What now?",
+  "whatnow.i9.why": "with the code he may already be inside; minutes count",
+  "whatnow.i10": "What is the danger?",
+  "whatnow.i10.why": "whoever lends an account can get into trouble with the law",
+  "whatnow.i11": "What would help the uncle more?",
+  "whatnow.i11.why": "shame keeps people from reporting, and time counts",
+  "whatnow.i12": "Choose the official place.",
+  "whatnow.i12.why": "the report helps to find patterns and to warn others",
+  "whatnow.i13": "In the US, when is the possible loss by law smallest, counted from the day you notice?",
+  "whatnow.i13.why": "up to 50 dollars then; up to 500 later; after 60 days it can be everything",
+  "whatnow.i14": "What does the hurry do?",
+  "whatnow.i14.why": "real offices write letters and give time",
+  "whatnow.i15": "What is the mistake?",
+  "whatnow.i15.why": "a check counts only if the way is her own",
+  "whatnow.i16": "How can Lars still help?",
+  "whatnow.i16.why": "the flood may be real and the caller false",
+  "whatnow.i17": "What is right?",
+  "whatnow.i17.why": "nobody can see from outside that a computer is ill",
+  "whatnow.i18": "What is odd?",
+  "whatnow.i18.why": "whoever asks for money before the work often vanishes with it",
+  "whatnow.i19": "What does this show?",
+  "whatnow.i19.why": "the tricks work on hurry, fear and trust, and everybody has those",
+  "whatnow.i20": "What is this?",
+  "whatnow.i20.why": "lists of victims are sold; whoever wants money first is not a helper",
+  "whatnow.i21": "What does Pia do?",
+  "whatnow.i21.why": "a number can be faked and a phone stolen; the text would reach the same person",
+  "whatnow.i22": "What are they worth?",
+  "whatnow.i22.why": "nobody knows who wrote them",
+  "whatnow.i23": "What is the plainest sign?",
+  "whatnow.i23.why": "nobody wins where they did not play",
+  "whatnow.i24": "What does waiting cost her?",
+  "whatnow.i24.why": "what is true today is true tomorrow; only a cheat needs the hurry",
+  "theboxrunsempt.i1": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i1.why": "promised: 9 times 80 is 720; in the box: 450 less 50 is 400; missing: 320",
+  "theboxrunsempt.i2": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i2.why": "4 times 300 is 1,200; shared by 50 is 24; and these 24 people will want even more",
+  "theboxrunsempt.i3": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i3.why": "promised: 10 times 70 is 700; in the box: 500 less 50 is 450; missing: 250",
+  "theboxrunsempt.i4": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i4.why": "8 times 150 is 1,200; shared by 50 is 24; and these 24 people will want even more",
+  "theboxrunsempt.i5": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i5.why": "promised: 7 times 200 is 1,400; in the box: 700 less 500 is 200; missing: 1,200",
+  "theboxrunsempt.i6": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i6.why": "9 times 100 is 900; shared by 50 is 18; and these 18 people will want even more",
+  "theboxrunsempt.i7": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i7.why": "promised: 12 times 150 is 1,800; in the box: 1,200 less 400 is 800; missing: 1,000",
+  "theboxrunsempt.i8": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i8.why": "6 times 75 is 450; shared by 50 is 9; and these 9 people will want even more",
+  "theboxrunsempt.i9": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i9.why": "promised: 11 times 320 is 3,520; in the box: 2,200 less 200 is 2,000; missing: 1,520",
+  "theboxrunsempt.i10": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i10.why": "8 times 250 is 2,000; shared by 200 is 10; and these 10 people will want even more",
+  "theboxrunsempt.i11": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i11.why": "promised: 9 times 90 is 810; in the box: 450 less 50 is 400; missing: 410",
+  "theboxrunsempt.i12": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i12.why": "4 times 250 is 1,000; shared by 100 is 10; and these 10 people will want even more",
+  "theboxrunsempt.i13": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i13.why": "promised: 7 times 280 is 1,960; in the box: 1,400 less 200 is 1,200; missing: 760",
+  "theboxrunsempt.i14": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i14.why": "4 times 300 is 1,200; shared by 200 is 6; and these 6 people will want even more",
+  "theboxrunsempt.i15": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i15.why": "promised: 10 times 160 is 1,600; in the box: 1,000 less 100 is 900; missing: 700",
+  "theboxrunsempt.i16": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i16.why": "3 times 300 is 900; shared by 50 is 18; and these 18 people will want even more",
+  "theboxrunsempt.i17": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i17.why": "promised: 5 times 90 is 450; in the box: 250 less 200 is 50; missing: 400",
+  "theboxrunsempt.i18": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i18.why": "6 times 150 is 900; shared by 100 is 9; and these 9 people will want even more",
+  "theboxrunsempt.i19": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i19.why": "promised: 6 times 360 is 2,160; in the box: 1,200 less 200 is 1,000; missing: 1,160",
+  "theboxrunsempt.i20": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i20.why": "9 times 300 is 2,700; shared by 50 is 54; and these 54 people will want even more",
+  "theboxrunsempt.i21": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i21.why": "promised: 7 times 80 is 560; in the box: 350 less 100 is 250; missing: 310",
+  "theboxrunsempt.i22": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i22.why": "5 times 300 is 1,500; shared by 50 is 30; and these 30 people will want even more",
+  "theboxrunsempt.i23": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i23.why": "promised: 7 times 70 is 490; in the box: 350 less 200 is 150; missing: 340",
+  "theboxrunsempt.i24": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i24.why": "6 times 250 is 1,500; shared by 50 is 30; and these 30 people will want even more",
+  "theboxrunsempt.i25": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i25.why": "promised: 6 times 320 is 1,920; in the box: 1,200 less 400 is 800; missing: 1,120",
+  "theboxrunsempt.i26": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i26.why": "6 times 100 is 600; shared by 50 is 12; and these 12 people will want even more",
+  "theboxrunsempt.i27": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i27.why": "promised: 7 times 180 is 1,260; in the box: 700 less 200 is 500; missing: 760",
+  "theboxrunsempt.i28": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i28.why": "6 times 300 is 1,800; shared by 200 is 9; and these 9 people will want even more",
+  "theboxrunsempt.i29": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i29.why": "promised: 12 times 240 is 2,880; in the box: 2,400 less 800 is 1,600; missing: 1,280",
+  "theboxrunsempt.i30": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i30.why": "3 times 100 is 300; shared by 50 is 6; and these 6 people will want even more",
+  "theboxrunsempt.i31": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i31.why": "promised: 12 times 180 is 2,160; in the box: 1,200 less 200 is 1,000; missing: 1,160",
+  "theboxrunsempt.i32": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i32.why": "9 times 150 is 1,350; shared by 50 is 27; and these 27 people will want even more",
+  "theboxrunsempt.i33": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i33.why": "promised: 5 times 160 is 800; in the box: 500 less 200 is 300; missing: 500",
+  "theboxrunsempt.i34": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i34.why": "4 times 250 is 1,000; shared by 200 is 5; and these 5 people will want even more",
+  "theboxrunsempt.i35": "How many dollars are missing on the day of paying out?",
+  "theboxrunsempt.i35.why": "promised: 9 times 140 is 1,260; in the box: 900 less 300 is 600; missing: 660",
+  "theboxrunsempt.i36": "How many new people are needed to pay these out?",
+  "theboxrunsempt.i36.why": "6 times 300 is 1,800; shared by 100 is 18; and these 18 people will want even more"
+ }
+}

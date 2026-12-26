@@ -1,0 +1,175 @@
+{
+ "title": "Water heaters: heat, supply and safety",
+ "intro": "You are learning where hot water comes from and what keeps the heater safe. You read, note and tell; a plumber does the work.",
+ "errors": {
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "too-careful": {
+   "means": "You may be seeing danger in each thing about the house.",
+   "next": "Ask: does anybody climb, open or touch something here?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "bought-once-means-for-ever": {
+   "means": "You may think that one purchase settles the matter for good.",
+   "next": "Ask: what wears out, clogs or runs down here?"
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": {
+  "note-plumber-or-out": {
+   "title": "Note, tell or get out?",
+   "about": "This checks that you can sort signs by how fast people must act."
+  },
+  "hot-water-reasons": {
+   "title": "Hot water reasons",
+   "about": "This checks that you can reason about heat, supply, safety and cost."
+  },
+  "heater-passport": {
+   "title": "The heater passport",
+   "materials": "paper and pencil",
+   "setup": "A photo and its label, in words:\n{heater}",
+   "say": "Draw a passport: fuel, tank or tankless, size, year, setting, relief pipe, last service.\nFill in what you know. Put a question mark where you do not.\nMark one thing that is fine, one that needs a grown-up and one for a plumber.\nCompare: {key}.\nHow old is it this year, and what does that mean?\nLast, write the two reasons for which everybody would leave the home.",
+   "watch": [
+    {
+     "see": "If you treat gas and electric alike:",
+     "means": "Only what burns makes exhaust.",
+     "next": "Write the fuel first."
+    },
+    {
+     "see": "If a question mark feels like a mistake:",
+     "means": "It is the most useful line.",
+     "next": "Make it a question for the plumber."
+    },
+    {
+     "see": "If you miss the paint can:",
+     "means": "Danger can stand beside the machine.",
+     "next": "Look at what is within a step of it."
+    },
+    {
+     "see": "If you want to open the heater to see more:",
+     "means": "Inside are flame, current and scalding water.",
+     "next": "Stay with the label, which tells you enough."
+    }
+   ],
+   "safety": "Use a described photo. Nobody touches a valve, pipe or dial.\nCarbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.\nGas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.",
+   "values": {
+    "fuel gas, older than the usual 10 to 15 years or close to it: plan a new one; a grown-up moves the paint can": "the fuel is gas, and the age is near or past the usual 10 to 15 years. Plan a new one, and a grown-up moves the paint can",
+    "too hot at the tap: a grown-up has it lowered; cold water first until then": "too hot at the tap, so a grown-up has it lowered, and until then cold water goes on first",
+    "service is years ago: ask a plumber; no tank, so no store": "the service was years ago, so ask a plumber, and with no tank there is no store",
+    "exhaust may come back: a grown-up turns the heater off and calls a plumber today; an alarm sounds: everybody out": "exhaust may come back, so a grown-up turns the heater off and calls a plumber today, and if an alarm sounds everybody gets out"
+   }
+  },
+  "hot-water-plan": {
+   "title": "A hot water morning",
+   "materials": "paper and pencil",
+   "setup": "A home and its hot water:\n{home}.",
+   "say": "Work out what is wanted and what is there. Then check: {sum}.\nMake a plan for the morning with times and names.\nChange it so that nobody gets cold water, without making the water hotter.\nWrite why hotter is the wrong answer. At 140 degrees Fahrenheit, 60 Celsius, water burns skin in seconds.\nLast, which single change saves the most hot water?",
+   "watch": [
+    {
+     "see": "If you turn the setting up:",
+     "means": "It stretches the water and burns people.",
+     "next": "Move times or shorten showers."
+    },
+    {
+     "see": "If you give a tankless home a tank sum:",
+     "means": "Tankless counts per minute, not per morning.",
+     "next": "Ask what runs at the same time."
+    },
+    {
+     "see": "If your plan cuts one person’s shower to nothing:",
+     "means": "The numbers fit, but the people do not.",
+     "next": "Share it out."
+    }
+   ],
+   "safety": "Work with numbers only. The setting is not touched.",
+   "values": {
+    "4 showers are 40: the dishes must wait, or showers get shorter": "4 showers are 40, so the dishes must wait or showers get shorter",
+    "36 are wanted, 30 are there: one waits until it is heated again": "36 are wanted and 30 are there, so one person waits until it is heated again",
+    "2 and 3 are 5: not at once; two showers at once just fit": "2 and 3 are 5, so not at once, though two showers at once just fit",
+    "5 showers are 40: the bath needs 10 more than is left": "5 showers are 40, so the bath needs 10 more than is left"
+   }
+  }
+ },
+ "lines": {
+  "heat": "What does this call for? Tap one. Then tap the check mark.",
+  "heat.o": "Gas or carbon monoxide may be in the air: people first, then the call.",
+  "heat.p": "Something is failing. Tell a grown-up, who calls a plumber the same day. You touch no valve or pipe.",
+  "heat.n": "That is how a sound heater looks, sounds or is set.",
+  "heat.w1": "Feeling better outside points to carbon monoxide; go out and stay out.",
+  "heat.w2": "Soot can mean that exhaust comes back into the home. The heater stays off until a plumber has mended it. If an alarm sounds, everybody gets out.",
+  "heat.w3": "Then the tank has lost its last way out.",
+  "heat.w4": "Good insulation keeps the heat in.",
+  "tank.q1": "Does the hot water last longer? Tap one. Then tap the check mark.",
+  "tank.q1.why": "Less hot and more cold go into the shower. The price is water at every tap that burns in six seconds.",
+  "tank.q2": "And 130 degrees? Tap one. Then tap the check mark.",
+  "tank.q2.why": "The time grows quickly as the water gets cooler. At 120 it is about five minutes. Children burn faster.",
+  "tank.q3": "Which one counts? Tap one. Then tap the check mark.",
+  "tank.q3.why": "A dial can be wrong. A grown-up lowers the setting and measures again hours later.",
+  "tank.q4": "How many full hot showers are in the tank? Tap one. Then tap the check mark.",
+  "tank.q4.why": "3 times 12 is 36. The fourth would need 48 gallons in all.",
+  "tank.q5": "How long does it last if nothing is heated meanwhile? Tap one. Then tap the check mark.",
+  "tank.q5.why": "50 divided by 2 is 25. Real tanks give a little less, because cold water flows in.",
+  "tank.q6": "Does it keep up? Tap one. Then tap the check mark.",
+  "tank.q6.why": "2 plus 2 plus 2 is 6. The water gets cooler or slower.",
+  "tank.q7": "What is wrong? Tap one. Then tap the check mark.",
+  "tank.q7.why": "The heater starts at once, but the cold water between it and the tap comes first.",
+  "tank.q8": "How much goes to hot water? Tap one. Then tap the check mark.",
+  "tank.q8.why": "18 percent of 2,000 is 360.",
+  "tank.q9": "Why must nobody do that? Tap one. Then tap the check mark.",
+  "tank.q9.why": "The valve is the last way out for steam and pressure. A drip means: call a plumber.",
+  "tank.q10": "Why not at face height? Tap one. Then tap the check mark.",
+  "tank.q10.why": "When the valve opens, nobody should be in the way.",
+  "tank.q11": "Is that a fault? Tap one. Then tap the check mark.",
+  "tank.q11.why": "It rusts in place of the steel tank. A plumber renews it in time.",
+  "tank.q12": "What does it do? Tap one. Then tap the check mark.",
+  "tank.q12.why": "The heater must work longer. How often a tank is drained is in its manual; it is hot work for a plumber.",
+  "tank.q13": "What is wise? Tap one. Then tap the check mark.",
+  "tank.q13.why": "A leaking tank gives little warning. A plan is cheaper than a flood.",
+  "tank.q14": "Why not? Tap one. Then tap the check mark.",
+  "tank.q14.why": "Without enough air the flame makes carbon monoxide, and the exhaust can come back into the home.",
+  "tank.q15": "Can it make carbon monoxide? Tap one. Then tap the check mark.",
+  "tank.q15.why": "The gas comes from burning. A home with a gas stove or a garage still needs alarms.",
+  "tank.q16": "What is the danger? Tap one. Then tap the check mark.",
+  "tank.q16.why": "A flame or spark sits near the floor. A grown-up moves such things far away.",
+  "tank.q17": "Who checks the water, and how? Tap one. Then tap the check mark.",
+  "tank.q17.why": "Even at 120 a long touch burns, and small children's skin burns faster. A grown-up stays the whole time.",
+  "tank.q18": "What speaks against it? Tap one. Then tap the check mark.",
+  "tank.q18.why": "Some germs like lukewarm tanks. That is one reason why 120 is a common middle way.",
+  "tank.q19": "What is the total? Tap one. Then tap the check mark.",
+  "tank.q19.why": "90 plus 35 plus 110.",
+  "tank.q20": "What do you do? Tap one. Then tap the check mark.",
+  "tank.q20.why": "The landlord or manager has the setting changed. Until then cold water is turned on first.",
+  "tank.q21": "What does everybody do? Tap one. Then tap the check mark.",
+  "tank.q21.why": "Nobody can smell carbon monoxide. A mistake costs ten cold minutes.",
+  "tank.q22": "After how many years has B saved that? Tap one. Then tap the check mark.",
+  "tank.q22.why": "B saves 210 a year. 900 divided by 210 is about 4.3.",
+  "tank.q23": "What is true? Tap one. Then tap the check mark.",
+  "tank.q23.why": "The flame or the heating rod gives the same heat each minute.",
+  "tank.q24": "What is the cheapest first try? Tap one. Then tap the check mark.",
+  "tank.q24.why": "Often the timing is the problem, not the heater."
+ }
+}

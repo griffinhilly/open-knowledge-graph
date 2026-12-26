@@ -1,0 +1,254 @@
+{
+ "title": "Who decides, who receives",
+ "intro": "You are learning which paper answers which question. Adults in the United States make these papers before they are needed.",
+ "errors": {
+  "whichpaper-as-w": {
+   "means": "You may think a will rules everything.",
+   "next": "Is it about things or children after a death?"
+  },
+  "whichpaper-as-p": {
+   "means": "You may mix up helping during life and inheriting.",
+   "next": "Is the person alive, and is it about money?"
+  },
+  "whichpaper-as-h": {
+   "means": "You may take every choice about a person for a medical one.",
+   "next": "Is it about treatment?"
+  },
+  "whichpaper-as-b": {
+   "means": "You may think that such a form covers more than one account.",
+   "next": "Is it about one account or policy with its own form?"
+  },
+  "duringlifeoraf-as-l": {
+   "means": "You may think that every paper starts to work at once.",
+   "next": "Is there still a person whose wishes count now?"
+  },
+  "duringlifeoraf-as-d": {
+   "means": "You may mix up helping and inheriting.",
+   "next": "Could it happen while the person is alive?"
+  },
+  "duringlifeoraf-as-n": {
+   "means": "You may doubt a paper that is in order.",
+   "next": "Was it written and signed the way the law asks?"
+  },
+  "will-beats-all": {
+   "means": "You may think the will stands above all.",
+   "next": "What can a will do, and what has its own form or law?"
+  },
+  "family-gets-it-anyway": {
+   "means": "You may go by what feels fair.",
+   "next": "What do the papers and the law say?"
+  },
+  "power-goes-on": {
+   "means": "You may think it goes on, or reaches further.",
+   "next": "It helps one living person."
+  },
+  "nobody-decides": {
+   "means": "You may not know what holds here.",
+   "next": "Is there a paper, and what does it say? If not, state law decides."
+  },
+  "forgets-the-debts": {
+   "means": "You may have missed the debts.",
+   "next": "Debts first, then the shares."
+  },
+  "counts-the-account-in": {
+   "means": "You may let the will rule everything.",
+   "next": "The form passes it on; take it out."
+  },
+  "gives-the-whole": {
+   "means": "You may have stopped before sharing.",
+   "next": "Now take the share."
+  },
+  "wrong-share": {
+   "means": "You may have shared the wrong sum, or into the wrong number of parts.",
+   "next": "What is left after the debts, and which part of it is asked for?"
+  }
+ },
+ "tasks": {
+  "which-paper": {
+   "title": "Which paper?",
+   "about": "This checks that you can say which paper answers a question."
+  },
+  "during-life-or-after": {
+   "title": "During life or after?",
+   "about": "This checks that you can say when a paper does its work."
+  },
+  "what-happens-now": {
+   "title": "What happens now?",
+   "about": "This checks that you can work out from the papers who receives or decides."
+  },
+  "debts-first-then-shares": {
+   "title": "Debts first, then shares",
+   "about": "This checks that you can work out what is left after debts, and each share."
+  },
+  "a-list-for-somebody-invented": {
+   "title": "A list for somebody invented",
+   "materials": "Paper and pencil.",
+   "setup": "An invented person:\n{w}",
+   "say": "1. Draw four boxes: things and children, money during life, treatment, accounts with forms.\n2. Write in each what is not settled yet.\n3. Number the boxes. What is most urgent, and why?\n4. Write three questions for a lawyer.\n5. Write two events that would make you look again.\n6. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If you began with who gets the house:",
+     "means": "Things come to mind first.",
+     "next": "Who would decide tomorrow if this person fell ill today?"
+    },
+    {
+     "see": "If you wrote names for the person:",
+     "means": "That is for the person to choose.",
+     "next": "Write what kind of person is needed: near, calm, good with papers."
+    },
+    {
+     "see": "If you put accounts into the will:",
+     "means": "Many accounts have their own form.",
+     "next": "Move them to the fourth box."
+    },
+    {
+     "see": "If the topic makes you sad:",
+     "means": "It touches loss, and that is hard for many people.",
+     "next": "Stop here if you like, and talk with somebody you trust."
+    }
+   ],
+   "safety": "Invented people only. Nobody has to speak about their own family or about a loss. Real papers are made by an adult, with a lawyer or legal aid.",
+   "values": {
+    "the Moreno parents with a girl of three, a rented apartment and two jobs": "The Moreno parents with a girl of three, a rented apartment and two jobs.",
+    "most urgent: a will that names who would care for the girl; then who speaks for each of them": "Most urgent: a will that names who would care for the girl.\nThen who speaks for each of them.",
+    "Henrik, 70, a house, two grown daughters, a former wife on an old insurance form": "Henrik, 70, a house, two grown daughters, a former wife on an old insurance form.",
+    "most urgent: the old form; then will, money power, treatment": "Most urgent: the old form.\nThen will, money power, treatment.",
+    "Dalia, 28, no children, 900 dollars, dives at sea for a living": "Dalia, 28, no children, 900 dollars, dives at sea for a living.",
+    "most urgent: who speaks for her if she cannot; a proxy costs little": "Most urgent: who speaks for her if she cannot.\nA proxy costs little.",
+    "Mr. Osei owns a small shop with three workers": "Mr. Osei owns a small shop with three workers.",
+    "most urgent: who may pay wages and bills if he falls ill": "Most urgent: who may pay wages and bills if he falls ill."
+   }
+  }
+ },
+ "lines": {
+  "whichpaper": "Which paper answers this question? Tap one. Then tap the check mark.",
+  "whichpaper.w": "It says who receives things after a death, who carries that out, and who should care for young children.",
+  "whichpaper.p": "It names who may act in money matters while the person is alive.",
+  "whichpaper.h": "It says which treatment is wanted and who speaks for the person.",
+  "whichpaper.b": "It names who gets this one account or insurance.",
+  "duringlifeoraf": "When does it do its work? Tap one. Then tap the check mark.",
+  "duringlifeoraf.l": "Somebody acts for a living person.",
+  "duringlifeoraf.d": "It passes things on or settles what is left.",
+  "duringlifeoraf.n": "As a rule the law does not accept it, or it was not finished. States differ in details.",
+  "whathappensnow.i1": "What is true? Tap one. Then tap the check mark.",
+  "whathappensnow.i1.why": "Talking about it beforehand would have helped both the cousin and the cat.",
+  "whathappensnow.i2": "What does she still need to do? Tap one. Then tap the check mark.",
+  "whathappensnow.i2.why": "A paper that nobody knows of cannot guide anybody.",
+  "whathappensnow.i3": "Who gets the insurance? Tap one. Then tap the check mark.",
+  "whathappensnow.i3.why": "The insurance pays the person on its form.",
+  "whathappensnow.i4": "May Ola still use the aunt's account on Tuesday? Tap one. Then tap the check mark.",
+  "whathappensnow.i4.why": "It helps a living person. Afterward the executor acts.",
+  "whathappensnow.i5": "Who decides who gets it? Tap one. Then tap the check mark.",
+  "whathappensnow.i5.why": "Each state has rules for this case.",
+  "whathappensnow.i6": "Who decides where she lives? Tap one. Then tap the check mark.",
+  "whathappensnow.i6.why": "With a will the parents could have named somebody, and the court would look at that name first.",
+  "whathappensnow.i7": "What is true? Tap one. Then tap the check mark.",
+  "whathappensnow.i7.why": "The process is called probate. For small estates many states have a short way.",
+  "whathappensnow.i8": "Whom do the doctors ask? Tap one. Then tap the check mark.",
+  "whathappensnow.i8.why": "She chose the person herself.",
+  "whathappensnow.i9": "What does the old will need? Tap one. Then tap the check mark.",
+  "whathappensnow.i9.why": "Children, a move and new laws can make it miss what he wants.",
+  "whathappensnow.i10": "What may be the trouble? Tap one. Then tap the check mark.",
+  "whathappensnow.i10.why": "Durable means that it goes on when the person can no longer decide.",
+  "whathappensnow.i11": "What should she do? Tap one. Then tap the check mark.",
+  "whathappensnow.i11.why": "A form with nobody left on it leaves the choice to the rules.",
+  "whathappensnow.i12": "What is useful for her? Tap one. Then tap the check mark.",
+  "whathappensnow.i12.why": "Who speaks for her matters whatever she owns.",
+  "whathappensnow.i13": "What does Ben get? Tap one. Then tap the check mark.",
+  "whathappensnow.i13.why": "A will can pass on only what a person has.",
+  "whathappensnow.i14": "What follows? Tap one. Then tap the check mark.",
+  "whathappensnow.i14.why": "Debts of the estate come first, then the gifts, as far as the money goes.",
+  "whathappensnow.i15": "What is that? Tap one. Then tap the check mark.",
+  "whathappensnow.i15.why": "The agent has to act for the person, not for himself.",
+  "whathappensnow.i16": "What helps? Tap one. Then tap the check mark.",
+  "whathappensnow.i16.why": "If nobody is named, a court chooses somebody.",
+  "whathappensnow.i17": "Who has it now? Tap one. Then tap the check mark.",
+  "whathappensnow.i17.why": "Survivorship means that the other owner keeps it.",
+  "whathappensnow.i18": "What is the trouble? Tap one. Then tap the check mark.",
+  "whathappensnow.i18.why": "Somebody trusted should know where it is.",
+  "whathappensnow.i19": "Which paper is missing? Tap one. Then tap the check mark.",
+  "whathappensnow.i19.why": "A living will is about treatment, in spite of its name.",
+  "whathappensnow.i20": "Is that allowed for somebody so young? Tap one. Then tap the check mark.",
+  "whathappensnow.i20.why": "Accidents ask nobody for their age.",
+  "whathappensnow.i21": "Which one counts? Tap one. Then tap the check mark.",
+  "whathappensnow.i21.why": "A later valid will can end the earlier one.",
+  "whathappensnow.i22": "What may happen? Tap one. Then tap the check mark.",
+  "whathappensnow.i22.why": "A small child cannot manage it. A lawyer knows better ways.",
+  "whathappensnow.i23": "What is usually true? Tap one. Then tap the check mark.",
+  "whathappensnow.i23.why": "Only if no relatives are found does it go to the state.",
+  "whathappensnow.i24": "Which one decides about the insurance? Tap one. Then tap the check mark.",
+  "whathappensnow.i24.why": "The will does not reach the form. Each form has to be changed separately.",
+  "debtsfirstthen.i1": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i1.why": "9,800 less 3,000 is 6,800.\n6,800 shared by 4 is 1,700.",
+  "debtsfirstthen.i2": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i2.why": "The account goes to Kim by its form.\n17,500 less 1,500 is 16,000.\n1/2 of it is 8,000.",
+  "debtsfirstthen.i3": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i3.why": "13,800 less 1,200 is 12,600.\n12,600 shared by 3 is 4,200.",
+  "debtsfirstthen.i4": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i4.why": "The account goes to Kim by its form.\n17,100 less 1,500 is 15,600.\n1/4 of it is 3,900.",
+  "debtsfirstthen.i5": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i5.why": "19,300 less 900 is 18,400.\n18,400 shared by 4 is 4,600.",
+  "debtsfirstthen.i6": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i6.why": "The account goes to Kim by its form.\n16,400 less 2,000 is 14,400.\n1/4 of it is 3,600.",
+  "debtsfirstthen.i7": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i7.why": "7,000 less 3,400 is 3,600.\n3,600 shared by 4 is 900.",
+  "debtsfirstthen.i8": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i8.why": "The account goes to Kim by its form.\n7,600 less 1,600 is 6,000.\n1/4 of it is 1,500.",
+  "debtsfirstthen.i9": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i9.why": "23,300 less 2,900 is 20,400.\n20,400 shared by 4 is 5,100.",
+  "debtsfirstthen.i10": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i10.why": "The account goes to Kim by its form.\n14,300 less 1,900 is 12,400.\n1/4 of it is 3,100.",
+  "debtsfirstthen.i11": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i11.why": "12,300 less 1,500 is 10,800.\n10,800 shared by 3 is 3,600.",
+  "debtsfirstthen.i12": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i12.why": "The account goes to Kim by its form.\n9,700 less 1,300 is 8,400.\n1/4 of it is 2,100.",
+  "debtsfirstthen.i13": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i13.why": "27,500 less 1,500 is 26,000.\n26,000 shared by 5 is 5,200.",
+  "debtsfirstthen.i14": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i14.why": "The account goes to Kim by its form.\n11,900 less 700 is 11,200.\n1/4 of it is 2,800.",
+  "debtsfirstthen.i15": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i15.why": "22,200 less 600 is 21,600.\n21,600 shared by 4 is 5,400.",
+  "debtsfirstthen.i16": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i16.why": "The account goes to Kim by its form.\n9,300 less 1,700 is 7,600.\n1/2 of it is 3,800.",
+  "debtsfirstthen.i17": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i17.why": "12,700 less 3,200 is 9,500.\n9,500 shared by 5 is 1,900.",
+  "debtsfirstthen.i18": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i18.why": "The account goes to Kim by its form.\n14,200 less 600 is 13,600.\n1/4 of it is 3,400.",
+  "debtsfirstthen.i19": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i19.why": "4,800 less 2,100 is 2,700.\n2,700 shared by 3 is 900.",
+  "debtsfirstthen.i20": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i20.why": "The account goes to Kim by its form.\n7,100 less 1,900 is 5,200.\n1/2 of it is 2,600.",
+  "debtsfirstthen.i21": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i21.why": "24,200 less 3,800 is 20,400.\n20,400 shared by 4 is 5,100.",
+  "debtsfirstthen.i22": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i22.why": "The account goes to Kim by its form.\n14,400 less 1,200 is 13,200.\n1/2 of it is 6,600.",
+  "debtsfirstthen.i23": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i23.why": "10,500 less 3,000 is 7,500.\n7,500 shared by 5 is 1,500.",
+  "debtsfirstthen.i24": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i24.why": "The account goes to Kim by its form.\n9,000 less 600 is 8,400.\n1/4 of it is 2,100.",
+  "debtsfirstthen.i25": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i25.why": "17,600 less 3,100 is 14,500.\n14,500 shared by 5 is 2,900.",
+  "debtsfirstthen.i26": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i26.why": "The account goes to Kim by its form.\n4,100 less 500 is 3,600.\n1/2 of it is 1,800.",
+  "debtsfirstthen.i27": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i27.why": "28,500 less 2,500 is 26,000.\n26,000 shared by 5 is 5,200.",
+  "debtsfirstthen.i28": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i28.why": "The account goes to Kim by its form.\n8,900 less 500 is 8,400.\n1/4 of it is 2,100.",
+  "debtsfirstthen.i29": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i29.why": "5,500 less 1,700 is 3,800.\n3,800 shared by 2 is 1,900.",
+  "debtsfirstthen.i30": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i30.why": "The account goes to Kim by its form.\n3,000 less 200 is 2,800.\n1/2 of it is 1,400.",
+  "debtsfirstthen.i31": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i31.why": "22,600 less 1,800 is 20,800.\n20,800 shared by 4 is 5,200.",
+  "debtsfirstthen.i32": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i32.why": "The account goes to Kim by its form.\n6,300 less 300 is 6,000.\n1/2 of it is 3,000.",
+  "debtsfirstthen.i33": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i33.why": "7,600 less 2,800 is 4,800.\n4,800 shared by 2 is 2,400.",
+  "debtsfirstthen.i34": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i34.why": "The account goes to Kim by its form.\n15,600 less 800 is 14,800.\n1/2 of it is 7,400.",
+  "debtsfirstthen.i35": "How many dollars does each friend get? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i35.why": "17,000 less 5,000 is 12,000.\n12,000 shared by 2 is 6,000.",
+  "debtsfirstthen.i36": "How many dollars does Lou get by the will? Tap one. Then tap the check mark.",
+  "debtsfirstthen.i36.why": "The account goes to Kim by its form.\n6,500 less 1,300 is 5,200.\n1/2 of it is 2,600."
+ }
+}

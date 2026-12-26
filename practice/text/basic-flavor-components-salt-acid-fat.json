@@ -1,0 +1,185 @@
+{
+ "title": "Salt, acid, fat and heat",
+ "intro": "You are learning what salt, acid, fat and heat do to food. When you can name what a dish lacks, you know what to try.",
+ "errors": {
+  "always-more-salt": {
+   "means": "You may be reaching for salt because it is the best known helper.",
+   "next": "Ask first: is the dish flat, or is it heavy?"
+  },
+  "takes-heat-for-a-taste": {
+   "means": "The word “heat” has several meanings, and they may have mixed.",
+   "next": "Ask: does the tongue taste it, or do you feel it?"
+  },
+  "taste-is-all": {
+   "means": "You may be forgetting the smell, since it all seems to happen in the mouth.",
+   "next": "Think of how food seems when you have a cold."
+  },
+  "adds-the-same-again": {
+   "means": "You may have added more of what there is already too much of.",
+   "next": "Say first what is too much. Then pick what stands against it."
+  },
+  "cannot-take-it-out": {
+   "means": "A weaker taste can make it seem that the salt or sugar is gone.",
+   "next": "Ask yourself: where did it go?"
+  },
+  "does-not-know-it-yet": {
+   "means": "Some of these words may be new to you.",
+   "next": "Match each word with a food you know well."
+  }
+ },
+ "tasks": {
+  "name-the-part": {
+   "title": "Name the part",
+   "about": "This checks that you can tell which part of the flavor a cook’s note is about."
+  },
+  "what-would-you-do": {
+   "title": "What would you do?",
+   "about": "This checks that you can explain what salt, acid, fat and heat do."
+  },
+  "doctor-the-recipe": {
+   "title": "Doctor the recipe",
+   "materials": "paper and pencil",
+   "setup": "A cook sends you a note.\nThe dish: {dish}\nThe note: “{note}”",
+   "say": "Draw a cross with four ends: salt, sour, fat, sweet. Mark where the dish stands.\nWrite two things to try, one at a time, and what you expect from each.\nOne way: {way}.\nHow will the cook know which one helped?\nNow change your plan for a guest who does not eat one of the things. What else gives the same taste?",
+   "watch": [
+    {
+     "see": "If all your ideas are salt:",
+     "means": "Salt is the best known helper, but it is not the only one.",
+     "next": "Ask whether the dish is flat or heavy."
+    },
+    {
+     "see": "If two changes come at once:",
+     "means": "Nobody can tell which one worked.",
+     "next": "Number them and make them one at a time."
+    },
+    {
+     "see": "If your partner would do the opposite:",
+     "means": "Tastes differ from person to person.",
+     "next": "Plan two small bowls."
+    },
+    {
+     "see": "If you name a food and not only a taste:",
+     "means": "That is how cooks think.",
+     "next": "Find a second food for the same job."
+    }
+   ],
+   "safety": "This is a plan on paper. For tasting, use only food that is ready to eat, with a clean spoon each time, and mind allergies.\nCooking is something to do with a grown-up in the kitchen."
+  },
+  "better-than-nice": {
+   "title": "Better than nice",
+   "materials": "paper and pencil, and {food}, if you like it and may eat it",
+   "setup": "Some words say very little: “nice,” “yummy,” “bad.”",
+   "say": "Smell first, then taste. Write one word each for taste, smell, feel and sound.\nSome words: {words}.\nNow hold your nose for one small, soft bite. Which words are left?\nWrite three lines about it for somebody who has never eaten it. Do not use “nice” or “bad.”",
+   "watch": [
+    {
+     "see": "If only the feel comes to mind:",
+     "means": "Words such as “crisp” and “soft” are quick to notice.",
+     "next": "Think of the five tastes one by one."
+    },
+    {
+     "see": "If you do not like the food:",
+     "means": "That is allowed.",
+     "next": "Say what it does, or take another food."
+    },
+    {
+     "see": "If a comparison helps:",
+     "means": "“Like wet leaves” can be more exact than one word.",
+     "next": "Keep it."
+    },
+    {
+     "see": "If you would rather not eat now:",
+     "means": "Memory works as well.",
+     "next": "Write from memory."
+    }
+   ],
+   "safety": "Use only food that is ready to eat, and nothing you are allergic to. Sit down to eat."
+  }
+ },
+ "lines": {
+  "part": "A cook writes this note. Which part of the flavor is it about? Tap one. Then tap the check mark.",
+  "part.s": "salt, or a salty food",
+  "part.a": "something sour",
+  "part.f": "oil, butter, cream or another fat",
+  "part.h": "what the heat did to the food",
+  "part.r1": "Soy sauce is very salty.",
+  "part.r2": "Salt weakens bitter tastes.",
+  "part.r3": "Both lie in salty water.",
+  "part.r4": "Potatoes take up salty water while they cook.",
+  "part.r5": "Much salt covers the rest.",
+  "part.r6": "Feta is kept in salty water.",
+  "part.r7": "Canned beans lie in salty water. Rinsing takes some away.",
+  "part.r8": "All are nearly pure sodium chloride, the chemical name of table salt.",
+  "part.r9": "Lemon juice is sour.",
+  "part.r10": "The milk turned sour when it became yogurt.",
+  "part.r11": "Pickles are sour.",
+  "part.r12": "Vinegar is a weak acid.",
+  "part.r13": "Tomatoes are a little sour.",
+  "part.r14": "Sour stands against sweet.",
+  "part.r15": "Tamarind fruit is sour.",
+  "part.r16": "Sour things make the mouth water.",
+  "part.r17": "Fat feels smooth and thick.",
+  "part.r18": "Many smells dissolve in oil better than in water.",
+  "part.r19": "Coconut milk holds coconut oil.",
+  "part.r20": "Sesame paste is about half oil.",
+  "part.r21": "A thin layer of oil stays behind.",
+  "part.r22": "Butter is mostly milk fat.",
+  "part.r23": "Avocado is rich in oil.",
+  "part.r24": "The hot stuff in chili and pepper goes into fat.",
+  "part.r25": "Heat makes new brown, sweet-smelling stuff.",
+  "part.r26": "Browning makes new smells.",
+  "part.r27": "Heat breaks the hard walls, so the sugar comes out.",
+  "part.r28": "Water keeps it too cool to brown.",
+  "part.r29": "Dry heat browned it.",
+  "part.r30": "Heat sets the protein.",
+  "part.r31": "Heat and water made the starch swell.",
+  "part.r32": "Too much browning turns bitter.",
+  "mend.i1": "What does the cook try first? Tap one. Then tap the check mark.",
+  "mend.i1.why": "Flat and unsalted: a little salt lets the other tastes come forward.",
+  "mend.i2": "What does the cook try first? Tap one. Then tap the check mark.",
+  "mend.i2.why": "Sour stands against rich.",
+  "mend.i3": "What helps? Tap one. Then tap the check mark.",
+  "mend.i3.why": "Oil makes the sour part smaller and coats the tongue.",
+  "mend.i4": "What happened to the salt? Tap one. Then tap the check mark.",
+  "mend.i4.why": "All of it is still there. Each spoon holds less.",
+  "mend.i5": "What really happens? Tap one. Then tap the check mark.",
+  "mend.i5.why": "The soup that stays behind is as salty as before. More unsalted soup helps.",
+  "mend.i6": "What is missing? Tap one. Then tap the check mark.",
+  "mend.i6.why": "Smell and taste together make the flavor.",
+  "mend.i7": "What do you notice only after letting go? Tap one. Then tap the check mark.",
+  "mend.i7.why": "The tongue tells sweet and sour. The nose tells which fruit.",
+  "mend.i8": "Why in oil and not in water? Tap one. Then tap the check mark.",
+  "mend.i8.why": "Many smells dissolve in fat. The oil carries them to every grain.",
+  "mend.i9": "What is the burning? Tap one. Then tap the check mark.",
+  "mend.i9.why": "Chili sets off the same nerves that warn of heat.",
+  "mend.i10": "Which answer fits? Tap one. Then tap the check mark.",
+  "mend.i10.why": "A pinch weakens bitter notes, so sweet and chocolate come forward.",
+  "mend.i11": "Why keep one without? Tap one. Then tap the check mark.",
+  "mend.i11.why": "You notice a change best beside the old version.",
+  "mend.i12": "Which one did it? Tap one. Then tap the check mark.",
+  "mend.i12.why": "Three changes came at once. Next time, make them one after the other.",
+  "mend.i13": "What would round it off? Tap one. Then tap the check mark.",
+  "mend.i13.why": "The sauce is sour already. Fat makes it smoother.",
+  "mend.i14": "What helps without more sugar? Tap one. Then tap the check mark.",
+  "mend.i14.why": "Sour stands against sweet, and water spreads the sugar.",
+  "mend.i15": "What can the cook use? Tap one. Then tap the check mark.",
+  "mend.i15.why": "Soy sauce and olives are salty. Sour things and smells wake a dish up without salt.",
+  "mend.i16": "Which one? Tap one. Then tap the check mark.",
+  "mend.i16.why": "Umami comes from glutamate, which all three have.",
+  "mend.i17": "Which spreads more evenly? Tap one. Then tap the check mark.",
+  "mend.i17.why": "The grains scatter on the way down.",
+  "mend.i18": "Which will have brown, toasty edges? Tap one. Then tap the check mark.",
+  "mend.i18.why": "Browning needs more heat than boiling water has.",
+  "mend.i19": "How can that be done safely? Tap one. Then tap the check mark.",
+  "mend.i19.why": "Raw flour and raw egg can carry germs. Salt does not stop them.",
+  "mend.i20": "How does the cook find out? Tap one. Then tap the check mark.",
+  "mend.i20.why": "A marinade that touched raw meat is not for tasting. Lemon does not make it safe.",
+  "mend.i21": "Who is right? Tap one. Then tap the check mark.",
+  "mend.i21.why": "People taste differently. Each can add their own.",
+  "mend.i22": "Why the second lot? Tap one. Then tap the check mark.",
+  "mend.i22.why": "What you can smell has left the pot.",
+  "mend.i23": "What do both show? Tap one. Then tap the check mark.",
+  "mend.i23.why": "Look at the whole plate before you add more.",
+  "mend.i24": "What went wrong? Tap one. Then tap the check mark.",
+  "mend.i24.why": "More of the same makes it stronger. A pinch of salt, sugar or milk stands against bitter."
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "title": "Music and technology",
+ "intro": "You are learning what machines do with sound, when some of them came, and whom a change helps or costs.",
+ "errors": {
+  "mixes-up-the-job": {
+   "means": "One machine can do several jobs, so you may have picked another one.",
+   "next": "Ask: was there a sound before? Is it kept? Is it sent?"
+  },
+  "starts-at-the-end": {
+   "means": "You may have read the question the other way round.",
+   "next": "Say which one comes first, then go on."
+  },
+  "swaps-two-steps": {
+   "means": "You may be sure of the ends but not of the middle.",
+   "next": "Take only two of them and ask which comes before."
+  },
+  "one-off": {
+   "means": "You are off by a small number. You may have lost count.",
+   "next": "Draw the boxes or beats and point at each one as you count."
+  },
+  "half-or-double": {
+   "means": "You are off by a factor of two. You may have counted something twice, or only every second one.",
+   "next": "Check one second or one bar first."
+  },
+  "forgets-to-divide": {
+   "means": "You stopped one step early and gave a number from the text.",
+   "next": "Read what is asked: seconds, copies, boxes or numbers?"
+  }
+ },
+ "tasks": {
+  "which-job-is-it": {
+   "title": "Which job is it?",
+   "about": "This checks that you can say which job a machine does with a sound."
+  },
+  "which-came-first": {
+   "title": "Which came first?",
+   "about": "This checks that you can put inventions and steps in order."
+  },
+  "loops-in-numbers": {
+   "title": "Loops in numbers",
+   "about": "This checks that you can work out loops and samples."
+  },
+  "one-change-two-people": {
+   "title": "One change, two people",
+   "materials": "paper",
+   "setup": "The change: {c}.",
+   "say": "Write what {a} gains and loses, and what {b} gains and loses: one line each. Next to each line write F for a fact you could look up, or G for a guess. Write the strongest case for the change, then the strongest case against it, in words each side would sign. Cross out every “always”, “never” and “everybody” that you cannot prove. End with one sentence: “It depends on ...” A partner may argue one side while you argue the other.",
+   "watch": [
+    {
+     "see": "If one side gets three lines and the other none:",
+     "means": "You may have made up your mind at the start.",
+     "next": "Write one honest gain for the side you like less."
+    },
+    {
+     "see": "If every line is marked F:",
+     "means": "Some may be guesses.",
+     "next": "Write next to it where you would look it up."
+    },
+    {
+     "see": "If you write that machines make the music:",
+     "means": "Someone still chooses, builds and listens.",
+     "next": "Name one choice a person made."
+    },
+    {
+     "see": "If your last sentence is long and careful:",
+     "means": "That is fine if it names a condition.",
+     "next": "Underline the condition."
+    }
+   ],
+   "safety": "Use no real accounts, make no payments and send no messages to strangers. A made-up case is enough. Keep headphones low."
+  }
+ },
+ "lines": {
+  "job": "Which job is done here? Tap one. Then tap the check mark.",
+  "job.m": "Before this moment that sound was not there.",
+  "job.c": "A sound is already there and comes out different.",
+  "job.s": "It can be heard again later.",
+  "job.t": "The sound travels to somebody somewhere else.",
+  "inventions": "Put them in order, the oldest first. Tap them in order. Then tap the check mark.",
+  "inventions.why": "The dates are 1857, 1877, about 1890, 1925, 1948, 1982 and 1983.",
+  "recording": "A singer is recorded and heard on a phone: put the steps in order. Tap them in order. Then tap the check mark.",
+  "recording.why": "The path is air, signal, numbers, file, signal and air.",
+  "song": "A band makes a song at home: put the steps in order. Tap them in order. Then tap the check mark.",
+  "song.why": "The order is idea, takes, choice, mix, finished file and listeners.",
+  "loop.i1": "How many seconds does the loop last? Tap one. Then tap the check mark.",
+  "loop.i1.why": "One beat lasts 60 ÷ 120 seconds, and 8 beats last 4 seconds.",
+  "loop.i2": "How much time does one repeat take? Tap one. Then tap the check mark.",
+  "loop.i2.why": "One beat lasts 60 ÷ 60 seconds, and 4 beats last 4 seconds.",
+  "loop.i3": "How many seconds does the loop last? Tap one. Then tap the check mark.",
+  "loop.i3.why": "One beat lasts 60 ÷ 90 seconds, and 12 beats last 8 seconds.",
+  "loop.i4": "How much time does one repeat take? Tap one. Then tap the check mark.",
+  "loop.i4.why": "One beat lasts 60 ÷ 120 seconds, and 16 beats last 8 seconds.",
+  "loop.i5": "How many seconds does the loop last? Tap one. Then tap the check mark.",
+  "loop.i5.why": "One beat lasts 60 ÷ 100 seconds, and 10 beats last 6 seconds.",
+  "loop.i6": "How much time does one repeat take? Tap one. Then tap the check mark.",
+  "loop.i6.why": "One beat lasts 60 ÷ 80 seconds, and 8 beats last 6 seconds.",
+  "loop.i7": "How many seconds does the loop last? Tap one. Then tap the check mark.",
+  "loop.i7.why": "One beat lasts 60 ÷ 150 seconds, and 20 beats last 8 seconds.",
+  "loop.i8": "How much time does one repeat take? Tap one. Then tap the check mark.",
+  "loop.i8.why": "One beat lasts 60 ÷ 240 seconds, and 32 beats last 8 seconds.",
+  "loop.i9": "How many times must the loop run? Tap one. Then tap the check mark.",
+  "loop.i9.why": "32 ÷ 8 = 4.",
+  "loop.i10": "How often do you paste it? Tap one. Then tap the check mark.",
+  "loop.i10.why": "24 ÷ 4 = 6.",
+  "loop.i11": "How many times must the loop run? Tap one. Then tap the check mark.",
+  "loop.i11.why": "48 ÷ 16 = 3.",
+  "loop.i12": "How often do you paste it? Tap one. Then tap the check mark.",
+  "loop.i12.why": "60 ÷ 12 = 5.",
+  "loop.i13": "How many times must the loop run? Tap one. Then tap the check mark.",
+  "loop.i13.why": "42 ÷ 6 = 7.",
+  "loop.i14": "How often do you paste it? Tap one. Then tap the check mark.",
+  "loop.i14.why": "45 ÷ 5 = 9.",
+  "loop.i15": "How many numbers does it store for one channel? Tap one. Then tap the check mark.",
+  "loop.i15.why": "44,100 × 2 = 88,200.",
+  "loop.i16": "How many numbers are in the file? Tap one. Then tap the check mark.",
+  "loop.i16.why": "44,100 × 10 = 441,000.",
+  "loop.i17": "How many numbers does it store for one channel? Tap one. Then tap the check mark.",
+  "loop.i17.why": "48,000 × 3 = 144,000.",
+  "loop.i18": "How many numbers are in the file? Tap one. Then tap the check mark.",
+  "loop.i18.why": "48,000 × 5 = 240,000.",
+  "loop.i19": "How many numbers does it store for one channel? Tap one. Then tap the check mark.",
+  "loop.i19.why": "8,000 × 6 = 48,000.",
+  "loop.i20": "How many numbers are in the file? Tap one. Then tap the check mark.",
+  "loop.i20.why": "22,050 × 4 = 88,200.",
+  "loop.i21": "How many boxes are there in all? Tap one. Then tap the check mark.",
+  "loop.i21.why": "6 × 4 = 24.",
+  "loop.i22": "How many boxes do you see? Tap one. Then tap the check mark.",
+  "loop.i22.why": "2 × 16 = 32.",
+  "loop.i23": "How many boxes are there in all? Tap one. Then tap the check mark.",
+  "loop.i23.why": "3 × 8 = 24.",
+  "loop.i24": "How many boxes do you see? Tap one. Then tap the check mark.",
+  "loop.i24.why": "9 × 4 = 36.",
+  "loop.i25": "How many boxes are there in all? Tap one. Then tap the check mark.",
+  "loop.i25.why": "5 × 16 = 80.",
+  "loop.i26": "How many boxes do you see? Tap one. Then tap the check mark.",
+  "loop.i26.why": "7 × 8 = 56.",
+  "loop.i27": "How many clips fit in? Tap one. Then tap the check mark.",
+  "loop.i27.why": "60 ÷ 5 = 12.",
+  "loop.i28": "How many beats go by? Tap one. Then tap the check mark.",
+  "loop.i28.why": "2 × 4 = 8 beats. 6 × 8 = 48.",
+  "loop.i29": "How many clips does the file hold? Tap one. Then tap the check mark.",
+  "loop.i29.why": "4 × 9 = 36.",
+  "loop.i30": "How many clicks are there? Tap one. Then tap the check mark.",
+  "loop.i30.why": "25 × 4 = 100."
+ }
+}

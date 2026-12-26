@@ -1,0 +1,172 @@
+{
+ "title": "When is the pan ready?",
+ "intro": "You are learning how a pan heats up and which signs show that it is ready. A grown-up does all the work at the stove.",
+ "errors": {
+  "any-pan-empty": {
+   "means": "Recipes say “preheat” without naming the pan, so every pan may seem safe to heat empty.",
+   "next": "Ask first: which pan is it?"
+  },
+  "minutes-not-signs": {
+   "means": "A fixed time feels safe, so you may be going by the clock.",
+   "next": "Pans and burners differ. Ask which sign you see."
+  },
+  "reads-drops-backward": {
+   "means": "On a hot pan one expects drops to vanish, so long-lasting drops may seem to mean cool.",
+   "next": "Ask: do they lie flat, or do they roll?"
+  },
+  "water-into-oil": {
+   "means": "The two tests may have mixed: water on a dry pan, and watching oil.",
+   "next": "The water test is for a dry, empty metal pan only. With oil in the pan, watch for the shimmer."
+  },
+  "smoke-is-ready": {
+   "means": "Hot seems good, so you may be waiting for smoke.",
+   "next": "Smoke means that the burner goes off."
+  },
+  "hot-is-for-all": {
+   "means": "The rule is often told without its exceptions.",
+   "next": "Ask: should this food brown, or melt slowly?"
+  }
+ },
+ "tasks": {
+  "how-hot-is-it": {
+   "title": "How hot is it?",
+   "about": "This checks that you can read the signs and say how hot the pan is."
+  },
+  "which-pan-which-way": {
+   "title": "Which pan, which way?",
+   "about": "This checks that you can say what suits which pan, and why."
+  },
+  "the-pan-report": {
+   "title": "The pan report",
+   "materials": "paper and pencil",
+   "setup": "A cook wrote these notes:\n{notes}",
+   "say": "Which question could the notes answer?\nWrite two columns: what was the same and what was different. Is the test fair for that question?\nAnswer: {flaw}.\nPlan a better test in four lines, for a grown-up to carry out.\nWhich sign ends the clock? Pick one that two people would see at the same moment.",
+   "watch": [
+    {
+     "see": "If you look only at who won:",
+     "means": "The numbers jump out.",
+     "next": "Cover them and read the plan first."
+    },
+    {
+     "see": "If a fair test seems unfair to you:",
+     "means": "You may expect a trap.",
+     "next": "Count the differences, since one is right."
+    },
+    {
+     "see": "If your sign is “when it is hot”:",
+     "means": "Two people would stop at two times.",
+     "next": "Take the shimmer of the oil."
+    }
+   ],
+   "safety": "Use paper only, with no stove.\nCooking is something to do with a grown-up in the kitchen. The grown-up does the work at the stove and with hot oil.\nNever plan to heat an empty nonstick pan."
+  },
+  "why-the-drops-dance": {
+   "title": "Why the drops dance",
+   "materials": "paper and pencil; a video of the Leidenfrost effect if you like",
+   "setup": "The riddle: on a hot pan, a drop is gone in a second.\nOn an even hotter pan, it dances for half a minute.",
+   "say": "Draw both drops from the side, very large. Show where the steam is.\nExplain it with this picture: {aid}.\nWhat fits: {like}.\nWhere the picture fails: {unlike}.\nWrite the explanation in three sentences for somebody of ten.\nLast: why can the dance not tell you that the pan is right for eggs?",
+   "watch": [
+    {
+     "see": "If your steam rises on all sides:",
+     "means": "The steam below matters most.",
+     "next": "Draw a thin layer under the drop."
+    },
+    {
+     "see": "If you say that the hotter pan is really cooler:",
+     "means": "The riddle tempts one to think so.",
+     "next": "Say that the heat is there and the steam slows it down."
+    },
+    {
+     "see": "If you can say where the picture fails:",
+     "means": "Then you use the picture and are not misled by it.",
+     "next": "Find a picture of your own."
+    }
+   ],
+   "safety": "This is drawing only. The real test is for a grown-up, with a dry, empty metal pan, no nonstick coat and no oil."
+  }
+ },
+ "lines": {
+  "hot": "A grown-up is at the stove. What does the sign say about the pan? Tap one. Then tap the check mark.",
+  "hot.c": "the heat has not reached the whole pan",
+  "hot.r": "hot enough for a hiss and a crust, and nothing smokes",
+  "hot.t": "smoke, a sharp smell or black spots mean that the limit is passed",
+  "hot.r1": "Below the boiling point it only dries up.",
+  "hot.r2": "Warm oil runs like water.",
+  "hot.r3": "Its water does not turn to steam.",
+  "hot.r4": "Only that corner is warm.",
+  "hot.r5": "The heat is too low to set it.",
+  "hot.r6": "The heat has not spread yet.",
+  "hot.r7": "Thick metal takes minutes.",
+  "hot.r8": "Nothing is cooking yet.",
+  "hot.r9": "Its outside does not set.",
+  "hot.r10": "It is still thick.",
+  "hot.r11": "This is the sign to start.",
+  "hot.r12": "Its water turns to steam at once.",
+  "hot.r13": "Steady small bubbles, no smoke.",
+  "hot.r14": "Browning has begun.",
+  "hot.r15": "The pan holds its heat.",
+  "hot.r16": "The heat is right for batter.",
+  "hot.r17": "Hot oil is thin.",
+  "hot.r18": "A crust has formed.",
+  "hot.r19": "The heat has spread.",
+  "hot.r20": "The outside starts to set at once.",
+  "hot.r21": "The smoke point is reached.",
+  "hot.r22": "It is breaking down.",
+  "hot.r23": "Far too hot.",
+  "hot.r24": "Far too hot.",
+  "hot.r25": "Harmful fumes: everybody out of the kitchen, birds too.",
+  "hot.r26": "It can catch fire.",
+  "hot.r27": "Burnt, not toasted.",
+  "hot.r28": "Something in it is burning.",
+  "hot.r29": "Fire: a young person gets out and shouts.",
+  "hot.r30": "It was much too hot for a long time.",
+  "pan.i1": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "pan.i1.why": "Empty nonstick pans can overheat within minutes and give off harmful fumes.",
+  "pan.i2": "What is the careful choice? Tap one. Then tap the check mark.",
+  "pan.i2.why": "Fumes from an overheated coat can kill a bird before people notice anything.",
+  "pan.i3": "How hot is it? Tap one. Then tap the check mark.",
+  "pan.i3.why": "Steam under each drop holds it up and keeps the heat off.",
+  "pan.i4": "Where is this pan? Tap one. Then tap the check mark.",
+  "pan.i4.why": "Above 212°F, below about 380°F.",
+  "pan.i5": "Which sign is right? Tap one. Then tap the check mark.",
+  "pan.i5.why": "Water in hot oil spits and burns people.",
+  "pan.i6": "Which cools down more? Tap one. Then tap the check mark.",
+  "pan.i6.why": "Heavy metal has more heat in store.",
+  "pan.i7": "What does the cook do? Tap one. Then tap the check mark.",
+  "pan.i7.why": "Burners differ. The sign counts.",
+  "pan.i8": "Why? Tap one. Then tap the check mark.",
+  "pan.i8.why": "In a hot pan with fat the outside sets quickly.",
+  "pan.i9": "Is that a mistake? Tap one. Then tap the check mark.",
+  "pan.i9.why": "The rule has exceptions.",
+  "pan.i10": "What is the good of it? Tap one. Then tap the check mark.",
+  "pan.i10.why": "Slow warming lets the fat run before the meat is hard.",
+  "pan.i11": "What is the mistake? Tap one. Then tap the check mark.",
+  "pan.i11.why": "Chop first, heat later.",
+  "pan.i12": "What is first? Tap one. Then tap the check mark.",
+  "pan.i12.why": "Then the pan stays there and cools.",
+  "pan.i13": "What helps? Tap one. Then tap the check mark.",
+  "pan.i13.why": "Heat starts above the burner and spreads slowly.",
+  "pan.i14": "What is the trouble? Tap one. Then tap the check mark.",
+  "pan.i14.why": "Medium heat and some patience give an even pan.",
+  "pan.i15": "Why wipe it? Tap one. Then tap the check mark.",
+  "pan.i15.why": "The grown-up uses a dry folded cloth and tongs, or waits until all drops are gone.",
+  "pan.i16": "What is right? Tap one. Then tap the check mark.",
+  "pan.i16.why": "Hot metal and hot drops burn. The video shows the same thing.",
+  "pan.i17": "Which pan fits? Tap one. Then tap the check mark.",
+  "pan.i17.why": "Gentle heat sets eggs softly. They are cooked until nothing is runny.",
+  "pan.i18": "What kind is it most likely? Tap one. Then tap the check mark.",
+  "pan.i18.why": "The coat does not stand high heat.",
+  "pan.i19": "Which pan is made for it? Tap one. Then tap the check mark.",
+  "pan.i19.why": "They stand more heat and hold it well.",
+  "pan.i20": "What follows for the cook? Tap one. Then tap the check mark.",
+  "pan.i20.why": "Fast stoves leave no time to look for things.",
+  "pan.i21": "What happened to the pan? Tap one. Then tap the check mark.",
+  "pan.i21.why": "Cold food takes heat away. Use fewer pieces or a heavier pan.",
+  "pan.i22": "What is true after five minutes? Tap one. Then tap the check mark.",
+  "pan.i22.why": "Heavy metal keeps heat for a long time.",
+  "pan.i23": "What is wrong with the test? Tap one. Then tap the check mark.",
+  "pan.i23.why": "A fair test changes only the pan.",
+  "pan.i24": "What else could explain it? Tap one. Then tap the check mark.",
+  "pan.i24.why": "Time and pan both differed."
+ }
+}

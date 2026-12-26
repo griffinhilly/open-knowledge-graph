@@ -1,0 +1,1079 @@
+{
+ "topic": "singing-in-harmony",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: interval, third, unison, drone, round (canon), parallel motion",
+  "def": "harmony: different notes at the same time that are meant to fit",
+  "third": "a third covers three letters: C, D, E; the notes come from the key",
+  "two": "a third is 3 or 4 half steps, depending on where you are in the key",
+  "kinds": "unison, a drone, a round, parallel lines, four parts: many ways to sing together",
+  "listen": "hold your line and listen to the other; loudness is not the point",
+  "where": "people sing in several parts in many places: Georgia, the Aka people of the Central African Republic, barbershop quartets in the United States"
+ },
+ "can": {
+  "third": {
+   "claim": "produce",
+   "does": "finds the note a third above or below in a key"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the note where the second voice left the pattern (find-the-error job)"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the ways of singing together apart"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "adds a drone or a second line to a tune"
+  }
+ },
+ "errors": {
+  "counts-one-letter-too-many": {
+   "looks": "chooses a note one letter too far",
+   "suggests": "may have counted from zero",
+   "next": "the first note is number one"
+  },
+  "counts-one-letter-too-few": {
+   "looks": "chooses the very next note",
+   "suggests": "may start counting after the first note",
+   "next": "the first note is number one"
+  },
+  "forgets-the-key": {
+   "looks": "leaves out a sharp or flat of the key",
+   "suggests": "may count letters only",
+   "next": "look at the row of notes of the key"
+  },
+  "blames-a-right-note": {
+   "looks": "points to a note that fits",
+   "suggests": "may have looked for a note that seems odd",
+   "next": "count three letters up from each note of the tune, one by one"
+  },
+  "calls-any-singing-together-one-line": {
+   "looks": "calls several lines one line",
+   "suggests": "may think of the group, not of the notes",
+   "next": "ask: do they sing the same note at this moment?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "take two items together and say the reason aloud for each"
+  },
+  "mixes-up-round-and-parts": {
+   "looks": "mixes up a round and different parts",
+   "suggests": "both have several notes at once",
+   "next": "ask: is it the same tune, only later?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "a-third-away",
+   "can": "third",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "third",
+    "items": [
+     {
+      "id": "i1",
+      "a": "E",
+      "no": {
+       "D": "counts-one-letter-too-few",
+       "F": "counts-one-letter-too-many"
+      },
+      "show": "Key of C major: C D E F G A B. The tune is on C."
+     },
+     {
+      "id": "i2",
+      "a": "A",
+      "no": {
+       "B": "counts-one-letter-too-few",
+       "G": "counts-one-letter-too-many"
+      },
+      "show": "The notes of C major are C D E F G A B. Your friend holds C."
+     },
+     {
+      "id": "i3",
+      "a": "B",
+      "no": {
+       "C": "counts-one-letter-too-few",
+       "A": "counts-one-letter-too-many"
+      },
+      "show": "In C major (C D E F G A B) the first voice has D, the second sings a third below."
+     },
+     {
+      "id": "i4",
+      "a": "G",
+      "no": {
+       "F": "counts-one-letter-too-few",
+       "A": "counts-one-letter-too-many"
+      },
+      "show": "Key of C major: C D E F G A B. The tune is on E."
+     },
+     {
+      "id": "i5",
+      "a": "A",
+      "no": {
+       "G": "counts-one-letter-too-few",
+       "B": "counts-one-letter-too-many"
+      },
+      "show": "The notes of C major are C D E F G A B. Your friend holds F."
+     },
+     {
+      "id": "i6",
+      "a": "D",
+      "no": {
+       "E": "counts-one-letter-too-few",
+       "C": "counts-one-letter-too-many"
+      },
+      "show": "In C major (C D E F G A B) the first voice has F, the second sings a third below."
+     },
+     {
+      "id": "i7",
+      "a": "E",
+      "no": {
+       "F": "counts-one-letter-too-few",
+       "D": "counts-one-letter-too-many"
+      },
+      "show": "Key of C major: C D E F G A B. The tune is on G."
+     },
+     {
+      "id": "i8",
+      "a": "C",
+      "no": {
+       "B": "counts-one-letter-too-few",
+       "D": "counts-one-letter-too-many"
+      },
+      "show": "The notes of C major are C D E F G A B. Your friend holds A."
+     },
+     {
+      "id": "i9",
+      "a": "D",
+      "no": {
+       "C": "counts-one-letter-too-few",
+       "E": "counts-one-letter-too-many"
+      },
+      "show": "In C major (C D E F G A B) the first voice has B, the second sings a third above."
+     },
+     {
+      "id": "i10",
+      "a": "G",
+      "no": {
+       "A": "counts-one-letter-too-few",
+       "F": "counts-one-letter-too-many"
+      },
+      "show": "Key of C major: C D E F G A B. The tune is on B."
+     },
+     {
+      "id": "i11",
+      "a": "E",
+      "no": {
+       "F♯": "counts-one-letter-too-few",
+       "D": "counts-one-letter-too-many"
+      },
+      "show": "The notes of G major are G A B C D E F♯. Your friend holds G."
+     },
+     {
+      "id": "i12",
+      "a": "C",
+      "no": {
+       "B": "counts-one-letter-too-few",
+       "D": "counts-one-letter-too-many"
+      },
+      "show": "In G major (G A B C D E F♯) the first voice has A, the second sings a third above."
+     },
+     {
+      "id": "i13",
+      "a": "D",
+      "no": {
+       "C": "counts-one-letter-too-few",
+       "E": "counts-one-letter-too-many"
+      },
+      "show": "Key of G major: G A B C D E F♯. The tune is on B."
+     },
+     {
+      "id": "i14",
+      "a": "G",
+      "no": {
+       "A": "counts-one-letter-too-few",
+       "F♯": "counts-one-letter-too-many"
+      },
+      "show": "The notes of G major are G A B C D E F♯. Your friend holds B."
+     },
+     {
+      "id": "i15",
+      "a": "A",
+      "no": {
+       "B": "counts-one-letter-too-few",
+       "G": "counts-one-letter-too-many"
+      },
+      "show": "In G major (G A B C D E F♯) the first voice has C, the second sings a third below."
+     },
+     {
+      "id": "i16",
+      "a": "F♯",
+      "no": {
+       "F": "forgets-the-key",
+       "E": "counts-one-letter-too-few"
+      },
+      "show": "Key of G major: G A B C D E F♯. The tune is on D."
+     },
+     {
+      "id": "i17",
+      "a": "G",
+      "no": {
+       "F♯": "counts-one-letter-too-few",
+       "A": "counts-one-letter-too-many"
+      },
+      "show": "The notes of G major are G A B C D E F♯. Your friend holds E."
+     },
+     {
+      "id": "i18",
+      "a": "A",
+      "no": {
+       "G": "counts-one-letter-too-few",
+       "B": "counts-one-letter-too-many"
+      },
+      "show": "In G major (G A B C D E F♯) the first voice has F♯, the second sings a third above."
+     },
+     {
+      "id": "i19",
+      "a": "D",
+      "no": {
+       "E": "counts-one-letter-too-few",
+       "C": "counts-one-letter-too-many"
+      },
+      "show": "Key of G major: G A B C D E F♯. The tune is on F♯."
+     },
+     {
+      "id": "i20",
+      "a": "D",
+      "no": {
+       "E": "counts-one-letter-too-few",
+       "C": "counts-one-letter-too-many"
+      },
+      "show": "The notes of F major are F G A B♭ C D E. Your friend holds F."
+     },
+     {
+      "id": "i21",
+      "a": "B♭",
+      "no": {
+       "A": "counts-one-letter-too-few",
+       "C": "counts-one-letter-too-many"
+      },
+      "show": "In F major (F G A B♭ C D E) the first voice has G, the second sings a third above."
+     },
+     {
+      "id": "i22",
+      "a": "C",
+      "no": {
+       "B♭": "counts-one-letter-too-few",
+       "D": "counts-one-letter-too-many"
+      },
+      "show": "Key of F major: F G A B♭ C D E. The tune is on A."
+     },
+     {
+      "id": "i23",
+      "a": "F",
+      "no": {
+       "G": "counts-one-letter-too-few",
+       "E": "counts-one-letter-too-many"
+      },
+      "show": "The notes of F major are F G A B♭ C D E. Your friend holds A."
+     },
+     {
+      "id": "i24",
+      "a": "G",
+      "no": {
+       "A": "counts-one-letter-too-few",
+       "F": "counts-one-letter-too-many"
+      },
+      "show": "In F major (F G A B♭ C D E) the first voice has B♭, the second sings a third below."
+     },
+     {
+      "id": "i25",
+      "a": "E",
+      "no": {
+       "D": "counts-one-letter-too-few",
+       "F": "counts-one-letter-too-many"
+      },
+      "show": "Key of F major: F G A B♭ C D E. The tune is on C."
+     },
+     {
+      "id": "i26",
+      "a": "F",
+      "no": {
+       "E": "counts-one-letter-too-few",
+       "G": "counts-one-letter-too-many"
+      },
+      "show": "The notes of F major are F G A B♭ C D E. Your friend holds D."
+     },
+     {
+      "id": "i27",
+      "a": "B♭",
+      "no": {
+       "B": "forgets-the-key",
+       "C": "counts-one-letter-too-few"
+      },
+      "show": "In F major (F G A B♭ C D E) the first voice has D, the second sings a third below."
+     },
+     {
+      "id": "i28",
+      "a": "C",
+      "no": {
+       "D": "counts-one-letter-too-few",
+       "B♭": "counts-one-letter-too-many"
+      },
+      "show": "Key of F major: F G A B♭ C D E. The tune is on E."
+     },
+     {
+      "id": "i29",
+      "a": "F♯",
+      "no": {
+       "E": "counts-one-letter-too-few",
+       "G": "counts-one-letter-too-many"
+      },
+      "show": "The notes of D major are D E F♯ G A B C♯. Your friend holds D."
+     },
+     {
+      "id": "i30",
+      "a": "A",
+      "no": {
+       "G": "counts-one-letter-too-few",
+       "B": "counts-one-letter-too-many"
+      },
+      "show": "In D major (D E F♯ G A B C♯) the first voice has F♯, the second sings a third above."
+     },
+     {
+      "id": "i31",
+      "a": "B",
+      "no": {
+       "A": "counts-one-letter-too-few",
+       "C♯": "counts-one-letter-too-many"
+      },
+      "show": "Key of D major: D E F♯ G A B C♯. The tune is on G."
+     },
+     {
+      "id": "i32",
+      "a": "D",
+      "no": {
+       "C♯": "counts-one-letter-too-few",
+       "E": "counts-one-letter-too-many"
+      },
+      "show": "The notes of D major are D E F♯ G A B C♯. Your friend holds B."
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-did-it-slip",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "slip",
+    "items": [
+     {
+      "id": "i1",
+      "a": "note 1",
+      "no": {
+       "note 4": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "Key of C. Tune: C D E F. Upper voice: D F G A."
+     },
+     {
+      "id": "i2",
+      "a": "note 2",
+      "no": {
+       "note 3": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "Two singers in C major. Low: E D C D. High: G G E F."
+     },
+     {
+      "id": "i3",
+      "a": "note 4",
+      "no": {
+       "note 3": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "You wrote a second line in thirds, key of C: E G F D, over the tune C E D C."
+     },
+     {
+      "id": "i4",
+      "a": "note 1",
+      "no": {
+       "note 4": "blames-a-right-note",
+       "note 2": "blames-a-right-note"
+      },
+      "show": "A choir rehearses in C major: altos E F G E, sopranos A A B G."
+     },
+     {
+      "id": "i5",
+      "a": "note 3",
+      "no": {
+       "note 4": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "A program added thirds above G G F E in C major and gave B B G G."
+     },
+     {
+      "id": "i6",
+      "a": "note 4",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "Guitar 1 plays D E F D, guitar 2 plays F G A G in C major."
+     },
+     {
+      "id": "i7",
+      "a": "note 3",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "Key of G. Tune: G A B C. Upper voice: B C E E."
+     },
+     {
+      "id": "i8",
+      "a": "note 4",
+      "no": {
+       "note 1": "blames-a-right-note",
+       "note 2": "blames-a-right-note"
+      },
+      "show": "Two singers in G major. Low: B A G A. High: D C B D."
+     },
+     {
+      "id": "i9",
+      "a": "note 2",
+      "no": {
+       "note 3": "blames-a-right-note",
+       "note 4": "blames-a-right-note"
+      },
+      "show": "You wrote a second line in thirds, key of G: B E C B, over the tune G B A G."
+     },
+     {
+      "id": "i10",
+      "a": "note 3",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 4": "blames-a-right-note"
+      },
+      "show": "A choir rehearses in G major: altos B C D B, sopranos D E G D."
+     },
+     {
+      "id": "i11",
+      "a": "note 1",
+      "no": {
+       "note 3": "blames-a-right-note",
+       "note 4": "blames-a-right-note"
+      },
+      "show": "A program added thirds above D D C B in G major and gave G F♯ E D."
+     },
+     {
+      "id": "i12",
+      "a": "note 2",
+      "no": {
+       "note 1": "blames-a-right-note",
+       "note 4": "blames-a-right-note"
+      },
+      "show": "Guitar 1 plays A B C A, guitar 2 plays C E E C in G major."
+     },
+     {
+      "id": "i13",
+      "a": "note 1",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 4": "blames-a-right-note"
+      },
+      "show": "Key of F. Tune: F G A B♭. Upper voice: B♭ B♭ C D."
+     },
+     {
+      "id": "i14",
+      "a": "note 2",
+      "no": {
+       "note 1": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "Two singers in F major. Low: A G F G. High: C A A B♭."
+     },
+     {
+      "id": "i15",
+      "a": "note 4",
+      "no": {
+       "note 1": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "You wrote a second line in thirds, key of F: A C B♭ B♭, over the tune F A G F."
+     },
+     {
+      "id": "i16",
+      "a": "note 1",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "A choir rehearses in F major: altos A B♭ C A, sopranos B♭ D E C."
+     },
+     {
+      "id": "i17",
+      "a": "note 3",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "A program added thirds above C C B♭ A in F major and gave E E E C."
+     },
+     {
+      "id": "i18",
+      "a": "note 4",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "Guitar 1 plays G A B♭ G, guitar 2 plays B♭ C D A in F major."
+     },
+     {
+      "id": "i19",
+      "a": "note 3",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "Key of D. Tune: D E F♯ G. Upper voice: F♯ G G B."
+     },
+     {
+      "id": "i20",
+      "a": "note 4",
+      "no": {
+       "note 3": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "Two singers in D major. Low: F♯ E D E. High: A G F♯ A."
+     },
+     {
+      "id": "i21",
+      "a": "note 2",
+      "no": {
+       "note 1": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "You wrote a second line in thirds, key of D: F♯ G G F♯, over the tune D F♯ E D."
+     },
+     {
+      "id": "i22",
+      "a": "note 3",
+      "no": {
+       "note 4": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "A choir rehearses in D major: altos F♯ G A F♯, sopranos A B D A."
+     },
+     {
+      "id": "i23",
+      "a": "note 1",
+      "no": {
+       "note 3": "blames-a-right-note",
+       "note 4": "blames-a-right-note"
+      },
+      "show": "A program added thirds above A A G F♯ in D major and gave B C♯ B A."
+     },
+     {
+      "id": "i24",
+      "a": "note 2",
+      "no": {
+       "note 1": "blames-a-right-note",
+       "note 4": "blames-a-right-note"
+      },
+      "show": "Guitar 1 plays E F♯ G E, guitar 2 plays G B B G in D major."
+     },
+     {
+      "id": "i25",
+      "a": "note 3",
+      "no": {
+       "note 1": "blames-a-right-note",
+       "note 2": "blames-a-right-note"
+      },
+      "show": "Key of B♭. Tune: C C C D. Upper voice: E♭ E♭ F F."
+     },
+     {
+      "id": "i26",
+      "a": "note 2",
+      "no": {
+       "note 4": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "Two singers in B♭ major. Low: C D C B♭. High: E♭ G E♭ D."
+     },
+     {
+      "id": "i27",
+      "a": "note 4",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "A program added thirds above A B C♯ D in A major and gave C♯ D E E."
+     },
+     {
+      "id": "i28",
+      "a": "note 1",
+      "no": {
+       "note 4": "blames-a-right-note",
+       "note 3": "blames-a-right-note"
+      },
+      "show": "Key of A. Tune: D C♯ D D. Upper voice: E E F♯ F♯."
+     },
+     {
+      "id": "i29",
+      "a": "note 3",
+      "no": {
+       "note 2": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "Two singers in B♭ major. Low: B♭ C B♭ B♭. High: D E♭ C D."
+     },
+     {
+      "id": "i30",
+      "a": "note 2",
+      "no": {
+       "note 4": "blames-a-right-note",
+       "note 1": "blames-a-right-note"
+      },
+      "show": "A program added thirds above C♯ C♯ C♯ D in A major and gave E D E F♯."
+     }
+    ]
+   }
+  },
+  {
+   "id": "ways-to-sing-together",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "u": "one line: everybody the same tune",
+     "r": "a round: same tune, late starts",
+     "d": "a drone: one voice stays",
+     "p": "different lines at the same time"
+    },
+    "items": [
+     {
+      "t": "A crowd at a match sings one song, high and low voices an octave apart.",
+      "g": "u"
+     },
+     {
+      "t": "Forty people hum the same notes together.",
+      "g": "u"
+     },
+     {
+      "t": "Two friends match each other note for note.",
+      "g": "u"
+     },
+     {
+      "t": "A child and a grandmother sing the same notes, hers an octave lower.",
+      "g": "u"
+     },
+     {
+      "t": "A class sings the birthday song all together, with no second part.",
+      "g": "u"
+     },
+     {
+      "t": "The whole choir sings line one with one melody only.",
+      "g": "u"
+     },
+     {
+      "t": "Three singers share the tune and breathe at different places.",
+      "g": "u",
+      "w": "w1"
+     },
+     {
+      "t": "Two hundred voices, one melody, no second part.",
+      "g": "u"
+     },
+     {
+      "t": "Group 2 starts Frère Jacques when group 1 reaches line 2.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Four groups start the same song, each one line later.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Everybody has the same words and notes, but never at the same moment.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "The last group finishes alone, with the line all have sung before.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "My partner is always two bars behind me, on purpose, with my tune.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "You could keep going back to the start; your friend always comes in one line after you.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Two halves of the bus sing the same tune, the back half four beats later.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "One tune is enough here: it fits with itself when somebody starts later.",
+      "g": "r",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "p": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Two basses hold a low D while a third singer sings a tune above.",
+      "g": "d"
+     },
+     {
+      "t": "One long note lies under the whole song.",
+      "g": "d"
+     },
+     {
+      "t": "She hums the home note; he sings the melody.",
+      "g": "d"
+     },
+     {
+      "t": "The low group sings “oo” on G for sixteen beats, and the others have the tune.",
+      "g": "d"
+     },
+     {
+      "t": "One part is easy: its note never changes.",
+      "g": "d"
+     },
+     {
+      "t": "A singer moves freely over a held note.",
+      "g": "d"
+     },
+     {
+      "t": "The bass takes turns breathing, so that one note never stops under the tune.",
+      "g": "d"
+     },
+     {
+      "t": "He keeps to C from the first bar to the last, while the tune goes up and down.",
+      "g": "d"
+     },
+     {
+      "t": "The second voice follows the tune a third higher, all the way.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "In a barbershop quartet, lead, tenor, baritone and bass sing four parts.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "The lower voice goes down where the tune goes up.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Among the Aka of the Central African Republic, four interlocking parts vary as they go.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Alto and soprano start together, end together, and have other notes in between.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Three parts, partly improvised, cross each other in a song from western Georgia.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "The tune is in the middle; one voice sings above it and one below, both moving.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     },
+     {
+      "t": "Her line fits his, but nobody could call it the same tune.",
+      "g": "p",
+      "e": {
+       "u": "calls-any-singing-together-one-line",
+       "r": "mixes-up-round-and-parts",
+       "d": "mixes-up-round-and-parts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hold-on-and-add",
+   "can": "own",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Row, Row, Row Your Boat",
+      "d": "C",
+      "n": "C C C D E"
+     },
+     {
+      "t": "Frère Jacques",
+      "d": "C",
+      "n": "C D E C"
+     },
+     {
+      "t": "Mary Had a Little Lamb",
+      "d": "C",
+      "n": "E D C D E E E"
+     }
+    ]
+   },
+   "materials": "a partner, or a phone that records you; paper",
+   "setup": "{t} starts {n} | the drone is {d}, the home note",
+   "ask": "one voice holds the drone softly, the other sings the tune; then change roles | write a line a third above the first notes: count three letters each time | sing it alone first, then with the tune, both softly enough to hear the other | alone: record one line, play it back at low volume and sing the other | without sound: show both lines with two hands moving up and down, or feel the hum with a hand on your own chest",
+   "watch": [
+    {
+     "see": "you slide onto the tune",
+     "means": "that happens to nearly everybody at first",
+     "next": "sing your line alone three times, then very softly with the other"
+    },
+    {
+     "see": "one voice covers the other",
+     "means": "loud is not the same as sure",
+     "next": "both sing so that you can hear the other word for word"
+    },
+    {
+     "see": "a third above sounds rough at one place",
+     "means": "plain thirds do not fit every chord",
+     "next": "try the next note of the key above or below, and write down which you like"
+    },
+    {
+     "see": "your throat feels scratchy, or it hurts",
+     "means": "the notes may be too high or too loud",
+     "next": "stop, drink some water, and start lower another time"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none; stop singing when it hurts"
+  }
+ ],
+ "left_out": {
+  "whether the harmony sounds beautiful": "taste",
+  "fifths and sevenths by ear": "the engine plays no two tones at once"
+ },
+ "sources": [
+  "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008",
+  "https://ich.unesco.org/en/RL/polyphonic-singing-of-the-aka-pygmies-of-central-africa-00082",
+  "https://en.wikipedia.org/wiki/Barbershop_music"
+ ],
+ "lines": {
+  "third.i1": "which note of the key is a third above?",
+  "third.i1.why": "count three letters, with C as the first: C, D, E",
+  "third.i2": "you sing a third below: which note?",
+  "third.i2.why": "count three letters, with C as the first: C, B, A",
+  "third.i3": "what does the second voice sing?",
+  "third.i3.why": "count three letters, with D as the first: D, C, B",
+  "third.i4": "which note of the key is a third above?",
+  "third.i4.why": "count three letters, with E as the first: E, F, G",
+  "third.i5": "you sing a third above: which note?",
+  "third.i5.why": "count three letters, with F as the first: F, G, A",
+  "third.i6": "what does the second voice sing?",
+  "third.i6.why": "count three letters, with F as the first: F, E, D",
+  "third.i7": "which note of the key is a third below?",
+  "third.i7.why": "count three letters, with G as the first: G, F, E",
+  "third.i8": "you sing a third above: which note?",
+  "third.i8.why": "count three letters, with A as the first: A, B, C",
+  "third.i9": "what does the second voice sing?",
+  "third.i9.why": "count three letters, with B as the first: B, C, D",
+  "third.i10": "which note of the key is a third below?",
+  "third.i10.why": "count three letters, with B as the first: B, A, G",
+  "third.i11": "you sing a third below: which note?",
+  "third.i11.why": "count three letters, with G as the first: G, F♯, E",
+  "third.i12": "what does the second voice sing?",
+  "third.i12.why": "count three letters, with A as the first: A, B, C",
+  "third.i13": "which note of the key is a third above?",
+  "third.i13.why": "count three letters, with B as the first: B, C, D",
+  "third.i14": "you sing a third below: which note?",
+  "third.i14.why": "count three letters, with B as the first: B, A, G",
+  "third.i15": "what does the second voice sing?",
+  "third.i15.why": "count three letters, with C as the first: C, B, A",
+  "third.i16": "which note of the key is a third above?",
+  "third.i16.why": "count three letters, with D as the first: D, E, F♯",
+  "third.i17": "you sing a third above: which note?",
+  "third.i17.why": "count three letters, with E as the first: E, F♯, G",
+  "third.i18": "what does the second voice sing?",
+  "third.i18.why": "count three letters, with F♯ as the first: F♯, G, A",
+  "third.i19": "which note of the key is a third below?",
+  "third.i19.why": "count three letters, with F♯ as the first: F♯, E, D",
+  "third.i20": "you sing a third below: which note?",
+  "third.i20.why": "count three letters, with F as the first: F, E, D",
+  "third.i21": "what does the second voice sing?",
+  "third.i21.why": "count three letters, with G as the first: G, A, B♭",
+  "third.i22": "which note of the key is a third above?",
+  "third.i22.why": "count three letters, with A as the first: A, B♭, C",
+  "third.i23": "you sing a third below: which note?",
+  "third.i23.why": "count three letters, with A as the first: A, G, F",
+  "third.i24": "what does the second voice sing?",
+  "third.i24.why": "count three letters, with B♭ as the first: B♭, A, G",
+  "third.i25": "which note of the key is a third above?",
+  "third.i25.why": "count three letters, with C as the first: C, D, E",
+  "third.i26": "you sing a third above: which note?",
+  "third.i26.why": "count three letters, with D as the first: D, E, F",
+  "third.i27": "what does the second voice sing?",
+  "third.i27.why": "count three letters, with D as the first: D, C, B♭",
+  "third.i28": "which note of the key is a third below?",
+  "third.i28.why": "count three letters, with E as the first: E, D, C",
+  "third.i29": "you sing a third above: which note?",
+  "third.i29.why": "count three letters, with D as the first: D, E, F♯",
+  "third.i30": "what does the second voice sing?",
+  "third.i30.why": "count three letters, with F♯ as the first: F♯, G, A",
+  "third.i31": "which note of the key is a third above?",
+  "third.i31.why": "count three letters, with G as the first: G, A, B",
+  "third.i32": "you sing a third above: which note?",
+  "third.i32.why": "count three letters, with B as the first: B, C♯, D",
+  "slip.i1": "the upper voice should stay a third above: where does it slip?",
+  "slip.i1.why": "over C the third is E, not D",
+  "slip.i2": "they want thirds all the way: which note is wrong in the high part?",
+  "slip.i2.why": "over D the third is F, not G",
+  "slip.i3": "which note of your line must be mended?",
+  "slip.i3.why": "over C the third is E, not D",
+  "slip.i4": "at which place is it not a third?",
+  "slip.i4.why": "over E the third is G, not A",
+  "slip.i5": "where did it go wrong?",
+  "slip.i5.why": "over F the third is A, not G",
+  "slip.i6": "guitar 2 should be a third higher: where is it not?",
+  "slip.i6.why": "over D the third is F, not G",
+  "slip.i7": "the upper voice should stay a third above: where does it slip?",
+  "slip.i7.why": "over B the third is D, not E",
+  "slip.i8": "they want thirds all the way: which note is wrong in the high part?",
+  "slip.i8.why": "over A the third is C, not D",
+  "slip.i9": "which note of your line must be mended?",
+  "slip.i9.why": "over B the third is D, not E",
+  "slip.i10": "at which place is it not a third?",
+  "slip.i10.why": "over D the third is F♯, not G",
+  "slip.i11": "where did it go wrong?",
+  "slip.i11.why": "over D the third is F♯, not G",
+  "slip.i12": "guitar 2 should be a third higher: where is it not?",
+  "slip.i12.why": "over B the third is D, not E",
+  "slip.i13": "the upper voice should stay a third above: where does it slip?",
+  "slip.i13.why": "over F the third is A, not B♭",
+  "slip.i14": "they want thirds all the way: which note is wrong in the high part?",
+  "slip.i14.why": "over G the third is B♭, not A",
+  "slip.i15": "which note of your line must be mended?",
+  "slip.i15.why": "over F the third is A, not B♭",
+  "slip.i16": "at which place is it not a third?",
+  "slip.i16.why": "over A the third is C, not B♭",
+  "slip.i17": "where did it go wrong?",
+  "slip.i17.why": "over B♭ the third is D, not E",
+  "slip.i18": "guitar 2 should be a third higher: where is it not?",
+  "slip.i18.why": "over G the third is B♭, not A",
+  "slip.i19": "the upper voice should stay a third above: where does it slip?",
+  "slip.i19.why": "over F♯ the third is A, not G",
+  "slip.i20": "they want thirds all the way: which note is wrong in the high part?",
+  "slip.i20.why": "over E the third is G, not A",
+  "slip.i21": "which note of your line must be mended?",
+  "slip.i21.why": "over F♯ the third is A, not G",
+  "slip.i22": "at which place is it not a third?",
+  "slip.i22.why": "over A the third is C♯, not D",
+  "slip.i23": "where did it go wrong?",
+  "slip.i23.why": "over A the third is C♯, not B",
+  "slip.i24": "guitar 2 should be a third higher: where is it not?",
+  "slip.i24.why": "over F♯ the third is A, not B",
+  "kind": "how do these voices go together?",
+  "kind.u": "all sing the same tune at the same time, perhaps an octave apart",
+  "kind.r": "each group sings the same tune but starts later",
+  "kind.d": "one voice holds a note while another moves",
+  "kind.p": "each voice has a line of its own; it is no round, and no voice only holds one note",
+  "kind.w1": "they still sing the same notes at the same time",
+  "slip.i25": "the upper voice should stay a third above: where does it slip?",
+  "slip.i25.why": "over C the third is E♭, not F",
+  "slip.i26": "they want thirds all the way: which note is wrong in the high part?",
+  "slip.i26.why": "over D the third is F, not G",
+  "slip.i27": "where did it go wrong?",
+  "slip.i27.why": "over D the third is F♯, not E",
+  "slip.i28": "the upper voice should stay a third above: where does it slip?",
+  "slip.i28.why": "over D the third is F♯, not E",
+  "slip.i29": "they want thirds all the way: which note is wrong in the high part?",
+  "slip.i29.why": "over B♭ the third is D, not C",
+  "slip.i30": "where did it go wrong?",
+  "slip.i30.why": "over C♯ the third is E, not D"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "title": "Commedia dell’arte",
+ "intro": "You are learning how Italian players made a show from a plan and well-known types. You also learn what was fixed before the show and what was found while playing.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose a neighbor of the right one. You may know the family but not the difference.",
+   "next": "Say in one sentence what sets the two apart."
+  },
+  "mixes-up-the-types": {
+   "means": "You may know the names but not the wishes.",
+   "next": "Ask: what does this one want most?"
+  },
+  "thinks-all-was-made-up": {
+   "means": "You may have heard that everything was improvised.",
+   "next": "Remember that the plot outline, the types and practiced gags were fixed."
+  },
+  "thinks-all-was-fixed": {
+   "means": "You may be thinking of a written play.",
+   "next": "Remember that the exact words were found in the moment."
+  }
+ },
+ "tasks": {
+  "types-and-terms": {
+   "title": "Types and terms",
+   "about": "This checks that you know the types and the words for them."
+  },
+  "who-says-that": {
+   "title": "Who says that?",
+   "about": "This checks that you can find the type behind a line by what they want."
+  },
+  "fixed-or-found-in-the-moment": {
+   "title": "Fixed or found?",
+   "about": "This checks that you can tell what was settled before from what was made up in the show."
+  },
+  "a-plan-without-lines": {
+   "title": "A plan without lines",
+   "materials": "paper; two hats or paper signs with the names; alone: play both parts, or use two spoons as puppets",
+   "setup": "Plot: {p}.\nComic turn (lazzo): {l}.",
+   "say": "Write a plan of five lines: who comes, what they want, what goes wrong. Write no dialogue. Say what each person wants in three words. Work out the comic turn in three steps: it goes well, it goes a little wrong, it goes quite wrong. Agree on the signal that ends it. Play it twice. The words may change, the plan may not. Write what was the same both times and what was new. Choose a type by what they want, never by a people, an accent or a body.",
+   "watch": [
+    {
+     "see": "If you write out all the lines:",
+     "means": "Then it is a script.",
+     "next": "Cross them out and keep the wishes."
+    },
+    {
+     "see": "If nobody knows how to go on:",
+     "means": "Someone has forgotten what they want.",
+     "next": "Say the wish aloud, in the part."
+    },
+    {
+     "see": "If the turn goes on too long:",
+     "means": "The signal is missing.",
+     "next": "Give it after the third step."
+    },
+    {
+     "see": "If the joke is that someone is hit:",
+     "means": "The old plays had plenty of beating.",
+     "next": "Let the object win, not the stick."
+    }
+   ],
+   "safety": "No hitting, falling, tripping or pushing. Keep a clear floor. The plan can be played sitting. Stop when one of you says stop."
+  }
+ },
+ "lines": {
+  "com": "Who or what is it? Tap one. Then tap the check mark.",
+  "com.flip": "Which description fits this name? Tap one. Then tap the check mark.",
+  "com.why": "The name belongs to just this.",
+  "com.p1": "Red trousers, a dark cape and a purse are his signs.",
+  "com.p2": "He has much Latin and little sense.",
+  "com.p3": "He has a long sword and short courage.",
+  "com.p4": "His patches later became diamonds.",
+  "com.p5": "This servant thinks first and looks for gain.",
+  "com.p6": "The English Punch comes from him.",
+  "com.p7": "The maid usually plays without a mask.",
+  "com.p8": "The lovers speak finely and wear no masks.",
+  "com.p9": "The servants keep the plot moving.",
+  "com.p10": "The old men stand in the way of the lovers.",
+  "com.p11": "The outline tells the players what happens, not what to say.",
+  "com.p12": "Turns with a fly, a letter or a ladder are examples.",
+  "com.p13": "This type stays the same from play to play.",
+  "com.p14": "The players invent inside an agreed plan.",
+  "com.p15": "This mask leaves the mouth free.",
+  "com.p16": "The contract was signed in Rome on 10 October 1564.",
+  "com.p17": "He printed the outlines, so we can still read them.",
+  "com.p18": "He later wrote the words out in full.",
+  "comline": "Which type could say this? Look at what the person wants. Tap one. Then tap the check mark.",
+  "comline.p": "He wants to keep his money and give the orders.",
+  "comline.d": "He wants to be admired for his learning.",
+  "comline.c": "He wants to be thought brave.",
+  "comline.a": "He wants his dinner and gets things muddled.",
+  "comfix": "Was this settled before the show, or found while playing? Tap one. Then tap the check mark.",
+  "comfix.f": "Known, agreed or practiced beforehand.",
+  "comfix.m": "It answers this evening and this audience."
+ }
+}

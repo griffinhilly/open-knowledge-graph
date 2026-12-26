@@ -1,0 +1,1410 @@
+{
+ "topic": "behavioral-biases-in-financial-decisions",
+ "learner": "self",
+ "understand": {
+  "this": "this page: how a slant gets into a decision, how it differs from a sound reason, and what to build against it",
+  "sound": "a sound reason uses facts about this case that could turn out otherwise; a slant uses a feeling, a first number, the crowd or money that is gone",
+  "over": "overconfidence: being surer than the facts allow",
+  "shop": "offers are often built to use slants: a clock, a crossed-out price, only two left, a box already ticked",
+  "build": "help is built before: automatic steps, a waiting time, a written reason, a second pair of eyes",
+  "fit": "a help fits one slant and may do nothing against another"
+ },
+ "can": {
+  "sound": {
+   "claim": "explain",
+   "does": "tells a slant from a sound reason"
+  },
+  "offer": {
+   "claim": "recognize",
+   "does": "sees which slant an offer uses"
+  },
+  "fit": {
+   "claim": "explain",
+   "does": "matches a help with a slant"
+  },
+  "trust": {
+   "claim": "produce",
+   "does": "checks how good a guess was"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "takes an offer apart and rebuilds it fairly"
+  }
+ },
+ "errors": {
+  "soundreasonors-as-g": {
+   "looks": "puts something else under \"a sound reason\"",
+   "suggests": "may take a sure tone for a reason",
+   "next": "strike the feeling: what fact is left?"
+  },
+  "soundreasonors-as-b": {
+   "looks": "puts something else under \"a slant\"",
+   "suggests": "may suspect every reason",
+   "next": "which fact is named, and does it bear on the choice?"
+  },
+  "soundreasonors-as-n": {
+   "looks": "puts something else under \"too little to tell\"",
+   "suggests": "may have passed over what is said",
+   "next": "which reason does the person give?"
+  },
+  "whatdoestheoff-as-a": {
+   "looks": "puts something else under \"anchoring: a first number\"",
+   "suggests": "may look at the numbers only",
+   "next": "is there a first number that pulls?"
+  },
+  "whatdoestheoff-as-h": {
+   "looks": "puts something else under \"herding: the crowd\"",
+   "suggests": "may hear the crowd in it",
+   "next": "does it say what others do?"
+  },
+  "whatdoestheoff-as-l": {
+   "looks": "puts something else under \"fear of missing out or losing\"",
+   "suggests": "may hear hurry in it",
+   "next": "does it say that time or stock runs out?"
+  },
+  "whatdoestheoff-as-d": {
+   "looks": "puts something else under \"the easy way: it is set already\"",
+   "suggests": "may see a trick in every form",
+   "next": "does something happen if you do nothing?"
+  },
+  "whichhelpfits-as-p": {
+   "looks": "puts something else under \"now weighing more than later\"",
+   "suggests": "may think that each rule helps against everything",
+   "next": "is it done before the tempting moment?"
+  },
+  "whichhelpfits-as-o": {
+   "looks": "puts something else under \"being too sure\"",
+   "suggests": "may think that another person helps against everything",
+   "next": "does it show you where you were wrong?"
+  },
+  "whichhelpfits-as-f": {
+   "looks": "puts something else under \"the first number or the crowd\"",
+   "suggests": "may think that looking harder is enough",
+   "next": "does your own judgment come first?"
+  },
+  "counts-the-hits-only": {
+   "looks": "gives the number of hits",
+   "suggests": "may have stopped early",
+   "next": "turn the hits into a share of all guesses"
+  },
+  "counts-the-misses": {
+   "looks": "gives the misses",
+   "suggests": "may have mixed up right and wrong",
+   "next": "how many were right?"
+  },
+  "takes-the-feeling": {
+   "looks": "takes the feeling of sureness for the result",
+   "suggests": "the sure voice pulls",
+   "next": "count the hits first. Is that more or less than the feeling?"
+  },
+  "mixes-the-two": {
+   "looks": "mixes up percent and number",
+   "suggests": "may have forgotten to change one into the other",
+   "next": "turn both into percent"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sound-reason-or-slant",
+   "can": "sound",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "soundreasonors",
+    "groups": {
+     "g": "a sound reason",
+     "b": "a slant",
+     "n": "too little to tell"
+    },
+    "items": [
+     {
+      "t": "“I take the smaller pack, for we never finish the large one.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I sell the bike. It is too small for me now.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I wait a week. The old one still works, and the price is in the shop window until June.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I pay more for these boots because I stand in water at work.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I leave the course; the second half teaches what I already know.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I ask Mara, since she repaired twenty of these.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I pay the bill today, because the fee begins tomorrow.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I take 10 dollars now and not 12 in May; I need to buy medicine tonight.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I take the bus and not a taxi. Both get me there on time, and the bus is 20 dollars less.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I return the lamp. It does not fit the socket.”",
+      "g": "g",
+      "e": {
+       "b": "soundreasonors-as-b",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“It has been going up for a month, so tomorrow it will go up too.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I am never wrong about such things. I need no list.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“The first shop asked for 300, so 250 is a bargain.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“My whole team bought it, so it has to be good.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I have waited for forty minutes. Now I cannot leave the line.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I won twice. Today is my lucky day.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I cannot sell it for 40; I once paid 90.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I knew all along that it would break.” Yesterday he said that it would last.",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“The most expensive one was 900, so 500 must be fair.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“Nobody in my class would buy that, so it cannot be any good.”",
+      "g": "b",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "n": "soundreasonors-as-n"
+      }
+     },
+     {
+      "t": "“I chose the blue one.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“We will think about it until Sunday.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“She sold her guitar last week.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“He went to three shops.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“They paid in cash.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“I would like to see the other one again.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“Our neighbors have a new car.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“The meeting about the club money took two hours.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“They ordered the smaller table.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     },
+     {
+      "t": "“He called the shop again on Monday.”",
+      "g": "n",
+      "e": {
+       "g": "soundreasonors-as-g",
+       "b": "soundreasonors-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-offer-use",
+   "can": "offer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoestheoff",
+    "groups": {
+     "a": "anchoring: a first number",
+     "h": "herding: the crowd",
+     "l": "fear of missing out or losing",
+     "d": "the easy way: it is set already"
+    },
+    "items": [
+     {
+      "t": "A tag: “120 crossed out, today 79.”",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "The first watch on the table costs 4,000; the others now look cheap.",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Worth 300 dollars! For you: 99.”",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "A menu begins with a steak for 95 dollars.",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Other companies ask 800 for this.” The offer: 390.",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Normal price 60,” says the sign; it has never cost 60.",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Our largest box is 200 dollars.” Next to it stands one for 85.",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Before: 45. After: 30.” Nobody remembers the 45.",
+      "g": "a",
+      "e": {
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Four million people cannot be wrong.”",
+      "g": "h",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Everybody in your street has it already.”",
+      "g": "h",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Best seller!”",
+      "g": "h",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "A jar for tips has a few bills in it before the first guest comes.",
+      "g": "h",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“23 people are looking at this right now.”",
+      "g": "h",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Join your friends. They are all in.”",
+      "g": "h",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“The most popular plan, chosen by 9 out of 10.”",
+      "g": "h",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "l": "whatdoestheoff-as-l",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Only 2 left!”",
+      "g": "l",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "A clock on the page runs down to zero.",
+      "g": "l",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“If you leave now, your discount is gone.”",
+      "g": "l",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Last chance, never again.”",
+      "g": "l",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Do not lose your 500 points! They end tonight.”",
+      "g": "l",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Your place will be given to somebody else in 5 minutes.”",
+      "g": "l",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "“Tomorrow the price goes up. Do not miss it!”",
+      "g": "l",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "d": "whatdoestheoff-as-d"
+      }
+     },
+     {
+      "t": "A box is ticked: “Yes, insurance for 9 dollars.”",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     },
+     {
+      "t": "The free month turns into a paid year unless you write to them.",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     },
+     {
+      "t": "The tip is set to 25%; a small gray line says “change.”",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     },
+     {
+      "t": "“We renew for you.” The end of the contract is on page 7.",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     },
+     {
+      "t": "The large size is chosen already; the small one hides under “more.”",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     },
+     {
+      "t": "The form counts you in unless you cross out line 14.",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     },
+     {
+      "t": "The donation of 3 dollars is added already; it can be taken off at the bottom of the page.",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     },
+     {
+      "t": "“You are signed up for the newsletter with offers. Untick here.”",
+      "g": "d",
+      "e": {
+       "a": "whatdoestheoff-as-a",
+       "h": "whatdoestheoff-as-h",
+       "l": "whatdoestheoff-as-l"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-help-fits",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichhelpfits",
+    "groups": {
+     "p": "now weighing more than later",
+     "o": "being too sure",
+     "f": "the first number or the crowd"
+    },
+    "items": [
+     {
+      "t": "A part of each pay goes into savings by itself.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "The card stays at home on the way to the fair.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "The money for the rent moves to its own account on payday.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "A lunch from home is packed the evening before.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "The shop page forgets the card number, so it must be typed in each time.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "Anything over 50 dollars waits a night.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "The game has no button for buying; that is switched off.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "The prize for finishing is put into a box that a friend keeps.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "On Sunday the group fixes what it will spend at the fair on Saturday.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "The gift money goes into the account before anybody opens a catalog.",
+      "g": "p",
+      "e": {
+       "o": "whichhelpfits-as-o",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "Before each guess Lena writes down how sure she is, and later she counts.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "A friend has to name two reasons against the plan.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "He writes: “What would have to happen for me to be wrong?”",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "The club looks at its last five forecasts before it makes a new one.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "A second person adds up the bill again.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "She writes down why she bought it, and reads that a year later.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "They ask somebody who tried it and gave it up.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "Before the repair he writes down his estimate and compares it with the bill.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "Before the trip Omar writes down what it will cost, and afterward he checks how far off he was.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "Two people work out the cost separately and compare.",
+      "g": "o",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "f": "whichhelpfits-as-f"
+      }
+     },
+     {
+      "t": "Cover the old price and write what the thing is worth to you.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Each person writes down a guess before anybody speaks.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Look up three shops before you talk to the seller.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Ask: would I want it if nobody else had it?",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Write what the thing should cost at most before you open the shop's page.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Name your highest price before the auction begins.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Decide what a meal may cost before you see the first price on the menu.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Decide what the bag must hold before you see any bag.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Write down a fair price before you turn the tag over.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     },
+     {
+      "t": "Pick three things that matter to you before you read what others bought.",
+      "g": "f",
+      "e": {
+       "p": "whichhelpfits-as-p",
+       "o": "whichhelpfits-as-o"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-good-was-the-guess",
+   "can": "trust",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "howgoodwastheg",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Viktor made 25 guesses about prices and felt 80% sure each time. 18 of them were right.",
+      "a": "too sure, by 8 points",
+      "no": {
+       "not sure enough, by 8 points": "takes-the-feeling",
+       "too sure, by 62 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I am 85% sure.” Tariq says this about 50 forecasts. 40 turn out wrong.",
+      "a": "20%",
+      "no": {
+       "80%": "counts-the-misses",
+       "10%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Chloe made 50 guesses about prices and felt 70% sure each time. 32 of them were right.",
+      "a": "too sure, by 6 points",
+      "no": {
+       "not sure enough, by 6 points": "takes-the-feeling",
+       "too sure, by 36 points": "counts-the-misses"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I am 95% sure.” Diego says this about 10 forecasts. 1 turns out wrong.",
+      "a": "90%",
+      "no": {
+       "10%": "counts-the-misses",
+       "9%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ben made 50 guesses about prices and felt 70% sure each time. 32 of them were right.",
+      "a": "too sure, by 6 points",
+      "no": {
+       "not sure enough, by 6 points": "takes-the-feeling",
+       "too sure, by 38 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I am 75% sure.” Sami says this about 25 forecasts. 10 turn out wrong.",
+      "a": "60%",
+      "no": {
+       "75%": "takes-the-feeling",
+       "15%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tariq made 20 guesses about prices and felt 70% sure each time. 18 of them were right.",
+      "a": "not sure enough, by 20 points",
+      "no": {
+       "too sure, by 20 points": "takes-the-feeling",
+       "too sure, by 52 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I am 95% sure.” Yara says this about 25 forecasts. 20 turn out wrong.",
+      "a": "20%",
+      "no": {
+       "80%": "counts-the-misses",
+       "5%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Nia made 20 guesses about prices and felt 95% sure each time. 16 of them were right.",
+      "a": "too sure, by 15 points",
+      "no": {
+       "not sure enough, by 15 points": "takes-the-feeling",
+       "too sure, by 20 points": "counts-the-misses"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“I am 85% sure.” Jamal says this about 50 forecasts. 20 turn out wrong.",
+      "a": "60%",
+      "no": {
+       "40%": "counts-the-misses",
+       "30%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Jamal made 20 guesses about prices and felt 70% sure each time. 18 of them were right.",
+      "a": "not sure enough, by 20 points",
+      "no": {
+       "too sure, by 20 points": "takes-the-feeling",
+       "not sure enough, by 30 points": "counts-the-misses"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“I am 85% sure.” Jamal says this about 25 forecasts. 5 turn out wrong.",
+      "a": "80%",
+      "no": {
+       "20%": "counts-the-misses",
+       "85%": "takes-the-feeling"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Nia made 10 guesses about prices and felt 70% sure each time. 8 of them were right.",
+      "a": "not sure enough, by 10 points",
+      "no": {
+       "not sure enough, by 30 points": "counts-the-misses",
+       "too sure, by 62 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I am 85% sure.” Ben says this about 20 forecasts. 8 turn out wrong.",
+      "a": "60%",
+      "no": {
+       "40%": "counts-the-misses",
+       "12%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Chloe made 50 guesses about prices and felt 95% sure each time. 25 of them were right.",
+      "a": "too sure, by 45 points",
+      "no": {
+       "not sure enough, by 45 points": "takes-the-feeling",
+       "too sure, by 50 points": "counts-the-misses"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I am 95% sure.” Yara says this about 10 forecasts. 8 turn out wrong.",
+      "a": "20%",
+      "no": {
+       "80%": "counts-the-misses",
+       "95%": "takes-the-feeling"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Farah made 10 guesses about prices and felt 95% sure each time. 7 of them were right.",
+      "a": "too sure, by 25 points",
+      "no": {
+       "not sure enough, by 25 points": "takes-the-feeling",
+       "too sure, by 88 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“I am 75% sure.” Jamal says this about 40 forecasts. 32 turn out wrong.",
+      "a": "20%",
+      "no": {
+       "80%": "counts-the-misses",
+       "8%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Chloe made 50 guesses about prices and felt 95% sure each time. 38 of them were right.",
+      "a": "too sure, by 19 points",
+      "no": {
+       "too sure, by 24 points": "counts-the-misses",
+       "too sure, by 57 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I am 85% sure.” Emre says this about 40 forecasts. 12 turn out wrong.",
+      "a": "70%",
+      "no": {
+       "30%": "counts-the-misses",
+       "85%": "takes-the-feeling"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Hana made 50 guesses about prices and felt 90% sure each time. 36 of them were right.",
+      "a": "too sure, by 18 points",
+      "no": {
+       "not sure enough, by 18 points": "takes-the-feeling",
+       "too sure, by 54 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“I am 75% sure.” Wen says this about 20 forecasts. 14 turn out wrong.",
+      "a": "30%",
+      "no": {
+       "70%": "counts-the-misses",
+       "6%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Jamal made 50 guesses about prices and felt 80% sure each time. 34 of them were right.",
+      "a": "too sure, by 12 points",
+      "no": {
+       "not sure enough, by 12 points": "takes-the-feeling",
+       "too sure, by 46 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“I am 85% sure.” Uma says this about 40 forecasts. 12 turn out wrong.",
+      "a": "70%",
+      "no": {
+       "30%": "counts-the-misses",
+       "85%": "takes-the-feeling"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Mateo made 50 guesses about prices and felt 95% sure each time. 36 of them were right.",
+      "a": "too sure, by 23 points",
+      "no": {
+       "too sure, by 28 points": "counts-the-misses",
+       "too sure, by 59 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“I am 75% sure.” Chloe says this about 40 forecasts. 32 turn out wrong.",
+      "a": "20%",
+      "no": {
+       "75%": "takes-the-feeling",
+       "8%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Tariq made 10 guesses about prices and felt 70% sure each time. 4 of them were right.",
+      "a": "too sure, by 30 points",
+      "no": {
+       "not sure enough, by 30 points": "takes-the-feeling",
+       "too sure, by 66 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "“I am 75% sure.” Uma says this about 10 forecasts. 8 turn out wrong.",
+      "a": "20%",
+      "no": {
+       "75%": "takes-the-feeling",
+       "2%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Chloe made 50 guesses about prices and felt 95% sure each time. 34 of them were right.",
+      "a": "too sure, by 27 points",
+      "no": {
+       "not sure enough, by 27 points": "takes-the-feeling",
+       "too sure, by 61 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“I am 85% sure.” Priya says this about 25 forecasts. 5 turn out wrong.",
+      "a": "80%",
+      "no": {
+       "20%": "counts-the-misses",
+       "85%": "takes-the-feeling"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Yara made 10 guesses about prices and felt 90% sure each time. 5 of them were right.",
+      "a": "too sure, by 40 points",
+      "no": {
+       "not sure enough, by 40 points": "takes-the-feeling",
+       "too sure, by 50 points": "counts-the-misses"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "“I am 75% sure.” Sami says this about 20 forecasts. 12 turn out wrong.",
+      "a": "40%",
+      "no": {
+       "60%": "counts-the-misses",
+       "75%": "takes-the-feeling"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Rosa made 50 guesses about prices and felt 80% sure each time. 32 of them were right.",
+      "a": "too sure, by 16 points",
+      "no": {
+       "not sure enough, by 16 points": "takes-the-feeling",
+       "too sure, by 36 points": "counts-the-misses"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "“I am 85% sure.” Priya says this about 10 forecasts. 8 turn out wrong.",
+      "a": "20%",
+      "no": {
+       "85%": "takes-the-feeling",
+       "2%": "counts-the-hits-only"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Diego made 25 guesses about prices and felt 70% sure each time. 16 of them were right.",
+      "a": "too sure, by 6 points",
+      "no": {
+       "too sure, by 36 points": "counts-the-misses",
+       "too sure, by 54 points": "mixes-the-two"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "“I am 75% sure.” Priya says this about 20 forecasts. 12 turn out wrong.",
+      "a": "40%",
+      "no": {
+       "60%": "counts-the-misses",
+       "8%": "counts-the-hits-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-the-offer-apart",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "“SPORTS BAG. 89 crossed out, 49. Only 3 left! 1,200 happy buyers. The care set for 7.99 is already in your cart.”",
+      "k": "a first number, fear of missing out, the crowd, a ticked box; true and needed: 49 dollars, size, material, how to give it back"
+     },
+     {
+      "o": "“First month free! After that 14.99. 80% of your class is here. Your discount ends in 09:59.”",
+      "k": "the free start, the crowd, a clock; needed: what a year costs, how and until when to end it"
+     },
+     {
+      "o": "“Our golden plan 99, silver plan 59, basic plan 19 (not recommended). Most people take silver.”",
+      "k": "a high number first, the crowd; needed: what each plan holds"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented advertisement: {o}",
+   "ask": "underline each part that tells you nothing about the thing itself | write beside each the slant it uses | write the advertisement again, so that it is honest and still friendly; use at most 40 words | write two questions a buyer should ask | write one rule for a calm day that would have helped | compare: {k}",
+   "watch": [
+    {
+     "see": "your new text still has a clock or only 3 left",
+     "means": "if it is true, it may stay; then say until when",
+     "next": "ask: could a buyer check it?"
+    },
+    {
+     "see": "nothing is left after you strike",
+     "means": "then the offer said nothing about the thing",
+     "next": "write what you would need to know"
+    },
+    {
+     "see": "you find one slant that is not on the list",
+     "means": "offers use more than the four here",
+     "next": "describe it in a sentence"
+    },
+    {
+     "see": "you still want the bag",
+     "means": "that can be right",
+     "next": "write a reason that would stand without the advertisement"
+    }
+   ],
+   "safety": "invented advertisements only | nobody has to tell what they have bought"
+  }
+ ],
+ "left_out": {
+  "naming the five basic biases, sunk cost sums": "behavioral-finance-and-cognitive-biases",
+  "bubbles and crashes, when to sell": "left out: investing",
+  "whether advertising is wrong": "not scored"
+ },
+ "sources": [
+  "https://www.aeaweb.org/doi/10.1257/jel.20221698",
+  "https://www.stern.nyu.edu/experience-stern/faculty-research/adam-alter-exceptional-expense"
+ ],
+ "lines": {
+  "soundreasonors": "is this a sound reason, a slant, or too little to tell?",
+  "soundreasonors.g": "it names a fact about this case, and the fact fits the choice",
+  "soundreasonors.b": "it rests on a first number, the crowd, money that is gone, or too much sureness",
+  "soundreasonors.n": "no reason is given, so nobody can judge it",
+  "whatdoestheoff": "which slant is this offer built on?",
+  "whatdoestheoff.a": "a number is shown that nobody has to pay",
+  "whatdoestheoff.h": "it says what others do and nothing about the thing",
+  "whatdoestheoff.l": "it makes you feel that something is taken from you",
+  "whatdoestheoff.d": "doing nothing means yes",
+  "whichhelpfits": "what does this help work against?",
+  "whichhelpfits.p": "it settles the matter before the wish of the moment comes",
+  "whichhelpfits.o": "it lets a fact or another person contradict you",
+  "whichhelpfits.f": "it makes you form your own view before you see theirs",
+  "howgoodwastheg.i1": "How well did the feeling fit?",
+  "howgoodwastheg.i1.why": "18 of 25 is 72%; the feeling said 80%",
+  "howgoodwastheg.i2": "What percent were right?",
+  "howgoodwastheg.i2.why": "50 less 40 is 10; 10 of 50 is 20%",
+  "howgoodwastheg.i3": "How well did the feeling fit?",
+  "howgoodwastheg.i3.why": "32 of 50 is 64%; the feeling said 70%",
+  "howgoodwastheg.i4": "What percent were right?",
+  "howgoodwastheg.i4.why": "10 less 1 is 9; 9 of 10 is 90%",
+  "howgoodwastheg.i5": "How well did the feeling fit?",
+  "howgoodwastheg.i5.why": "32 of 50 is 64%; the feeling said 70%",
+  "howgoodwastheg.i6": "What percent were right?",
+  "howgoodwastheg.i6.why": "25 less 10 is 15; 15 of 25 is 60%",
+  "howgoodwastheg.i7": "How well did the feeling fit?",
+  "howgoodwastheg.i7.why": "18 of 20 is 90%; the feeling said 70%",
+  "howgoodwastheg.i8": "What percent were right?",
+  "howgoodwastheg.i8.why": "25 less 20 is 5; 5 of 25 is 20%",
+  "howgoodwastheg.i9": "How well did the feeling fit?",
+  "howgoodwastheg.i9.why": "16 of 20 is 80%; the feeling said 95%",
+  "howgoodwastheg.i10": "What percent were right?",
+  "howgoodwastheg.i10.why": "50 less 20 is 30; 30 of 50 is 60%",
+  "howgoodwastheg.i11": "How well did the feeling fit?",
+  "howgoodwastheg.i11.why": "18 of 20 is 90%; the feeling said 70%",
+  "howgoodwastheg.i12": "What percent were right?",
+  "howgoodwastheg.i12.why": "25 less 5 is 20; 20 of 25 is 80%",
+  "howgoodwastheg.i13": "How well did the feeling fit?",
+  "howgoodwastheg.i13.why": "8 of 10 is 80%; the feeling said 70%",
+  "howgoodwastheg.i14": "What percent were right?",
+  "howgoodwastheg.i14.why": "20 less 8 is 12; 12 of 20 is 60%",
+  "howgoodwastheg.i15": "How well did the feeling fit?",
+  "howgoodwastheg.i15.why": "25 of 50 is 50%; the feeling said 95%",
+  "howgoodwastheg.i16": "What percent were right?",
+  "howgoodwastheg.i16.why": "10 less 8 is 2; 2 of 10 is 20%",
+  "howgoodwastheg.i17": "How well did the feeling fit?",
+  "howgoodwastheg.i17.why": "7 of 10 is 70%; the feeling said 95%",
+  "howgoodwastheg.i18": "What percent were right?",
+  "howgoodwastheg.i18.why": "40 less 32 is 8; 8 of 40 is 20%",
+  "howgoodwastheg.i19": "How well did the feeling fit?",
+  "howgoodwastheg.i19.why": "38 of 50 is 76%; the feeling said 95%",
+  "howgoodwastheg.i20": "What percent were right?",
+  "howgoodwastheg.i20.why": "40 less 12 is 28; 28 of 40 is 70%",
+  "howgoodwastheg.i21": "How well did the feeling fit?",
+  "howgoodwastheg.i21.why": "36 of 50 is 72%; the feeling said 90%",
+  "howgoodwastheg.i22": "What percent were right?",
+  "howgoodwastheg.i22.why": "20 less 14 is 6; 6 of 20 is 30%",
+  "howgoodwastheg.i23": "How well did the feeling fit?",
+  "howgoodwastheg.i23.why": "34 of 50 is 68%; the feeling said 80%",
+  "howgoodwastheg.i24": "What percent were right?",
+  "howgoodwastheg.i24.why": "40 less 12 is 28; 28 of 40 is 70%",
+  "howgoodwastheg.i25": "How well did the feeling fit?",
+  "howgoodwastheg.i25.why": "36 of 50 is 72%; the feeling said 95%",
+  "howgoodwastheg.i26": "What percent were right?",
+  "howgoodwastheg.i26.why": "40 less 32 is 8; 8 of 40 is 20%",
+  "howgoodwastheg.i27": "How well did the feeling fit?",
+  "howgoodwastheg.i27.why": "4 of 10 is 40%; the feeling said 70%",
+  "howgoodwastheg.i28": "What percent were right?",
+  "howgoodwastheg.i28.why": "10 less 8 is 2; 2 of 10 is 20%",
+  "howgoodwastheg.i29": "How well did the feeling fit?",
+  "howgoodwastheg.i29.why": "34 of 50 is 68%; the feeling said 95%",
+  "howgoodwastheg.i30": "What percent were right?",
+  "howgoodwastheg.i30.why": "25 less 5 is 20; 20 of 25 is 80%",
+  "howgoodwastheg.i31": "How well did the feeling fit?",
+  "howgoodwastheg.i31.why": "5 of 10 is 50%; the feeling said 90%",
+  "howgoodwastheg.i32": "What percent were right?",
+  "howgoodwastheg.i32.why": "20 less 12 is 8; 8 of 20 is 40%",
+  "howgoodwastheg.i33": "How well did the feeling fit?",
+  "howgoodwastheg.i33.why": "32 of 50 is 64%; the feeling said 80%",
+  "howgoodwastheg.i34": "What percent were right?",
+  "howgoodwastheg.i34.why": "10 less 8 is 2; 2 of 10 is 20%",
+  "howgoodwastheg.i35": "How well did the feeling fit?",
+  "howgoodwastheg.i35.why": "16 of 25 is 64%; the feeling said 70%",
+  "howgoodwastheg.i36": "What percent were right?",
+  "howgoodwastheg.i36.why": "20 less 12 is 8; 8 of 20 is 40%"
+ }
+}

@@ -1,0 +1,191 @@
+{
+ "title": "Screws, anchors and walls",
+ "intro": "You are learning what can hang where. You ask about the load, the wall and the damp, and you plan on paper.",
+ "errors": {
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  }
+ },
+ "tasks": {
+  "stud-anchor-or-stop": {
+   "title": "Stud, anchor or stop?",
+   "about": "This checks that you can decide what a thing needs before it hangs."
+  },
+  "why-it-failed": {
+   "title": "Why did it fail?",
+   "about": "This checks that you can say why a fastener failed or what fact is missing."
+  },
+  "share-of-the-rating": {
+   "title": "Share of a number",
+   "about": "This checks that you can work out a share of a number on a package."
+  },
+  "a-hanging-plan": {
+   "title": "Write a hanging plan",
+   "materials": "Paper and a pencil; a kitchen scale for light things, if you like.",
+   "setup": "The family rule: use at most a quarter of the number on the package. The job:\n{job}",
+   "say": "Write a plan of five lines: what it weighs with everything on it, which way it pulls, what is behind the paint, how damp it is and what fits. Write one question for the grown-up who will do it.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If you added the weight of the thing itself:",
+     "means": "Many people forget it.",
+     "next": "Add what will lie on it in a year."
+    },
+    {
+     "see": "If you wrote “drywall” without knowing it:",
+     "means": "A guess is fine if it says so.",
+     "next": "Write: how could a grown-up find out?"
+    },
+    {
+     "see": "If your answer was “bigger screw”:",
+     "means": "Look at what holds the screw.",
+     "next": "Ask: wood, hollow wall or unknown?"
+    },
+    {
+     "see": "If you decided not to hang it:",
+     "means": "That can be the best plan.",
+     "next": "Write what would have to change."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. No drilling: wires and pipes run inside walls, and old paint and filler may hold lead or asbestos.",
+   "values": {
+    "a clock of 3 pounds on drywall in the hall; package: 20 pounds in 1/2-inch drywall, and the wall is 1/2 inch": "A clock of 3 pounds on drywall in the hall.\nPackage: 20 pounds in 1/2-inch drywall, and the wall is 1/2 inch.",
+    "a quarter of 20 is 5, and 3 is less. The anchor fits. Question: do wires run here?": "A quarter of 20 is 5, and 3 is less. The anchor fits. Question: do wires run here?",
+    "a shelf of 8 pounds with 22 pounds of books on drywall; package: 50 pounds in 1/2-inch drywall": "A shelf of 8 pounds with 22 pounds of books on drywall.\nPackage: 50 pounds in 1/2-inch drywall.",
+    "8 + 22 = 30, and a quarter of 50 is 12 1/2. Too heavy for this rule. It goes into studs": "8 + 22 = 30, and a quarter of 50 is 12 1/2. Too heavy for this rule. It goes into studs.",
+    "a towel bar beside the tub; your grandfather leans on it": "A towel bar beside the tub.\nYour grandfather leans on it.",
+    "the load is a person. A grab bar goes into studs or solid blocking, by a skilled grown-up, in metal that does not rust": "The load is a person. A grab bar goes into studs or solid blocking, by a skilled grown-up, in metal that does not rust.",
+    "a picture of 5 pounds in an apartment from 1961 that you rent": "A picture of 5 pounds in an apartment from 1961 that you rent.",
+    "nobody drills before the owner has agreed and the wall is tested. A picture can stand on a dresser until then": "Nobody drills before the owner has agreed and the wall is tested. A picture can stand on a dresser until then."
+   }
+  }
+ },
+ "lines": {
+  "hold": "A grown-up wants to fix something to a wall. The home is newer, unless the line says otherwise. What fits? Tap one. Then tap the check mark.",
+  "hold.s": "It is heavy, it can fall on somebody, or a person holds on to it.",
+  "hold.a": "It is light, hangs flat, and nobody pulls on it or sits below it.",
+  "hold.n": "Nobody knows yet what is in the wall or whether this wall may be drilled.",
+  "hold.w1": "A long arm pulls hard, and a falling TV can kill a child.",
+  "hold.w2": "It must hold a whole person who slips.",
+  "hold.w3": "It has to stop the weight of books and wood.",
+  "hold.w4": "Whatever falls lands on a sleeper.",
+  "hold.w5": "People lean on it with all their weight.",
+  "hold.w6": "Plates and cabinet are very heavy together and can fall.",
+  "hold.w7": "Heavy, and it is tugged at each day.",
+  "hold.w8": "The load pulls outward each time it swings.",
+  "hold.w9": "A moving person pulls many times harder than a lying one.",
+  "hold.w10": "Glass and weight above people.",
+  "hold.w11": "Light and flat.",
+  "hold.w12": "It only hangs there.",
+  "hold.w13": "Light, and nobody leans on it.",
+  "hold.w14": "Small load, close to the wall.",
+  "hold.w15": "Flat and light.",
+  "hold.w16": "Hardly any weight.",
+  "hold.w17": "Less than a quarter of the number on the package.",
+  "hold.w18": "As light as a slice of bread.",
+  "hold.w19": "Far below the rating.",
+  "hold.w20": "Light, and it does not pull outward.",
+  "hold.w21": "Wires often run up from there.",
+  "hold.w22": "The paint may hold lead and the filler asbestos.",
+  "hold.w23": "Pipes run there, and tile holds silica.",
+  "hold.w24": "The wall belongs to somebody else.",
+  "hold.w25": "It may be a plate that guards a wire or a pipe.",
+  "hold.w26": "Water is behind it, and that comes first.",
+  "hold.w27": "Many wires come together there.",
+  "hold.w28": "Pipes may run down inside.",
+  "hold.w29": "Nobody knows what this anchor can hold.",
+  "hold.w30": "First somebody finds out what it is.",
+  "held.i1": "What gave way? Tap one. Then tap the check mark.",
+  "held.i1.why": "Drywall is pressed gypsum and crumbles; a thicker nail would not have helped.",
+  "held.i2": "What would have held better? Tap one. Then tap the check mark.",
+  "held.i2.why": "The door pulls outward again and again; threads grip the wood.",
+  "held.i3": "What do you know? Tap one. Then tap the check mark.",
+  "held.i3.why": "The rating counts only for the wall that is named.",
+  "held.i4": "What was not planned? Tap one. Then tap the check mark.",
+  "held.i4.why": "A rack for coats is no gym bar.",
+  "held.i5": "Why so fast? Tap one. Then tap the check mark.",
+  "held.i5.why": "Treated wood eats plain steel; use the kind that the package names for it.",
+  "held.i6": "Which weight counts for the anchor? Tap one. Then tap the check mark.",
+  "held.i6.why": "12 + 25 = 37; the shelf hangs there too.",
+  "held.i7": "What may hang there? Tap one. Then tap the check mark.",
+  "held.i7.why": "80 / 4 = 20.",
+  "held.i8": "Which one pulls harder at its top screws? Tap one. Then tap the check mark.",
+  "held.i8.why": "It works like a longer lever.",
+  "held.i9": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "held.i9.why": "Then the wood is broken, and nothing holds.",
+  "held.i10": "What is worn out? Tap one. Then tap the check mark.",
+  "held.i10.why": "The threads have nothing left to bite; a grown-up fills the hole or uses fresh wood.",
+  "held.i11": "Where may the next one be in many US homes? Tap one. Then tap the check mark.",
+  "held.i11.why": "16 inches from center to center is common, and 24 in some homes; he checks again.",
+  "held.i12": "What is right? Tap one. Then tap the check mark.",
+  "held.i12.why": "A hit wire can shock or burn; the hook can move, the wire cannot.",
+  "held.i13": "What is your next step? Tap one. Then tap the check mark.",
+  "held.i13.why": "Wires, pipes, lead and the drill are reasons for a grown-up with experience.",
+  "held.i14": "What is the simplest thing that works? Tap one. Then tap the check mark.",
+  "held.i14.why": "Hardly any weight, and no hole to pay for.",
+  "held.i15": "Which is the better buy? Tap one. Then tap the check mark.",
+  "held.i15.why": "4 for 6 dollars is less money than 20 for 10; 16 would lie in a drawer.",
+  "held.i16": "What is needed? Tap one. Then tap the check mark.",
+  "held.i16.why": "A towel bar is made for towels; it can tear out in a fall.",
+  "held.i17": "Where do the screws go? Tap one. Then tap the check mark.",
+  "held.i17.why": "80 pounds is what the arm holds, not what the wall holds.",
+  "held.i18": "Why can the bolt be undone many times? Tap one. Then tap the check mark.",
+  "held.i18.why": "Each turn of a wood screw wears the hole a little.",
+  "held.i19": "What was forgotten? Tap one. Then tap the check mark.",
+  "held.i19.why": "Damp air makes plain steel rust; stainless steel stands it.",
+  "held.i20": "What does she need from the package now? Tap one. Then tap the check mark.",
+  "held.i20.why": "Then she can compare 6 pounds with the number.",
+  "held.i21": "About how much does each carry, if both share evenly? Tap one. Then tap the check mark.",
+  "held.i21.why": "20 / 2 = 10, but only if they sit at the same height.",
+  "held.i22": "What is not the same? Tap one. Then tap the check mark.",
+  "held.i22.why": "A door pulls outward at its hinge.",
+  "held.i23": "What do you say? Tap one. Then tap the check mark.",
+  "held.i23.why": "Deck wood until 2004 was often treated with it. No sawing, sanding or burning.",
+  "held.i24": "Which one helps you? Tap one. Then tap the check mark.",
+  "held.i24.why": "It names load, wall and time, so you can compare."
+ }
+}

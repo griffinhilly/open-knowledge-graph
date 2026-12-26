@@ -1,0 +1,205 @@
+{
+ "title": "Carpentry basics",
+ "intro": "You are learning the order of building with wood. You plan, measure and mark, so that no cut is wasted.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "which-step-failed": {
+   "title": "Where did it go wrong?",
+   "about": "This checks that you can name the step in which a piece of work failed."
+  },
+  "think-before-the-cut": {
+   "title": "Think before the cut",
+   "about": "This checks that you can explain a rule of measuring, cutting or joining."
+  },
+  "build-in-order": {
+   "title": "Build in order",
+   "about": "This checks that you can put the steps of building in order."
+  },
+  "the-cut-list": {
+   "title": "Write a cut list",
+   "materials": "Paper, a pencil, a ruler; a strip of paper as the board, 1 inch for each foot, if you like.",
+   "setup": "Boards are 96 inches long, all of the same width and thickness. Each cut turns 1/8 inch to dust. Your job:\n{job}",
+   "say": "Make a cut list for a stranger in a store: how many, how long and which unit. Draw how the pieces lie on the boards. Count the cuts and the dust. How many boards do you need, and how much is left on each?\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If your list has number, length and unit:",
+     "means": "A stranger can work with it.",
+     "next": "Add width and thickness."
+    },
+    {
+     "see": "If the pieces fill the board exactly:",
+     "means": "The saw needs its share.",
+     "next": "Count the cuts, times 1/8 inch."
+    },
+    {
+     "see": "If you found another way to lay the pieces:",
+     "means": "There can be several good ones.",
+     "next": "Compare how much is left in one piece."
+    },
+    {
+     "see": "If the fractions got in the way:",
+     "means": "Turn all into eighths.",
+     "next": "5/8 is five of the small marks on a tape."
+    }
+   ],
+   "safety": "Paper and a tape only. The store or a trained grown-up cuts the wood; nobody your age uses a power saw.",
+   "values": {
+    "3 shelves of 30 inches": "3 shelves of 30 inches.",
+    "one board. 3 × 30 = 90. Three cuts take 3/8. Left: 96 − 90 3/8 = 5 5/8 inches": "One board. 3 × 30 = 90. Three cuts take 3/8. Left: 96 − 90 3/8 = 5 5/8 inches.",
+    "4 shelves of 24 inches": "4 shelves of 24 inches.",
+    "two boards. 4 × 24 = 96, but three cuts would take 3/8. Three on the first board: 72 + 3/8, left 23 5/8. One on the second: 24 + 1/8, left 71 7/8": "Two boards. 4 × 24 = 96, but three cuts would take 3/8. Three on the first board: 72 + 3/8, left 23 5/8. One on the second: 24 + 1/8, left 71 7/8.",
+    "2 sides of 40 inches and 3 shelves of 28 inches": "2 sides of 40 inches and 3 shelves of 28 inches.",
+    "two boards. First: 40 + 40 with two cuts, left 15 3/4. Second: 84 with three cuts, left 11 5/8": "Two boards. First: 40 + 40 with two cuts, left 15 3/4. Second: 84 with three cuts, left 11 5/8.",
+    "5 pieces of 19 inches": "5 pieces of 19 inches.",
+    "one board. 5 × 19 = 95, and five cuts take 5/8. Left: 3/8 inch, very tight. A careful builder buys a spare": "One board. 5 × 19 = 95, and five cuts take 5/8. Left: 3/8 inch, very tight. A careful builder buys a spare."
+   }
+  }
+ },
+ "lines": {
+  "step": "Something in the work does not fit. In which step did it go wrong? Tap one. Then tap the check mark.",
+  "step.m": "The wrong length or line was on the wood before any saw touched it.",
+  "step.c": "The line was right, but the saw did not follow it or took too much.",
+  "step.j": "The pieces were right, but they were put together badly.",
+  "step.w1": "The tape did not start at the end of the board.",
+  "step.w2": "The line itself was wrong.",
+  "step.w3": "The slant was in the line.",
+  "step.w4": "Tiny errors were added up.",
+  "step.w5": "Two units were mixed.",
+  "step.w6": "The line did not say where to cut.",
+  "step.w7": "One measure in one place was not enough.",
+  "step.w8": "The number on the list was wrong.",
+  "step.w9": "The mark stood in the wrong place.",
+  "step.w10": "A slack tape shows more than the true distance.",
+  "step.w11": "The kerf came out of the good piece.",
+  "step.w12": "The saw wandered off the line.",
+  "step.w13": "The blade was held at a slant.",
+  "step.w14": "The wood moved under the saw.",
+  "step.w15": "The falling part was not held up.",
+  "step.w16": "The saw came in from two sides and did not meet its own line.",
+  "step.w17": "The saw was forced and bent to and fro.",
+  "step.w18": "The first stroke missed the line.",
+  "step.w19": "The wrong mark was cut.",
+  "step.w20": "A coarse, fast cut rips the thin top layer.",
+  "step.w21": "Four sides alone can lean; a brace or a back holds them.",
+  "step.w22": "The wood had no room for the screw.",
+  "step.w23": "Glue needs pressure until it sets.",
+  "step.w24": "The screw was too long for the parts.",
+  "step.w25": "It had not set yet.",
+  "step.w26": "The ends of boards hold glue badly.",
+  "step.w27": "Too much force crushed the wood.",
+  "step.w28": "It was not checked before the glue set.",
+  "step.w29": "One point lets it turn, two do not.",
+  "step.w30": "The glue held the paint, and the paint did not hold the wood.",
+  "cut.i1": "Does it work? Tap one. Then tap the check mark.",
+  "cut.i1.why": "Two cuts turn 2 × 1/8 = 1/4 inch to dust, and 48 + 1/4 is more than 48.",
+  "cut.i2": "How much is left? Tap one. Then tap the check mark.",
+  "cut.i2.why": "36 − 20 = 16, and two cuts take 1/4: 16 − 1/4 = 15 3/4.",
+  "cut.i3": "How long is the shelf? Tap one. Then tap the check mark.",
+  "cut.i3.why": "Two sides take 2 × 3/4 = 1 1/2; 30 − 1 1/2 = 28 1/2.",
+  "cut.i4": "What do you do? Tap one. Then tap the check mark.",
+  "cut.i4.why": "The two do not agree, so one is a mistake; the middle of a mistake is no measure.",
+  "cut.i5": "Which fact makes this rule necessary? Tap one. Then tap the check mark.",
+  "cut.i5.why": "A mark can be erased, a short board stays short.",
+  "cut.i6": "What does that prove? Tap one. Then tap the check mark.",
+  "cut.i6.why": "With equal opposite sides, equal diagonals mean square corners. Also 15, 20 and 25 fit the rule of Pythagoras.",
+  "cut.i7": "What stops that best? Tap one. Then tap the check mark.",
+  "cut.i7.why": "A triangle cannot change its shape, a square can.",
+  "cut.i8": "Why drill a thin hole first? Tap one. Then tap the check mark.",
+  "cut.i8.why": "A grown-up drills it a little thinner than the screw.",
+  "cut.i9": "What is wrong for a thin board? Tap one. Then tap the check mark.",
+  "cut.i9.why": "The joint fails where the weakest part is, and that is now the wood.",
+  "cut.i10": "What do you do? Tap one. Then tap the check mark.",
+  "cut.i10.why": "A hand saw is learned beside a grown-up, with the board clamped and eyes protected. Marking is real work too.",
+  "cut.i11": "What do you have to bring? Tap one. Then tap the check mark.",
+  "cut.i11.why": "The store cuts what the list says, right or wrong.",
+  "cut.i12": "How many boards? Tap one. Then tap the check mark.",
+  "cut.i12.why": "Three cuts take 3/8 inch, so the fourth piece would be short.",
+  "cut.i13": "How short may the last piece get, if every cut goes on the far side of its line? Tap one. Then tap the check mark.",
+  "cut.i13.why": "Each strip of dust comes out of the piece behind the line; so mark and cut one at a time.",
+  "cut.i14": "What do you say? Tap one. Then tap the check mark.",
+  "cut.i14.why": "Lead dust harms the brain; no sawing, sanding or drilling of old painted wood.",
+  "cut.i15": "Why does the grown-up stop? Tap one. Then tap the check mark.",
+  "cut.i15.why": "A bit that hits a wire can shock or start a fire.",
+  "cut.i16": "When may books go on it? Tap one. Then tap the check mark.",
+  "cut.i16.why": "30 minutes is the time in the clamp, 24 hours the time without load.",
+  "cut.i17": "What is that? Tap one. Then tap the check mark.",
+  "cut.i17.why": "The guard is never taken off or tied back; you stay in another room while the saw runs.",
+  "cut.i18": "What is the smallest repair? Tap one. Then tap the check mark.",
+  "cut.i18.why": "Adding is easy to undo; three new cuts are three new chances for error.",
+  "cut.i19": "Which screw does not come out on the other side? Tap one. Then tap the check mark.",
+  "cut.i19.why": "Both boards together are 1 1/2 inches.",
+  "cut.i20": "Why three heights? Tap one. Then tap the check mark.",
+  "cut.i20.why": "The smallest of the three decides what fits.",
+  "cut.i21": "What is missing for the store? Tap one. Then tap the check mark.",
+  "cut.i21.why": "36 what? and from which board? a list has to work for a stranger.",
+  "cut.i22": "What was the better order? Tap one. Then tap the check mark.",
+  "cut.i22.why": "One test piece shows an error while it is still cheap.",
+  "cut.i23": "What helps? Tap one. Then tap the check mark.",
+  "cut.i23.why": "The ends are not the weak part; half the length bends far less.",
+  "cut.i24": "About how long is that? Tap one. Then tap the check mark.",
+  "cut.i24.why": "600 / 25.4 is about 23.6.",
+  "order1": "From idea to shelf. Tap them in order. Then tap the check mark.",
+  "order1.why": "A dry fit comes before glue, because glue cannot be undone.",
+  "order2": "Marking one cut. Tap them in order. Then tap the check mark.",
+  "order2.why": "The mark tells where, and the square makes the line true. The X tells which side the saw takes.",
+  "order3": "A grown-up joins two boards with a screw. Tap them in order. Then tap the check mark.",
+  "order3.why": "Drill while the wood is dry and held. The wipe must come while the glue is wet."
+ }
+}

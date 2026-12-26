@@ -1,0 +1,1438 @@
+{
+ "topic": "estate-planning-basics",
+ "learner": "self",
+ "understand": {
+  "what": "estate planning: writing down who decides and who receives, before it is needed",
+  "four": "a will: who gets what after a death, and who cares for young children; a durable power of attorney: who handles money while a person lives but cannot; a health care directive: which treatment is wanted, and who speaks for the person; a beneficiary form: who gets this one account or insurance",
+  "form": "what has a valid beneficiary form usually goes by the form and not by the will",
+  "none": "without papers, state law and courts decide",
+  "law": "details differ by state; a lawyer or legal aid makes the real papers",
+  "gentle": "the topic touches loss; nobody has to talk about their own family"
+ },
+ "can": {
+  "paper": {
+   "claim": "recognize",
+   "does": "says which paper answers a question"
+  },
+  "when": {
+   "claim": "recognize",
+   "does": "says when a paper works"
+  },
+  "result": {
+   "claim": "explain",
+   "does": "works out from the papers who receives or decides"
+  },
+  "shares": {
+   "claim": "produce",
+   "does": "works out what is left after debts, and the shares"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "makes the checklist for an invented person"
+  }
+ },
+ "errors": {
+  "whichpaper-as-w": {
+   "looks": "puts something else under \"will\"",
+   "suggests": "may think a will rules everything",
+   "next": "is it about things or children after a death?"
+  },
+  "whichpaper-as-p": {
+   "looks": "puts something else under \"power of attorney for money\"",
+   "suggests": "may mix up helping during life and inheriting",
+   "next": "is the person alive, and is it about money?"
+  },
+  "whichpaper-as-h": {
+   "looks": "puts something else under \"health care directive\"",
+   "suggests": "may take every choice about a person for a medical one",
+   "next": "is it about treatment?"
+  },
+  "whichpaper-as-b": {
+   "looks": "puts something else under \"beneficiary form\"",
+   "suggests": "may think that such a form covers more than one account",
+   "next": "is it about one account or policy with its own form?"
+  },
+  "duringlifeoraf-as-l": {
+   "looks": "puts something else under \"while the person is alive\"",
+   "suggests": "may think that every paper starts to work at once",
+   "next": "is there still a person whose wishes count now?"
+  },
+  "duringlifeoraf-as-d": {
+   "looks": "puts something else under \"only after a death\"",
+   "suggests": "may mix up helping and inheriting",
+   "next": "could it happen while the person is alive?"
+  },
+  "duringlifeoraf-as-n": {
+   "looks": "puts something else under \"usually never: it has no force\"",
+   "suggests": "may doubt a paper that is in order",
+   "next": "was it written and signed the way the law asks?"
+  },
+  "will-beats-all": {
+   "looks": "lets the will decide about everything",
+   "suggests": "may think the will stands above all",
+   "next": "what can a will do, and what has its own form or law?"
+  },
+  "family-gets-it-anyway": {
+   "looks": "thinks the nearest or the kindest gets it",
+   "suggests": "may go by what feels fair",
+   "next": "what do the papers and the law say?"
+  },
+  "power-goes-on": {
+   "looks": "lets a power of attorney work after death",
+   "suggests": "may think it goes on, or reaches further",
+   "next": "it helps one living person"
+  },
+  "nobody-decides": {
+   "looks": "thinks that nothing can be done",
+   "suggests": "may not know what holds here",
+   "next": "is there a paper, and what does it say? If not, state law decides"
+  },
+  "forgets-the-debts": {
+   "looks": "shares out before the debts are paid",
+   "suggests": "may have missed the debts",
+   "next": "debts first, then the shares"
+  },
+  "counts-the-account-in": {
+   "looks": "counts the account that has its own form",
+   "suggests": "may let the will rule everything",
+   "next": "the form passes it on; take it out"
+  },
+  "gives-the-whole": {
+   "looks": "gives all that is left",
+   "suggests": "may have stopped before sharing",
+   "next": "now take the share"
+  },
+  "wrong-share": {
+   "looks": "gives the share of somebody else",
+   "suggests": "may have shared the wrong sum, or into the wrong number of parts",
+   "next": "what is left after the debts, and which part of it is asked for?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-paper",
+   "can": "paper",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichpaper",
+    "groups": {
+     "w": "will",
+     "p": "power of attorney for money",
+     "h": "health care directive",
+     "b": "beneficiary form"
+    },
+    "items": [
+     {
+      "t": "Who gets the piano?",
+      "g": "w",
+      "e": {
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who should raise the children if both parents have died?",
+      "g": "w",
+      "e": {
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who carries out the last wishes and pays the last bills?",
+      "g": "w",
+      "e": {
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Should the garden tools go to the neighbor?",
+      "g": "w",
+      "e": {
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "How is the furniture shared among three sisters?",
+      "g": "w",
+      "e": {
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who receives the books and the stamps?",
+      "g": "w",
+      "e": {
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "What becomes of the house that belongs to one person alone?",
+      "g": "w",
+      "e": {
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who may pay the rent for Mr. Lund while he lies in a coma?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who may sell the car for Ida, who is alive but no longer understands papers?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who may talk to the bank while grandfather is too ill to do so?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who signs the tax form for a person who cannot hold a pen or decide?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who handles the bills during a long stay in the hospital?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who may end the lease for somebody who now lives in a nursing home?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who looks after the shop's account while the owner cannot?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who may pay the electric bill from her account while she is unconscious?",
+      "g": "p",
+      "e": {
+       "w": "whichpaper-as-w",
+       "h": "whichpaper-as-h",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Does she want a machine to breathe for her if she will not wake again?",
+      "g": "h",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who speaks to the doctors if he cannot speak?",
+      "g": "h",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Is a feeding tube wanted near the end of life?",
+      "g": "h",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who agrees to an operation while the patient is unconscious?",
+      "g": "h",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Where would he like to be cared for at the end, if he cannot say so?",
+      "g": "h",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Which treatment does she refuse, whatever happens?",
+      "g": "h",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Whom do the nurses ask when he cannot answer?",
+      "g": "h",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "b": "whichpaper-as-b"
+      }
+     },
+     {
+      "t": "Who gets the money in this retirement account?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     },
+     {
+      "t": "Who is named on the life insurance?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     },
+     {
+      "t": "Who takes over this savings account that is marked “payable on death”?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     },
+     {
+      "t": "Is the former partner still named on the pension form?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     },
+     {
+      "t": "Who gets the insurance from the job if the worker dies?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     },
+     {
+      "t": "Which name did he write on the form when he opened the account in 2009?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     },
+     {
+      "t": "Who is second in line on the policy if the first person has died?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     },
+     {
+      "t": "Which name is on the form of this one bank account?",
+      "g": "b",
+      "e": {
+       "w": "whichpaper-as-w",
+       "p": "whichpaper-as-p",
+       "h": "whichpaper-as-h"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "during-life-or-after",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "duringlifeoraf",
+    "groups": {
+     "l": "while the person is alive",
+     "d": "only after a death",
+     "n": "usually never: it has no force"
+    },
+    "items": [
+     {
+      "t": "a durable power of attorney",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a health care proxy who talks with the doctors",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a living will about treatment",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a son with power of attorney pays his mother's bills",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a sister decides about an operation, as the directive says",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "changing a will after a wedding",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "canceling a power of attorney because of a quarrel",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "an agent sells a car for a person in a coma",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "an agent pays the rent for a man who is in the hospital for months",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a living will tells the doctors that no breathing machine is wanted",
+      "g": "l",
+      "e": {
+       "d": "duringlifeoraf-as-d",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a will",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "an executor pays the last bills and hands out what is left",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a life insurance payment to the person named",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "probate, the court process for a will",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a guardian named in a will begins to care for the children",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "an account marked “payable on death” goes to a niece",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "state law shares out what belonged to somebody without a will",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "the family brings the will to the court",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "the executor sells the furniture and shares out the money",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "the court checks whether the will is valid",
+      "g": "d",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "n": "duringlifeoraf-as-n"
+      }
+     },
+     {
+      "t": "a will that was typed but never signed",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a wish told to a friend at a party, about who gets the house",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a power of attorney with no name in it",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a will that a lawyer has only planned, with nothing written yet",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a beneficiary form that was filled in but never handed in",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a will in which somebody else forged the signature",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a note by a neighbor about what he thinks the dead man wanted",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a will the person tore up on purpose, to end it",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a will read aloud in a play, for a person who does not exist",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     },
+     {
+      "t": "a blank form for a will, bought and never filled in",
+      "g": "n",
+      "e": {
+       "l": "duringlifeoraf-as-l",
+       "d": "duringlifeoraf-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-happens-now",
+   "can": "result",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whathappensnow",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A will gives the cat to a cousin. The cousin does not want a cat.",
+      "a": "Nobody has to accept a gift by will.",
+      "no": {
+       "The cousin must keep it for at least ten years.": "will-beats-all",
+       "The will has then no force for anything else.": "nobody-decides"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Rosa wrote on her health paper what treatment she wants. Nobody knows of it.",
+      "a": "tell her proxy and her doctor",
+      "no": {
+       "add it to the lease of her apartment": "nobody-decides",
+       "wait until she is ill to say so": "nobody-decides"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The will says: all to my brother. The insurance form names a friend.",
+      "a": "the friend named on the form",
+      "no": {
+       "the brother": "will-beats-all",
+       "each gets half": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Ola has power of attorney for her aunt. The aunt dies on Monday.",
+      "a": "No, the power has ended.",
+      "no": {
+       "Yes, until the bill is paid.": "power-goes-on",
+       "Yes, for one more month.": "power-goes-on"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A man without a will leaves a house.",
+      "a": "the law of the state",
+      "no": {
+       "the neighbors": "nobody-decides",
+       "whoever moves in first": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two parents of a small girl have no will. Both die.",
+      "a": "a court of their state",
+      "no": {
+       "the bank": "nobody-decides",
+       "the oldest neighbor": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I have a will, so my family needs no court.”",
+      "a": "A will goes through a court process.",
+      "no": {
+       "A will replaces every court.": "will-beats-all",
+       "Only wills without a house need a court.": "will-beats-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Pia is unconscious after a fall. Her directive names her cousin. Her brother wants something else.",
+      "a": "the cousin she has named",
+      "no": {
+       "the brother, he is closer": "family-gets-it-anyway",
+       "nobody, they guess": "nobody-decides"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Sam wrote a will at 25. Now he is 50, has two children and lives in another state.",
+      "a": "a new look",
+      "no": {
+       "nothing, a will is forever": "will-beats-all",
+       "to be burned at once": "nobody-decides"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A power of attorney is not durable. The person falls into a coma.",
+      "a": "It can end just when it is needed.",
+      "no": {
+       "It then covers the whole family as well.": "power-goes-on",
+       "It turns into a will.": "will-beats-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Grandmother named her sister on a savings form. The sister died last year.",
+      "a": "write a new name on the form",
+      "no": {
+       "nothing, the bank will find somebody": "nobody-decides",
+       "put the sister's name into the will": "will-beats-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“Estate planning is for rich people.” Tess has a cat, a bike and a wish about treatment.",
+      "a": "a paper about treatment",
+      "no": {
+       "nothing at all": "nobody-decides",
+       "a trust for the bike": "will-beats-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The will leaves the lake house to Ben. She sold the house years ago.",
+      "a": "no house, for it is not hers",
+      "no": {
+       "the house, the buyer must leave": "will-beats-all",
+       "a house just like it": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A will leaves 5,000 to each of four friends. After the debts 8,000 is left.",
+      "a": "The friends get less than planned.",
+      "no": {
+       "The friends must pay the debts themselves.": "family-gets-it-anyway",
+       "The debts are canceled.": "will-beats-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An agent with power of attorney buys himself a boat with the money.",
+      "a": "a breach of his duty to act for her",
+      "no": {
+       "his right, he was named": "power-goes-on",
+       "fine if he is a son": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The executor named in the will has moved far away and does not want to do it.",
+      "a": "a second name in the will",
+      "no": {
+       "nobody can ever refuse": "will-beats-all",
+       "the will then falls away": "nobody-decides"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The bank account belongs to Ada and Jo together, with right of survivorship. Ada dies.",
+      "a": "Jo, the other owner",
+      "no": {
+       "whoever is in Ada's will": "will-beats-all",
+       "the state": "nobody-decides"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Nobody knows that a will exists. It lies in a book.",
+      "a": "It cannot help if nobody finds it.",
+      "no": {
+       "It has no force because of the book.": "nobody-decides",
+       "None, the court has a copy of each will.": "will-beats-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A living will says which treatment she wants. Who gets the apartment stands nowhere.",
+      "a": "a will",
+      "no": {
+       "a second living will": "will-beats-all",
+       "a power of attorney": "power-goes-on"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A healthy woman of 30 names her best friend as health care proxy.",
+      "a": "Yes, any adult can do it.",
+      "no": {
+       "No, only from 65 on.": "nobody-decides",
+       "No, only relatives may be named.": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two wills are found: one from 2010, one from 2024, both properly signed. The later one says that it replaces the earlier.",
+      "a": "the one from 2024",
+      "no": {
+       "the one from 2010": "will-beats-all",
+       "both, half and half": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A parent names a child of six on the insurance form.",
+      "a": "A court may name somebody to manage the money.",
+      "no": {
+       "The child gets the money in cash on that very day.": "will-beats-all",
+       "The insurance keeps the money forever.": "nobody-decides"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Everything goes to the state if there is no will.”",
+      "a": "Relatives come first, by law.",
+      "no": {
+       "Yes, always, within a week.": "nobody-decides",
+       "No, the first friend to ask gets it.": "family-gets-it-anyway"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A man writes a new will and leaves the old form of his job insurance as it was.",
+      "a": "the form for that insurance",
+      "no": {
+       "the newer paper, always": "will-beats-all",
+       "the shorter one": "nobody-decides"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "debts-first-then-shares",
+   "can": "shares",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "debtsfirstthen",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Left behind: $9,800. Debts and last bills: $3,000. The will: 4 friends, equal shares.",
+      "a": "$1,700",
+      "no": {
+       "$2,450": "forgets-the-debts",
+       "$6,800": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An account of $2,100 has a form that names Kim. All else: $17,500. Debts: $1,500. The will gives 1/2 of the rest to Lou.",
+      "a": "$8,000",
+      "no": {
+       "$9,050": "counts-the-account-in",
+       "$2,100": "counts-the-account-in"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Left behind: $13,800. Debts and last bills: $1,200. The will: 3 friends, equal shares.",
+      "a": "$4,200",
+      "no": {
+       "$4,600": "forgets-the-debts",
+       "$400": "wrong-share"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An account of $7,300 has a form that names Kim. All else: $17,100. Debts: $1,500. The will gives 1/4 of the rest to Lou.",
+      "a": "$3,900",
+      "no": {
+       "$4,275": "forgets-the-debts",
+       "$11,700": "wrong-share"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Left behind: $19,300. Debts and last bills: $900. The will: 4 friends, equal shares.",
+      "a": "$4,600",
+      "no": {
+       "$225": "wrong-share",
+       "$2,300": "wrong-share"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An account of $8,600 has a form that names Kim. All else: $16,400. Debts: $2,000. The will gives 1/4 of the rest to Lou.",
+      "a": "$3,600",
+      "no": {
+       "$4,100": "forgets-the-debts",
+       "$8,600": "counts-the-account-in"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Left behind: $7,000. Debts and last bills: $3,400. The will: 4 friends, equal shares.",
+      "a": "$900",
+      "no": {
+       "$3,600": "gives-the-whole",
+       "$1,750": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An account of $2,000 has a form that names Kim. All else: $7,600. Debts: $1,600. The will gives 1/4 of the rest to Lou.",
+      "a": "$1,500",
+      "no": {
+       "$6,000": "gives-the-whole",
+       "$1,900": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Left behind: $23,300. Debts and last bills: $2,900. The will: 4 friends, equal shares.",
+      "a": "$5,100",
+      "no": {
+       "$20,400": "gives-the-whole",
+       "$725": "wrong-share"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An account of $2,800 has a form that names Kim. All else: $14,300. Debts: $1,900. The will gives 1/4 of the rest to Lou.",
+      "a": "$3,100",
+      "no": {
+       "$2,800": "counts-the-account-in",
+       "$3,575": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Left behind: $12,300. Debts and last bills: $1,500. The will: 3 friends, equal shares.",
+      "a": "$3,600",
+      "no": {
+       "$4,100": "forgets-the-debts",
+       "$500": "wrong-share"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An account of $2,900 has a form that names Kim. All else: $9,700. Debts: $1,300. The will gives 1/4 of the rest to Lou.",
+      "a": "$2,100",
+      "no": {
+       "$8,400": "gives-the-whole",
+       "$2,425": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Left behind: $27,500. Debts and last bills: $1,500. The will: 5 friends, equal shares.",
+      "a": "$5,200",
+      "no": {
+       "$26,000": "gives-the-whole",
+       "$5,500": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An account of $7,600 has a form that names Kim. All else: $11,900. Debts: $700. The will gives 1/4 of the rest to Lou.",
+      "a": "$2,800",
+      "no": {
+       "$4,700": "counts-the-account-in",
+       "$8,400": "wrong-share"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Left behind: $22,200. Debts and last bills: $600. The will: 4 friends, equal shares.",
+      "a": "$5,400",
+      "no": {
+       "$5,550": "forgets-the-debts",
+       "$21,600": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An account of $2,300 has a form that names Kim. All else: $9,300. Debts: $1,700. The will gives 1/2 of the rest to Lou.",
+      "a": "$3,800",
+      "no": {
+       "$2,300": "counts-the-account-in",
+       "$4,650": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Left behind: $12,700. Debts and last bills: $3,200. The will: 5 friends, equal shares.",
+      "a": "$1,900",
+      "no": {
+       "$640": "wrong-share",
+       "$950": "wrong-share"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An account of $8,500 has a form that names Kim. All else: $14,200. Debts: $600. The will gives 1/4 of the rest to Lou.",
+      "a": "$3,400",
+      "no": {
+       "$3,550": "forgets-the-debts",
+       "$8,500": "counts-the-account-in"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Left behind: $4,800. Debts and last bills: $2,100. The will: 3 friends, equal shares.",
+      "a": "$900",
+      "no": {
+       "$1,600": "forgets-the-debts",
+       "$2,700": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An account of $7,400 has a form that names Kim. All else: $7,100. Debts: $1,900. The will gives 1/2 of the rest to Lou.",
+      "a": "$2,600",
+      "no": {
+       "$6,300": "counts-the-account-in",
+       "$7,400": "counts-the-account-in"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Left behind: $24,200. Debts and last bills: $3,800. The will: 4 friends, equal shares.",
+      "a": "$5,100",
+      "no": {
+       "$6,050": "forgets-the-debts",
+       "$2,550": "wrong-share"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An account of $1,800 has a form that names Kim. All else: $14,400. Debts: $1,200. The will gives 1/2 of the rest to Lou.",
+      "a": "$6,600",
+      "no": {
+       "$1,800": "counts-the-account-in",
+       "$7,200": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Left behind: $10,500. Debts and last bills: $3,000. The will: 5 friends, equal shares.",
+      "a": "$1,500",
+      "no": {
+       "$600": "wrong-share",
+       "$750": "wrong-share"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An account of $2,800 has a form that names Kim. All else: $9,000. Debts: $600. The will gives 1/4 of the rest to Lou.",
+      "a": "$2,100",
+      "no": {
+       "$2,800": "counts-the-account-in",
+       "$8,400": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Left behind: $17,600. Debts and last bills: $3,100. The will: 5 friends, equal shares.",
+      "a": "$2,900",
+      "no": {
+       "$3,520": "forgets-the-debts",
+       "$14,500": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "An account of $7,500 has a form that names Kim. All else: $4,100. Debts: $500. The will gives 1/2 of the rest to Lou.",
+      "a": "$1,800",
+      "no": {
+       "$3,600": "gives-the-whole",
+       "$2,050": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Left behind: $28,500. Debts and last bills: $2,500. The will: 5 friends, equal shares.",
+      "a": "$5,200",
+      "no": {
+       "$26,000": "gives-the-whole",
+       "$2,600": "wrong-share"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An account of $1,800 has a form that names Kim. All else: $8,900. Debts: $500. The will gives 1/4 of the rest to Lou.",
+      "a": "$2,100",
+      "no": {
+       "$1,800": "counts-the-account-in",
+       "$2,225": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Left behind: $5,500. Debts and last bills: $1,700. The will: 2 friends, equal shares.",
+      "a": "$1,900",
+      "no": {
+       "$2,750": "forgets-the-debts",
+       "$950": "wrong-share"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An account of $4,200 has a form that names Kim. All else: $3,000. Debts: $200. The will gives 1/2 of the rest to Lou.",
+      "a": "$1,400",
+      "no": {
+       "$2,800": "gives-the-whole",
+       "$4,200": "counts-the-account-in"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Left behind: $22,600. Debts and last bills: $1,800. The will: 4 friends, equal shares.",
+      "a": "$5,200",
+      "no": {
+       "$5,650": "forgets-the-debts",
+       "$20,800": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "An account of $6,500 has a form that names Kim. All else: $6,300. Debts: $300. The will gives 1/2 of the rest to Lou.",
+      "a": "$3,000",
+      "no": {
+       "$6,500": "counts-the-account-in",
+       "$3,150": "forgets-the-debts"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Left behind: $7,600. Debts and last bills: $2,800. The will: 2 friends, equal shares.",
+      "a": "$2,400",
+      "no": {
+       "$3,800": "forgets-the-debts",
+       "$4,800": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "An account of $4,500 has a form that names Kim. All else: $15,600. Debts: $800. The will gives 1/2 of the rest to Lou.",
+      "a": "$7,400",
+      "no": {
+       "$7,800": "forgets-the-debts",
+       "$4,500": "counts-the-account-in"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Left behind: $17,000. Debts and last bills: $5,000. The will: 2 friends, equal shares.",
+      "a": "$6,000",
+      "no": {
+       "$8,500": "forgets-the-debts",
+       "$3,000": "wrong-share"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "An account of $1,500 has a form that names Kim. All else: $6,500. Debts: $1,300. The will gives 1/2 of the rest to Lou.",
+      "a": "$2,600",
+      "no": {
+       "$3,350": "counts-the-account-in",
+       "$3,250": "forgets-the-debts"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-list-for-somebody-invented",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "the Moreno parents with a girl of three, a rented apartment and two jobs",
+      "k": "most urgent: a will that names who would care for the girl; then who speaks for each of them"
+     },
+     {
+      "w": "Henrik, 70, a house, two grown daughters, a former wife on an old insurance form",
+      "k": "most urgent: the old form; then will, money power, treatment"
+     },
+     {
+      "w": "Dalia, 28, no children, 900 dollars, dives at sea for a living",
+      "k": "most urgent: who speaks for her if she cannot; a proxy costs little"
+     },
+     {
+      "w": "Mr. Osei owns a small shop with three workers",
+      "k": "most urgent: who may pay wages and bills if he falls ill"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {w}",
+   "ask": "draw four boxes: things and children, money during life, treatment, accounts with forms | write in each box what is not settled yet | number the boxes: what is most urgent, and why? | write three questions for a lawyer | write two events that would make you look again | compare: {k}",
+   "watch": [
+    {
+     "see": "you began with who gets the house",
+     "means": "things come to mind first",
+     "next": "who would decide tomorrow if this person fell ill today?"
+    },
+    {
+     "see": "you wrote names for the person",
+     "means": "that is for the person to choose",
+     "next": "write what kind of person is needed: near, calm, good with papers"
+    },
+    {
+     "see": "you put accounts into the will",
+     "means": "many accounts have their own form",
+     "next": "move them to the fourth box"
+    },
+    {
+     "see": "the topic makes you sad",
+     "means": "it touches loss, and that is hard for many people",
+     "next": "stop here if you like, and talk with somebody you trust"
+    }
+   ],
+   "safety": "invented people only | nobody has to speak about their own family or about a loss | real papers are made by an adult, with a lawyer or legal aid"
+  }
+ ],
+ "left_out": {
+  "trusts": "named only in the lesson; how they work is for a lawyer",
+  "taxes on what is left": "too particular",
+  "what the learner's own family has settled": "never asked"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-power-of-attorney-poa-en-1149/",
+  "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan",
+  "https://medlineplus.gov/advancedirectives.html",
+  "https://www.law.cornell.edu/wex/durable_power_of_attorney",
+  "https://www.law.cornell.edu/wex/holographic_will",
+  "https://www.law.cornell.edu/wex/intestate_succession"
+ ],
+ "lines": {
+  "whichpaper": "which paper answers this question?",
+  "whichpaper.w": "it says who receives things after a death, who carries that out, and who should care for young children",
+  "whichpaper.p": "it names who may act in money matters while the person is alive",
+  "whichpaper.h": "it says which treatment is wanted and who speaks for the person",
+  "whichpaper.b": "it names who gets this one account or insurance",
+  "duringlifeoraf": "when does it do its work?",
+  "duringlifeoraf.l": "somebody acts for a living person",
+  "duringlifeoraf.d": "it passes things on or settles what is left",
+  "duringlifeoraf.n": "as a rule the law does not accept it, or it was not finished; states differ in details",
+  "whathappensnow.i1": "What is true?",
+  "whathappensnow.i1.why": "talking about it beforehand would have helped both the cousin and the cat",
+  "whathappensnow.i2": "What does she still need to do?",
+  "whathappensnow.i2.why": "a paper that nobody knows of cannot guide anybody",
+  "whathappensnow.i3": "Who gets the insurance?",
+  "whathappensnow.i3.why": "the insurance pays the person on its form",
+  "whathappensnow.i4": "May Ola still use the aunt's account on Tuesday?",
+  "whathappensnow.i4.why": "it helps a living person; afterward the executor acts",
+  "whathappensnow.i5": "Who decides who gets it?",
+  "whathappensnow.i5.why": "each state has rules for this case",
+  "whathappensnow.i6": "Who decides where she lives?",
+  "whathappensnow.i6.why": "with a will the parents could have named somebody, and the court would look at that name first",
+  "whathappensnow.i7": "What is true?",
+  "whathappensnow.i7.why": "the process is called probate; for small estates many states have a short way",
+  "whathappensnow.i8": "Whom do the doctors ask?",
+  "whathappensnow.i8.why": "she chose the person herself",
+  "whathappensnow.i9": "What does the old will need?",
+  "whathappensnow.i9.why": "children, a move and new laws can make it miss what he wants",
+  "whathappensnow.i10": "What may be the trouble?",
+  "whathappensnow.i10.why": "durable means that it goes on when the person can no longer decide",
+  "whathappensnow.i11": "What should she do?",
+  "whathappensnow.i11.why": "a form with nobody left on it leaves the choice to the rules",
+  "whathappensnow.i12": "What is useful for her?",
+  "whathappensnow.i12.why": "who speaks for her matters whatever she owns",
+  "whathappensnow.i13": "What does Ben get?",
+  "whathappensnow.i13.why": "a will can pass on only what a person has",
+  "whathappensnow.i14": "What follows?",
+  "whathappensnow.i14.why": "debts of the estate come first, then the gifts, as far as the money goes",
+  "whathappensnow.i15": "What is that?",
+  "whathappensnow.i15.why": "the agent has to act for the person, not for himself",
+  "whathappensnow.i16": "What helps?",
+  "whathappensnow.i16.why": "if nobody is named, a court chooses somebody",
+  "whathappensnow.i17": "Who has it now?",
+  "whathappensnow.i17.why": "survivorship means that the other owner keeps it",
+  "whathappensnow.i18": "What is the trouble?",
+  "whathappensnow.i18.why": "somebody trusted should know where it is",
+  "whathappensnow.i19": "Which paper is missing?",
+  "whathappensnow.i19.why": "a living will is about treatment, in spite of its name",
+  "whathappensnow.i20": "Is that allowed for somebody so young?",
+  "whathappensnow.i20.why": "accidents ask nobody for their age",
+  "whathappensnow.i21": "Which one counts?",
+  "whathappensnow.i21.why": "a later valid will can end the earlier one",
+  "whathappensnow.i22": "What may happen?",
+  "whathappensnow.i22.why": "a small child cannot manage it; a lawyer knows better ways",
+  "whathappensnow.i23": "What is usually true?",
+  "whathappensnow.i23.why": "only if no relatives are found does it go to the state",
+  "whathappensnow.i24": "Which one decides about the insurance?",
+  "whathappensnow.i24.why": "the will does not reach the form; each form has to be changed separately",
+  "debtsfirstthen.i1": "How many dollars does each friend get?",
+  "debtsfirstthen.i1.why": "9,800 less 3,000 is 6,800; shared by 4 is 1,700",
+  "debtsfirstthen.i2": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i2.why": "the account goes to Kim by its form; 17,500 less 1,500 is 16,000; 1/2 of it is 8,000",
+  "debtsfirstthen.i3": "How many dollars does each friend get?",
+  "debtsfirstthen.i3.why": "13,800 less 1,200 is 12,600; shared by 3 is 4,200",
+  "debtsfirstthen.i4": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i4.why": "the account goes to Kim by its form; 17,100 less 1,500 is 15,600; 1/4 of it is 3,900",
+  "debtsfirstthen.i5": "How many dollars does each friend get?",
+  "debtsfirstthen.i5.why": "19,300 less 900 is 18,400; shared by 4 is 4,600",
+  "debtsfirstthen.i6": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i6.why": "the account goes to Kim by its form; 16,400 less 2,000 is 14,400; 1/4 of it is 3,600",
+  "debtsfirstthen.i7": "How many dollars does each friend get?",
+  "debtsfirstthen.i7.why": "7,000 less 3,400 is 3,600; shared by 4 is 900",
+  "debtsfirstthen.i8": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i8.why": "the account goes to Kim by its form; 7,600 less 1,600 is 6,000; 1/4 of it is 1,500",
+  "debtsfirstthen.i9": "How many dollars does each friend get?",
+  "debtsfirstthen.i9.why": "23,300 less 2,900 is 20,400; shared by 4 is 5,100",
+  "debtsfirstthen.i10": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i10.why": "the account goes to Kim by its form; 14,300 less 1,900 is 12,400; 1/4 of it is 3,100",
+  "debtsfirstthen.i11": "How many dollars does each friend get?",
+  "debtsfirstthen.i11.why": "12,300 less 1,500 is 10,800; shared by 3 is 3,600",
+  "debtsfirstthen.i12": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i12.why": "the account goes to Kim by its form; 9,700 less 1,300 is 8,400; 1/4 of it is 2,100",
+  "debtsfirstthen.i13": "How many dollars does each friend get?",
+  "debtsfirstthen.i13.why": "27,500 less 1,500 is 26,000; shared by 5 is 5,200",
+  "debtsfirstthen.i14": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i14.why": "the account goes to Kim by its form; 11,900 less 700 is 11,200; 1/4 of it is 2,800",
+  "debtsfirstthen.i15": "How many dollars does each friend get?",
+  "debtsfirstthen.i15.why": "22,200 less 600 is 21,600; shared by 4 is 5,400",
+  "debtsfirstthen.i16": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i16.why": "the account goes to Kim by its form; 9,300 less 1,700 is 7,600; 1/2 of it is 3,800",
+  "debtsfirstthen.i17": "How many dollars does each friend get?",
+  "debtsfirstthen.i17.why": "12,700 less 3,200 is 9,500; shared by 5 is 1,900",
+  "debtsfirstthen.i18": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i18.why": "the account goes to Kim by its form; 14,200 less 600 is 13,600; 1/4 of it is 3,400",
+  "debtsfirstthen.i19": "How many dollars does each friend get?",
+  "debtsfirstthen.i19.why": "4,800 less 2,100 is 2,700; shared by 3 is 900",
+  "debtsfirstthen.i20": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i20.why": "the account goes to Kim by its form; 7,100 less 1,900 is 5,200; 1/2 of it is 2,600",
+  "debtsfirstthen.i21": "How many dollars does each friend get?",
+  "debtsfirstthen.i21.why": "24,200 less 3,800 is 20,400; shared by 4 is 5,100",
+  "debtsfirstthen.i22": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i22.why": "the account goes to Kim by its form; 14,400 less 1,200 is 13,200; 1/2 of it is 6,600",
+  "debtsfirstthen.i23": "How many dollars does each friend get?",
+  "debtsfirstthen.i23.why": "10,500 less 3,000 is 7,500; shared by 5 is 1,500",
+  "debtsfirstthen.i24": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i24.why": "the account goes to Kim by its form; 9,000 less 600 is 8,400; 1/4 of it is 2,100",
+  "debtsfirstthen.i25": "How many dollars does each friend get?",
+  "debtsfirstthen.i25.why": "17,600 less 3,100 is 14,500; shared by 5 is 2,900",
+  "debtsfirstthen.i26": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i26.why": "the account goes to Kim by its form; 4,100 less 500 is 3,600; 1/2 of it is 1,800",
+  "debtsfirstthen.i27": "How many dollars does each friend get?",
+  "debtsfirstthen.i27.why": "28,500 less 2,500 is 26,000; shared by 5 is 5,200",
+  "debtsfirstthen.i28": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i28.why": "the account goes to Kim by its form; 8,900 less 500 is 8,400; 1/4 of it is 2,100",
+  "debtsfirstthen.i29": "How many dollars does each friend get?",
+  "debtsfirstthen.i29.why": "5,500 less 1,700 is 3,800; shared by 2 is 1,900",
+  "debtsfirstthen.i30": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i30.why": "the account goes to Kim by its form; 3,000 less 200 is 2,800; 1/2 of it is 1,400",
+  "debtsfirstthen.i31": "How many dollars does each friend get?",
+  "debtsfirstthen.i31.why": "22,600 less 1,800 is 20,800; shared by 4 is 5,200",
+  "debtsfirstthen.i32": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i32.why": "the account goes to Kim by its form; 6,300 less 300 is 6,000; 1/2 of it is 3,000",
+  "debtsfirstthen.i33": "How many dollars does each friend get?",
+  "debtsfirstthen.i33.why": "7,600 less 2,800 is 4,800; shared by 2 is 2,400",
+  "debtsfirstthen.i34": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i34.why": "the account goes to Kim by its form; 15,600 less 800 is 14,800; 1/2 of it is 7,400",
+  "debtsfirstthen.i35": "How many dollars does each friend get?",
+  "debtsfirstthen.i35.why": "17,000 less 5,000 is 12,000; shared by 2 is 6,000",
+  "debtsfirstthen.i36": "How many dollars does Lou get by the will?",
+  "debtsfirstthen.i36.why": "the account goes to Kim by its form; 6,500 less 1,300 is 5,200; 1/2 of it is 2,600"
+ }
+}

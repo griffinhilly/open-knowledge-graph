@@ -1,0 +1,92 @@
+{
+ "title": "The fourth wall",
+ "intro": "You are learning about the imagined wall between stage and audience, and what happens when somebody breaks it. You also learn to prove an effect.",
+ "errors": {
+  "overlooks-the-break": {
+   "means": "You may be looking for words like “you” only.",
+   "next": "Ask who is being looked at or spoken to."
+  },
+  "forgets-the-time": {
+   "means": "You may think the wall is as old as theater.",
+   "next": "Ask: did this kind of play pretend that no one is watching?"
+  },
+  "sees-a-break-in-any-odd-thing": {
+   "means": "You may take any surprise for a break.",
+   "next": "Ask: does the character know about the audience?"
+  },
+  "starts-at-the-end": {
+   "means": "You may have read the question the other way round.",
+   "next": "Say which one comes first, then go on."
+  },
+  "swaps-two-steps": {
+   "means": "You may be sure of the ends but not of the middle.",
+   "next": "Take only two of them and ask which comes before."
+  },
+  "overlooks-the-evidence": {
+   "means": "You may have stopped reading after the claim.",
+   "next": "Look for what was said or done."
+  },
+  "sees-evidence-where-none-is": {
+   "means": "You may have been convinced by a strong word.",
+   "next": "Point to the thing seen or heard on the stage."
+  }
+ },
+ "tasks": {
+  "is-the-wall-broken": {
+   "title": "Is the wall broken?",
+   "about": "This checks that you can tell whether there is a wall and whether it is broken."
+  },
+  "a-wall-through-time": {
+   "title": "A wall through time",
+   "about": "This checks that you can put the history of the wall in order."
+  },
+  "claim-or-evidence": {
+   "title": "Claim or evidence?",
+   "about": "This checks that you can tell a claim from an effect with evidence."
+  },
+  "build-a-wall-and-break-it": {
+   "title": "Build a wall, then break it",
+   "materials": "paper; a watcher or a phone to film yourself if you like",
+   "setup": "Scene: {s}.\nJob of the break: {j}.",
+   "say": "Write eight lines in which nobody knows that we are there; that builds the wall. Choose the line after which it breaks, and write one or two sentences to the audience. Write two more lines: does the wall go up again? Read it once with the break and once without. Write one sentence: “The break makes us ..., because in the line ...” Test it: let someone read both, or lay it away for a day and mark where you felt it. Last question: would the scene be stronger without it?",
+   "watch": [
+    {
+     "see": "If the break comes in line one:",
+     "means": "There was no wall yet.",
+     "next": "Let the scene run first."
+    },
+    {
+     "see": "If the sentence to the audience explains the plot:",
+     "means": "Then it does the work of a narrator.",
+     "next": "Let it ask or admit something."
+    },
+    {
+     "see": "If it is only funny:",
+     "means": "That may be the job, or it may have slipped.",
+     "next": "Compare it with the job on the card."
+    },
+    {
+     "see": "If your proof says “it is effective”:",
+     "means": "That is a claim.",
+     "next": "Quote the words that do it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "wall": "What happens to the fourth wall here? Tap one. Then tap the check mark.",
+  "wall.s": "Nobody in the story takes notice of the audience.",
+  "wall.b": "There was a wall, and somebody speaks to us or shows that the story is made up.",
+  "wall.n": "In this kind of show, turning to the audience is normal.",
+  "long-view": "Put these in order, earliest first. Tap them in order. Then tap the check mark.",
+  "long-view.why": "The dates are the 5th century BC, about 1595, 1758, 1949 and 1986.",
+  "how-the-idea-came": "Which came first? Put them in order. Tap them in order. Then tap the check mark.",
+  "how-the-idea-came.why": "Talking to the audience is older than the wall; the wall had to be there before it could be broken.",
+  "one-break": "A break inside a scene: put it in order. Tap them in order. Then tap the check mark.",
+  "one-break.why": "The wall must stand first; then the break is noticed; then we see the scene with new eyes.",
+  "wallproof": "Somebody writes about a break. How well is it shown? Tap one. Then tap the check mark.",
+  "wallproof.c": "It says that the break is good or works, not what it does.",
+  "wallproof.e": "It names what the break does and gives nothing to check.",
+  "wallproof.p": "It names what the break does and points to a line, an act or a reaction."
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "title": "Looking at a roof",
+ "intro": "You are learning what a roof can show from the ground and from inside, and what stays hidden. You look and report; a roofer goes up.",
+ "errors": {
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  },
+  "sees-the-sign-not-the-cause": {
+   "means": "You may have stopped at the first thing that can be seen.",
+   "next": "Ask: and what caused that?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": {
+  "where-would-you-see-it": {
+   "title": "Where would you see it?",
+   "about": "This checks that you know from which place a sign can be seen."
+  },
+  "what-does-it-prove": {
+   "title": "What does it prove?",
+   "about": "This checks that you can say what a sign shows and what it does not."
+  },
+  "roof-reporter": {
+   "title": "Roof reporter",
+   "materials": "paper and pencil",
+   "setup": "This is what a photo shows.\n{photo}",
+   "say": "Write a report of four lines.\nWhere exactly? What do you see, with a size? Since when, or what has changed? What do you not know?\nCompare with these main points: {key}.\nAdd one line: who should get it?\nNow read it as the roofer. Which question is left open?",
+   "watch": [
+    {
+     "see": "If your report says the roof is broken:",
+     "means": "That is a verdict, not a sight.",
+     "next": "Write only what a camera would show."
+    },
+    {
+     "see": "If the size is missing:",
+     "means": "A size is hard to tell from a photo.",
+     "next": "Compare it with something, such as a door mat or a window."
+    },
+    {
+     "see": "If you write what you do not know:",
+     "means": "That makes a report honest.",
+     "next": "Turn it into a question for the roofer."
+    },
+    {
+     "see": "If you give the cause as sure:",
+     "means": "A photo shows signs only.",
+     "next": "Write the word “may.”"
+    }
+   ],
+   "safety": "These photos are made up. To look at a real roof, stand on the ground, away from wires, ice and streets. Binoculars never point toward the sun.",
+   "values": {
+    "gap left of chimney, metal bent up, age 17, date": "a gap left of the chimney, metal bent up, age 17 and the date",
+    "new dip in the ridge within one year: a professional soon": "a new dip in the ridge within one year, so a professional soon",
+    "much grit, age 21, nothing missing that can be seen": "much grit, age 21 and nothing missing that can be seen",
+    "stain grows with rain; landlord; dates": "a stain that grows with rain, the landlord and the dates"
+   }
+  },
+  "door-to-door-roofer": {
+   "title": "The roofer at the door",
+   "materials": "paper and pencil",
+   "setup": "A stranger rings and tells the grown-up of the house:\n“{says}”",
+   "say": "Write what the sentence does: fear, hurry, all or nothing, or cash first.\nWrite one calm question back. A good one: {ask}\nThen write what an honest roofer would answer, and what a dishonest one would do.\nLast, write a rule in one line for the family board, such as “no signature on the first day.”",
+   "watch": [
+    {
+     "see": "If your answer is an insult:",
+     "means": "It is easy to write and hard to use.",
+     "next": "Turn it into a question."
+    },
+    {
+     "see": "If you trust the offer because the roof is old:",
+     "means": "The roof may really need work.",
+     "next": "Ask two more roofers to look."
+    },
+    {
+     "see": "If you find an honest reason for hurry:",
+     "means": "A storm can be on its way.",
+     "next": "Cover the gap first, before any talk of a new roof."
+    }
+   ],
+   "safety": "A grown-up speaks with strangers at the door. You never do it alone."
+  }
+ },
+ "lines": {
+  "spot": "Where would this show? Tap one. Then tap the check mark.",
+  "spot.g": "It is big or bright enough to see from the lawn or in a zoom photo.",
+  "spot.i": "Water has come through and marks a ceiling or a wall.",
+  "spot.r": "It is small, hidden or soft, so somebody trained has to go up.",
+  "spot.w1": "Grit from shingles comes down with the rain, so it lies where you can see it.",
+  "spot.w2": "The broken tile is down here; where it came from shows as a gap.",
+  "spot.w3": "A sagging ceiling can hold water; everybody leaves that room, and a grown-up calls for help.",
+  "spot.w4": "Water near a lamp: nobody touches lamp or switch; a grown-up calls an electrician.",
+  "spot.w5": "A bruise is soft to the touch and has no hole; a trained eye finds it.",
+  "sign.q1": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q1.why": "No sign seen is not the same as no fault. Age is one more reason for a roofer to look.",
+  "sign.q2": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q2.why": "The grit guards shingles from the sun. When much of it washes off, their time is running out.",
+  "sign.q3": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q3.why": "The same sign means another thing on a new roof. Ask how old the roof is before you judge.",
+  "sign.q4": "Where may the water have come in? Tap one. Then tap the check mark.",
+  "sign.q4.why": "Water runs along wood before it drips. The way in is often higher up and to the side.",
+  "sign.q5": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q5.why": "The layer below holds water off for a while, but sun and wind wear it out.",
+  "sign.q6": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q6.why": "Streaks are mostly a matter of looks. They do say that this side stays damp.",
+  "sign.q7": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q7.why": "Two photos from the same place show change. That is why you keep the old one.",
+  "sign.q8": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q8.why": "Dry weather hides a leak. Mark the date and look again after rain.",
+  "sign.q9": "Why? Tap one. Then tap the check mark.",
+  "sign.q9.why": "Walking on it adds damage and risk, and it shows little that a photo does not.",
+  "sign.q10": "What is a sound reply? Tap one. Then tap the check mark.",
+  "sign.q10.why": "Real damage can be shown in photos and confirmed by somebody else. Hurry is a sales trick.",
+  "sign.q11": "What comes first? Tap one. Then tap the check mark.",
+  "sign.q11.why": "Any wire can be live, and it can make a gutter live. Call 911 and the power company from a safe place. If you are inside, stay in and touch no metal.",
+  "sign.q12": "What do you do? Tap one. Then tap the check mark.",
+  "sign.q12.why": "The sun seen through binoculars can blind an eye for good.",
+  "sign.q13": "Which helps a roofer more, and why? Tap one. Then tap the check mark.",
+  "sign.q13.why": "With B the roofer knows where to look and what to bring.",
+  "sign.q14": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "sign.q14.why": "One sound old roof is enough to break “every”. Age is a hint, not a verdict.",
+  "sign.q15": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "sign.q15.why": "Water can soak wood for months before a room shows it.",
+  "sign.q16": "What is its job? Tap one. Then tap the check mark.",
+  "sign.q16.why": "That strip is called flashing. Shingles cannot bend around a corner, so metal covers the gap.",
+  "sign.q17": "What is wise? Tap one. Then tap the check mark.",
+  "sign.q17.why": "Heavy ice falls without warning. Thick ice at the edge can also mean that heat leaks from the house.",
+  "sign.q18": "Who gets the report? Tap one. Then tap the check mark.",
+  "sign.q18.why": "The roof belongs to the whole building. A dated photo with a message is a good start.",
+  "sign.q19": "What was the cause of the stain? Tap one. Then tap the check mark.",
+  "sign.q19.why": "Joints and openings leak more often than the wide field of shingles.",
+  "sign.q20": "How quickly does this go to a grown-up? Tap one. Then tap the check mark.",
+  "sign.q20.why": "A new sag can mean that wood is giving way. A professional has to see it soon.",
+  "sign.q21": "Which part does not belong on a roof list? Tap one. Then tap the check mark.",
+  "sign.q21.why": "A valley is the inner fold where two roof slopes meet. Much water runs there.",
+  "sign.q22": "What follows from this? Tap one. Then tap the check mark.",
+  "sign.q22.why": "Hail can weaken shingles without a hole. Many insurers set a date for reports.",
+  "sign.q23": "What do you say? Tap one. Then tap the check mark.",
+  "sign.q23.why": "In the US even paid roof work is barred under 18. A frisbee costs a few dollars.",
+  "sign.q24": "Why twice? Tap one. Then tap the check mark.",
+  "sign.q24.why": "Between two looks you can see change. After a big storm you add one more."
+ }
+}

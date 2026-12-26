@@ -1,0 +1,191 @@
+{
+ "title": "Planning home care",
+ "intro": "You are learning to plan the small jobs of a home. You say what, when, who and how much.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  }
+ },
+ "tasks": {
+  "what-sets-the-date": {
+   "title": "What sets the date?",
+   "about": "This checks that you can tell if a job goes by season, months or a sign."
+  },
+  "defend-the-order": {
+   "title": "Defend the order",
+   "about": "This checks that you can defend an order of jobs or find a hole in a budget."
+  },
+  "share-of-the-budget": {
+   "title": "Share of the budget",
+   "about": "This checks that you can work out a share of a budget."
+  },
+  "a-year-on-one-page": {
+   "title": "A year on one page",
+   "materials": "A big sheet of paper, a pencil, a ruler; a calculator if you like.",
+   "setup": "The home:\n{home}\nThe money:\n{money}",
+   "say": "Draw twelve boxes, one for each month. Put in jobs by season, by months and what is already broken, at most three in a box. Write a person or a company beside each job. Add up the prices and compare with the money. Write what you left out and why.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If each job has a person:",
+     "means": "Then somebody will miss it when it is not done.",
+     "next": "Hang the page where all can see it."
+    },
+    {
+     "see": "If spring is full and fall is empty:",
+     "means": "Many first plans look like that.",
+     "next": "Move what does not need the season."
+    },
+    {
+     "see": "If the prices are guesses:",
+     "means": "That is fine if it says so.",
+     "next": "Mark them and ask for one real price."
+    },
+    {
+     "see": "If all the money is planned:",
+     "means": "A surprise finds nothing left.",
+     "next": "Take one job out and write why."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. Jobs with ladders, power, gas, flames or hot water carry the name of a grown-up or a professional.",
+   "values": {
+    "a house, 60 years old; outdoor faucet, gutters, furnace; one ceiling ring": "A house, 60 years old.\nOutdoor tap, gutters, furnace.\nOne ceiling ring.",
+    "200 dollars a month": "200 dollars a month.",
+    "12 × 200 = 2,400. The ring comes first, in this month, by a roofer. Tap and furnace before the frost. At least a quarter, 600 dollars, stays for surprises": "12 × 200 = 2,400. The ring comes first, in this month, by a roofer. Tap and furnace before the frost. At least a quarter, 600 dollars, stays for surprises.",
+    "a rented apartment with two alarms, a filter and a dripping faucet": "A rented apartment with two alarms, a filter and a dripping faucet.",
+    "15 dollars a month": "15 dollars a month.",
+    "12 × 15 = 180. Alarm test each month by you, from the floor. The filter as the lease says. The faucet goes to the landlord in writing this week and costs you nothing": "12 × 15 = 180. Alarm test each month by you, from the floor. The filter as the lease says. The faucet goes to the landlord in writing this week and costs you nothing.",
+    "your own home, asked and not guessed": "Your own home, asked and not guessed.",
+    "ask a grown-up which sum you may use, or invent one": "Ask a grown-up which sum you may use, or invent one.",
+    "the first box holds the alarm test and anything that is a danger. Each job has a person, and none of them gives you a ladder, a flame or hot water": "The first box holds the alarm test and anything that is a danger. Each job has a person, and none of them gives you a ladder, a flame or hot water.",
+    "a small house, 5 years old, by the sea; storms in fall": "A small house, 5 years old, by the sea.\nStorms in fall.",
+    "100 dollars a month": "100 dollars a month.",
+    "12 × 100 = 1,200. All that wind can move is checked in late summer. The home is young, yet salt and storms wear it out faster than its age says": "12 × 100 = 1,200. All that wind can move is checked in late summer. The home is young, yet salt and storms wear it out faster than its age says."
+   }
+  }
+ },
+ "lines": {
+  "when": "A job in and around the home. What decides when it is done? Tap one. Then tap the check mark.",
+  "when.s": "It has to be ready before frost, heat, storms or falling leaves.",
+  "when.m": "It comes around again after a fixed time, summer or winter.",
+  "when.n": "Nobody can know the date; it is due when you see, hear or smell something.",
+  "when.w1": "Before the first frost, or the pipe can burst.",
+  "when.w2": "In fall, before everybody needs it.",
+  "when.w3": "After the leaves are down and before the big rains.",
+  "when.w4": "In spring, before the first hot week.",
+  "when.w5": "Frost has just done its work.",
+  "when.w6": "Before the first ice, while stores have it.",
+  "when.w7": "Frost splits a hose that is full.",
+  "when.w8": "The wind has its season.",
+  "when.w9": "Bugs come with the warm nights.",
+  "when.w10": "Then the seal strips pay off for the whole winter.",
+  "when.w11": "Each month, from the floor with a broom handle. Nobody climbs for it.",
+  "when.w12": "Each month, and change it when it is dirty or after about 3 months.",
+  "when.w13": "About every 3 years, by a professional.",
+  "when.w14": "After 10 years, by the date on the back; a grown-up does it.",
+  "when.w15": "Once a year, on a day you remember; a grown-up does it.",
+  "when.w16": "Each month.",
+  "when.w17": "Same day each month, and a leak shows.",
+  "when.w18": "Once a month, one glance.",
+  "when.w19": "About once a year; the water can scald.",
+  "when.w20": "Once a year, on the same route.",
+  "when.w21": "It drips.",
+  "when.w22": "A ring has shown up on the ceiling.",
+  "when.w23": "The water stands in it.",
+  "when.w24": "The crack is there.",
+  "when.w25": "It rubs at the top corner.",
+  "when.w26": "Dye from the tank shows up in the bowl.",
+  "when.w27": "It gives under your foot.",
+  "when.w28": "There are droppings behind the stove.",
+  "when.w29": "A post leans after the storm.",
+  "when.w30": "The clothes stay damp and it gets very hot. Lint can burn.",
+  "first.i1": "Which one comes first? Tap one. Then tap the check mark.",
+  "first.i1.why": "It can save lives tonight, and it is cheap.",
+  "first.i2": "What speaks for the roof? Tap one. Then tap the check mark.",
+  "first.i2.why": "Rank by what waiting does.",
+  "first.i3": "How much is that for a month? Tap one. Then tap the check mark.",
+  "first.i3.why": "1 percent is 2,400 a year, and 2,400 / 12 = 200.",
+  "first.i4": "Does the 1 percent guide fit both? Tap one. Then tap the check mark.",
+  "first.i4.why": "Age, size and weather matter too; it is a start and no law.",
+  "first.i5": "What does the 1 percent guide say now, and is that right? Tap one. Then tap the check mark.",
+  "first.i5.why": "The roof did not get bigger; so check the guide against your own list.",
+  "first.i6": "What is missing? Tap one. Then tap the check mark.",
+  "first.i6.why": "Six years of checks cost 900 as well; safety and comfort count too.",
+  "first.i7": "What is missing? Tap one. Then tap the check mark.",
+  "first.i7.why": "A calendar makes trouble rarer, and it does not end it.",
+  "first.i8": "What is left? Tap one. Then tap the check mark.",
+  "first.i8.why": "1,300 − 950 − 150 = 200.",
+  "first.i9": "How much a month? Tap one. Then tap the check mark.",
+  "first.i9.why": "1,500 / 24 = 62.50.",
+  "first.i10": "What is wrong? Tap one. Then tap the check mark.",
+  "first.i10.why": "Spread what does not depend on spring.",
+  "first.i11": "What do you write beside it? Tap one. Then tap the check mark.",
+  "first.i11.why": "Water in the tank can burn skin in seconds.",
+  "first.i12": "What do you do? Tap one. Then tap the check mark.",
+  "first.i12.why": "You can see from below if leaves hang over the edge.",
+  "first.i13": "What one habit would help? Tap one. Then tap the check mark.",
+  "first.i13.why": "Then anybody can see how old it is.",
+  "first.i14": "What would still be on it? Tap one. Then tap the check mark.",
+  "first.i14.why": "The owner pays for the house, but you live in it.",
+  "first.i15": "What share is urgent? Tap one. Then tap the check mark.",
+  "first.i15.why": "3 + 4 = 7, and 7 of 14 is half.",
+  "first.i16": "What would you pay? Tap one. Then tap the check mark.",
+  "first.i16.why": "20 percent of 850 is 170, and 850 − 170 = 680.",
+  "first.i17": "What does waiting cost, if the rot comes? Tap one. Then tap the check mark.",
+  "first.i17.why": "2,000 − 600 = 1,400; and the new wood wants paint as well.",
+  "first.i18": "What is a fair answer? Tap one. Then tap the check mark.",
+  "first.i18.why": "Storms and hidden faults are not on a list.",
+  "first.i19": "What matters more than 200 jobs? Tap one. Then tap the check mark.",
+  "first.i19.why": "A list full of things you do not have gets ignored.",
+  "first.i20": "Which date counts now? Tap one. Then tap the check mark.",
+  "first.i20.why": "A sign beats the calendar; lint can catch fire.",
+  "first.i21": "How much is there after a year with a repair of 430? Tap one. Then tap the check mark.",
+  "first.i21.why": "12 × 90 = 1,080, and 1,080 − 430 = 650.",
+  "first.i22": "What decides? Tap one. Then tap the check mark.",
+  "first.i22.why": "A rail holds a whole person, and a bench can wait.",
+  "first.i23": "Which column makes it happen? Tap one. Then tap the check mark.",
+  "first.i23.why": "A job that belongs to all belongs to nobody.",
+  "first.i24": "What is worth asking first? Tap one. Then tap the check mark.",
+  "first.i24.why": "Too expensive, too hard, wrong month: the reason makes the next plan better."
+ }
+}

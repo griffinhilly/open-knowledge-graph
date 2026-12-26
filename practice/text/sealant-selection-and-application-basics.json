@@ -1,0 +1,191 @@
+{
+ "title": "Why sealant fails",
+ "intro": "You are learning to read a failed joint. The way it fails tells you why, and what it really costs.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  }
+ },
+ "tasks": {
+  "how-did-it-fail": {
+   "title": "How did it fail?",
+   "about": "This checks that you can read a joint and name the kind of failure."
+  },
+  "find-the-gap": {
+   "title": "Find the gap",
+   "about": "This checks that you can explain a failure or find the gap in a plan."
+  },
+  "price-for-one": {
+   "title": "Price for one",
+   "about": "This checks that you can work out the cost for one unit."
+  },
+  "joint-log": {
+   "title": "Keep a joint log",
+   "materials": "Paper and a pencil; a ruler if you like.",
+   "setup": "Here are three entries from a log for one joint:\n{log}",
+   "say": "Draw the joint for each entry, seen from the front and cut through. Name the kind of failure, or write “holds”. Write the next entry: date, what to look at and who does what.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If your drawing shows where the gap is:",
+     "means": "Edge or middle can be told at a glance.",
+     "next": "Add an arrow for the way of the water."
+    },
+    {
+     "see": "If you wrote “bad sealant”:",
+     "means": "The entries do not show that.",
+     "next": "Write what gave way: an edge or the middle."
+    },
+    {
+     "see": "If your next entry has a date and a person:",
+     "means": "The plan can be kept.",
+     "next": "Add what would make you act sooner."
+    },
+    {
+     "see": "If you want to tear out the yellow one:",
+     "means": "Age and color are reasons to look.",
+     "next": "Ask: does it hold on both sides?"
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. At a real joint you look and take photos; blades, alcohol and sealant are for a grown-up.",
+   "values": {
+    "May 2024: smooth, both edges tight. May 2025: a dark line, 2 inches long, at the tile. May 2026: the line is 7 inches long": "May 2024: smooth, both edges tight.\nMay 2025: a dark line, 2 inches long, at the tile.\nMay 2026: the line is 7 inches long.",
+    "it lets go at the tile edge, and the gap grew by 5 inches in a year. A grown-up plans the renewal now: old bead out, clean, dry, new bead": "It lets go at the tile edge, and the gap grew by 5 inches in a year. A grown-up plans the renewal now: old bead out, clean, dry, new bead.",
+    "October: whole. January: split in the center, 1/8 inch wide. July: split closed, still there": "October: whole.\nJanuary: split in the center, 1/8 inch wide.\nJuly: split closed, still there.",
+    "torn in the middle by winter movement. The joint opens in the cold. It needs a kind that stretches more": "Torn in the middle by winter movement. The joint opens in the cold. It needs a kind that stretches more.",
+    "2023: a little yellow. 2024: a little yellow. 2025: a little yellow, springy, edges tight": "2023: a little yellow.\n2024: a little yellow.\n2025: a little yellow, springy, edges tight.",
+    "it holds. The color says nothing. Look again in a year": "It holds. The color says nothing. Look again in a year.",
+    "March: new bead over the old one. June: bubbles. September: both beads hang loose from the tub": "March: new bead over the old one.\nJune: bubbles.\nSeptember: both beads hang loose from the tub.",
+    "it lets go at the tub edge, because the old bead was left in. Next time the old one comes out first": "It lets go at the tub edge, because the old bead was left in. Next time the old one comes out first."
+   }
+  }
+ },
+ "lines": {
+  "fail": "Somebody describes a sealant joint. What is going on? Tap one. Then tap the check mark.",
+  "fail.e": "The bead is whole, but it no longer holds on to one side.",
+  "fail.m": "Both edges hold, and the bead itself gave way.",
+  "fail.k": "Both edges hold and nothing is torn; looks alone do not make it fail.",
+  "fail.w1": "The line is a gap at the tile.",
+  "fail.w2": "It holds on one side only.",
+  "fail.w3": "Paper needs a gap, and the gap is at the frame.",
+  "fail.w4": "Soap kept it from sticking.",
+  "fail.w5": "The brick side has let go.",
+  "fail.w6": "It stuck to dust and not to metal.",
+  "fail.w7": "Damp kept it from sticking.",
+  "fail.w8": "The old edge let go, and the new bead hung on it.",
+  "fail.w9": "There is a gap at the counter.",
+  "fail.w10": "No contact, no hold.",
+  "fail.w11": "The material tore, and its hold is fine.",
+  "fail.w12": "It stretched too far.",
+  "fail.w13": "The parts shrink in the cold, and the gap gets wider than the bead can follow.",
+  "fail.w14": "With age it lost its stretch.",
+  "fail.w15": "A thin film has too little to stretch.",
+  "fail.w16": "Both halves still stick, so the stiff middle was the weak part.",
+  "fail.w17": "The gap is inside the bead.",
+  "fail.w18": "Movement was stronger than the bead.",
+  "fail.w19": "Each move wears it out a little.",
+  "fail.w20": "The hole runs through the material.",
+  "fail.w21": "Color is no failure.",
+  "fail.w22": "Ugly is not leaky.",
+  "fail.w23": "Age is a reason to look, not to rip it out.",
+  "fail.w24": "Paint does not hurt the seal.",
+  "fail.w25": "Dust on top says nothing about the hold.",
+  "fail.w26": "It is uneven and still does its job.",
+  "fail.w27": "A matter of taste.",
+  "fail.w28": "Dirt on the surface.",
+  "fail.w29": "That is what a flexible bead should do.",
+  "fail.w30": "The same picture a year later is good news.",
+  "gap.i1": "What will probably happen? Tap one. Then tap the check mark.",
+  "gap.i1.why": "The joint still moves as much; it needs a kind that stretches more.",
+  "gap.i2": "What has to change next time? Tap one. Then tap the check mark.",
+  "gap.i2.why": "Soap was between bead and tile; a stretchier kind would peel too.",
+  "gap.i3": "Which costs less for each year of use? Tap one. Then tap the check mark.",
+  "gap.i3.why": "6 / 5 = 1.20 dollars a year, 14 / 20 = 0.70 dollars a year.",
+  "gap.i4": "What does A cost for each year, work counted? Tap one. Then tap the check mark.",
+  "gap.i4.why": "90 + 6 = 96, and 96 / 5 = 19.20.",
+  "gap.i5": "What is that for each year? Tap one. Then tap the check mark.",
+  "gap.i5.why": "90 + 14 = 104, and 104 / 20 = 5.20.",
+  "gap.i6": "What is wrong with it? Tap one. Then tap the check mark.",
+  "gap.i6.why": "The old bead comes out and the joint is cleaned before the new one goes in.",
+  "gap.i7": "What is missing? Tap one. Then tap the check mark.",
+  "gap.i7.why": "Both can sit in old paint, putty and caulk, and nobody can see them.",
+  "gap.i8": "What is the danger? Tap one. Then tap the check mark.",
+  "gap.i8.why": "Rubbing alcohol burns easily; it is a grown-up's job, with fresh air and no flame near.",
+  "gap.i9": "What is wrong with that? Tap one. Then tap the check mark.",
+  "gap.i9.why": "Movement, dirt and a bad start shorten its life; a look each year finds it early.",
+  "gap.i10": "What do the photos show that one photo cannot? Tap one. Then tap the check mark.",
+  "gap.i10.why": "One picture shows a state, two show a change.",
+  "gap.i11": "What comes first in the plan? Tap one. Then tap the check mark.",
+  "gap.i11.why": "Water may run in high up and come out low; a grown-up follows its way.",
+  "gap.i12": "Why leave that one? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Place of use, waiting time and warnings all stand on the label.",
+  "gap.i13": "What should the log say? Tap one. Then tap the check mark.",
+  "gap.i13.why": "Soft and springy is what a sealant should be.",
+  "gap.i14": "What was it? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Look twice before you name a failure.",
+  "gap.i15": "Why do some plumbers fill the tub before sealing? Tap one. Then tap the check mark.",
+  "gap.i15.why": "A bead laid in a wide joint is only squeezed later and not torn.",
+  "gap.i16": "What does that suggest? Tap one. Then tap the check mark.",
+  "gap.i16.why": "Mold behind a clear bead cannot be reached; bead and cause both need work.",
+  "gap.i17": "What does this test tell you about? Tap one. Then tap the check mark.",
+  "gap.i17.why": "Only one thing differs, so a difference in the result comes from that.",
+  "gap.i18": "What does the log tell you? Tap one. Then tap the check mark.",
+  "gap.i18.why": "A pattern points to movement or water, and that has to be found.",
+  "gap.i19": "What was skipped? Tap one. Then tap the check mark.",
+  "gap.i19.why": "The line “where to use” rules a tube in or out.",
+  "gap.i20": "Which finding would speak against that? Tap one. Then tap the check mark.",
+  "gap.i20.why": "Dust on the back means that the surface was not clean, so the tube is not to blame.",
+  "gap.i21": "What is a real help? Tap one. Then tap the check mark.",
+  "gap.i21.why": "The photo shows size and change; pulling lets water in at once.",
+  "gap.i22": "What share of the tube is needed? Tap one. Then tap the check mark.",
+  "gap.i22.why": "15 / 24 = 0.625.",
+  "gap.i23": "What is the honest answer to “Is it still good?” Tap one. Then tap the check mark.",
+  "gap.i23.why": "Many labels name a date; old sealant may never set.",
+  "gap.i24": "What might still be true? Tap one. Then tap the check mark.",
+  "gap.i24.why": "The promise holds for a clean, dry joint of the right size."
+ }
+}

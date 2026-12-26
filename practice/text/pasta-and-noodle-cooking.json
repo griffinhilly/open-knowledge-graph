@@ -1,0 +1,172 @@
+{
+ "title": "Cooking pasta and noodles",
+ "intro": "You are learning what hot water does to pasta, and how pasta and sauce meet. A grown-up handles the boiling water.",
+ "errors": {
+  "cooks-it-twice": {
+   "means": "The pack gives one number, so you may forget that pasta goes on cooking in the sauce.",
+   "next": "Take the minutes in the sauce away from the minutes on the pack."
+  },
+  "oil-against-sticking": {
+   "means": "Oil is slippery, so you may trust it to stop sticking in the water.",
+   "next": "Ask where the oil floats."
+  },
+  "rinses-by-habit": {
+   "means": "Rinsing looks clean, so you may be rinsing all pasta.",
+   "next": "Ask: is it hot with sauce, or cold as a salad?"
+  },
+  "pours-it-all-away": {
+   "means": "Cloudy water looks dirty, so you may want all of it gone.",
+   "next": "Ask what makes it cloudy."
+  },
+  "one-way-for-all": {
+   "means": "You may know Italian pasta best and treat all noodles like it.",
+   "next": "Read the pack. Rice noodles often only soak."
+  },
+  "more-heat-is-hotter": {
+   "means": "A wilder boil looks hotter.",
+   "next": "Boiling water stays at one heat, and more fire makes more steam."
+  }
+ },
+ "tasks": {
+  "what-does-it-do": {
+   "title": "What does it do?",
+   "about": "This checks that you can say what a step does to pasta."
+  },
+  "the-pasta-doctor": {
+   "title": "The pasta doctor",
+   "about": "This checks that you can find the cause of a pasta problem."
+  },
+  "when-they-meet": {
+   "title": "When they meet",
+   "materials": "paper and pencil",
+   "setup": "A grown-up will cook this, and you write the timetable.\nPasta: {pasta}.\nSauce: {sauce}.\nWater: {water}.",
+   "say": "Draw one line for the pot and one for the pan, with minutes below. Sauce and pasta should be ready together, so start at the end and go back.\nOne good plan: {plan}.\nMark the minute when a cup of cloudy water is dipped out. Cross it out if the dish needs none.\nMark the hot moments, when only the grown-up is at the stove and the sink.\nWhat do you change if a guest comes ten minutes late?",
+   "watch": [
+    {
+     "see": "If the pasta waits for the sauce:",
+     "means": "It goes on swelling and sticks.",
+     "next": "Remember that sauces can wait and pasta cannot."
+    },
+    {
+     "see": "If you counted the minutes in the sauce twice:",
+     "means": "That is easy to do.",
+     "next": "Take them off the time on the pack."
+    },
+    {
+     "see": "If your plan differs and both still meet:",
+     "means": "Then your plan is right.",
+     "next": "Compare which plan has more quiet minutes."
+    }
+   ],
+   "safety": "Use paper only, with no stove.\nCooking is something to do with a grown-up in the kitchen. The grown-up does the work at the stove and pours off the hot water."
+  },
+  "a-shape-for-the-sauce": {
+   "title": "A shape for the sauce",
+   "materials": "paper, scissors and tape; or playdough from a shop",
+   "setup": "The sauce: {sauce}.",
+   "say": "Design a new shape. Draw it from two sides, then build it from paper.\nA hint: {idea}.\nWhy does it hold the sauce? Where is it thin and where thick? Will both be done at the same time?\nGive it a name and a cooking hint in one sentence.\nCompare it with a real shape. What does the real one do better?",
+   "watch": [
+    {
+     "see": "If one part is three times as thick as another:",
+     "means": "The thin part will be mush.",
+     "next": "Make it even."
+    },
+    {
+     "see": "If it looks fine but holds nothing:",
+     "means": "Beauty counts too.",
+     "next": "Add one groove."
+    },
+    {
+     "see": "If you can say why it works:",
+     "means": "That is design.",
+     "next": "Invent a sauce that would not work on it."
+    }
+   ],
+   "safety": "Use paper or playdough from a shop, never dough made with raw flour. Nothing here is eaten.\nPlaydough can contain wheat, so mind allergies. Sit down to cut."
+  }
+ },
+ "lines": {
+  "step": "What does this step do, most of all? Tap one. Then tap the check mark.",
+  "step.a": "sticky pieces are moved or kept from touching",
+  "step.b": "starch stays or comes to the sauce",
+  "step.c": "the cooking ends in time",
+  "step.r1": "The outside is stickiest then.",
+  "step.r2": "The strands do not lie in a bundle.",
+  "step.r3": "Loose flour turns to glue.",
+  "step.r4": "Water gets between them.",
+  "step.r5": "The pieces can move.",
+  "step.r6": "The bubbles keep it moving.",
+  "step.r7": "The strands slide again.",
+  "step.r8": "They do not lie on each other from the start.",
+  "step.r9": "What lies on the bottom sticks first.",
+  "step.r10": "They would dry together into a lump.",
+  "step.r11": "There is starch in it.",
+  "step.r12": "Starch and sauce mix.",
+  "step.r13": "The starch stays on the outside.",
+  "step.r14": "Nothing slippery gets on the pasta.",
+  "step.r15": "Ridges and holes hold the pieces.",
+  "step.r16": "Starch keeps fat and water together.",
+  "step.r17": "A thick sauce clings better.",
+  "step.r18": "Later it dries, and the sauce slides off.",
+  "step.r19": "The drops bring starch along.",
+  "step.r20": "Fine cheese melts into the sauce.",
+  "step.r21": "You notice the right moment.",
+  "step.r22": "The sauce cooks it on.",
+  "step.r23": "The cold ends the cooking.",
+  "step.r24": "In hot water it goes on swelling.",
+  "step.r25": "Nobody has to guess.",
+  "step.r26": "No time is lost.",
+  "step.r27": "Boiling would turn them to mush.",
+  "step.r28": "The oven cooks them on.",
+  "step.r29": "They do not swell for an hour.",
+  "step.r30": "Thin pasta is done sooner.",
+  "past.i1": "When does the grown-up take it out of the water? Tap one. Then tap the check mark.",
+  "past.i1.why": "10 − 2 = 8. The rest happens in the sauce. Taste a cooled piece to be sure.",
+  "past.i2": "When does the grown-up take it out of the water? Tap one. Then tap the check mark.",
+  "past.i2.why": "12 − 3 = 9. The rest happens in the sauce. Taste a cooled piece to be sure.",
+  "past.i3": "When does the grown-up take it out of the water? Tap one. Then tap the check mark.",
+  "past.i3.why": "9 − 2 = 7. The rest happens in the sauce. Taste a cooled piece to be sure.",
+  "past.i4": "When does the grown-up take it out of the water? Tap one. Then tap the check mark.",
+  "past.i4.why": "11 − 1 = 10. The rest happens in the sauce. Taste a cooled piece to be sure.",
+  "past.i5": "How will it be? Tap one. Then tap the check mark.",
+  "past.i5.why": "9 + 3 = 12 minutes of cooking in all. The sauce cooks it on.",
+  "past.i6": "What would have helped? Tap one. Then tap the check mark.",
+  "past.i6.why": "The outside is stickiest in the first minutes.",
+  "past.i7": "What may be one reason? Tap one. Then tap the check mark.",
+  "past.i7.why": "Oil floats on top. Some of it can coat what is drained through it.",
+  "past.i8": "What does a cook add? Tap one. Then tap the check mark.",
+  "past.i8.why": "Its starch helps fat and water to stay mixed.",
+  "past.i9": "What should happen next time? Tap one. Then tap the check mark.",
+  "past.i9.why": "The grown-up dips it out before the rest goes down the drain.",
+  "past.i10": "What happens? Tap one. Then tap the check mark.",
+  "past.i10.why": "Boiling water in an open pot stays at one heat.",
+  "past.i11": "Why? Tap one. Then tap the check mark.",
+  "past.i11.why": "At 5,000 feet it is about 203°F and not 212°F.",
+  "past.i12": "What was left out? Tap one. Then tap the check mark.",
+  "past.i12.why": "Here the loose starch is in the way.",
+  "past.i13": "What went down the drain? Tap one. Then tap the check mark.",
+  "past.i13.why": "For hot pasta with sauce the starch stays on.",
+  "past.i14": "What was the mistake? Tap one. Then tap the check mark.",
+  "past.i14.why": "Many thin rice noodles only soak in hot water.",
+  "past.i15": "Who is right? Tap one. Then tap the check mark.",
+  "past.i15.why": "Al dente is one custom. Taste and age decide.",
+  "past.i16": "Why? Tap one. Then tap the check mark.",
+  "past.i16.why": "So many people eat them quickly.",
+  "past.i17": "What does it mean? Tap one. Then tap the check mark.",
+  "past.i17.why": "Cook on for a minute and test again.",
+  "past.i18": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "past.i18.why": "Starch makes the foam strong. Less heat, less foam.",
+  "past.i19": "What is right? Tap one. Then tap the check mark.",
+  "past.i19.why": "Steam and splashes burn, and wet cloth lets heat through.",
+  "past.i20": "What about it? Tap one. Then tap the check mark.",
+  "past.i20.why": "At most 2 hours out of the cold. Some germs leave a poison that heat does not destroy.",
+  "past.i21": "What is wrong? Tap one. Then tap the check mark.",
+  "past.i21.why": "Fresh water, a clean pot and a clean strainer.",
+  "past.i22": "What may happen? Tap one. Then tap the check mark.",
+  "past.i22.why": "Thin sauces coat long, thin strands well. It is a custom with a reason, not a law.",
+  "past.i23": "What is the extra good? Tap one. Then tap the check mark.",
+  "past.i23.why": "The same starch in less water.",
+  "past.i24": "Who is right? Tap one. Then tap the check mark.",
+  "past.i24.why": "A few spoons change the heat so little that nobody would notice."
+ }
+}

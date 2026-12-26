@@ -20,59 +20,101 @@ status: validated
 # Income Classification: Earned, Passive, and Portfolio
 
 ## Core Idea
-Income comes in different forms—earned (wages, salary, self-employment), passive (dividends, rental income, interest), and portfolio gains—each with different tax treatment and planning implications. Diversifying income sources increases financial stability and may offer tax advantages.
+Income can be sorted by where it comes from. Earned income is pay for work. Portfolio income comes from money that is saved or invested: interest, dividends and gains. Passive income, in the US tax rules, is rent or profit from a business that others run. The kind decides which taxes fall on it; it does not say which income is better.
 
 ## How It's Best Learned
-Review real pay stubs, dividend statements, and interest reports; compare their tax withholding and form types (W-2, 1099-NEC, 1099-DIV, etc.). Observe how each is taxed differently.
+1. Ask of each sum: what is it paid for?
+2. Work: earned. Savings or shares: portfolio. Rent or a business run by others: passive.
+3. Put gifts, loans and moved money aside.
+4. For a sale, count only the gain: sale less cost.
+5. Add up each kind for an invented person.
+6. Ask what each kind hangs on: what happens if the person falls ill?
+
+If you are stuck: Do not go by the word passive. Go by the source.
+Use invented people only.
 
 ## Common Misconceptions
-All income is taxed the same way; passive income is automatically 'free'; portfolio income isn't 'real' income; high earners automatically build wealth.
+- “Passive means without work.” It is a tax word, and rent can be a lot of work.
+- “Interest and dividends are passive.” In the US tax rules they are portfolio income.
+- “All income is taxed alike.” Social Security and Medicare tax fall on pay for work.
+- “The whole sale is a gain.” What it cost comes off.
+- “One kind of income is smarter.” It only comes from another source.
 
 ## Questions
 
 ```yaml
-- question: "Two people each receive $100,000 in a year. Person A earns it entirely as salary; Person B receives it entirely as qualified dividends and long-term capital gains. Who pays more in federal taxes, and why?"
+- question: "Which of these is passive income under US tax rules?"
   type: multiple-choice
   options:
-    - "Person A pays more — earned income faces both ordinary income tax rates and payroll taxes (FICA), while qualified dividends and long-term gains are taxed at preferential rates of 0–20%"
-    - "They pay the same amount — $100,000 of income is $100,000 regardless of source"
-    - "Person B pays more — investment income faces additional surcharges not applied to wages"
-    - "Person A pays more, but only because employers automatically withhold taxes from paychecks"
+    - "interest on savings"
+    - "tips in a café"
+    - "rent from an apartment"
+    - "a birthday gift"
+  answer: 2
+  explanation: "Rent counts as passive. Interest is portfolio income, tips are earned, a gift is none of the three."
+
+- question: "On which income do Social Security and Medicare tax fall?"
+  type: multiple-choice
+  options:
+    - "pay for work"
+    - "dividends"
+    - "rent from an apartment"
+    - "interest"
   answer: 0
-  explanation: "The type of income matters enormously. Earned income is taxed at ordinary rates (up to 37%) plus payroll taxes (roughly 15% combined, though employers pay half). Qualified dividends and long-term capital gains face rates of 0%, 15%, or 20% with no payroll tax. On $100,000, Person A could face effective rates well above 30%, while Person B might pay 15% or less. This asymmetry in tax treatment across income types is one of the most consequential facts in personal finance."
+  explanation: "The worker pays 7.65% of the wages and the employer the same again. Interest, dividends and most rent are free of this tax."
 
-- question: "A student hears 'passive income' and concludes it means money you receive with no effort or upfront investment. What does this misunderstand?"
-  type: multiple-choice
-  options:
-    - "Passive income always requires active daily work to maintain"
-    - "'Passive' is an IRS classification for activities where you don't materially participate — it often requires significant upfront capital or time investment even though it generates ongoing cash flow without daily labor"
-    - "Passive income is only legal if you hold a business license"
-    - "The student is correct — passive income by definition requires no investment of any kind"
-  answer: 1
-  explanation: "The word 'passive' is misleading in everyday language. In IRS terms, passive income comes from activities in which you don't materially participate — like owning rental property or being a silent business partner. But these activities typically require substantial upfront investment (purchasing a property, providing capital) and ongoing management decisions. The 'passive' label describes your day-to-day involvement, not the absence of work or risk. Conflating 'passive' with 'effortless' is a dangerous misconception for financial planning."
-
-- question: "Self-employed individuals pay both the employee and employer portions of Social Security and Medicare taxes (FICA), making their total payroll tax burden roughly double that of a salaried employee."
-  type: true-false
-  answer: true
-  explanation: "For salaried employees, FICA taxes (roughly 15.3% combined) are split: the employee pays about 7.65% and the employer pays 7.65%. Self-employed individuals are both employee and employer, so they owe the full ~15.3% themselves (technically as 'self-employment tax'). This is why self-employed income is often more expensive in taxes than an equivalent salary — the employer's share doesn't disappear, it just shifts entirely to the individual."
-
-- question: "Portfolio income from selling stocks held for six months qualifies for the lower long-term capital gains tax rate."
+- question: "Passive income means that nobody has to work for it."
   type: true-false
   answer: false
-  explanation: "To qualify for the preferential long-term capital gains rates (0%, 15%, or 20%), assets must be held for more than one year. Assets held for one year or less are taxed as short-term capital gains at ordinary income rates — the same rates as wages. Holding stocks for only six months means gains are taxed at the higher short-term rate. This holding-period rule is one of the most practically important details in investment tax planning."
+  explanation: "It is a word of the tax rules. A landlord may have much to do."
 
-- question: "Why might a high-earning investor report a lower effective tax rate than a middle-class salaried employee, even if the investor's total income is much larger? What income types explain this?"
+- question: "In the US, a gain on shares held over a year can be taxed less than wages."
+  type: true-false
+  answer: true
+  explanation: "After more than a year special rates hold: 0, 15 or 20% for most gains (2025)."
+
+- question: "Shares cost 300 dollars and are sold for 420. How large is the gain, and what kind of income is it?"
   type: short-answer
-  answer: "Investors often earn through qualified dividends and long-term capital gains, which are taxed at preferential rates (0%, 15%, or 20%) with no payroll taxes. A middle-class salaried employee's income is earned income, subject to ordinary income tax rates plus payroll taxes (FICA) — the combined effective rate is often 30% or more. Because the composition of income matters as much as the amount, an investor with $1 million in capital gains may face a lower effective rate than a $150,000 salary earner. This asymmetry is structural and designed into the tax code, not accidental."
-  explanation: "Understanding this distinction is why financial advisors distinguish between building a high salary (earned income, highest-taxed) and building income-producing assets (portfolio income, preferentially taxed). It explains why wealthy individuals often have relatively low effective tax rates — not because of loopholes, but because of the fundamentally different tax treatment across income categories."
+  answer: "120 dollars; portfolio income."
+  explanation: "420 less 300 is 120. It comes from money that was invested."
 ```
 
 ## Explainer
 
-Not all money you receive is treated the same way — by the IRS, by your bank, or by financial planners. Understanding the three broad categories of income is foundational to everything from tax filing to long-term wealth strategy, because each category has different rules, different forms, and different planning implications.
+Etta tutors, has savings and rents out an apartment. Each brings money, but in a different way.
 
-**Earned income** is the most familiar type: it's money you receive in direct exchange for your time and labor. Wages from a job, salary, tips, and self-employment income all fall here. The IRS taxes earned income at your ordinary income tax rate, and it also subjects it to **payroll taxes** (Social Security and Medicare, collectively "FICA") of roughly 15% — half paid by your employer and half by you, though self-employed people pay both halves themselves. This is why your paycheck is always smaller than your stated salary: earned income faces the broadest set of taxes.
+Pay for work is earned income: wages, tips and fees. If she stops tutoring, it stops.
 
-**Passive income** refers to money generated by assets or business activities in which you are not actively participating. Rental income from a property you own (but don't manage daily), income from a business where you're a silent partner, and some types of royalties fall here. The term "passive" is somewhat misleading — these income streams often require significant upfront investment of capital, time, or both. But once established, they generate cash flow without requiring your daily labor. The IRS has specific rules about what qualifies as passive versus active business income, and losses from passive activities can only offset passive gains (not earned income), which matters for tax planning.
+Portfolio income comes from money that is saved or invested: interest, dividends and gains. A gain is the sale price less what the thing cost.
 
-**Portfolio income** covers returns from financial assets: **dividends** from stocks you own, **interest** from bonds or savings accounts, and **capital gains** from selling investments at a profit. This is where the biggest tax advantages appear. Qualified dividends and long-term capital gains (from assets held more than one year) are taxed at rates of 0%, 15%, or 20% — substantially lower than ordinary income tax rates, which can reach 37%. A dollar of long-term capital gain is taxed much more favorably than a dollar of earned income. This asymmetry is why wealthy individuals often report relatively low tax rates relative to their total wealth accumulation: most of their income is portfolio income, not wages. Understanding this distinction informs how you think about investing, retirement accounts, and the difference between building a high salary versus building assets that generate income independently of your labor.
+Passive income, in the United States tax rules, is rent, or profit from a business in which you do not really take part.
+
+Many people call interest passive too. In everyday talk that is fine. On a tax form it is not.
+
+Here is one year of Etta, who is invented:
+
+- tutoring: 600 dollars
+- interest: 350 dollars
+- shares sold for 1,500 dollars that had cost 1,100
+- rent after costs: 7,200 dollars
+
+Earned income is 600.
+
+1,500 less 1,100 is 400.
+400 and 350 are 750.
+
+So portfolio income is 750, and passive income is 7,200.
+
+600 and 750 and 7,200 are 8,550.
+
+A present of 100 dollars from a brother belongs nowhere here.
+
+Why sort at all? The rules differ. On the 600 dollars there is tax for Social Security and Medicare. It is 15.3%, counted on a little less than the whole profit (92.35%). In a job, worker and employer pay half each, 7.65%. On interest and rent there usually is no such tax.
+
+A gain on something held for more than a year often has a lower rate than wages.
+
+The word passive misleads. When the heating breaks in January, she has a full day of work. And it began with something: an apartment that had to be paid for.
+
+No kind is the better one. Each hangs on something else: on health and time, on savings, or on tenants.
+
+These are United States rules as of 2026. Other countries sort differently.

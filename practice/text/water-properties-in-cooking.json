@@ -1,0 +1,172 @@
+{
+ "title": "What water does in cooking",
+ "intro": "You are learning how water behaves in the kitchen. It helps to explain boiling, browning and dissolving.",
+ "errors": {
+  "more-heat-is-hotter": {
+   "means": "A wild boil looks hotter, so more fire may seem to mean hotter water.",
+   "next": "Ask where the extra heat goes."
+  },
+  "forgets-steam-takes-heat": {
+   "means": "Steam feels hot, so you may think it only brings heat.",
+   "next": "Think of wet skin in the wind."
+  },
+  "dissolved-is-gone": {
+   "means": "Nothing can be seen, so salt or sugar may seem to be gone.",
+   "next": "Taste tells, or let the water dry up."
+  },
+  "oil-dissolves-too": {
+   "means": "Both are liquids, so you may think water takes up oil or its smells.",
+   "next": "Shake them and wait."
+  },
+  "boiling-cleans-all": {
+   "means": "Boiling does kill germs, so it may seem to take out everything bad.",
+   "next": "Germs die, but metals and salt stay."
+  },
+  "same-heat-same-speed": {
+   "means": "One number may seem enough.",
+   "next": "Ask how big the pieces are and how much water there is."
+  }
+ },
+ "tasks": {
+  "which-property": {
+   "title": "Which property?",
+   "about": "This checks that you can name the property of water behind a kitchen event."
+  },
+  "what-will-happen": {
+   "title": "What will happen?",
+   "about": "This checks that you can predict what will happen and say why."
+  },
+  "cold-water-lab": {
+   "title": "Cold water lab",
+   "materials": "cold water, plastic cups or plates, a spoon, and what the plan names",
+   "setup": "The question: {q}",
+   "say": "Write what you expect and why.\nThe plan: {plan}.\nWhat must be the same in both? Look, and write down only what you see.\nUsual result: {see}.\nNow the kitchen: name one dish or job where the same thing happens.\nDraw where the water, the heat or the salt went.",
+   "watch": [
+    {
+     "see": "If you write what you expected and not what you saw:",
+     "means": "That happens to scientists too.",
+     "next": "Look again and say it aloud."
+    },
+    {
+     "see": "If nothing happens:",
+     "means": "The time or amount may be too small.",
+     "next": "Wait longer, or change one thing."
+    },
+    {
+     "see": "If you find the same thing in a pot:",
+     "means": "You have left the lab.",
+     "next": "Tell a cook why it helps to know it."
+    }
+   ],
+   "safety": "Use cold water only, with plastic and no glass, and heat nothing.\nNobody drinks or tastes a test, and no raw flour goes in the mouth.\nWipe up spills at once. Pour the cup with oil into an old plastic bottle, close it and put it in the trash. Wash your hands."
+  },
+  "answer-the-cook": {
+   "title": "Answer the cook",
+   "materials": "paper and pencil",
+   "setup": "A cook says: “{claim}.”",
+   "say": "What is right in it? What is wrong?\nThe point: {answer}.\nDraw one picture that would convince the cook.\nPlan how to check it. Which part could you do with cold water, and which only a grown-up at the stove?\nSay it all in three sentences, friendly enough for a busy kitchen.",
+   "watch": [
+    {
+     "see": "If you only say “wrong”:",
+     "means": "The cook will not remember it.",
+     "next": "Say what happens instead."
+    },
+    {
+     "see": "If the word “melted” comes up:",
+     "means": "Melting needs heat, and dissolving needs a liquid.",
+     "next": "Give one example of each."
+    },
+    {
+     "see": "If you find what is right in the claim:",
+     "means": "Then the cook listens.",
+     "next": "Start with it."
+    }
+   ],
+   "safety": "This is talk and paper only, with no hot water."
+  }
+ },
+ "lines": {
+  "prop": "Which property of water explains this best? Tap one. Then tap the check mark.",
+  "prop.b": "extra heat only makes steam, so the temperature stands still",
+  "prop.s": "the water leaves and takes heat along",
+  "prop.d": "the stuff goes into the water and moves with it",
+  "prop.r1": "Both boil at the same temperature.",
+  "prop.r2": "Less fire still keeps it boiling.",
+  "prop.r3": "The pot below never gets hotter than boiling.",
+  "prop.r4": "By the sea that is the limit.",
+  "prop.r5": "There the limit is lower.",
+  "prop.r6": "Boiling water is not hot enough for browning.",
+  "prop.r7": "The water had held the heat down. Now nothing does.",
+  "prop.r8": "The number stands still.",
+  "prop.r9": "Under pressure the limit is higher.",
+  "prop.r10": "The boiling point is a known number, once one knows how high one lives.",
+  "prop.r11": "The heat goes into making steam.",
+  "prop.r12": "The water leaves the skin and takes heat along.",
+  "prop.r13": "More water leaves the surface.",
+  "prop.r14": "The water has to go first.",
+  "prop.r15": "The water dries off and takes heat along.",
+  "prop.r16": "The oven’s heat first goes into turning the water to steam.",
+  "prop.r17": "The water has left.",
+  "prop.r18": "The lid keeps the steam in.",
+  "prop.r19": "Drying takes heat.",
+  "prop.r20": "Less water to turn to steam.",
+  "prop.r21": "Salt went in with the water.",
+  "prop.r22": "The color spreads through the water.",
+  "prop.r23": "The red stuff goes into water.",
+  "prop.r24": "The same salt in more water.",
+  "prop.r25": "Minerals that were in the water stay behind.",
+  "prop.r26": "The drink is sweet all through.",
+  "prop.r27": "Vitamin C goes into water.",
+  "prop.r28": "Taste goes from them into the water.",
+  "prop.r29": "Salt moves out into the water.",
+  "prop.r30": "The salt had been in it all the time.",
+  "pred.i1": "Which water is hotter? Tap one. Then tap the check mark.",
+  "pred.i1.why": "Both are at about 212°F.",
+  "pred.i2": "What is right? Tap one. Then tap the check mark.",
+  "pred.i2.why": "A few small bubbles, somewhat below 212°F.",
+  "pred.i3": "What will the thermometer say? Tap one. Then tap the check mark.",
+  "pred.i3.why": "The boiling point there is the limit in an open pot.",
+  "pred.i4": "Which boils first? Tap one. Then tap the check mark.",
+  "pred.i4.why": "Less water needs less heat.",
+  "pred.i5": "How does it taste now? Tap one. Then tap the check mark.",
+  "pred.i5.why": "The water leaves, the salt stays.",
+  "pred.i6": "What is left? Tap one. Then tap the check mark.",
+  "pred.i6.why": "Only the water goes into the air.",
+  "pred.i7": "What is the catch? Tap one. Then tap the check mark.",
+  "pred.i7.why": "Take cold tap water. Boiling does not take lead out.",
+  "pred.i8": "What about the lead? Tap one. Then tap the check mark.",
+  "pred.i8.why": "Boiling kills germs. A metal stays, in a little less water.",
+  "pred.i9": "What may be one reason? Tap one. Then tap the check mark.",
+  "pred.i9.why": "Calcium keeps the skins firm. Old beans are another reason.",
+  "pred.i10": "Which browns first? Tap one. Then tap the check mark.",
+  "pred.i10.why": "On the wet one the heat first goes into steam.",
+  "pred.i11": "What happens? Tap one. Then tap the check mark.",
+  "pred.i11.why": "The lid keeps the water in.",
+  "pred.i12": "Which carries more of the smell? Tap one. Then tap the check mark.",
+  "pred.i12.why": "Many smells dissolve better in oil than in water.",
+  "pred.i13": "What does the jar show after ten minutes? Tap one. Then tap the check mark.",
+  "pred.i13.why": "Oil does not dissolve in water, and it floats.",
+  "pred.i14": "In which pot does the water cool down more? Tap one. Then tap the check mark.",
+  "pred.i14.why": "Much water has more heat in store.",
+  "pred.i15": "Which are done first? Tap one. Then tap the check mark.",
+  "pred.i15.why": "The heat has a shorter way to the middle.",
+  "pred.i16": "How much hotter must the water get to boil now? Tap one. Then tap the check mark.",
+  "pred.i16.why": "Salt is for the taste.",
+  "pred.i17": "What forms? Tap one. Then tap the check mark.",
+  "pred.i17.why": "The steam cools and is water again.",
+  "pred.i18": "Why? Tap one. Then tap the check mark.",
+  "pred.i18.why": "The heat it took along on leaving comes back on the skin. A grown-up lifts the lid.",
+  "pred.i19": "What happens? Tap one. Then tap the check mark.",
+  "pred.i19.why": "The water goes, the salt stays. More unsalted soup helps.",
+  "pred.i20": "Which is darker? Tap one. Then tap the check mark.",
+  "pred.i20.why": "Most things dissolve faster in hot water. A grown-up pours it.",
+  "pred.i21": "Whose is gone first? Tap one. Then tap the check mark.",
+  "pred.i21.why": "Water brings heat to the ice much faster than air does.",
+  "pred.i22": "What gets stronger? Tap one. Then tap the check mark.",
+  "pred.i22.why": "Water leaves. Salt and most taste stay.",
+  "pred.i23": "How can that be? Tap one. Then tap the check mark.",
+  "pred.i23.why": "The grown-up cooks on until it reads 165°F.",
+  "pred.i24": "What happens? Tap one. Then tap the check mark.",
+  "pred.i24.why": "The ice takes up heat first."
+ }
+}

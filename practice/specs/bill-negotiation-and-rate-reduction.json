@@ -1,0 +1,1284 @@
+{
+ "topic": "bill-negotiation-and-rate-reduction",
+ "learner": "self",
+ "understand": {
+  "ask": "some prices can be asked about: internet, phone, insurance, some medical bills; others are set by law or by a public office",
+  "facts": "a good request names facts: what you pay, what the same thing costs elsewhere, when the contract ends",
+  "same": "an offer is cheaper only if it covers the same and all fees are counted",
+  "who": "only the person whose contract it is asks and agrees; a young learner practices with made-up cases",
+  "no": "the company may say no; nothing is lost by asking politely",
+  "scam": "whoever calls you out of the blue and offers to lower a bill may be cheating"
+ },
+ "can": {
+  "ask": {
+   "claim": "recognize",
+   "does": "tells a helpful sentence in such a talk from one that weakens it"
+  },
+  "total": {
+   "claim": "produce",
+   "does": "compares two offers with all fees over a year"
+  },
+  "truth": {
+   "claim": "explain",
+   "does": "finds what is wrong with an argument or an offer"
+  },
+  "script": {
+   "claim": "transfer",
+   "does": "writes and plays a short honest talk"
+  }
+ },
+ "errors": {
+  "doesthissenten-as-h": {
+   "looks": "puts something else under \"gives a fact that can be checked\"",
+   "suggests": "may count every polite sentence as a fact",
+   "next": "could the other side look it up?"
+  },
+  "doesthissenten-as-q": {
+   "looks": "puts something else under \"asks for something clear\"",
+   "suggests": "may hear a question where none is asked",
+   "next": "which answer does the sentence wait for?"
+  },
+  "doesthissenten-as-n": {
+   "looks": "puts something else under \"gives nothing to work with\"",
+   "suggests": "may have missed the fact or the question in it",
+   "next": "what could the other side do with it?"
+  },
+  "monthly-price-only": {
+   "looks": "compares the monthly prices and stops",
+   "suggests": "may have overlooked the fee",
+   "next": "a year is 12 months plus everything that comes once"
+  },
+  "fee-times-twelve": {
+   "looks": "counts the one-time fee each month",
+   "suggests": "may have read once as each month",
+   "next": "the fee comes once"
+  },
+  "gives-one-total": {
+   "looks": "gives the total of one offer",
+   "suggests": "may have stopped early",
+   "next": "the question is about the difference"
+  },
+  "one-month-too-few": {
+   "looks": "counts a wrong number of months",
+   "suggests": "may have mixed up the cheap months and the rest",
+   "next": "cheap months plus other months make 12"
+  },
+  "cheap-price-all-year": {
+   "looks": "counts the opening price for the whole year",
+   "suggests": "may have missed that it ends",
+   "next": "read how long the first price holds"
+  },
+  "later-price-all-year": {
+   "looks": "counts the later price for the whole year",
+   "suggests": "may have missed the cheap months",
+   "next": "the first months cost less"
+  },
+  "looks-at-price-only": {
+   "looks": "looks only at the price",
+   "suggests": "may have looked at one number only",
+   "next": "what is covered, for how long, and what comes once?"
+  },
+  "trusts-the-caller": {
+   "looks": "trusts whoever called",
+   "suggests": "may take a friendly voice for proof",
+   "next": "hang up; call the number on the bill"
+  },
+  "takes-no-as-the-end": {
+   "looks": "gives up at once, or thinks asking is wrong",
+   "suggests": "may think prices are laws",
+   "next": "a polite question costs nothing"
+  },
+  "goes-too-far": {
+   "looks": "wants to lie, threaten or stop paying",
+   "suggests": "may go further than the facts allow",
+   "next": "which fact supports this, and what could it cost?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "does-this-sentence-help",
+   "can": "ask",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doesthissenten",
+    "groups": {
+     "h": "gives a fact that can be checked",
+     "q": "asks for something clear",
+     "n": "gives nothing to work with"
+    },
+    "items": [
+     {
+      "t": "I pay 62 dollars a month now.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Your own website shows new customers 45 dollars for the same speed.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "My contract ends on June 30.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "I have a written offer from another company for 48 dollars.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "The bill rose from 40 to 55 dollars in March.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "The internet was down on six days in May; I wrote down the dates.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "I have paid on time for four years.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "The bill lists a rental fee for a box that I sent back.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Your letter of April 2 promises this price until December.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "I drive 4,000 miles a year; the policy counts with 12,000.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "The same treatment is on the bill twice, on May 3 and May 4.",
+      "g": "h",
+      "e": {
+       "q": "doesthissenten-as-q",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Can you offer me the price that new customers pay?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Is there a smaller plan for people who use little?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Would you take the rental fee off the bill?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "What would it cost if I stay for another year?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Can I pay this in six parts without interest?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Could you send me that offer in writing?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Is there a fee if I leave before the end?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Who in your company can decide about the price?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Is there a help program for people with low income?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Which part of the price goes away if I give up the second line?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "Until which day does this price hold?",
+      "g": "q",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "n": "doesthissenten-as-n"
+      }
+     },
+     {
+      "t": "You are all thieves.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "Everybody knows that you make too much money.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "I will tell the whole town about you.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "If you do not do it now, you will be sorry.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "Another company gives it to me for free, but I will not say which.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "I have a feeling that it used to be nicer.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "You sound like somebody who hates the job.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "I just want it cheaper, because.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "My neighbor is much cleverer than you people.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "Fine, then I will simply stop paying.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     },
+     {
+      "t": "I was born under an unlucky star.",
+      "g": "n",
+      "e": {
+       "h": "doesthissenten-as-h",
+       "q": "doesthissenten-as-q"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-all-of-it",
+   "can": "total",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "countallofit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Now: $60 a month. Another company: $50 a month and $50 once for setting it up.",
+      "a": "$70",
+      "no": {
+       "$650": "gives-one-total",
+       "$120": "monthly-price-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An offer: $35 a month for the first 3 months, then $60 a month.",
+      "a": "$645",
+      "no": {
+       "$720": "later-price-all-year",
+       "$585": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "After a call the price falls from $80 to $69 a month. The new price holds for 5 months.",
+      "a": "$55",
+      "no": {
+       "$345": "gives-one-total",
+       "$44": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Now: $76 a month. Another company: $52 a month and $50 once for setting it up.",
+      "a": "$238",
+      "no": {
+       "$674": "gives-one-total",
+       "$214": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "An offer: $40 a month for the first 4 months, then $55 a month.",
+      "a": "$600",
+      "no": {
+       "$480": "cheap-price-all-year",
+       "$545": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "After a call the price falls from $81 to $76 a month. The new price holds for 9 months.",
+      "a": "$45",
+      "no": {
+       "$40": "one-month-too-few",
+       "$684": "gives-one-total"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Now: $77 a month. Another company: $57 a month and $40 once for setting it up.",
+      "a": "$200",
+      "no": {
+       "$724": "gives-one-total",
+       "$180": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An offer: $30 a month for the first 3 months, then $50 a month.",
+      "a": "$540",
+      "no": {
+       "$360": "cheap-price-all-year",
+       "$600": "later-price-all-year"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "After a call the price falls from $83 to $65 a month. The new price holds for 6 months.",
+      "a": "$108",
+      "no": {
+       "$390": "gives-one-total",
+       "$90": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Now: $43 a month. Another company: $29 a month and $60 once for setting it up.",
+      "a": "$108",
+      "no": {
+       "$168": "monthly-price-only",
+       "$408": "gives-one-total"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An offer: $30 a month for the first 6 months, then $40 a month.",
+      "a": "$420",
+      "no": {
+       "$360": "cheap-price-all-year",
+       "$480": "later-price-all-year"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "After a call the price falls from $88 to $78 a month. The new price holds for 8 months.",
+      "a": "$80",
+      "no": {
+       "$624": "gives-one-total",
+       "$70": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Now: $63 a month. Another company: $41 a month and $50 once for setting it up.",
+      "a": "$214",
+      "no": {
+       "$542": "gives-one-total",
+       "$192": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An offer: $40 a month for the first 3 months, then $50 a month.",
+      "a": "$570",
+      "no": {
+       "$480": "cheap-price-all-year",
+       "$520": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "After a call the price falls from $68 to $62 a month. The new price holds for 11 months.",
+      "a": "$66",
+      "no": {
+       "$60": "one-month-too-few",
+       "$682": "gives-one-total"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Now: $61 a month. Another company: $39 a month and $50 once for setting it up.",
+      "a": "$214",
+      "no": {
+       "$518": "gives-one-total",
+       "$192": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An offer: $40 a month for the first 6 months, then $55 a month.",
+      "a": "$570",
+      "no": {
+       "$480": "cheap-price-all-year",
+       "$660": "later-price-all-year"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "After a call the price falls from $90 to $80 a month. The new price holds for 8 months.",
+      "a": "$80",
+      "no": {
+       "$70": "one-month-too-few",
+       "$640": "gives-one-total"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Now: $80 a month. Another company: $68 a month and $40 once for setting it up.",
+      "a": "$104",
+      "no": {
+       "$856": "gives-one-total",
+       "$144": "monthly-price-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An offer: $30 a month for the first 4 months, then $50 a month.",
+      "a": "$520",
+      "no": {
+       "$360": "cheap-price-all-year",
+       "$600": "later-price-all-year"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "After a call the price falls from $65 to $58 a month. The new price holds for 11 months.",
+      "a": "$77",
+      "no": {
+       "$638": "gives-one-total",
+       "$70": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Now: $47 a month. Another company: $32 a month and $60 once for setting it up.",
+      "a": "$120",
+      "no": {
+       "$180": "monthly-price-only",
+       "$105": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An offer: $40 a month for the first 3 months, then $60 a month.",
+      "a": "$660",
+      "no": {
+       "$480": "cheap-price-all-year",
+       "$600": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "After a call the price falls from $56 to $50 a month. The new price holds for 10 months.",
+      "a": "$60",
+      "no": {
+       "$54": "one-month-too-few",
+       "$500": "gives-one-total"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Now: $56 a month. Another company: $43 a month and $20 once for setting it up.",
+      "a": "$136",
+      "no": {
+       "$536": "gives-one-total",
+       "$123": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "An offer: $20 a month for the first 3 months, then $35 a month.",
+      "a": "$375",
+      "no": {
+       "$240": "cheap-price-all-year",
+       "$340": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "After a call the price falls from $61 to $46 a month. The new price holds for 10 months.",
+      "a": "$150",
+      "no": {
+       "$460": "gives-one-total",
+       "$135": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Now: $52 a month. Another company: $33 a month and $40 once for setting it up.",
+      "a": "$188",
+      "no": {
+       "$228": "monthly-price-only",
+       "$169": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An offer: $35 a month for the first 4 months, then $60 a month.",
+      "a": "$620",
+      "no": {
+       "$720": "later-price-all-year",
+       "$560": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "After a call the price falls from $66 to $55 a month. The new price holds for 9 months.",
+      "a": "$99",
+      "no": {
+       "$495": "gives-one-total",
+       "$88": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Now: $61 a month. Another company: $51 a month and $30 once for setting it up.",
+      "a": "$90",
+      "no": {
+       "$120": "monthly-price-only",
+       "$80": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "An offer: $25 a month for the first 4 months, then $50 a month.",
+      "a": "$500",
+      "no": {
+       "$300": "cheap-price-all-year",
+       "$450": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "After a call the price falls from $87 to $82 a month. The new price holds for 6 months.",
+      "a": "$30",
+      "no": {
+       "$25": "one-month-too-few",
+       "$492": "gives-one-total"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Now: $52 a month. Another company: $45 a month and $40 once for setting it up.",
+      "a": "$44",
+      "no": {
+       "$580": "gives-one-total",
+       "$37": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "An offer: $20 a month for the first 4 months, then $30 a month.",
+      "a": "$320",
+      "no": {
+       "$360": "later-price-all-year",
+       "$290": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "After a call the price falls from $82 to $76 a month. The new price holds for 8 months.",
+      "a": "$48",
+      "no": {
+       "$608": "gives-one-total",
+       "$42": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Now: $54 a month. Another company: $36 a month and $50 once for setting it up.",
+      "a": "$166",
+      "no": {
+       "$216": "monthly-price-only",
+       "$148": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "An offer: $40 a month for the first 4 months, then $60 a month.",
+      "a": "$640",
+      "no": {
+       "$720": "later-price-all-year",
+       "$580": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "After a call the price falls from $74 to $69 a month. The new price holds for 8 months.",
+      "a": "$40",
+      "no": {
+       "$552": "gives-one-total",
+       "$35": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Now: $69 a month. Another company: $47 a month and $50 once for setting it up.",
+      "a": "$214",
+      "no": {
+       "$264": "monthly-price-only",
+       "$192": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "An offer: $35 a month for the first 4 months, then $55 a month.",
+      "a": "$580",
+      "no": {
+       "$420": "cheap-price-all-year",
+       "$525": "one-month-too-few"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "After a call the price falls from $76 to $67 a month. The new price holds for 8 months.",
+      "a": "$72",
+      "no": {
+       "$63": "one-month-too-few",
+       "$536": "gives-one-total"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-catch",
+   "can": "truth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatisthecatch",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Insurance A costs 90 and covers theft. Insurance B costs 70 and does not.",
+      "a": "They do not cover the same.",
+      "no": {
+       "B is better, it saves 20.": "looks-at-price-only",
+       "A is dishonest, since it costs more.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A man calls: “We lower your power bill. Just read me your account number.”",
+      "a": "end the call and use the number on the bill",
+      "no": {
+       "ask him for his name and his office first, then go on": "trusts-the-caller",
+       "read only half of the number": "trusts-the-caller"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Mrs. Lind says to the company: “I have an offer for 30 dollars.” She has none.",
+      "a": "It is untrue, and they may ask to see it.",
+      "no": {
+       "Nothing, companies expect it.": "goes-too-far",
+       "Asking for less money is always rude.": "takes-no-as-the-end"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The company says no to a lower price.",
+      "a": "Is there a smaller plan?",
+      "no": {
+       "Then I stop paying today.": "goes-too-far",
+       "Sorry that I asked.": "takes-no-as-the-end"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Leo ends his old car insurance today; the new one begins in ten days.",
+      "a": "He has no cover for ten days.",
+      "no": {
+       "He should never change insurance.": "takes-no-as-the-end",
+       "He pays twice for ten days.": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Offer: “15 dollars a month.” In small print: “for three months, then 49.”",
+      "a": "486 dollars",
+      "no": {
+       "180 dollars": "looks-at-price-only",
+       "588 dollars": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A company offers 10 dollars less if the customer signs for two more years.",
+      "a": "what it costs to leave early",
+      "no": {
+       "whether 10 is a round number": "looks-at-price-only",
+       "nothing, less is less": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A caller says: “Pay a fee of 99 dollars now, and we will cut all your bills in half.”",
+      "a": "a trick: pay first for a promise",
+      "no": {
+       "a normal service of the state": "trusts-the-caller",
+       "a good deal if the bills are high": "trusts-the-caller"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The bill is 20 dollars too high because of a box sent back in May.",
+      "a": "the slip that shows the return",
+      "no": {
+       "a loud voice": "goes-too-far",
+       "a list of all who live in the house": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two internet offers cost the same. One is five times as fast. The person only reads mail.",
+      "a": "Speed makes no difference here.",
+      "no": {
+       "the fast one, by far": "looks-at-price-only",
+       "neither, both are tricks": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A friend says: “Threaten to leave, even if you cannot.”",
+      "a": "They may let the customer go.",
+      "no": {
+       "None at all.": "goes-too-far",
+       "They must then lower the price.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A letter from the city sets the price of water for everybody.",
+      "a": "Hardly; but a help program may exist.",
+      "no": {
+       "Yes, with enough anger.": "goes-too-far",
+       "No, and there is nothing at all to ask them.": "takes-no-as-the-end"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The hospital bill of 900 dollars is too much for one payment.",
+      "a": "for a plan in parts, or for help",
+      "no": {
+       "nothing, a bill is a bill": "takes-no-as-the-end",
+       "whether it goes away by waiting": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The new price was promised on the phone. The next bill shows the old one.",
+      "a": "having it in writing",
+      "no": {
+       "speaking longer": "looks-at-price-only",
+       "calling again at night": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Offer A: 40 a month. Offer B: 36 a month and 60 once. Kim stays for one year.",
+      "a": "A, by 12 dollars",
+      "no": {
+       "B, by 48 dollars": "looks-at-price-only",
+       "B, by 4 dollars": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Offer A: 40 a month. Offer B: 36 a month and 60 once. Kim stays for two years.",
+      "a": "B, by 36 dollars",
+      "no": {
+       "A, by 12 dollars": "looks-at-price-only",
+       "both are the same": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Three services in one bundle cost 95. Two of them are used. Alone they cost 40 and 45.",
+      "a": "the two alone",
+      "no": {
+       "the bundle, bundles save": "looks-at-price-only",
+       "the bundle, it has three": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A higher deductible lowers the price from 80 to 60 a month. In a loss the person pays 1,000 instead of 250.",
+      "a": "Could this person pay 1,000 at once?",
+      "no": {
+       "Nothing, 20 is saved.": "looks-at-price-only",
+       "Will the 20 be the same in every month?": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A son of 13 calls and says he is his father.",
+      "a": "Only the owner may speak and agree.",
+      "no": {
+       "A son cannot be polite enough.": "goes-too-far",
+       "Companies never agree to things by phone.": "takes-no-as-the-end"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The phone company says: “This price is only for today.”",
+      "a": "Please send it to me in writing.",
+      "no": {
+       "Then I take it now, before it is gone.": "trusts-the-caller",
+       "Today is always a trick.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A web page says: “People save 2,000 dollars a year by calling.”",
+      "a": "nothing about this one bill",
+      "no": {
+       "that each call brings 2,000": "trusts-the-caller",
+       "that the bill is a mistake": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The new company is cheaper but asks for the bank login to check the old bill.",
+      "a": "Never give a login; stop here.",
+      "no": {
+       "Give it and change it later.": "trusts-the-caller",
+       "Give it, they need it.": "trusts-the-caller"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A customer for ten years asks for a lower price only because of the ten years.",
+      "a": "It is polite, but a written offer is stronger.",
+      "no": {
+       "It works only if the company likes the customer.": "trusts-the-caller",
+       "It weakens the request.": "takes-no-as-the-end"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The discount ends in December. It is March.",
+      "a": "a note for late November",
+      "no": {
+       "call every day until then": "goes-too-far",
+       "forget it until January": "takes-no-as-the-end"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A plan lists 30 dollars, plus fees and taxes of 9.",
+      "a": "39 dollars",
+      "no": {
+       "30 dollars": "looks-at-price-only",
+       "21 dollars": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ana wants to end an unused service by not paying for it.",
+      "a": "end it in writing and keep the answer",
+      "no": {
+       "wait, for a contract ends by itself": "goes-too-far",
+       "block their number": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The agent is friendly but says: “I am not allowed to change prices.”",
+      "a": "Who can decide about that?",
+      "no": {
+       "Nothing more.": "takes-no-as-the-end",
+       "Why are you useless?": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Offer B is 5 dollars cheaper a month; changing takes half a day and a fee of 60.",
+      "a": "after 12 months",
+      "no": {
+       "after one month": "looks-at-price-only",
+       "after 60 months": "looks-at-price-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The bill shows a word that nobody at home understands, with 7 dollars beside it.",
+      "a": "ask the company what it is",
+      "no": {
+       "pay, it must be right": "takes-no-as-the-end",
+       "cross it out and pay the rest of the bill": "goes-too-far"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A company matches the lower price but starts a new contract of 24 months.",
+      "a": "how long the customer is bound",
+      "no": {
+       "nothing else": "looks-at-price-only",
+       "the customer now owns the line": "goes-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "play-the-call",
+   "can": "script",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "internet, 65 dollars a month; new customers of the same company pay 45",
+      "x": "the agent first says: “That price is only for new customers.”",
+      "g": "“What could you offer me instead? Until when, and with how long a contract?”"
+     },
+     {
+      "c": "a gym that has not been used since May; the contract ends on August 31",
+      "x": "the agent offers two free months for staying another year",
+      "g": "“Thank you, no. Please confirm the end in writing.”"
+     },
+     {
+      "c": "a phone bill with 12 dollars for a service that nobody ordered",
+      "x": "the agent says: “It was ordered on March 4.”",
+      "g": "“Please show me that order. I would like the 12 dollars back while you check.”"
+     },
+     {
+      "c": "a dentist bill of 600 dollars, and the person can pay 100 a month",
+      "x": "the agent says: “We need it all by Friday.”",
+      "g": "“I can pay 100 today and 100 each month. Is there interest or a fee?”"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a partner; alone: play both sides aloud",
+   "setup": "a play with invented people; nobody really calls | the case: {c}",
+   "ask": "write down three facts for the caller, with number or date | write one clear question | write what the caller will do if the answer is no | play the call; the partner is the agent | in the middle: {x} | write the end as one line: price, from when, until when, who said it | one way to go on: {g}",
+   "watch": [
+    {
+     "see": "the caller speaks for a minute before the question comes",
+     "means": "facts without a question leave the agent guessing",
+     "next": "put the question into the second sentence"
+    },
+    {
+     "see": "the caller uses a made-up offer",
+     "means": "one question from the agent is enough to end it",
+     "next": "play it again with true facts only"
+    },
+    {
+     "see": "the caller says yes at once",
+     "means": "an offer sounds good while you are speaking",
+     "next": "ask for it in writing first"
+    },
+    {
+     "see": "the answer stays no",
+     "means": "that happens in real calls too",
+     "next": "write down what is left: a smaller plan, another company, or keeping it as it is"
+    }
+   ],
+   "safety": "only a play: no real call, no real company, no real account | real contracts are talked over by the person who signed them"
+  }
+ ],
+ "left_out": {
+  "how much can be saved in a year": "no promise is made; it differs from bill to bill",
+  "medical bills in detail": "only named; rules differ by hospital and state",
+  "false callers in general": "financial-fraud-types-and-prevention"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/how-avoid-scam",
+  "https://www.fcc.gov/consumers/guides/understanding-your-telephone-bill (summary only)",
+  "https://www.healthcare.gov/glossary/deductible/"
+ ],
+ "lines": {
+  "doesthissenten": "an account holder calls the company to ask for a lower price; what does this sentence do?",
+  "doesthissenten.h": "a number, a date or an offer in writing gives the other side something to work with",
+  "doesthissenten.q": "the other side can answer it with a yes, a no or a number",
+  "doesthissenten.n": "it is a threat, a feeling or an untruth; it moves nothing, and it may end the talk",
+  "countallofit.i1": "How many dollars does the change save in the first year?",
+  "countallofit.i1.why": "60 less 50 is 10 a month, 120 a year; less the fee of 50 is 70",
+  "countallofit.i2": "What does the first year cost in dollars?",
+  "countallofit.i2.why": "3 times 35 is 105; 9 times 60 is 540; together 645",
+  "countallofit.i3": "How many dollars does that save in all?",
+  "countallofit.i3.why": "11 a month for 5 months is 55",
+  "countallofit.i4": "How many dollars does the change save in the first year?",
+  "countallofit.i4.why": "76 less 52 is 24 a month, 288 a year; less the fee of 50 is 238",
+  "countallofit.i5": "What does the first year cost in dollars?",
+  "countallofit.i5.why": "4 times 40 is 160; 8 times 55 is 440; together 600",
+  "countallofit.i6": "How many dollars does that save in all?",
+  "countallofit.i6.why": "5 a month for 9 months is 45",
+  "countallofit.i7": "How many dollars does the change save in the first year?",
+  "countallofit.i7.why": "77 less 57 is 20 a month, 240 a year; less the fee of 40 is 200",
+  "countallofit.i8": "What does the first year cost in dollars?",
+  "countallofit.i8.why": "3 times 30 is 90; 9 times 50 is 450; together 540",
+  "countallofit.i9": "How many dollars does that save in all?",
+  "countallofit.i9.why": "18 a month for 6 months is 108",
+  "countallofit.i10": "How many dollars does the change save in the first year?",
+  "countallofit.i10.why": "43 less 29 is 14 a month, 168 a year; less the fee of 60 is 108",
+  "countallofit.i11": "What does the first year cost in dollars?",
+  "countallofit.i11.why": "6 times 30 is 180; 6 times 40 is 240; together 420",
+  "countallofit.i12": "How many dollars does that save in all?",
+  "countallofit.i12.why": "10 a month for 8 months is 80",
+  "countallofit.i13": "How many dollars does the change save in the first year?",
+  "countallofit.i13.why": "63 less 41 is 22 a month, 264 a year; less the fee of 50 is 214",
+  "countallofit.i14": "What does the first year cost in dollars?",
+  "countallofit.i14.why": "3 times 40 is 120; 9 times 50 is 450; together 570",
+  "countallofit.i15": "How many dollars does that save in all?",
+  "countallofit.i15.why": "6 a month for 11 months is 66",
+  "countallofit.i16": "How many dollars does the change save in the first year?",
+  "countallofit.i16.why": "61 less 39 is 22 a month, 264 a year; less the fee of 50 is 214",
+  "countallofit.i17": "What does the first year cost in dollars?",
+  "countallofit.i17.why": "6 times 40 is 240; 6 times 55 is 330; together 570",
+  "countallofit.i18": "How many dollars does that save in all?",
+  "countallofit.i18.why": "10 a month for 8 months is 80",
+  "countallofit.i19": "How many dollars does the change save in the first year?",
+  "countallofit.i19.why": "80 less 68 is 12 a month, 144 a year; less the fee of 40 is 104",
+  "countallofit.i20": "What does the first year cost in dollars?",
+  "countallofit.i20.why": "4 times 30 is 120; 8 times 50 is 400; together 520",
+  "countallofit.i21": "How many dollars does that save in all?",
+  "countallofit.i21.why": "7 a month for 11 months is 77",
+  "countallofit.i22": "How many dollars does the change save in the first year?",
+  "countallofit.i22.why": "47 less 32 is 15 a month, 180 a year; less the fee of 60 is 120",
+  "countallofit.i23": "What does the first year cost in dollars?",
+  "countallofit.i23.why": "3 times 40 is 120; 9 times 60 is 540; together 660",
+  "countallofit.i24": "How many dollars does that save in all?",
+  "countallofit.i24.why": "6 a month for 10 months is 60",
+  "countallofit.i25": "How many dollars does the change save in the first year?",
+  "countallofit.i25.why": "56 less 43 is 13 a month, 156 a year; less the fee of 20 is 136",
+  "countallofit.i26": "What does the first year cost in dollars?",
+  "countallofit.i26.why": "3 times 20 is 60; 9 times 35 is 315; together 375",
+  "countallofit.i27": "How many dollars does that save in all?",
+  "countallofit.i27.why": "15 a month for 10 months is 150",
+  "countallofit.i28": "How many dollars does the change save in the first year?",
+  "countallofit.i28.why": "52 less 33 is 19 a month, 228 a year; less the fee of 40 is 188",
+  "countallofit.i29": "What does the first year cost in dollars?",
+  "countallofit.i29.why": "4 times 35 is 140; 8 times 60 is 480; together 620",
+  "countallofit.i30": "How many dollars does that save in all?",
+  "countallofit.i30.why": "11 a month for 9 months is 99",
+  "countallofit.i31": "How many dollars does the change save in the first year?",
+  "countallofit.i31.why": "61 less 51 is 10 a month, 120 a year; less the fee of 30 is 90",
+  "countallofit.i32": "What does the first year cost in dollars?",
+  "countallofit.i32.why": "4 times 25 is 100; 8 times 50 is 400; together 500",
+  "countallofit.i33": "How many dollars does that save in all?",
+  "countallofit.i33.why": "5 a month for 6 months is 30",
+  "countallofit.i34": "How many dollars does the change save in the first year?",
+  "countallofit.i34.why": "52 less 45 is 7 a month, 84 a year; less the fee of 40 is 44",
+  "countallofit.i35": "What does the first year cost in dollars?",
+  "countallofit.i35.why": "4 times 20 is 80; 8 times 30 is 240; together 320",
+  "countallofit.i36": "How many dollars does that save in all?",
+  "countallofit.i36.why": "6 a month for 8 months is 48",
+  "countallofit.i37": "How many dollars does the change save in the first year?",
+  "countallofit.i37.why": "54 less 36 is 18 a month, 216 a year; less the fee of 50 is 166",
+  "countallofit.i38": "What does the first year cost in dollars?",
+  "countallofit.i38.why": "4 times 40 is 160; 8 times 60 is 480; together 640",
+  "countallofit.i39": "How many dollars does that save in all?",
+  "countallofit.i39.why": "5 a month for 8 months is 40",
+  "countallofit.i40": "How many dollars does the change save in the first year?",
+  "countallofit.i40.why": "69 less 47 is 22 a month, 264 a year; less the fee of 50 is 214",
+  "countallofit.i41": "What does the first year cost in dollars?",
+  "countallofit.i41.why": "4 times 35 is 140; 8 times 55 is 440; together 580",
+  "countallofit.i42": "How many dollars does that save in all?",
+  "countallofit.i42.why": "9 a month for 8 months is 72",
+  "whatisthecatch.i1": "What must be said before comparing the prices?",
+  "whatisthecatch.i1.why": "20 dollars less for less cover is not the same thing at a lower price",
+  "whatisthecatch.i2": "What is the safest step?",
+  "whatisthecatch.i2.why": "whoever calls out of the blue can claim any name; the number on the bill is real",
+  "whatisthecatch.i3": "What is wrong with that?",
+  "whatisthecatch.i3.why": "a true reason can be shown; an invented one falls apart at the first question",
+  "whatisthecatch.i4": "Which answer keeps the talk useful?",
+  "whatisthecatch.i4.why": "a no to one question is not a no to the next one",
+  "whatisthecatch.i5": "What is the mistake?",
+  "whatisthecatch.i5.why": "the new one must run before the old one ends",
+  "whatisthecatch.i6": "What does the first year cost?",
+  "whatisthecatch.i6.why": "3 times 15 is 45, 9 times 49 is 441, together 486",
+  "whatisthecatch.i7": "What should be asked first?",
+  "whatisthecatch.i7.why": "two years is long; the fee for leaving decides how free you stay",
+  "whatisthecatch.i8": "What does this look like?",
+  "whatisthecatch.i8.why": "nobody can promise half, and the fee is asked for before anything has been done",
+  "whatisthecatch.i9": "What helps most in the call?",
+  "whatisthecatch.i9.why": "the slip can be checked; the other two prove nothing about the box",
+  "whatisthecatch.i10": "Which one is better for this person?",
+  "whatisthecatch.i10.why": "what is not used has no value for this person",
+  "whatisthecatch.i11": "What is the risk?",
+  "whatisthecatch.i11.why": "say only what you are ready to do",
+  "whatisthecatch.i12": "Is calling to bargain likely to help?",
+  "whatisthecatch.i12.why": "a public price is the same for all; help for low incomes is another question",
+  "whatisthecatch.i13": "What can the patient ask?",
+  "whatisthecatch.i13.why": "many hospitals have payment plans and help programs; waiting can bring fees",
+  "whatisthecatch.i14": "What would have helped?",
+  "whatisthecatch.i14.why": "what is written with date and price can be shown",
+  "whatisthecatch.i15": "Which one is cheaper for Kim?",
+  "whatisthecatch.i15.why": "A is 480; B is 432 plus 60, which is 492",
+  "whatisthecatch.i16": "Which one is cheaper now?",
+  "whatisthecatch.i16.why": "A is 960; B is 864 plus 60, which is 924",
+  "whatisthecatch.i17": "What is cheaper here?",
+  "whatisthecatch.i17.why": "40 and 45 are 85, and the third is not used",
+  "whatisthecatch.i18": "What must be asked?",
+  "whatisthecatch.i18.why": "the lower price is bought with a larger part of any loss",
+  "whatisthecatch.i19": "What is wrong?",
+  "whatisthecatch.i19.why": "pretending to be somebody else is untrue, and an agreement made that way does not count",
+  "whatisthecatch.i20": "What is a sensible answer?",
+  "whatisthecatch.i20.why": "an honest offer can be read in peace; hurry is a sign to slow down",
+  "whatisthecatch.i21": "What do you know from that?",
+  "whatisthecatch.i21.why": "a large number from others is no promise; the bill itself shows what can be saved",
+  "whatisthecatch.i22": "What now?",
+  "whatisthecatch.i22.why": "no honest company needs the login of an account",
+  "whatisthecatch.i23": "How strong is the reason?",
+  "whatisthecatch.i23.why": "loyalty may help a little; a price elsewhere gives a number to match",
+  "whatisthecatch.i24": "What is a good use of the calendar?",
+  "whatisthecatch.i24.why": "the best moment is shortly before the price goes up",
+  "whatisthecatch.i25": "What does a month cost?",
+  "whatisthecatch.i25.why": "30 and 9 are 39; that is what is paid",
+  "whatisthecatch.i26": "What is the better way?",
+  "whatisthecatch.i26.why": "a service that goes unpaid can grow into a debt with fees",
+  "whatisthecatch.i27": "What can be asked?",
+  "whatisthecatch.i27.why": "often another department decides",
+  "whatisthecatch.i28": "When has the fee come back?",
+  "whatisthecatch.i28.why": "60 shared by 5 is 12",
+  "whatisthecatch.i29": "What is the first step?",
+  "whatisthecatch.i29.why": "a mistake is only found by asking; paying less without asking brings trouble",
+  "whatisthecatch.i30": "What has changed besides the price?",
+  "whatisthecatch.i30.why": "a lower price can come with a longer tie"
+ }
+}

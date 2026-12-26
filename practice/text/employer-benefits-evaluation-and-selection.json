@@ -1,0 +1,254 @@
+{
+ "title": "More than the wage",
+ "intro": "You are learning what a job gives besides its wage. You also compare two offers for one invented person.",
+ "errors": {
+  "whatdoesitgive-as-n": {
+   "means": "You may call every benefit money.",
+   "next": "Can it be spent this month?"
+  },
+  "whatdoesitgive-as-l": {
+   "means": "You may think that every benefit is for later.",
+   "next": "When can it be used?"
+  },
+  "whatdoesitgive-as-p": {
+   "means": "You may take every benefit for insurance.",
+   "next": "When does it pay?"
+  },
+  "whatdoesitgive-as-t": {
+   "means": "You may have thought of free time or a course.",
+   "next": "Is it measured in days or in skills?"
+  },
+  "match-on-everything": {
+   "means": "You may have missed the limit, or used it without need.",
+   "next": "The match counts what was put in, but no more than the limit."
+  },
+  "gives-own-part": {
+   "means": "You may have mixed up whose money it is.",
+   "next": "What does the employer add?"
+  },
+  "full-instead-of-half": {
+   "means": "You may have misread how much is added for one dollar.",
+   "next": "Is it 50 cents or a whole dollar?"
+  },
+  "wage-only": {
+   "means": "The wage is the large number.",
+   "next": "Add the other parts."
+  },
+  "forgets-own-premium": {
+   "means": "You may read only what is given.",
+   "next": "Take away what the worker pays."
+  },
+  "leaves-with-all": {
+   "means": "You may not know vesting.",
+   "next": "Your own part is always yours. The table decides about the part of the employer."
+  },
+  "leaves-with-nothing": {
+   "means": "You may not know vesting.",
+   "next": "Your own part is always yours. The table decides about the part of the employer."
+  },
+  "takes-average-as-promise": {
+   "means": "You may forget that jobs differ.",
+   "next": "What does this letter say?"
+  },
+  "one-size-for-all": {
+   "means": "You may forget how lives differ.",
+   "next": "Whose health, family and savings are meant?"
+  },
+  "misses-the-time": {
+   "means": "Dates stand in small print.",
+   "next": "From when, until when, and what if you leave?"
+  }
+ },
+ "tasks": {
+  "what-does-it-give": {
+   "title": "What does it give?",
+   "about": "This checks that you can name what a benefit gives."
+  },
+  "work-out-the-offer": {
+   "title": "Work out the offer",
+   "about": "This checks that you can work out what an employer adds, what an offer is worth and what is lost by leaving."
+  },
+  "read-the-offer": {
+   "title": "Read the offer",
+   "about": "This checks that you can find the hole in an offer or an argument."
+  },
+  "two-letters": {
+   "title": "Two letters",
+   "materials": "Paper and pencil.",
+   "setup": "A: 41,000 dollars, 10 free days, insurance 150 a month (deductible 2,500), match 50 cents per dollar up to 2,000.\nB: 38,500 dollars, 20 free days, insurance 60 a month (deductible 750), a paid course, no match.\nThe person is invented:\n{w}",
+   "say": "1. Work out one year: wage, less premiums, plus the match if 2,000 is put in.\nA: 41,000 − 1,800 + 1,000 = 40,200\nB: 38,500 − 720 = 37,780\n2. List what has no price.\n3. Choose for this person. Write two reasons.\n4. What would make the other letter win?\n5. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If you chose the larger sum at once:",
+     "means": "The sum leaves out days, health and the course.",
+     "next": "Which line of the letter matters most to this person?"
+    },
+    {
+     "see": "If you counted the match for somebody who can put nothing in:",
+     "means": "Then the employer adds nothing.",
+     "next": "Work it out once more without it."
+    },
+    {
+     "see": "If you and a partner chose differently:",
+     "means": "Both can be sensible.",
+     "next": "Find the one fact on which it turns."
+    },
+    {
+     "see": "If you left out the deductible:",
+     "means": "It hurts only in a year of illness.",
+     "next": "Work out one healthy and one hard year."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Kofi, 24, healthy, 6,000 dollars saved, wants to learn": "Kofi, 24, healthy, 6,000 dollars saved, wants to learn.",
+    "training weighs much; a higher deductible may be bearable; the match counts only if he can put money in": "Training weighs much.\nA higher deductible may be bearable.\nThe match counts only if he can put money in.",
+    "Marta has two children and needs medicine each month": "Marta has two children and needs medicine each month.",
+    "insurance for the family and its deductible weigh most; sick days too": "Insurance for the family and its deductible weigh most.\nSick days too.",
+    "Sol, 60, wants to stop working in five years": "Sol, 60, wants to stop working in five years.",
+    "the match and the vesting table: will five years be enough?": "The match and the vesting table: will five years be enough?",
+    "Bao looks after his ill father two afternoons a week": "Bao looks after his ill father two afternoons a week.",
+    "hours and free days may weigh more than the wage": "Hours and free days may weigh more than the wage."
+   }
+  }
+ },
+ "lines": {
+  "whatdoesitgive": "What does this part of the offer give? Tap one. Then tap the check mark.",
+  "whatdoesitgive.n": "It arrives with the pay or soon after.",
+  "whatdoesitgive.l": "It is put aside for old age or grows in a plan.",
+  "whatdoesitgive.p": "It pays when somebody is ill, hurt or dies.",
+  "whatdoesitgive.t": "It gives days, hours or skills.",
+  "workouttheoffe.i1": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i1.why": "The part up to the limit is 800.\nHalf of it is 400.",
+  "workouttheoffe.i2": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i2.why": "41,000 and 1,200 and 200 are 42,400.\n42,400 less 12 times 120, which is 1,440, is 40,960.",
+  "workouttheoffe.i3": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i3.why": "Your own 1,300 always.\nOf the 3,000 you keep 80%, which is 2,400.\nTogether that is 3,700.",
+  "workouttheoffe.i4": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i4.why": "The part up to the limit is 400.\nHalf of it is 200.",
+  "workouttheoffe.i5": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i5.why": "47,000 and 1,400 and 300 are 48,700.\n48,700 less 12 times 130, which is 1,560, is 47,140.",
+  "workouttheoffe.i6": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i6.why": "Your own 3,300 always.\nOf the 1,300 you keep 20%, which is 260.\nTogether that is 3,560.",
+  "workouttheoffe.i7": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i7.why": "The part up to the limit is 800. One dollar for each.",
+  "workouttheoffe.i8": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i8.why": "45,000 and 400 and 500 are 45,900.\n45,900 less 12 times 130, which is 1,560, is 44,340.",
+  "workouttheoffe.i9": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i9.why": "Your own 4,700 always.\nOf the 800 you keep 60%, which is 480.\nTogether that is 5,180.",
+  "workouttheoffe.i10": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i10.why": "The part up to the limit is 1,400.\nHalf of it is 700.",
+  "workouttheoffe.i11": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i11.why": "47,000 and 900 and 1,000 are 48,900.\n48,900 less 12 times 100, which is 1,200, is 47,700.",
+  "workouttheoffe.i12": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i12.why": "Your own 1,800 always.\nOf the 500 you keep 20%, which is 100.\nTogether that is 1,900.",
+  "workouttheoffe.i13": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i13.why": "The part up to the limit is 800. One dollar for each.",
+  "workouttheoffe.i14": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i14.why": "40,000 and 300 and 1,000 are 41,300.\n41,300 less 12 times 50, which is 600, is 40,700.",
+  "workouttheoffe.i15": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i15.why": "Your own 4,700 always.\nOf the 2,300 you keep 60%, which is 1,380.\nTogether that is 6,080.",
+  "workouttheoffe.i16": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i16.why": "The part up to the limit is 1,000.\nHalf of it is 500.",
+  "workouttheoffe.i17": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i17.why": "37,000 and 800 and 500 are 38,300.\n38,300 less 12 times 90, which is 1,080, is 37,220.",
+  "workouttheoffe.i18": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i18.why": "Your own 1,800 always.\nOf the 1,000 you keep 40%, which is 400.\nTogether that is 2,200.",
+  "workouttheoffe.i19": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i19.why": "The part up to the limit is 1,500.\nHalf of it is 750.",
+  "workouttheoffe.i20": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i20.why": "49,000 and 1,500 and 600 are 51,100.\n51,100 less 12 times 120, which is 1,440, is 49,660.",
+  "workouttheoffe.i21": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i21.why": "Your own 2,500 always.\nOf the 1,100 you keep 20%, which is 220.\nTogether that is 2,720.",
+  "workouttheoffe.i22": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i22.why": "The part up to the limit is 1,600.\nHalf of it is 800.",
+  "workouttheoffe.i23": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i23.why": "46,000 and 1,000 and 500 are 47,500.\n47,500 less 12 times 40, which is 480, is 47,020.",
+  "workouttheoffe.i24": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i24.why": "Your own 6,000 always.\nOf the 2,400 you keep 0%, which is 0.\nTogether that is 6,000.",
+  "workouttheoffe.i25": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i25.why": "The part up to the limit is 800.\nHalf of it is 400.",
+  "workouttheoffe.i26": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i26.why": "36,000 and 900 and 500 are 37,400.\n37,400 less 12 times 150, which is 1,800, is 35,600.",
+  "workouttheoffe.i27": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i27.why": "Your own 5,600 always.\nOf the 2,200 you keep 20%, which is 440.\nTogether that is 6,040.",
+  "workouttheoffe.i28": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i28.why": "The part up to the limit is 1,200.\nHalf of it is 600.",
+  "workouttheoffe.i29": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i29.why": "45,000 and 900 and 800 are 46,700.\n46,700 less 12 times 140, which is 1,680, is 45,020.",
+  "workouttheoffe.i30": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i30.why": "Your own 5,700 always.\nOf the 1,600 you keep 60%, which is 960.\nTogether that is 6,660.",
+  "workouttheoffe.i31": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i31.why": "The part up to the limit is 600.\nHalf of it is 300.",
+  "workouttheoffe.i32": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i32.why": "44,000 and 700 and 900 are 45,600.\n45,600 less 12 times 60, which is 720, is 44,880.",
+  "workouttheoffe.i33": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i33.why": "Your own 3,300 always.\nOf the 2,700 you keep 60%, which is 1,620.\nTogether that is 4,920.",
+  "workouttheoffe.i34": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i34.why": "The part up to the limit is 1,500.\nHalf of it is 750.",
+  "workouttheoffe.i35": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i35.why": "50,000 and 500 and 600 are 51,100.\n51,100 less 12 times 110, which is 1,320, is 49,780.",
+  "workouttheoffe.i36": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i36.why": "Your own 3,900 always.\nOf the 800 you keep 20%, which is 160.\nTogether that is 4,060.",
+  "workouttheoffe.i37": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i37.why": "The part up to the limit is 1,500.\nOne dollar for each.",
+  "workouttheoffe.i38": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i38.why": "34,000 and 1,500 and 300 are 35,800.\n35,800 less 12 times 50, which is 600, is 35,200.",
+  "workouttheoffe.i39": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i39.why": "Your own 4,600 always.\nOf the 2,600 you keep 40%, which is 1,040.\nTogether that is 5,640.",
+  "workouttheoffe.i40": "How many dollars does the employer add? Tap one. Then tap the check mark.",
+  "workouttheoffe.i40.why": "The part up to the limit is 800. One dollar for each.",
+  "workouttheoffe.i41": "What is all that worth in one year? Tap one. Then tap the check mark.",
+  "workouttheoffe.i41.why": "47,000 and 1,100 and 500 are 48,600.\n48,600 less 12 times 70, which is 840, is 47,760.",
+  "workouttheoffe.i42": "How many dollars are yours? Tap one. Then tap the check mark.",
+  "workouttheoffe.i42.why": "Your own 4,300 always.\nOf the 2,600 you keep 20%, which is 520.\nTogether that is 4,820.",
+  "readtheoffer.i1": "Which one is worth more here? Tap one. Then tap the check mark.",
+  "readtheoffer.i1.why": "A less 3,000 is 39,000.\nB is 40,000.",
+  "readtheoffer.i2": "What is wrong? Tap one. Then tap the check mark.",
+  "readtheoffer.i2.why": "Some jobs give much more, many give almost none.",
+  "readtheoffer.i3": "What happens to this year's match? Tap one. Then tap the check mark.",
+  "readtheoffer.i3.why": "The employer adds only when the worker puts in.",
+  "readtheoffer.i4": "What must be looked up? Tap one. Then tap the check mark.",
+  "readtheoffer.i4.why": "Some of that part may become yours only after years.",
+  "readtheoffer.i5": "Which question comes first? Tap one. Then tap the check mark.",
+  "readtheoffer.i5.why": "With much treatment, the plan with the higher premium can cost less in all.",
+  "readtheoffer.i6": "What is his risk with plan 1? Tap one. Then tap the check mark.",
+  "readtheoffer.i6.why": "Low premiums help only if the deductible could be paid.",
+  "readtheoffer.i7": "What does she need to think about? Tap one. Then tap the check mark.",
+  "readtheoffer.i7.why": "Until then she is not covered by this job.",
+  "readtheoffer.i8": "How much should go in? Tap one. Then tap the check mark.",
+  "readtheoffer.i8.why": "What is not used can be lost.",
+  "readtheoffer.i9": "What should be asked? Tap one. Then tap the check mark.",
+  "readtheoffer.i9.why": "What is allowed and what is done can differ.",
+  "readtheoffer.i10": "What is missing for a sum? Tap one. Then tap the check mark.",
+  "readtheoffer.i10.why": "Without rate and limit nobody can work it out.",
+  "readtheoffer.i11": "Which one pays more a week? Tap one. Then tap the check mark.",
+  "readtheoffer.i11.why": "18 times 40 is 720.\n20 times 30 is 600.",
+  "readtheoffer.i12": "What may happen? Tap one. Then tap the check mark.",
+  "readtheoffer.i12.why": "A named person gets it. An empty line leaves it to the rules of the plan.",
+  "readtheoffer.i13": "What should happen? Tap one. Then tap the check mark.",
+  "readtheoffer.i13.why": "A birth changes the needs, and it opens a time to choose.",
+  "readtheoffer.i14": "What does the second one cost besides money? Tap one. Then tap the check mark.",
+  "readtheoffer.i14.why": "60 minutes more each way, twice a day.",
+  "readtheoffer.i15": "What is promised for sure? Tap one. Then tap the check mark.",
+  "readtheoffer.i15.why": "Up to names the most. The least can be zero.",
+  "readtheoffer.i16": "What does this leave out? Tap one. Then tap the check mark.",
+  "readtheoffer.i16.why": "It may still be right to need the money today. But useless it is not.",
+  "readtheoffer.i17": "What is true? Tap one. Then tap the check mark.",
+  "readtheoffer.i17.why": "The employer adds only to what is put in.",
+  "readtheoffer.i18": "What does that mean? Tap one. Then tap the check mark.",
+  "readtheoffer.i18.why": "The list is called the network. Outside it, much less may be paid.",
+  "readtheoffer.i19": "What is the real price for Joel, who moves away in six months? Tap one. Then tap the check mark.",
+  "readtheoffer.i19.why": "He would leave too early and have to pay it back.",
+  "readtheoffer.i20": "For whom is it free? Tap one. Then tap the check mark.",
+  "readtheoffer.i20.why": "Read who is covered.",
+  "readtheoffer.i21": "What is a fair answer? Tap one. Then tap the check mark.",
+  "readtheoffer.i21.why": "An honest employer can give a day to read.",
+  "readtheoffer.i22": "What does the letter not show? Tap one. Then tap the check mark.",
+  "readtheoffer.i22.why": "People who work there can tell.",
+  "readtheoffer.i23": "Which is worth more to him this year? Tap one. Then tap the check mark.",
+  "readtheoffer.i23.why": "Without putting money in he gets no match.",
+  "readtheoffer.i24": "What has to be compared? Tap one. Then tap the check mark.",
+  "readtheoffer.i24.why": "Taxes, insurance and free days are then paid by the worker."
+ }
+}

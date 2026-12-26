@@ -1,0 +1,1146 @@
+{
+ "topic": "reading-recipes",
+ "learner": "self",
+ "understand": {
+  "parts": "a recipe has a title, a yield (how much it makes), a list with amounts, and steps",
+  "twice": "read it to the end before you start, twice if it is new: waiting times and tools hide in the steps",
+  "comma": "the comma matters: 1 cup nuts, chopped: measure, then chop; 1 cup chopped nuts: chop, then measure",
+  "scale": "more or fewer people: every amount times the same number; times and pan sizes do not follow it",
+  "units": "3 teaspoons = 1 tablespoon; 16 tablespoons = 1 cup",
+  "verbs": "verbs are exact: chop, dice, mince, fold, whisk, simmer",
+  "signs": "until golden beats for 10 minutes; for meat the inside temperature beats both",
+  "swap": "some swaps are fine, some change the dish; baking is stricter; swaps for an allergy need a label",
+  "gaps": "recipes leave things out: heat, size, order; the reader asks"
+ },
+ "can": {
+  "comma": {
+   "claim": "recognize",
+   "does": "reads the order of measuring and cutting from the words"
+  },
+  "scale": {
+   "claim": "produce",
+   "does": "changes the amounts for other numbers of people"
+  },
+  "units": {
+   "claim": "produce",
+   "does": "changes spoons and cups"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "finds what a recipe says, hides or forgets"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "mends a recipe so that a beginner can follow it"
+  }
+ },
+ "errors": {
+  "overlooks-the-comma": {
+   "looks": "reads past the comma or the order of words",
+   "suggests": "both lines have the same words",
+   "next": "say aloud what the hands do first"
+  },
+  "sees-work-where-none-is": {
+   "looks": "adds a step that is not there",
+   "suggests": "may expect a trick",
+   "next": "ask: which word names a job?"
+  },
+  "goes-the-wrong-way": {
+   "looks": "makes it smaller in place of larger, or the other way round",
+   "suggests": "has the right numbers, turned round",
+   "next": "ask first: do we need more or less?"
+  },
+  "doubles-or-halves-only": {
+   "looks": "doubles or halves whatever the numbers are",
+   "suggests": "these are the most common cases",
+   "next": "divide what you want by what the recipe makes"
+  },
+  "keeps-the-number": {
+   "looks": "leaves the amount as it is",
+   "suggests": "the number is what one sees",
+   "next": "ask: will there be enough for all?"
+  },
+  "adds-instead": {
+   "looks": "adds the same number to each amount",
+   "suggests": "more people, more of it",
+   "next": "twice as many people need twice as much"
+  },
+  "adds-or-takes-instead": {
+   "looks": "adds or takes away 3 or 16",
+   "suggests": "mixes up 3 more and 3 times",
+   "next": "draw one tablespoon as three teaspoons"
+  },
+  "reads-one-step-only": {
+   "looks": "starts before the end has been read",
+   "suggests": "the first step looks easy",
+   "next": "look for: overnight, chilled, meanwhile"
+  },
+  "trusts-the-minutes": {
+   "looks": "goes by the time only",
+   "suggests": "a number looks exact",
+   "next": "look for the word until"
+  },
+  "swaps-at-random": {
+   "looks": "swaps things that do another job",
+   "suggests": "both are in the kitchen",
+   "next": "ask what the thing does in the dish"
+  }
+ },
+ "tasks": [
+  {
+   "id": "mind-the-comma",
+   "can": "comma",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "comma",
+    "groups": {
+     "a": "cut or prepare it, then measure",
+     "b": "measure it, then cut or prepare it",
+     "n": "only measure it"
+    },
+    "items": [
+     {
+      "t": "1 cup chopped walnuts",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "1 cup grated carrots",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "1 cup shredded cheddar",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "1 cup chopped parsley",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "1 cup diced onion",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "1 cup sifted flour",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "1 cup shredded cabbage",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "1 cup ground almonds",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "1 tablespoon minced garlic",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "1 cup cooked spinach",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "1 cup cubed bread",
+      "g": "a",
+      "e": {
+       "b": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "1 cup walnuts, chopped",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "1 cup carrots, grated",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "1 cup cheddar, shredded",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "1 cup parsley, chopped",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "1 cup onion, diced",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "1 cup flour, sifted",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "1 cup cabbage, shredded",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "1 cup almonds, ground",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "1 tablespoon garlic, minced",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "1 cup spinach, cooked",
+      "g": "b",
+      "e": {
+       "a": "overlooks-the-comma",
+       "n": "overlooks-the-comma"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "1 cup milk",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "2 tablespoons olive oil",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "1 teaspoon salt",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "1/2 cup sugar",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "3 tablespoons soy sauce",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "1 cup uncooked rice",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "2 teaspoons vinegar",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "1/4 cup honey",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "1 tablespoon lemon juice from a bottle",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "1 cup water",
+      "g": "n",
+      "e": {
+       "a": "sees-work-where-none-is",
+       "b": "sees-work-where-none-is"
+      },
+      "w": "r31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "more-or-fewer-people",
+   "can": "scale",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "scale",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The recipe is for 4 people: 3/4 cup of rice. There are 8 at the table.",
+      "a": "1 1/2 cups",
+      "no": {
+       "3/8 cup": "goes-the-wrong-way",
+       "3/4 cup": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The recipe is for 6 people: 2/3 cup of milk. There are 3 at the table.",
+      "a": "1/3 cup",
+      "no": {
+       "1 1/3 cups": "goes-the-wrong-way",
+       "2/3 cup": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The recipe is for 4 people: 1 1/2 cups of flour. There are 8 at the table.",
+      "a": "3 cups",
+      "no": {
+       "3/4 cup": "goes-the-wrong-way",
+       "1 1/2 cups": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The recipe is for 2 people: 1/2 cup of oats. There are 6 at the table.",
+      "a": "1 1/2 cups",
+      "no": {
+       "1/6 cup": "goes-the-wrong-way",
+       "1 cup": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The recipe is for 6 people: 3 tablespoons of oil. There are 4 at the table.",
+      "a": "2 tablespoons",
+      "no": {
+       "4 1/2 tablespoons": "goes-the-wrong-way",
+       "6 tablespoons": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The recipe is for 4 people: 1/2 teaspoon of salt. There are 2 at the table.",
+      "a": "1/4 teaspoon",
+      "no": {
+       "1 teaspoon": "goes-the-wrong-way",
+       "1/2 teaspoon": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The recipe is for 6 people: 1 1/2 cups of lentils. There are 4 at the table.",
+      "a": "1 cup",
+      "no": {
+       "2 1/4 cups": "goes-the-wrong-way",
+       "3 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The recipe is for 4 people: 1/3 cup of sugar. There are 8 at the table.",
+      "a": "2/3 cup",
+      "no": {
+       "1/6 cup": "goes-the-wrong-way",
+       "1/3 cup": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The recipe is for 2 people: 1 1/2 tablespoons of honey. There are 4 at the table.",
+      "a": "3 tablespoons",
+      "no": {
+       "3/4 tablespoon": "goes-the-wrong-way",
+       "1 1/2 tablespoons": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The recipe is for 4 people: 1 cup of yogurt. There are 6 at the table.",
+      "a": "1 1/2 cups",
+      "no": {
+       "2/3 cup": "goes-the-wrong-way",
+       "2 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The recipe is for 6 people: 2 1/4 cups of beans. There are 2 at the table.",
+      "a": "3/4 cup",
+      "no": {
+       "6 3/4 cups": "goes-the-wrong-way",
+       "4 1/2 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The recipe is for 2 people: 3/4 teaspoon of cumin. There are 4 at the table.",
+      "a": "1 1/2 teaspoons",
+      "no": {
+       "3/8 teaspoon": "goes-the-wrong-way",
+       "3/4 teaspoon": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The recipe is for 4 people: 5 cups of broth. There are 2 at the table.",
+      "a": "2 1/2 cups",
+      "no": {
+       "10 cups": "goes-the-wrong-way",
+       "5 cups": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The recipe is for 6 people: 2 cups of couscous. There are 9 at the table.",
+      "a": "3 cups",
+      "no": {
+       "1 1/3 cups": "goes-the-wrong-way",
+       "4 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The recipe is for 5 people: 1 1/4 cups of cornmeal. There are 10 at the table.",
+      "a": "2 1/2 cups",
+      "no": {
+       "5/8 cup": "goes-the-wrong-way",
+       "1 1/4 cups": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The recipe is for 8 people: 2/3 cup of cocoa. There are 4 at the table.",
+      "a": "1/3 cup",
+      "no": {
+       "1 1/3 cups": "goes-the-wrong-way",
+       "2/3 cup": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The recipe is for 3 people: 1/4 cup of raisins. There are 9 at the table.",
+      "a": "3/4 cup",
+      "no": {
+       "1/2 cup": "doubles-or-halves-only",
+       "1/8 cup": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The recipe is for 8 people: 4 tablespoons of tomato paste. There are 6 at the table.",
+      "a": "3 tablespoons",
+      "no": {
+       "5 1/3 tablespoons": "goes-the-wrong-way",
+       "8 tablespoons": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The recipe is for 10 people: 5 tablespoons of butter. There are 4 at the table.",
+      "a": "2 tablespoons",
+      "no": {
+       "12 1/2 tablespoons": "goes-the-wrong-way",
+       "10 tablespoons": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The recipe is for 4 people: 1/4 teaspoon of cinnamon. There are 12 at the table.",
+      "a": "3/4 teaspoon",
+      "no": {
+       "1/2 teaspoon": "doubles-or-halves-only",
+       "1/8 teaspoon": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The recipe makes 12 muffins: 1 1/2 cups of milk. You want 8.",
+      "a": "1 cup",
+      "no": {
+       "2 1/4 cups": "goes-the-wrong-way",
+       "3/4 cup": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The recipe makes 12 rolls: 3 cups of flour. You want 20.",
+      "a": "5 cups",
+      "no": {
+       "1 4/5 cups": "goes-the-wrong-way",
+       "6 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The recipe fills 6 bowls: 4 1/2 cups of broth. You want 10 bowls.",
+      "a": "7 1/2 cups",
+      "no": {
+       "2 7/10 cups": "goes-the-wrong-way",
+       "9 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The recipe is for 8 people: 2 cups of rice. There are 5 at the table.",
+      "a": "1 1/4 cups",
+      "no": {
+       "3 1/5 cups": "goes-the-wrong-way",
+       "1 cup": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The recipe makes 24 crackers: 3/4 cup of seeds. You want 16.",
+      "a": "1/2 cup",
+      "no": {
+       "1 1/8 cups": "goes-the-wrong-way",
+       "3/8 cup": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The recipe is for 4 people: 2 tablespoons of lemon juice. There are 10 at the table.",
+      "a": "5 tablespoons",
+      "no": {
+       "4/5 tablespoon": "goes-the-wrong-way",
+       "4 tablespoons": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The recipe fills 3 jars: 1 1/2 teaspoons of salt. You want 5 jars.",
+      "a": "2 1/2 teaspoons",
+      "no": {
+       "9/10 teaspoon": "goes-the-wrong-way",
+       "3 teaspoons": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The recipe makes 10 wraps: 2 1/2 cups of beans. You want 6.",
+      "a": "1 1/2 cups",
+      "no": {
+       "4 1/6 cups": "goes-the-wrong-way",
+       "1 1/4 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The recipe makes 16 dumplings: 1 cup of cabbage. You want 40.",
+      "a": "2 1/2 cups",
+      "no": {
+       "2/5 cup": "goes-the-wrong-way",
+       "2 cups": "doubles-or-halves-only"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The recipe is for 6 people: 3/4 teaspoon of pepper. There are 8 at the table.",
+      "a": "1 teaspoon",
+      "no": {
+       "9/16 teaspoon": "goes-the-wrong-way",
+       "1 1/2 teaspoons": "doubles-or-halves-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "spoons-and-cups",
+   "can": "units",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "changeUnits",
+   "items": 8,
+   "params": {
+    "pairs": [
+     {
+      "big": "tablespoons",
+      "small": "teaspoons",
+      "k": 3
+     },
+     {
+      "big": "cups",
+      "small": "tablespoons",
+      "k": 16
+     }
+    ],
+    "max": 8
+   }
+  },
+  {
+   "id": "read-between-the-lines",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Step 4 of a bread recipe says: “Let it rise for 2 hours.” Dinner is in one hour.",
+      "a": "reading to the end first",
+      "no": {
+       "buying a better kind of flour": "swaps-at-random",
+       "a hotter oven": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Bake for 25 minutes or until golden.” After 25 minutes it is pale.",
+      "a": "bake on and look again",
+      "no": {
+       "take it out, 25 is 25": "trusts-the-minutes",
+       "make the oven much hotter": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Cook the chicken for 20 minutes.” The recipe says no more.",
+      "a": "165°F in the thickest part",
+      "no": {
+       "the color of the pan": "trusts-the-minutes",
+       "how much the chicken has cost": "reads-one-step-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cook doubles a cake recipe: twice the batter, one deeper pan, the same 30 minutes.",
+      "a": "the middle stays raw",
+      "no": {
+       "it is done in 15 minutes": "goes-the-wrong-way",
+       "nothing, all was doubled": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The list says “butter, divided”.",
+      "a": "it is used in more than one step",
+      "no": {
+       "it has to be cut into two halves": "reads-one-step-only",
+       "share it among the guests": "reads-one-step-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Fold in the whipped cream.”",
+      "a": "lift and turn gently",
+      "no": {
+       "beat it hard": "reads-one-step-only",
+       "fold a cloth over it": "reads-one-step-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Mince the garlic. Dice the onion.”",
+      "a": "the garlic",
+      "no": {
+       "the onion": "reads-one-step-only",
+       "both the same": "reads-one-step-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Bring to a boil, then simmer.”",
+      "a": "up first, then down",
+      "no": {
+       "down first, then up": "reads-one-step-only",
+       "high all the time": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Season to taste” stands in a recipe for raw burger mix.",
+      "a": "cook a small bit first, then taste",
+      "no": {
+       "lick only a little bit of the raw mixture": "trusts-the-minutes",
+       "leave the salt out for ever": "swaps-at-random"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Makes 4 servings.” Six people come.",
+      "a": "1 1/2",
+      "no": {
+       "2": "doubles-or-halves-only",
+       "6": "adds-instead"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Prep time: 10 minutes. The list has: 6 carrots, peeled; 3 onions, sliced; herbs, chopped.",
+      "a": "longer than 10 minutes",
+      "no": {
+       "10 minutes, just as it says": "trusts-the-minutes",
+       "less than 10 minutes": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The recipe says 1 tbsp of salt. You read tsp.",
+      "a": "you take a third of it",
+      "no": {
+       "you take three times too much": "goes-the-wrong-way",
+       "hardly at all": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The recipe says 1 tsp of baking soda. You read tbsp.",
+      "a": "three times too much",
+      "no": {
+       "three times too little": "goes-the-wrong-way",
+       "hardly at all": "keeps-the-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A British recipe says 200°. The oven at hand shows Fahrenheit.",
+      "a": "about 390",
+      "no": {
+       "200": "keeps-the-number",
+       "about 93": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "No yogurt for the curry. On the shelf: sour cream, flour, sugar.",
+      "a": "sour cream",
+      "no": {
+       "a cup of white flour": "swaps-at-random",
+       "sugar": "swaps-at-random"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A cake needs baking powder. Someone uses flour in its place.",
+      "a": "flat and heavy",
+      "no": {
+       "twice as high as usual": "swaps-at-random",
+       "the same": "swaps-at-random"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A guest is allergic to eggs. The recipe has two eggs and says “do not change anything”.",
+      "a": "find a recipe made without eggs",
+      "no": {
+       "use only one egg in place of two": "swaps-at-random",
+       "bake it longer": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Pork is on the list. The family does not eat pork, for their faith.",
+      "a": "a plan that one may change",
+      "no": {
+       "a law, so skip the whole dish": "swaps-at-random",
+       "a test of courage": "swaps-at-random"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The steps use cumin. The list has no cumin.",
+      "a": "the recipe has a gap",
+      "no": {
+       "cumin is not needed": "reads-one-step-only",
+       "you have misread the title": "reads-one-step-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“Add the wet to the dry ingredients.” Sugar, eggs, flour, milk, salt.",
+      "a": "eggs and milk",
+      "no": {
+       "flour and salt": "reads-one-step-only",
+       "milk and salt": "reads-one-step-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Preheat the oven” is step 1. The dough has to rest for an hour first.",
+      "a": "near the end of the hour",
+      "no": {
+       "at once, because it is step 1": "reads-one-step-only",
+       "after the bread is in": "reads-one-step-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A video recipe has no amounts, only “some” and “a bit”.",
+      "a": "somebody who knows the dish",
+      "no": {
+       "a beginner, it is easier": "trusts-the-minutes",
+       "nobody at all": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Jo cannot read well. The recipe has 12 lines of text.",
+      "a": "pictures and short steps",
+      "no": {
+       "a longer text": "reads-one-step-only",
+       "the same text, but faster": "trusts-the-minutes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Chop the onions while the oil heats,” says a recipe.",
+      "a": "chop first, then heat the oil",
+      "no": {
+       "heat the oil longer, then chop": "reads-one-step-only",
+       "do both at the stove": "reads-one-step-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-recipe",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "rec": "Lemon rice. Rice, lemon, oil, salt. Cook the rice. Add the rest. Serves some.",
+      "gaps": "no amounts, no people, no time, nothing on who cooks"
+     },
+     {
+      "rec": "Bean dip. 1 can beans, 2 tbsp oil, garlic. Mash. Add the paprika. Chill overnight. Serve tonight.",
+      "gaps": "paprika is not on the list; how much garlic; overnight and tonight do not fit"
+     },
+     {
+      "rec": "Fruit salad for 4: 2 apples, 1 banana, 1/2 cup yogurt. For 10 people double it.",
+      "gaps": "10 is 2 1/2 times 4; the banana turns brown if it is cut early"
+     },
+     {
+      "rec": "Baked chicken. Bake until brown. Rest it on the same plate. Eat.",
+      "gaps": "no temperature: 165°F inside; the plate that held raw chicken must not be used again; who does the oven work"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the recipe: {rec}",
+   "ask": "read it like a person who has never cooked | mark each place where you would have to guess | some gaps: {gaps} | write it again: how many people, list with amounts, steps with one verb each, a sign for done | put the word grown-up beside each step with heat, a sharp knife or raw meat | then change it for a different number of people and show your sum | a partner reads it aloud while you act it out with empty hands: where do you stop?",
+   "watch": [
+    {
+     "see": "when you know what is meant and read past the gap",
+     "means": "experience fills it in",
+     "next": "pretend that you do not know the word"
+    },
+    {
+     "see": "when one step has three verbs",
+     "means": "the reader loses the place",
+     "next": "make three steps"
+    },
+    {
+     "see": "when your amounts are guesses",
+     "means": "that is honest, if you say so",
+     "next": "look into two other recipes and compare"
+    },
+    {
+     "see": "when the partner acts it out without a question",
+     "means": "the recipe works",
+     "next": "try it on somebody who reads with pictures"
+    }
+   ],
+   "safety": "paper and empty hands only | cooking is something to do with a grown-up in the kitchen"
+  }
+ ],
+ "left_out": {
+  "typing scaled fractions": "no generator for it yet: the amounts come from a list computed by a script",
+  "getting ready": "mise-en-place",
+  "how to fill a cup": "measuring-ingredients-volume-basics"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html",
+  "https://www.almanac.com/cooking-measurement-chart-common-kitchen-conversions-and-equivalents"
+ ],
+ "lines": {
+  "comma": "what does this line tell the cook to do?",
+  "comma.a": "the word for the job stands before the food",
+  "comma.b": "the word for the job stands after a comma",
+  "comma.n": "no job is named",
+  "comma.r1": "chopped stands before the food, so it is done first; whole pieces leave more gaps",
+  "comma.r2": "grated stands before the food, so it is done first; grated pieces lie closer or looser than whole ones",
+  "comma.r3": "shredded stands before the food, so it is done first; shreds and blocks fill the cup in different ways",
+  "comma.r4": "chopped stands before the food, so it is done first; whole pieces leave more gaps",
+  "comma.r5": "diced stands before the food, so it is done first; small cubes fill the cup better than large pieces",
+  "comma.r6": "sifted stands before the food, so it is done first; sifting puts air into flour",
+  "comma.r7": "shredded stands before the food, so it is done first; shreds and blocks fill the cup in different ways",
+  "comma.r8": "ground stands before the food, so it is done first; ground ones fill all the gaps",
+  "comma.r9": "minced stands before the food, so it is done first; minced garlic fills the spoon better than whole cloves",
+  "comma.r10": "cooked stands before the food, so it is done first; cooked leaves shrink a lot",
+  "comma.r11": "cubed stands before the food, so it is done first; cubes and slices leave different gaps",
+  "comma.r12": "chopped stands after the comma, so you measure first; whole pieces leave more gaps",
+  "comma.r13": "grated stands after the comma, so you measure first; grated pieces lie closer or looser than whole ones",
+  "comma.r14": "shredded stands after the comma, so you measure first; shreds and blocks fill the cup in different ways",
+  "comma.r15": "chopped stands after the comma, so you measure first; whole pieces leave more gaps",
+  "comma.r16": "diced stands after the comma, so you measure first; small cubes fill the cup better than large pieces",
+  "comma.r17": "sifted stands after the comma, so you measure first; sifting puts air into flour",
+  "comma.r18": "shredded stands after the comma, so you measure first; shreds and blocks fill the cup in different ways",
+  "comma.r19": "ground stands after the comma, so you measure first; ground ones fill all the gaps",
+  "comma.r20": "minced stands after the comma, so you measure first; minced garlic fills the spoon better than whole cloves",
+  "comma.r21": "cooked stands after the comma, so you measure first; cooked leaves shrink a lot",
+  "comma.r22": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r23": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r24": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r25": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r26": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r27": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r28": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r29": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r30": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "comma.r31": "nothing has to be done to it; it goes from its pack into the cup or spoon",
+  "scale.i1": "how much do you need?",
+  "scale.i1.why": "8 people instead of 4 is 2 times as many, so 3/4 × 2 = 1 1/2",
+  "scale.i2": "how much do you need?",
+  "scale.i2.why": "3 people instead of 6 is 1/2 times as many, so 2/3 × 1/2 = 1/3",
+  "scale.i3": "how much do you need?",
+  "scale.i3.why": "8 people instead of 4 is 2 times as many, so 1 1/2 × 2 = 3",
+  "scale.i4": "how much do you need?",
+  "scale.i4.why": "6 people instead of 2 is 3 times as many, so 1/2 × 3 = 1 1/2",
+  "scale.i5": "how much do you need?",
+  "scale.i5.why": "4 people instead of 6 is 2/3 times as many, so 3 × 2/3 = 2",
+  "scale.i6": "how much do you need?",
+  "scale.i6.why": "2 people instead of 4 is 1/2 times as many, so 1/2 × 1/2 = 1/4",
+  "scale.i7": "how much do you need?",
+  "scale.i7.why": "4 people instead of 6 is 2/3 times as many, so 1 1/2 × 2/3 = 1",
+  "scale.i8": "how much do you need?",
+  "scale.i8.why": "8 people instead of 4 is 2 times as many, so 1/3 × 2 = 2/3",
+  "scale.i9": "how much do you need?",
+  "scale.i9.why": "4 people instead of 2 is 2 times as many, so 1 1/2 × 2 = 3",
+  "scale.i10": "how much do you need?",
+  "scale.i10.why": "6 people instead of 4 is 3/2 times as many, so 1 × 3/2 = 1 1/2",
+  "scale.i11": "how much do you need?",
+  "scale.i11.why": "2 people instead of 6 is 1/3 times as many, so 2 1/4 × 1/3 = 3/4",
+  "scale.i12": "how much do you need?",
+  "scale.i12.why": "4 people instead of 2 is 2 times as many, so 3/4 × 2 = 1 1/2",
+  "scale.i13": "how much do you need?",
+  "scale.i13.why": "2 people instead of 4 is 1/2 times as many, so 5 × 1/2 = 2 1/2",
+  "scale.i14": "how much do you need?",
+  "scale.i14.why": "9 people instead of 6 is 3/2 times as many, so 2 × 3/2 = 3",
+  "scale.i15": "how much do you need?",
+  "scale.i15.why": "10 people instead of 5 is 2 times as many, so 1 1/4 × 2 = 2 1/2",
+  "scale.i16": "how much do you need?",
+  "scale.i16.why": "4 people instead of 8 is 1/2 times as many, so 2/3 × 1/2 = 1/3",
+  "scale.i17": "how much do you need?",
+  "scale.i17.why": "9 people instead of 3 is 3 times as many, so 1/4 × 3 = 3/4",
+  "scale.i18": "how much do you need?",
+  "scale.i18.why": "6 people instead of 8 is 3/4 times as many, so 4 × 3/4 = 3",
+  "scale.i19": "how much do you need?",
+  "scale.i19.why": "4 people instead of 10 is 2/5 times as many, so 5 × 2/5 = 2",
+  "scale.i20": "how much do you need?",
+  "scale.i20.why": "12 people instead of 4 is 3 times as many, so 1/4 × 3 = 3/4",
+  "read.i1": "which habit would have helped?",
+  "read.i1.why": "waiting times hide in the steps",
+  "read.i2": "what does the grown-up do?",
+  "read.i2.why": "ovens differ; until names the goal",
+  "read.i3": "what is missing?",
+  "read.i3.why": "minutes do not show that poultry is safe",
+  "read.i4": "what will most likely happen?",
+  "read.i4.why": "heat takes longer to reach the middle of a thick cake; amounts double, times do not",
+  "read.i5": "what does divided mean?",
+  "read.i5.why": "the steps say how much goes where",
+  "read.i6": "what do the hands do?",
+  "read.i6.why": "so the air stays in",
+  "read.i7": "which pieces are smaller?",
+  "read.i7.why": "minced is as fine as possible; diced means small cubes",
+  "read.i8": "what happens to the heat?",
+  "read.i8.why": "a simmer has only a few small bubbles",
+  "read.i9": "what is the safe reading?",
+  "read.i9.why": "raw ground meat can carry germs; ground beef is safe at 160°F",
+  "read.i10": "which number do you multiply by?",
+  "read.i10.why": "6 ÷ 4 = 1 1/2",
+  "read.i11": "what do you expect as a beginner?",
+  "read.i11.why": "such times are for quick hands, and the work may hide in the list",
+  "read.i12": "how far off are you?",
+  "read.i12.why": "1 tablespoon is 3 teaspoons; the letters b and s matter",
+  "read.i13": "how far off are you?",
+  "read.i13.why": "the cake will taste of soap",
+  "read.i14": "what is it in °F?",
+  "read.i14.why": "200 × 9/5 + 32 = 392",
+  "read.i15": "which one does the same job?",
+  "read.i15.why": "it is sour and creamy too",
+  "read.i16": "what will the cake be like?",
+  "read.i16.why": "baking powder makes the bubbles",
+  "read.i17": "what is the best step?",
+  "read.i17.why": "less or longer does not make it safe",
+  "read.i18": "what is a fair reading of the recipe?",
+  "read.i18.why": "beans, chicken or mushrooms may do the job; the cook checks the new times",
+  "read.i19": "what do you conclude?",
+  "read.i19.why": "compare the list with the steps before you shop",
+  "read.i20": "which are the wet ones?",
+  "read.i20.why": "what runs is wet; sugar is counted differently in some books",
+  "read.i21": "when does the grown-up turn the oven on?",
+  "read.i21.why": "reading ahead saves an hour of empty heat",
+  "read.i22": "who can work with it?",
+  "read.i22.why": "a beginner needs numbers and signs",
+  "read.i23": "what would help Jo cook it with others?",
+  "read.i23.why": "one picture for each step is a recipe too",
+  "read.i24": "what is a safer order?",
+  "read.i24.why": "oil on the heat needs somebody’s eyes all the time",
+  "scale.i21": "how much do you need?",
+  "scale.i21.why": "8 ÷ 12 = 2/3, and 1 1/2 × 2/3 = 1",
+  "scale.i22": "how much do you need?",
+  "scale.i22.why": "20 ÷ 12 = 1 2/3, and 3 × 1 2/3 = 5",
+  "scale.i23": "how much do you need?",
+  "scale.i23.why": "10 ÷ 6 = 1 2/3, and 4 1/2 × 1 2/3 = 7 1/2",
+  "scale.i24": "how much do you need?",
+  "scale.i24.why": "5 ÷ 8 = 5/8, and 2 × 5/8 = 1 1/4",
+  "scale.i25": "how much do you need?",
+  "scale.i25.why": "16 ÷ 24 = 2/3, and 3/4 × 2/3 = 1/2",
+  "scale.i26": "how much do you need?",
+  "scale.i26.why": "10 ÷ 4 = 2 1/2, and 2 × 2 1/2 = 5",
+  "scale.i27": "how much do you need?",
+  "scale.i27.why": "5 ÷ 3 = 1 2/3, and 1 1/2 × 1 2/3 = 2 1/2",
+  "scale.i28": "how much do you need?",
+  "scale.i28.why": "6 ÷ 10 = 3/5, and 2 1/2 × 3/5 = 1 1/2",
+  "scale.i29": "how much do you need?",
+  "scale.i29.why": "40 ÷ 16 = 2 1/2, and 1 × 2 1/2 = 2 1/2",
+  "scale.i30": "how much do you need?",
+  "scale.i30.why": "8 ÷ 6 = 1 1/3, and 3/4 × 1 1/3 = 1"
+ }
+}

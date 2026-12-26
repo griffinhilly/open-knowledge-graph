@@ -1,0 +1,288 @@
+{
+ "title": "Which insurance does a life need?",
+ "intro": "You are learning to ask which loss a person could not carry alone. Then you match it with a kind of insurance.",
+ "errors": {
+  "whichinsurance-as-h": {
+   "means": "You may have thought of any accident.",
+   "next": "Is it the cost of getting well?"
+  },
+  "whichinsurance-as-r": {
+   "means": "You may think that the owner of the house pays for everything.",
+   "next": "Is it about things at home?"
+  },
+  "whichinsurance-as-c": {
+   "means": "You may think of a car with every accident.",
+   "next": "Did it come from driving?"
+  },
+  "whichinsurance-as-d": {
+   "means": "You may mix up the hospital bill and the lost pay.",
+   "next": "Is it the pay that is missing?"
+  },
+  "whichinsurance-as-l": {
+   "means": "You may take life insurance for health insurance.",
+   "next": "Who needs money after a death?"
+  },
+  "carryitorshare-as-a": {
+   "means": "You may have looked at how rare it is, not how large.",
+   "next": "Compare the loss with the savings."
+  },
+  "carryitorshare-as-b": {
+   "means": "You may find every loss frightening.",
+   "next": "Could the savings of this person pay it?"
+  },
+  "carryitorshare-as-x": {
+   "means": "You may have missed who would lose something.",
+   "next": "What exactly would be lost, and who would miss it?"
+  },
+  "forgets-the-deductible": {
+   "means": "You may have missed the first part.",
+   "next": "The insured person pays the deductible. Where does it go in this sum?"
+  },
+  "swaps-who-pays": {
+   "means": "You may have mixed up you and the insurance.",
+   "next": "Who pays the deductible, and who pays the rest?"
+  },
+  "adds-the-deductible": {
+   "means": "You may see it as an extra fee.",
+   "next": "It is a part of the loss, not more on top."
+  },
+  "pays-below-the-deductible": {
+   "means": "You may use a rule without a look.",
+   "next": "Nobody pays more than the loss."
+  },
+  "ignores-the-limit": {
+   "means": "You may have stopped after the deductible.",
+   "next": "The insurance never pays more than the limit."
+  },
+  "forgets-the-premiums": {
+   "means": "You may have looked at the loss only.",
+   "next": "A year of premiums is paid in any case."
+  },
+  "goes-by-how-often": {
+   "means": "You may leave out how large it would be.",
+   "next": "Rare and huge is what insurance is for."
+  },
+  "more-is-better": {
+   "means": "You may see cover as free.",
+   "next": "Each cover costs money every month."
+  },
+  "mixes-up-the-parts": {
+   "means": "The words may still be new to you.",
+   "next": "Say what is asked. Then choose: premium, deductible or limit."
+  },
+  "wrong-cover": {
+   "means": "You may go by the name.",
+   "next": "Who or what does this policy really cover?"
+  },
+  "takes-deductible-from-limit": {
+   "means": "You may have taken the deductible off the limit.",
+   "next": "Take it off the damage. Then look whether the limit is passed."
+  }
+ },
+ "tasks": {
+  "which-insurance": {
+   "title": "Which insurance is it?",
+   "about": "This checks that you can name the kind of insurance that a case is about."
+  },
+  "carry-it-or-share-it": {
+   "title": "Carry it or share it?",
+   "about": "This checks that you can judge whether a loss is too large for this person."
+  },
+  "who-pays-what": {
+   "title": "Who pays what?",
+   "about": "This checks that you can work out who pays how much after a loss."
+  },
+  "four-lives": {
+   "title": "Four lives, four lists",
+   "materials": "Paper and pencil.",
+   "setup": "An invented person:\n{p}",
+   "say": "1. List the losses that could happen in this life.\n2. Could this person carry each one alone?\n3. Beside each large one, write what could share it: health, home or renters, car, disability, life.\n4. Strike what cannot happen here.\n5. Change one thing, such as a baby, a car or a move. What changes?\n6. Compare:\n{k}\nWith a partner, one argues for less cover and one for more.",
+   "watch": [
+    {
+     "see": "If you insure everything:",
+     "means": "Each cover costs money every month.",
+     "next": "Which losses are smaller than the savings?"
+    },
+    {
+     "see": "If you began with what is likely:",
+     "means": "Small losses are likely, large ones are rare.",
+     "next": "Ask first how large, then how often."
+    },
+    {
+     "see": "If you forgot harm to other people:",
+     "means": "Many overlook it, since nothing of their own breaks.",
+     "next": "Think of a visitor, a cyclist, a neighbor."
+    },
+    {
+     "see": "If you wrote that the person cannot afford it:",
+     "means": "That is a real reason, not a mistake.",
+     "next": "Note which one you would keep if there is money for only one, and why."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Noor, 23, rents a room, has no car, nobody lives on her pay, 2,000 dollars saved": "Noor, 23, rents a room, has no car, nobody lives on her pay, 2,000 dollars saved.",
+    "health first; renters insurance for her things and for harm she might do; no life insurance yet": "Health first.\nRenters insurance for her things and for harm she might do.\nNo life insurance yet.",
+    "the Lopez family: two children, a home with a loan, two jobs, one car": "The Lopez family: two children, a home with a loan, two jobs, one car.",
+    "health; home; car; both pays carry the family, so life and disability": "Health.\nHome.\nCar.\nBoth pays carry the family, so life and disability.",
+    "Mr. Tan, 68, owns a small apartment without a loan, no car, children grown up": "Mr. Tan, 68, owns a small apartment without a loan, no car, children grown up.",
+    "health; home; life insurance mostly no longer, if nobody lives on his pension": "Health.\nHome.\nLife insurance mostly no longer, if nobody lives on his pension.",
+    "Jess, 30, a self-employed roofer with a van, rents, sends money to her mother each month": "Jess, 30, a self-employed roofer with a van, rents, sends money to her mother each month.",
+    "health; car; disability, for without her hands there is no pay; her mother depends on her, so perhaps life; renters": "Health.\nCar.\nDisability, for without her hands there is no pay.\nHer mother depends on her, so perhaps life.\nRenters."
+   }
+  },
+  "where-is-the-weak-step": {
+   "title": "Find the weak step",
+   "about": "This checks that you can find the weak step in an argument about insurance."
+  }
+ },
+ "lines": {
+  "whichinsurance": "Which kind of insurance is this case about? Tap one. Then tap the check mark.",
+  "whichinsurance.h": "The cost of a doctor, a hospital or medicine.",
+  "whichinsurance.r": "Things at home are damaged or stolen, or somebody must pay for harm to a visitor or a neighbor.",
+  "whichinsurance.c": "A car does damage or is damaged.",
+  "whichinsurance.d": "A person cannot work for a long time and the pay stops.",
+  "whichinsurance.l": "A person dies, and others lived on that pay.",
+  "carryitorshare": "Could this person carry the loss alone? Tap one. Then tap the check mark.",
+  "carryitorshare.a": "The loss is clearly smaller than what this person has put aside.",
+  "carryitorshare.b": "The loss is many times what this person has.",
+  "carryitorshare.x": "What would be insured does not exist in this life.",
+  "carryitorshare.w1": "The first policy already pays the whole loss. The second adds nothing.",
+  "whopayswhat.i1": "How many dollars does Mateo pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i1.why": "The first 500 of the 4,700 are for Mateo.",
+  "whopayswhat.i2": "How many dollars does Ben pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i2.why": "The loss is smaller than the deductible, so Ben pays all of the 500 and the insurance nothing.",
+  "whopayswhat.i3": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i3.why": "5,150 less 250 is 4,900.\nThat is above the limit, so 2,000.",
+  "whopayswhat.i4": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i4.why": "12 times 20 is 240.\n240 plus the deductible of 250 is 490.",
+  "whopayswhat.i5": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i5.why": "6,500 less 1,000 is 5,500.",
+  "whopayswhat.i6": "How many dollars does Priya pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i6.why": "The loss is smaller than the deductible, so Priya pays all of the 950 and the insurance nothing.",
+  "whopayswhat.i7": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i7.why": "6,700 less 500 is 6,200.\nThat is above the limit, so 5,000.",
+  "whopayswhat.i8": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i8.why": "12 times 45 is 540.\n540 plus the deductible of 750 is 1,290.",
+  "whopayswhat.i9": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i9.why": "8,100 less 500 is 7,600.",
+  "whopayswhat.i10": "How many dollars does Hana pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i10.why": "The loss is smaller than the deductible, so Hana pays all of the 100 and the insurance nothing.",
+  "whopayswhat.i11": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i11.why": "5,600 less 500 is 5,100.\nThat is above the limit, so 3,000.",
+  "whopayswhat.i12": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i12.why": "12 times 60 is 720.\n720 plus the deductible of 500 is 1,220.",
+  "whopayswhat.i13": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i13.why": "7,600 less 500 is 7,100.",
+  "whopayswhat.i14": "How many dollars does Amara pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i14.why": "The loss is smaller than the deductible, so Amara pays all of the 550 and the insurance nothing.",
+  "whopayswhat.i15": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i15.why": "3,950 less 250 is 3,700.\nThat is above the limit, so 3,000.",
+  "whopayswhat.i16": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i16.why": "12 times 45 is 540.\n540 plus the deductible of 750 is 1,290.",
+  "whopayswhat.i17": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i17.why": "9,000 less 500 is 8,500.",
+  "whopayswhat.i18": "How many dollars does Diego pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i18.why": "The loss is smaller than the deductible, so Diego pays all of the 300 and the insurance nothing.",
+  "whopayswhat.i19": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i19.why": "5,050 less 250 is 4,800.\nThat is above the limit, so 3,000.",
+  "whopayswhat.i20": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i20.why": "12 times 20 is 240.\n240 plus the deductible of 250 is 490.",
+  "whopayswhat.i21": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i21.why": "8,500 less 750 is 7,750.",
+  "whopayswhat.i22": "How many dollars does Hana pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i22.why": "The loss is smaller than the deductible, so Hana pays all of the 950 and the insurance nothing.",
+  "whopayswhat.i23": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i23.why": "5,350 less 250 is 5,100.\nThat is above the limit, so 3,000.",
+  "whopayswhat.i24": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i24.why": "12 times 30 is 360.\n360 plus the deductible of 250 is 610.",
+  "whopayswhat.i25": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i25.why": "5,200 less 500 is 4,700.",
+  "whopayswhat.i26": "How many dollars does Viktor pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i26.why": "The loss is smaller than the deductible, so Viktor pays all of the 400 and the insurance nothing.",
+  "whopayswhat.i27": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i27.why": "12,600 less 500 is 12,100.\nThat is above the limit, so 10,000.",
+  "whopayswhat.i28": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i28.why": "12 times 45 is 540.\n540 plus the deductible of 250 is 790.",
+  "whopayswhat.i29": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i29.why": "3,400 less 250 is 3,150.",
+  "whopayswhat.i30": "How many dollars does Ivo pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i30.why": "The loss is smaller than the deductible, so Ivo pays all of the 50 and the insurance nothing.",
+  "whopayswhat.i31": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i31.why": "7,650 less 250 is 7,400.\nThat is above the limit, so 5,000.",
+  "whopayswhat.i32": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i32.why": "12 times 80 is 960.\n960 plus the deductible of 250 is 1,210.",
+  "whopayswhat.i33": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i33.why": "8,800 less 250 is 8,550.",
+  "whopayswhat.i34": "How many dollars does Zoe pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i34.why": "The loss is smaller than the deductible, so Zoe pays all of the 450 and the insurance nothing.",
+  "whopayswhat.i35": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i35.why": "10,700 less 500 is 10,200.\nThat is above the limit, so 10,000.",
+  "whopayswhat.i36": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i36.why": "12 times 25 is 300.\n300 plus the deductible of 750 is 1,050.",
+  "whopayswhat.i37": "How many dollars does Lena pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i37.why": "The first 1,000 of the 6,700 are for Lena.",
+  "whopayswhat.i38": "How many dollars does Kiri pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i38.why": "The loss is smaller than the deductible, so Kiri pays all of the 650 and the insurance nothing.",
+  "whopayswhat.i39": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i39.why": "13,250 less 250 is 13,000.\nThat is above the limit, so 10,000.",
+  "whopayswhat.i40": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i40.why": "12 times 20 is 240.\n240 plus the deductible of 750 is 990.",
+  "whopayswhat.i41": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i41.why": "4,900 less 250 is 4,650.",
+  "whopayswhat.i42": "How many dollars does Rosa pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i42.why": "The loss is smaller than the deductible, so Rosa pays all of the 450 and the insurance nothing.",
+  "whopayswhat.i43": "How many dollars does the insurance pay? Tap one. Then tap the check mark.",
+  "whopayswhat.i43.why": "8,050 less 250 is 7,800.\nThat is above the limit, so 5,000.",
+  "whopayswhat.i44": "What does the insured person pay in this year, premiums and all? Tap one. Then tap the check mark.",
+  "whopayswhat.i44.why": "12 times 20 is 240.\n240 plus the deductible of 750 is 990.",
+  "whereistheweak.i1": "What does this leave out? Tap one. Then tap the check mark.",
+  "whereistheweak.i1.why": "A rare loss can still be one that nobody can carry.",
+  "whereistheweak.i2": "What did the money buy? Tap one. Then tap the check mark.",
+  "whereistheweak.i2.why": "The risk was carried by others all year, whether or not something happened.",
+  "whereistheweak.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "whereistheweak.i3.why": "What the tenant owns needs a policy of the tenant.",
+  "whereistheweak.i4": "When is it really paid? Tap one. Then tap the check mark.",
+  "whereistheweak.i4.why": "No loss, no deductible. The premium is what comes regularly.",
+  "whereistheweak.i5": "Which number is missing? Tap one. Then tap the check mark.",
+  "whereistheweak.i5.why": "A low premium often comes with a larger part to pay in a loss.",
+  "whereistheweak.i6": "What decides instead? Tap one. Then tap the check mark.",
+  "whereistheweak.i6.why": "Needs follow a life, not a group.",
+  "whereistheweak.i7": "What happens in a loss? Tap one. Then tap the check mark.",
+  "whereistheweak.i7.why": "Insurance makes good a loss. It does not make a gain.",
+  "whereistheweak.i8": "Which kind is needed for an operation? Tap one. Then tap the check mark.",
+  "whereistheweak.i8.why": "Health insurance is for the cost of treatment.",
+  "whereistheweak.i9": "What is worth asking? Tap one. Then tap the check mark.",
+  "whereistheweak.i9.why": "Life insurance replaces pay for people who depend on it.",
+  "whereistheweak.i10": "What could? Tap one. Then tap the check mark.",
+  "whereistheweak.i10.why": "Disability can begin at any age.",
+  "whereistheweak.i11": "What does the limit say? Tap one. Then tap the check mark.",
+  "whereistheweak.i11.why": "For a loss of 800 nobody gets 5,000.",
+  "whereistheweak.i12": "What is overlooked? Tap one. Then tap the check mark.",
+  "whereistheweak.i12.why": "Harm done to others can cost far more than one owns.",
+  "whereistheweak.i13": "Which pays more for a ten-year-old sofa? Tap one. Then tap the check mark.",
+  "whereistheweak.i13.why": "An old sofa is worth much less than a new one costs.",
+  "whereistheweak.i14": "What should happen? Tap one. Then tap the check mark.",
+  "whereistheweak.i14.why": "Rules and prices differ from state to state.",
+  "whereistheweak.i15": "What is the risk? Tap one. Then tap the check mark.",
+  "whereistheweak.i15.why": "A policy rests on true answers.",
+  "whereistheweak.i16": "Who is right? Tap one. Then tap the check mark.",
+  "whereistheweak.i16.why": "The first 500 are for the owner.",
+  "whereistheweak.i17": "What should be checked? Tap one. Then tap the check mark.",
+  "whereistheweak.i17.why": "Floods and earthquakes are typically not in a home or renters policy.",
+  "whereistheweak.i18": "Why may that be wrong? Tap one. Then tap the check mark.",
+  "whereistheweak.i18.why": "The price follows what could be lost and how likely it is.",
+  "whereistheweak.i19": "Which number tests this? Tap one. Then tap the check mark.",
+  "whereistheweak.i19.why": "A serious illness can cost far more than 20,000.",
+  "whereistheweak.i20": "What is mixed up? Tap one. Then tap the check mark.",
+  "whereistheweak.i20.why": "Fewer trips make an accident less likely, not smaller.",
+  "whereistheweak.i21": "In which case is it false? Tap one. Then tap the check mark.",
+  "whereistheweak.i21.why": "Then the larger first part has to be paid.",
+  "whereistheweak.i22": "Who gets money from life insurance? Tap one. Then tap the check mark.",
+  "whereistheweak.i22.why": "For hospital bills there is health insurance.",
+  "whereistheweak.i23": "What is this called? Tap one. Then tap the check mark.",
+  "whereistheweak.i23.why": "The limit is far below the loss that could come.",
+  "whereistheweak.i24": "What can go wrong? Tap one. Then tap the check mark.",
+  "whereistheweak.i24.why": "The new one should begin before the old one ends."
+ }
+}

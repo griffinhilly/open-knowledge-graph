@@ -1,0 +1,187 @@
+{
+ "title": "Do it or hire it?",
+ "intro": "You are learning who should do a job at home. You check danger and permits first, then you compare offers.",
+ "errors": {
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  }
+ },
+ "tasks": {
+  "which-gate": {
+   "title": "Who does the job?",
+   "about": "This checks that you can sort jobs by danger, permit and skill."
+  },
+  "find-the-gap": {
+   "title": "Find the gap",
+   "about": "This checks that you can see what is missing in a decision or an estimate."
+  },
+  "same-thing-two-offers": {
+   "title": "Price for one",
+   "about": "This checks that you can work out what one unit costs, so that offers can be compared."
+  },
+  "compare-and-ask": {
+   "title": "Compare and ask",
+   "materials": "Paper and a pencil.",
+   "setup": "The job:\n{job}\nThe offers:\n{offers}",
+   "say": "Draw a table: work, material, date, price, license checked. Fill in what is known, and put a question mark for the rest. Write three questions to be answered before anybody signs. Say what you would advise, and what could change your mind.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If your table has question marks:",
+     "means": "That is what it is for.",
+     "next": "Turn each mark into a question."
+    },
+    {
+     "see": "If you chose by the last line:",
+     "means": "The price is one column of five.",
+     "next": "Cover it and choose again: is it the same?"
+    },
+    {
+     "see": "If you said what could change your mind:",
+     "means": "Then somebody can talk with you about it.",
+     "next": "Ask a grown-up for their reason."
+    },
+    {
+     "see": "If a danger gate is shut and you still compared prices:",
+     "means": "That happens easily.",
+     "next": "Ask first: could somebody get hurt?"
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. You do not call, sign or pay; a grown-up does.",
+   "values": {
+    "a leak under the kitchen sink": "A leak under the kitchen sink.",
+    "A: “stop leak, 120 dollars.” B: “new trap and seals, 185 dollars, Tuesday, one year of warranty.”": "A: “stop leak, 120 dollars.”\nB: “new trap and seals, 185 dollars, Tuesday, one year of warranty.”",
+    "A does not say what will be done. Ask A: which part, which warranty? Without an answer B is the safer choice, although it costs 65 dollars more": "A does not say what will be done. Ask A: which part, which warranty? Without an answer B is the safer choice, although it costs 65 dollars more.",
+    "paint a room of a home from 1951": "Paint a room of a home from 1951.",
+    "A: 600 dollars, “sand and paint”. B: 850 dollars, “lead test, then lead-safe work, two coats”.": "A: 600 dollars, “sand and paint.”\nB: 850 dollars, “lead test, then lead-safe work, two coats.”",
+    "A sands without a test, and that is no offer at all. Ask B for the lead-safe certificate": "A sands without a test, and that is no offer at all. Ask B for the lead-safe certificate.",
+    "a tree branch over the garage": "A tree branch over the garage.",
+    "A rang at the door: 200 dollars, cash, today. B: 450 dollars in writing, insured, next week.": "A rang at the door: 200 dollars, cash, today.\nB: 450 dollars in writing, insured, next week.",
+    "A has three warning signs. Ask B for the proof of insurance. If the branch hung over a wire, the power company would come first": "A has three warning signs. Ask B for the proof of insurance. If the branch hung over a wire, the power company would come first.",
+    "a new light over the table": "A new light over the table.",
+    "A: a cousin, free, no license. B: an electrician, 160 dollars, with permit if needed.": "A: a cousin, free, no license.\nB: an electrician, 160 dollars, with a permit if needed.",
+    "wires are behind the danger gate. Free does not open it. Ask B if the ceiling can hold the lamp": "Wires are behind the danger gate. Free does not open it. Ask B if the ceiling can hold the lamp."
+   }
+  }
+ },
+ "lines": {
+  "job": "The home was built in 2005, and the family owns it. Who should do this job? Tap one. Then tap the check mark.",
+  "job.p": "A mistake could burn, shock, poison or crush somebody, or the town wants a permit.",
+  "job.a": "A mistake costs time or money and can be put right.",
+  "job.y": "Looking, measuring, asking and comparing need no tool that cuts, heats or climbs.",
+  "job.w1": "Wires there stay live even with the main breaker off.",
+  "job.w2": "A small leak can fill a room and explode.",
+  "job.w3": "The floor could come down.",
+  "job.w4": "Exhaust gas, gas pipe and a permit in most towns.",
+  "job.w5": "New wires near water, and mostly a permit.",
+  "job.w6": "Falls from roofs kill, also people who do it each day.",
+  "job.w7": "People will stand on it.",
+  "job.w8": "Gas, exhaust, hot water and a permit in many places.",
+  "job.w9": "Deep trenches can bury people.",
+  "job.w10": "Nobody but the line's own people goes near it.",
+  "job.w11": "A bad stripe gets a second coat.",
+  "job.w12": "A second try costs a few cents.",
+  "job.w13": "If it does not fit, it comes off again.",
+  "job.w14": "No chemical, and the worst is a wet floor.",
+  "job.w15": "It screws on by hand, and a drip shows at once.",
+  "job.w16": "The manual shows each step, and the wall strap goes into a stud.",
+  "job.w17": "An ugly bead can be taken out again.",
+  "job.w18": "The worst is a stain on the floor.",
+  "job.w19": "It slides in and out, and the arrow shows the way.",
+  "job.w20": "Cut the pad smaller if it is too big.",
+  "job.w21": "Reading is safe, and it decides a lot.",
+  "job.w22": "Tape and paper are enough.",
+  "job.w23": "A good description saves a trip.",
+  "job.w24": "The table shows what is missing.",
+  "job.w25": "One look, no ladder.",
+  "job.w26": "The grown-up can read them out on the phone.",
+  "job.w27": "It stands where everybody can read it.",
+  "job.w28": "Price for each square foot, not for each can.",
+  "job.w29": "A reference from somebody you know.",
+  "job.w30": "The worker sees at a glance what is meant.",
+  "why.i1": "What comes before the 400 dollars? Tap one. Then tap the check mark.",
+  "why.i1.why": "When a mistake can kill, no saving opens the gate.",
+  "why.i2": "What else does it bring? Tap one. Then tap the check mark.",
+  "why.i2.why": "A second pair of trained eyes finds what the first one missed.",
+  "why.i3": "What can happen? Tap one. Then tap the check mark.",
+  "why.i3.why": "Buyers, insurers and the town can still ask.",
+  "why.i4": "Which costs less money? Tap one. Then tap the check mark.",
+  "why.i4.why": "80 + 140 = 220, and 220 − 200 = 20. A borrowed tool would change the result.",
+  "why.i5": "What does the comparison need? Tap one. Then tap the check mark.",
+  "why.i5.why": "For one person it is a hobby, for another a lost weekend.",
+  "why.i6": "What do you think of the 380? Tap one. Then tap the check mark.",
+  "why.i6.why": "A price far below the others mostly leaves something out.",
+  "why.i7": "How many warning signs? Tap one. Then tap the check mark.",
+  "why.i7.why": "At the door, leftover material, only today, cash: all four stand on the FTC's list.",
+  "why.i8": "What does the FTC advise? Tap one. Then tap the check mark.",
+  "why.i8.why": "The last part is paid when the work is done and checked.",
+  "why.i9": "What is that? Tap one. Then tap the check mark.",
+  "why.i9.why": "The FTC names it: a real contractor gets the permits for the job.",
+  "why.i10": "Which one can you hold somebody to? Tap one. Then tap the check mark.",
+  "why.i10.why": "With A nobody can say later what was promised.",
+  "why.i11": "What is still missing? Tap one. Then tap the check mark.",
+  "why.i11.why": "Licenses run out and can be borrowed; the office knows.",
+  "why.i12": "What changes? Tap one. Then tap the check mark.",
+  "why.i12.why": "The same job is in another group in an old home.",
+  "why.i13": "What is your part? Tap one. Then tap the check mark.",
+  "why.i13.why": "A breaker that trips is a message; an electrician reads it.",
+  "why.i14": "What does that speak for? Tap one. Then tap the check mark.",
+  "why.i14.why": "Cheap, safe and undoable: that is how people learn.",
+  "why.i15": "What comes first? Tap one. Then tap the check mark.",
+  "why.i15.why": "It is the owner's faucet, and often the owner's cost.",
+  "why.i16": "What should the contract have said? Tap one. Then tap the check mark.",
+  "why.i16.why": "Surprises happen; who decides on them can be settled before.",
+  "why.i17": "Can they use this rule? Tap one. Then tap the check mark.",
+  "why.i17.why": "The days count from the signing; other ways may exist, but not this one.",
+  "why.i18": "What does a video leave out most often? Tap one. Then tap the check mark.",
+  "why.i18.why": "Cuts hide the waiting, the second trip and the mess.",
+  "why.i19": "Why is that risky? Tap one. Then tap the check mark.",
+  "why.i19.why": "That is one more reason to keep license and permit papers.",
+  "why.i20": "What does it cost? Tap one. Then tap the check mark.",
+  "why.i20.why": "2 × 95 = 190, and 190 + 60 = 250.",
+  "why.i21": "How much is that? Tap one. Then tap the check mark.",
+  "why.i21.why": "A quarter of 1,600 is 400.",
+  "why.i22": "What is wrong? Tap one. Then tap the check mark.",
+  "why.i22.why": "After signing, the answer can no longer change the price.",
+  "why.i23": "What does your family ask? Tap one. Then tap the check mark.",
+  "why.i23.why": "Many licenses count only in one state or town.",
+  "why.i24": "Which question helps both? Tap one. Then tap the check mark.",
+  "why.i24.why": "If the answer is “we try again”, learn; if it is “somebody gets hurt”, leave it."
+ }
+}

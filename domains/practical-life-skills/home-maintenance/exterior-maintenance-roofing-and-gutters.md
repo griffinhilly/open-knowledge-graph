@@ -19,59 +19,88 @@ status: validated
 # Exterior Maintenance: Roofing and Gutters
 
 ## Core Idea
-Roofs and gutters protect your home from water damage. Roofs shed water downward, gutters collect it and direct it away through downspouts. Regular inspection for missing shingles and debris, and proper water flow prevents leaks that damage walls, attics, and foundations.
+Your roof sheds the rain, the gutter catches it, the downspout leads it away, and the ground carries it off. Think of it as a chain: the first broken link explains the damage further down. A look in spring, one in fall and one after a big storm find most broken links early. You look from the ground, write down what you see and remind others. Cleaning and repairs are for grown-ups and trained people.
 
 ## How It's Best Learned
-From the ground only: stand on the lawn with the sun behind you, look at the roof through binoculars and note damaged shingles. Never turn binoculars toward the sun. After rain has stopped, look from the ground for drips, stains and plants in the gutter, and see where the downspout water goes. Cleaning a gutter is adult work; high gutters and the roof are for trained people. No child on a ladder, under it or on the roof. Do this in spring and fall.
+1. Draw the chain on paper: roof, gutter, downspout, ground.
+2. Choose one house, yours or one in a picture, and find the four links.
+3. On a dry, calm day, look from the ground with the sun behind you. Never point binoculars toward the sun.
+4. While it rains, look through a window. Does water fall over the edge? Does it come out at the bottom?
+5. When the rain and any thunder are over, look where the water went. Wait 30 minutes after the last thunder.
+6. Write the date, the place and the link.
+7. Hand it on. A grown-up cleans a low gutter, a service does a high one, and a roofer does the roof.
+
+Does a wire hang or lie there? Stay at least 35 feet away from it and from everything it touches. Never go toward the house, and call 911 and the power company. Are you inside with the wire on the house? Stay in, touch no metal and no water, and call 911. Wait until you are told that it is safe. In a fire, leave by the side far from the wire.
+
+If you are stuck, follow one drop from the ridge down.
 
 ## Common Misconceptions
-Roofs last forever. (Roofs have lifespans—typically 15–25 years—and eventually need replacement.) Clogged gutters are just ugly. (Water from clogged gutters seeps into walls, causing expensive rot and mold damage.)
+- “A clogged gutter is only ugly.” Its water soaks the board, the wall and the ground.
+- A new roof still needs a look. One branch can break it.
+- “The basement is wet, so the roof is bad.” Go down the chain link by link.
+- A clean gutter does not end the matter. The pipe may still end at the wall.
+- “A leaf guard means never cleaning again.” It means less often.
+- Paint over the stain is no repair. The water is still on its way.
 
 ## Questions
 
 ```yaml
-- question: "A gutter cleaner tells the homeowner that there were a lot of sand-like granules in the gutters. What does this most likely indicate about the roof?"
+- question: "A gutter service finds cups of black grit in the gutter of an old shingle roof. What does it point to?"
   type: multiple-choice
   options:
-    - "The gutters are too narrow and overflowing with rainwater runoff"
-    - "The asphalt shingles are degrading and losing their UV-protective granule coating"
-    - "Flashing around the chimney has loosened and is shedding material"
-    - "Normal debris accumulation that requires no concern"
-  answer: 1
-  explanation: "Granule accumulation in gutters is a key diagnostic sign that asphalt shingles are aging — the embedded granules protect the asphalt from UV breakdown, and as they shed, shingles become brittle and prone to cracking. This is a warning indicator that the roof may be approaching end-of-life and needs professional inspection, not a gutter problem."
+    - "The shingles are wearing out"
+    - "The gutter is too narrow for this roof"
+    - "Mortar is crumbling off the chimney"
+    - "Nothing, since each gutter collects grit"
+  answer: 0
+  explanation: "The grit guards the shingles from the sun. A lot of it from an old roof is a sign of age. A new roof sheds a little loose grit too, and grit says nothing about the gutter’s width or the chimney."
 
-- question: "A homeowner notices their gutters are clogged and overflowing during rainstorms. Their neighbor says 'it's mostly a cosmetic issue — some staining and overflow, but nothing structural.' Why is this assessment wrong?"
+- question: "A neighbor says: an overflowing gutter is only ugly. What is the best answer?"
   type: multiple-choice
   options:
-    - "Overflowing gutters can attract mosquitoes, creating a health hazard"
-    - "Water backing up at the eaves saturates the fascia board and eventually causes rot and mold damage inside the wall structure"
-    - "Clogged gutters cause ice dams that crack the gutters themselves and require expensive replacement"
-    - "The neighbor is right — clogged gutters are a cosmetic issue unless the downspouts are also blocked"
-  answer: 1
-  explanation: "Clogged gutters are a structural threat, not a cosmetic one. When water can't drain through downspouts, it overflows at the eaves and saturates the fascia board (the trim the gutter is attached to), then works into the soffit and roof deck behind it. This causes hidden rot and mold that can cost many times more to repair than the original cleaning would have. The neighbor's framing — 'cosmetic' — is exactly the misconception that leads to deferred maintenance becoming major structural damage."
+    - "It is ugly, but it does harm only in winter, when the water freezes"
+    - "It is a problem only if the roof is old and the gutter has begun to rust"
+    - "It matters only where a door or path is below"
+    - "The water runs down the wall and soaks wood and ground"
+  answer: 3
+  explanation: "The water has to go somewhere: behind the gutter, down the wall and into the ground beside the house. The season and the age of the roof do not change that."
 
-- question: "Extending downspouts at least 4–6 feet from the foundation is important because water that exits at the base of the house can eventually seep into the basement or crawlspace."
+- question: "A downspout should let the water go several feet away from the house."
   type: true-false
   answer: true
-  explanation: "Water follows the path of least resistance, and soil adjacent to a foundation that is repeatedly saturated will eventually allow water to penetrate the structure. Downspout extensions are a cheap, simple intervention that redirects water far enough away to prevent this. Underground drainage systems that carry water even further away are an even more effective solution."
+  explanation: "Guides name at least 4 or 5 feet. Closer than that, the water soaks the ground at the wall and can reach the basement."
 
-- question: "A roof that has no visibly missing or curling shingles, observed from the ground with binoculars, can be safely assumed to be watertight and in good condition."
+- question: "If no shingle is missing, the whole roof must be tight."
   type: true-false
   answer: false
-  explanation: "Visible shingles are only one part of the roof system. Flashing — the metal strips sealing edges, valleys, chimneys, and vents — is the most common failure point and the hardest to inspect visually. A roof can have intact-looking shingles but failing flashing seals that allow water infiltration. Hail damage also bruises and cracks shingles without making them visibly missing. Ground-level binocular inspection is a starting point, not a comprehensive assessment."
+  explanation: "Joints at chimneys, pipes and valleys can leak while each shingle is still there. Hail can bruise shingles without making a hole."
 
-- question: "Why does catching a failing flashing seal or cracked ridge cap early matter so much more than catching a missing shingle early?"
+- question: "A gutter is clean, but the basement is wet after each rain. How do you go on with the search?"
   type: short-answer
-  answer: "Flashings seal the most vulnerable penetration points — chimney bases, roof valleys, vent pipes — where water would otherwise funnel directly into the structure. A failing flashing allows water to enter persistently at a concentrated point, saturating roof deck, rafters, and ceiling over time. A missing shingle exposes a small area; failed flashing routes every rainstorm through the same structural gap. Early repair costs hundreds of dollars; letting water penetrate the roof deck until it damages rafters, insulation, and ceilings can cost ten times as much — and hidden water damage often goes undetected until significant rot or mold has developed."
-  explanation: "The broader principle is that the roof and gutter system is a chain: failure anywhere routes water into places it shouldn't go, and concentrated entry points (like failed flashings at penetrations) cause faster and more severe hidden damage than surface shingle loss. This is why the practical inspection habit emphasizes checking after windstorms and hail events, which stress flashings and can cause damage that isn't visible from the ground."
+  answer: "Follow the water: is the downspout open, does it end far from the wall, does the ground slope away from the house? Test one link after the other."
+  explanation: "A good answer goes on down the chain. It does not start again at the gutter."
 ```
 
 ## Explainer
 
-Your home's exterior envelope — the skin that separates the inside from the weather — depends on the roof and gutter system working together as a unified water management chain. The roof's job is to shed water quickly and reliably off the surface; the gutters' job is to catch that water at the eaves and channel it through downspouts away from the foundation. A failure anywhere in this chain — a cracked shingle, a sagging gutter, a blocked downspout — can route water into places it was never meant to go, causing damage that is expensive to repair and slow to detect.
+Picture one raindrop that lands on the ridge of a roof. It runs down the slope into the gutter. From there it drops through the downspout to the ground, and the ground leads it away.
 
-**Asphalt shingles**, the most common roofing material, are designed to overlap like fish scales so that each shingle directs water to the one below it. They degrade over time: the granules embedded in the surface protect the asphalt from UV light, and as granules wear away (you'll see them accumulating in gutters), the shingles become brittle and crack. A 20-year-old roof is not necessarily failing, but it is near the end of its rated lifespan and should be inspected annually. Key signs of trouble visible without going on the roof: missing or visibly curling shingles, dark staining (often moss or algae), and granule accumulation in gutters. Flashing — the metal strips sealing roof edges, valleys, and penetrations like chimneys and vents — is the most common failure point and the hardest to visually inspect.
+Each link hands the drop to the next. If one link fails, the damage shows further down. So the wet place is often not the broken place.
 
-**Gutters** fail in two ways: blockage and sagging. Blocked gutters from leaf and debris accumulation cause water to back up and overflow at the eaves, saturating the **fascia board** (the trim board the gutter is attached to) and eventually the soffit and roof deck behind it. Sagging gutters have pulled away from their hangers and hold pooled water instead of draining it, accelerating rot and corrosion. Gutters should be cleaned at minimum twice a year — after the last leaves fall in autumn and again in spring — by a gutter service, or by an adult for a low gutter. Adults only on a ladder, no child on it or under it. Firm level ground, face it, three points of contact, dry calm weather, away from electric wires. Roof, chimney and high gutters: trained people. Leaning sideways to reach is how people fall: climb down and move the ladder. **Downspout extensions** are cheap and critical: if water exits the downspout right at the foundation, it will eventually find its way into the basement or crawlspace. Extend downspouts at least 4–6 feet from the house, or connect them to underground drainage that exits well away from the structure.
+**The roof.** From the ground you may see gaps, curled shingles or bent metal.
 
-The practical maintenance habit is a biannual inspection: inspect from the ground with binoculars each spring and fall, looking for visible shingle damage and checking that gutters are clear and properly pitched toward the downspouts. Stay away from fallen or hanging wires (at least 35 feet) and call 911 and the power company about them. After a storm has passed, look promptly from the ground — hail can bruise and crack shingles without making them visibly missing, and insurance claims typically have a time window. Catching a failing flashing seal or a cracked ridge cap costs a few hundred dollars to repair; letting it go until water has penetrated the roof deck, rafters, and ceiling can cost ten times as much.
+**The gutter.** Watch for water falling like a curtain, plants growing or a sag. The board behind the gutter can rot.
+
+**The downspout.** If nothing comes out in rain, it is blocked. If it ends at the wall, the ground there gets wet. Guides ask for an end at least 4 or 5 feet from the house.
+
+**The ground.** It should fall away from the house.
+
+**One example from start to end.** A basement smells musty after rain. You look at the ridge and the slope from the ground and see no gap. The gutter was cleaned last month, and no water falls over its edge. At the pipe, water comes out, but only one foot from the wall. That is the first broken link. A grown-up fits a long end onto the pipe from the ground. After the next rain, the puddle is six feet away and the wall is drier. You write it down with the date. If the wall had stayed wet, the next question would be the slope of the ground.
+
+**When to look.** Look in spring, after the ice of winter, and in fall, when most leaves are down. Look again after hail or strong wind. Homes under trees need more looks.
+
+**Who does what.** You look, write and remind. A grown-up on a firm ladder cleans a low gutter, with no child on the ladder or under it. High gutters, roofs and anything near wires are for trained people.
+
+Does a wire lie on the ground, the gutter or the house? Stay at least 35 feet away from it and from everything it touches. Never go toward the house, and call 911 and the power company. Are you inside with the wire on the house? Stay in, touch no metal and no water, and call 911. Wait until you are told that it is safe. In a fire, leave by the side far from the wire.
+
+In a rented home, tell the owner, with the date and a photo. In an apartment, look at the windows and ceilings instead.

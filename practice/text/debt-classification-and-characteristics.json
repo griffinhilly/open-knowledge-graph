@@ -1,0 +1,271 @@
+{
+ "title": "Kinds of debt",
+ "intro": "You are learning to sort a debt with four questions. You also work out what a loan costs in all.",
+ "errors": {
+  "twoquestionsfo-as-si": {
+   "means": "You may look at one question only.",
+   "next": "What could the lender take? Are there set parts?"
+  },
+  "twoquestionsfo-as-ui": {
+   "means": "You may look at one question only.",
+   "next": "What could the lender take? Are there set parts?"
+  },
+  "twoquestionsfo-as-sr": {
+   "means": "You may not know that both go together.",
+   "next": "Can it be used again after repaying?"
+  },
+  "twoquestionsfo-as-ur": {
+   "means": "You may take a loan with set parts for a card.",
+   "next": "Can it be used again after repaying?"
+  },
+  "whatcanchange-as-f": {
+   "means": "You may have read only the first number.",
+   "next": "Is there any word that lets it change?"
+  },
+  "whatcanchange-as-v": {
+   "means": "You may think that every rate moves.",
+   "next": "Look for: until, then, follows, may."
+  },
+  "whatcanchange-as-n": {
+   "means": "You may have passed over a word.",
+   "next": "Does it speak of a rate or a sum to be paid later?"
+  },
+  "gives-the-whole": {
+   "means": "You may have stopped before taking away.",
+   "next": "Take off what was borrowed, or the total of the other loan."
+  },
+  "one-year-only": {
+   "means": "You may have passed over the time.",
+   "next": "How many months in all?"
+  },
+  "gives-the-smaller-payment": {
+   "means": "The small number may draw your eye.",
+   "next": "Multiply the payment by all the months."
+  },
+  "forgets-the-fee": {
+   "means": "The fee stands in the second line.",
+   "next": "The fee is part of the cost."
+  },
+  "wrong-count": {
+   "means": "You may have lost count.",
+   "next": "Count the payments again."
+  },
+  "takes-the-thing-anyway": {
+   "means": "You may think each loan has a security.",
+   "next": "Does a thing stand behind this debt?"
+  },
+  "nothing-happens": {
+   "means": "You may take unsecured for harmless.",
+   "next": "Fees, collectors, a court, the credit report."
+  },
+  "judges-the-person": {
+   "means": "The labels “good” and “bad” may invite this.",
+   "next": "Look at the rate, the time and what is at risk."
+  },
+  "smaller-is-cheaper": {
+   "means": "You may see only the month.",
+   "next": "Multiply the payment by the months."
+  }
+ },
+ "tasks": {
+  "two-questions-for-a-debt": {
+   "title": "Two questions for a debt",
+   "about": "This checks that you can sort a debt by its security and by how it is repaid."
+  },
+  "what-can-change": {
+   "title": "What can change?",
+   "about": "This checks that you can tell what is fixed in a loan and what can change."
+  },
+  "what-the-loan-costs": {
+   "title": "What does the loan cost?",
+   "about": "This checks that you can work out what a loan costs in all."
+  },
+  "what-follows-from-the-kind": {
+   "title": "What follows from the kind?",
+   "about": "This checks that you can say what follows from the kind of debt."
+  },
+  "fact-sheet-for-a-debt": {
+   "title": "Fact sheet for a debt",
+   "materials": "Paper and pencil.",
+   "setup": "An invented debt of an invented person:\n{d}",
+   "say": "1. Is there security? Is it borrowed once or again and again? Does the rate stay? How long does it run?\n2. Work out what it costs, or what it costs in the first month.\n3. Compare:\n{k}\n4. Write what can happen if a payment is missed.\n5. Now this happens:\n{e}\n6. Write two questions for the lender, and one sentence to begin the call.",
+   "watch": [
+    {
+     "see": "If you wrote “good” or “bad”:",
+     "means": "These words do not say what it costs.",
+     "next": "Write rate, time and what is at risk."
+    },
+    {
+     "see": "If you left out the fee:",
+     "means": "It is easy to miss.",
+     "next": "What is paid that was not borrowed?"
+    },
+    {
+     "see": "If your first step is to wait:",
+     "means": "Letters are hard to open.",
+     "next": "The first call before a payment is missed opens more ways."
+    },
+    {
+     "see": "If you guessed the rate:",
+     "means": "Then the sum cannot be right.",
+     "next": "Look for the number in the contract, or write that it is missing."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "a car loan of 6,000 dollars; 36 payments of 190; fixed; the car can be taken": "A car loan of 6,000 dollars.\n36 payments of 190.\nFixed.\nThe car can be taken.",
+    "6,840 paid, 840 interest; secured, installment": "6,840 paid, 840 interest.\nSecured, installment.",
+    "Pat loses some hours at work and is 60 short each month": "Pat loses some hours at work and is 60 short each month.",
+    "a card with 900 owed; 2% a month on what is owed; the rate can change; no security": "A card with 900 owed.\n2% a month on what is owed.\nThe rate can change.\nNo security.",
+    "18 dollars of interest in the first month; unsecured, revolving": "18 dollars of interest in the first month.\nUnsecured, revolving.",
+    "only 25 can be paid this month: 7 make the debt smaller": "Only 25 can be paid this month: 7 make the debt smaller.",
+    "a personal loan of 2,000; 24 payments of 95; fee 40; fixed; no security": "A personal loan of 2,000.\n24 payments of 95.\nFee 40.\nFixed.\nNo security.",
+    "2,280 and 40 are 2,320, so 320 of cost; unsecured, installment": "2,280 and 40 are 2,320, so 320 of cost.\nUnsecured, installment.",
+    "an aunt offers to pay the rest after a year; is there a fee for that?": "An aunt offers to pay the rest after a year.\nIs there a fee for that?"
+   }
+  }
+ },
+ "lines": {
+  "twoquestionsfo": "Is there a thing behind it, and how is it paid back? Tap one. Then tap the check mark.",
+  "twoquestionsfo.si": "A thing can be taken, and the loan is paid back in set parts.",
+  "twoquestionsfo.ui": "No thing stands behind it, and it is paid back in set parts.",
+  "twoquestionsfo.sr": "Something stands behind it, and one can borrow again up to a limit.",
+  "twoquestionsfo.ur": "No thing stands behind it, and one can borrow again up to a limit.",
+  "whatcanchange": "What does this line of a contract tell about the coming payments? Tap one. Then tap the check mark.",
+  "whatcanchange.f": "The rate or the sum is set to the end.",
+  "whatcanchange.v": "The rate or the payment follows something else, or changes after a time.",
+  "whatcanchange.n": "The line is about something else.",
+  "whattheloancos.i1": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i1.why": "24 times 75 is 1,800.\n1,800 less 1,520 is 280.\n280 plus the fee of 60 is 340.",
+  "whattheloancos.i2": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i2.why": "A: 24 times 100 is 2,400.\nB: 36 times 70 is 2,520.\nThe difference is 120.",
+  "whattheloancos.i3": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i3.why": "18 times 200 is 3,600.\n3,600 less 3,060 is 540.",
+  "whattheloancos.i4": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i4.why": "A: 12 times 110 is 1,320.\nB: 24 times 60 is 1,440.\nThe difference is 120.",
+  "whattheloancos.i5": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i5.why": "24 times 125 is 3,000.\n3,000 less 2,460 is 540.\n540 plus the fee of 25 is 565.",
+  "whattheloancos.i6": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i6.why": "A: 24 times 105 is 2,520.\nB: 36 times 80 is 2,880.\nThe difference is 360.",
+  "whattheloancos.i7": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i7.why": "48 times 185 is 8,880.\n8,880 less 8,260 is 620.\n620 plus the fee of 60 is 680.",
+  "whattheloancos.i8": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i8.why": "A: 36 times 155 is 5,580.\nB: 60 times 105 is 6,300.\nThe difference is 720.",
+  "whattheloancos.i9": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i9.why": "36 times 155 is 5,580.\n5,580 less 5,190 is 390.\n390 plus the fee of 60 is 450.",
+  "whattheloancos.i10": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i10.why": "A: 24 times 100 is 2,400.\nB: 36 times 75 is 2,700.\nThe difference is 300.",
+  "whattheloancos.i11": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i11.why": "48 times 130 is 6,240.\n6,240 less 5,180 is 1,060.\n1,060 plus the fee of 25 is 1,085.",
+  "whattheloancos.i12": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i12.why": "A: 24 times 95 is 2,280.\nB: 36 times 75 is 2,700.\nThe difference is 420.",
+  "whattheloancos.i13": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i13.why": "48 times 60 is 2,880.\n2,880 less 2,450 is 430.\n430 plus the fee of 40 is 470.",
+  "whattheloancos.i14": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i14.why": "A: 36 times 175 is 6,300.\nB: 60 times 110 is 6,600.\nThe difference is 300.",
+  "whattheloancos.i15": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i15.why": "18 times 195 is 3,510.\n3,510 less 3,230 is 280.\n280 plus the fee of 40 is 320.",
+  "whattheloancos.i16": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i16.why": "A: 24 times 185 is 4,440.\nB: 36 times 135 is 4,860.\nThe difference is 420.",
+  "whattheloancos.i17": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i17.why": "36 times 110 is 3,960.\n3,960 less 3,290 is 670.\n670 plus the fee of 25 is 695.",
+  "whattheloancos.i18": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i18.why": "A: 12 times 240 is 2,880.\nB: 24 times 125 is 3,000.\nThe difference is 120.",
+  "whattheloancos.i19": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i19.why": "36 times 85 is 3,060.\n3,060 less 2,510 is 550.\n550 plus the fee of 60 is 610.",
+  "whattheloancos.i20": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i20.why": "A: 12 times 170 is 2,040.\nB: 24 times 95 is 2,280.\nThe difference is 240.",
+  "whattheloancos.i21": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i21.why": "12 times 195 is 2,340.\n2,340 less 2,060 is 280.\n280 plus the fee of 25 is 305.",
+  "whattheloancos.i22": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i22.why": "A: 24 times 130 is 3,120.\nB: 36 times 90 is 3,240.\nThe difference is 120.",
+  "whattheloancos.i23": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i23.why": "36 times 85 is 3,060.\n3,060 less 2,510 is 550.",
+  "whattheloancos.i24": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i24.why": "A: 24 times 105 is 2,520.\nB: 36 times 75 is 2,700.\nThe difference is 180.",
+  "whattheloancos.i25": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i25.why": "12 times 170 is 2,040.\n2,040 less 1,740 is 300.\n300 plus the fee of 40 is 340.",
+  "whattheloancos.i26": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i26.why": "A: 36 times 180 is 6,480.\nB: 60 times 120 is 7,200.\nThe difference is 720.",
+  "whattheloancos.i27": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i27.why": "36 times 130 is 4,680.\n4,680 less 3,940 is 740.",
+  "whattheloancos.i28": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i28.why": "A: 24 times 110 is 2,640.\nB: 36 times 90 is 3,240.\nThe difference is 600.",
+  "whattheloancos.i29": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i29.why": "48 times 155 is 7,440.\n7,440 less 6,550 is 890.\n890 plus the fee of 40 is 930.",
+  "whattheloancos.i30": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i30.why": "A: 24 times 170 is 4,080.\nB: 36 times 125 is 4,500.\nThe difference is 420.",
+  "whattheloancos.i31": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i31.why": "24 times 155 is 3,720.\n3,720 less 3,200 is 520.\n520 plus the fee of 25 is 545.",
+  "whattheloancos.i32": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i32.why": "A: 36 times 200 is 7,200.\nB: 60 times 125 is 7,500.\nThe difference is 300.",
+  "whattheloancos.i33": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i33.why": "24 times 70 is 1,680.\n1,680 less 1,450 is 230.",
+  "whattheloancos.i34": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i34.why": "A: 36 times 220 is 7,920.\nB: 60 times 160 is 9,600.\nThe difference is 1,680.",
+  "whattheloancos.i35": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i35.why": "48 times 90 is 4,320.\n4,320 less 3,940 is 380.\n380 plus the fee of 60 is 440.",
+  "whattheloancos.i36": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i36.why": "A: 24 times 200 is 4,800.\nB: 36 times 160 is 5,760.\nThe difference is 960.",
+  "whattheloancos.i37": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i37.why": "12 times 150 is 1,800.\n1,800 less 1,530 is 270.\n270 plus the fee of 40 is 310.",
+  "whattheloancos.i38": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i38.why": "A: 36 times 105 is 3,780.\nB: 60 times 70 is 4,200.\nThe difference is 420.",
+  "whattheloancos.i39": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i39.why": "18 times 190 is 3,420.\n3,420 less 3,190 is 230.",
+  "whattheloancos.i40": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i40.why": "A: 24 times 135 is 3,240.\nB: 36 times 100 is 3,600.\nThe difference is 360.",
+  "whattheloancos.i41": "How many dollars does the loan cost beyond what was borrowed? Tap one. Then tap the check mark.",
+  "whattheloancos.i41.why": "12 times 190 is 2,280.\n2,280 less 1,900 is 380.\n380 plus the fee of 60 is 440.",
+  "whattheloancos.i42": "How many dollars more does B cost in all? Tap one. Then tap the check mark.",
+  "whattheloancos.i42.why": "A: 36 times 120 is 4,320.\nB: 60 times 75 is 4,500.\nThe difference is 180.",
+  "whatfollowsfro.i1": "What does that change? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i1.why": "It can help in a hard month. Ask what it costs.",
+  "whatfollowsfro.i2": "Where can a cost come from? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i2.why": "Who has several such plans at once loses track easily.",
+  "whatfollowsfro.i3": "Which often has the higher rate, and why? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i3.why": "A thing that can be sold makes the loan safer for the lender.",
+  "whatfollowsfro.i4": "What can the lender do? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i4.why": "The car is the security. That is why it helps to call before a payment is missed.",
+  "whatfollowsfro.i5": "What is left out? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i5.why": "Without security there is still a duty to pay.",
+  "whatfollowsfro.i6": "Which costs less in all? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i6.why": "90 times 60 is 5,400.\n150 times 30 is 4,500.",
+  "whatfollowsfro.i7": "What can he do now that he could not do with a car loan? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i7.why": "That is what revolving means.",
+  "whatfollowsfro.i8": "What should be asked? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i8.why": "A label does not pay. Rate, time and later income count.",
+  "whatfollowsfro.i9": "What does the debt show? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i9.why": "A debt has a cause, and from outside nobody sees it.",
+  "whatfollowsfro.i10": "What should a borrower work out before signing? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i10.why": "Variable means that today's number is only today's.",
+  "whatfollowsfro.i11": "Which costs more interest in the first year? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i11.why": "6% of 200,000 is 12,000.\n24% of 2,000 is 480.",
+  "whatfollowsfro.i12": "Which dollar saves more interest in a year if it is repaid? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i12.why": "24 cents against 6. Whether a person can spare the dollar is another question.",
+  "whatfollowsfro.i13": "Which kind is it? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i13.why": "A debt needs no bank. A short note with a date can save a friendship.",
+  "whatfollowsfro.i14": "What begins in June? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i14.why": "Zero percent had an end.",
+  "whatfollowsfro.i15": "What stands behind it? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i15.why": "This makes it secured, and still revolving.",
+  "whatfollowsfro.i16": "For whom does it matter most? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i16.why": "Such a fee is called a prepayment penalty. Some loans have it.",
+  "whatfollowsfro.i17": "What is a fair reason to take one? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i17.why": "It costs more in all, and can still be what is possible.",
+  "whatfollowsfro.i18": "Who must pay? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i18.why": "Who co-signs promises to pay if the other does not.",
+  "whatfollowsfro.i19": "What really ends a debt? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i19.why": "Unopened letters make it larger. Asking early opens more ways.",
+  "whatfollowsfro.i20": "What happens to the sum owed? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i20.why": "Only what is above the interest makes the debt smaller.",
+  "whatfollowsfro.i21": "What changes for the borrower? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i21.why": "The terms stay. Check the letter by a number you know, for cheats use this as well.",
+  "whatfollowsfro.i22": "What does the table tell you? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i22.why": "The rate can hang on many things: history, state, lender, luck.",
+  "whatfollowsfro.i23": "Can she stop paying? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i23.why": "A contract runs on. What she can do is ask to pay it off early.",
+  "whatfollowsfro.i24": "Is it a debt? Tap one. Then tap the check mark.",
+  "whatfollowsfro.i24.why": "What must be paid later is a debt, also at 0%."
+ }
+}

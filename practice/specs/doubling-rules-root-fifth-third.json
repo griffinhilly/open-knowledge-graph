@@ -1,0 +1,1432 @@
+{
+ "topic": "doubling-rules-root-fifth-third",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: triad, root, third, fifth, doubling, leading tone, parallel octaves, parallel fifths, root position, inversion",
+  "why": "four voices, three notes: one note comes twice",
+  "order": "root position in this style: double the root first; the fifth is possible; the third seldom",
+  "lead": "the leading tone (step 7, the third of the chord on 5) wants to go up to 1; two of them would both go there and make parallel octaves; books agree not to double it",
+  "inv": "first inversion: often not the bass; second inversion: usually the bass",
+  "style": "these rules describe European four-part choral writing, above all of the time of J. S. Bach (died 1750); other music does other things on purpose",
+  "trade": "it is an order of preference: a smooth line can be worth another doubling",
+  "par": "parallel octaves or fifths: two voices move, and the gap before and after is the same octave or fifth; the style avoids them because two voices then sound like one"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "names the doubled note"
+  },
+  "choose": {
+   "claim": "produce",
+   "does": "chooses the version this style likes first"
+  },
+  "fill": {
+   "claim": "produce",
+   "does": "finds the missing note for the last voice"
+  },
+  "par": {
+   "claim": "explain",
+   "does": "says whether two lines run in parallel octaves or fifths (find-the-error job)"
+  },
+  "argue": {
+   "claim": "transfer",
+   "does": "argues for and against one rule"
+  }
+ },
+ "errors": {
+  "names-another-chord-tone": {
+   "looks": "names another chord note",
+   "suggests": "may take the lowest or highest note for the doubled one",
+   "next": "cross out one of each letter; what is left over?"
+  },
+  "leaves-out-a-note": {
+   "looks": "chooses a version in which one chord note is missing",
+   "suggests": "may have looked at the doubled root only",
+   "next": "root, third and fifth must all be there"
+  },
+  "doubles-the-third": {
+   "looks": "chooses the version with two thirds",
+   "suggests": "may not have named the chord notes",
+   "next": "write R, 3 or 5 under each note"
+  },
+  "mixes-up-fifth-and-octave": {
+   "looks": "mixes up fifths and octaves",
+   "suggests": "may have misread a letter",
+   "next": "same letter: octave; five letters: fifth"
+  },
+  "overlooks-parallels": {
+   "looks": "does not see that the gap stays the same",
+   "suggests": "may look at one voice at a time",
+   "next": "measure the gap before and after"
+  },
+  "sees-parallels-everywhere": {
+   "looks": "calls two lines parallel that are not",
+   "suggests": "may think any move in the same direction counts",
+   "next": "measure the gap before and after"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-note-comes-twice",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "twice",
+    "groups": {
+     "r": "the root",
+     "t": "the third",
+     "f": "the fifth"
+    },
+    "items": [
+     {
+      "t": "C major. S C5, A E4, T G3, B C3",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "D minor. From the top: D4 – A3 – F3 – D3",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "C major. From the bottom: C3 – E4 – G4 – C5",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "G major. Soprano G4, alto B3; tenor D3, bass G2",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "E minor. Bass E2, tenor E4, alto G4, soprano B4",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A minor. S C5, A A4, T E4, B A2",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "C major. From the top: E5 – C5 – G4 – C3",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "G major. From the bottom: G2 – G3 – B3 – D4",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "F major. Soprano A4, alto F4; tenor C4, bass F2",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "C major. Bass C3, tenor C4, alto E4, soprano G4",
+      "g": "r",
+      "e": {
+       "t": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "C major. S E5, A G4, T E4, B C4",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "E minor. From the top: B4 – G4 – G3 – E2",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "D minor. From the bottom: D3 – A3 – F4 – F5",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "E minor. Soprano B4, alto G4; tenor G3, bass E3",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "F major. Bass F3, tenor A3, alto A4, soprano C5",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "D minor. S F5, A A4, T F4, B D3",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "F major. From the top: A4 – A3 – C3 – F2",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "G major. From the bottom: G3 – B3 – B4 – D5",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "D minor. Soprano A4, alto F4; tenor F3, bass D3",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "E minor. Bass E2, tenor B3, alto G4, soprano G5",
+      "g": "t",
+      "e": {
+       "r": "names-another-chord-tone",
+       "f": "names-another-chord-tone"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "E minor. S B4, A B3, T G3, B E3",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "E minor. From the top: G5 – B4 – B3 – E3",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "C major. From the bottom: C4 – E4 – G4 – G5",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "E minor. Soprano B4, alto G4; tenor B3, bass E2",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "E minor. Bass E2, tenor B3, alto B4, soprano G5",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A minor. S E5, A C5, T E4, B A3",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "F major. From the top: C5 – A4 – C4 – F3",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "G major. From the bottom: G2 – D3 – B3 – D4",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A minor. Soprano E5, alto E4; tenor C4, bass A3",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "G major. Bass G2, tenor B3, alto D4, soprano D5",
+      "g": "f",
+      "e": {
+       "r": "names-another-chord-tone",
+       "t": "names-another-chord-tone"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-usual-version",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "usual",
+    "items": [
+     {
+      "id": "i1",
+      "a": "B4 E4 G3 E3",
+      "no": {
+       "B4 G4 G3 E3": "doubles-the-third",
+       "B4 E4 B3 E3": "leaves-out-a-note"
+      },
+      "show": "E minor: E G B. Bass on E3, soprano on B4. From soprano to bass:"
+     },
+     {
+      "id": "i2",
+      "a": "A4 E4 C4 A2",
+      "no": {
+       "A4 C4 C3 A2": "doubles-the-third",
+       "A4 A3 E3 A2": "leaves-out-a-note"
+      },
+      "show": "A minor: A C E. Bass on A2, soprano on A4, first chord of a hymn. From soprano to bass:"
+     },
+     {
+      "id": "i3",
+      "a": "F5 A4 C4 F3",
+      "no": {
+       "F5 A4 A3 F3": "doubles-the-third",
+       "F5 C5 F4 F3": "leaves-out-a-note"
+      },
+      "show": "F major: F A C. Bass on F3, soprano on F5, in the middle of a verse. From soprano to bass:"
+     },
+     {
+      "id": "i4",
+      "a": "G5 B4 D4 G2",
+      "no": {
+       "G5 B4 B3 G2": "doubles-the-third",
+       "G5 G4 G3 G2": "leaves-out-a-note"
+      },
+      "show": "G major: G B D. Bass on G2, soprano on G5, a long chord. From soprano to bass:"
+     },
+     {
+      "id": "i5",
+      "a": "E5 B4 G4 E2",
+      "no": {
+       "E5 G4 G3 E2": "doubles-the-third",
+       "E5 E4 E3 E2": "leaves-out-a-note"
+      },
+      "show": "E minor: E G B. Bass on E2, soprano on E5. From soprano to bass:"
+     },
+     {
+      "id": "i6",
+      "a": "C5 A4 F4 F3",
+      "no": {
+       "C5 A4 A3 F3": "doubles-the-third",
+       "C5 F4 C4 F3": "leaves-out-a-note"
+      },
+      "show": "F major: F A C. Bass on F3, soprano on C5, first chord of a hymn. From soprano to bass:"
+     },
+     {
+      "id": "i7",
+      "a": "B4 D4 G3 G2",
+      "no": {
+       "B4 D4 B3 G2": "doubles-the-third",
+       "B4 G4 G3 G2": "leaves-out-a-note"
+      },
+      "show": "G major: G B D. Bass on G2, soprano on B4, in the middle of a verse. From soprano to bass:"
+     },
+     {
+      "id": "i8",
+      "a": "D5 G4 B3 G3",
+      "no": {
+       "D5 B4 B3 G3": "doubles-the-third",
+       "D5 G4 D4 G3": "leaves-out-a-note"
+      },
+      "show": "G major: G B D. Bass on G3, soprano on D5, a long chord. From soprano to bass:"
+     },
+     {
+      "id": "i9",
+      "a": "D5 F4 A3 D3",
+      "no": {
+       "D5 F4 F3 D3": "doubles-the-third",
+       "D5 A4 A3 D3": "leaves-out-a-note"
+      },
+      "show": "D minor: D F A. Bass on D3, soprano on D5. From soprano to bass:"
+     },
+     {
+      "id": "i10",
+      "a": "C5 G4 E4 C3",
+      "no": {
+       "C5 E4 E3 C3": "doubles-the-third",
+       "C5 G4 G3 C3": "leaves-out-a-note"
+      },
+      "show": "C major: C E G. Bass on C3, soprano on C5, first chord of a hymn. From soprano to bass:"
+     },
+     {
+      "id": "i11",
+      "a": "A4 C4 F3 F2",
+      "no": {
+       "A4 A3 C3 F2": "doubles-the-third",
+       "A4 F4 F3 F2": "leaves-out-a-note"
+      },
+      "show": "F major: F A C. Bass on F2, soprano on A4, in the middle of a verse. From soprano to bass:"
+     },
+     {
+      "id": "i12",
+      "a": "E5 A4 C4 A2",
+      "no": {
+       "E5 C5 C4 A2": "doubles-the-third",
+       "E5 A4 A3 A2": "leaves-out-a-note"
+      },
+      "show": "A minor: A C E. Bass on A2, soprano on E5, a long chord. From soprano to bass:"
+     },
+     {
+      "id": "i13",
+      "a": "C5 E4 A3 A2",
+      "no": {
+       "C5 A4 C4 A2": "doubles-the-third",
+       "C5 A4 A3 A2": "leaves-out-a-note"
+      },
+      "show": "A minor: A C E. Bass on A2, soprano on C5. From soprano to bass:"
+     },
+     {
+      "id": "i14",
+      "a": "F5 A4 D4 D3",
+      "no": {
+       "F5 D5 F4 D3": "doubles-the-third",
+       "F5 D5 D4 D3": "leaves-out-a-note"
+      },
+      "show": "D minor: D F A. Bass on D3, soprano on F5, first chord of a hymn. From soprano to bass:"
+     },
+     {
+      "id": "i15",
+      "a": "E5 B4 G4 E3",
+      "no": {
+       "E5 G4 G3 E3": "doubles-the-third",
+       "E5 B4 B3 E3": "leaves-out-a-note"
+      },
+      "show": "E minor: E G B. Bass on E3, soprano on E5, in the middle of a verse. From soprano to bass:"
+     },
+     {
+      "id": "i16",
+      "a": "G4 E4 C4 C3",
+      "no": {
+       "G4 E4 E3 C3": "doubles-the-third",
+       "G4 C4 G3 C3": "leaves-out-a-note"
+      },
+      "show": "C major: C E G. Bass on C3, soprano on G4, a long chord. From soprano to bass:"
+     },
+     {
+      "id": "i17",
+      "a": "C5 A4 F4 F2",
+      "no": {
+       "C5 A4 A3 F2": "doubles-the-third",
+       "C5 F4 C4 F2": "leaves-out-a-note"
+      },
+      "show": "F major: F A C. Bass on F2, soprano on C5. From soprano to bass:"
+     },
+     {
+      "id": "i18",
+      "a": "F5 A4 C4 F2",
+      "no": {
+       "F5 A4 A3 F2": "doubles-the-third",
+       "F5 C5 F4 F2": "leaves-out-a-note"
+      },
+      "show": "F major: F A C. Bass on F2, soprano on F5, first chord of a hymn. From soprano to bass:"
+     },
+     {
+      "id": "i19",
+      "a": "D5 G4 B3 G2",
+      "no": {
+       "D5 B4 B3 G2": "doubles-the-third",
+       "D5 G4 D4 G2": "leaves-out-a-note"
+      },
+      "show": "G major: G B D. Bass on G2, soprano on D5, in the middle of a verse. From soprano to bass:"
+     },
+     {
+      "id": "i20",
+      "a": "E5 C5 G4 C3",
+      "no": {
+       "E5 E4 G3 C3": "doubles-the-third",
+       "E5 C5 C4 C3": "leaves-out-a-note"
+      },
+      "show": "C major: C E G. Bass on C3, soprano on E5, a long chord. From soprano to bass:"
+     },
+     {
+      "id": "i21",
+      "a": "G5 B4 D4 G3",
+      "no": {
+       "G5 B4 B3 G3": "doubles-the-third",
+       "G5 D5 D4 G3": "leaves-out-a-note"
+      },
+      "show": "G major: G B D. Bass on G3, soprano on G5. From soprano to bass:"
+     },
+     {
+      "id": "i22",
+      "a": "E4 A3 C3 A2",
+      "no": {
+       "E4 C4 C3 A2": "doubles-the-third",
+       "E4 A3 E3 A2": "leaves-out-a-note"
+      },
+      "show": "A minor: A C E. Bass on A2, soprano on E4, first chord of a hymn. From soprano to bass:"
+     },
+     {
+      "id": "i23",
+      "a": "B4 E4 G3 E2",
+      "no": {
+       "B4 G4 G3 E2": "doubles-the-third",
+       "B4 E4 E3 E2": "leaves-out-a-note"
+      },
+      "show": "E minor: E G B. Bass on E2, soprano on B4, in the middle of a verse. From soprano to bass:"
+     },
+     {
+      "id": "i24",
+      "a": "A4 F4 D4 D3",
+      "no": {
+       "A4 F4 F3 D3": "doubles-the-third",
+       "A4 D4 A3 D3": "leaves-out-a-note"
+      },
+      "show": "D minor: D F A. Bass on D3, soprano on A4, a long chord. From soprano to bass:"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-last-voice",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "last",
+    "items": [
+     {
+      "id": "i1",
+      "a": "G",
+      "no": {
+       "E": "names-another-chord-tone",
+       "B": "names-another-chord-tone"
+      },
+      "show": "E minor (E G B), root position. So far: B3, E3, E2. Soprano: ?"
+     },
+     {
+      "id": "i2",
+      "a": "E",
+      "no": {
+       "G": "doubles-the-third",
+       "B": "names-another-chord-tone"
+      },
+      "show": "E minor (E G B), root position. So far: B4, G3, E2. Alto: ?"
+     },
+     {
+      "id": "i3",
+      "a": "F",
+      "no": {
+       "D": "names-another-chord-tone",
+       "A": "names-another-chord-tone"
+      },
+      "show": "D minor (D F A), root position. So far: D4, A3, D3. Tenor: ?"
+     },
+     {
+      "id": "i4",
+      "a": "B",
+      "no": {
+       "G": "names-another-chord-tone",
+       "D": "names-another-chord-tone"
+      },
+      "show": "G major (G B D), root position. So far: G4, D4, G2. Soprano: ?"
+     },
+     {
+      "id": "i5",
+      "a": "F",
+      "no": {
+       "A": "doubles-the-third",
+       "C": "names-another-chord-tone"
+      },
+      "show": "F major (F A C), root position. So far: C5, A3, F3. Alto: ?"
+     },
+     {
+      "id": "i6",
+      "a": "E",
+      "no": {
+       "C": "names-another-chord-tone",
+       "G": "names-another-chord-tone"
+      },
+      "show": "C major (C E G), root position. So far: G5, C5, C3. Tenor: ?"
+     },
+     {
+      "id": "i7",
+      "a": "A",
+      "no": {
+       "D": "names-another-chord-tone",
+       "F": "doubles-the-third"
+      },
+      "show": "D minor (D F A), root position. So far: F4, D4, D3. Soprano: ?"
+     },
+     {
+      "id": "i8",
+      "a": "A",
+      "no": {
+       "D": "names-another-chord-tone",
+       "F": "doubles-the-third"
+      },
+      "show": "D minor (D F A), root position. So far: D4, F3, D3. Alto: ?"
+     },
+     {
+      "id": "i9",
+      "a": "E",
+      "no": {
+       "A": "names-another-chord-tone",
+       "C": "doubles-the-third"
+      },
+      "show": "A minor (A C E), root position. So far: C5, A4, A2. Tenor: ?"
+     },
+     {
+      "id": "i10",
+      "a": "C",
+      "no": {
+       "F": "names-another-chord-tone",
+       "A": "doubles-the-third"
+      },
+      "show": "F major (F A C), root position. So far: A3, F3, F2. Soprano: ?"
+     },
+     {
+      "id": "i11",
+      "a": "G",
+      "no": {
+       "E": "names-another-chord-tone",
+       "B": "names-another-chord-tone"
+      },
+      "show": "E minor (E G B), root position. So far: E5, B3, E2. Alto: ?"
+     },
+     {
+      "id": "i12",
+      "a": "D",
+      "no": {
+       "G": "names-another-chord-tone",
+       "B": "doubles-the-third"
+      },
+      "show": "G major (G B D), root position. So far: B4, G4, G3. Tenor: ?"
+     },
+     {
+      "id": "i13",
+      "a": "C",
+      "no": {
+       "A": "names-another-chord-tone",
+       "E": "names-another-chord-tone"
+      },
+      "show": "A minor (A C E), root position. So far: A3, E3, A2. Soprano: ?"
+     },
+     {
+      "id": "i14",
+      "a": "E",
+      "no": {
+       "C": "names-another-chord-tone",
+       "G": "names-another-chord-tone"
+      },
+      "show": "C major (C E G), root position. So far: C5, G3, C3. Alto: ?"
+     },
+     {
+      "id": "i15",
+      "a": "A",
+      "no": {
+       "F": "names-another-chord-tone",
+       "C": "names-another-chord-tone"
+      },
+      "show": "F major (F A C), root position. So far: C5, F4, F2. Tenor: ?"
+     },
+     {
+      "id": "i16",
+      "a": "F",
+      "no": {
+       "A": "doubles-the-third",
+       "C": "names-another-chord-tone"
+      },
+      "show": "F major (F A C), root position. So far: A4, C4, F3. Soprano: ?"
+     },
+     {
+      "id": "i17",
+      "a": "C",
+      "no": {
+       "A": "names-another-chord-tone",
+       "E": "names-another-chord-tone"
+      },
+      "show": "A minor (A C E), root position. So far: A4, E3, A2. Alto: ?"
+     },
+     {
+      "id": "i18",
+      "a": "G",
+      "no": {
+       "E": "names-another-chord-tone",
+       "B": "names-another-chord-tone"
+      },
+      "show": "E minor (E G B), root position. So far: B4, E4, E2. Tenor: ?"
+     },
+     {
+      "id": "i19",
+      "a": "E",
+      "no": {
+       "G": "doubles-the-third",
+       "B": "names-another-chord-tone"
+      },
+      "show": "E minor (E G B), root position. So far: B3, G3, E2. Soprano: ?"
+     },
+     {
+      "id": "i20",
+      "a": "C",
+      "no": {
+       "E": "doubles-the-third",
+       "G": "names-another-chord-tone"
+      },
+      "show": "C major (C E G), root position. So far: G5, E4, C4. Alto: ?"
+     },
+     {
+      "id": "i21",
+      "a": "F",
+      "no": {
+       "A": "doubles-the-third",
+       "C": "names-another-chord-tone"
+      },
+      "show": "F major (F A C), root position. So far: C4, A3, F2. Tenor: ?"
+     },
+     {
+      "id": "i22",
+      "a": "B",
+      "no": {
+       "E": "names-another-chord-tone",
+       "G": "doubles-the-third"
+      },
+      "show": "E minor (E G B), root position. So far: G4, E4, E3. Soprano: ?"
+     },
+     {
+      "id": "i23",
+      "a": "G",
+      "no": {
+       "B": "doubles-the-third",
+       "D": "names-another-chord-tone"
+      },
+      "show": "G major (G B D), root position. So far: D5, B3, G2. Alto: ?"
+     },
+     {
+      "id": "i24",
+      "a": "B",
+      "no": {
+       "E": "names-another-chord-tone",
+       "G": "doubles-the-third"
+      },
+      "show": "E minor (E G B), root position. So far: G4, E4, E3. Tenor: ?"
+     },
+     {
+      "id": "i25",
+      "a": "D",
+      "no": {
+       "F": "doubles-the-third",
+       "A": "names-another-chord-tone"
+      },
+      "show": "D minor (D F A), root position. So far: F4, A3, D3. Soprano: ?"
+     },
+     {
+      "id": "i26",
+      "a": "G",
+      "no": {
+       "C": "names-another-chord-tone",
+       "E": "doubles-the-third"
+      },
+      "show": "C major (C E G), root position. So far: C5, E4, C4. Alto: ?"
+     },
+     {
+      "id": "i27",
+      "a": "F",
+      "no": {
+       "A": "doubles-the-third",
+       "C": "names-another-chord-tone"
+      },
+      "show": "F major (F A C), root position. So far: C5, A4, F3. Tenor: ?"
+     },
+     {
+      "id": "i28",
+      "a": "B",
+      "no": {
+       "G": "names-another-chord-tone",
+       "D": "names-another-chord-tone"
+      },
+      "show": "G major (G B D), root position. So far: G4, D4, G3. Soprano: ?"
+     },
+     {
+      "id": "i29",
+      "a": "B",
+      "no": {
+       "G": "names-another-chord-tone",
+       "D": "names-another-chord-tone"
+      },
+      "show": "G major (G B D), root position. So far: D4, G3, G2. Alto: ?"
+     },
+     {
+      "id": "i30",
+      "a": "A",
+      "no": {
+       "F": "names-another-chord-tone",
+       "C": "names-another-chord-tone"
+      },
+      "show": "F major (F A C), root position. So far: F4, C4, F2. Tenor: ?"
+     }
+    ]
+   }
+  },
+  {
+   "id": "do-they-run-in-parallel",
+   "can": "par",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "par",
+    "groups": {
+     "o": "parallel octaves",
+     "f": "parallel fifths",
+     "n": "neither"
+    },
+    "items": [
+     {
+      "t": "Upper voice F5 to G5, lower voice F3 to G3",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Soprano: C5, then D5. Bass: C2, then D2.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Soprano: E5, then D5. Bass: E3, then D3.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Tenor G3 – B3, soprano G4 – B4",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Upper voice C4 to F4, lower voice C2 to F2",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "First chord: E4 over E3. Next chord: A4 over A3.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "First chord: E5 over E2. Next chord: D5 over D2.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Upper voice G4 to F4, lower voice G3 to F3",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "First chord: C4 over C3. Next chord: E4 over E3.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Soprano: F4, then A4. Bass: F2, then A2.",
+      "g": "o",
+      "e": {
+       "f": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "First chord: D5 over G3. Next chord: E5 over A3.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Soprano: G4, then E4. Bass: C3, then A2.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Tenor A3 – E3, soprano E5 – B4",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Upper voice E5 to C5, lower voice A3 to F3",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "First chord: D4 over G2. Next chord: C4 over F2.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Tenor E3 – F3, soprano B4 – C5",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Upper voice A4 to B4, lower voice D2 to E2",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Soprano: G5, then E5. Bass: C4, then A3.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "First chord: G4 over C2. Next chord: C5 over F2.",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Tenor F3 – E3, soprano C5 – B4",
+      "g": "f",
+      "e": {
+       "o": "mixes-up-fifth-and-octave",
+       "n": "overlooks-parallels"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "First chord: A4 over C2. Next chord: B4 over D2.",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Tenor E3 – A2, soprano D5 – E5",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Upper voice F4 to C4, lower voice F2 to D2",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "First chord: E5 over E3. Next chord: E5 over E3.",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Tenor C4 – B3, soprano A4 – G4",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Upper voice D5 to C5, lower voice F2 to C2",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Soprano: G4, then E4. Bass: C3, then B2.",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Soprano: B4, then B4. Bass: B3, then B3.",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Tenor A3 – G3, soprano F4 – E4",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Upper voice A4 to G4, lower voice C3 to G3",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Soprano: E4, then A4. Bass: E3, then B3.",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Tenor C4 – C4, soprano G4 – G4",
+      "g": "n",
+      "e": {
+       "o": "sees-parallels-everywhere",
+       "f": "sees-parallels-everywhere"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "defend-the-rule-attack-the-rule",
+   "can": "argue",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "do not double the leading tone",
+      "a": "both copies want to go up to the home note, and then two voices move in octaves",
+      "b": "in a brass band or a folk choir, many players may share that note, and nobody minds"
+     },
+     {
+      "r": "double the root in root position",
+      "a": "the chord stands firm, and the other voices find short ways to the next chord",
+      "b": "sometimes a smoother line is worth a doubled fifth, or even a doubled third"
+     },
+     {
+      "r": "no parallel fifths between two voices",
+      "a": "four voices should sound like four people, not like three",
+      "b": "in rock guitar and in early medieval organum, parallel fifths are the very sound people want"
+     }
+    ]
+   },
+   "materials": "paper; a partner if you like",
+   "setup": "the rule of the style: {r}",
+   "ask": "write the reason for it as its best defender would: {a} | write the case against it, for another music: {b} | find or invent four voices that keep the rule and four that break it, and write note names | say what a listener or a reader of the notes could notice | close with one sentence: in music that wants ..., this rule helps; in music that wants ..., it does not",
+   "watch": [
+    {
+     "see": "you write: it is forbidden",
+     "means": "by whom, and for what music?",
+     "next": "name the style and the aim"
+    },
+    {
+     "see": "your example breaks another rule as well",
+     "means": "then you cannot tell which one matters",
+     "next": "change one voice only"
+    },
+    {
+     "see": "you say rules kill music",
+     "means": "a rule can also be a tool for one sound",
+     "next": "write down what the rule makes easy"
+    },
+    {
+     "see": "you defend one side much better",
+     "means": "you may have started from your taste",
+     "next": "give the weaker side one more example"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "doubling in diminished chords": "later page",
+  "which version sounds best": "depends on what comes before and after"
+ },
+ "sources": [
+  "https://musictheory.pugetsound.edu/mt21c/SummaryOfDoublingRules.html",
+  "https://musictheory.pugetsound.edu/mt21c/RulesOfMelody.html",
+  "https://uq.pressbooks.pub/music-theory/?p=1092 (summary only)"
+ ],
+ "lines": {
+  "twice": "four voices sing a triad: which chord note is doubled?",
+  "twice.r": "the note the chord is named after",
+  "twice.t": "the middle note of the stack",
+  "twice.f": "the top note of the stack",
+  "twice.w1": "C major is C E G; C comes twice",
+  "twice.w2": "D minor is D F A; D comes twice",
+  "twice.w3": "C major is C E G; C comes twice",
+  "twice.w4": "G major is G B D; G comes twice",
+  "twice.w5": "E minor is E G B; E comes twice",
+  "twice.w6": "A minor is A C E; A comes twice",
+  "twice.w7": "C major is C E G; C comes twice",
+  "twice.w8": "G major is G B D; G comes twice",
+  "twice.w9": "F major is F A C; F comes twice",
+  "twice.w10": "C major is C E G; C comes twice",
+  "twice.w11": "C major is C E G; E comes twice",
+  "twice.w12": "E minor is E G B; G comes twice",
+  "twice.w13": "D minor is D F A; F comes twice",
+  "twice.w14": "E minor is E G B; G comes twice",
+  "twice.w15": "F major is F A C; A comes twice",
+  "twice.w16": "D minor is D F A; F comes twice",
+  "twice.w17": "F major is F A C; A comes twice",
+  "twice.w18": "G major is G B D; B comes twice",
+  "twice.w19": "D minor is D F A; F comes twice",
+  "twice.w20": "E minor is E G B; G comes twice",
+  "twice.w21": "E minor is E G B; B comes twice",
+  "twice.w22": "E minor is E G B; B comes twice",
+  "twice.w23": "C major is C E G; G comes twice",
+  "twice.w24": "E minor is E G B; B comes twice",
+  "twice.w25": "E minor is E G B; B comes twice",
+  "twice.w26": "A minor is A C E; E comes twice",
+  "twice.w27": "F major is F A C; C comes twice",
+  "twice.w28": "G major is G B D; D comes twice",
+  "twice.w29": "A minor is A C E; E comes twice",
+  "twice.w30": "G major is G B D; D comes twice",
+  "usual.i1": "which version would a textbook of this style put first?",
+  "usual.i1.why": "B4 E4 G3 E3: E twice, G and B once",
+  "usual.i2": "root position: which version doubles the root and still has all three notes?",
+  "usual.i2.why": "A4 E4 C4 A2: A twice, C and E once",
+  "usual.i3": "a student of Bach’s chorales looks for the usual version: which one is it?",
+  "usual.i3.why": "F5 A4 C4 F3: F twice, A and C once",
+  "usual.i4": "which version is complete and does not double the third?",
+  "usual.i4.why": "G5 B4 D4 G2: G twice, B and D once; in C major the third B is the leading tone, one more reason not to double it",
+  "usual.i5": "which version would a textbook of this style put first?",
+  "usual.i5.why": "E5 B4 G4 E2: E twice, G and B once",
+  "usual.i6": "root position: which version doubles the root and still has all three notes?",
+  "usual.i6.why": "C5 A4 F4 F3: F twice, A and C once",
+  "usual.i7": "a student of Bach’s chorales looks for the usual version: which one is it?",
+  "usual.i7.why": "B4 D4 G3 G2: G twice, B and D once; in C major the third B is the leading tone, one more reason not to double it",
+  "usual.i8": "which version is complete and does not double the third?",
+  "usual.i8.why": "D5 G4 B3 G3: G twice, B and D once; in C major the third B is the leading tone, one more reason not to double it",
+  "usual.i9": "which version would a textbook of this style put first?",
+  "usual.i9.why": "D5 F4 A3 D3: D twice, F and A once",
+  "usual.i10": "root position: which version doubles the root and still has all three notes?",
+  "usual.i10.why": "C5 G4 E4 C3: C twice, E and G once",
+  "usual.i11": "a student of Bach’s chorales looks for the usual version: which one is it?",
+  "usual.i11.why": "A4 C4 F3 F2: F twice, A and C once",
+  "usual.i12": "which version is complete and does not double the third?",
+  "usual.i12.why": "E5 A4 C4 A2: A twice, C and E once",
+  "usual.i13": "which version would a textbook of this style put first?",
+  "usual.i13.why": "C5 E4 A3 A2: A twice, C and E once",
+  "usual.i14": "root position: which version doubles the root and still has all three notes?",
+  "usual.i14.why": "F5 A4 D4 D3: D twice, F and A once",
+  "usual.i15": "a student of Bach’s chorales looks for the usual version: which one is it?",
+  "usual.i15.why": "E5 B4 G4 E3: E twice, G and B once",
+  "usual.i16": "which version is complete and does not double the third?",
+  "usual.i16.why": "G4 E4 C4 C3: C twice, E and G once",
+  "usual.i17": "which version would a textbook of this style put first?",
+  "usual.i17.why": "C5 A4 F4 F2: F twice, A and C once",
+  "usual.i18": "root position: which version doubles the root and still has all three notes?",
+  "usual.i18.why": "F5 A4 C4 F2: F twice, A and C once",
+  "usual.i19": "a student of Bach’s chorales looks for the usual version: which one is it?",
+  "usual.i19.why": "D5 G4 B3 G2: G twice, B and D once; in C major the third B is the leading tone, one more reason not to double it",
+  "usual.i20": "which version is complete and does not double the third?",
+  "usual.i20.why": "E5 C5 G4 C3: C twice, E and G once",
+  "usual.i21": "which version would a textbook of this style put first?",
+  "usual.i21.why": "G5 B4 D4 G3: G twice, B and D once; in C major the third B is the leading tone, one more reason not to double it",
+  "usual.i22": "root position: which version doubles the root and still has all three notes?",
+  "usual.i22.why": "E4 A3 C3 A2: A twice, C and E once",
+  "usual.i23": "a student of Bach’s chorales looks for the usual version: which one is it?",
+  "usual.i23.why": "B4 E4 G3 E2: E twice, G and B once",
+  "usual.i24": "which version is complete and does not double the third?",
+  "usual.i24.why": "A4 F4 D4 D3: D twice, F and A once",
+  "last.i1": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i1.why": "the third is still missing",
+  "last.i2": "the last voice joins: which note does this style give it first?",
+  "last.i2.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i3": "one singer still has no note: which one is best here?",
+  "last.i3.why": "the third is still missing",
+  "last.i4": "a row of three is written: what does the fourth voice sing?",
+  "last.i4.why": "the third is still missing",
+  "last.i5": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i5.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i6": "the last voice joins: which note does this style give it first?",
+  "last.i6.why": "the third is still missing",
+  "last.i7": "one singer still has no note: which one is best here?",
+  "last.i7.why": "the fifth is still missing",
+  "last.i8": "a row of three is written: what does the fourth voice sing?",
+  "last.i8.why": "the fifth is still missing",
+  "last.i9": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i9.why": "the fifth is still missing",
+  "last.i10": "the last voice joins: which note does this style give it first?",
+  "last.i10.why": "the fifth is still missing",
+  "last.i11": "one singer still has no note: which one is best here?",
+  "last.i11.why": "the third is still missing",
+  "last.i12": "a row of three is written: what does the fourth voice sing?",
+  "last.i12.why": "the fifth is still missing",
+  "last.i13": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i13.why": "the third is still missing",
+  "last.i14": "the last voice joins: which note does this style give it first?",
+  "last.i14.why": "the third is still missing",
+  "last.i15": "one singer still has no note: which one is best here?",
+  "last.i15.why": "the third is still missing",
+  "last.i16": "a row of three is written: what does the fourth voice sing?",
+  "last.i16.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i17": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i17.why": "the third is still missing",
+  "last.i18": "the last voice joins: which note does this style give it first?",
+  "last.i18.why": "the third is still missing",
+  "last.i19": "one singer still has no note: which one is best here?",
+  "last.i19.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i20": "a row of three is written: what does the fourth voice sing?",
+  "last.i20.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i21": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i21.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i22": "the last voice joins: which note does this style give it first?",
+  "last.i22.why": "the fifth is still missing",
+  "last.i23": "one singer still has no note: which one is best here?",
+  "last.i23.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i24": "a row of three is written: what does the fourth voice sing?",
+  "last.i24.why": "the fifth is still missing",
+  "last.i25": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i25.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i26": "the last voice joins: which note does this style give it first?",
+  "last.i26.why": "the fifth is still missing",
+  "last.i27": "one singer still has no note: which one is best here?",
+  "last.i27.why": "root, third and fifth are there already, so the root comes twice",
+  "last.i28": "a row of three is written: what does the fourth voice sing?",
+  "last.i28.why": "the third is still missing",
+  "last.i29": "which note completes the triad, or doubles the root if nothing is missing?",
+  "last.i29.why": "the third is still missing",
+  "last.i30": "the last voice joins: which note does this style give it first?",
+  "last.i30.why": "the third is still missing",
+  "par": "two voices go from one chord to the next: do they run in parallel octaves or fifths?",
+  "par.o": "octave before, octave after, and both voices moved",
+  "par.f": "fifth before, fifth after, and both voices moved",
+  "par.n": "the gap changed, or it is another gap, or nobody moved",
+  "par.w1": "F5 over F3 is an octave, G5 over G3 is an octave, and both voices moved",
+  "par.w2": "C5 over C2 is an octave, D5 over D2 is an octave, and both voices moved",
+  "par.w3": "E5 over E3 is an octave, D5 over D3 is an octave, and both voices moved",
+  "par.w4": "G4 over G3 is an octave, B4 over B3 is an octave, and both voices moved",
+  "par.w5": "C4 over C2 is an octave, F4 over F2 is an octave, and both voices moved",
+  "par.w6": "E4 over E3 is an octave, A4 over A3 is an octave, and both voices moved",
+  "par.w7": "E5 over E2 is an octave, D5 over D2 is an octave, and both voices moved",
+  "par.w8": "G4 over G3 is an octave, F4 over F3 is an octave, and both voices moved",
+  "par.w9": "C4 over C3 is an octave, E4 over E3 is an octave, and both voices moved",
+  "par.w10": "F4 over F2 is an octave, A4 over A2 is an octave, and both voices moved",
+  "par.w11": "D5 over G3 is a fifth, E5 over A3 is a fifth, and both voices moved",
+  "par.w12": "G4 over C3 is a fifth, E4 over A2 is a fifth, and both voices moved",
+  "par.w13": "E5 over A3 is a fifth, B4 over E3 is a fifth, and both voices moved",
+  "par.w14": "E5 over A3 is a fifth, C5 over F3 is a fifth, and both voices moved",
+  "par.w15": "D4 over G2 is a fifth, C4 over F2 is a fifth, and both voices moved",
+  "par.w16": "B4 over E3 is a fifth, C5 over F3 is a fifth, and both voices moved",
+  "par.w17": "A4 over D2 is a fifth, B4 over E2 is a fifth, and both voices moved",
+  "par.w18": "G5 over C4 is a fifth, E5 over A3 is a fifth, and both voices moved",
+  "par.w19": "G4 over C2 is a fifth, C5 over F2 is a fifth, and both voices moved",
+  "par.w20": "C5 over F3 is a fifth, B4 over E3 is a fifth, and both voices moved",
+  "par.w21": "A4 over C2 is a sixth, B4 over D2 is a sixth: parallel, but neither octaves nor fifths",
+  "par.w22": "D5 over E3 is a seventh, E5 over A2 is a fifth",
+  "par.w23": "F4 over F2 is an octave, C4 over D2 is a seventh",
+  "par.w24": "E5 over E3 is an octave, E5 over E3 is an octave, but nobody moved",
+  "par.w25": "A4 over C4 is a sixth, G4 over B3 is a sixth: parallel, but neither octaves nor fifths",
+  "par.w26": "D5 over F2 is a sixth, C5 over C2 is an octave",
+  "par.w27": "G4 over C3 is a fifth, E4 over B2 is a fourth",
+  "par.w28": "B4 over B3 is an octave, B4 over B3 is an octave, but nobody moved",
+  "par.w29": "F4 over A3 is a sixth, E4 over G3 is a sixth: parallel, but neither octaves nor fifths",
+  "par.w30": "A4 over C3 is a sixth, G4 over G3 is an octave",
+  "par.w31": "E4 over E3 is an octave, A4 over B3 is a seventh",
+  "par.w32": "G4 over C4 is a fifth, G4 over C4 is a fifth, but nobody moved"
+ }
+}

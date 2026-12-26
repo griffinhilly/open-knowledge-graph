@@ -1,0 +1,1205 @@
+{
+ "topic": "risk-tolerance-personal-assessment",
+ "learner": "self",
+ "understand": {
+  "two": "two questions: willing (how much up and down a person can stand) and able (how much loss their life can carry)",
+  "able": "able depends on time until the money is needed, reserves, income and who depends on it",
+  "less": "if the two differ, the smaller one sets the limit",
+  "math": "after a loss of 50% it takes a gain of 100% to be back",
+  "form": "a questionnaire is a start; mood and the last weeks on the market color the answers",
+  "move": "both change with life",
+  "no": "more risk does not promise more gain; it only makes it possible; a careful person is not a coward"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells willing from able"
+  },
+  "fall": {
+   "claim": "produce",
+   "does": "turns a fall in percent into dollars and back"
+  },
+  "limit": {
+   "claim": "explain",
+   "does": "finds what sets the limit in a story"
+  },
+  "ask": {
+   "claim": "transfer",
+   "does": "writes and tests a better questionnaire"
+  }
+ },
+ "errors": {
+  "willingorable-as-w": {
+   "looks": "puts something else under \"how willing the person is\"",
+   "suggests": "may take a fact of life for a feeling",
+   "next": "would another person in the same life say it differently?"
+  },
+  "willingorable-as-a": {
+   "looks": "puts something else under \"how able the person is\"",
+   "suggests": "may take a feeling for a fact of life",
+   "next": "would it stay true if the person felt braver?"
+  },
+  "willingorable-as-n": {
+   "looks": "puts something else under \"nothing about risk\"",
+   "suggests": "may think that it has nothing to do with loss",
+   "next": "does it help to say how much loss is possible?"
+  },
+  "same-percent-back": {
+   "looks": "thinks the same percent brings it back",
+   "suggests": "down and up by the same percent may look alike",
+   "next": "the way up starts from a smaller sum"
+  },
+  "percent-as-dollars": {
+   "looks": "takes the percent for dollars",
+   "suggests": "may have read past the sign",
+   "next": "so many of each hundred"
+  },
+  "gives-the-loss": {
+   "looks": "gives what is lost and not what is left",
+   "suggests": "may have stopped early",
+   "next": "take it off"
+  },
+  "gives-what-is-left": {
+   "looks": "gives what is left and not what is missing",
+   "suggests": "may have mixed up what is left and what is missing",
+   "next": "how much is missing until the goal?"
+  },
+  "ignores-the-fall": {
+   "looks": "counts as if nothing had fallen",
+   "suggests": "may have missed a line",
+   "next": "take the fall off first"
+  },
+  "goes-by-the-feeling": {
+   "looks": "lets the braver voice decide",
+   "suggests": "courage sounds convincing",
+   "next": "what would the loss do next month?"
+  },
+  "goes-by-the-means": {
+   "looks": "looks only at time and reserves",
+   "suggests": "numbers may look firm",
+   "next": "what is the money for, and will the person hold on in a fall?"
+  },
+  "risk-pays-for-sure": {
+   "looks": "thinks that more risk brings more for certain",
+   "suggests": "often heard on the web",
+   "next": "then it would be no risk"
+  },
+  "form-knows-all": {
+   "looks": "takes the result of a form as fixed",
+   "suggests": "a number or a rule may look exact",
+   "next": "what does it leave out about this person?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "willing-or-able",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "willingorable",
+    "groups": {
+     "w": "how willing the person is",
+     "a": "how able the person is",
+     "n": "nothing about risk"
+    },
+    "items": [
+     {
+      "t": "“When prices fall, I do not sleep.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I like a gamble; losing does not bother me.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I look at the account ten times a day and get nervous.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“A loss of ten dollars spoils my week.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“Ups and downs are like weather to me.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I would rather have little and sure than much and maybe.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“My sister laughs about a loss; I could not.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“Last time it fell, I stayed calm.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I would lie awake if it dropped by a tenth.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“A bad month makes me curious, not afraid.”",
+      "g": "w",
+      "e": {
+       "a": "willingorable-as-a",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I need the money for the rent in March.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“Three children live on my pay.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I will not touch it for thirty years.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I have six months of costs in a separate account.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“My job could end this summer.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“This is all that I have.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“My pension covers every bill; this is extra.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“The hospital wants 4,000 dollars by June.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“I have to pay for the course in ten weeks.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“Nobody depends on my pay.”",
+      "g": "a",
+      "e": {
+       "w": "willingorable-as-w",
+       "n": "willingorable-as-n"
+      }
+     },
+     {
+      "t": "“My bank is on Main Street.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“I opened the account on a Tuesday.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“The card is blue.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“I read about shares in a newspaper.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“My password has twelve characters.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“The app shows the numbers in green and red.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“My adviser is called Mr. Holt.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“The yearly letter has eight pages.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“The form has two pages.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     },
+     {
+      "t": "“I chose a bank with a parking lot.”",
+      "g": "n",
+      "e": {
+       "w": "willingorable-as-w",
+       "a": "willingorable-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "down-and-back-up",
+   "can": "fall",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "downandbackup",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An invented fund holds $2,400 of Ray's money. It falls by 15%.",
+      "a": "$2,040",
+      "no": {
+       "$2,385": "percent-as-dollars",
+       "$2,760": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An invented fund: $2,900. In the first year it falls by 40%, in the second it rises by 10%.",
+      "a": "$1,914",
+      "no": {
+       "$3,190": "ignores-the-fall",
+       "$2,870": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "$3,900 fall by 50%, to $1,950.",
+      "a": "100%",
+      "no": {
+       "50%": "same-percent-back",
+       "25%": "same-percent-back"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An invented fund: $400. In the first year it falls by 50%, in the second it rises by 20%.",
+      "a": "$240",
+      "no": {
+       "$480": "ignores-the-fall",
+       "$370": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ray needs $1,120 in May. His $800 are in an invented fund. In April it falls by 10%.",
+      "a": "$400",
+      "no": {
+       "$320": "ignores-the-fall",
+       "$720": "gives-what-is-left"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An invented fund: $2,400. In the first year it falls by 10%, in the second it rises by 40%.",
+      "a": "$3,024",
+      "no": {
+       "$3,360": "ignores-the-fall",
+       "$2,430": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "$2,000 fall by 50%, to $1,000.",
+      "a": "100%",
+      "no": {
+       "50%": "same-percent-back",
+       "25%": "same-percent-back"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An invented fund: $700. In the first year it falls by 20%, in the second it rises by 40%.",
+      "a": "$784",
+      "no": {
+       "$980": "ignores-the-fall",
+       "$720": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An invented fund holds $5,900 of Ray's money. It falls by 30%.",
+      "a": "$4,130",
+      "no": {
+       "$1,770": "gives-the-loss",
+       "$5,870": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "An invented fund: $1,600. In the first year it falls by 10%, in the second it rises by 40%.",
+      "a": "$2,016",
+      "no": {
+       "$2,080": "same-percent-back",
+       "$2,240": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "$2,800 fall by 50%, to $1,400.",
+      "a": "100%",
+      "no": {
+       "50%": "same-percent-back",
+       "25%": "same-percent-back"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An invented fund: $2,700. In the first year it falls by 10%, in the second it rises by 20%.",
+      "a": "$2,916",
+      "no": {
+       "$3,240": "ignores-the-fall",
+       "$2,710": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "An invented fund holds $2,500 of Ray's money. It falls by 30%.",
+      "a": "$1,750",
+      "no": {
+       "$2,500": "ignores-the-fall",
+       "$3,250": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An invented fund: $1,100. In the first year it falls by 30%, in the second it rises by 30%.",
+      "a": "$1,001",
+      "no": {
+       "$1,100": "same-percent-back",
+       "$1,430": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "$3,100 fall by 75%, to $775.",
+      "a": "300%",
+      "no": {
+       "75%": "same-percent-back",
+       "37%": "same-percent-back"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An invented fund: $800. In the first year it falls by 30%, in the second it rises by 30%.",
+      "a": "$728",
+      "no": {
+       "$800": "same-percent-back",
+       "$1,040": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ray needs $4,955 in May. His $5,300 are in an invented fund. In April it falls by 15%.",
+      "a": "$450",
+      "no": {
+       "$795": "gives-the-loss",
+       "$345": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An invented fund: $700. In the first year it falls by 10%, in the second it rises by 40%.",
+      "a": "$882",
+      "no": {
+       "$980": "ignores-the-fall",
+       "$730": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "$700 fall by 60%, to $280.",
+      "a": "150%",
+      "no": {
+       "60%": "same-percent-back",
+       "40%": "gives-what-is-left"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An invented fund: $1,200. In the first year it falls by 20%, in the second it rises by 20%.",
+      "a": "$1,152",
+      "no": {
+       "$1,440": "ignores-the-fall",
+       "$1,200": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An invented fund holds $5,600 of Ray's money. It falls by 15%.",
+      "a": "$4,760",
+      "no": {
+       "$840": "gives-the-loss",
+       "$5,585": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "An invented fund: $1,000. In the first year it falls by 10%, in the second it rises by 30%.",
+      "a": "$1,170",
+      "no": {
+       "$1,200": "same-percent-back",
+       "$1,300": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "$1,100 fall by 80%, to $220.",
+      "a": "400%",
+      "no": {
+       "80%": "same-percent-back",
+       "20%": "gives-what-is-left"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An invented fund: $4,000. In the first year it falls by 10%, in the second it rises by 20%.",
+      "a": "$4,320",
+      "no": {
+       "$4,800": "ignores-the-fall",
+       "$4,010": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An invented fund holds $3,900 of Ray's money. It falls by 10%.",
+      "a": "$3,510",
+      "no": {
+       "$3,890": "percent-as-dollars",
+       "$4,290": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "An invented fund: $1,900. In the first year it falls by 10%, in the second it rises by 10%.",
+      "a": "$1,881",
+      "no": {
+       "$1,900": "same-percent-back",
+       "$2,090": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "$3,400 fall by 60%, to $1,360.",
+      "a": "150%",
+      "no": {
+       "60%": "same-percent-back",
+       "40%": "gives-what-is-left"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "An invented fund: $3,000. In the first year it falls by 50%, in the second it rises by 50%.",
+      "a": "$2,250",
+      "no": {
+       "$4,500": "ignores-the-fall",
+       "$3,000": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An invented fund holds $1,700 of Ray's money. It falls by 40%.",
+      "a": "$1,020",
+      "no": {
+       "$680": "gives-the-loss",
+       "$1,660": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An invented fund: $2,500. In the first year it falls by 10%, in the second it rises by 30%.",
+      "a": "$2,925",
+      "no": {
+       "$3,250": "ignores-the-fall",
+       "$2,520": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "$2,300 fall by 75%, to $575.",
+      "a": "300%",
+      "no": {
+       "75%": "same-percent-back",
+       "37%": "same-percent-back"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "An invented fund: $900. In the first year it falls by 20%, in the second it rises by 10%.",
+      "a": "$792",
+      "no": {
+       "$890": "percent-as-dollars",
+       "$990": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "An invented fund holds $3,100 of Ray's money. It falls by 10%.",
+      "a": "$2,790",
+      "no": {
+       "$310": "gives-the-loss",
+       "$3,090": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "An invented fund: $3,100. In the first year it falls by 10%, in the second it rises by 30%.",
+      "a": "$3,627",
+      "no": {
+       "$3,720": "same-percent-back",
+       "$4,030": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "$3,500 fall by 20%, to $2,800.",
+      "a": "25%",
+      "no": {
+       "20%": "same-percent-back",
+       "80%": "gives-what-is-left"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "An invented fund: $3,500. In the first year it falls by 20%, in the second it rises by 30%.",
+      "a": "$3,640",
+      "no": {
+       "$4,550": "ignores-the-fall",
+       "$3,510": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Ray needs $5,000 in May. His $5,500 are in an invented fund. In April it falls by 10%.",
+      "a": "$50",
+      "no": {
+       "$4,950": "gives-what-is-left",
+       "$550": "gives-the-loss"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "An invented fund: $3,300. In the first year it falls by 50%, in the second it rises by 40%.",
+      "a": "$2,310",
+      "no": {
+       "$3,290": "percent-as-dollars",
+       "$4,620": "ignores-the-fall"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "$1,000 fall by 50%, to $500.",
+      "a": "100%",
+      "no": {
+       "50%": "same-percent-back",
+       "25%": "same-percent-back"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "An invented fund: $600. In the first year it falls by 30%, in the second it rises by 40%.",
+      "a": "$588",
+      "no": {
+       "$840": "ignores-the-fall",
+       "$610": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "An invented fund holds $400 of Ray's money. It falls by 20%.",
+      "a": "$320",
+      "no": {
+       "$380": "percent-as-dollars",
+       "$80": "gives-the-loss"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "An invented fund: $3,900. In the first year it falls by 10%, in the second it rises by 40%.",
+      "a": "$4,914",
+      "no": {
+       "$5,460": "ignores-the-fall",
+       "$3,930": "percent-as-dollars"
+      }
+     },
+     {
+      "id": "i43",
+      "show": "$3,900 fall by 20%, to $3,120.",
+      "a": "25%",
+      "no": {
+       "20%": "same-percent-back",
+       "80%": "gives-what-is-left"
+      }
+     },
+     {
+      "id": "i44",
+      "show": "An invented fund: $1,100. In the first year it falls by 30%, in the second it rises by 50%.",
+      "a": "$1,155",
+      "no": {
+       "$1,120": "percent-as-dollars",
+       "$1,650": "ignores-the-fall"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-sets-the-limit",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatsetsthelim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Pia's plan: money for a trip next summer, and she would mind if it had to wait a year. Her brother would not mind at all.",
+      "a": "how firm the date is",
+      "no": {
+       "how brave they are at heights": "goes-by-the-feeling",
+       "how old their bank is": "form-knows-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A fund rose by 12% last year. Dan writes: “12% next year too.”",
+      "a": "The past year promises nothing.",
+      "no": {
+       "It should be 24%, twice as much.": "risk-pays-for-sure",
+       "It rose, so it cannot fall now.": "risk-pays-for-sure"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Ivo loves risk. He needs the money for the rent in two months.",
+      "a": "the rent",
+      "no": {
+       "his love of risk": "goes-by-the-feeling",
+       "his age": "form-knows-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Greta has a large reserve and thirty years of time. At each fall she sells in fear.",
+      "a": "how she feels in a fall",
+      "no": {
+       "the thirty years": "goes-by-the-means",
+       "the size of her reserve": "goes-by-the-means"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A form says 7 of 10. Prices had risen for a year when Ned filled it in.",
+      "a": "to ask again in a bad month",
+      "no": {
+       "to trust the 7 for life": "form-knows-all",
+       "to add 3, for he is young": "form-knows-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“More risk means more gain.”",
+      "a": "the word “perhaps”",
+      "no": {
+       "the word “always”": "risk-pays-for-sure",
+       "the name of a fund": "risk-pays-for-sure"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two sisters, same age, same pay. One has twins.",
+      "a": "how much loss their lives can carry",
+      "no": {
+       "how brave they are, for certain": "goes-by-the-feeling",
+       "nothing, age and pay decide": "form-knows-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Money for a course that begins in ten months.",
+      "a": "the short time",
+      "no": {
+       "the good mood on the market": "risk-pays-for-sure",
+       "the price of the last course": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Omar's father says: “Our family has no fear.”",
+      "a": "nothing for sure",
+      "no": {
+       "that he can carry any loss": "goes-by-the-feeling",
+       "that his limit is 100%": "form-knows-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ana lost her job in May. In April a form had said: high risk.",
+      "a": "think it through anew",
+      "no": {
+       "keep it, a form is a form": "form-knows-all",
+       "double it, to win back the pay": "risk-pays-for-sure"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“I could stand a loss of 30%.” Of 1,000 that is 300, of 80,000 it is 24,000.",
+      "a": "saying it in dollars",
+      "no": {
+       "saying it louder": "goes-by-the-feeling",
+       "rounding it to 25%": "form-knows-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Bea keeps all in savings and says: “I am a coward.” She needs the money next year.",
+      "a": "Her choice fits her time.",
+      "no": {
+       "She should be braver.": "goes-by-the-feeling",
+       "She is missing a sure gain.": "risk-pays-for-sure"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A friend tells what he won.",
+      "a": "what he lost",
+      "no": {
+       "how he spells his name": "goes-by-the-feeling",
+       "the day of the week": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Savings of a couple: he wants to dare much, she wants to dare little.",
+      "a": "talk about what the money is for",
+      "no": {
+       "follow him, he is surer": "goes-by-the-feeling",
+       "split it, and never talk of it": "form-knows-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Very careful: Tom keeps money for his old age, in 40 years, in a jar.",
+      "a": "that prices rise",
+      "no": {
+       "that jars are out of fashion": "goes-by-the-feeling",
+       "none, a jar is safe": "goes-by-the-means"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The question on a form: “Do you want high gains?”",
+      "a": "Nearly everybody says yes.",
+      "no": {
+       "It has only five words in it.": "form-knows-all",
+       "Gains are never high.": "risk-pays-for-sure"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“At a fall of 20% I would buy more, for sure.” She has never seen a fall.",
+      "a": "less than what she once did",
+      "no": {
+       "as much as a signed contract": "form-knows-all",
+       "more than any experience": "goes-by-the-feeling"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A reserve for six months of costs, and beside it some extra money.",
+      "a": "the extra money",
+      "no": {
+       "the reserve": "goes-by-the-means",
+       "both the same": "goes-by-the-means"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rosa is willing: high. Able: low. Ben is willing: low. Able: high.",
+      "a": "For both, the lower one counts.",
+      "no": {
+       "For both, the higher one counts.": "goes-by-the-feeling",
+       "Both should take the middle.": "form-knows-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A seller says: “You are young, so you must take risks.”",
+      "a": "Age alone does not decide.",
+      "no": {
+       "Young people may own nothing.": "form-knows-all",
+       "Risk is only for old people.": "form-knows-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The same person: 30,000 from a sold car needed in a year, 2,000 for a far-off dream.",
+      "a": "Yes, one for each purpose.",
+      "no": {
+       "No, a person has one number.": "form-knows-all",
+       "No, the larger sum decides.": "goes-by-the-means"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A bad year is over. Kofi stayed calm and changed nothing.",
+      "a": "how he behaves in a real fall",
+      "no": {
+       "what next year will bring": "risk-pays-for-sure",
+       "that he cannot lose": "risk-pays-for-sure"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The adviser earns more if Lin chooses the riskier fund.",
+      "a": "The advice may lean that way.",
+      "no": {
+       "It makes the fund safer.": "risk-pays-for-sure",
+       "It lowers her own risk.": "risk-pays-for-sure"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“I got 9 of 10, better than you with 4.”",
+      "a": "It is not a score to win.",
+      "no": {
+       "4 is better than 9.": "form-knows-all",
+       "Both should be at 5.": "form-knows-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-form-that-asks-better",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Are you a brave person?",
+      "w": "Hal, 30, rent due each month, 200 dollars saved",
+      "k": "asks for a picture of oneself; better: a loss in dollars and a date"
+     },
+     {
+      "q": "Would you like to earn a lot?",
+      "w": "Inge, 52, two children in school, a safe job, a reserve of a year",
+      "k": "everybody says yes; better: what would you do if a third of it were gone?"
+     },
+     {
+      "q": "How long have you known about shares?",
+      "w": "Moe, 24, will need 5,000 in a year for a course",
+      "k": "knowing is not carrying; better: when is the money needed?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a poor question from a form: “{q}”\nan invented person: {w}",
+   "ask": "write what is poor about the question | write five better ones: two about willing, three about able; at least one with a loss in dollars | answer them as the invented person | write down what sets the limit | change one fact of that life and answer again | compare: {k}",
+   "watch": [
+    {
+     "see": "all your questions are about feelings",
+     "means": "these come to mind first",
+     "next": "ask: when is it needed? who lives on it? what is in reserve?"
+    },
+    {
+     "see": "your questions can be answered with a clear yes by everybody",
+     "means": "then they do not sort",
+     "next": "put in a price: a loss, a wait"
+    },
+    {
+     "see": "you wrote which investment the person should choose",
+     "means": "that is another question, and an adviser's",
+     "next": "stop at the limit"
+    },
+    {
+     "see": "you would like to answer for yourself",
+     "means": "you may, in thought",
+     "next": "no need to say or write what you or your family own"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "which investment fits": "no advice",
+  "questionnaires of real companies": "not named",
+  "why diversification helps": "topics on investing"
+ },
+ "sources": [
+  "https://www.finra.org/investors/insights/know-your-risk-tolerance"
+ ],
+ "lines": {
+  "willingorable": "what does this sentence tell about risk?",
+  "willingorable.w": "it is about feelings toward ups and downs",
+  "willingorable.a": "it is about time, reserves, income or people who depend on it",
+  "willingorable.n": "it touches neither feelings about loss nor what a loss would do",
+  "downandbackup.i1": "How many dollars are left?",
+  "downandbackup.i1.why": "15% of 2,400 is 360; 2,040 are left",
+  "downandbackup.i2": "How many dollars are there now?",
+  "downandbackup.i2.why": "after the fall 1,740; 10% of that is 174; together 1,914",
+  "downandbackup.i3": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i3.why": "1,950 are missing, and 1,950 are there: that is 100% of it",
+  "downandbackup.i4": "How many dollars are there now?",
+  "downandbackup.i4.why": "after the fall 200; 20% of that is 40; together 240",
+  "downandbackup.i5": "How many dollars are missing in May?",
+  "downandbackup.i5.why": "800 less 80 is 720; 1,120 less that is 400",
+  "downandbackup.i6": "How many dollars are there now?",
+  "downandbackup.i6.why": "after the fall 2,160; 40% of that is 864; together 3,024",
+  "downandbackup.i7": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i7.why": "1,000 are missing, and 1,000 are there: that is 100% of it",
+  "downandbackup.i8": "How many dollars are there now?",
+  "downandbackup.i8.why": "after the fall 560; 40% of that is 224; together 784",
+  "downandbackup.i9": "How many dollars are left?",
+  "downandbackup.i9.why": "30% of 5,900 is 1,770; 4,130 are left",
+  "downandbackup.i10": "How many dollars are there now?",
+  "downandbackup.i10.why": "after the fall 1,440; 40% of that is 576; together 2,016",
+  "downandbackup.i11": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i11.why": "1,400 are missing, and 1,400 are there: that is 100% of it",
+  "downandbackup.i12": "How many dollars are there now?",
+  "downandbackup.i12.why": "after the fall 2,430; 20% of that is 486; together 2,916",
+  "downandbackup.i13": "How many dollars are left?",
+  "downandbackup.i13.why": "30% of 2,500 is 750; 1,750 are left",
+  "downandbackup.i14": "How many dollars are there now?",
+  "downandbackup.i14.why": "after the fall 770; 30% of that is 231; together 1,001",
+  "downandbackup.i15": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i15.why": "2,325 are missing, and 775 are there: that is 300% of it",
+  "downandbackup.i16": "How many dollars are there now?",
+  "downandbackup.i16.why": "after the fall 560; 30% of that is 168; together 728",
+  "downandbackup.i17": "How many dollars are missing in May?",
+  "downandbackup.i17.why": "5,300 less 795 is 4,505; 4,955 less that is 450",
+  "downandbackup.i18": "How many dollars are there now?",
+  "downandbackup.i18.why": "after the fall 630; 40% of that is 252; together 882",
+  "downandbackup.i19": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i19.why": "420 are missing, and 280 are there: that is 150% of it",
+  "downandbackup.i20": "How many dollars are there now?",
+  "downandbackup.i20.why": "after the fall 960; 20% of that is 192; together 1,152",
+  "downandbackup.i21": "How many dollars are left?",
+  "downandbackup.i21.why": "15% of 5,600 is 840; 4,760 are left",
+  "downandbackup.i22": "How many dollars are there now?",
+  "downandbackup.i22.why": "after the fall 900; 30% of that is 270; together 1,170",
+  "downandbackup.i23": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i23.why": "880 are missing, and 220 are there: that is 400% of it",
+  "downandbackup.i24": "How many dollars are there now?",
+  "downandbackup.i24.why": "after the fall 3,600; 20% of that is 720; together 4,320",
+  "downandbackup.i25": "How many dollars are left?",
+  "downandbackup.i25.why": "10% of 3,900 is 390; 3,510 are left",
+  "downandbackup.i26": "How many dollars are there now?",
+  "downandbackup.i26.why": "after the fall 1,710; 10% of that is 171; together 1,881",
+  "downandbackup.i27": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i27.why": "2,040 are missing, and 1,360 are there: that is 150% of it",
+  "downandbackup.i28": "How many dollars are there now?",
+  "downandbackup.i28.why": "after the fall 1,500; 50% of that is 750; together 2,250",
+  "downandbackup.i29": "How many dollars are left?",
+  "downandbackup.i29.why": "40% of 1,700 is 680; 1,020 are left",
+  "downandbackup.i30": "How many dollars are there now?",
+  "downandbackup.i30.why": "after the fall 2,250; 30% of that is 675; together 2,925",
+  "downandbackup.i31": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i31.why": "1,725 are missing, and 575 are there: that is 300% of it",
+  "downandbackup.i32": "How many dollars are there now?",
+  "downandbackup.i32.why": "after the fall 720; 10% of that is 72; together 792",
+  "downandbackup.i33": "How many dollars are left?",
+  "downandbackup.i33.why": "10% of 3,100 is 310; 2,790 are left",
+  "downandbackup.i34": "How many dollars are there now?",
+  "downandbackup.i34.why": "after the fall 2,790; 30% of that is 837; together 3,627",
+  "downandbackup.i35": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i35.why": "700 are missing, and 2,800 are there: that is 25% of it",
+  "downandbackup.i36": "How many dollars are there now?",
+  "downandbackup.i36.why": "after the fall 2,800; 30% of that is 840; together 3,640",
+  "downandbackup.i37": "How many dollars are missing in May?",
+  "downandbackup.i37.why": "5,500 less 550 is 4,950; 5,000 less that is 50",
+  "downandbackup.i38": "How many dollars are there now?",
+  "downandbackup.i38.why": "after the fall 1,650; 40% of that is 660; together 2,310",
+  "downandbackup.i39": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i39.why": "500 are missing, and 500 are there: that is 100% of it",
+  "downandbackup.i40": "How many dollars are there now?",
+  "downandbackup.i40.why": "after the fall 420; 40% of that is 168; together 588",
+  "downandbackup.i41": "How many dollars are left?",
+  "downandbackup.i41.why": "20% of 400 is 80; 320 are left",
+  "downandbackup.i42": "How many dollars are there now?",
+  "downandbackup.i42.why": "after the fall 3,510; 40% of that is 1,404; together 4,914",
+  "downandbackup.i43": "By how many percent must this rise to be back where it was?",
+  "downandbackup.i43.why": "780 are missing, and 3,120 are there: that is 25% of it",
+  "downandbackup.i44": "How many dollars are there now?",
+  "downandbackup.i44.why": "after the fall 770; 50% of that is 385; together 1,155",
+  "whatsetsthelim.i1": "What differs between them?",
+  "whatsetsthelim.i1.why": "a goal that can wait can carry more ups and downs",
+  "whatsetsthelim.i2": "What is wrong with it?",
+  "whatsetsthelim.i2.why": "nobody knows the next year, and an honest leaflet says so",
+  "whatsetsthelim.i3": "What sets the limit here?",
+  "whatsetsthelim.i3.why": "if it falls, there is no time to wait",
+  "whatsetsthelim.i4": "What sets the limit?",
+  "whatsetsthelim.i4.why": "whoever sells at the bottom turns a fall into a loss",
+  "whatsetsthelim.i5": "What is wise?",
+  "whatsetsthelim.i5.why": "after good months people feel braver than they are",
+  "whatsetsthelim.i6": "What is missing in this sentence?",
+  "whatsetsthelim.i6.why": "if the gain were sure, there would be no risk",
+  "whatsetsthelim.i7": "What differs?",
+  "whatsetsthelim.i7.why": "more people live on the same pay",
+  "whatsetsthelim.i8": "Which fact weighs most?",
+  "whatsetsthelim.i8.why": "a fall in month nine could not be waited out",
+  "whatsetsthelim.i9": "What does this tell about Omar's limit?",
+  "whatsetsthelim.i9.why": "neither feeling nor means are inherited with the name",
+  "whatsetsthelim.i10": "What should she do with the result?",
+  "whatsetsthelim.i10.why": "her means have changed, whatever she felt in April",
+  "whatsetsthelim.i11": "What helps to check this?",
+  "whatsetsthelim.i11.why": "percent sound harmless; the dollars show what it means",
+  "whatsetsthelim.i12": "What is fairer?",
+  "whatsetsthelim.i12.why": "careful is no fault; money for next year has no time to wait",
+  "whatsetsthelim.i13": "What does he leave out, very likely?",
+  "whatsetsthelim.i13.why": "people like to tell of gains; it is a poor measure for one's own risk",
+  "whatsetsthelim.i14": "Which first step is best?",
+  "whatsetsthelim.i14.why": "purpose and date often settle more than temper does",
+  "whatsetsthelim.i15": "Which risk does he overlook?",
+  "whatsetsthelim.i15.why": "the number stays, but it will buy less; no way is without any risk",
+  "whatsetsthelim.i16": "Why is it a poor question?",
+  "whatsetsthelim.i16.why": "a good question names a loss as well",
+  "whatsetsthelim.i17": "How much is this worth?",
+  "whatsetsthelim.i17.why": "people guess their own calm badly",
+  "whatsetsthelim.i18": "For which part can a loss be carried more easily?",
+  "whatsetsthelim.i18.why": "the reserve is for bad days, and those often come when prices fall as well",
+  "whatsetsthelim.i19": "What do they have in common?",
+  "whatsetsthelim.i19.why": "one could not carry a loss, the other would not hold on",
+  "whatsetsthelim.i20": "What is wrong with it?",
+  "whatsetsthelim.i20.why": "a young person may need the money soon or have no reserve",
+  "whatsetsthelim.i21": "Can one person have two limits?",
+  "whatsetsthelim.i21.why": "the date and the purpose differ",
+  "whatsetsthelim.i22": "What has he learned that no form could tell?",
+  "whatsetsthelim.i22.why": "behavior is better evidence than an answer on paper",
+  "whatsetsthelim.i23": "Why should Lin know that?",
+  "whatsetsthelim.i23.why": "ask how an adviser is paid",
+  "whatsetsthelim.i24": "What is wrong with this?",
+  "whatsetsthelim.i24.why": "the number describes a fit, not a talent"
+ }
+}

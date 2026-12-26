@@ -1,0 +1,1227 @@
+{
+ "topic": "income-classification-earned-vs-passive",
+ "learner": "self",
+ "understand": {
+  "three": "US tax rules know three kinds: earned income (pay for work), portfolio income (interest, dividends, gains from selling investments), passive income (rent, and a business in which one does not really take part)",
+  "talk": "in everyday talk portfolio income is often called passive too; the tax office keeps them apart",
+  "why": "the kind decides which rules hold: Social Security and Medicare tax fall on earned income; gains on things held for more than a year often have a lower rate",
+  "work": "passive is a tax word; rent can mean much work, and it took money or work to begin",
+  "worth": "no kind is better or more honest than another",
+  "not": "a gift, a loan or moved money belongs to none of the three"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells earned, portfolio and passive income apart"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "adds up each kind and works out payroll tax and gains"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "finds the slip in a claim about income"
+  },
+  "sheet": {
+   "claim": "transfer",
+   "does": "classifies a year of an invented person"
+  }
+ },
+ "errors": {
+  "whichkindofinc-as-e": {
+   "looks": "puts something else under \"earned income\"",
+   "suggests": "may go by the size or by who pays",
+   "next": "did the person work for exactly this money?"
+  },
+  "whichkindofinc-as-o": {
+   "looks": "puts something else under \"portfolio income\"",
+   "suggests": "may put here whatever is not a wage",
+   "next": "does it come from savings, shares or bonds?"
+  },
+  "whichkindofinc-as-p": {
+   "looks": "puts something else under \"passive income\"",
+   "suggests": "may think that passive means without any work",
+   "next": "is it rent, or a business run by others?"
+  },
+  "whichkindofinc-as-n": {
+   "looks": "puts something else under \"none of the three\"",
+   "suggests": "may think that only pay for work is income",
+   "next": "did the person get richer by work, investment or rent?"
+  },
+  "adds-another-kind": {
+   "looks": "adds a kind that does not belong",
+   "suggests": "may have sorted by who pays",
+   "next": "name the kind of each line first"
+  },
+  "leaves-one-out": {
+   "looks": "leaves out one line of this kind",
+   "suggests": "may have stopped at the first",
+   "next": "go through every line"
+  },
+  "all-together": {
+   "looks": "adds up everything",
+   "suggests": "may have passed over the kind",
+   "next": "only the kind that is asked for"
+  },
+  "sale-price-as-gain": {
+   "looks": "takes the whole sale for the gain",
+   "suggests": "may have missed what it cost",
+   "next": "sale less cost"
+  },
+  "one-half-only": {
+   "looks": "counts one side only",
+   "suggests": "may have forgotten the other half",
+   "next": "worker and employer each pay 7.65%"
+  },
+  "tax-on-all": {
+   "looks": "takes the tax on other income too",
+   "suggests": "may have missed that the tax falls on wages",
+   "next": "only the earned part"
+  },
+  "goes-by-the-word": {
+   "looks": "takes the word passive to mean no work",
+   "suggests": "the word is misleading",
+   "next": "it is a word of the tax rules"
+  },
+  "one-is-better": {
+   "looks": "thinks one kind is worth more",
+   "suggests": "much advice on the web says so",
+   "next": "the kind says how it is taxed, not what it is worth"
+  },
+  "goes-by-the-payer": {
+   "looks": "judges by who pays or how",
+   "suggests": "may look at the sender",
+   "next": "what is it paid for?"
+  },
+  "all-taxed-alike": {
+   "looks": "thinks that all income is taxed alike, or some not at all",
+   "suggests": "may have heard of one rate",
+   "next": "the kind decides which rules hold"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-kind-of-income",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichkindofinc",
+    "groups": {
+     "e": "earned income",
+     "o": "portfolio income",
+     "p": "passive income",
+     "n": "none of the three"
+    },
+    "items": [
+     {
+      "t": "Wages from a bakery",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Tips on a Friday evening",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "A bonus for a finished project",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "What a plumber earns by repairs in his own firm",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Pay for tutoring two students",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "A salesperson's commission",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "The fee for singing at a wedding",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Pay for shoveling snow for three neighbors",
+      "g": "e",
+      "e": {
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Interest on a savings account",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "A dividend from shares in a railway",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "The gain from selling shares for more than they cost",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Interest on a government bond",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "A fund pays out its dividends in December",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Interest that a friend pays on a written loan",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "The gain on a bond that was sold early",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Interest on a deposit that runs for two years",
+      "g": "o",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "p": "whichkindofinc-as-p",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Rent from an apartment that Ola owns",
+      "g": "p",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Rent for a garage that is let by the month",
+      "g": "p",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "A share of the profit of a restaurant; Finn put in money and never works there",
+      "g": "p",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Rent from a small shop on the ground floor",
+      "g": "p",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "A part of the profit of a farm that two others run",
+      "g": "p",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "Rent for a vacation home rented out for the whole year",
+      "g": "p",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "A silent partner's share in a car wash",
+      "g": "p",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "n": "whichkindofinc-as-n"
+      }
+     },
+     {
+      "t": "50 dollars from Grandma for a birthday",
+      "g": "n",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p"
+      }
+     },
+     {
+      "t": "A bank loan of 3,000 dollars",
+      "g": "n",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p"
+      }
+     },
+     {
+      "t": "200 dollars moved from savings to checking",
+      "g": "n",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p"
+      }
+     },
+     {
+      "t": "The shop gives back 40 dollars for a broken lamp",
+      "g": "n",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p"
+      }
+     },
+     {
+      "t": "A friend returns the 20 dollars he had borrowed",
+      "g": "n",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p"
+      }
+     },
+     {
+      "t": "A deposit that comes back at the end of a lease",
+      "g": "n",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p"
+      }
+     },
+     {
+      "t": "Change from a 50-dollar bill",
+      "g": "n",
+      "e": {
+       "e": "whichkindofinc-as-e",
+       "o": "whichkindofinc-as-o",
+       "p": "whichkindofinc-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "add-up-one-kind",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "adduponekind",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Kiri in one year: wages $11,800, tips $1,500, interest $220, dividends $60, rent after costs $2,900.",
+      "a": "$13,300",
+      "no": {
+       "$16,200": "adds-another-kind",
+       "$16,480": "all-together"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Shares were bought for $620. They paid $20 in dividends and were sold for $660.",
+      "a": "$60",
+      "no": {
+       "$40": "leaves-one-out",
+       "$680": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Wages $20,000, interest $1,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$1,530",
+      "no": {
+       "$765": "one-half-only",
+       "$1,606.50": "tax-on-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Emre in one year: wages $21,800, tips $600, interest $200, dividends $220, rent after costs $4,300.",
+      "a": "$22,400",
+      "no": {
+       "$21,800": "leaves-one-out",
+       "$22,820": "adds-another-kind"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Shares were bought for $720. They paid $35 in dividends and were sold for $910.",
+      "a": "$225",
+      "no": {
+       "$190": "leaves-one-out",
+       "$35": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Wages $10,000, interest $4,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$765",
+      "no": {
+       "$1,071": "tax-on-all",
+       "$382.50": "one-half-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Diego in one year: wages $21,100, tips $1,550, interest $70, dividends $240, rent after costs $3,900.",
+      "a": "$310",
+      "no": {
+       "$240": "leaves-one-out",
+       "$70": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Shares were bought for $720. They paid $40 in dividends and were sold for $920.",
+      "a": "$240",
+      "no": {
+       "$920": "sale-price-as-gain",
+       "$960": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Wages $30,000, interest $2,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$2,295",
+      "no": {
+       "$1,147.50": "one-half-only",
+       "$2,448": "tax-on-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Lena in one year: wages $12,300, tips $600, interest $170, dividends $60, rent after costs $4,700.",
+      "a": "$230",
+      "no": {
+       "$4,870": "adds-another-kind",
+       "$4,930": "adds-another-kind"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Shares were bought for $660. They paid $45 in dividends and were sold for $800.",
+      "a": "$185",
+      "no": {
+       "$140": "leaves-one-out",
+       "$800": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Wages $8,000, interest $1,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$612",
+      "no": {
+       "$306": "one-half-only",
+       "$688.50": "tax-on-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Amara in one year: wages $20,400, tips $800, interest $100, dividends $210, rent after costs $2,000.",
+      "a": "$21,200",
+      "no": {
+       "$20,400": "leaves-one-out",
+       "$23,510": "all-together"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Shares were bought for $680. They paid $35 in dividends and were sold for $870.",
+      "a": "$225",
+      "no": {
+       "$190": "leaves-one-out",
+       "$35": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Wages $8,000, interest $2,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$612",
+      "no": {
+       "$765": "tax-on-all",
+       "$306": "one-half-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Priya in one year: wages $11,100, tips $600, interest $290, dividends $340, rent after costs $7,900.",
+      "a": "$630",
+      "no": {
+       "$290": "leaves-one-out",
+       "$340": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Shares were bought for $700. They paid $45 in dividends and were sold for $770.",
+      "a": "$115",
+      "no": {
+       "$770": "sale-price-as-gain",
+       "$815": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Wages $4,000, interest $4,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$306",
+      "no": {
+       "$612": "tax-on-all",
+       "$153": "one-half-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ivo in one year: wages $21,200, tips $1,400, interest $70, dividends $250, rent after costs $4,800.",
+      "a": "$320",
+      "no": {
+       "$4,870": "adds-another-kind",
+       "$5,120": "adds-another-kind"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Shares were bought for $540. They paid $5 in dividends and were sold for $560.",
+      "a": "$25",
+      "no": {
+       "$20": "leaves-one-out",
+       "$560": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Wages $12,000, interest $1,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$918",
+      "no": {
+       "$459": "one-half-only",
+       "$994.50": "tax-on-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Kiri in one year: wages $13,200, tips $1,750, interest $210, dividends $30, rent after costs $8,100.",
+      "a": "$240",
+      "no": {
+       "$8,310": "adds-another-kind",
+       "$210": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Shares were bought for $520. They paid $35 in dividends and were sold for $560.",
+      "a": "$75",
+      "no": {
+       "$40": "leaves-one-out",
+       "$35": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Wages $30,000, interest $4,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$2,295",
+      "no": {
+       "$2,601": "tax-on-all",
+       "$1,147.50": "one-half-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Oren in one year: wages $11,500, tips $1,550, interest $50, dividends $280, rent after costs $7,600.",
+      "a": "$330",
+      "no": {
+       "$280": "leaves-one-out",
+       "$50": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Shares were bought for $240. They paid $30 in dividends and were sold for $300.",
+      "a": "$90",
+      "no": {
+       "$300": "sale-price-as-gain",
+       "$330": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Wages $4,000, interest $2,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$306",
+      "no": {
+       "$459": "tax-on-all",
+       "$153": "one-half-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Wen in one year: wages $29,300, tips $950, interest $70, dividends $300, rent after costs $8,500.",
+      "a": "$370",
+      "no": {
+       "$8,570": "adds-another-kind",
+       "$8,870": "adds-another-kind"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Shares were bought for $680. They paid $5 in dividends and were sold for $840.",
+      "a": "$165",
+      "no": {
+       "$160": "leaves-one-out",
+       "$845": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Wages $10,000, interest $2,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$765",
+      "no": {
+       "$382.50": "one-half-only",
+       "$918": "tax-on-all"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Wen in one year: wages $28,900, tips $1,050, interest $140, dividends $120, rent after costs $8,800.",
+      "a": "$260",
+      "no": {
+       "$120": "leaves-one-out",
+       "$9,060": "adds-another-kind"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Shares were bought for $120. They paid $25 in dividends and were sold for $160.",
+      "a": "$65",
+      "no": {
+       "$40": "leaves-one-out",
+       "$25": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Wages $6,000, interest $1,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$459",
+      "no": {
+       "$535.50": "tax-on-all",
+       "$229.50": "one-half-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Amara in one year: wages $8,400, tips $1,850, interest $190, dividends $150, rent after costs $8,500.",
+      "a": "$340",
+      "no": {
+       "$190": "leaves-one-out",
+       "$150": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Shares were bought for $740. They paid $20 in dividends and were sold for $850.",
+      "a": "$130",
+      "no": {
+       "$850": "sale-price-as-gain",
+       "$870": "sale-price-as-gain"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Wages $20,000, interest $4,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$1,530",
+      "no": {
+       "$1,836": "tax-on-all",
+       "$765": "one-half-only"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Ben in one year: wages $19,700, tips $800, interest $70, dividends $200, rent after costs $7,700.",
+      "a": "$20,500",
+      "no": {
+       "$28,200": "adds-another-kind",
+       "$28,470": "all-together"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Shares were bought for $360. They paid $15 in dividends and were sold for $490.",
+      "a": "$145",
+      "no": {
+       "$505": "sale-price-as-gain",
+       "$15": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Wages $4,000, interest $1,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$306",
+      "no": {
+       "$153": "one-half-only",
+       "$382.50": "tax-on-all"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Jamal in one year: wages $15,700, tips $950, interest $40, dividends $400, rent after costs $8,700.",
+      "a": "$16,650",
+      "no": {
+       "$15,700": "leaves-one-out",
+       "$25,790": "all-together"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Shares were bought for $740. They paid $45 in dividends and were sold for $800.",
+      "a": "$105",
+      "no": {
+       "$60": "leaves-one-out",
+       "$45": "leaves-one-out"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Wages $2,000, interest $4,000. For Social Security and Medicare the worker pays 7.65% of the wages.",
+      "a": "$153",
+      "no": {
+       "$459": "tax-on-all",
+       "$76.50": "one-half-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-slip-about-income",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "findtheslipabo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Tips are small presents, so they are not earned.”",
+      "a": "They come from the work.",
+      "no": {
+       "They are paid in coins.": "goes-by-the-payer",
+       "They are always small.": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Hal lends a friend 1,000 dollars and gets 1,050 back.",
+      "a": "50 dollars",
+      "no": {
+       "1,050 dollars": "all-taxed-alike",
+       "nothing, it was a friend": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Rent is passive, so a landlord does not work.”",
+      "a": "a tax word and everyday life",
+      "no": {
+       "rent and a mortgage loan from a bank": "goes-by-the-payer",
+       "tenants and owners of houses": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Interest is passive income.” How does the US tax office sort it?",
+      "a": "portfolio income",
+      "no": {
+       "earned income": "goes-by-the-word",
+       "no income at all": "all-taxed-alike"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I got it in cash, so it is not earned income.” Ben mowed four lawns.",
+      "a": "that he worked for it",
+      "no": {
+       "that no bank was involved in it": "goes-by-the-payer",
+       "that lawns are outdoors": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A writer gets money each year for a book from 2015 that she wrote as her job.",
+      "a": "The work was done long ago.",
+      "no": {
+       "Books are never paid for.": "goes-by-the-payer",
+       "Money from books is always a gift.": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Passive income is free money.” Dee bought an apartment for 90,000 and rents it out.",
+      "a": "what she put in at the start",
+      "no": {
+       "the name of the tenant": "goes-by-the-payer",
+       "nothing, rent is free money": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two people have 1,000 dollars more this month: one by extra shifts, one by dividends.",
+      "a": "only the one with the shifts",
+      "no": {
+       "only the one with the dividends": "all-taxed-alike",
+       "both of them": "all-taxed-alike"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Earned income is for people who have not understood money.”",
+      "a": "It judges people, not income.",
+      "no": {
+       "It leaves out the gifts.": "goes-by-the-payer",
+       "Nothing, wages are the worst kind.": "one-is-better"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kim owns a share of a café and works there six days a week.",
+      "a": "No, she takes part in the work.",
+      "no": {
+       "Yes, a share is a share.": "goes-by-the-word",
+       "Yes, cafés are always passive.": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The bank adds 12 dollars to Leo's savings. “I did nothing, so it is a gift.”",
+      "a": "interest for lending the bank money",
+      "no": {
+       "pay for opening the account": "goes-by-the-payer",
+       "a present, since it is so small": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Shares were sold after eight months with a gain. Others were sold after three years.",
+      "a": "Gains after more than a year may be taxed less.",
+      "no": {
+       "Shares lose their name after a year.": "all-taxed-alike",
+       "It does not matter at all.": "all-taxed-alike"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“My aunt gave me 100 dollars for helping her move.”",
+      "a": "Was it pay or a present?",
+      "no": {
+       "Is she a sister of his mother?": "goes-by-the-payer",
+       "Was it one bill or five?": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I moved 500 dollars from savings, so I earned 500.”",
+      "a": "Nothing came in.",
+      "no": {
+       "Interest was paid.": "all-taxed-alike",
+       "Rent was paid.": "all-taxed-alike"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A video says: “Quit your job, live from passive income by summer!”",
+      "a": "Who earns money with this video?",
+      "no": {
+       "How long is it until summer?": "one-is-better",
+       "Which job is meant?": "one-is-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A company pays Ida wages and also dividends on shares she owns.",
+      "a": "two: earned and portfolio",
+      "no": {
+       "one, it is the same company": "goes-by-the-payer",
+       "three, one for each month": "goes-by-the-payer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Raf lets a room and loses money: repairs 3,000, rent 2,400.",
+      "a": "Passive income can be below zero.",
+      "no": {
+       "Rent is really a wage.": "goes-by-the-word",
+       "He should not count the repairs.": "all-taxed-alike"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“A dividend is sure, a wage is not.”",
+      "a": "Neither of the two is sure.",
+      "no": {
+       "Dividends are fixed by law.": "one-is-better",
+       "Only wages can ever stop.": "one-is-better"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“You need money to have any income at all.”",
+      "a": "earned",
+      "no": {
+       "portfolio": "one-is-better",
+       "passive": "one-is-better"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "An actor is ill for a year. Her savings bring 90 dollars of interest.",
+      "a": "Pay stops, interest goes on.",
+      "no": {
+       "Both of them stop at once.": "goes-by-the-word",
+       "Interest stops, pay goes on.": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“We pay the same tax on everything, a dollar is a dollar.”",
+      "a": "The kind changes which taxes fall on it.",
+      "no": {
+       "Dollars from work are never taxed.": "all-taxed-alike",
+       "Only rent is taxed at all.": "all-taxed-alike"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three sources: 30,000 from work, 200 from interest, 0 from rent. “My income is mostly portfolio.”",
+      "a": "It is mostly earned.",
+      "no": {
+       "It is half and half.": "one-is-better",
+       "It is mostly passive.": "goes-by-the-word"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A person who owns ten houses lets them as a full job.",
+      "a": "Special rules can apply to them.",
+      "no": {
+       "Rent is free of tax from ten houses on.": "all-taxed-alike",
+       "Ten houses count as wages by law.": "all-taxed-alike"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“I sold my bike for 80 dollars, so I had a gain of 80.” It cost 200.",
+      "a": "no gain: it cost more than it brought",
+      "no": {
+       "a gain of 80 dollars, as was said": "goes-by-the-payer",
+       "a gain of 280 dollars, both sums": "goes-by-the-payer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-year-three-columns",
+   "can": "sheet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Noor: wages 24,000; interest 60; lets a garage for 900 after costs; a gift of 100",
+      "k": "earned 24,000; portfolio 60; passive 900; the gift belongs nowhere",
+      "e": "Noor falls ill and cannot work for half a year"
+     },
+     {
+      "w": "Gus: works as a painter with his own firm, profit 31,000; dividends 400; a bank loan of 5,000",
+      "k": "earned 31,000; portfolio 400; passive 0; the loan belongs nowhere",
+      "e": "the company behind the shares pays no dividend"
+     },
+     {
+      "w": "Etta, 71: rent from an apartment 7,200 after costs; interest 350; sold shares for 1,500 that had cost 1,100; tutoring 600",
+      "k": "earned 600; portfolio 350 and 400, so 750; passive 7,200",
+      "e": "the apartment stands empty for four months"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a year of an invented person\n{w}",
+   "ask": "draw three columns and a place for what fits nowhere | sort each line and add up | compare: {k} | write beside each column: what does it hang on, work, money that is there, or a thing that is let? | now this happens: {e} | which column changes, and what stays? | write one sentence for a friend: what does passive mean here, and what does it not mean?",
+   "watch": [
+    {
+     "see": "interest stands under passive",
+     "means": "many people talk that way",
+     "next": "in the US tax rules it is portfolio income"
+    },
+    {
+     "see": "the sale stands there in full",
+     "means": "only the gain counts",
+     "next": "take off what it had cost"
+    },
+    {
+     "see": "the loan or the gift is in a column",
+     "means": "money came in, but not by work, investment or rent",
+     "next": "move it out"
+    },
+    {
+     "see": "you wrote that one person has done better",
+     "means": "the table does not say that",
+     "next": "write what each income hangs on"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "exact tax rates": "they change; only the 7.65% for payroll tax and the one-year limit are named",
+  "how to get passive income": "no investing advice",
+  "self-employment tax": "gig-economy-and-side-income-management"
+ },
+ "sources": [
+  "https://www.irs.gov/taxtopics/tc425",
+  "https://www.irs.gov/publications/p925",
+  "https://www.irs.gov/taxtopics/tc409",
+  "https://www.irs.gov/taxtopics/tc751"
+ ],
+ "lines": {
+  "whichkindofinc": "which kind of income is this under US tax rules?",
+  "whichkindofinc.e": "it is pay for work the person did",
+  "whichkindofinc.o": "it comes from money that is lent or invested: interest, dividends, a gain on a sale",
+  "whichkindofinc.p": "it is rent, or profit from a business in which the person does not really take part",
+  "whichkindofinc.n": "it is a gift, borrowed or moved money, or money given back",
+  "adduponekind.i1": "How many dollars are earned income?",
+  "adduponekind.i1.why": "wages and tips: 11,800 and 1,500 are 13,300",
+  "adduponekind.i2": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i2.why": "660 less 620 is 40; plus 20 is 60",
+  "adduponekind.i3": "How many dollars is that?",
+  "adduponekind.i3.why": "7.65% of 20,000 is 1,530; the interest is not part of it",
+  "adduponekind.i4": "How many dollars are earned income?",
+  "adduponekind.i4.why": "wages and tips: 21,800 and 600 are 22,400",
+  "adduponekind.i5": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i5.why": "910 less 720 is 190; plus 35 is 225",
+  "adduponekind.i6": "How many dollars is that?",
+  "adduponekind.i6.why": "7.65% of 10,000 is 765; the interest is not part of it",
+  "adduponekind.i7": "How many dollars are portfolio income?",
+  "adduponekind.i7.why": "interest and dividends: 70 and 240 are 310",
+  "adduponekind.i8": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i8.why": "920 less 720 is 200; plus 40 is 240",
+  "adduponekind.i9": "How many dollars is that?",
+  "adduponekind.i9.why": "7.65% of 30,000 is 2,295; the interest is not part of it",
+  "adduponekind.i10": "How many dollars are portfolio income?",
+  "adduponekind.i10.why": "interest and dividends: 170 and 60 are 230",
+  "adduponekind.i11": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i11.why": "800 less 660 is 140; plus 45 is 185",
+  "adduponekind.i12": "How many dollars is that?",
+  "adduponekind.i12.why": "7.65% of 8,000 is 612; the interest is not part of it",
+  "adduponekind.i13": "How many dollars are earned income?",
+  "adduponekind.i13.why": "wages and tips: 20,400 and 800 are 21,200",
+  "adduponekind.i14": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i14.why": "870 less 680 is 190; plus 35 is 225",
+  "adduponekind.i15": "How many dollars is that?",
+  "adduponekind.i15.why": "7.65% of 8,000 is 612; the interest is not part of it",
+  "adduponekind.i16": "How many dollars are portfolio income?",
+  "adduponekind.i16.why": "interest and dividends: 290 and 340 are 630",
+  "adduponekind.i17": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i17.why": "770 less 700 is 70; plus 45 is 115",
+  "adduponekind.i18": "How many dollars is that?",
+  "adduponekind.i18.why": "7.65% of 4,000 is 306; the interest is not part of it",
+  "adduponekind.i19": "How many dollars are portfolio income?",
+  "adduponekind.i19.why": "interest and dividends: 70 and 250 are 320",
+  "adduponekind.i20": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i20.why": "560 less 540 is 20; plus 5 is 25",
+  "adduponekind.i21": "How many dollars is that?",
+  "adduponekind.i21.why": "7.65% of 12,000 is 918; the interest is not part of it",
+  "adduponekind.i22": "How many dollars are portfolio income?",
+  "adduponekind.i22.why": "interest and dividends: 210 and 30 are 240",
+  "adduponekind.i23": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i23.why": "560 less 520 is 40; plus 35 is 75",
+  "adduponekind.i24": "How many dollars is that?",
+  "adduponekind.i24.why": "7.65% of 30,000 is 2,295; the interest is not part of it",
+  "adduponekind.i25": "How many dollars are portfolio income?",
+  "adduponekind.i25.why": "interest and dividends: 50 and 280 are 330",
+  "adduponekind.i26": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i26.why": "300 less 240 is 60; plus 30 is 90",
+  "adduponekind.i27": "How many dollars is that?",
+  "adduponekind.i27.why": "7.65% of 4,000 is 306; the interest is not part of it",
+  "adduponekind.i28": "How many dollars are portfolio income?",
+  "adduponekind.i28.why": "interest and dividends: 70 and 300 are 370",
+  "adduponekind.i29": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i29.why": "840 less 680 is 160; plus 5 is 165",
+  "adduponekind.i30": "How many dollars is that?",
+  "adduponekind.i30.why": "7.65% of 10,000 is 765; the interest is not part of it",
+  "adduponekind.i31": "How many dollars are portfolio income?",
+  "adduponekind.i31.why": "interest and dividends: 140 and 120 are 260",
+  "adduponekind.i32": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i32.why": "160 less 120 is 40; plus 25 is 65",
+  "adduponekind.i33": "How many dollars is that?",
+  "adduponekind.i33.why": "7.65% of 6,000 is 459; the interest is not part of it",
+  "adduponekind.i34": "How many dollars are portfolio income?",
+  "adduponekind.i34.why": "interest and dividends: 190 and 150 are 340",
+  "adduponekind.i35": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i35.why": "850 less 740 is 110; plus 20 is 130",
+  "adduponekind.i36": "How many dollars is that?",
+  "adduponekind.i36.why": "7.65% of 20,000 is 1,530; the interest is not part of it",
+  "adduponekind.i37": "How many dollars are earned income?",
+  "adduponekind.i37.why": "wages and tips: 19,700 and 800 are 20,500",
+  "adduponekind.i38": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i38.why": "490 less 360 is 130; plus 15 is 145",
+  "adduponekind.i39": "How many dollars is that?",
+  "adduponekind.i39.why": "7.65% of 4,000 is 306; the interest is not part of it",
+  "adduponekind.i40": "How many dollars are earned income?",
+  "adduponekind.i40.why": "wages and tips: 15,700 and 950 are 16,650",
+  "adduponekind.i41": "How many dollars of portfolio income is that in all?",
+  "adduponekind.i41.why": "800 less 740 is 60; plus 45 is 105",
+  "adduponekind.i42": "How many dollars is that?",
+  "adduponekind.i42.why": "7.65% of 2,000 is 153; the interest is not part of it",
+  "findtheslipabo.i1": "Why are they earned income?",
+  "findtheslipabo.i1.why": "a guest gives them for service, and in the US they have to be reported",
+  "findtheslipabo.i2": "How much of it is income?",
+  "findtheslipabo.i2.why": "the 1,000 were his before; the 50 are interest",
+  "findtheslipabo.i3": "What is mixed up?",
+  "findtheslipabo.i3.why": "leaks, repairs and papers are work; the tax rules call it passive all the same",
+  "findtheslipabo.i4": "Choose its word.",
+  "findtheslipabo.i4.why": "in everyday talk it is often called passive; the rules have a group of its own",
+  "findtheslipabo.i5": "What decides?",
+  "findtheslipabo.i5.why": "the way of paying changes nothing",
+  "findtheslipabo.i6": "What makes this hard to sort?",
+  "findtheslipabo.i6.why": "writing was work; how royalties are taxed depends on the case, so ask",
+  "findtheslipabo.i7": "What is left out?",
+  "findtheslipabo.i7.why": "the 90,000 could have done something else, and the apartment can stand empty",
+  "findtheslipabo.i8": "Who pays Social Security tax on it?",
+  "findtheslipabo.i8.why": "this tax falls on pay for work",
+  "findtheslipabo.i9": "What is wrong with this?",
+  "findtheslipabo.i9.why": "most people live from pay for work; the words only sort",
+  "findtheslipabo.i10": "Is her profit passive?",
+  "findtheslipabo.i10.why": "passive is a business in which one does not really take part",
+  "findtheslipabo.i11": "What is it?",
+  "findtheslipabo.i11.why": "the bank uses his money and pays for it",
+  "findtheslipabo.i12": "Why does the time matter in the US?",
+  "findtheslipabo.i12.why": "up to one year the usual rates hold; after that there are special ones",
+  "findtheslipabo.i13": "Which question decides?",
+  "findtheslipabo.i13.why": "pay for work is earned; a present is not",
+  "findtheslipabo.i14": "What happened in truth?",
+  "findtheslipabo.i14.why": "the money only changed its place",
+  "findtheslipabo.i15": "Which question is best?",
+  "findtheslipabo.i15.why": "such promises often sell a course; income from investment needs money first, and can fall",
+  "findtheslipabo.i16": "How many kinds are that?",
+  "findtheslipabo.i16.why": "what counts is what it is paid for",
+  "findtheslipabo.i17": "What does this show?",
+  "findtheslipabo.i17.why": "the costs come off, and what is left can be a loss",
+  "findtheslipabo.i18": "What is true?",
+  "findtheslipabo.i18.why": "a company can cut its dividend; a job can end",
+  "findtheslipabo.i19": "For which kind is that least true?",
+  "findtheslipabo.i19.why": "for work one needs time and skill; for interest one needs savings",
+  "findtheslipabo.i20": "What stops and what goes on?",
+  "findtheslipabo.i20.why": "this is the real difference in life: one hangs on working, the other on having saved",
+  "findtheslipabo.i21": "What is right in the US?",
+  "findtheslipabo.i21.why": "Social Security tax on wages, special rates for long gains, own rules for rent",
+  "findtheslipabo.i22": "What is right?",
+  "findtheslipabo.i22.why": "30,000 of 30,200 come from work",
+  "findtheslipabo.i23": "Why should they ask a tax adviser?",
+  "findtheslipabo.i23.why": "rent usually counts as passive, but there are exceptions for people in that trade",
+  "findtheslipabo.i24": "What was it?",
+  "findtheslipabo.i24.why": "a gain is the sale less what it cost"
+ }
+}

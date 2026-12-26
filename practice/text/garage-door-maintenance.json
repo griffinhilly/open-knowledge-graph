@@ -1,0 +1,165 @@
+{
+ "title": "Garage doors: force, guards and checks",
+ "intro": "You are learning why a garage door is dangerous and what protects people. You look from a safe place, log and warn.",
+ "errors": {
+  "too-careful": {
+   "means": "You may be seeing danger in each thing about the house.",
+   "next": "Ask: does anybody climb, open or touch something here?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "bought-once-means-for-ever": {
+   "means": "You may think that one purchase settles the matter for good.",
+   "next": "Ask: what wears out, clogs or runs down here?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  }
+ },
+ "tasks": {
+  "whose-part-is-it": {
+   "title": "Whose job is it?",
+   "about": "This checks that you know who does which job at a garage door."
+  },
+  "door-sense": {
+   "title": "Door sense",
+   "about": "This checks that you can explain the guards and decide what a sign means."
+  },
+  "garage-log": {
+   "title": "The garage log",
+   "materials": "paper, a ruler, a pencil",
+   "setup": "Here is a family log of three months.\n{log}",
+   "say": "Make a better sheet for one year, with these columns.\nColumns: date, board test, eye test, sound, looks, who tested, what was done.\nCopy the three months into it. What do they show together that no single line shows? One reading: {read}.\nWrite a note for the kitchen table. Then write in big letters what is done when a test fails.\nYou keep the log. A grown-up does the tests while nobody else is near the door.",
+   "watch": [
+    {
+     "see": "If a door that only stops is logged as ok:",
+     "means": "It has to go up again.",
+     "next": "Write the words “must reverse” at the top."
+    },
+    {
+     "see": "If you judge each month alone:",
+     "means": "A slow change is then missed.",
+     "next": "Read down the columns, not only along the lines."
+    },
+    {
+     "see": "If you plan to do the board test yourself:",
+     "means": "The door is heavy and a motor moves it.",
+     "next": "Keep your part to the pen and calendar."
+    }
+   ],
+   "safety": "This is paper only. Nobody stands in or near the door while a grown-up tests it.",
+   "values": {
+    "March: board ok, eye ok | April: board ok, eye slow | May: board ok, eye does not react": "March: board ok, eye ok\nApril: board ok, eye slow\nMay: board ok, eye does not react",
+    "March: board ok, eye ok | April: no entry | May: board: stops, does not go up": "March: board ok, eye ok\nApril: no entry\nMay: board test: door stops, does not go up",
+    "March: ok, quiet | April: ok, loud on the left | May: ok, left corner lower": "March: ok, quiet\nApril: ok, loud on the left\nMay: ok, left corner lower",
+    "March: ok | April: ok | May: ok, small cousin moves in next month": "March: ok\nApril: ok\nMay: ok, small cousin moves in next month",
+    "the eye is failing: stop using the opener, repair it": "the eye is failing, so the opener is not used until it is repaired",
+    "failed; nobody knows since when": "the test failed, and nobody knows since when",
+    "the tests pass, but the door is crooked: nobody uses it, a technician comes": "the tests pass, but the door is crooked, so nobody uses it and a technician comes",
+    "the door has not changed, the people have: wall button, remote, rules": "the door is the same but the people are not, so check button, remote and rules"
+   }
+  },
+  "explain-to-the-cousins": {
+   "title": "Explain one danger",
+   "materials": "paper and pencil",
+   "setup": "Explain the danger to {who}.\nThe fact you need: {fact}.",
+   "say": "Write four sentences. Say what they like about it, or why they do it. Then give the fact. Then say what to do instead. End in a friendly way.\nRead it aloud. Would that person listen? Cut one sentence that does not help.\nThen write the question they will ask back, and your answer.",
+   "watch": [
+    {
+     "see": "If you only say that it is forbidden:",
+     "means": "A rule without a reason is soon forgotten.",
+     "next": "Put the fact first."
+    },
+    {
+     "see": "If your text is scary:",
+     "means": "Fear makes people look away.",
+     "next": "Keep one fact, then say what to do."
+    },
+    {
+     "see": "If you give a grandparent an order:",
+     "means": "Asking may work better.",
+     "next": "Try: may we ask somebody to look at the eye together?"
+    }
+   ],
+   "safety": "Use words only. Nobody shows the danger at the real door."
+  }
+ },
+ "lines": {
+  "garage": "Who does this? Tap one. Then tap the check mark.",
+  "garage.y": "It is done by looking from a safe place, writing or telling; nothing is touched and nothing moves.",
+  "garage.g": "It needs the door to run or the opener to be unplugged, but none of the parts under tension.",
+  "garage.t": "The part is under great tension or carries the weight of the door.",
+  "garage.w1": "Rollers and hinges only, door shut; never springs, cables or tracks.",
+  "garage.w2": "The cable pulls on it; when it comes loose it flies.",
+  "door.q1": "What does most of the lifting? Tap one. Then tap the check mark.",
+  "door.q1.why": "The springs are stretched or wound while the door comes down. On the way up they give that force back.",
+  "door.q2": "Are the springs harmless now? Tap one. Then tap the check mark.",
+  "door.q2.why": "With the door down the springs are wound the tightest. Quiet does not mean slack.",
+  "door.q3": "What does that mean? Tap one. Then tap the check mark.",
+  "door.q3.why": "It must reverse. A door that only stops could still hold a person down.",
+  "door.q4": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "door.q4.why": "An opener that does not reverse can kill. It stays off until it is adjusted, repaired or replaced.",
+  "door.q5": "Is the door safe to use? Tap one. Then tap the check mark.",
+  "door.q5.why": "The eye should send the door back up before it touches anybody.",
+  "door.q6": "Why so low? Tap one. Then tap the check mark.",
+  "door.q6.why": "A beam at the height of a grown-up's belt would pass over a crawling child.",
+  "door.q7": "What is right? Tap one. Then tap the check mark.",
+  "door.q7.why": "US openers made since 1991 must reverse, and since 1993 there has to be a second guard.",
+  "door.q8": "What does the family do? Tap one. Then tap the check mark.",
+  "door.q8.why": "A gap means that the spring is broken. The door can drop with its full weight.",
+  "door.q9": "What is the danger? Tap one. Then tap the check mark.",
+  "door.q9.why": "The cable carries weight each time the door moves. Nobody opens or closes it, not even by hand.",
+  "door.q10": "What is the best answer? Tap one. Then tap the check mark.",
+  "door.q10.why": "In the US dozens of children from 2 to 14 have been trapped and killed under such doors.",
+  "door.q11": "What do you do first? Tap one. Then tap the check mark.",
+  "door.q11.why": "Never run toward a moving door. Then call a grown-up. The guards are there for accidents, not for trying out.",
+  "door.q12": "What should change? Tap one. Then tap the check mark.",
+  "door.q12.why": "A child who can start the door can also be under it.",
+  "door.q13": "What is wrong? Tap one. Then tap the check mark.",
+  "door.q13.why": "A grown-up may treat hinges and rollers by the manual. New noise can also mean worn parts: ask a technician.",
+  "door.q14": "What is the rule? Tap one. Then tap the check mark.",
+  "door.q14.why": "Whoever starts the door must see it. From the kitchen nobody does.",
+  "door.q15": "Why is that a bad idea now? Tap one. Then tap the check mark.",
+  "door.q15.why": "The cord sets the door free from the opener. If a spring is weak, nothing holds the open door.",
+  "door.q16": "What may be the reason? Tap one. Then tap the check mark.",
+  "door.q16.why": "Bright light, dust or a shifted eye can break the beam. A grown-up looks at it; nobody tapes it over.",
+  "door.q17": "What is wrong? Tap one. Then tap the check mark.",
+  "door.q17.why": "Some openers allow this for a fault. The right answer is to find out why the eye reacts.",
+  "door.q18": "What does the May line cost? Tap one. Then tap the check mark.",
+  "door.q18.why": "A missing test is a hole in what you know. That is why it is done every month.",
+  "door.q19": "What is the best reason? Tap one. Then tap the check mark.",
+  "door.q19.why": "Every day shows that it opens and shuts. Only the test shows that it turns back.",
+  "door.q20": "What could be a good reason? Tap one. Then tap the check mark.",
+  "door.q20.why": "They have lifted the door together the same number of times. You can still ask for the reason and the price.",
+  "door.q21": "What do you do? Tap one. Then tap the check mark.",
+  "door.q21.why": "Something has let go. A crooked door can fall at any moment.",
+  "door.q22": "What is useful for you? Tap one. Then tap the check mark.",
+  "door.q22.why": "Shared doors open and shut for many cars. Tests are the manager's job.",
+  "door.q23": "How much is left for the opener? Tap one. Then tap the check mark.",
+  "door.q23.why": "One tenth of 150 is 15. If a spring breaks, all 150 pounds are there at once.",
+  "door.q24": "What does the maker not tell? Tap one. Then tap the check mark.",
+  "door.q24.why": "A wound spring turns a tool into a missile. Technicians use fitting bars and training."
+ },
+ "words": {
+  "The log says: “March ok, April ok, May –, June board test failed”.": "The log says:\nMarch: ok\nApril: ok\nMay: no entry\nJune: board test failed"
+ }
+}

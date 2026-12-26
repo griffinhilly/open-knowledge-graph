@@ -1,0 +1,261 @@
+{
+ "title": "Asking for a lower price",
+ "intro": "You are learning to ask for a lower price with facts and a clear question. You also compare whole years, with all fees.",
+ "errors": {
+  "doesthissenten-as-h": {
+   "means": "You may count every polite sentence as a fact.",
+   "next": "Could the other side look it up?"
+  },
+  "doesthissenten-as-q": {
+   "means": "You may hear a question where none is asked.",
+   "next": "Which answer does the sentence wait for?"
+  },
+  "doesthissenten-as-n": {
+   "means": "You may have missed the fact or the question in it.",
+   "next": "What could the other side do with it?"
+  },
+  "monthly-price-only": {
+   "means": "You may have overlooked the fee.",
+   "next": "A year is 12 months plus everything that comes once."
+  },
+  "fee-times-twelve": {
+   "means": "You may have read once as each month.",
+   "next": "The fee comes once."
+  },
+  "gives-one-total": {
+   "means": "You may have stopped early.",
+   "next": "The question is about the difference."
+  },
+  "one-month-too-few": {
+   "means": "You may have mixed up the cheap months and the rest.",
+   "next": "Cheap months plus other months make 12."
+  },
+  "cheap-price-all-year": {
+   "means": "You may have missed that it ends.",
+   "next": "Read how long the first price holds."
+  },
+  "later-price-all-year": {
+   "means": "You may have missed the cheap months.",
+   "next": "The first months cost less."
+  },
+  "looks-at-price-only": {
+   "means": "You may have looked at one number only.",
+   "next": "What is covered, for how long, and what comes once?"
+  },
+  "trusts-the-caller": {
+   "means": "You may take a friendly voice for proof.",
+   "next": "Hang up; call the number on the bill."
+  },
+  "takes-no-as-the-end": {
+   "means": "You may think prices are laws.",
+   "next": "A polite question costs nothing."
+  },
+  "goes-too-far": {
+   "means": "You may go further than the facts allow.",
+   "next": "Which fact supports this, and what could it cost?"
+  }
+ },
+ "tasks": {
+  "does-this-sentence-help": {
+   "title": "Does this sentence help?",
+   "about": "This checks that you can tell a helpful sentence from one that weakens the talk."
+  },
+  "count-all-of-it": {
+   "title": "Count all of it",
+   "about": "This checks that you can compare two offers with all their fees."
+  },
+  "what-is-the-catch": {
+   "title": "What is the catch?",
+   "about": "This checks that you can find what is wrong with an argument or an offer."
+  },
+  "play-the-call": {
+   "title": "Play the call",
+   "materials": "Paper and pencil. A partner if you have one. Alone, play both sides aloud.",
+   "setup": "A play with invented people. Nobody really calls.\nThe case:\n{c}",
+   "say": "1. Write three facts for the caller, with a number or a date.\n2. Write one clear question.\n3. Write what the caller will do after a “no”.\n4. Play the call. A partner is the agent.\n5. In the middle:\n{x}\n6. Write the end in one line: price, from when, until when, who said it.\nOne way to go on:\n{g}",
+   "watch": [
+    {
+     "see": "If the caller speaks for a minute before the question comes:",
+     "means": "Facts without a question leave the agent guessing.",
+     "next": "Put the question into the second sentence."
+    },
+    {
+     "see": "If the caller uses a made-up offer:",
+     "means": "One question from the agent is enough to end it.",
+     "next": "Play it again with true facts only."
+    },
+    {
+     "see": "If the caller says “yes” at once:",
+     "means": "An offer sounds good while you are speaking.",
+     "next": "Ask for it in writing first."
+    },
+    {
+     "see": "If the answer stays no:",
+     "means": "That happens in real calls too.",
+     "next": "Write down what is left: a smaller plan, another company, or keeping it as it is."
+    }
+   ],
+   "safety": "This is only a play: no real call, no real company, no real account. The person who signed a real contract talks it over.",
+   "values": {
+    "internet, 65 dollars a month; new customers of the same company pay 45": "Internet, 65 dollars a month.\nNew customers of the same company pay 45.",
+    "the agent first says: “That price is only for new customers.”": "The agent first says: “That price is only for new customers.”",
+    "a gym that has not been used since May; the contract ends on August 31": "A gym that has not been used since May.\nThe contract ends on August 31.",
+    "the agent offers two free months for staying another year": "The agent offers two free months for staying another year.",
+    "a phone bill with 12 dollars for a service that nobody ordered": "A phone bill with 12 dollars for a service that nobody ordered.",
+    "the agent says: “It was ordered on March 4.”": "The agent says: “It was ordered on March 4.”",
+    "a dentist bill of 600 dollars, and the person can pay 100 a month": "A dentist bill of 600 dollars, and the person can pay 100 a month.",
+    "the agent says: “We need it all by Friday.”": "The agent says: “We need it all by Friday.”"
+   }
+  }
+ },
+ "lines": {
+  "doesthissenten": "An account holder calls the company to ask for a lower price; what does this sentence do? Tap one. Then tap the check mark.",
+  "doesthissenten.h": "A number, a date or an offer in writing gives the other side something to work with.",
+  "doesthissenten.q": "The other side can answer it with a yes, a no or a number.",
+  "doesthissenten.n": "It is a threat, a feeling or an untruth. It moves nothing, and it may end the talk.",
+  "countallofit.i1": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i1.why": "60 less 50 is 10 a month, 120 a year.\n120 less the fee of 50 is 70.",
+  "countallofit.i2": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i2.why": "3 times 35 is 105.\n9 times 60 is 540.\nTogether that is 645.",
+  "countallofit.i3": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i3.why": "11 a month for 5 months is 55.",
+  "countallofit.i4": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i4.why": "76 less 52 is 24 a month, 288 a year.\n288 less the fee of 50 is 238.",
+  "countallofit.i5": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i5.why": "4 times 40 is 160.\n8 times 55 is 440.\nTogether that is 600.",
+  "countallofit.i6": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i6.why": "5 a month for 9 months is 45.",
+  "countallofit.i7": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i7.why": "77 less 57 is 20 a month, 240 a year.\n240 less the fee of 40 is 200.",
+  "countallofit.i8": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i8.why": "3 times 30 is 90.\n9 times 50 is 450.\nTogether that is 540.",
+  "countallofit.i9": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i9.why": "18 a month for 6 months is 108.",
+  "countallofit.i10": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i10.why": "43 less 29 is 14 a month, 168 a year.\n168 less the fee of 60 is 108.",
+  "countallofit.i11": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i11.why": "6 times 30 is 180.\n6 times 40 is 240.\nTogether that is 420.",
+  "countallofit.i12": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i12.why": "10 a month for 8 months is 80.",
+  "countallofit.i13": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i13.why": "63 less 41 is 22 a month, 264 a year.\n264 less the fee of 50 is 214.",
+  "countallofit.i14": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i14.why": "3 times 40 is 120.\n9 times 50 is 450.\nTogether that is 570.",
+  "countallofit.i15": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i15.why": "6 a month for 11 months is 66.",
+  "countallofit.i16": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i16.why": "61 less 39 is 22 a month, 264 a year.\n264 less the fee of 50 is 214.",
+  "countallofit.i17": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i17.why": "6 times 40 is 240.\n6 times 55 is 330.\nTogether that is 570.",
+  "countallofit.i18": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i18.why": "10 a month for 8 months is 80.",
+  "countallofit.i19": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i19.why": "80 less 68 is 12 a month, 144 a year.\n144 less the fee of 40 is 104.",
+  "countallofit.i20": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i20.why": "4 times 30 is 120.\n8 times 50 is 400.\nTogether that is 520.",
+  "countallofit.i21": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i21.why": "7 a month for 11 months is 77.",
+  "countallofit.i22": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i22.why": "47 less 32 is 15 a month, 180 a year.\n180 less the fee of 60 is 120.",
+  "countallofit.i23": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i23.why": "3 times 40 is 120.\n9 times 60 is 540.\nTogether that is 660.",
+  "countallofit.i24": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i24.why": "6 a month for 10 months is 60.",
+  "countallofit.i25": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i25.why": "56 less 43 is 13 a month, 156 a year.\n156 less the fee of 20 is 136.",
+  "countallofit.i26": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i26.why": "3 times 20 is 60.\n9 times 35 is 315.\nTogether that is 375.",
+  "countallofit.i27": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i27.why": "15 a month for 10 months is 150.",
+  "countallofit.i28": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i28.why": "52 less 33 is 19 a month, 228 a year.\n228 less the fee of 40 is 188.",
+  "countallofit.i29": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i29.why": "4 times 35 is 140.\n8 times 60 is 480.\nTogether that is 620.",
+  "countallofit.i30": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i30.why": "11 a month for 9 months is 99.",
+  "countallofit.i31": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i31.why": "61 less 51 is 10 a month, 120 a year.\n120 less the fee of 30 is 90.",
+  "countallofit.i32": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i32.why": "4 times 25 is 100.\n8 times 50 is 400.\nTogether that is 500.",
+  "countallofit.i33": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i33.why": "5 a month for 6 months is 30.",
+  "countallofit.i34": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i34.why": "52 less 45 is 7 a month, 84 a year.\n84 less the fee of 40 is 44.",
+  "countallofit.i35": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i35.why": "4 times 20 is 80.\n8 times 30 is 240.\nTogether that is 320.",
+  "countallofit.i36": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i36.why": "6 a month for 8 months is 48.",
+  "countallofit.i37": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i37.why": "54 less 36 is 18 a month, 216 a year.\n216 less the fee of 50 is 166.",
+  "countallofit.i38": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i38.why": "4 times 40 is 160.\n8 times 60 is 480.\nTogether that is 640.",
+  "countallofit.i39": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i39.why": "5 a month for 8 months is 40.",
+  "countallofit.i40": "How many dollars does the change save in the first year? Tap one. Then tap the check mark.",
+  "countallofit.i40.why": "69 less 47 is 22 a month, 264 a year.\n264 less the fee of 50 is 214.",
+  "countallofit.i41": "What does the first year cost in dollars? Tap one. Then tap the check mark.",
+  "countallofit.i41.why": "4 times 35 is 140.\n8 times 55 is 440.\nTogether that is 580.",
+  "countallofit.i42": "How many dollars does that save in all? Tap one. Then tap the check mark.",
+  "countallofit.i42.why": "9 a month for 8 months is 72.",
+  "whatisthecatch.i1": "What must be said before comparing the prices? Tap one. Then tap the check mark.",
+  "whatisthecatch.i1.why": "20 dollars less for less cover is not the same thing at a lower price.",
+  "whatisthecatch.i2": "What is the safest step? Tap one. Then tap the check mark.",
+  "whatisthecatch.i2.why": "Whoever calls out of the blue can claim any name. The number on the bill is real.",
+  "whatisthecatch.i3": "What is wrong with that? Tap one. Then tap the check mark.",
+  "whatisthecatch.i3.why": "A true reason can be shown. An invented one falls apart at the first question.",
+  "whatisthecatch.i4": "Which answer keeps the talk useful? Tap one. Then tap the check mark.",
+  "whatisthecatch.i4.why": "A no to one question is not a no to the next one.",
+  "whatisthecatch.i5": "What is the mistake? Tap one. Then tap the check mark.",
+  "whatisthecatch.i5.why": "The new one must run before the old one ends.",
+  "whatisthecatch.i6": "What does the first year cost? Tap one. Then tap the check mark.",
+  "whatisthecatch.i6.why": "3 times 15 is 45, 9 times 49 is 441, together 486.",
+  "whatisthecatch.i7": "What should be asked first? Tap one. Then tap the check mark.",
+  "whatisthecatch.i7.why": "Two years is long. The fee for leaving decides how free you stay.",
+  "whatisthecatch.i8": "What does this look like? Tap one. Then tap the check mark.",
+  "whatisthecatch.i8.why": "Nobody can promise half, and the fee is asked for before anything has been done.",
+  "whatisthecatch.i9": "What helps most in the call? Tap one. Then tap the check mark.",
+  "whatisthecatch.i9.why": "The slip can be checked. The other two prove nothing about the box.",
+  "whatisthecatch.i10": "Which one is better for this person? Tap one. Then tap the check mark.",
+  "whatisthecatch.i10.why": "What is not used has no value for this person.",
+  "whatisthecatch.i11": "What is the risk? Tap one. Then tap the check mark.",
+  "whatisthecatch.i11.why": "Say only what you are ready to do.",
+  "whatisthecatch.i12": "Is calling to bargain likely to help? Tap one. Then tap the check mark.",
+  "whatisthecatch.i12.why": "A public price is the same for all. Help for low incomes is another question.",
+  "whatisthecatch.i13": "What can the patient ask? Tap one. Then tap the check mark.",
+  "whatisthecatch.i13.why": "Many hospitals have payment plans and help programs. Waiting can bring fees.",
+  "whatisthecatch.i14": "What would have helped? Tap one. Then tap the check mark.",
+  "whatisthecatch.i14.why": "What is written with date and price can be shown.",
+  "whatisthecatch.i15": "Which one is cheaper for Kim? Tap one. Then tap the check mark.",
+  "whatisthecatch.i15.why": "A is 480.\nB is 432 plus 60, which is 492.",
+  "whatisthecatch.i16": "Which one is cheaper now? Tap one. Then tap the check mark.",
+  "whatisthecatch.i16.why": "A is 960.\nB is 864 plus 60, which is 924.",
+  "whatisthecatch.i17": "What is cheaper here? Tap one. Then tap the check mark.",
+  "whatisthecatch.i17.why": "40 and 45 are 85, and the third is not used.",
+  "whatisthecatch.i18": "What must be asked? Tap one. Then tap the check mark.",
+  "whatisthecatch.i18.why": "The lower price is bought with a larger part of any loss.",
+  "whatisthecatch.i19": "What is wrong? Tap one. Then tap the check mark.",
+  "whatisthecatch.i19.why": "Pretending to be somebody else is untrue, and an agreement made that way does not count.",
+  "whatisthecatch.i20": "What is a sensible answer? Tap one. Then tap the check mark.",
+  "whatisthecatch.i20.why": "An honest offer can be read in peace. Hurry is a sign to slow down.",
+  "whatisthecatch.i21": "What do you know from that? Tap one. Then tap the check mark.",
+  "whatisthecatch.i21.why": "A large number from others is no promise. The bill itself shows what can be saved.",
+  "whatisthecatch.i22": "What now? Tap one. Then tap the check mark.",
+  "whatisthecatch.i22.why": "No honest company needs the login of an account.",
+  "whatisthecatch.i23": "How strong is the reason? Tap one. Then tap the check mark.",
+  "whatisthecatch.i23.why": "Loyalty may help a little. A price elsewhere gives a number to match.",
+  "whatisthecatch.i24": "What is a good use of the calendar? Tap one. Then tap the check mark.",
+  "whatisthecatch.i24.why": "The best moment is shortly before the price goes up.",
+  "whatisthecatch.i25": "What does a month cost? Tap one. Then tap the check mark.",
+  "whatisthecatch.i25.why": "30 and 9 are 39.\nThat is what is paid.",
+  "whatisthecatch.i26": "What is the better way? Tap one. Then tap the check mark.",
+  "whatisthecatch.i26.why": "A service that goes unpaid can grow into a debt with fees.",
+  "whatisthecatch.i27": "What can be asked? Tap one. Then tap the check mark.",
+  "whatisthecatch.i27.why": "Often another department decides.",
+  "whatisthecatch.i28": "When has the fee come back? Tap one. Then tap the check mark.",
+  "whatisthecatch.i28.why": "60 shared by 5 is 12.",
+  "whatisthecatch.i29": "What is the first step? Tap one. Then tap the check mark.",
+  "whatisthecatch.i29.why": "A mistake is only found by asking. Paying less without asking brings trouble.",
+  "whatisthecatch.i30": "What has changed besides the price? Tap one. Then tap the check mark.",
+  "whatisthecatch.i30.why": "A lower price can come with a longer tie."
+ }
+}

@@ -1,0 +1,853 @@
+{
+ "topic": "basic-flavor-components-salt-acid-fat",
+ "learner": "self",
+ "understand": {
+  "tastes": "the tongue tells five tastes apart: sweet, sour, salty, bitter, umami (savory, as in broth, ripe cheese and mushrooms)",
+  "flavor": "flavor is more than taste: the smell joins in, so food seems bland with a blocked nose; heat, cold and texture are felt by other nerves",
+  "salt": "a little salt makes bitter weaker, so that sweet and savory come forward; too much covers all",
+  "acid": "sour things such as lemon, vinegar, yogurt and tomato make a rich or sweet dish seem fresher",
+  "fat": "fat carries many smells that do not dissolve in water, and it feels smooth",
+  "heat": "cooking heat is not a taste; it changes food: dry heat browns, water does not",
+  "mend": "change one thing at a time, a little, and compare with a spoonful you kept back",
+  "many": "no taste is right for all; people differ, and some have to watch salt or may not have certain foods"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "says what a dish has too little or too much of"
+  },
+  "how": {
+   "claim": "explain",
+   "does": "explains what salt, acid, fat and heat do"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans how to mend a dish"
+  },
+  "words": {
+   "claim": "produce",
+   "does": "describes a food in exact words"
+  }
+ },
+ "errors": {
+  "always-more-salt": {
+   "looks": "would add salt to every dull dish",
+   "suggests": "salt is the best known helper",
+   "next": "ask: is it flat, or is it heavy?"
+  },
+  "takes-heat-for-a-taste": {
+   "looks": "treats hot, spicy or browned as one of the tastes",
+   "suggests": "one word, heat, means three things",
+   "next": "ask: does the tongue taste it, or do you feel it?"
+  },
+  "taste-is-all": {
+   "looks": "forgets the smell",
+   "suggests": "it all seems to happen in the mouth",
+   "next": "think of food when you have a cold"
+  },
+  "adds-the-same-again": {
+   "looks": "adds more of what there is too much of",
+   "suggests": "may read the note too fast",
+   "next": "say first what is too much, then what stands against it"
+  },
+  "cannot-take-it-out": {
+   "looks": "thinks that an addition removes salt or sugar",
+   "suggests": "it tastes weaker, so it seems gone",
+   "next": "ask: where did it go?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses a part that does not fit the note",
+   "suggests": "the words may be new",
+   "next": "match each word with a food you know well"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-part",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "groups": {
+     "s": "salt",
+     "a": "acid (sour)",
+     "f": "fat",
+     "h": "cooking heat"
+    },
+    "items": [
+     {
+      "t": "Soy sauce does the job here, so I need no shaker.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A pinch in the cocoa made it less bitter.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The olives and capers bring enough of it already.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The boiled potatoes taste of nothing; the water had none in it.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Too much of it, and nothing else can be tasted.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The feta crumbs season the whole salad.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "I rinsed the canned beans to wash some of it off.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Sea, rock or table: the grains differ, the taste is the same.",
+      "g": "s",
+      "e": {
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A squeeze of lemon woke up the lentils.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Yogurt in the sauce makes it fresher.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The pickles cut through the rich cheese.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Vinegar goes in at the end, a few drops at a time.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Tomatoes keep the stew from tasting heavy.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Lime on the mango makes it less sugary.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Tamarind gives the soup its tang.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The mouth waters at once: too much of it.",
+      "g": "a",
+      "e": {
+       "s": "always-more-salt",
+       "f": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Without it the sauce feels thin and watery.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The garlic smell went into the oil and all through the dish.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Coconut milk makes the curry round and smooth.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A spoon of tahini gives the dip its smooth body.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "It coats the tongue, so the taste stays longer.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Butter on the peas makes them silky.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Avocado does it in this salad, with no dressing.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The cream made the pepper seem milder.",
+      "g": "f",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "h": "takes-heat-for-a-taste"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The onions turned brown and sweet.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Toast smells of more than bread does.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The same carrot is soft now and tastes sweeter.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Boiled, the cabbage stays pale; roasted, it gets a nutty edge.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The cheese has a crisp brown crust on top.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The egg white is firm and white, no longer clear.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The rice swelled and went from chalky to soft.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Burnt edges: now it is bitter.",
+      "g": "h",
+      "e": {
+       "s": "always-more-salt",
+       "a": "does-not-know-it-yet",
+       "f": "does-not-know-it-yet"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-would-you-do",
+   "can": "how",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Lentil soup, cooked and safe to eat. It tastes flat. There is no salt in it.",
+      "a": "a pinch of salt",
+      "no": {
+       "a cup of sugar": "does-not-know-it-yet",
+       "a longer boil": "takes-heat-for-a-taste"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Creamy pasta. Salted well, but it feels heavy after three bites.",
+      "a": "a few drops of lemon",
+      "no": {
+       "one more pinch of salt": "always-more-salt",
+       "one more spoon of cream": "adds-the-same-again"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A salad dressing is so sour that it stings.",
+      "a": "more oil",
+      "no": {
+       "more vinegar": "adds-the-same-again",
+       "a warmer bowl": "takes-heat-for-a-taste"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A tomato sauce is too salty. The cook adds unsalted tomatoes and doubles the sauce.",
+      "a": "it is spread over more sauce",
+      "no": {
+       "the tomatoes used all of it up": "cannot-take-it-out",
+       "it turned into acid": "cannot-take-it-out"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Somebody says: “Put a potato into salty soup. It pulls the salt out.”",
+      "a": "it takes up salty water, no more",
+      "no": {
+       "it eats only the salt": "cannot-take-it-out",
+       "it turns the salt to sugar": "cannot-take-it-out"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You have a cold. Your favorite soup tastes of almost nothing.",
+      "a": "the smell",
+      "no": {
+       "the salt in it": "always-more-salt",
+       "the heat of it": "takes-heat-for-a-taste"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Hold your nose and taste a spoon of strawberry yogurt. Then let go.",
+      "a": "which fruit it is",
+      "no": {
+       "how sour it is": "taste-is-all",
+       "how sweet it is": "taste-is-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Spice seeds are warmed in oil before the rice goes in.",
+      "a": "their smells go into oil well",
+      "no": {
+       "oil is saltier than water": "does-not-know-it-yet",
+       "water would make them taste sour": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A chili burns in the mouth. The thermometer says the soup is lukewarm.",
+      "a": "a feeling, not a taste or a temperature",
+      "no": {
+       "a sixth taste that sits on the tongue": "takes-heat-for-a-taste",
+       "proof that the soup is hot": "takes-heat-for-a-taste"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ben says: “A cookie recipe with salt must be a printing mistake.”",
+      "a": "a pinch makes the sweet stand out",
+      "no": {
+       "it makes them taste salty": "always-more-salt",
+       "it takes the place of half the sugar": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two pots of the same soup. One gets salt, the other gets nothing. The cook tastes both.",
+      "a": "to compare",
+      "no": {
+       "to save on salt": "always-more-salt",
+       "to let it cool": "takes-heat-for-a-taste"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A cook adds salt, lemon and butter at the same time. The soup is better.",
+      "a": "nobody can tell",
+      "no": {
+       "the lemon, it is the strongest": "does-not-know-it-yet",
+       "the salt, it always is": "always-more-salt"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Beans in tomato sauce taste sharp and thin.",
+      "a": "a spoon of olive oil",
+      "no": {
+       "another spoon of the vinegar": "adds-the-same-again",
+       "a slice of lemon": "adds-the-same-again"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Lemonade is far too sweet.",
+      "a": "more lemon and water",
+      "no": {
+       "a pinch more sugar": "adds-the-same-again",
+       "warming it up": "takes-heat-for-a-taste"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A guest must keep salt low, on a doctor’s advice. The stew seems flat.",
+      "a": "lemon and herbs",
+      "no": {
+       "a spoon of soy sauce": "always-more-salt",
+       "olives": "always-more-salt"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Mushroom broth, ripe cheese and soy sauce share one taste.",
+      "a": "umami, the savory taste",
+      "no": {
+       "sour, the taste of acids": "does-not-know-it-yet",
+       "bitter, the taste of cocoa": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cook pours the salt from high above, then a lot from close by.",
+      "a": "the salt from high above",
+      "no": {
+       "the salt from close by": "does-not-know-it-yet",
+       "both the same, salt is salt": "always-more-salt"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Boiled carrots are 212°F at most. Roasted ones get much hotter outside.",
+      "a": "the roasted ones",
+      "no": {
+       "the boiled ones": "takes-heat-for-a-taste",
+       "both, if there is salt": "always-more-salt"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cook finds raw cookie batter too sweet and wants to check it again.",
+      "a": "bake one small cookie, then taste",
+      "no": {
+       "lick only a little of the dough": "does-not-know-it-yet",
+       "taste it after adding salt": "always-more-salt"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Raw chicken lies in a lemon marinade. Is there enough lemon in it?",
+      "a": "taste some set aside before the meat went in",
+      "no": {
+       "taste the marinade around the meat": "does-not-know-it-yet",
+       "the lemon has killed the germs, so taste": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mia finds the soup just right. Jon wants more lemon.",
+      "a": "both; lemon goes on the table",
+      "no": {
+       "Mia, since she cooked it for an hour": "taste-is-all",
+       "Jon, sour is always missing": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Vinegar cooks in a stew for two hours. Some more goes in at the end.",
+      "a": "much of the fresh sharp smell has boiled off",
+      "no": {
+       "vinegar turns to salt": "cannot-take-it-out",
+       "the pot was too small": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Unsalted bread with salted butter. Salted bread with plain butter.",
+      "a": "salt can come from one part of a dish",
+      "no": {
+       "bread always needs salt in the dough": "always-more-salt",
+       "butter works only with salt": "always-more-salt"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A cook writes: “Too bitter. Added more dark cocoa.”",
+      "a": "cocoa is what made it bitter",
+      "no": {
+       "the cocoa was not hot enough": "takes-heat-for-a-taste",
+       "cocoa takes the salt away": "cannot-take-it-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "doctor-the-recipe",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "bean soup: beans, water, onion",
+      "note": "flat, like warm water",
+      "way": "a pinch of salt first; then a few drops of lemon"
+     },
+     {
+      "dish": "macaroni with cream and cheese",
+      "note": "heavy, all one taste",
+      "way": "something sour or fresh: tomato, lemon, a sour apple beside it"
+     },
+     {
+      "dish": "carrot salad with a lot of lemon",
+      "note": "so sour that it stings",
+      "way": "oil, or something sweet such as raisins"
+     },
+     {
+      "dish": "fried rice with soy sauce",
+      "note": "too salty",
+      "way": "more plain rice or vegetables; nothing takes the salt out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a cook sends you a note | the dish: {dish} | the note: {note}",
+   "ask": "draw a cross with four ends: salt, sour, fat, sweet | mark where the dish stands | write two things to try, one at a time, and what you expect from each | one way: {way} | how will the cook know which one helped? | then change it for a guest who does not eat one of the things: what else gives the same taste?",
+   "watch": [
+    {
+     "see": "when all your ideas are salt",
+     "means": "it is the best known helper, not the only one",
+     "next": "ask whether the dish is flat or heavy"
+    },
+    {
+     "see": "when two changes come at once",
+     "means": "then nobody knows which one worked",
+     "next": "number them"
+    },
+    {
+     "see": "when your partner would do the opposite",
+     "means": "tastes differ",
+     "next": "plan two small bowls"
+    },
+    {
+     "see": "when you name a food and not only a taste",
+     "means": "that is how cooks think",
+     "next": "find a second food for the same job"
+    }
+   ],
+   "safety": "a plan on paper; for tasting use only food that is ready to eat, a clean spoon each time, and mind allergies | cooking is something to do with a grown-up in the kitchen"
+  },
+  {
+   "id": "better-than-nice",
+   "can": "words",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "an apple slice",
+      "words": "crisp, sour, juicy, sweet at the end"
+     },
+     {
+      "food": "a piece of bread",
+      "words": "chewy, toasty, a little salty"
+     },
+     {
+      "food": "plain yogurt",
+      "words": "smooth, sour, cool, milky"
+     },
+     {
+      "food": "a food you know well, from memory",
+      "words": "warm, savory, soft"
+     }
+    ]
+   },
+   "materials": "paper, pencil and {food}, if you like it and may eat it",
+   "setup": "words that say little: nice, yummy, bad",
+   "ask": "smell first, then taste | write one word each for taste, smell, feel and sound | some words: {words} | now hold your nose for one small, soft bite: which words are left? | write three lines about it for somebody who has never eaten it, without nice or bad",
+   "watch": [
+    {
+     "see": "when only the feel comes to mind",
+     "means": "crisp and soft are quick to notice",
+     "next": "think of the five tastes one by one"
+    },
+    {
+     "see": "when you do not like the food",
+     "means": "that is allowed",
+     "next": "say what it does, or take another"
+    },
+    {
+     "see": "when a comparison helps",
+     "means": "like wet leaves can be more exact than one word",
+     "next": "keep it"
+    },
+    {
+     "see": "when you would rather not eat now",
+     "means": "memory works as well",
+     "next": "write from memory"
+    }
+   ],
+   "safety": "only food that is ready to eat, and nothing you are allergic to; sit down to eat"
+  }
+ ],
+ "left_out": {
+  "five tastes for beginners": "pages for younger children",
+  "seasoning at the stove": "something to do with a grown-up",
+  "salt and health": "only named: some people have to keep it low"
+ },
+ "sources": [
+  "https://www.nidcd.nih.gov/health/taste-disorders",
+  "https://pubmed.ncbi.nlm.nih.gov/9177340/ (summary only)",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html"
+ ],
+ "lines": {
+  "part": "a cook writes this note; which part of the flavor is it about?",
+  "part.s": "salt, or a salty food",
+  "part.a": "something sour",
+  "part.f": "oil, butter, cream or another fat",
+  "part.h": "what the heat did to the food",
+  "part.r1": "soy sauce is very salty",
+  "part.r2": "salt weakens bitter tastes",
+  "part.r3": "both lie in salty water",
+  "part.r4": "potatoes take up salty water while they cook",
+  "part.r5": "much salt covers the rest",
+  "part.r6": "feta is kept in salty water",
+  "part.r7": "canned beans lie in salty water; rinsing takes some away",
+  "part.r8": "all are nearly pure sodium chloride",
+  "part.r9": "lemon juice is sour",
+  "part.r10": "the milk turned sour when it became yogurt",
+  "part.r11": "pickles are sour",
+  "part.r12": "vinegar is a weak acid",
+  "part.r13": "tomatoes are a little sour",
+  "part.r14": "sour stands against sweet",
+  "part.r15": "tamarind fruit is sour",
+  "part.r16": "sour things make the mouth water",
+  "part.r17": "fat feels smooth and thick",
+  "part.r18": "many smells dissolve in oil better than in water",
+  "part.r19": "coconut milk holds coconut oil",
+  "part.r20": "sesame paste is about half oil",
+  "part.r21": "a thin layer of oil stays behind",
+  "part.r22": "butter is mostly milk fat",
+  "part.r23": "avocado is rich in oil",
+  "part.r24": "the hot stuff in chili and pepper goes into fat",
+  "part.r25": "heat makes new brown, sweet-smelling stuff",
+  "part.r26": "browning makes new smells",
+  "part.r27": "heat breaks the hard walls, so the sugar comes out",
+  "part.r28": "water keeps it too cool to brown",
+  "part.r29": "dry heat browned it",
+  "part.r30": "heat sets the protein",
+  "part.r31": "heat and water made the starch swell",
+  "part.r32": "too much browning turns bitter",
+  "mend.i1": "what does the cook try first?",
+  "mend.i1.why": "flat and unsalted: a little salt lets the other tastes come forward",
+  "mend.i2": "what does the cook try first?",
+  "mend.i2.why": "sour stands against rich",
+  "mend.i3": "what helps?",
+  "mend.i3.why": "oil makes the sour part smaller and coats the tongue",
+  "mend.i4": "what happened to the salt?",
+  "mend.i4.why": "all of it is still there; each spoon holds less",
+  "mend.i5": "what really happens?",
+  "mend.i5.why": "the soup that stays behind is as salty as before; more unsalted soup helps",
+  "mend.i6": "what is missing?",
+  "mend.i6.why": "smell and taste together make the flavor",
+  "mend.i7": "what do you notice only after letting go?",
+  "mend.i7.why": "the tongue tells sweet and sour; the nose tells which fruit",
+  "mend.i8": "why in oil and not in water?",
+  "mend.i8.why": "many smells dissolve in fat; the oil carries them to every grain",
+  "mend.i9": "what is the burning?",
+  "mend.i9.why": "chili sets off the same nerves that warn of heat",
+  "mend.i10": "which answer fits?",
+  "mend.i10.why": "a pinch weakens bitter notes, so sweet and chocolate come forward",
+  "mend.i11": "why keep one without?",
+  "mend.i11.why": "you notice a change best beside the old version",
+  "mend.i12": "which one did it?",
+  "mend.i12.why": "three changes at once; next time one after the other",
+  "mend.i13": "what would round it off?",
+  "mend.i13.why": "the sauce is sour already; fat makes it smoother",
+  "mend.i14": "what helps without more sugar?",
+  "mend.i14.why": "sour stands against sweet, and water spreads the sugar",
+  "mend.i15": "what can the cook use?",
+  "mend.i15.why": "soy sauce and olives are salty; sour things and smells wake a dish up without salt",
+  "mend.i16": "which one?",
+  "mend.i16.why": "umami comes from glutamate, which all three have",
+  "mend.i17": "which spreads more evenly?",
+  "mend.i17.why": "the grains scatter on the way down",
+  "mend.i18": "which will have brown, toasty edges?",
+  "mend.i18.why": "browning needs more heat than boiling water has",
+  "mend.i19": "how can that be done safely?",
+  "mend.i19.why": "raw flour and raw egg can carry germs; salt does not stop them",
+  "mend.i20": "how does the cook find out?",
+  "mend.i20.why": "a marinade that touched raw meat is not for tasting; lemon does not make it safe",
+  "mend.i21": "who is right?",
+  "mend.i21.why": "people taste differently; each can add their own",
+  "mend.i22": "why the second lot?",
+  "mend.i22.why": "what you can smell has left the pot",
+  "mend.i23": "what do both show?",
+  "mend.i23.why": "look at the whole plate before you add more",
+  "mend.i24": "what went wrong?",
+  "mend.i24.why": "more of the same makes it stronger; a pinch of salt, sugar or milk stands against bitter"
+ }
+}

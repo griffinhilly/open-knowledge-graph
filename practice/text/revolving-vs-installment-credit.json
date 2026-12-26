@@ -1,0 +1,267 @@
+{
+ "title": "Two forms of credit",
+ "intro": "You are learning to tell installment credit from revolving credit. You also work out interest and what is still owed.",
+ "errors": {
+  "setendoropenen-as-i": {
+   "means": "You may go by the size of the sum.",
+   "next": "Is there a last payment on the calendar?"
+  },
+  "setendoropenen-as-r": {
+   "means": "You may take every debt for a card.",
+   "next": "Can what was repaid be used again?"
+  },
+  "setendoropenen-as-b": {
+   "means": "You may think that both forms work alike.",
+   "next": "Would it be false for one of them?"
+  },
+  "year-for-a-month": {
+   "means": "You may have read past the word year.",
+   "next": "Share the year by 12."
+  },
+  "forgets-the-interest": {
+   "means": "You may have missed that interest is added first.",
+   "next": "First add, then take off."
+  },
+  "interest-only": {
+   "means": "You may have stopped early.",
+   "next": "What is asked: interest, or what is owed?"
+  },
+  "all-to-the-debt": {
+   "means": "You may forget the interest in it.",
+   "next": "Payment less interest."
+  },
+  "interest-the-wrong-way": {
+   "means": "You may have lost the direction.",
+   "next": "Interest makes the debt larger."
+  },
+  "interest-on-the-limit": {
+   "means": "You may have mixed up two numbers.",
+   "next": "Interest is on what is owed."
+  },
+  "leaves-it-as-a-decimal": {
+   "means": "You may have stopped before times 100.",
+   "next": "Percent means out of 100: move on one step."
+  },
+  "gives-the-rest": {
+   "means": "You may have taken the other part.",
+   "next": "Read again which part is asked for."
+  },
+  "takes-the-amount-as-the-percent": {
+   "means": "You may read an amount as a percent.",
+   "next": "Divide the part by the whole first."
+  },
+  "divides-the-wrong-way-around": {
+   "means": "You may take the larger number first.",
+   "next": "The part goes on top."
+  },
+  "limit-is-money": {
+   "means": "The app may show it as available.",
+   "next": "It is what may be borrowed, not what you have."
+  },
+  "least-payment-is-enough": {
+   "means": "The bill may call it the payment.",
+   "next": "How much of it is interest?"
+  },
+  "one-form-is-better": {
+   "means": "You may have heard it as a rule.",
+   "next": "For which purpose, for how long?"
+  },
+  "goes-by-the-month": {
+   "means": "You may see only the month.",
+   "next": "What is paid in all, and until when?"
+  }
+ },
+ "tasks": {
+  "set-end-or-open-end": {
+   "title": "Set end or open end?",
+   "about": "This checks that you can tell the two forms of credit apart."
+  },
+  "what-the-month-does": {
+   "title": "What does the month do?",
+   "about": "This checks that you can work out interest and what is still owed."
+  },
+  "how-much-of-the-limit": {
+   "title": "How much of the limit?",
+   "about": "This checks that you can work out the share of a limit that is in use."
+  },
+  "where-is-the-slip": {
+   "title": "Where is the slip?",
+   "about": "This checks that you can find the slip in a thought about credit."
+  },
+  "which-form-for-what": {
+   "title": "Which form for what?",
+   "materials": "Paper and pencil.",
+   "setup": "An invented purpose:\n{c}\nForm A: 24 set payments of 215, for 4,800 dollars.\nForm B: a line of credit, 1.5% a month on what is owed.",
+   "say": "1. How long will the thing be of use? How often does the need come?\n2. Choose A, B or neither. Write two reasons.\n3. Work out what it costs.\n4. What could go wrong in a month without pay?\n5. Write one question for the lender.\n6. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If you chose by the smaller payment:",
+     "means": "It hides how long it runs.",
+     "next": "Work out all payments together."
+    },
+    {
+     "see": "If you did not think of “neither”:",
+     "means": "Waiting or saving is a choice too.",
+     "next": "What would waiting cost?"
+    },
+    {
+     "see": "If you wrote that one form is always better:",
+     "means": "Purposes differ.",
+     "next": "Find a case for the other one."
+    },
+    {
+     "see": "If your sum and the one on the card differ:",
+     "means": "You may have counted another time.",
+     "next": "Write down for how many months."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "the Okoro family needs a new heating system: 4,800 dollars, once": "The Okoro family needs a new heating system: 4,800 dollars, once.",
+    "one sum, long use: set payments with an end; 24 times 215 is 5,160, so 360 of cost": "One sum, long use: set payments with an end.\n24 times 215 is 5,160, so 360 of cost.",
+    "June sells kites; each spring she buys cloth for 600 and gets it back by August": "June sells kites.\nEach spring she buys cloth for 600 and gets it back by August.",
+    "comes and goes each year: a line that is used and repaid; if repaid in four months at 1.5% a month, about 36 at most": "Comes and goes each year: a line that is used and repaid.\nIf repaid in four months at 1.5% a month, about 36 at most.",
+    "Amir needs a coat for 90 dollars and gets paid in ten days": "Amir needs a coat for 90 dollars and gets paid in ten days.",
+    "a card, if all is paid by the due date: usually no interest; or wait ten days": "A card, if all is paid by the due date: usually no interest.\nOr wait ten days."
+   }
+  }
+ },
+ "lines": {
+  "setendoropenen": "Which form of credit does this describe? Tap one. Then tap the check mark.",
+  "setendoropenen.i": "One sum, set payments, and an end.",
+  "setendoropenen.r": "A limit that can be used again and again.",
+  "setendoropenen.b": "It holds for each kind of borrowing.",
+  "whatthemonthdo.i1": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i1.why": "1% of 2,300 is 23.",
+  "whatthemonthdo.i2": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i2.why": "1% of 400 is 4.",
+  "whatthemonthdo.i3": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i3.why": "1% of 1,000 is 10.\n1,000 plus 10 less 200 is 810.",
+  "whatthemonthdo.i4": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i4.why": "2.5% of 1,200 is 30.",
+  "whatthemonthdo.i5": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i5.why": "14 of the 190 are interest.\n176 make the debt smaller.",
+  "whatthemonthdo.i6": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i6.why": "2% of 2,700 is 54.\n2,700 plus 54 less 200 is 2,554.",
+  "whatthemonthdo.i7": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i7.why": "2% of 500 is 10.\n500 plus 10 less 180 is 330.",
+  "whatthemonthdo.i8": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i8.why": "2.5% of 600 is 15.",
+  "whatthemonthdo.i9": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i9.why": "2% of 400 is 8.\n400 plus 8 less 190 is 218.",
+  "whatthemonthdo.i10": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i10.why": "1.5% of 1,400 is 21.\n1,400 plus 21 less 220 is 1,201.",
+  "whatthemonthdo.i11": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i11.why": "30 of the 80 are interest.\n50 make the debt smaller.",
+  "whatthemonthdo.i12": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i12.why": "1.5% of 1,000 is 15.",
+  "whatthemonthdo.i13": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i13.why": "2% of 1,100 is 22.\n1,100 plus 22 less 30 is 1,092.",
+  "whatthemonthdo.i14": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i14.why": "2.5% of 1,800 is 45.",
+  "whatthemonthdo.i15": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i15.why": "2% of 1,400 is 28.",
+  "whatthemonthdo.i16": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i16.why": "52 of the 140 are interest.\n88 make the debt smaller.",
+  "whatthemonthdo.i17": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i17.why": "7 of the 170 are interest.\n163 make the debt smaller.",
+  "whatthemonthdo.i18": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i18.why": "2% of 2,000 is 40.",
+  "whatthemonthdo.i19": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i19.why": "1% of 1,400 is 14.\n1,400 plus 14 less 20 is 1,394.",
+  "whatthemonthdo.i20": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i20.why": "1% of 1,400 is 14.",
+  "whatthemonthdo.i21": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i21.why": "1.5% of 1,800 is 27.",
+  "whatthemonthdo.i22": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i22.why": "1.5% of 2,600 is 39.",
+  "whatthemonthdo.i23": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i23.why": "55 of the 170 are interest.\n115 make the debt smaller.",
+  "whatthemonthdo.i24": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i24.why": "1.5% of 3,000 is 45.\n3,000 plus 45 less 110 is 2,935.",
+  "whatthemonthdo.i25": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i25.why": "8 of the 150 are interest.\n142 make the debt smaller.",
+  "whatthemonthdo.i26": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i26.why": "19 of the 160 are interest.\n141 make the debt smaller.",
+  "whatthemonthdo.i27": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i27.why": "1% of 2,200 is 22.\n2,200 plus 22 less 200 is 2,022.",
+  "whatthemonthdo.i28": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i28.why": "1.5% of 1,000 is 15.",
+  "whatthemonthdo.i29": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i29.why": "2% of 1,000 is 20.\n1,000 plus 20 less 200 is 820.",
+  "whatthemonthdo.i30": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i30.why": "1% of 1,300 is 13.\n1,300 plus 13 less 130 is 1,183.",
+  "whatthemonthdo.i31": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i31.why": "30 of the 200 are interest.\n170 make the debt smaller.",
+  "whatthemonthdo.i32": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i32.why": "2% of 1,100 is 22.\n1,100 plus 22 less 40 is 1,082.",
+  "whatthemonthdo.i33": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i33.why": "2.5% of 2,000 is 50.\n2,000 plus 50 less 160 is 1,890.",
+  "whatthemonthdo.i34": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i34.why": "3 of the 90 are interest.\n87 make the debt smaller.",
+  "whatthemonthdo.i35": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i35.why": "2% of 300 is 6.\n300 plus 6 less 180 is 126.",
+  "whatthemonthdo.i36": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i36.why": "2% of 2,300 is 46.\n2,300 plus 46 less 210 is 2,136.",
+  "whatthemonthdo.i37": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i37.why": "1% of 2,800 is 28.",
+  "whatthemonthdo.i38": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i38.why": "25 of the 60 are interest.\n35 make the debt smaller.",
+  "whatthemonthdo.i39": "How many dollars of interest come in one month? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i39.why": "2% of 1,500 is 30.",
+  "whatthemonthdo.i40": "By how many dollars does the debt fall? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i40.why": "48 of the 240 are interest.\n192 make the debt smaller.",
+  "whatthemonthdo.i41": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i41.why": "2% of 1,100 is 22.\n1,100 plus 22 less 130 is 992.",
+  "whatthemonthdo.i42": "How many dollars are owed afterward? Tap one. Then tap the check mark.",
+  "whatthemonthdo.i42.why": "2% of 500 is 10.\n500 plus 10 less 40 is 470.",
+  "whereistheslip.i1": "Who owes the bank the 300? Tap one. Then tap the check mark.",
+  "whereistheslip.i1.why": "The contract is between the bank and the holder.",
+  "whereistheslip.i2": "What is usually different here? Tap one. Then tap the check mark.",
+  "whereistheslip.i2.why": "The days without interest usually hold for purchases only.",
+  "whereistheslip.i3": "What is mixed up? Tap one. Then tap the check mark.",
+  "whereistheslip.i3.why": "The limit says how much may be borrowed.",
+  "whereistheslip.i4": "What is true? Tap one. Then tap the check mark.",
+  "whereistheslip.i4.why": "25 is the least that must be paid, not the whole.",
+  "whereistheslip.i5": "What does he usually pay for his purchases beyond the price? Tap one. Then tap the check mark.",
+  "whereistheslip.i5.why": "For purchases there is usually no interest if all is paid on time. Cash advances are different.",
+  "whereistheslip.i6": "Which question helps more? Tap one. Then tap the check mark.",
+  "whereistheslip.i6.why": "Each form fits another purpose.",
+  "whereistheslip.i7": "Which form gives an end date and a set payment? Tap one. Then tap the check mark.",
+  "whereistheslip.i7.why": "With a card the time is open, and the rate can change.",
+  "whereistheslip.i8": "What fits this pattern? Tap one. Then tap the check mark.",
+  "whereistheslip.i8.why": "The need comes and goes, and so does the debt.",
+  "whereistheslip.i9": "Why does it fall? Tap one. Then tap the check mark.",
+  "whereistheslip.i9.why": "Smaller payments make the end come later.",
+  "whereistheslip.i10": "On which one is more of the limit in use? Tap one. Then tap the check mark.",
+  "whereistheslip.i10.why": "400 of 500 is 80%.\n800 of 4,000 is 20%.",
+  "whereistheslip.i11": "What happens to the share in use? Tap one. Then tap the check mark.",
+  "whereistheslip.i11.why": "The same 300, a smaller limit. There can still be good reasons to close a card, such as a yearly fee.",
+  "whereistheslip.i12": "What is off? Tap one. Then tap the check mark.",
+  "whereistheslip.i12.why": "With an installment loan one looks at how much is left to pay.",
+  "whereistheslip.i13": "What is still owed when the 26% begin? Tap one. Then tap the check mark.",
+  "whereistheslip.i13.why": "12 times 30 is 360.\n600 less 360 is 240.",
+  "whereistheslip.i14": "What is not said? Tap one. Then tap the check mark.",
+  "whereistheslip.i14.why": "60 for 12 months or for 60 months: that is 720 or 3,600.",
+  "whereistheslip.i15": "How fast does the debt fall? Tap one. Then tap the check mark.",
+  "whereistheslip.i15.why": "Only what is above the interest counts.",
+  "whereistheslip.i16": "What happens? Tap one. Then tap the check mark.",
+  "whereistheslip.i16.why": "5 more are owed than before.",
+  "whereistheslip.i17": "Which form would allow that? Tap one. Then tap the check mark.",
+  "whereistheslip.i17.why": "An installment loan is paid out once.",
+  "whereistheslip.i18": "What is more exact? Tap one. Then tap the check mark.",
+  "whereistheslip.i18.why": "The score hangs on several things, paying on time above all.",
+  "whereistheslip.i19": "What is more likely? Tap one. Then tap the check mark.",
+  "whereistheslip.i19.why": "Without a record there is nothing to work out. That is no bad mark.",
+  "whereistheslip.i20": "What should be known before? Tap one. Then tap the check mark.",
+  "whereistheslip.i20.why": "15% off 100 saves 15.\nAt 30% a year, 100 dollars owed for a year cost about twice as much.",
+  "whereistheslip.i21": "Which one costs more? Tap one. Then tap the check mark.",
+  "whereistheslip.i21.why": "620 against 680.",
+  "whereistheslip.i22": "What stands behind it? Tap one. Then tap the check mark.",
+  "whereistheslip.i22.why": "Revolving does not mean unsecured.",
+  "whereistheslip.i23": "What can follow? Tap one. Then tap the check mark.",
+  "whereistheslip.i23.why": "The due date counts. A few days can cost money.",
+  "whereistheslip.i24": "What is usually true? Tap one. Then tap the check mark.",
+  "whereistheslip.i24.why": "Some loans charge a fee for it. Look into the contract."
+ }
+}

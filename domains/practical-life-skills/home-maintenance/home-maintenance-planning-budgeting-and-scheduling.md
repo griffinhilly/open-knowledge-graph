@@ -27,59 +27,87 @@ status: validated
 # Home Maintenance Planning, Budgeting, and Scheduling
 
 ## Core Idea
-Effective home maintenance requires planning what needs to be done, when to do it, and how much it costs. A maintenance calendar lists seasonal tasks. A budget allocates money for repairs and improvements. Planning ahead prevents emergencies, spreads costs over time, and extends home life.
+A home needs small jobs all year, and a plan says what, when, who and how much. Some jobs follow the season, some return after some months, and some start with a sign. A little money set aside each month makes a surprise easier to pay. Danger comes first, then water, then all the rest. Make the plan a job that your family can really do.
 
 ## How It's Best Learned
-Work with a family member to create a seasonal maintenance checklist for your home. Track what happens each month. Estimate costs for different repairs. Discuss how planning prevents expensive emergency calls.
+1. Ask at home what is done each year, and by whom.
+2. Make three lists: season, months and signs.
+3. Draw twelve boxes and spread the jobs, at most three in each.
+4. Write a person or a company beside each job.
+5. Ask for prices, or mark them as guesses.
+6. Keep some money free for surprises.
+7. Look at the page on the first of each month. Warn everybody at home, then press the alarm buttons from the floor with a broom handle. Never climb. A grown-up tests what you cannot reach.
+
+Jobs with ladders, power, gas, flames or hot water belong to a grown-up or a professional. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+
+Stuck? Begin with the alarms, since they are the same in every home.
 
 ## Common Misconceptions
-Maintenance planning is boring busywork. (Planning prevents expensive emergencies and saves money.) I don't need a budget for maintenance. (A small monthly fund prevents financial stress from unexpected repairs.)
+- “A plan is dull paper.” It moves work from the worst day to a free day.
+- “Good care makes surprises impossible.” It makes them rarer.
+- “One percent is a law.” It is a rough guide, and age and weather change it.
+- “Renters need no plan.” Alarms and notes to the landlord are theirs.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner skips the $150 annual HVAC service contract to save money. Which outcome best illustrates the core argument against this decision?"
+- question: "A family has money for one job this month. Which one comes first?"
   type: multiple-choice
   options:
-    - "The HVAC runs slightly less efficiently, increasing energy bills by roughly $150 over the year"
-    - "The HVAC fails during the hottest week of summer when contractors are booked out for days, requiring an emergency repair costing $1,500 plus days of discomfort"
-    - "The homeowner must call for repairs slightly more often throughout the year"
-    - "The warranty on the HVAC is voided, reducing its resale value"
-  answer: 1
-  explanation: "The key insight is asymmetry: the cost of prevention ($150/year) is vastly smaller than the cost of the failure it prevents ($1,500+ emergency repair). This gap is not slight — emergency HVAC failure can cost 10× more than routine maintenance, and failures tend to occur precisely when demand is highest and contractors are least available. This asymmetry is why maintenance spending is an investment, not a cost to minimize."
+    - "Fresh paint for the dull walls of a hall"
+    - "A new handle for a kitchen drawer"
+    - "The new bench for the back garden"
+    - "A smoke alarm that no longer works"
+  answer: 3
+  explanation: "Danger comes first, then water, then what gets more expensive, then looks. An alarm is cheap and can save lives tonight."
 
-- question: "What is the primary purpose of the 1–2% annual home value rule for maintenance budgeting?"
+- question: "A home is worth 300,000 dollars. The rough guide says 1 percent a year for upkeep. How much is that for each month?"
   type: multiple-choice
   options:
-    - "It ensures you save enough to fully replace the home's major systems every year"
-    - "It creates a reserve fund so that unplanned repairs are a manageable inconvenience rather than a financial crisis"
-    - "It matches the average annual inflation of home repair costs"
-    - "It is required by most homeowner's insurance policies"
+    - "3,000 dollars"
+    - "250 dollars"
+    - "30 dollars"
+    - "25 dollars"
   answer: 1
-  explanation: "The 1–2% rule is about financial resilience, not system replacement. On a $300,000 home, this is $3,000–$6,000 per year spread into a dedicated account. When a $1,500 plumbing repair arises, that money is available as a planned withdrawal rather than an emergency. The rule converts financial crises into budgeted events — the same transformation a maintenance calendar makes for time-based tasks."
+  explanation: "1 percent of 300,000 is 3,000 a year, and 3,000 / 12 = 250. It is a rough guide: an old home or hard weather needs more."
 
-- question: "A maintenance calendar's primary purpose is to schedule repairs after something breaks, ensuring fast response times."
+- question: "A maintenance calendar is mainly there to help after something has broken."
   type: true-false
   answer: false
-  explanation: "False. The maintenance calendar is proactive, not reactive. Its purpose is to schedule tasks before failures occur — cleaning gutters in fall, servicing HVAC in spring, replacing filters every 1–3 months. The whole point is converting emergencies into planned events. Reactive maintenance (fixing after breakage) is exactly what the calendar is designed to prevent, because reactive repairs are typically more expensive and occur at the worst possible time."
+  explanation: "It puts the work before the damage: the faucet before the frost, the heater before the cold. A sign, such as a drip, still beats the calendar."
 
-- question: "A homeowner who diligently follows a maintenance calendar will never need a repair budget reserve, since scheduled maintenance prevents all failures."
+- question: "A family that does every job on its calendar needs no money for surprises."
   type: true-false
   answer: false
-  explanation: "False. Preventive maintenance reduces the frequency and severity of failures but cannot eliminate all unplanned repairs. Systems can fail unexpectedly, appliances reach end of life sooner than expected, and storm damage can occur regardless of maintenance. The maintenance budget must include both scheduled task costs AND a reserve for unplanned repairs. Both components are necessary."
+  explanation: "Care makes trouble rarer and does not end it. Storms, hidden faults and age do not read the calendar."
 
-- question: "Why is the cost of preventive home maintenance described as 'asymmetric' compared to the cost of the failures it prevents? Give a concrete example."
+- question: "A heating check costs 150 dollars a year. An emergency visit costs 900. What else would you have to know to say if the check pays?"
   type: short-answer
-  answer: "Asymmetric means the cost of prevention is much smaller than the cost of the failure it prevents — often by an order of magnitude. For example, replacing a dryer vent brush and cleaning lint costs a few dollars and 15 minutes, while a clogged dryer vent can cause a house fire costing tens of thousands. Or: caulking around windows costs $20 in materials, while deferred caulking allows water infiltration that causes thousands of dollars of structural damage. The payoff ratio strongly favors prevention."
-  explanation: "This asymmetry is the economic argument for treating maintenance as investment rather than expense. When prevention costs 1–5% of the failure cost, the expected value calculation strongly favors doing it. Framing maintenance as 'optional expense' misses the compounding nature of deferred care — small failures left unaddressed grow into large ones, and the 1–2% annual budget rule is specifically calibrated to capture these asymmetric returns before a failure event occurs."
+  answer: "How often the heater fails with the check and without it. Six years of checks cost 900 too. Safety counts as well, since a bad furnace can give off carbon monoxide."
+  explanation: "Two prices alone do not decide. You need how often each one comes, and what cannot be paid with money."
 ```
 
 ## Explainer
 
-You already understand how your home's systems work — the structure, plumbing, HVAC, electrical, and exterior — and you know the fundamentals of maintenance: what needs to be done and why. Planning and budgeting add the time and money dimensions to that knowledge. Without them, maintenance becomes reactive: you fix things only when they break, often at the worst possible time and at maximum cost.
+A home asks for small jobs all year. A plan says what, when, who and how much.
 
-The **maintenance calendar** is the backbone of proactive homeownership. Some tasks are season-dependent: clean gutters in fall after leaves drop and in spring before heavy rains; service the HVAC in fall for heating and spring for cooling; winterize outdoor faucets before the first freeze. Others are interval-based regardless of season: replace HVAC filters every 1–3 months, flush the water heater annually, test smoke detectors monthly. A simple spreadsheet or calendar with recurring reminders turns a vague list into a schedule you actually follow. The value of the calendar is that it converts emergencies into planned events.
+Jobs have three kinds of dates. Some follow the **season**: drain the outdoor faucet before frost, clear the gutters after the leaves fall. Some follow the **months**: press the alarm button each month from the floor, with a broom handle, replace smoke alarms after 10 years. Some start with a **sign**: a faucet drips, or a ring shows on the ceiling.
 
-The **maintenance budget** follows directly from the calendar. Estimate the cost of each scheduled task — HVAC service contracts run $150–$300 per year, gutter cleaning $100–$200, water heater flush is DIY — and sum them. Add a reserve for unplanned repairs, which follow a rough rule of thumb: set aside 1–2% of your home's value annually. On a $300,000 home, that's $3,000–$6,000 per year, or $250–$500 per month. Spread into a dedicated savings account, this fund means a $1,500 plumbing repair is an inconvenience, not a crisis.
+When money is short, keep an order. Danger comes first, then water, then what gets more expensive by waiting, then looks.
 
-The payoff from planning is asymmetric. Most preventive maintenance tasks are cheap — a $12 furnace filter, a $20 tube of caulk, an hour of your time. The failures they prevent can cost orders of magnitude more: a clogged dryer vent causes house fires; deferred gutter maintenance causes foundation damage; an unserviced HVAC fails during the hottest week of summer, when contractors are booked out for days. Using your multiplication and percentage skills to estimate annual costs and compare them to the cost of failures quickly illustrates why maintenance spending is not an expense to minimize but an investment that returns many times its cost.
+For money, count the planned jobs and add a reserve. A rough guide sets aside 1 percent of the home’s value each year. It is rough because age, size and weather matter. The price of land raises the value, but the house needs no more care.
+
+Write a person or a professional beside every job. A job that belongs to all belongs to nobody. Look at the page on the first day of each month. A calendar makes trouble rarer, and a sign still beats a date.
+
+**A worked example.** A home is worth 240,000 dollars. 1 percent is 2,400 dollars a year, or 200 a month. The planned jobs are these.
+Heating check: 150.
+Gutters: 180.
+Seal strips: 40.
+Alarms: 60.
+Together that is 430, and 2,400 − 430 = 1,970. The water heater is 11 years old. A new one costs 1,500, so the family saves 62.50 a month for two years. That is 750 this year. So 1,970 − 750 = 1,220 stay for surprises. In July a pipe leaks, and it costs 380. Now 1,220 − 380 = 840 are left, and nobody had to borrow.
+
+Care makes trouble rarer, not impossible. Not every check pays for itself in money.
+
+A professional flushes a water heater, since the water can scald. Ladders, power and gas are for them too.
+
+If you rent, you still plan: test the alarms from the floor and take photos. Tell the landlord in writing, with a dated photo; change nothing yourself.

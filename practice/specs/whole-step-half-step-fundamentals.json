@@ -1,0 +1,1433 @@
+{
+ "topic": "whole-step-half-step-fundamentals",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: half step = semitone; whole step = whole tone; enharmonic: two names for one key; chromatic scale: all twelve in a row",
+  "half": "half step: from one key to the very next key, white or black",
+  "whole": "whole step: two half steps",
+  "pairs": "E–F and B–C are half steps: there is no key between them",
+  "names": "a black key has two names: C♯ and D♭ are the same key",
+  "count": "count the moves, not the keys",
+  "major": "major scale: whole, whole, half, whole, whole, whole, half",
+  "limits": "this is the smallest step on a piano; other music uses other steps"
+ },
+ "can": {
+  "step": {
+   "claim": "produce",
+   "does": "goes one step up or down from any key"
+  },
+  "count": {
+   "claim": "recognize",
+   "does": "counts half steps between two notes"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the note that breaks the major pattern (find-the-error job)"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two close sounds is higher"
+  },
+  "strip": {
+   "claim": "transfer",
+   "does": "slides the pattern along a paper keyboard"
+  }
+ },
+ "errors": {
+  "goes-the-wrong-way": {
+   "looks": "moves in the other direction",
+   "suggests": "may have swapped up and down",
+   "next": "say the direction first, then the size"
+  },
+  "whole-for-half": {
+   "looks": "goes a whole step instead of a half step",
+   "suggests": "may think that every step skips a key",
+   "next": "half step: the very next key"
+  },
+  "one-step-too-far": {
+   "looks": "goes three half steps",
+   "suggests": "may have skipped a white key",
+   "next": "name each key as you pass it"
+  },
+  "half-for-whole": {
+   "looks": "stops after one half step",
+   "suggests": "may take the next key for a whole step",
+   "next": "count two moves"
+  },
+  "one-off": {
+   "looks": "is off by a small number",
+   "suggests": "may have lost count",
+   "next": "say each key aloud as you reach it, and count on your fingers"
+  },
+  "counts-the-start-too": {
+   "looks": "counts the first note as a move",
+   "suggests": "counts keys instead of moves",
+   "next": "say zero on the first key"
+  },
+  "counts-letters": {
+   "looks": "counts the letters, not the half steps",
+   "suggests": "may think that all letters are equally far apart",
+   "next": "name the keys between the letters too"
+  },
+  "blames-a-right-note": {
+   "looks": "points to a note that fits",
+   "suggests": "may look for a note that seems odd instead of counting",
+   "next": "check gap after gap from the left"
+  },
+  "mixed-up": {
+   "looks": "taps the other sound",
+   "suggests": "may have mixed up the words, or not heard the difference",
+   "next": "use the game with numbers instead; it teaches the same thing without sound"
+  },
+  "picks-lower-always": {
+   "looks": "always taps the lower sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again: higher or lower, faster or slower?"
+  },
+  "picks-higher-always": {
+   "looks": "always taps the higher sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again: higher or lower, faster or slower?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-step-from-here",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "a": "C♯/D♭",
+      "no": {
+       "D": "whole-for-half",
+       "B": "goes-the-wrong-way"
+      },
+      "show": "Start on C and go up one half step."
+     },
+     {
+      "id": "i2",
+      "a": "D",
+      "no": {
+       "C♯/D♭": "half-for-whole",
+       "D♯/E♭": "one-step-too-far"
+      },
+      "show": "A tune is on C. Its next note lies up one whole step."
+     },
+     {
+      "id": "i3",
+      "a": "B",
+      "no": {
+       "A♯/B♭": "whole-for-half",
+       "C♯/D♭": "goes-the-wrong-way"
+      },
+      "show": "Your finger is on C, on one guitar string. It moves 1 fret lower."
+     },
+     {
+      "id": "i4",
+      "a": "A♯/B♭",
+      "no": {
+       "B": "half-for-whole",
+       "A": "one-step-too-far"
+      },
+      "show": "Two voices sing. One is on C, the other down one whole step from there."
+     },
+     {
+      "id": "i5",
+      "a": "D",
+      "no": {
+       "D♯/E♭": "whole-for-half",
+       "C": "goes-the-wrong-way"
+      },
+      "show": "A piano key is out of tune. It lies one half step above C♯/D♭."
+     },
+     {
+      "id": "i6",
+      "a": "D♯/E♭",
+      "no": {
+       "D": "half-for-whole",
+       "E": "one-step-too-far"
+      },
+      "show": "Start on C♯/D♭ and go up one whole step."
+     },
+     {
+      "id": "i7",
+      "a": "C",
+      "no": {
+       "B": "whole-for-half",
+       "D": "goes-the-wrong-way"
+      },
+      "show": "A tune is on C♯/D♭. Its next note lies down one half step."
+     },
+     {
+      "id": "i8",
+      "a": "B",
+      "no": {
+       "C": "half-for-whole",
+       "A♯/B♭": "one-step-too-far"
+      },
+      "show": "Your finger is on C♯/D♭, on one guitar string. It moves 2 frets lower."
+     },
+     {
+      "id": "i9",
+      "a": "D♯/E♭",
+      "no": {
+       "E": "whole-for-half",
+       "C♯/D♭": "goes-the-wrong-way"
+      },
+      "show": "Two voices sing. One is on D, the other up one half step from there."
+     },
+     {
+      "id": "i10",
+      "a": "E",
+      "no": {
+       "D♯/E♭": "half-for-whole",
+       "F": "one-step-too-far"
+      },
+      "show": "A piano key is out of tune. It lies one whole step above D."
+     },
+     {
+      "id": "i11",
+      "a": "C♯/D♭",
+      "no": {
+       "C": "whole-for-half",
+       "D♯/E♭": "goes-the-wrong-way"
+      },
+      "show": "Start on D and go down one half step."
+     },
+     {
+      "id": "i12",
+      "a": "C",
+      "no": {
+       "C♯/D♭": "half-for-whole",
+       "B": "one-step-too-far"
+      },
+      "show": "A tune is on D. Its next note lies down one whole step."
+     },
+     {
+      "id": "i13",
+      "a": "E",
+      "no": {
+       "F": "whole-for-half",
+       "D": "goes-the-wrong-way"
+      },
+      "show": "Your finger is on D♯/E♭, on one guitar string. It moves 1 fret higher."
+     },
+     {
+      "id": "i14",
+      "a": "F",
+      "no": {
+       "E": "half-for-whole",
+       "F♯/G♭": "one-step-too-far"
+      },
+      "show": "Two voices sing. One is on D♯/E♭, the other up one whole step from there."
+     },
+     {
+      "id": "i15",
+      "a": "D",
+      "no": {
+       "C♯/D♭": "whole-for-half",
+       "E": "goes-the-wrong-way"
+      },
+      "show": "A piano key is out of tune. It lies one half step below D♯/E♭."
+     },
+     {
+      "id": "i16",
+      "a": "C♯/D♭",
+      "no": {
+       "D": "half-for-whole",
+       "C": "one-step-too-far"
+      },
+      "show": "Start on D♯/E♭ and go down one whole step."
+     },
+     {
+      "id": "i17",
+      "a": "F",
+      "no": {
+       "F♯/G♭": "whole-for-half",
+       "D♯/E♭": "goes-the-wrong-way"
+      },
+      "show": "A tune is on E. Its next note lies up one half step."
+     },
+     {
+      "id": "i18",
+      "a": "F♯/G♭",
+      "no": {
+       "F": "half-for-whole",
+       "G": "one-step-too-far"
+      },
+      "show": "Your finger is on E, on one guitar string. It moves 2 frets higher."
+     },
+     {
+      "id": "i19",
+      "a": "D♯/E♭",
+      "no": {
+       "D": "whole-for-half",
+       "F": "goes-the-wrong-way"
+      },
+      "show": "Two voices sing. One is on E, the other down one half step from there."
+     },
+     {
+      "id": "i20",
+      "a": "D",
+      "no": {
+       "D♯/E♭": "half-for-whole",
+       "C♯/D♭": "one-step-too-far"
+      },
+      "show": "A piano key is out of tune. It lies one whole step below E."
+     },
+     {
+      "id": "i21",
+      "a": "F♯/G♭",
+      "no": {
+       "G": "whole-for-half",
+       "E": "goes-the-wrong-way"
+      },
+      "show": "Start on F and go up one half step."
+     },
+     {
+      "id": "i22",
+      "a": "G",
+      "no": {
+       "F♯/G♭": "half-for-whole",
+       "G♯/A♭": "one-step-too-far"
+      },
+      "show": "A tune is on F. Its next note lies up one whole step."
+     },
+     {
+      "id": "i23",
+      "a": "E",
+      "no": {
+       "D♯/E♭": "whole-for-half",
+       "F♯/G♭": "goes-the-wrong-way"
+      },
+      "show": "Your finger is on F, on one guitar string. It moves 1 fret lower."
+     },
+     {
+      "id": "i24",
+      "a": "D♯/E♭",
+      "no": {
+       "E": "half-for-whole",
+       "D": "one-step-too-far"
+      },
+      "show": "Two voices sing. One is on F, the other down one whole step from there."
+     },
+     {
+      "id": "i25",
+      "a": "G",
+      "no": {
+       "G♯/A♭": "whole-for-half",
+       "F": "goes-the-wrong-way"
+      },
+      "show": "A piano key is out of tune. It lies one half step above F♯/G♭."
+     },
+     {
+      "id": "i26",
+      "a": "G♯/A♭",
+      "no": {
+       "G": "half-for-whole",
+       "A": "one-step-too-far"
+      },
+      "show": "Start on F♯/G♭ and go up one whole step."
+     },
+     {
+      "id": "i27",
+      "a": "F",
+      "no": {
+       "E": "whole-for-half",
+       "G": "goes-the-wrong-way"
+      },
+      "show": "A tune is on F♯/G♭. Its next note lies down one half step."
+     },
+     {
+      "id": "i28",
+      "a": "E",
+      "no": {
+       "F": "half-for-whole",
+       "D♯/E♭": "one-step-too-far"
+      },
+      "show": "Your finger is on F♯/G♭, on one guitar string. It moves 2 frets lower."
+     },
+     {
+      "id": "i29",
+      "a": "G♯/A♭",
+      "no": {
+       "A": "whole-for-half",
+       "F♯/G♭": "goes-the-wrong-way"
+      },
+      "show": "Two voices sing. One is on G, the other up one half step from there."
+     },
+     {
+      "id": "i30",
+      "a": "A",
+      "no": {
+       "G♯/A♭": "half-for-whole",
+       "A♯/B♭": "one-step-too-far"
+      },
+      "show": "A piano key is out of tune. It lies one whole step above G."
+     },
+     {
+      "id": "i31",
+      "a": "F♯/G♭",
+      "no": {
+       "F": "whole-for-half",
+       "G♯/A♭": "goes-the-wrong-way"
+      },
+      "show": "Start on G and go down one half step."
+     },
+     {
+      "id": "i32",
+      "a": "F",
+      "no": {
+       "F♯/G♭": "half-for-whole",
+       "E": "one-step-too-far"
+      },
+      "show": "A tune is on G. Its next note lies down one whole step."
+     },
+     {
+      "id": "i33",
+      "a": "A",
+      "no": {
+       "A♯/B♭": "whole-for-half",
+       "G": "goes-the-wrong-way"
+      },
+      "show": "Your finger is on G♯/A♭, on one guitar string. It moves 1 fret higher."
+     },
+     {
+      "id": "i34",
+      "a": "A♯/B♭",
+      "no": {
+       "A": "half-for-whole",
+       "B": "one-step-too-far"
+      },
+      "show": "Two voices sing. One is on G♯/A♭, the other up one whole step from there."
+     },
+     {
+      "id": "i35",
+      "a": "G",
+      "no": {
+       "F♯/G♭": "whole-for-half",
+       "A": "goes-the-wrong-way"
+      },
+      "show": "A piano key is out of tune. It lies one half step below G♯/A♭."
+     },
+     {
+      "id": "i36",
+      "a": "F♯/G♭",
+      "no": {
+       "G": "half-for-whole",
+       "F": "one-step-too-far"
+      },
+      "show": "Start on G♯/A♭ and go down one whole step."
+     },
+     {
+      "id": "i37",
+      "a": "A♯/B♭",
+      "no": {
+       "B": "whole-for-half",
+       "G♯/A♭": "goes-the-wrong-way"
+      },
+      "show": "A tune is on A. Its next note lies up one half step."
+     },
+     {
+      "id": "i38",
+      "a": "B",
+      "no": {
+       "A♯/B♭": "half-for-whole",
+       "C": "one-step-too-far"
+      },
+      "show": "Your finger is on A, on one guitar string. It moves 2 frets higher."
+     },
+     {
+      "id": "i39",
+      "a": "G♯/A♭",
+      "no": {
+       "G": "whole-for-half",
+       "A♯/B♭": "goes-the-wrong-way"
+      },
+      "show": "Two voices sing. One is on A, the other down one half step from there."
+     },
+     {
+      "id": "i40",
+      "a": "G",
+      "no": {
+       "G♯/A♭": "half-for-whole",
+       "F♯/G♭": "one-step-too-far"
+      },
+      "show": "A piano key is out of tune. It lies one whole step below A."
+     },
+     {
+      "id": "i41",
+      "a": "B",
+      "no": {
+       "C": "whole-for-half",
+       "A": "goes-the-wrong-way"
+      },
+      "show": "Start on A♯/B♭ and go up one half step."
+     },
+     {
+      "id": "i42",
+      "a": "C",
+      "no": {
+       "B": "half-for-whole",
+       "C♯/D♭": "one-step-too-far"
+      },
+      "show": "A tune is on A♯/B♭. Its next note lies up one whole step."
+     },
+     {
+      "id": "i43",
+      "a": "A",
+      "no": {
+       "G♯/A♭": "whole-for-half",
+       "B": "goes-the-wrong-way"
+      },
+      "show": "Your finger is on A♯/B♭, on one guitar string. It moves 1 fret lower."
+     },
+     {
+      "id": "i44",
+      "a": "G♯/A♭",
+      "no": {
+       "A": "half-for-whole",
+       "G": "one-step-too-far"
+      },
+      "show": "Two voices sing. One is on A♯/B♭, the other down one whole step from there."
+     },
+     {
+      "id": "i45",
+      "a": "C",
+      "no": {
+       "C♯/D♭": "whole-for-half",
+       "A♯/B♭": "goes-the-wrong-way"
+      },
+      "show": "A piano key is out of tune. It lies one half step above B."
+     },
+     {
+      "id": "i46",
+      "a": "C♯/D♭",
+      "no": {
+       "C": "half-for-whole",
+       "D": "one-step-too-far"
+      },
+      "show": "Start on B and go up one whole step."
+     },
+     {
+      "id": "i47",
+      "a": "A♯/B♭",
+      "no": {
+       "A": "whole-for-half",
+       "C": "goes-the-wrong-way"
+      },
+      "show": "A tune is on B. Its next note lies down one half step."
+     },
+     {
+      "id": "i48",
+      "a": "A",
+      "no": {
+       "A♯/B♭": "half-for-whole",
+       "G♯/A♭": "one-step-too-far"
+      },
+      "show": "Your finger is on B, on one guitar string. It moves 2 frets lower."
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-moves",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "count",
+    "items": [
+     {
+      "id": "i1",
+      "a": "2",
+      "no": {
+       "3": "counts-the-start-too",
+       "4": "one-off"
+      },
+      "show": "From C up to the next D."
+     },
+     {
+      "id": "i2",
+      "a": "7",
+      "no": {
+       "4": "counts-letters",
+       "8": "counts-the-start-too"
+      },
+      "show": "One guitar string: your finger goes from C up to the next G. One fret is one half step."
+     },
+     {
+      "id": "i3",
+      "a": "10",
+      "no": {
+       "6": "counts-letters",
+       "9": "one-off"
+      },
+      "show": "A tune jumps from C up to the B♭ above it."
+     },
+     {
+      "id": "i4",
+      "a": "10",
+      "no": {
+       "11": "counts-the-start-too",
+       "12": "one-off"
+      },
+      "show": "A singer holds D. Her friend sings the next C above it."
+     },
+     {
+      "id": "i5",
+      "a": "5",
+      "no": {
+       "3": "counts-letters",
+       "4": "one-off"
+      },
+      "show": "On a keyboard you go up from D to G, black keys included."
+     },
+     {
+      "id": "i6",
+      "a": "7",
+      "no": {
+       "8": "counts-the-start-too",
+       "9": "one-off"
+      },
+      "show": "A singer slides from D up to A and stops at each half step."
+     },
+     {
+      "id": "i7",
+      "a": "9",
+      "no": {
+       "5": "counts-letters",
+       "10": "counts-the-start-too"
+      },
+      "show": "A tune jumps from D up to the B above it."
+     },
+     {
+      "id": "i8",
+      "a": "3",
+      "no": {
+       "4": "counts-the-start-too",
+       "5": "one-off"
+      },
+      "show": "A program moves a sound up one half step per click. It is on E and should be on the next G."
+     },
+     {
+      "id": "i9",
+      "a": "5",
+      "no": {
+       "3": "counts-letters",
+       "6": "counts-the-start-too"
+      },
+      "show": "From E up to the next A."
+     },
+     {
+      "id": "i10",
+      "a": "7",
+      "no": {
+       "4": "counts-letters",
+       "6": "one-off"
+      },
+      "show": "One guitar string: your finger goes from E up to the next B. One fret is one half step."
+     },
+     {
+      "id": "i11",
+      "a": "2",
+      "no": {
+       "1": "counts-letters",
+       "3": "counts-the-start-too"
+      },
+      "show": "A singer holds F. Her friend sings the next G above it."
+     },
+     {
+      "id": "i12",
+      "a": "5",
+      "no": {
+       "3": "counts-letters",
+       "4": "one-off"
+      },
+      "show": "A program moves a sound up one half step per click. It is on F and should be on the next B♭."
+     },
+     {
+      "id": "i13",
+      "a": "7",
+      "no": {
+       "8": "counts-the-start-too",
+       "9": "one-off"
+      },
+      "show": "On a keyboard you go up from G to D, black keys included."
+     },
+     {
+      "id": "i14",
+      "a": "2",
+      "no": {
+       "1": "counts-letters",
+       "3": "counts-the-start-too"
+      },
+      "show": "A tune jumps from G up to the A above it."
+     },
+     {
+      "id": "i15",
+      "a": "8",
+      "no": {
+       "9": "counts-the-start-too",
+       "10": "one-off"
+      },
+      "show": "A singer holds G. Her friend sings the next E♭ above it."
+     },
+     {
+      "id": "i16",
+      "a": "3",
+      "no": {
+       "2": "counts-letters",
+       "4": "counts-the-start-too"
+      },
+      "show": "A program moves a sound up one half step per click. It is on A and should be on the next C."
+     },
+     {
+      "id": "i17",
+      "a": "8",
+      "no": {
+       "9": "counts-the-start-too",
+       "10": "one-off"
+      },
+      "show": "A singer slides from A up to F and stops at each half step."
+     },
+     {
+      "id": "i18",
+      "a": "9",
+      "no": {
+       "5": "counts-letters",
+       "10": "counts-the-start-too"
+      },
+      "show": "A tune jumps from A up to the F♯ above it."
+     },
+     {
+      "id": "i19",
+      "a": "6",
+      "no": {
+       "4": "counts-letters",
+       "5": "one-off"
+      },
+      "show": "A singer holds A. Her friend sings the next E♭ above it."
+     },
+     {
+      "id": "i20",
+      "a": "3",
+      "no": {
+       "4": "counts-the-start-too",
+       "5": "one-off"
+      },
+      "show": "A program moves a sound up one half step per click. It is on B and should be on the next D."
+     },
+     {
+      "id": "i21",
+      "a": "6",
+      "no": {
+       "4": "counts-letters",
+       "5": "one-off"
+      },
+      "show": "One guitar string: your finger goes from B up to the next F. One fret is one half step."
+     },
+     {
+      "id": "i22",
+      "a": "7",
+      "no": {
+       "8": "counts-the-start-too",
+       "9": "one-off"
+      },
+      "show": "A tune jumps from B up to the F♯ above it."
+     },
+     {
+      "id": "i23",
+      "a": "4",
+      "no": {
+       "3": "counts-letters",
+       "5": "counts-the-start-too"
+      },
+      "show": "A singer holds B. Her friend sings the next E♭ above it."
+     },
+     {
+      "id": "i24",
+      "a": "8",
+      "no": {
+       "9": "counts-the-start-too",
+       "10": "one-off"
+      },
+      "show": "From F♯ up to the next D."
+     },
+     {
+      "id": "i25",
+      "a": "3",
+      "no": {
+       "2": "counts-letters",
+       "4": "counts-the-start-too"
+      },
+      "show": "A singer slides from F♯ up to A and stops at each half step."
+     },
+     {
+      "id": "i26",
+      "a": "5",
+      "no": {
+       "3": "counts-letters",
+       "4": "one-off"
+      },
+      "show": "A tune jumps from F♯ up to the B above it."
+     },
+     {
+      "id": "i27",
+      "a": "2",
+      "no": {
+       "1": "counts-letters",
+       "3": "counts-the-start-too"
+      },
+      "show": "A program moves a sound up one half step per click. It is on B♭ and should be on the next C."
+     },
+     {
+      "id": "i28",
+      "a": "9",
+      "no": {
+       "5": "counts-letters",
+       "8": "one-off"
+      },
+      "show": "On a keyboard you go up from B♭ to G, black keys included."
+     },
+     {
+      "id": "i29",
+      "a": "9",
+      "no": {
+       "10": "counts-the-start-too",
+       "11": "one-off"
+      },
+      "show": "One guitar string: your finger goes from E♭ up to the next C. One fret is one half step."
+     },
+     {
+      "id": "i30",
+      "a": "6",
+      "no": {
+       "3": "counts-letters",
+       "5": "one-off"
+      },
+      "show": "A singer holds E♭. Her friend sings the next A above it."
+     },
+     {
+      "id": "i31",
+      "a": "8",
+      "no": {
+       "9": "counts-the-start-too",
+       "10": "one-off"
+      },
+      "show": "A program moves a sound up one half step per click. It is on E♭ and should be on the next B."
+     },
+     {
+      "id": "i32",
+      "a": "3",
+      "no": {
+       "1": "counts-letters",
+       "4": "counts-the-start-too"
+      },
+      "show": "From E♭ up to the next F♯."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-note-breaks-it",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "a": "F",
+      "no": {
+       "A": "blames-a-right-note",
+       "C": "blames-a-right-note"
+      },
+      "show": "G – A – B – C – D – E – F – G"
+     },
+     {
+      "id": "i2",
+      "a": "F",
+      "no": {
+       "E": "blames-a-right-note",
+       "B": "blames-a-right-note"
+      },
+      "show": "D – E – F – G – A – B – C♯ – D"
+     },
+     {
+      "id": "i3",
+      "a": "C",
+      "no": {
+       "F♯": "blames-a-right-note",
+       "A": "blames-a-right-note"
+      },
+      "show": "D – E – F♯ – G – A – B – C – D"
+     },
+     {
+      "id": "i4",
+      "a": "C",
+      "no": {
+       "F♯": "blames-a-right-note",
+       "B": "blames-a-right-note"
+      },
+      "show": "A – B – C – D – E – F♯ – G♯ – A"
+     },
+     {
+      "id": "i5",
+      "a": "F",
+      "no": {
+       "G♯": "blames-a-right-note",
+       "B": "blames-a-right-note"
+      },
+      "show": "A – B – C♯ – D – E – F – G♯ – A"
+     },
+     {
+      "id": "i6",
+      "a": "G",
+      "no": {
+       "B": "blames-a-right-note",
+       "F♯": "blames-a-right-note"
+      },
+      "show": "A – B – C♯ – D – E – F♯ – G – A"
+     },
+     {
+      "id": "i7",
+      "a": "F",
+      "no": {
+       "C♯": "blames-a-right-note",
+       "A": "blames-a-right-note"
+      },
+      "show": "E – F – G♯ – A – B – C♯ – D♯ – E"
+     },
+     {
+      "id": "i8",
+      "a": "G",
+      "no": {
+       "B": "blames-a-right-note",
+       "D♯": "blames-a-right-note"
+      },
+      "show": "E – F♯ – G – A – B – C♯ – D♯ – E"
+     },
+     {
+      "id": "i9",
+      "a": "C",
+      "no": {
+       "A": "blames-a-right-note",
+       "B": "blames-a-right-note"
+      },
+      "show": "E – F♯ – G♯ – A – B – C – D♯ – E"
+     },
+     {
+      "id": "i10",
+      "a": "D",
+      "no": {
+       "G♯": "blames-a-right-note",
+       "C♯": "blames-a-right-note"
+      },
+      "show": "E – F♯ – G♯ – A – B – C♯ – D – E"
+     },
+     {
+      "id": "i11",
+      "a": "C",
+      "no": {
+       "D♯": "blames-a-right-note",
+       "G♯": "blames-a-right-note"
+      },
+      "show": "B – C – D♯ – E – F♯ – G♯ – A♯ – B"
+     },
+     {
+      "id": "i12",
+      "a": "D",
+      "no": {
+       "G♯": "blames-a-right-note",
+       "C♯": "blames-a-right-note"
+      },
+      "show": "B – C♯ – D – E – F♯ – G♯ – A♯ – B"
+     },
+     {
+      "id": "i13",
+      "a": "F",
+      "no": {
+       "G♯": "blames-a-right-note",
+       "E": "blames-a-right-note"
+      },
+      "show": "B – C♯ – D♯ – E – F – G♯ – A♯ – B"
+     },
+     {
+      "id": "i14",
+      "a": "G",
+      "no": {
+       "D♯": "blames-a-right-note",
+       "A♯": "blames-a-right-note"
+      },
+      "show": "B – C♯ – D♯ – E – F♯ – G – A♯ – B"
+     },
+     {
+      "id": "i15",
+      "a": "A",
+      "no": {
+       "C♯": "blames-a-right-note",
+       "D♯": "blames-a-right-note"
+      },
+      "show": "B – C♯ – D♯ – E – F♯ – G♯ – A – B"
+     },
+     {
+      "id": "i16",
+      "a": "B",
+      "no": {
+       "D": "blames-a-right-note",
+       "G": "blames-a-right-note"
+      },
+      "show": "F – G – A – B – C – D – E – F"
+     },
+     {
+      "id": "i17",
+      "a": "E",
+      "no": {
+       "G": "blames-a-right-note",
+       "A": "blames-a-right-note"
+      },
+      "show": "B♭ – C – D – E – F – G – A – B♭"
+     },
+     {
+      "id": "i18",
+      "a": "A",
+      "no": {
+       "B♭": "blames-a-right-note",
+       "G": "blames-a-right-note"
+      },
+      "show": "E♭ – F – G – A – B♭ – C – D – E♭"
+     },
+     {
+      "id": "i19",
+      "a": "B",
+      "no": {
+       "D": "blames-a-right-note",
+       "G": "blames-a-right-note"
+      },
+      "show": "E♭ – F – G – A♭ – B – C – D – E♭"
+     },
+     {
+      "id": "i20",
+      "a": "B",
+      "no": {
+       "F": "blames-a-right-note",
+       "G": "blames-a-right-note"
+      },
+      "show": "A♭ – B – C – D♭ – E♭ – F – G – A♭"
+     },
+     {
+      "id": "i21",
+      "a": "D",
+      "no": {
+       "E♭": "blames-a-right-note",
+       "F": "blames-a-right-note"
+      },
+      "show": "A♭ – B♭ – C – D – E♭ – F – G – A♭"
+     },
+     {
+      "id": "i22",
+      "a": "E",
+      "no": {
+       "F": "blames-a-right-note",
+       "G": "blames-a-right-note"
+      },
+      "show": "A♭ – B♭ – C – D♭ – E – F – G – A♭"
+     },
+     {
+      "id": "i23",
+      "a": "F♯",
+      "no": {
+       "G": "blames-a-right-note",
+       "A": "blames-a-right-note"
+      },
+      "show": "C – D – E – F♯ – G – A – B – C"
+     },
+     {
+      "id": "i24",
+      "a": "B♭",
+      "no": {
+       "F": "blames-a-right-note",
+       "E": "blames-a-right-note"
+      },
+      "show": "C – D – E – F – G – A – B♭ – C"
+     },
+     {
+      "id": "i25",
+      "a": "C♯",
+      "no": {
+       "D": "blames-a-right-note",
+       "A": "blames-a-right-note"
+      },
+      "show": "G – A – B – C♯ – D – E – F♯ – G"
+     },
+     {
+      "id": "i26",
+      "a": "B♭",
+      "no": {
+       "E": "blames-a-right-note",
+       "A": "blames-a-right-note"
+      },
+      "show": "G – A – B♭ – C – D – E – F♯ – G"
+     },
+     {
+      "id": "i27",
+      "a": "B♭",
+      "no": {
+       "E": "blames-a-right-note",
+       "G": "blames-a-right-note"
+      },
+      "show": "D – E – F♯ – G – A – B♭ – C♯ – D"
+     },
+     {
+      "id": "i28",
+      "a": "A♭",
+      "no": {
+       "B♭": "blames-a-right-note",
+       "E": "blames-a-right-note"
+      },
+      "show": "F – G – A♭ – B♭ – C – D – E – F"
+     },
+     {
+      "id": "i29",
+      "a": "G♯",
+      "no": {
+       "C♯": "blames-a-right-note",
+       "B": "blames-a-right-note"
+      },
+      "show": "D – E – F♯ – G♯ – A – B – C♯ – D"
+     },
+     {
+      "id": "i30",
+      "a": "D♭",
+      "no": {
+       "E": "blames-a-right-note",
+       "C": "blames-a-right-note"
+      },
+      "show": "F – G – A – B♭ – C – D♭ – E – F"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hear-one-half-step",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "pitch",
+    "semitones": 1
+   }
+  },
+  {
+   "id": "a-keyboard-of-paper",
+   "can": "strip",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "D",
+      "s": "D E F♯ G A B C♯ D"
+     },
+     {
+      "r": "G",
+      "s": "G A B C D E F♯ G"
+     },
+     {
+      "r": "A",
+      "s": "A B C♯ D E F♯ G♯ A"
+     },
+     {
+      "r": "F",
+      "s": "F G A B♭ C D E F (B♭ is the box marked A♯)"
+     }
+    ]
+   },
+   "materials": "two strips of paper, a pencil, a ruler",
+   "setup": "on strip 1 mark 25 equal boxes and write the twelve notes twice, ending on the third C: C, C♯, D, D♯, E, F, F♯, G, G♯, A, A♯, B, C ... | on strip 2, with boxes of the same size, mark boxes 1, 3, 5, 6, 8, 10, 12 and 13",
+   "ask": "lay the first mark of strip 2 on {r} | read the marked notes; in {r} major they are: {s} (A♯ on your strip is B♭ there) | say why boxes 5 and 6, and 12 and 13, touch | prove it: whatever box you start on, the last mark is the same letter as the first; why? | with any partner: one hides strip 1 and asks for a step, the other answers",
+   "watch": [
+    {
+     "see": "your boxes have an extra black key between E and F, or B and C",
+     "means": "you may expect every pair of white keys to be alike",
+     "next": "count the names from C to C: there are twelve"
+    },
+    {
+     "see": "your last mark misses the first letter",
+     "means": "a mark is one box off",
+     "next": "add up 2, 2, 1, 2, 2, 2, 1: it must be 12"
+    },
+    {
+     "see": "you read A♯ in F major",
+     "means": "it is the right key, with its other name",
+     "next": "each letter comes once in a major scale, so call it B♭"
+    },
+    {
+     "see": "you say: 12 boxes on, the names begin again",
+     "means": "that is the proof",
+     "next": "try it with a pattern of your own that adds up to 12"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "smaller steps than a half step": "named in the lesson; world music page",
+  "fretboards": "one line in the lesson: one fret is one half step"
+ },
+ "sources": [
+  "https://musictheory.pugetsound.edu/mt21c/HalfStepsAndWholeSteps.html",
+  "https://openmusictheory.github.io/scales.html"
+ ],
+ "lines": {
+  "step.i1": "where do you land?",
+  "step.i1.why": "the very next key up is C♯/D♭",
+  "step.i2": "which note comes next?",
+  "step.i2.why": "two keys on: first C♯/D♭, then D",
+  "step.i3": "which note sounds now?",
+  "step.i3.why": "the very next key down is B",
+  "step.i4": "which note does the other voice sing?",
+  "step.i4.why": "two keys on: first B, then A♯/B♭",
+  "step.i5": "which key is it?",
+  "step.i5.why": "the very next key up is D",
+  "step.i6": "where do you land?",
+  "step.i6.why": "two keys on: first D, then D♯/E♭",
+  "step.i7": "which note comes next?",
+  "step.i7.why": "the very next key down is C",
+  "step.i8": "which note sounds now?",
+  "step.i8.why": "two keys on: first C, then B",
+  "step.i9": "which note does the other voice sing?",
+  "step.i9.why": "the very next key up is D♯/E♭",
+  "step.i10": "which key is it?",
+  "step.i10.why": "two keys on: first D♯/E♭, then E",
+  "step.i11": "where do you land?",
+  "step.i11.why": "the very next key down is C♯/D♭",
+  "step.i12": "which note comes next?",
+  "step.i12.why": "two keys on: first C♯/D♭, then C",
+  "step.i13": "which note sounds now?",
+  "step.i13.why": "the very next key up is E",
+  "step.i14": "which note does the other voice sing?",
+  "step.i14.why": "two keys on: first E, then F",
+  "step.i15": "which key is it?",
+  "step.i15.why": "the very next key down is D",
+  "step.i16": "where do you land?",
+  "step.i16.why": "two keys on: first D, then C♯/D♭",
+  "step.i17": "which note comes next?",
+  "step.i17.why": "the very next key up is F",
+  "step.i18": "which note sounds now?",
+  "step.i18.why": "two keys on: first F, then F♯/G♭",
+  "step.i19": "which note does the other voice sing?",
+  "step.i19.why": "the very next key down is D♯/E♭",
+  "step.i20": "which key is it?",
+  "step.i20.why": "two keys on: first D♯/E♭, then D",
+  "step.i21": "where do you land?",
+  "step.i21.why": "the very next key up is F♯/G♭",
+  "step.i22": "which note comes next?",
+  "step.i22.why": "two keys on: first F♯/G♭, then G",
+  "step.i23": "which note sounds now?",
+  "step.i23.why": "the very next key down is E",
+  "step.i24": "which note does the other voice sing?",
+  "step.i24.why": "two keys on: first E, then D♯/E♭",
+  "step.i25": "which key is it?",
+  "step.i25.why": "the very next key up is G",
+  "step.i26": "where do you land?",
+  "step.i26.why": "two keys on: first G, then G♯/A♭",
+  "step.i27": "which note comes next?",
+  "step.i27.why": "the very next key down is F",
+  "step.i28": "which note sounds now?",
+  "step.i28.why": "two keys on: first F, then E",
+  "step.i29": "which note does the other voice sing?",
+  "step.i29.why": "the very next key up is G♯/A♭",
+  "step.i30": "which key is it?",
+  "step.i30.why": "two keys on: first G♯/A♭, then A",
+  "step.i31": "where do you land?",
+  "step.i31.why": "the very next key down is F♯/G♭",
+  "step.i32": "which note comes next?",
+  "step.i32.why": "two keys on: first F♯/G♭, then F",
+  "step.i33": "which note sounds now?",
+  "step.i33.why": "the very next key up is A",
+  "step.i34": "which note does the other voice sing?",
+  "step.i34.why": "two keys on: first A, then A♯/B♭",
+  "step.i35": "which key is it?",
+  "step.i35.why": "the very next key down is G",
+  "step.i36": "where do you land?",
+  "step.i36.why": "two keys on: first G, then F♯/G♭",
+  "step.i37": "which note comes next?",
+  "step.i37.why": "the very next key up is A♯/B♭",
+  "step.i38": "which note sounds now?",
+  "step.i38.why": "two keys on: first A♯/B♭, then B",
+  "step.i39": "which note does the other voice sing?",
+  "step.i39.why": "the very next key down is G♯/A♭",
+  "step.i40": "which key is it?",
+  "step.i40.why": "two keys on: first G♯/A♭, then G",
+  "step.i41": "where do you land?",
+  "step.i41.why": "the very next key up is B",
+  "step.i42": "which note comes next?",
+  "step.i42.why": "two keys on: first B, then C",
+  "step.i43": "which note sounds now?",
+  "step.i43.why": "the very next key down is A",
+  "step.i44": "which note does the other voice sing?",
+  "step.i44.why": "two keys on: first A, then G♯/A♭",
+  "step.i45": "which key is it?",
+  "step.i45.why": "the very next key up is C",
+  "step.i46": "where do you land?",
+  "step.i46.why": "two keys on: first C, then C♯/D♭",
+  "step.i47": "which note comes next?",
+  "step.i47.why": "the very next key down is A♯/B♭",
+  "step.i48": "which note sounds now?",
+  "step.i48.why": "two keys on: first A♯/B♭, then A",
+  "count.i1": "how many half steps is that?",
+  "count.i1.why": "count the moves: C♯/D♭, D",
+  "count.i2": "how many frets does it move?",
+  "count.i2.why": "count the moves: C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G",
+  "count.i3": "how wide is the jump in half steps?",
+  "count.i3.why": "count the moves: C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭",
+  "count.i4": "how many half steps lie between them?",
+  "count.i4.why": "count the moves: D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C",
+  "count.i5": "how many moves to the next key do you make?",
+  "count.i5.why": "count the moves: D♯/E♭, E, F, F♯/G♭, G",
+  "count.i6": "how many half steps are there?",
+  "count.i6.why": "count the moves: D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A",
+  "count.i7": "how wide is the jump in half steps?",
+  "count.i7.why": "count the moves: D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B",
+  "count.i8": "how many clicks do you need?",
+  "count.i8.why": "count the moves: F, F♯/G♭, G",
+  "count.i9": "how many half steps is that?",
+  "count.i9.why": "count the moves: F, F♯/G♭, G, G♯/A♭, A",
+  "count.i10": "how many frets does it move?",
+  "count.i10.why": "count the moves: F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B",
+  "count.i11": "how many half steps lie between them?",
+  "count.i11.why": "count the moves: F♯/G♭, G",
+  "count.i12": "how many clicks do you need?",
+  "count.i12.why": "count the moves: F♯/G♭, G, G♯/A♭, A, A♯/B♭",
+  "count.i13": "how many moves to the next key do you make?",
+  "count.i13.why": "count the moves: G♯/A♭, A, A♯/B♭, B, C, C♯/D♭, D",
+  "count.i14": "how wide is the jump in half steps?",
+  "count.i14.why": "count the moves: G♯/A♭, A",
+  "count.i15": "how many half steps lie between them?",
+  "count.i15.why": "count the moves: G♯/A♭, A, A♯/B♭, B, C, C♯/D♭, D, D♯/E♭",
+  "count.i16": "how many clicks do you need?",
+  "count.i16.why": "count the moves: A♯/B♭, B, C",
+  "count.i17": "how many half steps are there?",
+  "count.i17.why": "count the moves: A♯/B♭, B, C, C♯/D♭, D, D♯/E♭, E, F",
+  "count.i18": "how wide is the jump in half steps?",
+  "count.i18.why": "count the moves: A♯/B♭, B, C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭",
+  "count.i19": "how many half steps lie between them?",
+  "count.i19.why": "count the moves: A♯/B♭, B, C, C♯/D♭, D, D♯/E♭",
+  "count.i20": "how many clicks do you need?",
+  "count.i20.why": "count the moves: C, C♯/D♭, D",
+  "count.i21": "how many frets does it move?",
+  "count.i21.why": "count the moves: C, C♯/D♭, D, D♯/E♭, E, F",
+  "count.i22": "how wide is the jump in half steps?",
+  "count.i22.why": "count the moves: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭",
+  "count.i23": "how many half steps lie between them?",
+  "count.i23.why": "count the moves: C, C♯/D♭, D, D♯/E♭",
+  "count.i24": "how many half steps is that?",
+  "count.i24.why": "count the moves: G, G♯/A♭, A, A♯/B♭, B, C, C♯/D♭, D",
+  "count.i25": "how many half steps are there?",
+  "count.i25.why": "count the moves: G, G♯/A♭, A",
+  "count.i26": "how wide is the jump in half steps?",
+  "count.i26.why": "count the moves: G, G♯/A♭, A, A♯/B♭, B",
+  "count.i27": "how many clicks do you need?",
+  "count.i27.why": "count the moves: B, C",
+  "count.i28": "how many moves to the next key do you make?",
+  "count.i28.why": "count the moves: B, C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G",
+  "count.i29": "how many frets does it move?",
+  "count.i29.why": "count the moves: E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, C",
+  "count.i30": "how many half steps lie between them?",
+  "count.i30.why": "count the moves: E, F, F♯/G♭, G, G♯/A♭, A",
+  "count.i31": "how many clicks do you need?",
+  "count.i31.why": "count the moves: E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B",
+  "count.i32": "how many half steps is that?",
+  "count.i32.why": "count the moves: E, F, F♯/G♭",
+  "mend.i1": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i1.why": "E to F is 1 half step, but a whole step is needed: F♯",
+  "mend.i2": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i2.why": "E to F is 1 half step, but a whole step is needed: F♯",
+  "mend.i3": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i3.why": "B to C is 1 half step, but a whole step is needed: C♯",
+  "mend.i4": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i4.why": "B to C is 1 half step, but a whole step is needed: C♯",
+  "mend.i5": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i5.why": "E to F is 1 half step, but a whole step is needed: F♯",
+  "mend.i6": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i6.why": "F♯ to G is 1 half step, but a whole step is needed: G♯",
+  "mend.i7": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i7.why": "E to F is 1 half step, but a whole step is needed: F♯",
+  "mend.i8": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i8.why": "F♯ to G is 1 half step, but a whole step is needed: G♯",
+  "mend.i9": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i9.why": "B to C is 1 half step, but a whole step is needed: C♯",
+  "mend.i10": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i10.why": "C♯ to D is 1 half step, but a whole step is needed: D♯",
+  "mend.i11": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i11.why": "B to C is 1 half step, but a whole step is needed: C♯",
+  "mend.i12": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i12.why": "C♯ to D is 1 half step, but a whole step is needed: D♯",
+  "mend.i13": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i13.why": "E to F is 1 half step, but a whole step is needed: F♯",
+  "mend.i14": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i14.why": "F♯ to G is 1 half step, but a whole step is needed: G♯",
+  "mend.i15": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i15.why": "G♯ to A is 1 half step, but a whole step is needed: A♯",
+  "mend.i16": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i16.why": "A to B is 2 half steps, but a half step is needed: B♭",
+  "mend.i17": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i17.why": "D to E is 2 half steps, but a half step is needed: E♭",
+  "mend.i18": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i18.why": "G to A is 2 half steps, but a half step is needed: A♭",
+  "mend.i19": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i19.why": "A♭ to B is 3 half steps, but a whole step is needed: B♭",
+  "mend.i20": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i20.why": "A♭ to B is 3 half steps, but a whole step is needed: B♭",
+  "mend.i21": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i21.why": "C to D is 2 half steps, but a half step is needed: D♭",
+  "mend.i22": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i22.why": "D♭ to E is 3 half steps, but a whole step is needed: E♭",
+  "mend.i23": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i23.why": "E to F♯ is 2 half steps, but a half step is needed: F",
+  "mend.i24": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i24.why": "A to B♭ is 1 half step, but a whole step is needed: B",
+  "mend.i25": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i25.why": "B to C♯ is 2 half steps, but a half step is needed: C",
+  "mend.i26": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i26.why": "A to B♭ is 1 half step, but a whole step is needed: B",
+  "mend.i27": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i27.why": "A to B♭ is 1 half step, but a whole step is needed: B",
+  "mend.i28": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i28.why": "G to A♭ is 1 half step, but a whole step is needed: A",
+  "mend.i29": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i29.why": "F♯ to G♯ is 2 half steps, but a half step is needed: G",
+  "mend.i30": "a major scale should go whole, whole, half, whole, whole, whole, half: which note breaks the pattern?",
+  "mend.i30.why": "C to D♭ is 1 half step, but a whole step is needed: D"
+ }
+}

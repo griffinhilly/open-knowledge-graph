@@ -33,44 +33,84 @@ status: validated
 # Personal Budget Fundamentals
 
 ## Core Idea
-A personal budget is a plan that tracks income and allocates it across expenses, savings, and discretionary spending. The fundamental equation is Income − Expenses = Surplus (or Deficit). Categorizing spending into fixed costs (rent, loan payments), variable necessities (groceries, utilities), and discretionary expenses reveals where money actually goes versus where you intend it to go. A sustainable budget ensures that regular expenses do not exceed regular income.
+A budget is a plan for money that has not been spent yet. Income less expenses is what is left; above zero it is a surplus, below zero a deficit. Good plans have a line for rare costs and one for joy. When plan and month do not fit, change the plan and try again.
 
 ## How It's Best Learned
-Track real spending for one month before building a budget — most people underestimate variable and discretionary categories by 20–40%. Then build a zero-based or 50/30/20 budget and compare actuals against the plan weekly.
+1. Invent a person and write what comes in each month.
+2. Write fixed expenses, such as rent and a pass.
+3. Write variable expenses, such as food and heating. Guess them from past months.
+4. Share each yearly bill by 12 and write that part down.
+5. Take it all from the income.
+6. Give each dollar that is left a job: reserve, joy, a goal.
+7. Let something break, and mend the plan.
+
+If you are stuck: if it does not add up, look first for a line that was guessed.
 
 ## Common Misconceptions
-- A budget is a restriction on spending; it is actually a spending permission slip — every dollar is assigned a purpose.
-- Budgeting is only for people with financial problems; it is equally valuable for high earners to build wealth intentionally.
-- One month is enough data; three months of tracking reveals seasonal and irregular expenses.
+- “A budget forbids things.” It plans them, joy too.
+- “It is for people with money trouble.” A club or a rich family uses one as well.
+- “One plan lasts.” Months differ, so look again.
+- “A deficit always shows a weak will.” Sometimes needs cost more than comes in.
+- “A rule such as half for needs fits all.” It does not fit high rents and low pay.
+- “Borrowed money is income.” It must go back.
 
 ## Questions
 
 ```yaml
-- question: "Your rent is $900/month, your electricity bill averages $80/month but varies, and you spend about $200/month at restaurants. How should these be categorized?"
+- question: "Rent 900 on the first, electric power about 80, eating out about 200. Which of them is a fixed expense?"
   type: multiple-choice
-  options: ["All three are fixed expenses", "Rent is fixed; electricity and restaurants are both discretionary", "Rent is fixed; electricity is a variable necessity; restaurants are discretionary", "Rent and electricity are fixed; restaurants are discretionary"]
-  answer: 2
-  explanation: "Fixed expenses are constant and contractually obligated (rent). Variable necessities fluctuate but are essential (utilities like electricity). Discretionary expenses are optional lifestyle choices (dining out). Misclassifying variable necessities as discretionary leads to underbudgeting for essentials and inflated estimates of 'fun money.'"
+  options:
+    - "all three"
+    - "only the rent"
+    - "rent and electric power"
+    - "only the eating out"
+  answer: 1
+  explanation: "The rent is the same each month. Power and eating out change with use."
 
-- question: "A personal budget is primarily a tool for restricting spending — its main purpose is to stop you from buying things you want."
+- question: "In a good budget there may be money for fun."
   type: true-false
-  answer: false
-  explanation: "A budget is a spending plan, not a spending ban. Every dollar is assigned a purpose intentionally — including spending on things you enjoy. The goal is to ensure spending aligns with your values and that income exceeds expenses. A budgeted discretionary purchase is a success, not a failure."
+  answer: true
+  explanation: "A budget is a plan, and joy can be planned. If 40 are planned and 40 are spent, it went well."
 
-- question: "Why do financial advisors recommend tracking actual spending for at least one month before building a first budget?"
+- question: "A bill of 360 dollars comes once a year. How can a monthly budget be ready for it?"
   type: short-answer
-  answer: "Most people significantly underestimate what they actually spend, especially in variable and discretionary categories. Tracking first reveals the real baseline, making the resulting budget accurate rather than aspirational."
-  explanation: "Without real data, people tend to budget based on what they wish they spent. Research and practitioner experience consistently show underestimates of 20–40% in discretionary and irregular categories. A budget built on false assumptions fails immediately, discouraging the habit entirely."
+  answer: "Put 30 dollars aside each month."
+  explanation: "360 shared by 12 is 30. Rare costs are the ones that people forget."
 ```
 
 ## Explainer
 
-You already know how to add and subtract decimals, and you understand that percentages express parts of a whole. A personal budget puts both skills to direct use: it is a system for making sure that what you plan to do with your money matches what you actually do with it.
+The month has ten days left, and the wallet has 6 dollars. What happened? A budget does not answer that. It asks earlier: what is each dollar meant for?
 
-The core equation is simple: Income − Expenses = Surplus (or Deficit). If the result is positive, you have money left over to save or invest. If negative, you are spending more than you earn — a path that leads to debt. The goal of budgeting is to make this equation come out positive deliberately, not by accident.
+The heart of it is income less expenses. Income is what comes in, and expenses are what goes out. If something is left, it is a surplus. If something is missing, it is a deficit.
 
-To build a budget, you first categorize expenses into three types. Fixed expenses are predictable and contractual — rent, loan payments, subscriptions — the same every month. Variable necessities fluctuate but cannot be skipped — groceries, utilities, transportation. Discretionary expenses are genuine choices — dining out, entertainment, clothing beyond basics. Most people discover they underestimate the discretionary category by a wide margin, which is why tracking real spending before building a budget is so important. One useful planning framework is the 50/30/20 rule: roughly 50% of take-home income toward needs, 30% toward wants, 20% toward savings and debt repayment.
+Here is one invented month. Lina earns 1,520 dollars after taxes. These are the fixed expenses, the same each month:
 
-A common mistake is treating a budget as a punishment — a list of things you cannot do. The better mental model is a spending permission slip. If you deliberately budget $200 per month for restaurants, spending that $200 is not a failure; it is the plan working exactly as intended. The budget makes spending intentional rather than unexamined. What it prevents is spending $400 on restaurants while telling yourself you only spend $150.
+- rent: 610
+- bus pass: 48
+- phone: 25
 
-Once you have a working budget, compare actuals against the plan weekly rather than monthly. Small corrections weekly are much easier than large ones at month's end. Over time, budgeting builds toward bigger goals: an emergency fund, tracking net worth, planning for irregular but predictable expenses (car maintenance, annual subscriptions, medical), and eventually investing. The budget is the foundation — everything else in personal finance rests on knowing where your money is going.
+610 and 48 and 25 are 683.
+
+Food is a variable expense, one that changes. It is about 260. Then comes a rare cost: once a year a bill of 180 arrives.
+
+180 shared by 12 is 15.
+683 and 260 and 15 are 958.
+1,520 less 958 is 562.
+
+Now each of the 562 dollars gets a job:
+
+- clothes and things for the home: 150
+- joy: 100
+- presents and trips: 60
+- a reserve and a course: 252
+
+The plan ends at zero, and that is good, because saving has its own line. A reserve is money kept for later.
+
+In the second week Lina's bike breaks, and that costs 90 dollars. She takes it from the reserve. The plan did what it was made for.
+
+At the end she compares. Food was 290 and not 260. Next month she writes 290 and gives clothes 30 less. A plan is a guess that gets better. It is no test.
+
+Some people say: half for needs and a third for wants. For a person with low pay and high rent that does not work. Look at your own numbers.
+
+And if needs cost more than comes in, no plan can close that. Then other things count: help, a lower rent or more hours. It is no shame.

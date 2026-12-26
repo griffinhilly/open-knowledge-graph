@@ -1,0 +1,839 @@
+{
+ "topic": "tile-repair-and-regrouting",
+ "learner": "self",
+ "understand": {
+  "armor": "tile is hard, but tile and cement grout alone are not waterproof; in a shower a waterproof layer behind or under them stops the water",
+  "joint": "grout is stiff and fills joints on one flat surface; where two surfaces meet and move, a flexible sealant belongs",
+  "sign": "hollow sound: the bond below has gone; crack in one line: something moves; brown or soft wall: water is behind it",
+  "cause": "new grout on top of failed grout hides the fault",
+  "who": "you look, tap with a knuckle, sketch and measure; cutting, scraping, mixing and breaking out belong to a grown-up or a tile setter"
+ },
+ "can": {
+  "sign": {
+   "claim": "recognize",
+   "does": "sorts signs by what they point to"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak step in a repair and says why it fails"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts a tile repair in order"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "draws a tile map, marks findings and works out a share"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way around",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-the-sign",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tile",
+    "groups": {
+     "j": "only the joint: the tile holds",
+     "b": "the bond: the tile is loose below",
+     "w": "water has got behind"
+    },
+    "items": [
+     {
+      "t": "Dry backsplash: a crumb of grout is missing, and every tile sounds solid.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The grout has a hairline split in the corner where two walls meet. Tiles are firm and dry.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A brown spill has soaked into the grout by the stove.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The grout by the kitchen sink powders when you rub it. Tiles are firm, the wall is dry.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Pin holes show in the new grout. The tiles sound solid.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "One joint is a lighter gray than its neighbors, and it is as hard as they are.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The line between tub and tile was filled with grout and has cracked. The wall is dry.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The joint in front of the door is worn low by shoes. No tile moves.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "White powder sits on the grout of a new, dry floor and wipes off.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A sharp stone chipped a joint. Tiles on both sides are firm.",
+      "g": "j",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "One tile answers a knuckle with a hollow sound. Its joints are whole.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A floor tile clicks when you step on it.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "One corner of a tile stands higher than the next tile since winter.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The grout around one single tile breaks out again and again.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A tile fell off the wall. Its back is clean and dry, with no glue on it.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Three tiles in a row sound dull and empty, and the floor there is dry.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Two dry tiles have pushed up into a small tent.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A crack runs through one hollow tile on a dry floor.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You can wiggle a tile on a dry kitchen wall with one finger.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Before the move all tiles were firm. A heavy cabinet fell, and now four sound empty.",
+      "g": "b",
+      "e": {
+       "j": "treats-the-sign",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The wall beside the shower feels soft when you press it with a thumb.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A brown ring shows on the ceiling right under the shower.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Dark spots come back in the joint a week after each cleaning, and the paint next to it bubbles.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A musty smell stays in the bathroom with the window open all day.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Drops come out of a joint hours after the last shower.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The baseboard on the other side of the shower wall has swollen.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The wooden floor just outside the shower has gone dark and wavy.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A tile came off, and the board behind it is damp and crumbles.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The paint on the back of the shower wall peels in a wet patch.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A moisture meter in the plumber's hand reads high behind firm, good-looking tiles.",
+      "g": "w",
+      "e": {
+       "j": "treats-the-sign",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weak-step",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "weak",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Grout in a shower has cracked. Jo spreads new grout over the old.",
+      "a": "The crack comes back through the thin layer",
+      "no": {
+       "The two layers make it twice as strong": "more-is-better",
+       "Nothing, because grout sticks to grout for good": "old-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Tile is waterproof, so a tiled shower needs nothing behind it.”",
+      "a": "Water passes through the joints",
+      "no": {
+       "Tile soaks up water like a sponge": "does-not-know-it-yet",
+       "Tiles are too thin to hold back water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The corner between two shower walls was grouted. It has cracked three times.",
+      "a": "A flexible sealant",
+      "no": {
+       "A harder grout": "more-is-better",
+       "A thicker layer of grout": "more-is-better"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The tiles were set at noon. The grout went in at one o'clock.",
+      "a": "The glue layer needs time to harden",
+      "no": {
+       "The tiles needed a second washing first": "does-not-know-it-yet",
+       "The grout needed sun": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A worker adds extra water so that the grout spreads easily.",
+      "a": "Weak, crumbly joints",
+      "no": {
+       "A darker color, and nothing else": "goes-by-the-look",
+       "A longer life": "more-is-better"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A house from 1962 has old vinyl floor tiles. One is broken.",
+      "a": "Nobody touches it; a trained person takes a sample",
+      "no": {
+       "The broken bits are swept up": "stays-in-danger",
+       "It is pried off with a flat bar": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A tile must be cut to fit. The saw makes a cloud of dust.",
+      "a": "No water or vacuum on the saw",
+      "no": {
+       "The blade is too new": "does-not-know-it-yet",
+       "The tile should be cut faster and harder": "more-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A grown-up scrapes out a short grout joint in a newer home by hand.",
+      "a": "Joint wet, mask, goggles, others out",
+      "no": {
+       "Joint dry, window open, a quick sweep": "goes-by-the-look",
+       "Joint dry, and a fan to blow the dust away": "more-is-better"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You are 12. A tile has come off the shower wall. The hole is damp.",
+      "a": "Tell a grown-up and take a photo",
+      "no": {
+       "Glue it back on at once, before it gets lost": "does-too-much",
+       "Go on showering as usual": "waits-too-long"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A floor has 60 tiles. You tap them all, and 9 sound hollow.",
+      "a": "15 percent",
+      "no": {
+       "9 percent": "wrong-number",
+       "51 percent": "wrong-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A wall is 6 tiles high and 8 tiles wide. Two broke, and people buy a few spare tiles.",
+      "a": "48",
+      "no": {
+       "14": "wrong-number",
+       "28": "wrong-number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A joint is 1/4 inch wide. The bag of unsanded grout says “up to 1/8 inch”.",
+      "a": "Another grout is needed",
+      "no": {
+       "The same bag twice as thick": "more-is-better",
+       "The joint gets a second coat": "more-is-better"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“I tapped it, it sounded solid, so the wall is dry.”",
+      "a": "Tapping tests the bond, not water",
+      "no": {
+       "Tapping works only on floors and not on walls": "does-not-know-it-yet",
+       "A knuckle is too soft": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two estimates. A: “new grout on top, 150 dollars.” B: “old grout out, corner sealed, 320 dollars.”",
+      "a": "What happens to the cracked grout below?",
+      "no": {
+       "Can you do it for 120?": "goes-by-price",
+       "Which color do you use?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Mortar gets on a worker's wrist. It does not hurt.",
+      "a": "Rinse at once and long",
+      "no": {
+       "Wait and see if it hurts": "goes-by-the-look",
+       "Let it dry and brush it off": "old-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A kitchen backsplash has stained grout, firm tiles and a dry wall.",
+      "a": "Not urgent: a matter of looks",
+      "no": {
+       "Very urgent: the wall behind it is rotting": "too-careful",
+       "The kitchen must be closed": "too-careful"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A crack runs in one straight line across eleven floor tiles.",
+      "a": "The floor below moves or has cracked",
+      "no": {
+       "Eleven bad tiles from the factory": "does-not-know-it-yet",
+       "Someone dropped eleven cups": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Epoxy grout is left over in the store. It resists stains better than cement grout.",
+      "a": "It sets fast and is hard to remove",
+      "no": {
+       "It dissolves in water": "does-not-know-it-yet",
+       "It is made for wood and does not stick to tile": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A homeowner seals the grout with a sealer and calls the shower waterproof.",
+      "a": "It takes up less water, but some still gets in",
+      "no": {
+       "It is now as tight as a tank": "more-is-better",
+       "Sealer has no effect at all": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two hollow tiles lie under the bed. Nobody steps there. The joints are whole.",
+      "a": "Mark them and check again in spring",
+      "no": {
+       "Break them out tonight": "does-too-much",
+       "Forget about them": "waits-too-long"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Behind the shower wall run pipes and wires.",
+      "a": "A tile setter does it, not a beginner",
+      "no": {
+       "A bigger hammer gets it out in one blow": "more-is-better",
+       "It can only be done on floors": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Report: “Grout cracked in the corner. Put in new grout. Cracked again. Put in new grout.”",
+      "a": "Why does it crack there?",
+      "no": {
+       "Is the new grout expensive?": "goes-by-price",
+       "Is it the right color?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A fresh repair looks perfect. The bag says 3 days before it gets wet. It is day 1.",
+      "a": "No, it must harden first",
+      "no": {
+       "Yes, it feels dry": "goes-by-the-look",
+       "Yes, if it is short": "old-rule"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The wall behind the tub is soft, and the grout looks good.",
+      "a": "The soft wall",
+      "no": {
+       "The good grout": "goes-by-the-look",
+       "Neither one": "waits-too-long"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "order-of-work",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "The age of the tiles is checked.",
+       "The grout around the tile comes out.",
+       "The broken tile comes out.",
+       "The old mortar comes off the wall.",
+       "A new tile goes into fresh mortar.",
+       "The mortar hardens.",
+       "The joints are filled."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "The joint is kept wet, and others leave the room.",
+       "The old grout is scraped out by hand.",
+       "The dust is wiped up wet.",
+       "The new grout is pressed in.",
+       "The haze is wiped off the tiles.",
+       "Nobody uses the shower until the time on the bag is over."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "You see a cracked joint.",
+       "You tap the tiles beside it.",
+       "You mark the findings on a sketch.",
+       "A grown-up reads the sketch and asks for estimates.",
+       "The cause is mended.",
+       "The joint is filled."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-tile-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "size": "10 tiles wide and 8 high",
+      "found": "hollow tiles in column 3, rows 1 to 8",
+      "key": "8 of 80 tiles, 10 percent, in one straight line. The floor below may move there. Nobody knows yet how old the floor is"
+     },
+     {
+      "size": "6 tiles wide and 10 high, a shower wall",
+      "found": "the lowest two rows sound hollow, and the joint at the tub is cracked",
+      "key": "12 of 60 tiles, 20 percent, all close to the water. Water may have got in at the tub. The board behind has to be checked"
+     },
+     {
+      "size": "5 tiles wide and 5 high, a kitchen backsplash",
+      "found": "one hollow tile in the middle; everything is dry",
+      "key": "1 of 25 tiles, 4 percent, alone and dry. It may never have had enough glue. It can wait"
+     },
+     {
+      "size": "12 tiles wide and 5 high, a hall floor",
+      "found": "15 hollow tiles, spread all over",
+      "key": "15 of 60 tiles, 25 percent, with no pattern. The glue layer may be poor in the whole hall. A tile setter should look"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil and, if you like, a colored pen",
+   "setup": "draw a floor or wall of tiles on squared paper, one square for each tile: {size}",
+   "ask": "mark these findings: {found} | work out the share of tiles that are hollow | write one sentence on what the pattern suggests, and one on what you still do not know | compare: {key}",
+   "watch": [
+    {
+     "see": "If your tiles on paper and the count agree",
+     "means": "The map can be checked.",
+     "next": "Write the share as a fraction too."
+    },
+    {
+     "see": "If you named a cause as certain",
+     "means": "A pattern is a hint, not a proof.",
+     "next": "Write “may” and name the next check."
+    },
+    {
+     "see": "If you want to try it at home",
+     "means": "Tap lightly with a knuckle and draw what you hear.",
+     "next": "Leave loose, broken and very old tiles alone."
+    },
+    {
+     "see": "If you counted the joints and not the tiles",
+     "means": "That gives another number.",
+     "next": "Count one square for each tile."
+    }
+   ],
+   "safety": "at home look and tap lightly with a knuckle only | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample."
+  }
+ ],
+ "left_out": {
+  "setting and grouting real tile": "silica dust, wet cement, old asbestos tile: work of a tile setter or a trained grown-up"
+ },
+ "lines": {
+  "tile": "A sign on a tiled wall or floor. What does it point to?",
+  "tile.j": "the tile sits firmly, and only the filling between tiles has failed",
+  "tile.b": "the glue layer under the tile no longer holds",
+  "tile.w": "the wall or floor behind the tiles is wet or was wet",
+  "tile.w1": "solid sound and a dry place: only the filling is gone",
+  "tile.w2": "two walls move against each other, and stiff grout cracks there",
+  "tile.w3": "cement grout is porous and takes up stains",
+  "tile.w4": "the filling itself was weak, often from too much water in the mix",
+  "tile.w5": "air was left in when the joint was filled",
+  "tile.w6": "a color difference in the filling is no fault of tile or wall",
+  "tile.w7": "the tub moves, grout does not; a flexible sealant belongs there",
+  "tile.w8": "feet and grit wear the filling away",
+  "tile.w9": "salts from the cement came to the top; the bond is sound",
+  "tile.w10": "the damage stops at the filling",
+  "tile.w11": "there is air where glue should be",
+  "tile.w12": "it moves up and down, so nothing holds it below",
+  "tile.w13": "it has come away on that side",
+  "tile.w14": "the tile moves and breaks each new filling",
+  "tile.w15": "the glue never took hold of the tile",
+  "tile.w16": "the layer below has let go in that strip",
+  "tile.w17": "they had no room to spread, and the bond broke",
+  "tile.w18": "with no support below, a step was enough to break it",
+  "tile.w19": "a tile that moves has lost its glue",
+  "tile.w20": "the blow broke the glue layer",
+  "tile.w21": "board gets soft when it stays wet",
+  "tile.w22": "water runs through the floor above",
+  "tile.w23": "bubbling paint means that water pushes from behind",
+  "tile.w24": "mold may grow where nobody sees it",
+  "tile.w25": "water is stored behind the tiles and runs out slowly",
+  "tile.w26": "wood swells when it takes up water",
+  "tile.w27": "water travels under the tiles to the next room",
+  "tile.w28": "the board has been wet for a long time",
+  "tile.w29": "the water has come right through",
+  "tile.w30": "the meter finds what eyes cannot",
+  "weak.i1": "What will happen?",
+  "weak.i1.why": "a thin skin on a failed joint has no hold; old filling comes out first",
+  "weak.i2": "Where does this fail?",
+  "weak.i2.why": "cement grout is porous; a waterproof layer behind the tiles does the real work",
+  "weak.i3": "What belongs in that corner?",
+  "weak.i3.why": "the walls move apart and back; the tile council says caulk instead of grout where surfaces meet",
+  "weak.i4": "What was rushed?",
+  "weak.i4.why": "pushing grout into the joints shifts tiles whose glue is still soft; the bag says how long",
+  "weak.i5": "What is the price?",
+  "weak.i5.why": "the extra water dries out and leaves tiny holes",
+  "weak.i6": "What comes first?",
+  "weak.i6.why": "old floor tiles and their glue may hold asbestos, and nobody can tell by looking",
+  "weak.i7": "What is wrong?",
+  "weak.i7.why": "the dust holds silica, which scars lungs for good; a tile setter uses water or a vacuum and a respirator",
+  "weak.i8": "Which plan is best?",
+  "weak.i8.why": "wet work keeps the dust down; dry sweeping and a fan spread it",
+  "weak.i9": "What is your part?",
+  "weak.i9.why": "each shower sends more water into the wall",
+  "weak.i10": "What share is that?",
+  "weak.i10.why": "9 / 60 = 0.15",
+  "weak.i11": "How many tiles are on the wall?",
+  "weak.i11.why": "6 × 8 = 48",
+  "weak.i12": "What follows?",
+  "weak.i12.why": "1/4 is wider than 1/8; in wide joints grout without sand shrinks and cracks",
+  "weak.i13": "Where is the gap in this?",
+  "weak.i13.why": "a firm tile can stand on a wet wall for a while; damp, smell and soft board are other signs",
+  "weak.i14": "What is the best question to ask A?",
+  "weak.i14.why": "the price is lower because a step is missing",
+  "weak.i15": "What is right?",
+  "weak.i15.why": "wet cement burns; the pain may come only hours later",
+  "weak.i16": "How urgent is it?",
+  "weak.i16.why": "no tile moves and no water stands there",
+  "weak.i17": "What does the line suggest?",
+  "weak.i17.why": "a line that goes from tile to tile comes from below; new tiles alone would crack again",
+  "weak.i18": "Why does a beginner often not start with it?",
+  "weak.i18.why": "a mistake stays; it also needs gloves and fresh air",
+  "weak.i19": "What is true?",
+  "weak.i19.why": "sealer slows water down; it does not take the place of the layer behind",
+  "weak.i20": "What is a sound plan?",
+  "weak.i20.why": "no load, no water: watching with a date is a plan",
+  "weak.i21": "What does this mean for breaking out a tile?",
+  "weak.i21.why": "one blow too deep can open a pipe or hit a wire",
+  "weak.i22": "What was never asked?",
+  "weak.i22.why": "the same repair twice gives the same crack twice",
+  "weak.i23": "May the family shower there?",
+  "weak.i23.why": "dry to the touch is not hard all through; the label decides",
+  "weak.i24": "Which sign counts more?",
+  "weak.i24.why": "a soft wall is wet inside, whatever the front looks like",
+  "order1": "A tile setter replaces one broken wall tile",
+  "order1.why": "the check for old, dangerous material stands before any scraping, and grout waits until the mortar is hard",
+  "order2": "A grown-up renews a short joint in a newer home",
+  "order2.why": "clean and empty before new grout, and hard before water",
+  "order3": "From sign to plan",
+  "order3.why": "the cause comes before the filling, or the crack returns"
+ },
+ "sources": [
+  "https://www.osha.gov/silica-crystalline",
+  "https://www.jlconline.com/how-to/interiors/caulk-or-grout-in-shower-corners_o",
+  "https://www.poison.org/articles/cement",
+  "https://www.epa.gov/asbestos/learn-about-asbestos (from SAFETY-FACTS.md)",
+  "https://tcnatile.com/resource-center/faq/steam-rooms/ (summary only: membrane behind the tile)"
+ ]
+}

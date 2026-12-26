@@ -1,0 +1,229 @@
+{
+ "title": "Five parts of money life",
+ "intro": "You are learning five parts of money life: earning, spending, saving, borrowing and protecting. Each brings its own questions.",
+ "errors": {
+  "whichpart-as-e": {
+   "means": "You may hear any sum as pay.",
+   "next": "Ask: does money come in for work here?"
+  },
+  "whichpart-as-p": {
+   "means": "You may have looked at the price only.",
+   "next": "Ask: does somebody buy or use something here?"
+  },
+  "whichpart-as-s": {
+   "means": "You may take everything careful for saving.",
+   "next": "Ask: is money kept for later here?"
+  },
+  "whichpart-as-b": {
+   "means": "You may see a debt in every sum.",
+   "next": "Ask: whose money is it, and must it go back?"
+  },
+  "whichpart-as-i": {
+   "means": "You may take every careful step for protection.",
+   "next": "Ask: is something bad that might happen the point here?"
+  },
+  "sumchoiceorpro-as-a": {
+   "means": "You may take a sensible rule for a sum.",
+   "next": "Can you check it with numbers alone?"
+  },
+  "sumchoiceorpro-as-d": {
+   "means": "You may think that all money sentences are opinions.",
+   "next": "Can numbers settle it? Does it promise what nobody knows?"
+  },
+  "sumchoiceorpro-as-x": {
+   "means": "You may mistrust every firm sentence.",
+   "next": "Who could know this today?"
+  },
+  "forgets-the-start": {
+   "means": "You may have used only the weekly amount.",
+   "next": "Write down first what is already saved."
+  },
+  "adds-what-is-saved": {
+   "means": "You may have taken the wrong direction.",
+   "next": "The saved part makes the way shorter."
+  },
+  "one-week-short": {
+   "means": "You may be one week off in counting.",
+   "next": "Check: weeks times amount, plus the start."
+  },
+  "forgets-the-other-side": {
+   "means": "You may have read only half of the case.",
+   "next": "Each week something comes in and something goes out. Use both."
+  },
+  "one-time-only": {
+   "means": "You may have read past how long it runs.",
+   "next": "Times the number of weeks."
+  },
+  "counts-one-year-only": {
+   "means": "You may have missed the number of years.",
+   "next": "Times the years."
+  },
+  "adds-the-start-amount": {
+   "means": "You may have added what was there before.",
+   "next": "Only what is added is asked for."
+  },
+  "multiplies-without-the-hundred": {
+   "means": "You may have forgotten that percent is out of 100.",
+   "next": "Divide by 100."
+  }
+ },
+ "tasks": {
+  "which-part": {
+   "title": "Which part is it?",
+   "about": "This checks that you can say which part of money life a question belongs to."
+  },
+  "sum-choice-or-promise": {
+   "title": "Sum, choice or promise?",
+   "about": "This checks that you can tell arithmetic from a choice and from an empty promise."
+  },
+  "will-the-plan-work": {
+   "title": "Will the plan work?",
+   "about": "This checks that you can work out a saving plan from its numbers."
+  },
+  "what-the-bank-adds": {
+   "title": "What does the bank add?",
+   "about": "This checks that you can work out simple interest."
+  },
+  "what-would-you-ask-first": {
+   "title": "What would you ask first?",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "An invented person:\n{w}",
+   "say": "1. Write one question for each part: earning, spending, saving, borrowing, protecting.\n2. Ring the one you would ask first, and say why.\n3. Draw arrows: which answer changes another?\n4. Compare with some good questions:\n{q}\nWith a partner, one plays the person and makes up answers.",
+   "watch": [
+    {
+     "see": "If all your questions are about spending:",
+     "means": "Spending is the part that shows most.",
+     "next": "Ask what comes in, and what could go wrong."
+    },
+    {
+     "see": "If one part has no question:",
+     "means": "It may play no part here, or you may have passed over it.",
+     "next": "Try: what would have to happen for this part to matter?"
+    },
+    {
+     "see": "If you wrote advice and no question:",
+     "means": "Advice comes too early while facts are missing.",
+     "next": "Turn it round: what would you have to know first?"
+    },
+    {
+     "see": "If your first question is not the one you find here:",
+     "means": "Several can come first.",
+     "next": "Say what it would change. If it changes much, it is a good first question."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "earning: what arrives after what is taken off? spending: rent, food, way to work? protecting: what if tools or phone are lost?": "Earning: what arrives after what is taken off?\nSpending: rent, food, way to work?\nProtecting: what if tools or phone are lost?",
+    "borrowing: what goes back in all? spending: fuel, repairs, insurance? earning: is the pay the same each month?": "Borrowing: what goes back in all?\nSpending: fuel, repairs, insurance?\nEarning: is the pay the same each month?",
+    "Joon sells drawings online; some months bring 300 dollars, some 20.": "Joon sells drawings online.\nSome months bring 300 dollars, some 20.",
+    "saving: how do full months carry the thin ones? earning: what is left after paper and postage? protecting: which messages from buyers are false?": "Saving: how do full months carry the thin ones?\nEarning: what is left after paper and postage?\nProtecting: which messages from buyers are false?",
+    "earning: what comes in then? spending: which costs end, which stay? protecting: who helps her with false calls?": "Earning: what comes in then?\nSpending: which costs end, which stay?\nProtecting: who helps her with false calls?"
+   }
+  }
+ },
+ "lines": {
+  "whichpart": "Which part of money life is this question about? Tap one. Then tap the check mark.",
+  "whichpart.e": "It asks about money that comes in for work, or about what is taken off before it arrives.",
+  "whichpart.p": "It asks what is bought, or what it costs.",
+  "whichpart.s": "It asks about money that is kept for later.",
+  "whichpart.b": "It asks about money that must be given back.",
+  "whichpart.i": "It asks how to keep a loss or a theft from doing great harm.",
+  "sumchoiceorpro": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "sumchoiceorpro.a": "Numbers alone settle it, whoever you are.",
+  "sumchoiceorpro.d": "It fits some lives and not others. Two sensible people can answer differently.",
+  "sumchoiceorpro.x": "It says what will surely happen, and nobody can know that.",
+  "sumchoiceorpro.w1": "What is missing must come from somewhere: from savings or from a debt.",
+  "sumchoiceorpro.w2": "With prices up 5% and pay up 2%, the pay buys less.",
+  "sumchoiceorpro.w3": "After half and half again, a quarter of the price is left.",
+  "sumchoiceorpro.w4": "100 becomes 110, and 10% off 110 leaves 99.",
+  "sumchoiceorpro.w5": "3 of 20 is 15%.\n3 of 200 is one and a half.",
+  "sumchoiceorpro.w6": "For somebody with low pay and high rent this may not be possible at all.",
+  "sumchoiceorpro.w7": "Often sensible, but not for somebody who needs shoes today and has ten dollars.",
+  "sumchoiceorpro.w8": "Starting early helps, but illness, low pay or bad years can undo it. Nobody can say always.",
+  "sumchoiceorpro.w9": "Past prices do not bind the next one.",
+  "willtheplanwor.i1": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i1.why": "78 less 24 is 54.\n54 shared by 6 is 9.",
+  "willtheplanwor.i2": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i2.why": "25 less 10 is 15 a week.\n15 times 5 is 75.",
+  "willtheplanwor.i3": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i3.why": "180 less 24 is 156.\n156 shared by 12 is 13.",
+  "willtheplanwor.i4": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i4.why": "29 less 6 is 23 a week.\n23 times 5 is 115.",
+  "willtheplanwor.i5": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i5.why": "195 less 30 is 165.\n165 shared by 15 is 11.",
+  "willtheplanwor.i6": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i6.why": "28 less 11 is 17 a week.\n17 times 9 is 153.",
+  "willtheplanwor.i7": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i7.why": "120 less 10 is 110.\n110 shared by 10 is 11.",
+  "willtheplanwor.i8": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i8.why": "31 less 11 is 20 a week.\n20 times 11 is 220.",
+  "willtheplanwor.i9": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i9.why": "128 less 40 is 88.\n88 shared by 8 is 11.",
+  "willtheplanwor.i10": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i10.why": "36 less 8 is 28 a week.\n28 times 6 is 168.",
+  "willtheplanwor.i11": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i11.why": "170 less 20 is 150.\n150 shared by 10 is 15.",
+  "willtheplanwor.i12": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i12.why": "38 less 6 is 32 a week.\n32 times 8 is 256.",
+  "willtheplanwor.i13": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i13.why": "210 less 45 is 165.\n165 shared by 15 is 11.",
+  "willtheplanwor.i14": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i14.why": "18 less 11 is 7 a week.\n7 times 6 is 42.",
+  "willtheplanwor.i15": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i15.why": "60 less 30 is 30.\n30 shared by 6 is 5.",
+  "willtheplanwor.i16": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i16.why": "27 less 8 is 19 a week.\n19 times 5 is 95.",
+  "willtheplanwor.i17": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i17.why": "120 less 30 is 90.\n90 shared by 15 is 6.",
+  "willtheplanwor.i18": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i18.why": "31 less 7 is 24 a week.\n24 times 7 is 168.",
+  "willtheplanwor.i19": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i19.why": "128 less 24 is 104.\n104 shared by 8 is 13.",
+  "willtheplanwor.i20": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i20.why": "27 less 4 is 23 a week.\n23 times 11 is 253.",
+  "willtheplanwor.i21": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i21.why": "150 less 40 is 110.\n110 shared by 10 is 11.",
+  "willtheplanwor.i22": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i22.why": "33 less 9 is 24 a week.\n24 times 6 is 144.",
+  "willtheplanwor.i23": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i23.why": "55 less 20 is 35.\n35 shared by 5 is 7.",
+  "willtheplanwor.i24": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i24.why": "40 less 11 is 29 a week.\n29 times 12 is 348.",
+  "willtheplanwor.i25": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i25.why": "90 less 30 is 60.\n60 shared by 10 is 6.",
+  "willtheplanwor.i26": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i26.why": "19 less 7 is 12 a week.\n12 times 8 is 96.",
+  "willtheplanwor.i27": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i27.why": "144 less 24 is 120.\n120 shared by 8 is 15.",
+  "willtheplanwor.i28": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i28.why": "24 less 11 is 13 a week.\n13 times 9 is 117.",
+  "willtheplanwor.i29": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i29.why": "135 less 45 is 90.\n90 shared by 15 is 6.",
+  "willtheplanwor.i30": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i30.why": "35 less 9 is 26 a week.\n26 times 4 is 104.",
+  "willtheplanwor.i31": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i31.why": "70 less 10 is 60.\n60 shared by 5 is 12.",
+  "willtheplanwor.i32": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i32.why": "24 less 6 is 18 a week.\n18 times 12 is 216.",
+  "willtheplanwor.i33": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i33.why": "80 less 40 is 40.\n40 shared by 5 is 8.",
+  "willtheplanwor.i34": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i34.why": "20 less 6 is 14 a week.\n14 times 4 is 56.",
+  "willtheplanwor.i35": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i35.why": "100 less 20 is 80.\n80 shared by 5 is 16.",
+  "willtheplanwor.i36": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i36.why": "33 less 11 is 22 a week.\n22 times 12 is 264.",
+  "willtheplanwor.i37": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i37.why": "60 less 40 is 20.\n20 shared by 5 is 4.",
+  "willtheplanwor.i38": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i38.why": "12 less 8 is 4 a week.\n4 times 9 is 36.",
+  "willtheplanwor.i39": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i39.why": "100 less 10 is 90.\n90 shared by 10 is 9.",
+  "willtheplanwor.i40": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i40.why": "14 less 8 is 6 a week.\n6 times 5 is 30.",
+  "willtheplanwor.i41": "After how many weeks is there just enough? Tap one. Then tap the check mark.",
+  "willtheplanwor.i41.why": "255 less 45 is 210.\n210 shared by 15 is 14.",
+  "willtheplanwor.i42": "How many dollars are left over in all? Tap one. Then tap the check mark.",
+  "willtheplanwor.i42.why": "35 less 6 is 29 a week.\n29 times 12 is 348."
+ }
+}

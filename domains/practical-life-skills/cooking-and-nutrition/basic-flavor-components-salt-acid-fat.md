@@ -21,54 +21,80 @@ status: validated
 # Understanding Basic Flavors: Salt, Acid, Fat, and Heat
 
 ## Core Idea
-All food flavors come from salt (savory), acid (sour), fat (richness), and heat (cooking temperature). Understanding these building blocks helps children taste food more carefully and learn to adjust flavors intentionally.
+Your tongue tells five tastes apart: sweet, sour, salty, bitter and savory, which is also called umami. Flavor is taste and smell together. Cooks steer it with salt, acid (something sour) and fat. They also use heat, which changes the food. When you can say what is missing, you know what to try.
+
+## How It's Best Learned
+You can do this alone or with any partner.
+
+1. Draw five boxes, one for each taste. Put a food you know in each.
+2. Sit down with ready food that you may eat. Hold your nose for one small, soft bite. Then let go. What joins in?
+3. If you may eat plain yogurt, take two spoonfuls. Put a few grains of salt on one. Compare them, with a clean spoon each time.
+4. Think of a dish that is too sour. Write two things that could stand against it.
+
+If you are stuck, ask: is it flat, or is it heavy?
+
+## Common Misconceptions
+- “Heat is one of the tastes.” Cooking heat changes food, and the burn of chili is felt.
+- “Salt fixes any dull dish.” A heavy dish may need something sour or fresh.
+- “Flavor happens only in the mouth.” Smell joins in, as a blocked nose shows.
+- “Too much salt can be taken out again.” You can only spread it over more food.
 
 ## Questions
 
 ```yaml
-- question: "You taste a pot of vegetable soup and it seems flat and muted — all the vegetables are correct but the flavors seem dull. A chef adds a small pinch of salt and suddenly the flavors are more vivid and distinct. Which best explains why?"
+- question: "A bean soup without salt tastes flat. A pinch of salt goes in. Why do you taste the vegetables better now?"
   type: multiple-choice
   options:
-    - "Salt adds new flavor molecules to the soup, increasing the total number of flavors present"
-    - "Salt suppresses bitterness and amplifies existing savory flavors, making them more perceptible without the dish tasting noticeably salty"
-    - "Salt raises the boiling point of the soup, causing more flavor compounds to be released"
-    - "Salt bonds chemically with other flavor molecules to create new, more complex taste compounds"
-  answer: 1
-  explanation: "Salt's primary role is not to make food taste salty — in small amounts, it suppresses bitterness and enhances the perception of other flavors. The existing flavor molecules in the soup were always there; salt changes how perceptible they are. This is why under-salted food tastes flat and muted even when the other ingredients are perfect. Option A is wrong because salt doesn't add flavor molecules; options C and D describe mechanisms that don't reflect salt's actual chemical role in flavor perception."
-
-- question: "You finish a cream pasta dish and it tastes rich but heavy and one-dimensional. A chef squeezes lemon juice over it before serving. The dish now tastes lighter, brighter, and more balanced. Which role is the acid primarily playing?"
-  type: multiple-choice
-  options:
-    - "Making the dish taste sour to counterbalance the richness of the fat"
-    - "Reacting with fat molecules to neutralize their heaviness chemically"
-    - "Cutting through the richness of the cream and brightening the overall flavor profile, making individual flavors more distinct"
-    - "Adding fat-soluble flavor compounds that disperse through the cream sauce"
+    - "The salt makes new vegetable flavor."
+    - "The salt makes the soup hotter."
+    - "The salt makes bitter weaker."
+    - "The salt makes the beans softer."
   answer: 2
-  explanation: "Acid doesn't primarily make things taste sour — it adds brightness and lift, separating and clarifying flavors that otherwise blur together in a rich, fatty dish. When fat dominates, the palate becomes coated and flavors feel heavy and one-note; acid cuts through that coating and restores distinctness. Option A describes a side effect (a hint of sourness) rather than the primary function. Option D describes fat's role, not acid's — fat-soluble flavor compounds are carried by fat, not by acid."
+  explanation: "A little salt weakens bitter tastes, so sweet and savory come forward. It adds no vegetable flavor and hardly changes the heat."
 
-- question: "A small amount of salt added to a chocolate chip cookie recipe is primarily there to make the cookies taste slightly salty."
+- question: "A cream sauce is salted well but feels heavy. What would a cook try first?"
+  type: multiple-choice
+  options:
+    - "a little more cream"
+    - "a few drops of lemon"
+    - "another pinch of salt"
+    - "a longer cooking time"
+  answer: 1
+  explanation: "Something sour stands against something rich. More cream makes it heavier, and there is salt enough."
+
+- question: "A pinch of salt in cookie dough is there to make the cookies taste salty."
   type: true-false
   answer: false
-  explanation: "Salt in a dessert recipe is not there to add saltiness — it suppresses bitterness (cocoa has bitter compounds) and amplifies the sweetness and chocolate flavor. The result is cookies that taste more intensely chocolatey, not noticeably salty. This is the most common misunderstanding about salt's role: in small quantities, its main effect is to modulate and enhance other flavors, not to introduce a salty taste. If cookies taste salty, too much salt was used."
+  explanation: "A pinch weakens bitter notes, so that sweet and chocolate stand out. Some cookies are salty on purpose, but a pinch is not enough for that."
 
-- question: "Fat contributes to flavor in cooking partly because many flavor compounds are fat-soluble, meaning they disperse more effectively through fat than through water."
+- question: "Many smells dissolve better in oil than in water, so fat helps to carry flavor."
   type: true-false
   answer: true
-  explanation: "Many aromatic and flavor molecules are fat-soluble — they dissolve into and spread through oils, butter, and cream far more effectively than they do in water. This is why toasting spices in oil releases far more flavor than adding them directly to a water-based broth: the fat captures and carries the flavor compounds throughout the dish. It's also why cream sauces and butter-finished dishes feel so flavorful: the fat medium is effectively distributing dissolved flavor molecules across every bite."
+  explanation: "That is why cooks warm spices in a little oil. The oil takes the smell to every part of the dish."
 
-- question: "A dish tastes dull and flat even though it has been properly salted. A chef says it 'needs acid.' Explain what acid does to the flavor profile and why it might fix flatness that salt alone cannot."
+- question: "You have a cold and your favorite food tastes of almost nothing. Why?"
   type: short-answer
-  answer: "Acid adds brightness and lift — it makes flavors seem more alive and distinct rather than muddled together. While salt amplifies and clarifies by suppressing bitterness and enhancing savory notes, acid operates through a different mechanism: it cuts through richness, separates heavy or blended flavors, and creates a sense of freshness. A dish can be perfectly salted but still taste flat if fat or sweetness is dominating and suppressing other flavors; acid counteracts that heaviness. The two elements correct different types of flavor problems, which is why both are essential tools."
-  explanation: "Salt and acid are complementary, not interchangeable. Salt works on flavor intensity and suppression of bitterness. Acid works on balance and brightness — it counteracts richness, cuts through fat, and makes the palate feel refreshed rather than coated. A well-seasoned but acid-deficient dish often tastes 'heavy' or 'muddled.' A squeeze of lemon or splash of vinegar added at the end of cooking can transform such a dish. This is why tasting critically — and learning to identify which element is missing — is the core practical skill in cooking."
+  answer: "The nose is blocked. Flavor is taste and smell together. The tongue still tells sweet, sour, salty, bitter and savory, but not which fruit or herb it is."
+  explanation: "Salt would not mend it. The smell is what is missing."
 ```
 
 ## Explainer
 
-Every dish you eat can be broken down into a small set of flavor forces, and chefs consciously adjust each one. **Salt** is the most fundamental. It doesn't just make food taste salty — small amounts suppress bitterness, amplify sweetness, and make savory flavors more vivid. This is why a pinch of salt in chocolate chip cookies isn't there to make them salty; it makes the chocolate taste more intensely chocolatey. Under-salted food often tastes flat and muted even if every other element is correct.
+Cooks have a few simple tools for making food taste good. The first thing to know is what you sense.
 
-**Acid** adds brightness and lift. Foods like lemon juice, vinegar, and tomatoes are acidic, and their presence makes flavors seem more alive and distinct. A squeeze of lemon on fish or a splash of vinegar in a soup at the end of cooking wakes up the dish. Acid also balances richness — it cuts through fat and sweetness so a dish doesn't feel heavy. If food tastes dull or one-note, acid is often the missing element.
+Your tongue tells five tastes apart: sweet, sour, salty, bitter and savory. Savory is also called umami. You find it in broth, ripe cheese and mushrooms. Your nose adds the smell. Taste and smell together are the flavor. That is why food seems bland when your nose is blocked. Hot, cold, crisp and the burning of chili are felt, not tasted.
 
-**Fat** contributes **richness**, **texture**, and carries flavor compounds. Many flavor molecules are fat-soluble, meaning they disperse through butter, olive oil, or cream more effectively than through water. This is why toasting spices in oil releases more flavor than adding them to a water-based broth. Fat also coats the mouth, creating the satisfying, lingering quality in foods like a cream sauce or a well-marbled steak. Without fat, food can taste thin or austere even when seasoned correctly.
+**Salt.** A little salt makes bitter weaker, so sweet and savory come forward. Too much covers everything. You cannot take salt out again. You can only spread it over more food.
 
-**Heat** — cooking temperature — is less a flavor component than a transformation tool. It drives the Maillard reaction (the browning of proteins and sugars that creates toasty, complex flavors), caramelization (the browning of sugars alone), and softens textures through protein denaturation and starch gelatinization. The same chicken breast roasted at high heat versus poached in liquid has very different flavor because high heat creates crust and browning; gentle heat preserves moisture and a cleaner taste. Understanding how these four components interact — and tasting food critically to identify which is missing — is the foundation of all practical cooking intuition.
+**Acid** means the sour things, such as lemon, vinegar, yogurt and tomato. They make rich or very sweet food seem fresher.
+
+**Fat** means oil, butter, cream, nuts or coconut. It feels smooth, and it carries smells.
+
+**Heat** is not a taste. It changes food. Dry heat browns food and makes new smells. Food in water does not brown.
+
+**One example from start to end.** A lentil soup is cooked. The cook takes a spoonful with a clean spoon. It tastes flat. Is it flat or heavy? It is flat, and there is no salt in it yet. A pinch of salt goes in. Now it is better, but a little dull. The cook pours some soup into a small cup. A few drops of lemon go into the cup. Then the cook compares the cup with the pot. The cup tastes fresher, so lemon goes into the pot. The cook made one change at a time and knows what helped.
+
+People differ. Put lemon and salt on the table so that each person can add their own. Some people have to keep salt low, and some do not eat certain foods. The same kind of taste can come from another food.
+
+Taste only food that is ready to eat, with a clean spoon each time. Never taste raw dough or batter. Never taste a marinade, a sauce for soaking, that touched raw meat. Cooking is something to do with a grown-up in the kitchen.
 

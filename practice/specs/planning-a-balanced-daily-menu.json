@@ -1,0 +1,790 @@
+{
+ "topic": "planning-a-balanced-daily-menu",
+ "learner": "self",
+ "understand": {
+  "groups": "five groups: vegetables, fruits, grains, protein foods, dairy or foods in its place; fat such as oil and nuts comes along",
+  "spread": "not every meal needs every group; look at the day, or at some days together",
+  "real": "a plan has to fit time, money, kitchen, taste, faith, allergy and who cooks",
+  "regular": "regular meals help most people through school and sport; some people fast at certain times for their faith, and that is planned in another way",
+  "flex": "plans change; nobody eats a perfect day, and nothing has to be made up for",
+  "cook": "the cook is a grown-up; you plan, choose and write the list",
+  "private": "plans here are for made-up people; what you eat is your own matter"
+ },
+ "can": {
+  "gap": {
+   "claim": "recognize",
+   "does": "finds the food group that is not on a plan"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what a change to a plan is good for"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "plans a day that fits real people"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "changes a plan when something goes wrong"
+  }
+ },
+ "errors": {
+  "overlooks-a-group": {
+   "looks": "adds more of a group that is there",
+   "suggests": "one looks at single foods",
+   "next": "write the group beside each food"
+  },
+  "plate-only": {
+   "looks": "thinks only of food groups",
+   "suggests": "the groups are easy to tick",
+   "next": "ask: who eats, where, and who cooks?"
+  },
+  "makes-it-a-duty": {
+   "looks": "turns the plan into a rule or a punishment",
+   "suggests": "balance sounds like a test",
+   "next": "say: many days together, no perfect day"
+  },
+  "plans-for-nobody": {
+   "looks": "forgets time, money, kitchen or liking",
+   "suggests": "paper is patient",
+   "next": "walk through the day by the clock"
+  },
+  "swaps-at-random": {
+   "looks": "swaps a food for one that does another job",
+   "suggests": "any swap seems fine",
+   "next": "ask what the first food was there for"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-would-be-new",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Breakfast: oatmeal, apples. Lunch: eggs, bread. Dinner: yogurt, noodles.",
+      "a": "peppers",
+      "no": {
+       "barley": "overlooks-a-group",
+       "peanut butter": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Breakfast: bread, cheese. Lunch: lentils, brown rice. Dinner: carrots, cucumber.",
+      "a": "grapes",
+      "no": {
+       "cottage cheese": "overlooks-a-group",
+       "peppers": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Breakfast: bananas, yogurt. Lunch: spinach, eggs. Dinner: broccoli, fish.",
+      "a": "barley",
+      "no": {
+       "peppers": "overlooks-a-group",
+       "grapes": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Breakfast: oatmeal, milk. Lunch: bread, cucumber. Dinner: noodles, plums.",
+      "a": "peanut butter",
+      "no": {
+       "grapes": "overlooks-a-group",
+       "kefir": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Breakfast: tortillas, black beans. Lunch: cabbage, mango. Dinner: brown rice, chicken.",
+      "a": "kefir",
+      "no": {
+       "barley": "overlooks-a-group",
+       "cauliflower": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Breakfast: couscous, tofu. Lunch: green beans, soy drink with added calcium. Dinner: bread, cabbage.",
+      "a": "grapes",
+      "no": {
+       "peanut butter": "overlooks-a-group",
+       "kefir": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Breakfast: berries, milk. Lunch: fish, bread. Dinner: eggs, oranges.",
+      "a": "peppers",
+      "no": {
+       "chickpeas": "overlooks-a-group",
+       "grapes": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Breakfast: oranges, cheese. Lunch: carrots, noodles. Dinner: apples, spinach.",
+      "a": "peanut butter",
+      "no": {
+       "oat flakes": "overlooks-a-group",
+       "kefir": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Breakfast: mango, yogurt. Lunch: chicken, cabbage. Dinner: lentils, carrots.",
+      "a": "barley",
+      "no": {
+       "pears": "overlooks-a-group",
+       "peanut butter": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Breakfast: bread, plums. Lunch: tofu, broccoli. Dinner: noodles, bananas.",
+      "a": "cottage cheese",
+      "no": {
+       "grapes": "overlooks-a-group",
+       "peppers": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lunch is a bean burrito with cheese, salsa and lettuce.",
+      "a": "four",
+      "no": {
+       "one, it is a burrito": "overlooks-a-group",
+       "two: beans and cheese": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A pizza with tomato sauce, peppers and cheese.",
+      "a": "fruits",
+      "no": {
+       "grains": "overlooks-a-group",
+       "dairy": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Lentil soup with carrots and bread.",
+      "a": "an orange",
+      "no": {
+       "more lentils": "overlooks-a-group",
+       "a roll": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Fried rice with egg, peas and carrots.",
+      "a": "yogurt",
+      "no": {
+       "noodles": "overlooks-a-group",
+       "cabbage": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A person who eats no dairy wants a food in its place.",
+      "a": "soy drink with added calcium",
+      "no": {
+       "a large glass of apple juice": "swaps-at-random",
+       "white rice": "swaps-at-random"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Fish is on the plan as the protein food. The guest is allergic to fish.",
+      "a": "chickpeas",
+      "no": {
+       "cucumber slices": "swaps-at-random",
+       "rice": "swaps-at-random"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Bread is on the plan. A friend cannot have gluten.",
+      "a": "corn tortillas, labeled gluten-free",
+      "no": {
+       "couscous": "swaps-at-random",
+       "rye bread": "swaps-at-random"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Three days: Monday no fruit, Tuesday two fruits, Wednesday one.",
+      "a": "nothing",
+      "no": {
+       "add three fruits on Thursday": "makes-it-a-duty",
+       "start the three days again": "makes-it-a-duty"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A day has oatmeal, a peanut butter sandwich, and pasta with tomato sauce and spinach.",
+      "a": "peanut butter is the protein food",
+      "no": {
+       "there is no protein food on that day": "overlooks-a-group",
+       "there is no vegetable": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A menu for a hot day: melon, yogurt, cucumber salad, bread, cold noodles.",
+      "a": "boiled eggs, kept cold",
+      "no": {
+       "grapes": "overlooks-a-group",
+       "a cheese stick": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Tofu, broccoli and rice for dinner.",
+      "a": "protein foods",
+      "no": {
+       "dairy": "overlooks-a-group",
+       "vegetables": "overlooks-a-group"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Every meal must have all five groups,” says a planner.",
+      "a": "the day as a whole is enough",
+      "no": {
+       "six groups in each would be better": "makes-it-a-duty",
+       "three meals are too many": "makes-it-a-duty"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Rice, beans, tomatoes, an orange. It is all there was in the house.",
+      "a": "four groups, a good plate",
+      "no": {
+       "a failed plan": "makes-it-a-duty",
+       "worthless without any milk": "makes-it-a-duty"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A plan has olives, nuts and oil in small amounts.",
+      "a": "fat, which the body needs",
+      "no": {
+       "nothing that is of any use": "overlooks-a-group",
+       "mostly starch": "swaps-at-random"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-change-for",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "groups": {
+     "g": "it brings in another food group",
+     "d": "it makes the day work: time, money, place",
+     "p": "it fits the person: faith, allergy, liking"
+    },
+    "items": [
+     {
+      "t": "Plain noodles get peas and grated carrots.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "An orange goes beside the cheese sandwich.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Beans go into the vegetable soup.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The salad gets bread on the side.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Yogurt goes on the fruit.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Spinach goes into the omelet.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Rice gets lentils on top.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Crackers get hummus and cucumber.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Berries go into the oatmeal.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The bean salad gets corn tortillas.",
+      "g": "g",
+      "e": {
+       "d": "plans-for-nobody",
+       "p": "plans-for-nobody"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Soup is cooked on Sunday for two evenings.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Fresh berries become frozen ones in winter.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Hot lunch becomes a wrap: there is no microwave at work.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Dinner moves to 5 because of practice at 6:30.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Spinach is used on Monday, cabbage on Friday.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Two pots become one: only one burner works.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The fish is bought on the day it is eaten.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Leftover rice goes into tomorrow’s fried rice, kept cold overnight.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The snack is an apple, because the bus ride is long.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Steak becomes beans: it is the end of the month.",
+      "g": "d",
+      "e": {
+       "g": "plate-only",
+       "p": "plans-for-nobody"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Pork becomes chicken from a halal shop for Amina.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Peanut sauce becomes seed sauce for Theo, who has an allergy.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Cheese is left off the meat plate at a kosher home.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The mushrooms go on the side, since Lin does not like them.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The main meal moves to after sunset, because Yusuf fasts this month.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The stew is made without beef for a Hindu guest.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Raw carrots become soft ones: Grandpa has new teeth.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Milk becomes lactose-free milk for Jo.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The chili stands in a small bowl, so each adds their own.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Wheat pasta becomes rice noodles for a guest with celiac disease.",
+      "g": "p",
+      "e": {
+       "g": "plate-only",
+       "d": "plans-for-nobody"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-day-for-somebody",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "Dana, 34, drives a bus from 5 in the morning",
+      "limits": "no kitchen on the bus, breakfast at 4, home at 2"
+     },
+     {
+      "who": "the Ortiz family, three people",
+      "limits": "one eats no meat, one is allergic to nuts, one burner works"
+     },
+     {
+      "who": "Yusuf, a cook, in the month of Ramadan",
+      "limits": "he eats before dawn and after sunset, and works in between"
+     },
+     {
+      "who": "Grandma Li and her friend",
+      "limits": "soft food, one of them cannot have gluten, little money"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "plan one day for {who} | what to think of: {limits}",
+   "ask": "draw a line for the day and mark when they can eat | put a dish at each mark; beside each food write its group | which group is not there yet? is there an easy place for it? | check it by the clock: who cooks, where, how long? | write the shopping list | last: read the plan as that person would; what would they change?",
+   "watch": [
+    {
+     "see": "when every meal has five groups",
+     "means": "more work than needed",
+     "next": "look at the day as a whole"
+    },
+    {
+     "see": "when the plan forgets one of the limits",
+     "means": "then somebody stays hungry or gets ill",
+     "next": "read the limits aloud once more"
+    },
+    {
+     "see": "when you want to give amounts or numbers",
+     "means": "nobody asked for them",
+     "next": "write enough, and leave the rest to the person"
+    },
+    {
+     "see": "when your person would smile at the plan",
+     "means": "then it is a good one",
+     "next": "add a dish that is just for fun"
+    }
+   ],
+   "safety": "made-up people only; nobody has to tell what is eaten at home | no weights, no counting | food that has to stay cold needs a cool bag: at most 2 hours out, 1 hour when it is hotter than 90°F | cooking is something to do with a grown-up in the kitchen"
+  },
+  {
+   "id": "plan-b",
+   "can": "mend",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "dinner: fish, rice, green beans",
+      "trouble": "the shop has no fish",
+      "idea": "eggs, beans or tofu do the same job"
+     },
+     {
+      "plan": "lunch: egg salad sandwich, carried to a picnic",
+      "trouble": "it is 95°F and the picnic lasts for three hours",
+      "idea": "peanut or seed butter sandwich, whole fruit; nothing that must stay cold"
+     },
+     {
+      "plan": "dinner: lasagna, 90 minutes",
+      "trouble": "everybody gets home at 7 and is hungry",
+      "idea": "pasta with canned tomatoes and beans, 20 minutes; lasagna on Sunday"
+     },
+     {
+      "plan": "breakfast: yogurt with berries",
+      "trouble": "the refrigerator was off all night",
+      "idea": "oatmeal with a banana; the yogurt goes out, and nobody tastes it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the plan was: {plan} | then: {trouble}",
+   "ask": "what was each part of the plan there for? | find two ways out that keep the job, if you can | one idea: {idea} | which of your ways costs less time, and which less money? | write the message that you send to the others: what changes, and what they should bring",
+   "watch": [
+    {
+     "see": "when your swap changes the group",
+     "means": "fine, if another meal has it",
+     "next": "say where"
+    },
+    {
+     "see": "when the food is not safe any more",
+     "means": "then the plan has to give way",
+     "next": "throw it out, never taste it"
+    },
+    {
+     "see": "when you feel the day is spoiled",
+     "means": "plans are there to be changed",
+     "next": "write the shortest message you can: pizza tonight"
+    }
+   ],
+   "safety": "a plan on paper | mind allergies when you swap"
+  }
+ ],
+ "left_out": {
+  "amounts and calories": "left out on purpose",
+  "what the reader eats": "private",
+  "weekly planning": "weekly-meal-prep-planning",
+  "jobs of nutrients": "basic-nutrition-fundamentals"
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/002093.htm",
+  "https://policylab.chop.edu/node/22378",
+  "https://www.aafp.org/pubs/afp/issues/2026/0700/practice-guidelines-dietary-guidelines.html (summary only)",
+  "https://www.cdc.gov/food-safety/prevention/index.html"
+ ],
+ "lines": {
+  "gap.i1": "which of these brings a food group that is not on the plan yet?",
+  "gap.i1.why": "nothing from the group vegetables is there; the other two belong to groups that are",
+  "gap.i2": "which of these brings a food group that is not on the plan yet?",
+  "gap.i2.why": "nothing from the group fruits is there; the other two belong to groups that are",
+  "gap.i3": "which of these brings a food group that is not on the plan yet?",
+  "gap.i3.why": "nothing from the group grains is there; the other two belong to groups that are",
+  "gap.i4": "which of these brings a food group that is not on the plan yet?",
+  "gap.i4.why": "nothing from the group protein foods is there; the other two belong to groups that are",
+  "gap.i5": "which of these brings a food group that is not on the plan yet?",
+  "gap.i5.why": "nothing from the group dairy and foods in its place is there; the other two belong to groups that are",
+  "gap.i6": "which of these brings a food group that is not on the plan yet?",
+  "gap.i6.why": "nothing from the group fruits is there; the other two belong to groups that are",
+  "gap.i7": "which of these brings a food group that is not on the plan yet?",
+  "gap.i7.why": "nothing from the group vegetables is there; the other two belong to groups that are",
+  "gap.i8": "which of these brings a food group that is not on the plan yet?",
+  "gap.i8.why": "nothing from the group protein foods is there; the other two belong to groups that are",
+  "gap.i9": "which of these brings a food group that is not on the plan yet?",
+  "gap.i9.why": "nothing from the group grains is there; the other two belong to groups that are",
+  "gap.i10": "which of these brings a food group that is not on the plan yet?",
+  "gap.i10.why": "nothing from the group dairy and foods in its place is there; the other two belong to groups that are",
+  "gap.i11": "how many food groups can you find at least?",
+  "gap.i11.why": "tortilla: grain; beans: protein; cheese: dairy; salsa and lettuce: vegetables",
+  "gap.i12": "which group is not on it?",
+  "gap.i12.why": "crust, cheese and peppers cover three groups; the sauce is counted as a vegetable",
+  "gap.i13": "which of these brings a new group?",
+  "gap.i13.why": "protein, vegetable and grain are there",
+  "gap.i14": "which of these brings a new group?",
+  "gap.i14.why": "grain, protein and vegetable are there",
+  "gap.i15": "which of these does the job of bringing calcium?",
+  "gap.i15.why": "the drink has it added; the other two bring very little",
+  "gap.i16": "which swap keeps the group?",
+  "gap.i16.why": "chickpeas are a protein food; keep fish well away from the guest’s plate",
+  "gap.i17": "which swap keeps the group?",
+  "gap.i17.why": "couscous is wheat, and rye has gluten too",
+  "gap.i18": "what does the planner do about Monday?",
+  "gap.i18.why": "groups are spread over days; nothing has to be made up for",
+  "gap.i19": "which statement is right?",
+  "gap.i19.why": "nuts and nut butter count as protein foods",
+  "gap.i20": "which of these brings a new group?",
+  "gap.i20.why": "fruit, dairy, vegetable and grain are there; the protein food is not",
+  "gap.i21": "which group does tofu belong to?",
+  "gap.i21.why": "it is made from soybeans",
+  "gap.i22": "what is wrong with that?",
+  "gap.i22.why": "an apple alone is a fine snack",
+  "gap.i23": "which is the fairest view?",
+  "gap.i23.why": "a plan works with what there is",
+  "gap.i24": "what do they bring?",
+  "gap.i24.why": "fat helps the body take up some vitamins",
+  "change": "a planner changes the menu; what is the change for, most of all?",
+  "change.g": "something from a new group is on the plan",
+  "change.d": "the plan now fits the clock, the purse or the kitchen",
+  "change.p": "somebody can now eat it with ease",
+  "change.r1": "vegetables are new on the plate",
+  "change.r2": "fruit is new",
+  "change.r3": "a protein food is new",
+  "change.r4": "a grain food is new",
+  "change.r5": "dairy is new",
+  "change.r6": "a vegetable is new",
+  "change.r7": "a protein food is new",
+  "change.r8": "protein food and vegetable are new",
+  "change.r9": "fruit is new",
+  "change.r10": "a grain food is new",
+  "change.r11": "on Monday there is no time to cook",
+  "change.r12": "they cost less then",
+  "change.r13": "a wrap needs no kitchen",
+  "change.r14": "the clock decides",
+  "change.r15": "spinach wilts first",
+  "change.r16": "the kitchen decides",
+  "change.r17": "it does not keep for long",
+  "change.r18": "nothing is thrown away",
+  "change.r19": "it travels well",
+  "change.r20": "beans cost less",
+  "change.r21": "her faith asks for it",
+  "change.r22": "peanuts could make him very ill",
+  "change.r23": "the home does not mix meat and milk",
+  "change.r24": "liking counts too",
+  "change.r25": "the plan follows his fast",
+  "change.r26": "the guest does not eat beef",
+  "change.r27": "he can chew them now",
+  "change.r28": "ordinary milk gives Jo a bellyache",
+  "change.r29": "some like it hot, some do not",
+  "change.r30": "gluten makes the guest ill"
+ }
+}

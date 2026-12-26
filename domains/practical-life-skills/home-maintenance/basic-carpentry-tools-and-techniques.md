@@ -27,53 +27,81 @@ status: validated
 # Basic Carpentry Tools and Techniques
 
 ## Core Idea
-Carpentry in home maintenance involves measuring, cutting, and fastening wood for shelves, trim, and furniture assembly. Essential skills include accurate measuring, straight cuts with a hand saw, and secure fastening with nails, screws, or wood glue. Safe tool use and proper technique produce straight, level results.
+Building with wood goes in five steps: measure, mark, cut, fit and fasten. An early mistake travels through all later steps, so most of the skill lies before the saw. A saw turns a thin strip, the kerf, into dust, so cut on the waste side. Glue, screws and a brace each do a different job in a joint. You can measure, mark and plan now, while a trained grown-up or the store cuts and drills.
+
+## How It's Best Learned
+1. Measure one thing three times and compare the numbers.
+2. Draw a small shelf with all sizes, also the thickness of the boards.
+3. Write a cut list that a stranger could use.
+4. Add 1/8 inch for each cut.
+5. Build it from cardboard first. Does everything fit?
+6. Measure both diagonals: equal means square.
+
+Use a hand saw only with a grown-up beside you, who picks and clamps the wood and starts the cut. Your other hand stays well away from the line. Both of you wear eye protection. Power saws, drills and loose blades are for trained grown-ups only, and you are in another room. No work on old painted wood, since it may hold lead.
+
+Stuck? Say each size aloud with its unit and point at it on the drawing.
 
 ## Questions
 
 ```yaml
-- question: "You're cutting a board and have marked a pencil line exactly where you want the board to end. Where should the blade of the saw be positioned relative to that line?"
+- question: "Your pencil line marks the exact end of the piece that you keep. Where does the saw go?"
   type: multiple-choice
   options:
-    - "Centered exactly on the pencil line, so the cut is precise"
-    - "On the waste side of the line, so the kerf removes material you don't need"
-    - "On the finished side of the line, to preserve the marked length exactly"
-    - "It doesn't matter as long as you follow the line closely"
-  answer: 1
-  explanation: "The saw blade has thickness — the 'kerf' — which removes a small strip of material. If you center the blade on your line or cut into the finished side, you end up with a piece shorter than intended by the width of the kerf. By positioning the blade on the waste side, the kerf eats into the scrap and your finished piece retains its full marked length."
-
-- question: "You're building a bookshelf and need to attach a shelf to a vertical side panel. Which approach gives the strongest, most durable joint?"
-  type: multiple-choice
-  options:
-    - "Nails alone — they penetrate deeper and create more surface contact"
-    - "Wood glue alone — the surface bond is stronger than mechanical fasteners"
-    - "Screws through pilot holes plus wood glue — both mechanical grip and surface bond"
-    - "Screws without pilot holes — the thread creates a tighter grip if forced in directly"
+    - "Right on the middle of the line"
+    - "On the side of the piece you keep"
+    - "On the side that is waste"
+    - "On any side, if the cut is straight"
   answer: 2
-  explanation: "Screws provide mechanical grip through their threads, while wood glue bonds the surfaces. Used together, they create a joint stronger than either alone — stronger than the wood itself. Driving screws without pilot holes into hardwood risks splitting the grain, which destroys the joint. Nails lack the thread's grip, making them better for trim and sheathing than structural shelving."
+  explanation: "The blade turns a strip of wood to dust, often about 1/8 inch. On the waste side that strip costs you nothing. In the middle, half of it is missing from your piece."
 
-- question: "Driving a screw into a pre-drilled pilot hole prevents wood from splitting."
-  type: true-false
-  answer: true
-  explanation: "Wood can split along its grain when a screw is forced in without a pilot hole because the screw displaces material rather than cutting through it. A pilot hole slightly narrower than the screw's diameter provides a path for the threads to engage without stressing the surrounding wood. Pilot holes are especially important in hardwoods and near the ends of boards, where splitting is most likely."
+- question: "A shelf board is to be fixed to a side board. Which joint holds best?"
+  type: multiple-choice
+  options:
+    - "Glue and screws in pilot holes"
+    - "Nails alone, driven in very fast"
+    - "Screws forced in close to the end"
+    - "Glue spread on old, dusty paint"
+  answer: 0
+  explanation: "Glue joins the faces, and screws pull them together and hold when something tugs. Without a pilot hole the end can split. Glue on paint holds only as well as the paint. A grown-up drills."
 
-- question: "Wood glue provides the primary structural strength in a glued joint; mechanical fasteners like screws are mainly used to hold pieces in position while the glue dries."
+- question: "Three pieces of 16 inches can be cut from a board of 48 inches."
   type: true-false
   answer: false
-  explanation: "While fasteners do hold pieces in place during drying, their role is not merely temporary. Screws add their own permanent mechanical grip independent of the glue. Together, the combination creates a joint stronger than either alone — glue bonds the full surface area while fasteners resist forces that could peel or pull the joint apart."
+  explanation: "3 × 16 = 48, but two cuts take about 1/8 inch each. So 1/4 inch is missing, and the last piece is short."
 
-- question: "Why does the carpenter's maxim 'measure twice, cut once' exist, and what specific property of cutting makes it necessary?"
+- question: "If both diagonals of a box with equal opposite sides are the same, its corners are square."
+  type: true-false
+  answer: true
+  explanation: "That is why builders measure from corner to corner before the glue sets. If one diagonal is longer, a gentle push on that corner helps."
+
+- question: "Why do carpenters say “measure twice, cut once”? Is there a mistake that measuring twice does not catch?"
   type: short-answer
-  answer: "Cutting is irreversible — a board cut too short cannot be lengthened. The maxim exists because re-measuring takes seconds while wasting material or starting over is costly. The physical constraint is that material removal is one-directional: you can always remove more but never put it back."
-  explanation: "This is the key asymmetry in carpentry. Marking, fitting, and fastening are all adjustable or reversible, but a cut removes material permanently. Double-checking the measurement before cutting is the cheapest quality control step available. The same principle applies to drilling holes, routing edges, and any other material-removal process."
+  answer: "A cut cannot be undone, and a second look costs seconds. It does not catch a wrong plan: if the thickness of the side boards was forgotten, you measure the wrong number twice."
+  explanation: "A check finds slips of the hand. A wrong idea needs another check, such as a model of cardboard or a dry fit."
 ```
 
 ## Explainer
 
-Basic carpentry builds directly on the hand tool knowledge you already have — hammers, chisels, squares, and tape measures — but applies them toward a goal: shaping and joining wood pieces to create something functional. The core sequence of any carpentry task follows the same order: measure, mark, cut, fit, fasten. Skipping or rushing any step creates compounding error. A piece cut 1/8 inch too short cannot be un-cut; a hole driven in the wrong spot must be filled or hidden. The carpenter's maxim "measure twice, cut once" is not caution for caution's sake — it is the cheapest form of quality control.
+Building with wood goes in five steps: measure, mark, cut, fit and fasten. Each step rests on the one before. So a slip at the start travels to the end.
 
-**Measurement** in carpentry uses the standard units you already know, but precision matters more than in casual measurement. A tape measure should be hooked onto the end of a board or butted against a fence, not held in mid-air. Marking should use a sharp pencil and a **square** (a tool you know from angle basics) to draw lines perpendicular or parallel to the board's edge. The square tells you if your cut line is truly 90 degrees — and a 90-degree cut is the difference between pieces that join flush and pieces with visible gaps.
+**Measure.** Hook the tape on a clean, straight end. Pull it tight and read it twice. Write the number down with its unit.
 
-**Cutting** is where most beginners struggle. A hand saw cuts on the push or pull stroke depending on type; the key is to let the saw do the work rather than forcing it, and to keep the blade aligned with your marked line throughout the cut. Cut on the *waste* side of the line — the side you don't need — so the thickness of the saw blade (the **kerf**) comes out of the scrap, not your finished piece. With a hand saw, clamp the board and never hold it with your hand or knee, keep your other hand well away from the line, and wear eye protection. A circular saw is not learned from a page: it can kick back at the user and take off fingers. Learn it in person from someone trained, with the saw's manual: upper guard and self-closing lower guard in place and never tied back, eye and face protection, hands out of the line of cut, and the wood supported. For the projects here a hand saw is enough, or the store cuts the board.
+**Mark.** Use a sharp pencil and a square, which gives a true right angle. Put an X on the waste side of the line.
 
-**Fastening** joins the pieces permanently. Keep the eye protection on for drilling and nailing, clamp the pieces, and keep your free hand out of the path of the drill or screw tip. Do not saw, sand or drill old painted wood: it may hold lead. Before you fasten anything to a wall, find out where wires and pipes run. Screws hold better than nails for most structural applications because the thread creates a mechanical grip — driving a screw into a pilot hole (a small pre-drilled hole slightly narrower than the screw) prevents wood from splitting and gives a much cleaner result. Nails are faster for trim and sheathing work where pure strength matters less. **Wood glue** adds surface-to-surface bond strength and, when used with mechanical fasteners, creates joints stronger than the wood itself. The glue needs clamping pressure while it dries — typically 30 to 60 minutes for initial set. The combination of glue plus screws or nails is standard practice for joints that need to last.
+**Cut.** A saw turns a thin strip of wood into dust. That strip is the kerf, often about 1/8 inch. So the cut goes on the waste side, and your plan counts the dust.
+
+**Fit.** Put the parts together without glue first. Measure both diagonals of a box. With equal opposite sides, equal diagonals mean square corners.
+
+**Fasten.** A thin pilot hole keeps wood from splitting. Glue holds broad faces together. A brace keeps a frame from leaning.
+
+Why so much care before the saw? A cut cannot be undone. A mark can be erased, but a short board stays short. So a second look costs seconds and can save a whole board.
+
+**A worked example.** A shelf unit is 30 inches wide outside. Each side board is 3/4 inch thick. So a shelf between them is 30 − 1 1/2 = 28 1/2 inches. Three shelves need 3 × 28 1/2 = 85 1/2 inches. Three cuts take 3/8 inch, so together that is 85 7/8. One board of 96 inches is enough, and 10 1/8 inches are left. Shelves of 30 inches, the first idea, would not have gone between the sides.
+
+Your part is to plan, measure, mark and build a model of cardboard.
+
+Use a hand saw only with a grown-up beside you, who picks and clamps the wood and starts the cut. Your other hand stays well away from the line. Both of you wear eye protection.
+
+Power saws and drills are for trained grown-ups only. Guards stay on, and you are in another room while they run.
+
+No sawing, sanding or drilling of old painted wood, since it may hold lead. Wires and pipes run inside walls, so a grown-up finds them before any hole.

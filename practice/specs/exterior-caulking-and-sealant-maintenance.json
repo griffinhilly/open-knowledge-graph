@@ -1,0 +1,835 @@
+{
+ "topic": "exterior-caulking-and-sealant-maintenance",
+ "learner": "self",
+ "understand": {
+  "shell": "the outside wall is a shell; its joints open and close with heat and cold",
+  "wear": "sun, movement and water wear a sealant out; the sunny side and the places under water flow go first",
+  "open": "some openings are there to let water, air or gas out, and stay open",
+  "cause": "when wood is soft or a wall bulges, sealant only hides the trouble",
+  "round": "one slow walk on the ground, once a year, in dry weather, with photos from the same spots",
+  "who": "you look from the ground and write; ladders, blades and sealant are for a grown-up; higher joints are for a professional"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells joints to seal, openings that stay open and faults that need a professional"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "gives the reason why outside joints fail and what to do in which order"
+  },
+  "round": {
+   "claim": "produce",
+   "does": "puts an outside inspection and repair in order"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "ranks findings from a walk around a house and defends the order"
+  }
+ },
+ "errors": {
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way around",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "seal-leave-or-call",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "out",
+    "groups": {
+     "s": "a grown-up seals it",
+     "o": "it stays open",
+     "c": "a professional looks first"
+    },
+    "items": [
+     {
+      "t": "thin gap where the siding meets the window trim, wood hard and dry",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "crack along the side trim of the front door",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "ring-shaped gap around the outdoor faucet where its pipe leaves the wall",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "old bead between brick and door frame that pulled away from the brick",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "hole left where a cable of the old antenna went through, cable gone",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "gap between corner board and siding, as thin as a coin",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "split in the bead around the plate of an outdoor faucet",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "joint between a wooden step and the wall, open since summer",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "missing bit of sealant beside a ground-floor window, at the side",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "crack between the mail slot frame and the door panel",
+      "g": "s",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "small holes at the bottom edge of a window frame",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "narrow open slots in the lowest row of bricks",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "hood with flaps where the dryer blows out",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "metal pipe from a gas furnace in the wall",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "grille under the edge of the roof",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "outlet of the bathroom fan",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "gap under the lowest board of the siding",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "plastic pipe near the ground that takes in air for the water heater",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "grille of the kitchen fan on the outside wall",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "end of a small pipe that drips when the air conditioner runs",
+      "g": "o",
+      "e": {
+       "s": "more-is-better",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "gap by the window sill, and a pencil sinks into the wood",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "crack that climbs the brick like stairs and has grown since May",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "gap over a door that is wider at one end each month",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "brown water that runs out of a wall joint after rain",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "joint at the chimney that has opened, high on the roof",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "sealant that bulges out, with a damp, swollen board beside it",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "open seam beside the electric meter, with a loose wire",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "ants with wings that crawl out of a joint in wooden trim",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "wall that leans out next to an opened joint",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "joint in a brick wall where whole bricks have come loose",
+      "g": "c",
+      "e": {
+       "s": "treats-the-sign",
+       "o": "waits-too-long"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-outside",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "outs",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A metal pipe goes through a brick wall. Stiff caulk around it cracked in its second winter.",
+      "a": "Pipe and brick shrink differently",
+      "no": {
+       "The rain was too cold": "does-not-know-it-yet",
+       "The caulk was painted": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The bead on the south wall is cracked. The same bead on the north wall is fine.",
+      "a": "More sun on the south side",
+      "no": {
+       "More rain on it": "does-not-know-it-yet",
+       "A better tube up north": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In January a gap is 1/4 inch wide. In July the same gap is 1/8 inch wide.",
+      "a": "It must stretch and squeeze",
+      "no": {
+       "It must be as hard as stone to hold the wall together": "more-is-better",
+       "It is needed only in winter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A helper wants to “close every hole in the wall before winter”.",
+      "a": "The furnace exhaust",
+      "no": {
+       "The gap beside the front door trim": "mixes-up-near-ones",
+       "The old cable hole": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "It rained this morning. The sun is out at noon, and the brick looks dry.",
+      "a": "Brick can still be wet inside",
+      "no": {
+       "Sun spoils all sealant": "old-rule",
+       "Brick has to be cold first": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A window leaks. Somebody seals the top, the sides and the bottom drain holes. It leaks more.",
+      "a": "Closing the drain holes",
+      "no": {
+       "Sealing the top before the two sides were done": "does-not-know-it-yet",
+       "Using too little sealant": "more-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The house is from 1961. Old caulk hangs off a window. You are 13.",
+      "a": "Leave it alone and show a grown-up",
+      "no": {
+       "Pull off the loose bits": "does-too-much",
+       "Sand the edge smooth": "does-too-much"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "From the ground you see a gap above the second-floor window.",
+      "a": "A professional with the right ladder",
+      "no": {
+       "The tallest one, on a chair": "stays-in-danger",
+       "Nobody, high gaps do not leak": "waits-too-long"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two joints are open: one under a roof edge that pours water on it, one under a deep porch.",
+      "a": "The one under the roof edge",
+      "no": {
+       "The one under the porch, because it is easier to reach": "goes-by-the-look",
+       "Both the same, a gap is a gap": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A photo from 2024 and one from 2026 were taken from the same spot.",
+      "a": "Then a change in the photo is a real change",
+      "no": {
+       "Then the photos look good on a wall": "goes-by-the-look",
+       "Then the camera needs less light": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The label: “Apply above 40°F, surface dry, no rain for 24 hours.” Saturday: 52°F, rain on Sunday at noon. It is Saturday, 3 in the afternoon.",
+      "a": "No, rain comes after 21 hours",
+      "no": {
+       "Yes, 52 is warmer than 40 and today is dry": "wrong-number",
+       "Yes, if the bead is thick": "more-is-better"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A painter wants to paint the trim and the joint in one color.",
+      "a": "“Paintable after 7 days”",
+      "no": {
+       "“Made for people who care about their home”": "goes-by-the-look",
+       "“New: now with a red cap”": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Sealant around an outdoor faucet fails each spring. The faucet wobbles in the wall.",
+      "a": "Fasten the faucet in the wall",
+      "no": {
+       "Use two beads": "more-is-better",
+       "Seal it in fall instead": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A neighbor filled the slots in the lowest brick row. Two years later the wall is damp inside.",
+      "a": "To let water out",
+      "no": {
+       "To give bees and spiders a dry place to live": "does-not-know-it-yet",
+       "To save bricks": "goes-by-price"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A carpenter says: “First the rotten sill, then the sealant.”",
+      "a": "Sealant needs firm, dry wood to hold on to",
+      "no": {
+       "Sealant is more expensive than wood": "goes-by-price",
+       "The carpenter wants the bigger bill": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The walk around the house takes 20 minutes, once a year.",
+      "a": "A dry day in early fall",
+      "no": {
+       "The first night of hard frost": "waits-too-long",
+       "A day with strong wind and rain": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Water stains show on the wall inside, below a window. The outside bead looks whole.",
+      "a": "The water may come in higher up",
+      "no": {
+       "The stain is old paint": "jumps-to-the-end",
+       "The bead is surely broken inside": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A bead has pulled off the brick by the width of a sheet of paper.",
+      "a": "Yes, water creeps into thin gaps",
+      "no": {
+       "No, only gaps as wide as a finger let water in": "old-rule",
+       "Only if the bead is white": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The gap around a pipe is 1 inch wide.",
+      "a": "It would sag and shrink",
+      "no": {
+       "It would make the pipe too heavy for the wall": "does-not-know-it-yet",
+       "Sealant is not allowed outside": "old-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Total for the joints of a small house: 5 tubes at 8 dollars and 4 hours of work at 45 dollars.",
+      "a": "About 18 percent",
+      "no": {
+       "About 80 percent, since the tubes cost so much": "wrong-number",
+       "Exactly half": "wrong-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You find 12 gaps on the walk. Three are under water flow, two are high up, seven are dry.",
+      "a": "By where the water goes",
+      "no": {
+       "By the order in which you happened to find them": "does-not-know-it-yet",
+       "By color, from light to dark": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A tall ladder leans on the wall. “Just hold it for me,” says a cousin. You are 12.",
+      "a": "No; nobody stays under a ladder",
+      "no": {
+       "Yes, if you stand on the lowest step to weigh it down": "stays-in-danger",
+       "Yes, with one hand": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“We sealed it in spring, so we can skip this year's look.”",
+      "a": "A joint nobody noticed then",
+      "no": {
+       "Nothing at all, because sealant lasts for twenty years": "old-rule",
+       "Only the color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You live in a rented apartment. Rain comes in at the window frame.",
+      "a": "Photo, date, note to the landlord",
+      "no": {
+       "A tube of your own from the nearest store": "does-too-much",
+       "A towel on the sill until spring": "treats-the-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "walk-and-mend",
+   "can": "round",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "You choose a dry, light day.",
+       "You start at the front door and stay on the ground.",
+       "You look at each side from bottom to top.",
+       "You take a photo of each finding.",
+       "You sort the findings by how much water hits them.",
+       "A grown-up decides who does the work."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "The label is read.",
+       "The old bead is taken out.",
+       "The joint is cleaned.",
+       "The joint dries.",
+       "The new bead is laid.",
+       "The bead is smoothed."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "Sun makes the bead stiff.",
+       "A cold night pulls the joint open.",
+       "The bead lets go at one edge.",
+       "Rain runs in behind it.",
+       "The wood stays wet for months.",
+       "A pencil sinks into the sill."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "rank-the-findings",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "notes": "a) bead split beside a window under a deep porch; b) bead gone below a roof corner that pours in rain; c) exhaust pipe of the furnace half covered by a bush",
+      "key": "c first: a grown-up calls a heating professional and clears the bush, since blocked exhaust can poison people. Then b, because water runs in. Then a"
+     },
+     {
+      "notes": "a) soft, dark sill on the north side; b) gap at the door trim, wood hard; c) yellow bead, both edges tight",
+      "key": "a first: a carpenter looks before anybody seals. Then b, by a grown-up on a dry day. c is only written down with its date"
+     },
+     {
+      "notes": "a) gap by the second-floor window; b) old, crumbling putty, house from 1940; c) drain holes in a window frame filled with paint",
+      "key": "b is not touched until it is tested. a is for a professional. c has to be freed, also only after the paint test. The test comes first for all three"
+     },
+     {
+      "notes": "a) crack in the brick like stairs, wider than last year; b) old cable hole; c) loose outdoor faucet",
+      "key": "a first: an engineer. Then c, because it opens its joint each time somebody uses it. b is quick work for a grown-up"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "these are notes from a walk around a house, made from the ground: {notes}",
+   "ask": "number the notes from most to least urgent | write beside each: who does it, and what has to be known first | give one reason for your number one | compare: {key}",
+   "watch": [
+    {
+     "see": "If danger to people stands before water, and water before looks",
+     "means": "That order holds for most houses.",
+     "next": "Test it on another set of notes."
+    },
+    {
+     "see": "If you put the easiest job first",
+     "means": "It feels good, and the wall stays wet.",
+     "next": "Ask what gets worse by itself."
+    },
+    {
+     "see": "If you gave the high or the old joint to yourself",
+     "means": "Those are not jobs for a beginner.",
+     "next": "Write who is trained for it."
+    },
+    {
+     "see": "If your order differs and you have a reason",
+     "means": "Two good lists can differ in the lower places.",
+     "next": "Say what fact would settle it."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | on a real walk you stay on the ground, touch no wire, pipe or old paint, and keep away from a leaning wall"
+  }
+ ],
+ "left_out": {
+  "work on ladders and with blades": "grown-up or professional",
+  "choosing a tube indoors": "in caulk-selection-and-application; reading a failed bead: in sealant-selection-and-application-basics"
+ },
+ "lines": {
+  "out": "A place on the outside of a newer home. What belongs there?",
+  "out.s": "two fixed parts meet there, the gap lets rain in, and nothing has to get out",
+  "out.o": "something has to get out here: water, damp air or exhaust gas",
+  "out.c": "the gap is only a sign; sealant would hide a bigger fault",
+  "out.w1": "two fixed parts, rain blows in",
+  "out.w2": "it can be reached from the ground, and nothing leaves there",
+  "out.w3": "the pipe is cold, and water could run in",
+  "out.w4": "the joint still needs a seal, and the wall is sound",
+  "out.w5": "nothing uses it any more",
+  "out.w6": "rain and wind come in at the side",
+  "out.w7": "the plate is fixed; water runs down the wall there",
+  "out.w8": "water that stands there would soak the wall",
+  "out.w9": "the side joint is meant to be closed",
+  "out.w10": "rain hits it, and nothing has to get out",
+  "out.w11": "rain that gets into the frame runs out there",
+  "out.w12": "they let water out from behind the brick",
+  "out.w13": "damp air and lint must leave, or they can burn",
+  "out.w14": "exhaust gas leaves here; blocked, it can poison people",
+  "out.w15": "air keeps the space below the roof dry",
+  "out.w16": "shower damp goes out here",
+  "out.w17": "water that gets behind the boards drips out",
+  "out.w18": "the flame needs that air",
+  "out.w19": "steam and grease leave here",
+  "out.w20": "it carries water away on purpose",
+  "out.w21": "soft wood is rotten; a carpenter opens it up",
+  "out.w22": "the wall is moving; an engineer looks",
+  "out.w23": "something sinks or bends",
+  "out.w24": "water is already inside, and its way in is unknown",
+  "out.w25": "roof work and hot gas are for trained people",
+  "out.w26": "water pushes from inside",
+  "out.w27": "nobody goes near; stay at least 35 feet away and call 911",
+  "out.w28": "they may live in the wood; a pest professional looks",
+  "out.w29": "that is a matter of weight, not of rain; keep away from it",
+  "out.w30": "the wall itself is failing; a mason looks, and people keep away",
+  "outs.i1": "Why did it crack?",
+  "outs.i1.why": "metal and brick change size by different amounts, and a stiff bead cannot follow",
+  "outs.i2": "What makes the difference?",
+  "outs.i2.why": "in the northern half of the world the south side gets the most sun, and sun breaks sealants down",
+  "outs.i3": "What does that tell you about the sealant?",
+  "outs.i3.why": "the joint moves all year, twice as wide in the cold",
+  "outs.i4": "Which hole shows that this is a bad rule?",
+  "outs.i4.why": "blocked exhaust can fill the home with carbon monoxide",
+  "outs.i5": "Why wait with the sealant?",
+  "outs.i5.why": "brick soaks up water; sealant on a damp surface lets go",
+  "outs.i6": "What was the mistake?",
+  "outs.i6.why": "the water that gets into the frame could no longer run out",
+  "outs.i7": "What do you do?",
+  "outs.i7.why": "dust and crumbs from old paint and caulk may hold lead or asbestos",
+  "outs.i8": "Who closes it?",
+  "outs.i8.why": "work above reach from the ground is for a professional",
+  "outs.i9": "Which is more urgent?",
+  "outs.i9.why": "the gap that gets the water does the damage",
+  "outs.i10": "Why the same spot?",
+  "outs.i10.why": "from another angle a gap can look wider or thinner",
+  "outs.i11": "Does it fit?",
+  "outs.i11.why": "from 3 in the afternoon to noon are 21 hours, less than 24",
+  "outs.i12": "Which line on the tube matters most?",
+  "outs.i12.why": "it says that paint sticks, and when",
+  "outs.i13": "What should be done first?",
+  "outs.i13.why": "no bead can hold a part that wobbles",
+  "outs.i14": "What were the slots for?",
+  "outs.i14.why": "rain gets behind brick, and the slots drain it",
+  "outs.i15": "Why in this order?",
+  "outs.i15.why": "on soft wood the bead lets go, and the rot goes on below",
+  "outs.i16": "Which time is best where winters are cold?",
+  "outs.i16.why": "there is still time and warmth for repairs before the frost",
+  "outs.i17": "What follows?",
+  "outs.i17.why": "water runs down inside a wall before it shows",
+  "outs.i18": "Is that worth a note?",
+  "outs.i18.why": "a thin gap even draws water in",
+  "outs.i19": "Why not simply fill it with sealant?",
+  "outs.i19.why": "the label names the widest joint; wider gaps need a filler behind",
+  "outs.i20": "What share is the material?",
+  "outs.i20.why": "40 of 220 dollars; 40 / 220 = 0.18",
+  "outs.i21": "How do you order the list?",
+  "outs.i21.why": "water does the damage; height decides who does the work",
+  "outs.i22": "What do you say?",
+  "outs.i22.why": "a falling person or tool hits whoever stands below; a grown-up sets the ladder up safely or a professional comes",
+  "outs.i23": "What could still have changed?",
+  "outs.i23.why": "storms, sun and settling go on, and other joints age too",
+  "outs.i24": "What helps most?",
+  "outs.i24.why": "the outside belongs to the owner's care, and dates show how often it happens",
+  "order1": "A yearly walk around the house",
+  "order1.why": "look at everything first, sort then, and decide last",
+  "order2": "A grown-up renews a joint on a newer home",
+  "order2.why": "dry comes after clean, and smoothing must be done before a skin forms",
+  "order3": "How a bad joint rots a wall",
+  "order3.why": "each step makes the next one possible; a yearly look can stop it in the middle"
+ },
+ "sources": [
+  "https://pubs.ext.vt.edu/2908/2908-9017/2908-9017.html",
+  "https://nachi.org/life-expectancy.htm",
+  "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Carbon-Monoxide-Questions-and-Answers (from SAFETY-FACTS.md)",
+  "from memory, please check: drain slots in brick, south side in the northern half of the world"
+ ]
+}

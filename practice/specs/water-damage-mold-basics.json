@@ -1,0 +1,742 @@
+{
+ "topic": "water-damage-mold-basics",
+ "learner": "self",
+ "understand": {
+  "clock": "dry wet things within 24 to 48 hours, and mold mostly does not start",
+  "order": "people first, then stop the water, then dry, then clean, then repair",
+  "who": "under about 10 square feet a healthy, protected grown-up can often clean a hard surface; more than that, sewage, or mold in walls: a professional; you keep away",
+  "dead": "killing mold is not enough: dead mold can still make people ill, so it is taken away; paint does not solve it",
+  "bleach": "bleach is no routine cure and is never mixed with anything"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "decides whether drying, a protected grown-up or a professional fits"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "puts the steps in order and finds the mistake in a plan"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "writes a plan for the first two days with who does what"
+  },
+  "myth": {
+   "claim": "transfer",
+   "does": "answers a wrong tip about mold with a reason and a better step"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-handles-this",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mold",
+    "groups": {
+     "d": "no mold yet: grown-ups dry it fast",
+     "g": "a healthy grown-up with N95, gloves and goggles",
+     "p": "a professional"
+    },
+    "items": [
+     {
+      "t": "a glass of water tipped over on the rug a minute ago",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "clean rain blew in at the window this morning, and the curtain is wet",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a clean pipe dripped on wooden shelves for an hour",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "an ice pack melted on the tiles last night and left a puddle",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a wet towel lay on the floorboards since breakfast",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a flower vase tipped over onto a mat this afternoon",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "clean tap water ran over the sink ten minutes ago",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a wet umbrella stood on the wooden floor overnight",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "bath water splashed the hall carpet an hour ago",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a plant was watered too much, and the wooden table is damp",
+      "g": "d",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "black dots in the joints of shower tiles, as large as a hand",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a gray film on a glass window at the lower edge",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a spot as big as a plate on a painted metal shelf",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "dark specks on a plastic shower curtain rail",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a thin strip on the rubber seal of a refrigerator",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "dots on glazed tiles behind the faucet, one square foot",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a patch on a plastic garden chair in the basement",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a small ring on a bathroom sink of stone",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "specks on the metal frame of a skylight that is reached from the floor",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a spot of two square feet on a tiled laundry wall",
+      "g": "g",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "mold covers a wall from door to window",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "the toilet drain came up, and the wall is moldy",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a musty smell comes out of a wall, and nothing is to be seen",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "mold in the pipes that carry the warm air",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the ceiling is soft and dark after weeks of dripping",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "moldy old filler in a house from 1960",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "river water stood in the basement for three days",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "40 square feet of mold behind a closet",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "mold is back for the third time at the same wall",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "the insulation under the roof is wet and black",
+      "g": "p",
+      "e": {
+       "d": "stays-in-danger",
+       "g": "takes-on-a-trained-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "mold-reasons",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Water runs from the ceiling onto a lamp.",
+      "a": "Out of the room, and fetch a grown-up",
+      "no": {
+       "A bucket under the lamp": "stays-in-danger",
+       "The light switch, quickly": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "The ceiling bulges like a full bag.",
+      "a": "Everybody leaves the room",
+      "no": {
+       "Poke a hole to let the water out": "takes-on-a-trained-job",
+       "Push the sofa out of the way": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "A carpet got wet with clean water on Monday at 8. Mold may start after 24 to 48 hours.",
+      "a": "Tuesday, or Wednesday morning at the latest",
+      "no": {
+       "Next Monday at 8": "counts-it-wrong",
+       "Monday at noon, or it is lost": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "“The wall is dry to the touch, so it is dry.”",
+      "a": "Inside it may still be wet",
+      "no": {
+       "Walls are never dry at all": "does-not-know-it-yet",
+       "Fingers make a dry wall wet again": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Mold on a wall was painted over in spring. In fall the paint peels.",
+      "a": "The mold and the damp are still there",
+      "no": {
+       "The paint was the wrong color": "does-not-know-it-yet",
+       "Paint always peels in the fall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "A shower wall was cleaned. The dots are back in a month.",
+      "a": "Where the damp comes from",
+      "no": {
+       "A second layer of cleaner": "more-is-better",
+       "A darker shower curtain": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "“Bleach kills it, then everything is fine.”",
+      "a": "Dead mold can still make people ill",
+      "no": {
+       "Bleach only works on white walls": "does-not-know-it-yet",
+       "Fine, if there is enough of it": "more-is-better"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A grown-up wants to mix bleach with vinegar, since both clean.",
+      "a": "Never: that makes poison gas",
+      "no": {
+       "Good, two cleaners clean better": "more-is-better",
+       "Better take twice as much vinegar": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "The moldy patch is 2 feet by 3 feet.",
+      "a": "Yes, it is 6",
+      "no": {
+       "No, it is 5 feet too long": "counts-it-wrong",
+       "No, it is 60": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "The patch is 3 feet by 5 feet.",
+      "a": "More than 10: ask a professional",
+      "no": {
+       "It is only 8, so clean it at home": "counts-it-wrong",
+       "It is thin, so size does not matter": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "The patch is small, but it came with sewage.",
+      "a": "A professional, whatever the size",
+      "no": {
+       "Small means a grown-up can do it": "one-reason-for-all",
+       "Wait until it has grown to ten": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A cousin with asthma offers to help with the cleaning.",
+      "a": "Mold is not a job for them, nor for you",
+      "no": {
+       "Yes, with a scarf over the nose": "stays-in-danger",
+       "Yes, if the window is open": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A soaked ceiling tile has gray fur on it.",
+      "a": "Trained people take it out",
+      "no": {
+       "It is washed until it is white": "more-is-better",
+       "It is turned around, fur side up": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A fan is switched on in a room with a moldy wall.",
+      "a": "It blows mold through the home",
+      "no": {
+       "It makes the wall too cold": "does-not-know-it-yet",
+       "The fan uses too much power": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "After a leak a family throws all wet things away at once. The insurer asks for proof.",
+      "a": "Photos before the clean-up",
+      "no": {
+       "The receipt for the trash bags": "does-not-know-it-yet",
+       "A list of the neighbors": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "The musty smell is strongest in a closet at an outside wall. The clothes are dry.",
+      "a": "Something hidden is damp",
+      "no": {
+       "The clothes are too old": "does-not-know-it-yet",
+       "Nothing: what is not seen is not there": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "A meter shows 65 percent damp air in the basement. The EPA says below 60, best 30 to 50.",
+      "a": "Too damp: mold can grow",
+      "no": {
+       "Too dry: water the floor": "does-not-know-it-yet",
+       "Good: it is more than 50": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A dehumidifier has collected 4 liters each day for three weeks, and it goes on.",
+      "a": "Water keeps coming in",
+      "no": {
+       "Three more machines are needed": "more-is-better",
+       "The machine makes the water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The list says: clean, dry, find the leak, photo.",
+      "a": "Photo, then find the leak",
+      "no": {
+       "Clean, then dry": "does-not-know-it-yet",
+       "Nothing: the list is right": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Two rooms got wet. One was dried the same day, the other after a week. Only one has mold.",
+      "a": "The second: it had days to grow",
+      "no": {
+       "The first: fast drying attracts it": "does-not-know-it-yet",
+       "Both must have it, since both got wet": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Somebody wants a lab to test which mold it is.",
+      "a": "Not needed if you can see it",
+      "no": {
+       "Needed before anybody may dry": "does-not-know-it-yet",
+       "Only black mold counts as mold": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "“Black mold is deadly, green mold is harmless.”",
+      "a": "The color does not tell you the danger",
+      "no": {
+       "Green mold is the deadly one": "does-not-know-it-yet",
+       "Mold has no color at all": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "You rent. Mold grows in the corner of the bedroom.",
+      "a": "A dated photo and a note to the landlord",
+      "no": {
+       "Scrape it off before anybody sees it": "takes-on-a-trained-job",
+       "A picture hung over the spot": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "You sleep in the room with the moldy corner. You cough at night, and it stops on holidays.",
+      "a": "Tell a grown-up, and ask a doctor",
+      "no": {
+       "Wait, a cough goes away alone": "goes-by-the-look",
+       "Keep the window shut at night": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-48-hours",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "Monday, 6 in the evening: a clean pipe has burst under the sink. The floor is wet, no outlet is near.",
+      "key": "water off, photos, dry until Wednesday evening, plumber"
+     },
+     {
+      "case": "Saturday morning: rain has come through the ceiling. The board sags, and there is a lamp in it.",
+      "key": "everybody out of the room, no switch, power company and grown-up, then roofer"
+     },
+     {
+      "case": "Sunday, back from a trip: the basement is wet, it smells, and dark fur grows on boxes.",
+      "key": "it is older than 48 hours: nobody clears it out alone; photos from the door, professional"
+     },
+     {
+      "case": "Tuesday night: the toilet drain has come up into the bathroom.",
+      "key": "sewage: door shut, nobody goes in, professional, whatever the size"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up case | {case}",
+   "ask": "draw a line of 48 hours | write the steps on it in order: people safe, water stopped, photos, dry, clean, repair; leave out what does not fit the case | behind each step write who: you, a grown-up, a plumber, a professional | main points: {key} | mark the hour from which mold is likely | last: write the message to the landlord or insurer in three lines: what, since when, what has been done",
+   "watch": [
+    {
+     "see": "your name stands at cleaning",
+     "means": "that is not your part",
+     "next": "you warn others, note the time and make the call list"
+    },
+    {
+     "see": "the leak comes after the drying",
+     "means": "then it gets wet again",
+     "next": "move it up"
+    },
+    {
+     "see": "the lamp is forgotten",
+     "means": "water and current are the first question",
+     "next": "put is electricity near? at the top"
+    },
+    {
+     "see": "you call it a small thing because the patch is small",
+     "means": "sewage and old houses change the answer",
+     "next": "ask what kind of water it was"
+    }
+   ],
+   "safety": "paper only | in a real case: Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power."
+  },
+  {
+   "id": "myth-poster",
+   "can": "myth",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tip": "Spray bleach on it, and it is gone for good.",
+      "true": "dead mold still bothers people, and the damp is still there"
+     },
+     {
+      "tip": "Paint over it with the thick white paint.",
+      "true": "the paint peels, and the mold grows on below"
+     },
+     {
+      "tip": "Mix two cleaners, then it works twice as well.",
+      "true": "bleach with another cleaner can make poison gas"
+     },
+     {
+      "tip": "It is only a bit of black in the corner, everybody has that.",
+      "true": "it shows that something stays damp; people with asthma suffer first"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a tip from a video | “{tip}”",
+   "ask": "make a small poster: the tip in a gray box | below it why people believe it | then the fact: {true} | then the better step, and who does it | cut it to forty words | test: would somebody who trusts the video read on? | last: which official page would you print at the bottom? (the EPA or CDC page on mold, or the health office of your country)",
+   "watch": [
+    {
+     "see": "the poster repeats the myth in big letters",
+     "means": "people remember what is big",
+     "next": "make the fact the largest line"
+    },
+    {
+     "see": "it makes fun of people",
+     "means": "nobody learns from being laughed at",
+     "next": "say why the tip sounds good"
+    },
+    {
+     "see": "the better step has no person",
+     "means": "somebody will do it with bare hands",
+     "next": "write who: a protected grown-up, a professional"
+    }
+   ],
+   "safety": "words only; nobody tries out a tip; never mix bleach or any disinfectant with any other cleaner: with an acid or with ammonia bleach makes poison gas; fumes, stinging eyes or a cough: everyone out to fresh air at once, then Poison Help 1-800-222-1222, or 911 if breathing is hard"
+  }
+ ],
+ "left_out": {
+  "how water gets in": "moisture-intrusion-identification-and-sources",
+  "cleaning mold": "grown-ups and professionals; you do not take part"
+ },
+ "sources": [
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened: 24 to 48 hours, 10 square feet, bleach not routine, porous things may have to go, no paint over mold, humidity below 60 percent, best 30 to 50)",
+  "https://www.cdc.gov/mold-health/about/clean-up.html (opened: who should not clean, N95, gloves, goggles, never mix bleach)",
+  "practice/SAFETY-FACTS.md: flooded room, mixed cleaners, possible asbestos, old paint"
+ ],
+ "lines": {
+  "mold": "what fits this case? You keep away in each of them.",
+  "mold.d": "it has been wet for less than two days, and the water was clean",
+  "mold.g": "the patch is small, on a hard surface, and nothing hides behind it",
+  "mold.p": "it is large, dirty, hidden, or in material that may hold lead or asbestos",
+  "mold.w1": "sewage carries germs, whatever the size",
+  "mold.w2": "the fan would blow it through the home",
+  "mold.w3": "old filler can hold asbestos, old paint lead",
+  "step.q1": "what comes first?",
+  "step.q1.why": "Water and electricity can kill. Nobody steps in, and the power company cuts the power.",
+  "step.q2": "what comes first?",
+  "step.q2.why": "Water is heavy, and the board can come down without warning.",
+  "step.q3": "until when should it be dry?",
+  "step.q3.why": "24 hours lead to Tuesday, 48 to Wednesday.",
+  "step.q4": "what is wrong?",
+  "step.q4.why": "The surface dries first. A repairer checks inside with a meter before closing or painting.",
+  "step.q5": "why?",
+  "step.q5.why": "Paint hides mold for a while. First the water is stopped, then the mold is removed.",
+  "step.q6": "what was left out?",
+  "step.q6.why": "Cleaning takes away what grew. If the wall stays damp, it grows again.",
+  "step.q7": "what does the EPA say?",
+  "step.q7.why": "Killing is not removing. The agency does not advise bleach as a routine.",
+  "step.q8": "what do you say?",
+  "step.q8.why": "Bleach is never mixed with any other cleaner. Fumes: everybody out to fresh air.",
+  "step.q9": "is it under the EPA's 10 square feet?",
+  "step.q9.why": "2 times 3 is 6. Size is one question; what lies under it and who cleans are two more.",
+  "step.q10": "what follows?",
+  "step.q10.why": "3 times 5 is 15 square feet.",
+  "step.q11": "what follows?",
+  "step.q11.why": "Two rules meet, and the stricter one wins.",
+  "step.q12": "what is right?",
+  "step.q12.why": "People with asthma, allergies or a weak immune system stay away, and so do children.",
+  "step.q13": "what happens to it?",
+  "step.q13.why": "Mold grows into soft material. Washing does not reach it.",
+  "step.q14": "what is the danger?",
+  "step.q14.why": "Air helps to dry clean water early. Once mold is there, it spreads it.",
+  "step.q15": "what was missing?",
+  "step.q15.why": "Dated photos show what was wet and how far it went.",
+  "step.q16": "what is a good guess?",
+  "step.q16.why": "Smell is a sign without a picture. A grown-up looks for the source.",
+  "step.q17": "what does that mean?",
+  "step.q17.why": "A grown-up finds the source, airs or uses a dehumidifier.",
+  "step.q18": "what does this tell you?",
+  "step.q18.why": "Drying does not end while the source is open.",
+  "step.q19": "what belongs at the front?",
+  "step.q19.why": "First the record, then the source. Drying and cleaning only last after that.",
+  "step.q20": "which, and why?",
+  "step.q20.why": "Time is the thing you can change most easily.",
+  "step.q21": "what does the EPA say in most cases?",
+  "step.q21.why": "Any visible mold is removed and its water stopped. The color does not say how harmful it is.",
+  "step.q22": "what is wrong?",
+  "step.q22.why": "Every kind can bother people. Size, place and who lives there matter more.",
+  "step.q23": "what helps most?",
+  "step.q23.why": "Tell a grown-up. The source may lie in a wall or roof that belongs to the owner.",
+  "step.q24": "what do you do?",
+  "step.q24.why": "A cough that comes with a place is a useful clue. Sleep somewhere else until it is solved."
+ }
+}

@@ -1,0 +1,1076 @@
+{
+ "topic": "basic-nutrition-fundamentals",
+ "learner": "self",
+ "understand": {
+  "jobs": "food does three jobs: gives energy, gives material to build and repair, and helps the body run",
+  "macros": "carbohydrates, fat and protein: the body needs all three in large amounts",
+  "micros": "vitamins and minerals: small amounts, large effect; water and fiber count too",
+  "variety": "no single food has everything; many kinds of food over some days fill the gaps",
+  "calorie": "a calorie is a unit of energy, as an inch is a unit of length; it says nothing about good or bad",
+  "nogood": "no food is good or bad, and nobody is good or bad for eating it",
+  "words": "natural, organic or light say how something was made or one thing about it, not whether it is right for you",
+  "person": "needs differ: age, growth, sport, illness, faith, allergy, money; a doctor or dietitian answers personal questions",
+  "more": "food is also taste, family, feast and comfort"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "says which job a part of food does"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tells a fact from a judgment and from an ad"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "finds the weak step in a claim about food"
+  },
+  "teach": {
+   "claim": "produce",
+   "does": "explains variety to somebody"
+  }
+ },
+ "errors": {
+  "one-job-only": {
+   "looks": "gives each food one job",
+   "suggests": "lists often show it that way",
+   "next": "most foods do several jobs; ask which one is meant here"
+  },
+  "good-food-bad-food": {
+   "looks": "calls a food or a person good or bad",
+   "suggests": "one hears it every day",
+   "next": "ask: what does the food do? leave good and bad out"
+  },
+  "believes-the-label": {
+   "looks": "lets a word on the pack decide",
+   "suggests": "the word is large and green",
+   "next": "ask: what exactly does it say, and what does it leave out?"
+  },
+  "one-food-does-it-all": {
+   "looks": "thinks that one food or pill is enough",
+   "suggests": "super words promise it",
+   "next": "ask what this food does not have"
+  },
+  "one-rule-for-all": {
+   "looks": "makes one rule for everybody",
+   "suggests": "rules feel safe",
+   "next": "think of a baby, a runner and somebody with an allergy"
+  },
+  "one-story-as-proof": {
+   "looks": "takes one person’s story as proof",
+   "suggests": "stories stick",
+   "next": "ask: how many people, compared with whom?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-jobs",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "e": "energy to move, think and keep warm",
+     "b": "material to build and repair",
+     "r": "helps the body run and protects it"
+    },
+    "items": [
+     {
+      "t": "Starch in rice becomes sugar, and the muscles use it.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The brain runs mostly on sugar from the blood.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Fat stored in the body keeps you going overnight.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A runner eats bread before a long race.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Even asleep, the heart needs fuel to beat.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Shivering uses up fuel and makes heat.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Oats at breakfast feed the muscles on a walk.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Calories measure this.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A hummingbird drinks sugar water all day to hover.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Sugar in fruit is ready for use soon after eating.",
+      "g": "e",
+      "e": {
+       "b": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Protein from beans becomes part of a muscle.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Calcium goes into bones and teeth.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A cut closes with new skin made from protein.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Hair and nails grow from protein.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The skin of every cell holds fat.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Teens grow taller, and their bones need minerals.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "After a break, new bone fills the gap.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Eggs, tofu or lentils give the parts for new muscle.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Iron becomes part of new red blood cells.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Water makes up more than half of the body.",
+      "g": "b",
+      "e": {
+       "e": "one-job-only",
+       "r": "one-job-only"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Vitamin D helps the body take up calcium.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Fiber keeps the gut moving.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Water carries heat out as sweat.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Vitamin K helps blood to clot.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Vitamin A helps the eyes in dim light.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Vitamin C helps wounds to heal.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Fat in a meal helps the body take up vitamins A, D, E and K.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "B vitamins help to turn food into fuel.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Sodium and potassium let nerves send signals.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Iodine lets a gland in the neck make its hormones.",
+      "g": "r",
+      "e": {
+       "e": "one-job-only",
+       "b": "one-job-only"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-judgment-or-ad",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "f": "a fact that one can check",
+     "j": "a judgment about food or people",
+     "a": "an ad word that promises without saying much"
+    },
+    "items": [
+     {
+      "t": "Oranges contain vitamin C.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Lentils contain protein and iron.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "One slice has 3 grams of fiber.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The pack lists sugar as the first ingredient.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The body cannot make vitamin C.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Milk can make some people ill.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Spinach has almost no vitamin B12.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Whole wheat has more fiber than white flour.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "This drink contains caffeine.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The label says organic, so growing rules were checked.",
+      "g": "f",
+      "e": {
+       "j": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Chips are bad.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "I was good today, I only had salad.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Nobody should eat like that.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Cake is a sin.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Real athletes eat meat.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Their lunch is weird.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "You have to earn your dessert.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "White rice is trash.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Healthy people do not eat candy.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "She has no discipline with food.",
+      "g": "j",
+      "e": {
+       "f": "good-food-bad-food",
+       "a": "believes-the-label"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Superfood power for your day!",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Detox your body with this tea.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Naturally delicious goodness.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Clean eating made easy.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Boosts your inner balance.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The smart snack.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Feel the energy of nature.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Guilt-free cookies!",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Doctors love it.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The secret of happy families.",
+      "g": "a",
+      "e": {
+       "f": "believes-the-label",
+       "j": "good-food-bad-food"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-weak-step",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "weak",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Spinach is full of vitamins. So I will eat only spinach.”",
+      "a": "no single food has everything",
+      "no": {
+       "spinach has no vitamins in it at all": "believes-the-label",
+       "one should eat only kale": "one-food-does-it-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Fat gives a lot of energy. So the body does not need it.”",
+      "a": "cells, hormones, some vitamins",
+      "no": {
+       "only for storing energy": "good-food-bad-food",
+       "only for keeping warm": "one-job-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“My cousin stopped eating bread and got better at math.”",
+      "a": "a comparison with many people",
+      "no": {
+       "the name of the bread": "one-story-as-proof",
+       "a second cousin who did it as well": "one-story-as-proof"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“It says natural, so I can eat as much as I like of these pills.”",
+      "a": "natural does not mean harmless",
+      "no": {
+       "pills can never be natural things": "believes-the-label",
+       "nothing, plants cannot harm": "believes-the-label"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A cereal box says: with added vitamins!",
+      "a": "what else is in it",
+      "no": {
+       "that vitamins were added": "believes-the-label",
+       "that it is a cereal": "believes-the-label"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“This food has many calories, so it is bad.”",
+      "a": "a unit of energy",
+      "no": {
+       "a kind of fat": "good-food-bad-food",
+       "a kind of poison": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tariq eats no meat, for his faith. A classmate says he cannot get protein.",
+      "a": "beans, lentils, tofu, eggs and nuts have it",
+      "no": {
+       "he needs none": "one-rule-for-all",
+       "only meat has it": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A video says: “Everybody must drink this green juice at 5 in the morning.”",
+      "a": "everybody",
+      "no": {
+       "green, since it is a color": "believes-the-label",
+       "juice": "believes-the-label"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Vitamin C helps the body. So ten times as much helps ten times as much.”",
+      "a": "enough is enough",
+      "no": {
+       "vitamin C does nothing": "one-food-does-it-all",
+       "it must be twenty times": "one-food-does-it-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A coach tells a team to skip lunch before a match.",
+      "a": "muscles and brain need fuel",
+      "no": {
+       "empty muscles move much faster": "one-rule-for-all",
+       "it is fine for a week": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A label says 20% Daily Value of calcium for one serving.",
+      "a": "a fifth of a day’s guide amount",
+      "no": {
+       "a fifth of the food is calcium": "believes-the-label",
+       "you need five packs a day": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“This cookie is low in fat, so it has little sugar.”",
+      "a": "fat and sugar are two things",
+      "no": {
+       "low fat means no taste": "believes-the-label",
+       "cookies never have any fat in them": "believes-the-label"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A study of 8 people was paid for by a juice maker. It says juice makes you clever.",
+      "a": "few people, and who paid",
+      "no": {
+       "the color and the taste of the juice": "one-story-as-proof",
+       "the 8 people were too clever": "one-story-as-proof"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Eggs have no fiber, so eggs are useless.”",
+      "a": "eat them with foods that have it",
+      "no": {
+       "leave eggs out of every meal": "good-food-bad-food",
+       "eat only fiber": "one-food-does-it-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two friends eat different amounts at lunch. One grew 3 inches this year.",
+      "a": "bodies need different amounts",
+      "no": {
+       "one of them must be eating wrongly": "good-food-bad-food",
+       "both should eat the same": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Carbs are only sugar.”",
+      "a": "starch and fiber",
+      "no": {
+       "protein and fat": "one-job-only",
+       "vitamins and salt": "one-job-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ava is vegan. A page says vitamin B12 is found almost only in animal foods.",
+      "a": "foods with added B12, and ask a doctor",
+      "no": {
+       "eat more spinach for it": "one-food-does-it-all",
+       "ignore it, vitamins are small": "one-job-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A blogger sells a powder and says that food from shops has no nutrients left.",
+      "a": "who earns from this claim?",
+      "no": {
+       "how does the powder taste?": "believes-the-label",
+       "which color is it?": "believes-the-label"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Water has no calories, so the body does not need it.”",
+      "a": "energy is not the only job",
+      "no": {
+       "water does have some calories": "one-job-only",
+       "only athletes need water": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Grandma’s soup has potatoes, beans, cabbage and a little sausage.",
+      "a": "it brings many things at once",
+      "no": {
+       "the sausage makes it a bad soup": "good-food-bad-food",
+       "soup is not real food": "good-food-bad-food"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Yesterday I had no vegetables. My day was ruined.”",
+      "a": "variety counts over many days",
+      "no": {
+       "plan a perfect day for tomorrow": "good-food-bad-food",
+       "eat only vegetables now": "one-food-does-it-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Frozen peas are dead food.”",
+      "a": "any measurement",
+      "no": {
+       "the price of the peas": "believes-the-label",
+       "the color of the peas": "believes-the-label"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A friend thinks about food all day, is afraid of many foods and hides it.",
+      "a": "tell a grown-up you trust",
+      "no": {
+       "tell them what they should eat": "one-rule-for-all",
+       "keep it a secret": "one-rule-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An app gives every food a green or a red face.",
+      "a": "what each food does, and for whom",
+      "no": {
+       "nothing, colors are clear": "good-food-bad-food",
+       "the price of the food": "believes-the-label"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-missing-piece",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "rice",
+      "has": "energy, a little protein",
+      "gap": "vitamin C, much fiber, calcium",
+      "pal": "beans and tomatoes"
+     },
+     {
+      "one": "eggs",
+      "has": "protein, fat, vitamin D",
+      "gap": "fiber, vitamin C",
+      "pal": "bread and an orange"
+     },
+     {
+      "one": "spinach",
+      "has": "vitamin K, folate, fiber",
+      "gap": "energy, vitamin B12",
+      "pal": "noodles and cheese, or tofu with added B12"
+     },
+     {
+      "one": "yogurt",
+      "has": "calcium, protein",
+      "gap": "fiber, iron",
+      "pal": "oats, nuts and berries"
+     }
+    ]
+   },
+   "materials": "paper cut into strips, pencil",
+   "setup": "a character in a story says that one food is enough: {one}",
+   "ask": "write on strips what it brings: {has} | write on other strips what it leaves open: {gap} | find partners for it, for example: {pal} | lay the strips so that one can see how the gaps close | now explain in one minute, without the words good, bad, healthy or unhealthy, why people eat many things | change one partner for somebody who cannot or does not eat it",
+   "watch": [
+    {
+     "see": "when good or bad slips in",
+     "means": "these words are everywhere",
+     "next": "say what the food does instead"
+    },
+    {
+     "see": "when you think of your own plate",
+     "means": "this is about a made-up person",
+     "next": "stay with them; your food is private"
+    },
+    {
+     "see": "when you are not sure what a food contains",
+     "means": "nobody knows it all by heart",
+     "next": "look at a label or ask a library"
+    },
+    {
+     "see": "when somebody has a question about their own body",
+     "means": "a page cannot answer it",
+     "next": "a doctor or a dietitian can"
+    }
+   ],
+   "safety": "no weighing, no counting, no lists of what anybody eats | if thoughts about food or your body worry you often, tell a grown-up you trust or a doctor; it is common and there is help | a plan on paper, no tasting needed"
+  }
+ ],
+ "left_out": {
+  "calorie sums and food diaries": "left out on purpose: tracking can feed an eating disorder",
+  "body weight": "not needed here",
+  "food groups for a day": "planning-a-balanced-daily-menu",
+  "reading a whole label": "reading-nutrition-labels"
+ },
+ "sources": [
+  "https://medlineplus.gov/ency/article/002093.htm",
+  "https://medlineplus.gov/vitamins.html",
+  "https://www.fda.gov/food/nutrition-facts-label/daily-value-nutrition-and-supplement-facts-labels",
+  "https://policylab.chop.edu/node/22378",
+  "https://medlineplus.gov/eatingdisorders.html"
+ ],
+ "lines": {
+  "job": "which job is this about?",
+  "job.e": "it is about fuel",
+  "job.b": "it is about parts of the body",
+  "job.r": "it is about work inside the body",
+  "job.r1": "muscles burn sugar for work",
+  "job.r2": "thinking needs fuel all day",
+  "job.r3": "stored fat is fuel for later",
+  "job.r4": "bread brings starch, a fuel",
+  "job.r5": "the body uses energy all the time",
+  "job.r6": "muscles turn energy into warmth",
+  "job.r7": "oats bring starch",
+  "job.r8": "a calorie is a unit of energy",
+  "job.r9": "hovering needs much fuel",
+  "job.r10": "it goes into the blood and on to the cells",
+  "job.r11": "muscle is largely protein and water",
+  "job.r12": "it makes them hard",
+  "job.r13": "repair needs material",
+  "job.r14": "both are made of it",
+  "job.r15": "cells need fat for their walls",
+  "job.r16": "growing bone takes up minerals",
+  "job.r17": "bone is built from protein and minerals",
+  "job.r18": "all three bring protein",
+  "job.r19": "it is built into the blood",
+  "job.r20": "it is part of every cell",
+  "job.r21": "it helps, and is not bone itself",
+  "job.r22": "it passes through and helps on the way",
+  "job.r23": "sweating cools the body",
+  "job.r24": "a cut stops bleeding",
+  "job.r25": "the eye uses it to sense light",
+  "job.r26": "the body uses it to join the new parts",
+  "job.r27": "these four travel with fat",
+  "job.r28": "they help, and hold no fuel themselves",
+  "job.r29": "the signals run on them",
+  "job.r30": "the hormones steer the whole body",
+  "claim": "what kind of sentence is this?",
+  "claim.f": "a label, a lab or a study could show it",
+  "claim.j": "no measurement can show it, and it can hurt",
+  "claim.a": "nobody can say what exactly is promised",
+  "claim.r1": "a lab can measure it",
+  "claim.r2": "a lab can measure both",
+  "claim.r3": "it is on the label and can be tested",
+  "claim.r4": "anybody can read the list; it goes by weight",
+  "claim.r5": "experiments have shown it",
+  "claim.r6": "some cannot digest milk sugar, others are allergic",
+  "claim.r7": "plants hardly contain any",
+  "claim.r8": "the bran is still in it",
+  "claim.r9": "the amount can be measured",
+  "claim.r10": "in the US the word has rules",
+  "claim.r11": "bad is a verdict; say what they contain",
+  "claim.r12": "eating does not make anybody good",
+  "claim.r13": "it judges a person without knowing them",
+  "claim.r14": "a verdict in fun, but a verdict",
+  "claim.r15": "it says who counts as real",
+  "claim.r16": "weird means only: not mine",
+  "claim.r17": "food is no prize for good behavior",
+  "claim.r18": "a verdict on the daily food of billions",
+  "claim.r19": "it turns one food into a test",
+  "claim.r20": "it judges a person and proves nothing",
+  "claim.r21": "super has no fixed meaning",
+  "claim.r22": "which poison? it does not say",
+  "claim.r23": "three nice words, no fact",
+  "claim.r24": "clean is never explained",
+  "claim.r25": "nobody can measure that",
+  "claim.r26": "a snack cannot be smart",
+  "claim.r27": "it says nothing about what is in it",
+  "claim.r28": "it sells by hinting that cookies are a crime",
+  "claim.r29": "which doctors, and what did they test?",
+  "claim.r30": "nobody could check it",
+  "weak.i1": "where is the weak step?",
+  "weak.i1.why": "spinach has, for example, almost no vitamin B12 and little energy",
+  "weak.i2": "what does the body use fat for?",
+  "weak.i2.why": "fat is in the wall of every cell",
+  "weak.i3": "what is missing?",
+  "weak.i3.why": "many things change in one life at the same time",
+  "weak.i4": "what is wrong?",
+  "weak.i4.why": "too much of some vitamins can make you ill; ask a doctor before taking any",
+  "weak.i5": "what does it not tell you?",
+  "weak.i5.why": "the list of ingredients on the side tells more",
+  "weak.i6": "what is a calorie?",
+  "weak.i6.why": "energy is what growing, thinking and moving need",
+  "weak.i7": "which answer is right?",
+  "weak.i7.why": "many foods bring protein",
+  "weak.i8": "which word should make you careful?",
+  "weak.i8.why": "people differ, and one rule for all needs strong proof",
+  "weak.i9": "where is the weak step?",
+  "weak.i9.why": "the body leaves the rest unused, and a large amount can upset the belly",
+  "weak.i10": "what is true?",
+  "weak.i10.why": "tell a parent or another grown-up you trust: this is bad advice",
+  "weak.i11": "what does it mean?",
+  "weak.i11.why": "the guide is one number for a whole country, and people differ; other foods bring calcium too",
+  "weak.i12": "where is the weak step?",
+  "weak.i12.why": "each word on a pack is about one thing only",
+  "weak.i13": "what are the two weak points?",
+  "weak.i13.why": "it may still be true, but this does not show it",
+  "weak.i14": "what fits better?",
+  "weak.i14.why": "foods fill one another’s gaps",
+  "weak.i15": "what follows?",
+  "weak.i15.why": "hunger, growth and activity change from person to person and day to day",
+  "weak.i16": "what is left out?",
+  "weak.i16.why": "sugar, starch and fiber are all carbohydrates",
+  "weak.i17": "what is a sensible step?",
+  "weak.i17.why": "B12 is added to some plant drinks and cereals; a doctor can advise on the rest",
+  "weak.i18": "what should you ask first?",
+  "weak.i18.why": "the claim makes people buy the powder",
+  "weak.i19": "where is the weak step?",
+  "weak.i19.why": "water carries, cools and is part of every cell",
+  "weak.i20": "which statement is fair?",
+  "weak.i20.why": "energy, protein, fiber, vitamins, and a good evening",
+  "weak.i21": "what is a calmer view?",
+  "weak.i21.why": "one day changes little, and nothing has to be made up for",
+  "weak.i22": "what does the claim leave out?",
+  "weak.i22.why": "tests find that frozen vegetables keep most vitamins",
+  "weak.i23": "what helps most?",
+  "weak.i23.why": "it may be an illness that doctors can treat; it is nobody’s fault",
+  "weak.i24": "what gets lost?",
+  "weak.i24.why": "no single food has to do everything"
+ }
+}

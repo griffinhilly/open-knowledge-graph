@@ -1,0 +1,738 @@
+{
+ "topic": "pipe-insulation-freeze-protection",
+ "learner": "self",
+ "understand": {
+  "ice": "water takes about 9 percent more room as ice; the pressure in the water behind the ice splits the pipe, often somewhere else",
+  "where": "pipes at risk lie where no heat gets to: outside walls, crawl spaces, attics, garages",
+  "slow": "foam slows the loss of heat and makes none; in long, hard cold it is not enough",
+  "three": "three ways to protect: let heat reach the pipe, slow its loss, let the water move or take it out",
+  "who": "you: map, forecast, cabinet doors after poisons are moved, a thin stream if a grown-up agrees | grown-up, plumber, electrician: foam, heat cable, draining, thawing; never a flame"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "names the way in which a step protects a pipe"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why pipes burst and chooses the next step"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "measures how much room ice needs and moves the idea to a pipe"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "makes a plan for a cold night from a described home"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "heat-slow-or-move",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pipe",
+    "groups": {
+     "h": "lets heat reach the pipe",
+     "s": "slows the loss of heat",
+     "m": "moves the water or takes it out"
+    },
+    "items": [
+     {
+      "t": "open the cabinet doors under the sink at the outside wall",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "keep the home at 55 degrees Fahrenheit or more on a trip",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "an electrician puts a heat cable with a thermostat on the pipe",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "leave the bathroom door open so that warm air gets in",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "keep the heating on through the night in a hard frost",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a plumber moves the pipe to the warm side of the wall",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "do not turn the radiator off in the spare room with the pipe",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "have a safe heater built into the pump house by an electrician",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "let a bit of room air into the closet with the water meter",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "take the boxes away that stand between the radiator and the pipe",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "put a foam sleeve around the pipe in the garage",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "keep the garage door shut in the cold",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "close the gap where the wind blows on the pipe",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "set a foam cap on the outdoor faucet",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "wrap the meter box with a fitting cover",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "hang a thick curtain over the drafty window beside the pipe",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "insulate the wall between pipe and outdoors",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "choose the thicker sleeve for the coldest part",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "put a lid with foam on the meter pit",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "close the vents of the crawl space for the frost, if the builder's plan allows",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "let a stream as thin as a pencil run in the night of frost",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "take the garden hose off in the fall",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a plumber drains the pipes of the empty summer house",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "shut the inside valve and let the outdoor faucet run empty",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "open the tap farthest from the main valve a little",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "have the sprinkler pipes in the lawn blown out",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "empty the rain barrel and turn it over",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "shut the main valve and open the taps before a long winter trip",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "let both hot and cold run a little at the faucet",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "empty the washing machine hose in the cold shed",
+      "g": "m",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "frost-reasons",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "frost",
+    "items": [
+     {
+      "id": "q1",
+      "show": "A pipe freezes in the garage. It splits in the hall.",
+      "a": "Pressure goes through the water to the weakest spot",
+      "no": {
+       "The ice walked along the pipe": "does-not-know-it-yet",
+       "The hall was colder that night than the garage outside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "A bottle holds 1,000 milliliters of water. It freezes.",
+      "a": "About 1,090",
+      "no": {
+       "About 910": "counts-it-wrong",
+       "Exactly 1,000": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "“Foam warms the pipe.”",
+      "a": "It only slows the loss of heat",
+      "no": {
+       "Yes, if it is thick enough": "more-is-better",
+       "Yes, but only at night and in the dark": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Two pipes in a cold garage, one with foam, one bare. The night is short and cold.",
+      "a": "The bare one freezes first",
+      "no": {
+       "Both freeze in the same minute": "does-not-know-it-yet",
+       "The one with foam freezes first": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Ten days far below zero. The pipe with foam in the crawl space freezes as well.",
+      "a": "No, it won time, but ten days are too long",
+      "no": {
+       "Yes, it did not work": "goes-by-the-look",
+       "Yes, foam attracts the frost and makes it all worse": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "A pipe runs in an outside wall, on the outer side of the insulation.",
+      "a": "The room's heat does not reach it",
+      "no": {
+       "The insulation presses on it": "does-not-know-it-yet",
+       "The pipe gets too much sun from the south": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A thin stream runs all night.",
+      "a": "New, warmer water comes in, and pressure can escape",
+      "no": {
+       "The noise keeps the ice away": "does-not-know-it-yet",
+       "The pipe gets lighter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A stream runs 8 hours at 5 gallons an hour. 100 gallons cost 1.",
+      "a": "40 cents",
+      "no": {
+       "4 dollars": "counts-it-wrong",
+       "40 dollars": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Frost tonight. The cabinet under the sink is full of cleaners. A toddler lives here.",
+      "a": "A grown-up moves the cleaners up high",
+      "no": {
+       "Nothing, doors open at once": "does-not-know-it-yet",
+       "Somebody writes “do not drink” on the bottles": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "In the morning no water comes from one tap. It was far below freezing.",
+      "a": "A pipe is frozen",
+      "no": {
+       "The town has turned off all the water": "does-not-know-it-yet",
+       "The tap needs a cleaning": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Somebody fetches a blowtorch for the frozen pipe.",
+      "a": "Stop: never a flame, call the plumber",
+      "no": {
+       "Hold it a bit farther away": "takes-on-a-trained-job",
+       "Take the camp stove, its flame is much weaker": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "The pipe is frozen and not split.",
+      "a": "When the ice melts",
+      "no": {
+       "When it gets colder still": "does-not-know-it-yet",
+       "Never, if it has not split by now": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Water runs down the wall over an outlet.",
+      "a": "Stay out of the room and shout",
+      "no": {
+       "Quickly pull out the plug": "stays-in-danger",
+       "Put dry towels around the outlet": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A heat cable is wound twice around itself.",
+      "a": "It can overheat and burn",
+      "no": {
+       "It uses too little power": "does-not-know-it-yet",
+       "None: twice as much heat is better": "more-is-better"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Somebody wants to put foam over a heat cable.",
+      "a": "Only non-burning material, and only if the maker allows it",
+      "no": {
+       "Good: that saves power every winter": "does-not-know-it-yet",
+       "Better use two layers of foam": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A family goes away for a week in January and turns the heating off to save.",
+      "a": "Leave it at 55 degrees Fahrenheit or more",
+      "no": {
+       "Turn it up to 80 so that it lasts": "more-is-better",
+       "Turn it off and close all the curtains well": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "The weather report: 28 degrees with a strong wind that “feels like 10”.",
+      "a": "No, wind cools it faster, but only to 28",
+      "no": {
+       "Yes, the pipe drops to 10": "counts-it-wrong",
+       "No, wind keeps pipes warm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Plastic pipe (PEX) is more flexible than copper.",
+      "a": "Yes, but it resists longer",
+      "no": {
+       "No, plastic never bursts": "one-reason-for-all",
+       "Yes, much sooner than copper": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The garden hose is still on the outdoor faucet in December.",
+      "a": "Water stays in the faucet and freezes",
+      "no": {
+       "The hose gets too long in the cold": "does-not-know-it-yet",
+       "The faucet rusts from the rubber of the hose": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A house in Florida and one in Minnesota. One night at 18 degrees.",
+      "a": "In Florida: pipes there are less protected",
+      "no": {
+       "In Minnesota: it is always much colder up there": "goes-by-the-look",
+       "The same: ice is ice": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Somebody wants to pour antifreeze from the car into the drain.",
+      "a": "It is a poison",
+      "no": {
+       "It is too expensive for a drain": "does-not-know-it-yet",
+       "It freezes faster than water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "You live in an apartment. The kitchen pipe runs in the outside wall.",
+      "a": "Ask a grown-up to open the cabinet; tell the manager",
+      "no": {
+       "Open the wall to look for the pipe": "takes-on-a-trained-job",
+       "Drain the pipes of the building": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The plan for the frost: 1 stream, 2 map of the pipes, 3 forecast.",
+      "a": "Map in the fall, forecast, then stream",
+      "no": {
+       "Stream, forecast, map": "does-not-know-it-yet",
+       "Stream all year, no map": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "After the frost all is well. “We did it all for nothing.”",
+      "a": "No damage is what the plan was for",
+      "no": {
+       "Right, frost never breaks pipes": "does-not-know-it-yet",
+       "Next time we do ten times as much": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "nine-percent",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fill": "half full",
+      "next": "what would happen in a pipe that is full and shut at both ends?"
+     },
+     {
+      "fill": "one third full",
+      "next": "why does a tap that is a little open help?"
+     },
+     {
+      "fill": "half full, with a spoon of salt stirred in",
+      "next": "salt water freezes later: why does nobody put salt in the pipes at home? (they rust, and you drink from them)"
+     },
+     {
+      "fill": "half full, wrapped in a sock",
+      "next": "did the sock stop the ice, or only slow it?"
+     }
+    ]
+   },
+   "materials": "an open plastic cup (no glass, no lid), water, a pen that writes on plastic, a ruler, space in a freezer",
+   "setup": "the cup is {fill} | mark the water line with the pen and measure its height | the cup stands level and open in the freezer until tomorrow",
+   "ask": "write down first: higher, lower or the same? by how much? | next day: mark the ice line and measure it | work out the difference in percent: new height minus old, divided by old | expected is about 9; why may you find something else? | the pipe: {next} | last: draw a pipe with an ice plug and show with arrows where the pressure goes",
+   "watch": [
+    {
+     "see": "the ice has a hill in the middle",
+     "means": "the edge froze first",
+     "next": "measure edge and middle and take a value between"
+    },
+    {
+     "see": "you find 5 or 15 percent",
+     "means": "the cup widens upward, and a ruler is coarse",
+     "next": "that is a result: say how sure it is"
+    },
+    {
+     "see": "you want to try it with a bottle that is shut",
+     "means": "glass or a lid can burst",
+     "next": "the open cup shows it just as well"
+    }
+   ],
+   "safety": "open plastic cup, never glass, never a lid; it is only half full; salt water is not for drinking"
+  },
+  {
+   "id": "frost-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a small house: kitchen sink at the north wall, washing machine in an unheated garage, an outdoor faucet with a hose",
+      "risk": "sink wall, garage, faucet"
+     },
+     {
+      "home": "an apartment on the first floor above an open driveway: bathroom at the outside wall, meter in the cold hall",
+      "risk": "floor above the driveway, bathroom wall, meter; the manager must know"
+     },
+     {
+      "home": "a mobile home on blocks: pipes below the floor, a heat cable from last winter",
+      "risk": "pipes below the floor; a grown-up has the cable checked, unplugged, before the frost"
+     },
+     {
+      "home": "a summer house that stands empty from November on",
+      "risk": "all pipes: a plumber empties them"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a home | {home} | the forecast: 15 degrees Fahrenheit, minus 9 Celsius, for three nights",
+   "ask": "draw a rough plan and mark the pipes at risk in red (check: {risk}) | write a list for the evening before: what, who, until when | behind each step: does it bring heat, slow the loss, or move the water? | write down where the main valve is, or a question to find out | write a note for the refrigerator: no water in the morning, what now? | last: which step could be done in the fall already?",
+   "watch": [
+    {
+     "see": "everything is foam",
+     "means": "foam wins hours, not days",
+     "next": "add a step that brings heat or moves the water"
+    },
+    {
+     "see": "your name stands at the heat cable",
+     "means": "it can start a fire",
+     "next": "a grown-up unplugs and checks it, an electrician puts it on"
+    },
+    {
+     "see": "the cabinet doors are open, and the cleaners stand there",
+     "means": "a small child finds them",
+     "next": "a grown-up moves them first"
+    },
+    {
+     "see": "the note says thaw it with the torch",
+     "means": "never a flame",
+     "next": "write: a grown-up shuts the main valve if the way is dry and calls a plumber; you stay away from wet outlets"
+    }
+   ],
+   "safety": "paper only | Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power."
+  }
+ ],
+ "left_out": {
+  "putting on heat cable, draining, antifreeze, thawing": "grown-ups, plumbers, electricians",
+  "sprinkler and hot-water heating systems": "professional; named on the page"
+ },
+ "sources": [
+  "https://secure.in.gov/oucc/watersewer/tips-and-publications/preventing-frozen-pipes (opened: pencil-sized stream, cabinet doors, 55 F when away, frozen: shut the master valve, licensed plumber, never a flame)",
+  "https://www.cpsc.gov/Newsroom/News-Releases/1990/Check-Heat-Tapes-Cables-For-Possible-Fire-Hazards (opened)",
+  "practice/SAFETY-FACTS.md: water at an outlet"
+ ],
+ "lines": {
+  "pipe": "how does this step protect the pipe? Some steps are for grown-ups or a plumber.",
+  "pipe.h": "it brings heat to the pipe, from the room or from electricity",
+  "pipe.s": "it makes no heat; it keeps the cold air away or holds the heat longer",
+  "pipe.m": "moving water freezes later, and an empty pipe cannot burst",
+  "pipe.w1": "no heater is added; the cold wind stays out",
+  "frost.q1": "why there?",
+  "frost.q1.why": "The ice plug presses on the water behind it. That water passes the pressure on.",
+  "frost.q2": "how much room does the ice need?",
+  "frost.q2.why": "9 percent of 1,000 is 90 more.",
+  "frost.q3": "what is right?",
+  "frost.q3.why": "A sleeve has no source of heat. After days of frost the pipe is as cold as the air around it.",
+  "frost.q4": "what will you likely see?",
+  "frost.q4.why": "Slower loss wins time. In a short frost that can be enough.",
+  "frost.q5": "was the foam useless?",
+  "frost.q5.why": "For long, hard cold heat has to get there, or the water has to go.",
+  "frost.q6": "why is that bad?",
+  "frost.q6.why": "The insulation keeps the room warm and shuts the pipe out.",
+  "frost.q7": "why does that help?",
+  "frost.q7.why": "Even when ice begins, the open tap gives the pressure a way out.",
+  "frost.q8": "what does the night cost?",
+  "frost.q8.why": "8 times 5 is 40 gallons, less than half of a hundred. A burst pipe costs thousands.",
+  "frost.q9": "what comes before opening the doors?",
+  "frost.q9.why": "One danger must not make another. Then the doors stay open.",
+  "frost.q10": "what is likely?",
+  "frost.q10.why": "Other taps still run. Tell a grown-up. They shut the main valve if the way there is dry, and call a plumber.",
+  "frost.q11": "what do you say?",
+  "frost.q11.why": "Walls catch fire, and trapped water turns to steam. Go away from it and get help.",
+  "frost.q12": "when does the flood often come?",
+  "frost.q12.why": "The ice plugs its own crack. That is why a grown-up shuts the main valve before anything thaws.",
+  "frost.q13": "what do you do?",
+  "frost.q13.why": "Nobody steps in. The power company cuts the power.",
+  "frost.q14": "what is the danger?",
+  "frost.q14.why": "Crossed cables get too hot. Only some makers allow it. An electrician looks at it.",
+  "frost.q15": "what does the CPSC say?",
+  "frost.q15.why": "Foam can burn. The cable itself lies on the bare pipe.",
+  "frost.q16": "what is wise?",
+  "frost.q16.why": "The heat for a week is cheaper than a flood that nobody sees.",
+  "frost.q17": "can a pipe get down to 10 in this wind?",
+  "frost.q17.why": "“Feels like” is about skin. A pipe can get as cold as the air, no colder, but wind gets it there sooner.",
+  "frost.q18": "can it burst from frost?",
+  "frost.q18.why": "It stretches a little. Fittings and repeated frost are its weak points.",
+  "frost.q19": "why is that a risk?",
+  "frost.q19.why": "Off with the hose, then the water can run out. The crack is often inside the wall.",
+  "frost.q20": "where do more pipes burst?",
+  "frost.q20.why": "Houses are built for the usual cold. That is why a rare frost does so much harm in warm places.",
+  "frost.q21": "why not?",
+  "frost.q21.why": "Even a little can kill a child or a pet. A plumber uses other stuff, and never in drinking water pipes.",
+  "frost.q22": "what is your part?",
+  "frost.q22.why": "A grown-up moves the cleaners, then opens the doors. You report cold spots early.",
+  "frost.q23": "what is a better order?",
+  "frost.q23.why": "The map is made once, long before. The forecast tells when it is needed.",
+  "frost.q24": "what is a fair answer?",
+  "frost.q24.why": "You cannot see a flood that did not happen. Compare the cost: a little water and a few minutes."
+ }
+}

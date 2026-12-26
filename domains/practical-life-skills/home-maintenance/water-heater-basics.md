@@ -23,61 +23,90 @@ status: validated
 # Water Heater Basics
 
 ## Core Idea
-Your water heater is one of the hardest-working appliances in your home, typically accounting for 15-20% of household energy costs. The two main types are tank (stores 40-80 gallons of preheated water) and tankless (heats water on demand as it flows through). Basic maintenance tasks that extend the unit's life and maintain efficiency include checking the temperature setting (120°F is the recommended balance of comfort and safety), testing the temperature and pressure relief (TPR) valve annually, flushing sediment from the tank once a year, and inspecting the anode rod every few years — this sacrificial metal rod corrodes in place of the tank itself and needs replacement when significantly degraded.
+A water heater keeps a tank of water hot, or warms the water while it flows. In the US, 120 degrees Fahrenheit, 49 Celsius, is the usual setting. Hotter water can burn skin in seconds. A safety valve lets water out before the tank can burst, so nobody plugs it. A heater that burns gas or oil also needs a sound exhaust pipe and a carbon monoxide alarm.
+
+You can read its label and notice changes. A plumber, or a grown-up with the manual, does the work.
 
 ## How It's Best Learned
-Locate your water heater, identify its type and age (from the label), check the temperature setting, and find the TPR valve and its discharge pipe with your eyes; touch no valve and no pipe. Read the temperature setting; an adult changes it. A valve test, a flush and work on the anode rod are for a plumber, or an adult who follows the heater's manual, not a practice task for a learner. Water from the valve and the drain can be hot enough to scald.
+1. A grown-up shows you the heater from a step away. You touch no valve, pipe or dial.
+2. Read the label: gas or electric, gallons or liters, and year.
+3. With your eyes, find the setting, the relief valve and its pipe. At a gas heater, find the exhaust pipe.
+4. Ask where the carbon monoxide alarms are and when they were tested.
+5. Write a passport: fuel, size, age, setting and last service.
+6. Once a month, look for changes with the grown-up, from the same place: puddle, rust, soot or drip. Never step in a puddle there.
+7. A drip, soot or a puddle? Tell a grown-up at once. An alarm or a smell of gas? Everybody gets out at once and calls from outside.
+
+No heater in your apartment? Ask the manager, or use photos from a shop.
+
+If you are stuck, ask what goes in, what comes out, and what keeps it safe.
 
 ## Common Misconceptions
-- Water heaters do not need maintenance — neglected tanks accumulate sediment that reduces efficiency, increases energy costs, and shortens the unit's lifespan by years.
-- Turning the temperature up higher gives you more hot water — it only makes the water hotter, not more plentiful; the tank size and recovery rate determine supply. Hotter water also scalds faster: 140°F water burns in about six seconds.
-- Tankless water heaters provide unlimited hot water instantly — they eliminate standby heat loss but still have flow-rate limits, and the water takes time to travel through pipes to the faucet.
+- “Hotter is better.” At 140 degrees Fahrenheit, water burns in about six seconds.
+- A higher setting does stretch the supply, but the price is burns.
+- “A dripping relief pipe should be plugged.” It may be the only way out for the pressure.
+- You would not smell carbon monoxide. Nobody can.
+- “Tankless means endless.” It has a limit for each minute.
+- A heater that works still needs care. Mineral scale and rust go on unseen.
 
 ## Questions
 
 ```yaml
-- question: "Your water runs out during a shower after 10 minutes. A neighbor suggests turning the water heater's temperature dial to a higher setting. Why would this not solve the problem?"
+- question: "The hot water runs out during showers. Somebody wants to set the tank from 120 to 140 degrees Fahrenheit. What is the main reason against it?"
   type: multiple-choice
   options:
-    - "Higher temperatures reduce the efficiency of the heating element"
-    - "The temperature setting controls how hot the water gets, not how much hot water the tank stores — supply depends on tank size and recovery rate"
-    - "Temperatures above 120°F damage the tank lining"
-    - "The TPR valve would open automatically, limiting temperature"
+    - "The tank would then hold fewer gallons of water"
+    - "Water that hot can burn skin in seconds"
+    - "The water would take longer to reach the tap"
+    - "It makes no difference at the shower"
   answer: 1
-  explanation: "A common misconception is that raising temperature increases hot water supply. It doesn't — it only makes the water hotter, not more plentiful. The volume of hot water available depends on the tank's capacity (e.g., 50 gallons) and the recovery rate (how quickly it reheats after use). If you're running out, the solutions are a larger tank, a tankless heater, or spacing out high-demand usage. Above 120°F the water also scalds much faster."
+  explanation: "A hotter tank would make a difference: more cold is mixed in, so it lasts longer. But each tap would give water that burns in about six seconds. Shorter showers or other times solve it without danger."
 
-- question: "A water heater's anode rod has degraded to a thin wire core with gaps. If left unreplaced, what is the most likely consequence?"
+- question: "A tank holds a metal rod that is slowly eaten away. What happens when it is used up and nobody renews it?"
   type: multiple-choice
   options:
-    - "The TPR valve will fail to open during overpressure events"
-    - "The heating element will overheat due to loss of the electrical ground"
-    - "The steel tank walls will begin to corrode, accelerating rust and eventual failure"
-    - "Sediment will accumulate faster because the rod no longer filters minerals"
-  answer: 2
-  explanation: "The anode rod works through electrochemistry: it is engineered to corrode preferentially, sacrificing itself so the steel tank walls are protected. When the rod is depleted, there is no longer a sacrificial metal in the system, and the tank itself begins to rust from the inside. Replacing a $30–60 anode rod is the single highest-ROI maintenance task on a water heater, potentially extending its life from 8–12 years to 15–20."
+    - "The steel tank itself begins to rust"
+    - "The water stops getting hot"
+    - "The relief valve starts to open daily"
+    - "The tank fills with air"
+  answer: 0
+  explanation: "The rod is there to rust in place of the tank, and a plumber checks and renews it. Heating and the valve work without it."
 
-- question: "Annual sediment flushing extends a water heater's life because sediment insulates the heating element from the water, forcing the heater to work harder and accelerating corrosion."
+- question: "A layer of mineral scale at the bottom of the tank makes the heater work longer."
   type: true-false
   answer: true
-  explanation: "Minerals (primarily calcium and magnesium) precipitate from heated water and accumulate on the tank floor over years. This sediment layer acts as thermal insulation between the heating element and the water, making the heater run longer and hotter to reach temperature. The added heat stress accelerates corrosion of the tank floor. Annual flushing removes this sediment. A plumber does it, or an adult who follows the manual, with the power or gas to the heater off first and the cold inlet closed; the water that comes out is hot."
+  explanation: "The layer keeps heat away from the water. Draining it is hot work for a plumber, or a grown-up with the manual."
 
-- question: "A tankless water heater eliminates all hot water limitations because it heats water on demand rather than storing a finite supply."
+- question: "A tankless heater can feed any number of showers at the same time."
   type: true-false
   answer: false
-  explanation: "Tankless heaters eliminate standby heat loss and the finite-tank constraint, but they have flow-rate limits — the heater can only warm water passing through it up to a certain gallons-per-minute rate. Running multiple simultaneous hot-water draws (shower + dishwasher + laundry) can exceed this limit. Additionally, the water still travels through pipes before reaching the faucet, so there is always some delay — 'instant' refers to the heating, not the delivery."
+  explanation: "It warms only so many gallons each minute. With too many taps at once, the water gets cooler or slower."
 
-- question: "What is the TPR valve, why is it the most critical safety device on a water heater, and what does a failed test tell you?"
+- question: "What does the relief valve of a tank do, and why must its pipe never be plugged?"
   type: short-answer
-  answer: "The temperature and pressure relief (TPR) valve is a mechanical safety device that opens automatically if tank pressure exceeds 150 psi or temperature exceeds 210°F, letting out scalding water before the tank can burst. It prevents catastrophic tank rupture from thermostat failure or blocked pressure paths. For the annual test, a plumber, or an adult who follows the manual, lifts and releases the lever and sees that water runs through the discharge pipe to an open drain. First, the pipe is connected and leads to a safe place, with nobody near its end: the water can scald. A valve that doesn't open when tested is corroded shut and must be replaced immediately — it is the only protection against explosive failure."
-  explanation: "The TPR valve is not a routine maintenance item in the sense that it should rarely actually open — but its function is so critical that confirming it can open is non-negotiable. A corroded-shut valve means that in the event of a dual overpressure/overtemperature failure, there is no mechanical relief. The test lets out water that can scald, so a plumber or an adult with the manual does it. The stakes of a failed valve are very high. If no water comes out, or it keeps running after, call a plumber; never plug the outlet."
+  answer: "It opens when the tank gets too hot or the pressure too high, and lets water out. If the way is blocked, the tank can burst."
+  explanation: "The water can scald, so the pipe leads to a safe place. A drip means: tell a grown-up, and a plumber looks."
 ```
 
 ## Explainer
 
-Your water heater is one of the few home appliances that operates continuously, every day, without any interaction from you — which is exactly why it tends to be ignored until it fails. From your study of plumbing basics, you understand that your home's water supply is a pressurized system of supply lines and drain lines. The water heater sits in that system as a storage and heating device: cold water enters from the supply line, is heated to a set temperature, and waits in an insulated tank until a hot-water tap opens and draws it out. This continuous "store and reheat" cycle is called **standby operation**, and it represents a real energy cost even when no hot water is being used.
+Hot water comes out of a tap. Where was it a minute ago?
 
-The **temperature and pressure relief (TPR) valve** is the safety device you should understand before anything else. Water heaters operate under pressure and at high temperature; if both rise beyond safe limits simultaneously — due to a thermostat failure or a blocked pressure-relief path — a tank can rupture explosively. The TPR valve is a mechanical override that opens automatically if pressure exceeds 150 psi or temperature exceeds 210°F, letting out scalding water before the tank can burst. A yearly test confirms that it is not corroded shut. A plumber, or an adult who follows the manual, does it, with the discharge pipe connected and leading to an open drain and nobody near its end, because the water can scald. Never plug or cap the outlet or the pipe. If no water comes, or the valve drips after, call a plumber. A valve that doesn't open when tested must be replaced — it is the only thing standing between a safe appliance and a catastrophic failure.
+There are two kinds of heater. A **tank** keeps 30 to 80 gallons hot day and night. A **tankless** heater warms water while it flows, with a limit for each minute. About 18 percent of the energy of a US home goes into hot water.
 
-**Sediment accumulation** is the primary cause of premature water heater failure. Minerals dissolved in tap water — primarily calcium and magnesium — precipitate out of solution when heated and settle to the bottom of the tank. Over years, this sediment layer insulates the heating element from the water, making the heater work harder and longer to reach temperature, reducing efficiency, and accelerating corrosion of the tank floor. Annual flushing removes accumulated sediment. A plumber does it, or an adult who follows the heater's manual. For an electric heater, the breakers (often two) go off first; for gas, do as the manual says. Then the cold inlet is closed, and a hose runs to a drain or outdoors, away from people and pets. The water that comes out is hot and can scald. Power or gas goes back on only when the tank is full. The task takes time: draining alone can take 20 minutes or more. For a gas heater, a stuck valve or any doubt, call a plumber. If you smell gas, touch no switch, light no flame and use no phone inside: everyone gets out at once and calls 911 or the gas company from well away outdoors.
+**The setting.** In the US, 120 degrees Fahrenheit, 49 Celsius, is usual. Hot water gives most grown-ups a deep burn. It takes 2 seconds at 150 degrees, 6 at 140, 30 at 130 and 5 minutes at 120. Small children and old people burn faster. So a grown-up tests a child's bath by hand.
 
-The **anode rod** is a less-known but equally important maintenance item. It is a long metal rod (usually magnesium or aluminum) threaded into the top of the tank, designed to corrode sacrificially. The electrochemical principle is simple: when two metals are in contact through water, one will corrode preferentially. The anode rod is engineered to be that metal, protecting the steel tank walls from rusting. A fresh anode rod is a solid cylinder; one that needs replacement is a thin wire core surrounded by calcium buildup or so degraded it has a 6-inch gap. A plumber inspects it as often as the heater's manual says, and sooner with softened water, because the tank is under pressure and the water is hot. Replacing the rod when significantly depleted can extend a water heater's life from the typical 8–12 years to 15–20. This single maintenance task has a very high return on investment compared to the cost of early replacement.
+**One example from start to end.** Cold water is 55, your shower is 105 and the tank is 120. About three quarters of the shower comes from the tank: 50 of 65. Set the tank to 140, and a bit more than half comes from it: 50 of 85. So a hotter tank does last longer.
+
+But now every tap at home gives water that burns in six seconds. Shorter showers and later dishes are better. They cost nothing and burn nobody.
+
+**Three guards** work inside. The relief valve acts against pressure and heat, and is never plugged. The rod rusts in place of the tank. The thermostat turns the heat off.
+
+**Gas or oil** burns, so it needs air and an exhaust pipe. If you see soot, melted plastic or a loose pipe, tell a grown-up. A grown-up turns the heater off and calls a plumber the same day. Nobody uses it until it is mended. Carbon monoxide has no smell. Alarms belong on every floor and near bedrooms.
+
+Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so.
+
+Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so.
+
+The setting, valve test, draining and rod are work for a plumber, or a grown-up with the manual. You read, note and tell. Paint, fuel and rags never stand near the heater.
+
+Outside the US, many apartments have a boiler for heat and water, or a small electric heater at the sink. A licensed technician checks it. Use your own emergency number.

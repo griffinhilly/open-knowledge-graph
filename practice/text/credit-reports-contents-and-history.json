@@ -1,0 +1,236 @@
+{
+ "title": "What a credit report holds",
+ "intro": "You are learning what stands in a credit report in the United States. You also learn how a mistake in it is disputed.",
+ "errors": {
+  "whichsection-as-p": {
+   "means": "You may take all facts about a person for this part.",
+   "next": "Would it help to find the right person?"
+  },
+  "whichsection-as-a": {
+   "means": "You may look for each payment in life here.",
+   "next": "Was it borrowed?"
+  },
+  "whichsection-as-i": {
+   "means": "You may see a look into the report where nobody looked.",
+   "next": "Did somebody ask to see the report?"
+  },
+  "whichsection-as-n": {
+   "means": "You may think that the report holds less than it does.",
+   "next": "Is it about borrowing, about the person, or about who looked?"
+  },
+  "hardlookorsoft-as-h": {
+   "means": "You may think that each look hurts.",
+   "next": "Did the person ask for credit?"
+  },
+  "hardlookorsoft-as-s": {
+   "means": "You may think that no look counts.",
+   "next": "Who looks, and why?"
+  },
+  "hardlookorsoft-as-n": {
+   "means": "You may think that nobody looks here.",
+   "next": "Does anybody need to know about old debts here?"
+  },
+  "wrong-start": {
+   "means": "You may have taken the wrong date.",
+   "next": "Begin with the date of the late payment."
+  },
+  "bankruptcy-for-late": {
+   "means": "You may have mixed up the two rules.",
+   "next": "Most marks 7, a bankruptcy 10."
+  },
+  "one-off-year": {
+   "means": "You may be one year off in counting.",
+   "next": "Start with the year after."
+  },
+  "report-is-the-score": {
+   "means": "The two are often named together.",
+   "next": "The report is the list. The score is a number made from it."
+  },
+  "knows-the-reason": {
+   "means": "You may fill the gap with a guess.",
+   "next": "What does the line say, and what not?"
+  },
+  "error-overlooked": {
+   "means": "You may read only the names.",
+   "next": "Compare dates, limits and addresses."
+  },
+  "cannot-be-changed": {
+   "means": "You may think a printed list is final.",
+   "next": "Errors can be disputed for free."
+  }
+ },
+ "tasks": {
+  "which-section": {
+   "title": "Which part of the report?",
+   "about": "This checks that you can say where something stands in a report."
+  },
+  "hard-look-or-soft-look": {
+   "title": "Hard look or soft look?",
+   "about": "This checks that you can tell a hard inquiry from a soft one."
+  },
+  "when-may-it-drop-out": {
+   "title": "When may it drop out?",
+   "about": "This checks that you can work out when a mark may drop out."
+  },
+  "read-an-invented-report": {
+   "title": "Read an invented report",
+   "about": "This checks that you can read an invented report and find errors."
+  },
+  "write-the-dispute": {
+   "title": "Write the dispute",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "An invented error:\n{e}",
+   "say": "1. Write the bureau a letter of at most 90 words.\n2. First: what is wrong, and where.\n3. Second: how you know it.\n4. Third: what should be done.\n5. List the copies you add. Originals stay at home.\n6. Read it like somebody who gets 200 letters a day. Is the point clear after five seconds?\n7. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If the letter begins with how unfair it is:",
+     "means": "That is understandable, but the reader looks for the line.",
+     "next": "Put the account and the error first."
+    },
+    {
+     "see": "If you claim it without a paper:",
+     "means": "Then it is word against word.",
+     "next": "Which paper would show it?"
+    },
+    {
+     "see": "If you ask to take out a true mark:",
+     "means": "That is not an error.",
+     "next": "Write only what is wrong."
+    },
+    {
+     "see": "If it has more than 90 words:",
+     "means": "The point gets lost.",
+     "next": "Strike one sentence in three."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. In the invented letter, write “account ending in 0000”.",
+   "values": {
+    "Vera Holm, invented: a payment in March is marked late; her statement shows that it arrived on time": "Vera Holm, invented: a payment in March is marked late.\nHer statement shows that it arrived on time.",
+    "names the account, says what is wrong, adds a copy of the statement, asks for a correction": "Names the account, says what is wrong, adds a copy of the statement, asks for a correction.",
+    "Sam Oyo, invented: a loan stands there that belongs to a man with the same name": "Sam Oyo, invented: a loan stands there that belongs to a man with the same name.",
+    "says that it is another person, adds proof of his own birth date by a safe way, asks to take it out": "Says that it is another person, adds proof of his own birth date by a safe way, asks to take it out.",
+    "Lou Marsh, invented: a card that was paid off in 2024 shows 480 dollars as owed": "Lou Marsh, invented: a card that was paid off in 2024 shows 480 dollars as owed.",
+    "adds the letter of the lender with balance zero, asks for a correction": "Adds the letter of the lender with balance zero, asks for a correction."
+   }
+  }
+ },
+ "lines": {
+  "whichsection": "Where in a US credit report does this stand, if at all? Tap one. Then tap the check mark.",
+  "whichsection.p": "It serves to tell people apart.",
+  "whichsection.a": "It is about credit, its limit or balance, and how it was paid.",
+  "whichsection.i": "It lists who asked for the report, and when.",
+  "whichsection.n": "The report does not hold it.",
+  "hardlookorsoft": "What kind of look is it? Tap one. Then tap the check mark.",
+  "hardlookorsoft.h": "The person has asked for new credit, and a lender looks.",
+  "hardlookorsoft.s": "Nobody decides about new credit that the person asked for.",
+  "hardlookorsoft.n": "Nobody opens the credit report for this.",
+  "whenmayitdropo.i1": "In March of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i1.why": "2022 and 7 years is 2029.",
+  "whenmayitdropo.i2": "In April of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i2.why": "2025 and 7 years is 2032.",
+  "whenmayitdropo.i3": "In July of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i3.why": "2025 and 7 years is 2032.",
+  "whenmayitdropo.i4": "In April of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i4.why": "2017 and 7 years is 2024.",
+  "whenmayitdropo.i5": "In May of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i5.why": "2026 and 10 years is 2036.",
+  "whenmayitdropo.i6": "In February of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i6.why": "2022 and 10 years is 2032.",
+  "whenmayitdropo.i7": "In August of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i7.why": "2022 and 10 years is 2032.",
+  "whenmayitdropo.i8": "In October of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i8.why": "2018 and 7 years is 2025.",
+  "whenmayitdropo.i9": "In September of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i9.why": "2018 and 7 years is 2025.",
+  "whenmayitdropo.i10": "In September of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i10.why": "2018 and 10 years is 2028.",
+  "whenmayitdropo.i11": "In February of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i11.why": "2018 and 7 years is 2025.",
+  "whenmayitdropo.i12": "In November of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i12.why": "2026 and 7 years is 2033.",
+  "whenmayitdropo.i13": "In March of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i13.why": "2022 and 10 years is 2032.",
+  "whenmayitdropo.i14": "In July of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i14.why": "2020 and 7 years is 2027.",
+  "whenmayitdropo.i15": "In July of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i15.why": "2019 and 10 years is 2029.",
+  "whenmayitdropo.i16": "In March of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i16.why": "2020 and 7 years is 2027.",
+  "whenmayitdropo.i17": "In March of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i17.why": "2026 and 7 years is 2033.",
+  "whenmayitdropo.i18": "In October of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i18.why": "2026 and 7 years is 2033.",
+  "whenmayitdropo.i19": "In July of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i19.why": "2023 and 7 years is 2030.",
+  "whenmayitdropo.i20": "In August of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i20.why": "2020 and 7 years is 2027.",
+  "whenmayitdropo.i21": "In March of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i21.why": "2026 and 10 years is 2036.",
+  "whenmayitdropo.i22": "In July of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i22.why": "2026 and 7 years is 2033.",
+  "whenmayitdropo.i23": "In August of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i23.why": "2018 and 7 years is 2025.",
+  "whenmayitdropo.i24": "In December of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i24.why": "2022 and 7 years is 2029.",
+  "whenmayitdropo.i25": "In December of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i25.why": "2019 and 10 years is 2029.",
+  "whenmayitdropo.i26": "In June of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i26.why": "2025 and 7 years is 2032.",
+  "whenmayitdropo.i27": "In April of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i27.why": "2026 and 7 years is 2033.",
+  "whenmayitdropo.i28": "In December of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i28.why": "2022 and 7 years is 2029.",
+  "whenmayitdropo.i29": "In December of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i29.why": "2024 and 7 years is 2031.",
+  "whenmayitdropo.i30": "In June of which year is that time over? Tap one. Then tap the check mark.",
+  "whenmayitdropo.i30.why": "2020 and 7 years is 2027.",
+  "readaninvented.i1": "What should be compared? Tap one. Then tap the check mark.",
+  "readaninvented.i1.why": "Nobody pays back before borrowing, so one of the dates is wrong.",
+  "readaninvented.i2": "What may be the reason? Tap one. Then tap the check mark.",
+  "readaninvented.i2.why": "Scores often count such looks close together as one.",
+  "readaninvented.i3": "Is that a bad mark? Tap one. Then tap the check mark.",
+  "readaninvented.i3.why": "Nothing about late payment stands there.",
+  "readaninvented.i4": "What can the person still do? Tap one. Then tap the check mark.",
+  "readaninvented.i4.why": "In the US a complaint to the CFPB is possible as well.",
+  "readaninvented.i5": "What is odd? Tap one. Then tap the check mark.",
+  "readaninvented.i5.why": "One of the dates must be wrong. That can be disputed.",
+  "readaninvented.i6": "What part of the limit is used? Tap one. Then tap the check mark.",
+  "readaninvented.i6.why": "250 of 1,000 is a quarter.",
+  "readaninvented.i7": "What is a likely reason? Tap one. Then tap the check mark.",
+  "readaninvented.i7.why": "The three reports are kept apart.",
+  "readaninvented.i8": "What do you know about the reason? Tap one. Then tap the check mark.",
+  "readaninvented.i8.why": "Illness, a lost letter or a mistake look the same in the report.",
+  "readaninvented.i9": "What does it make look worse? Tap one. Then tap the check mark.",
+  "readaninvented.i9.why": "The debt seems twice as large. It can be disputed.",
+  "readaninvented.i10": "What are two possible reasons? Tap one. Then tap the check mark.",
+  "readaninvented.i10.why": "Both need a look: compare the accounts next.",
+  "readaninvented.i11": "Is it incomplete? Tap one. Then tap the check mark.",
+  "readaninvented.i11.why": "A score is worked out from the report by a formula, and there are several.",
+  "readaninvented.i12": "How can that be? Tap one. Then tap the check mark.",
+  "readaninvented.i12.why": "Formula, bureau and day can differ.",
+  "readaninvented.i13": "Is it bad that it still stands there? Tap one. Then tap the check mark.",
+  "readaninvented.i13.why": "Finished accounts can stay for years, and good ones help.",
+  "readaninvented.i14": "What is the first step? Tap one. Then tap the check mark.",
+  "readaninvented.i14.why": "It may be theft. US: IdentityTheft.gov.",
+  "readaninvented.i15": "What is true? Tap one. Then tap the check mark.",
+  "readaninvented.i15.why": "Errors can be disputed for free by the person. What is true stays until its time is over.",
+  "readaninvented.i16": "What does the report then not show? Tap one. Then tap the check mark.",
+  "readaninvented.i16.why": "It looks back at payments, not into the wallet.",
+  "readaninvented.i17": "What can you say for sure? Tap one. Then tap the check mark.",
+  "readaninvented.i17.why": "The report shows dates, not character.",
+  "readaninvented.i18": "What does it mean? Tap one. Then tap the check mark.",
+  "readaninvented.i18.why": "No record is not a bad record, but lenders have little to go by.",
+  "readaninvented.i19": "What is likely? Tap one. Then tap the check mark.",
+  "readaninvented.i19.why": "Lenders send in numbers about once a month.",
+  "readaninvented.i20": "What happened? Tap one. Then tap the check mark.",
+  "readaninvented.i20.why": "Birth date and number show who is who. He can dispute it.",
+  "readaninvented.i21": "What did the report really show? Tap one. Then tap the check mark.",
+  "readaninvented.i21.why": "It is a list of payments, not of a life.",
+  "readaninvented.i22": "What does that tell you? Tap one. Then tap the check mark.",
+  "readaninvented.i22.why": "640 less 500 is 140 above it.\nInterest and fees can do that.",
+  "readaninvented.i23": "Why does that matter? Tap one. Then tap the check mark.",
+  "readaninvented.i23.why": "Most bad marks have a time limit, which is counted from a date.",
+  "readaninvented.i24": "Why? Tap one. Then tap the check mark.",
+  "readaninvented.i24.why": "What is not sent to the bureaus is not in the report."
+ }
+}

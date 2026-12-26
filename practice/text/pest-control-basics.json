@@ -1,0 +1,177 @@
+{
+ "title": "Pests: why they come and what to do first",
+ "intro": "You are learning to ask why an animal came before you think of killing it. You look, store food and tell a grown-up.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": {
+  "which-step-is-this": {
+   "title": "Which step is this?",
+   "about": "This checks that you can name the step of pest control that an action belongs to."
+  },
+  "think-like-a-pest": {
+   "title": "Think like a pest",
+   "about": "This checks that you can choose the next step and find the mistake in a plan."
+  },
+  "pest-detective": {
+   "title": "Pest detective",
+   "materials": "paper and pencil",
+   "setup": "A made-up case:\n{case}",
+   "say": "Write down the signs, not guesses. Who may it be? One answer: {who}. Which sign speaks for it, and which would speak against it?\nWhat does it find here? Think of {why}.\nPlan the first two steps and who does them: {step}.\nWhich step would only treat the animals already there? Why does it not come first?\nLast, write a question for a service.",
+   "watch": [
+    {
+     "see": "If you begin with spray:",
+     "means": "That treats only today’s animals.",
+     "next": "Ask why they came."
+    },
+    {
+     "see": "If you name the animal from one sign:",
+     "means": "Some animals look alike.",
+     "next": "Look for a second sign, such as waist, wings or droppings."
+    },
+    {
+     "see": "If your plan sweeps up the droppings:",
+     "means": "Sweeping can blow germs into the air.",
+     "next": "Give the job to a grown-up with gloves, who soaks them first."
+    },
+    {
+     "see": "If the neighbors are on your list:",
+     "means": "Pests do not stop at a wall.",
+     "next": "Put the manager on the list too."
+    }
+   ],
+   "safety": "These cases are made up. You do not touch traps, bait, sprays, nests or droppings.\nPoison on skin or in an eye: rinse at once under running water for at least 20 minutes.\nBreathed in: get out to fresh air at once.\nSwallowed, breathed in, in an eye or on skin: call Poison Help, 1-800-222-1222, at once, day or night. A grown-up calls, or you if nobody is there.\nCall 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken.\nNever make the person throw up.",
+   "values": {
+    "food away, trail wiped; a grown-up seals the gap": "you put food away and wipe the trail, and a grown-up seals the gap",
+    "keep out, a grown-up cleans wet and never sweeps; oats into a jar; close the hole": "you keep out, a grown-up cleans wet without sweeping, oats go into a jar and the hole is closed",
+    "photo of the wings, no spray, a licensed service": "a photo of the wings, no spray, and a licensed service",
+    "fruit into the refrigerator, bottles rinsed, trash out": "fruit goes into the refrigerator, bottles are rinsed and trash goes out"
+   }
+  },
+  "read-the-label": {
+   "title": "Read the label",
+   "materials": "paper and pencil; no real can or box, since the label stands here",
+   "setup": "A made-up label:\n{label}",
+   "say": "Mark on the label: where, how much, who stays away, how long.\nWrite a notice for the kitchen door: what happens, when, who stays out until when, whom to ask.\nAnswer this: {trap}.\nAdd the help number: Poison Help 1-800-222-1222. Add 911 if somebody cannot breathe or cannot be woken.\nLast, is there a way without this product? Write it below.",
+   "watch": [
+    {
+     "see": "If your notice names no time:",
+     "means": "People may come back too early.",
+     "next": "Add from when and until when."
+    },
+    {
+     "see": "If the help number is missing:",
+     "means": "Nobody can look for it calmly later.",
+     "next": "Write it in the largest letters."
+    },
+    {
+     "see": "If you would use a bit more to be sure:",
+     "means": "More is a danger, not a safety.",
+     "next": "Go back to how much the label says."
+    },
+    {
+     "see": "If you find a way without the product:",
+     "means": "That is the first step, not the last.",
+     "next": "Write it at the top."
+    }
+   ],
+   "safety": "This is words only. Real pesticides stay in their own container, locked up, and grown-ups use them by the label.",
+   "values": {
+    "why no spray near the bait? the ants must carry it home": "why is there no spray near the bait? Because the ants must carry it home",
+    "may the whole floor be sprayed? no: only into cracks": "may the whole floor be sprayed? No, only into cracks",
+    "may it be used in the basement? no: outdoors only": "may it be used in the basement? No, only outdoors",
+    "two cans in a small room? no: fire and poison": "may two cans go in a small room? No, that risks fire and poison"
+   }
+  }
+ },
+ "lines": {
+  "pest": "Which step is this? Some of these jobs are for grown-ups. Tap one. Then tap the check mark.",
+  "pest.f": "Without food and water the animals have no reason to stay.",
+  "pest.g": "What cannot get in, or finds no shelter, cannot settle.",
+  "pest.k": "This works on the animals that are there, not on why they came. A grown-up or a service does it.",
+  "pest.w1": "Steel wool alone gets pushed out, so it is sealed in.",
+  "pest.w2": "A mouse fits through 1/4 inch, 6 millimeters.",
+  "pest.q1": "What comes first? Tap one. Then tap the check mark.",
+  "pest.q1.why": "Without the honey the march ends. Sprays would lie where food is made.",
+  "pest.q2": "What was left as it was? Tap one. Then tap the check mark.",
+  "pest.q2.why": "Spray reaches what sits in the open. The rest finds another corner.",
+  "pest.q3": "Who cleans, and how? Tap one. Then tap the check mark.",
+  "pest.q3.why": "Sweeping and vacuuming can blow germs into the air, says the CDC. You leave the room and tell somebody.",
+  "pest.q4": "Can a mouse get in? Tap one. Then tap the check mark.",
+  "pest.q4.why": "Mice are soft and flat. What looks small to you is a door to them.",
+  "pest.q5": "What are they likely? Tap one. Then tap the check mark.",
+  "pest.q5.why": "Ants have a thin waist, bent feelers and longer front wings.",
+  "pest.q6": "What are they likely? Tap one. Then tap the check mark.",
+  "pest.q6.why": "Look at waist, feelers and wings. One sign alone can fool you.",
+  "pest.q7": "What do you do? Tap one. Then tap the check mark.",
+  "pest.q7.why": "The label is the law for the user. It names how long the danger lasts.",
+  "pest.q8": "What does the EPA say? Tap one. Then tap the check mark.",
+  "pest.q8.why": "The amount on the label was tested. More poison for insects is more poison for people.",
+  "pest.q9": "What is the danger? Tap one. Then tap the check mark.",
+  "pest.q9.why": "Pesticides stay in their own container, locked away. Poison Help: 1-800-222-1222.",
+  "pest.q10": "Why not? Tap one. Then tap the check mark.",
+  "pest.q10.why": "Outside, wind and rain carry it off. In a room it stays.",
+  "pest.q11": "What is the danger? Tap one. Then tap the check mark.",
+  "pest.q11.why": "A flame, a pilot light or a spark can set off the gas, says the EPA. A fogger stays six feet or more from all of them.",
+  "pest.q12": "What does the EPA say? Tap one. Then tap the check mark.",
+  "pest.q12.why": "First make sure what it is. High heat in washer and dryer helps; often a service is needed.",
+  "pest.q13": "What is true? Tap one. Then tap the check mark.",
+  "pest.q13.why": "They travel in bags and furniture. The sooner it is told, the easier it is.",
+  "pest.q14": "What does that tell you? Tap one. Then tap the check mark.",
+  "pest.q14.why": "Catching goes on as long as the door is open. Look for gaps and food.",
+  "pest.q15": "What may be wrong? Tap one. Then tap the check mark.",
+  "pest.q15.why": "First find out which animal it is. Then the bait can fit.",
+  "pest.q16": "What do you do? Tap one. Then tap the check mark.",
+  "pest.q16.why": "Wasps defend a nest together. A service takes it down. Face or throat swells: 911 at once.",
+  "pest.q17": "Whom does a grown-up call? Tap one. Then tap the check mark.",
+  "pest.q17.why": "A swarm is resting and mostly moves on. Beekeepers are glad to fetch it.",
+  "pest.q18": "What is a good question? Tap one. Then tap the check mark.",
+  "pest.q18.why": "A good service finds the cause and uses as little as it can.",
+  "pest.q19": "Why? Tap one. Then tap the check mark.",
+  "pest.q19.why": "In a block the whole building has to act. The manager is told.",
+  "pest.q20": "What do you do? Tap one. Then tap the check mark.",
+  "pest.q20.why": "Animals can carry germs and fleas. A grown-up with gloves takes care of it.",
+  "pest.q21": "Is that a pest? Tap one. Then tap the check mark.",
+  "pest.q21.why": "An animal is a pest when it does harm. A single house spider is rarely a problem, and it is not an insect. Leave it alone: a few kinds bite.",
+  "pest.q22": "What is right? Tap one. Then tap the check mark.",
+  "pest.q22.why": "It can be from insects in the wood. A service finds out which.",
+  "pest.q23": "What is wrong? Tap one. Then tap the check mark.",
+  "pest.q23.why": "First name it, then take away food and gaps, then decide whether anything more is needed.",
+  "pest.q24": "What has changed? Tap one. Then tap the check mark.",
+  "pest.q24.why": "Warmth is a reason to come in. The way in was never closed."
+ },
+ "words": {
+  "The plan says: 1 spray, 2 clean, 3 find out what it is.": "The plan says:\n1. Spray.\n2. Clean.\n3. Find out what it is."
+ }
+}

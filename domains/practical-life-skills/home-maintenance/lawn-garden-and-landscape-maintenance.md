@@ -18,59 +18,80 @@ status: validated
 # Lawn, Garden, and Landscape Maintenance
 
 ## Core Idea
-Outdoor spaces need regular maintenance to stay attractive and healthy. Lawns require mowing, watering, and weed control; gardens need planting, weeding, and harvesting; landscaping needs trimming and mulching. Understanding basic gardening and lawn care helps you maintain curb appeal and grow food.
+A yard is made of living things, so its care follows growth, weather and season. Grass grows thick and deep-rooted when not cut too short and watered seldom but well. Mulch keeps the soil damp and shades out weeds. You can look, measure, plan and gather. Engines, sprays, blades and digging are for trained grown-ups. Big branches and anything near a wire are for specialists.
 
 ## How It's Best Learned
-Before mowing day, walk the lawn and pick up stones, sticks and toys, and measure the grass with a ruler to decide whether it needs a cut. Then go indoors; an adult mows. Mowing is not for a child: at least 12 years for a push mower, 16 for a riding mower, trained by an adult. Before the engine starts children and pets go indoors with someone who watches them; no passengers. Stones, wire and toys off the grass first. Sturdy closed shoes, eye and ear protection, dry grass. Before an adult clears a clog: engine off, blade still, spark plug wire or battery off. Refuel outdoors with a cool engine. Plant seeds or seedlings in a garden. Pull only weeds that an adult has named as safe, with gloves; leave vines on trees alone (poison ivy). Add mulch. Nothing goes in the mouth; wash hands after. Water plants appropriately. Observe seasonal changes.
+1. Measure the grass with a ruler in five places, with the mower put away. Note the middle value.
+2. Set a straight-sided can on the grass and read the rain each week. Empty it after.
+3. Look at the ground, never at the sun. Draw where sun and shade fall at 9, 12 and 3.
+4. Write a plan for one week: what, who, which day and why.
+5. Before mowing day, gather sticks, stones and toys, then go indoors.
+
+Mowing is not for a child: at least 12 years for a push mower, 16 for a riding mower, trained by an adult. Before the engine starts children and pets go indoors with someone who watches them; no passengers. Stones, wire and toys off the grass first. Sturdy closed shoes, eye and ear protection, dry grass. Before an adult clears a clog: engine off, blade still, spark plug wire or battery off. Refuel outdoors with a cool engine. Pull only weeds that an adult has named as safe, with gloves. Leave vines on trees alone, since they may be poison ivy. Put nothing in your mouth, and wash your hands after. Stay off sprayed grass as long as the label says. Before any digging, also for a small bed, an adult in the US calls 811 at least three working days ahead; it is free, and gas pipes and cables get marked.
+
+Stuck? Ask what the plant shows you today, not what day it is.
 
 ## Common Misconceptions
-Lawns maintain themselves. (Grass needs weekly mowing and watering during dry periods.) You need lots of chemicals for a healthy lawn. (Proper mowing, watering, and weeding handle most care.)
+- “Short grass means less work.” Weeds move in when light reaches the soil.
+- “A little water each day is best.” Roots then stay near the top.
+- “More fertilizer or weed killer works better.” The label gives the amount, and the rest does harm.
+- “Mulch should hug the trunk.” It keeps the bark wet.
 
 ## Questions
 
 ```yaml
-- question: "You haven't mowed in two weeks and your grass is very tall. What should you do?"
+- question: "The grass is 6 inches tall. The goal is 3 inches. How should a grown-up cut it?"
   type: multiple-choice
   options:
-    - "Scalp the lawn in one pass to return to the correct height quickly"
-    - "Gradually mow it down over two or three sessions, removing no more than one-third of the blade at a time"
-    - "Wait until it grows even taller so the mower can cut more efficiently"
-    - "Water it heavily first so the mower cuts more smoothly through the tall grass"
+    - "Down to 3 inches, all in one pass"
+    - "Down to 4 inches now, the rest some days later"
+    - "Not at all, until it falls over under its own weight"
+    - "Down to 1 inch, to put off the next cut"
   answer: 1
-  explanation: "The one-third rule says never remove more than one-third of the grass blade in a single mow. Cutting too much at once stresses the plant, weakens root development, and shocks the grass. If you've let it grow too tall, mow gradually over multiple sessions. Scalping (option A) is a common instinct but causes the most damage — it removes the green photosynthetic tissue the plant needs to recover."
+  explanation: "At most one third of the blade comes off at once. One third of 6 is 2, and 6 − 2 = 4. More than that weakens the roots."
 
-- question: "A homeowner waters their lawn for 5 minutes every morning. Their neighbor waters for 45 minutes once a week. Whose grass is more likely to develop deeper, drought-tolerant roots?"
+- question: "One lawn gets 5 minutes of water every morning. Another gets one long soak a week. Which one stands a dry spell better, and why?"
   type: multiple-choice
   options:
-    - "The daily waterer's — consistent moisture encourages continuous root growth"
-    - "The neighbor's — infrequent deep watering forces roots to grow downward toward moisture"
-    - "Both are the same — total water volume is what matters, not frequency"
-    - "Neither — grass root depth is determined by soil type alone, not watering patterns"
-  answer: 1
-  explanation: "Shallow, frequent watering keeps moisture near the surface, so roots have no incentive to grow deep. Deep, infrequent watering (about 1 inch per week in a single session) saturates the soil to a greater depth, and roots follow the moisture downward. Deep-rooted grass is far more drought-tolerant and resilient. The daily waterer's lawn is essentially trained to be shallow-rooted and dependent on constant surface moisture."
+    - "The first one, because it is used to water"
+    - "Both the same, because only the total counts"
+    - "The second, because its roots reach deeper"
+    - "Neither, since grass roots never reach the damp"
+  answer: 2
+  explanation: "Roots grow where the soil is damp. A short sprinkle wets only the top. About 1 inch a week, with rain counted, is a common goal."
 
-- question: "Applying a 2–3 inch layer of mulch around garden beds suppresses weeds primarily by blocking light from reaching the soil surface."
+- question: "Mulch works against weeds mainly because it keeps light from the soil."
   type: true-false
   answer: true
-  explanation: "Mulch works as a physical light barrier — weed seeds require light to germinate, and a thick mulch layer prevents them from getting it. Mulch also retains soil moisture and regulates temperature as secondary benefits. This proactive approach is far more time-efficient than pulling weeds after they've sprouted, especially because weeds that have already germinated are harder to kill and may have set seed."
+  explanation: "Many weed seeds need light to sprout. Mulch also keeps the soil damp. It does not kill weeds that are already up."
 
-- question: "Chemical herbicides are necessary for maintaining a healthy lawn — proper mowing height and watering practices cannot substitute for them."
+- question: "Twice the amount on the label makes a weed killer work twice as well."
   type: true-false
   answer: false
-  explanation: "Most common lawn problems — weeds, thin grass, drought damage — can be managed effectively through proper cultural practices: mowing at the right height (3+ inches), watering deeply but infrequently, and overseeding bare patches. Taller grass shades the soil and inhibits weed germination. The Common Misconceptions section explicitly addresses this: many homeowners reach for chemicals as a first resort when mechanical practices would handle most care."
+  explanation: "EPA says to follow the label to the letter. More can harm the grass, people, pets and streams. A grown-up does the spraying, and everybody stays off as long as the label says."
 
-- question: "Why does cutting grass too short (below 3 inches) harm lawn health, even if it means you mow less frequently?"
+- question: "A neighbor cuts the lawn to 1 inch, so that mowing is needed less often. What is the hidden price?"
   type: short-answer
-  answer: "Cutting grass too short removes most of the blade, drastically reducing the plant's photosynthetic capacity and stressing its root system. Short grass also leaves soil exposed to direct sunlight, which accelerates water evaporation and warms the soil — conditions that favor weed seed germination. Taller grass blades shade the soil, keeping it cooler and moister while suppressing weeds. The short-term convenience of mowing less frequently is outweighed by the long-term damage to root development and the competitive advantage it gives to weeds."
-  explanation: "The one-third rule and the 3-inch minimum height aren't arbitrary — they reflect the biology of grass. The plant stores energy in its blades and uses that energy to maintain and deepen its root system. When you remove too much blade at once, you impair the plant's ability to recover and grow, which is why well-maintained lawns actually require less intervention, not more."
+  answer: "Short blades make less food, so the roots stay weak. The bare soil dries out and gets light, and weeds sprout. In the end there is more work."
+  explanation: "The right height differs by the kind of grass, often between 2 and 4 inches. The local extension office knows it."
 ```
 
 ## Explainer
 
-From your home maintenance fundamentals, you know that outdoor spaces require regular seasonal attention, not just reactive fixes. Lawn and garden care extends that mindset to living systems — plants and grass respond to care on biological timescales, so understanding the why behind each practice helps you do the right thing at the right time rather than following a rigid schedule regardless of conditions.
+A yard is alive. The right day for a job depends on growth, weather and season, not only on the calendar.
 
-**Grass** is a plant trying to photosynthesize and reproduce. The single most important lawn care practice is mowing height. Cutting grass too short (below 3 inches for most cool-season grasses) stresses the plant, weakens root development, and creates space for weeds. Leaving grass taller shades the soil — reducing water evaporation and inhibiting weed germination. The rule of thumb is the **one-third rule**: never remove more than one-third of the blade in a single mow. If you let grass get too tall between mowings, mow it down gradually over two or three sessions rather than scalping it at once. Mowing is not for a child: at least 12 years for a push mower, 16 for a riding mower, trained by an adult. Before the engine starts children and pets go indoors with someone who watches them; no passengers. Stones, wire and toys off the grass first. Sturdy closed shoes, eye and ear protection, dry grass. Before an adult clears a clog: engine off, blade still, spark plug wire or battery off. Refuel outdoors with a cool engine. Watering deeply but infrequently (1 inch per week, ideally in a single deep session early in the morning) encourages roots to grow deep — deep-rooted grass is more drought-tolerant and harder to kill than grass watered shallowly every day.
+**Grass.** Never take off more than one third of the blade at once. The leaves feed the roots. The right height differs by the kind of grass, often 2 to 4 inches.
 
-**Weeding** is most effective when done before weeds set seed. A single dandelion going to seed can distribute hundreds of new plants across your lawn. The most efficient weeding is pulling by hand with a weeding tool when the soil is moist (after rain or watering), getting the full taproot rather than breaking it off. For gardens, **mulch** — a 2–3 inch layer of wood chips, straw, or compost — suppresses weeds by blocking light to the soil surface, and also retains moisture and regulates soil temperature. Mulching saves more time than weeding after the fact.
+**Water.** A lawn wants about 1 inch a week, with the rain counted. Give it in one or two long turns, so that the roots grow down.
 
-**Garden planting** connects soil quality to plant health. Plants need three things from soil: nutrients, drainage, and structure for roots. Most residential soil benefits from adding **compost** — decomposed organic matter that improves both drainage in clay soils and water retention in sandy soils. Before anybody digs a hole for a tree, shrub or post, an adult in the US calls 811 at least three working days ahead; it is free, and gas pipes and cables get marked. When planting, dig a hole twice as wide as the root ball but no deeper than the plant's root system; planting too deep buries the crown (where stem meets root) and causes rot. Annual vegetables (tomatoes, peppers, squash) need full sun (6+ hours), consistent water, and regular feeding. Perennials and shrubs, once established, largely care for themselves. The highest-leverage landscape maintenance habit is **seasonal pruning**: cutting back dead wood, shaping overgrowth, and removing crossing branches keeps plants healthy and prevents small problems from becoming structural ones. An adult prunes small branches from the ground with hand pruners, gloves and eye protection. Chain saw, ladder work, big limbs and any branch near a wire are for a trained tree worker or the power company.
+**Weeds and mulch.** Many weed seeds need light. A layer of 2 to 4 inches of mulch keeps light out and damp in. Keep it away from the trunk.
+
+**A worked example.** It is Monday. The grass is 4 1/2 inches tall, and the goal is 3. No rain fell for ten days, and 1/2 inch is expected on Thursday. One third of 4 1/2 is 1 1/2, and 4 1/2 − 1 1/2 = 3. So one cut is enough. You gather sticks on Tuesday. A grown-up mows on Wednesday, when the grass is dry. On Thursday 1/2 inch of rain falls. So 1/2 inch is still missing. The sprinkler gives 1/4 inch in 20 minutes, so it runs 40 minutes on Saturday.
+
+Mowing is not for a child: at least 12 years for a push mower, 16 for a riding mower, trained by an adult. Before the engine starts children and pets go indoors with someone who watches them; no passengers. Stones, wire and toys off the grass first. Sturdy closed shoes, eye and ear protection, dry grass. Before an adult clears a clog: engine off, blade still, spark plug wire or battery off. Refuel outdoors with a cool engine.
+
+Before any digging, also for a small bed, an adult in the US calls 811 at least three working days ahead; it is free, and gas pipes and cables get marked.
+
+An adult prunes small branches from the ground with hand pruners, gloves and eye protection. Chain saws, ladder work, big limbs and any branch near a wire are for a trained tree worker or the power company.
+
+Weed killers are for grown-ups only, used by the label to the letter. Everybody stays off the grass until it is dry, and longer if the label says so.

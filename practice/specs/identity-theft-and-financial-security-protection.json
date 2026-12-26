@@ -1,0 +1,1425 @@
+{
+ "topic": "identity-theft-and-financial-security-protection",
+ "learner": "self",
+ "understand": {
+  "what": "identity theft: somebody uses your name and data to get money, credit, a job or care",
+  "two": "two different harms: a new account in your name, or a break into one you have",
+  "freeze": "a credit freeze (US) keeps new credit accounts from being opened; it is free, lasts until lifted, does not change the score, and does not guard accounts you already have",
+  "locks": "a strong password used only once and a second step guard accounts you have",
+  "signs": "signs: bills for things you did not buy, bills that stop coming, unknown accounts on a credit report",
+  "fault": "data are often stolen from companies; the victim is not to blame",
+  "report": "US: IdentityTheft.gov or 1-877-438-4338 gives a plan step by step"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "says which protection works against which harm"
+  },
+  "signs": {
+   "claim": "recognize",
+   "does": "tells a sign that needs a look from an ordinary event"
+  },
+  "steps": {
+   "claim": "explain",
+   "does": "chooses the next step and says why the others fall short"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "finds the payment that nobody made"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "writes a plan for an invented case"
+  }
+ },
+ "errors": {
+  "signorordinary-as-y": {
+   "looks": "puts something else under \"needs a look now\"",
+   "suggests": "may be careful about everything",
+   "next": "is there an everyday reason that fits all of it?"
+  },
+  "signorordinary-as-o": {
+   "looks": "puts something else under \"ordinary\"",
+   "suggests": "may think that thieves always leave loud signs",
+   "next": "what did the person do that explains it?"
+  },
+  "whichlockforwh-as-n": {
+   "looks": "puts something else under \"hinders new accounts in your name\"",
+   "suggests": "may expect one lock to guard every door",
+   "next": "is this about an account that does not exist yet?"
+  },
+  "whichlockforwh-as-e": {
+   "looks": "puts something else under \"guards an account you have\"",
+   "suggests": "may mix up signing in and opening an account",
+   "next": "does the account exist already?"
+  },
+  "whichlockforwh-as-d": {
+   "looks": "puts something else under \"keeps data from getting out\"",
+   "suggests": "may have looked at the result only",
+   "next": "is it about paper, numbers and talk before anything has happened?"
+  },
+  "one-lock-for-all": {
+   "looks": "thinks one protection covers everything",
+   "suggests": "may mix up new accounts and accounts you have",
+   "next": "which door does it lock?"
+  },
+  "waits": {
+   "looks": "wants to wait and see",
+   "suggests": "may think that it will do no harm",
+   "next": "what could a thief do with it? The first hours count most"
+  },
+  "uses-the-strangers-way": {
+   "looks": "answers through the message or the caller",
+   "suggests": "may take the message for the bank",
+   "next": "use the number on the card or on an old bill"
+  },
+  "blames-the-victim": {
+   "looks": "looks for the fault in the victim",
+   "suggests": "may think it only hits careless people",
+   "next": "most data are stolen from companies"
+  },
+  "makes-it-worse": {
+   "looks": "does something that harms or destroys proof",
+   "suggests": "may act in fright",
+   "next": "keep letters, take notes, then act in order"
+  },
+  "takes-a-real-one": {
+   "looks": "picks a payment that has a receipt",
+   "suggests": "may have skipped a receipt",
+   "next": "tick off each receipt, one at a time"
+  },
+  "goes-by-size": {
+   "looks": "picks the largest or the smallest one",
+   "suggests": "may have gone by the size of the sum",
+   "next": "a theft can be small or large. Look for the receipt"
+  }
+ },
+ "tasks": [
+  {
+   "id": "sign-or-ordinary",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "signorordinary",
+    "groups": {
+     "y": "needs a look now",
+     "o": "ordinary"
+    },
+    "items": [
+     {
+      "t": "A bill comes for a phone that Rafi never bought.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "The bills for the card have not come for two months, and nobody changed anything.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A charge of 1 dollar from a shop nobody knows is on the statement.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A letter welcomes Lena to a store card she never asked for.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A debt collector writes to Ivo, 14, who has never borrowed anything.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "The credit report shows a loan in a town where Nia has never been.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A code to sign in arrives, though nobody is signing in.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "The password no longer works, and nobody changed it.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A bank writes that the address was changed; the family has not moved.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "The tax office says that somebody has already sent in a return with this name and number.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A doctor's bill is for a treatment that Omar never had.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A company writes that data of its customers, with identity numbers, were stolen.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A mail thanks Kai for a loan request that Kai never made.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "A small payment to an unknown shop appears three days in a row.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "Mail for the grandmother suddenly goes to another street.",
+      "g": "y",
+      "e": {
+       "o": "signorordinary-as-o"
+      }
+     },
+     {
+      "t": "The statement shows the train ticket that Rafi bought on Monday.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The bank sends the yearly letter with its new prices.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "A code to sign in arrives while Lena is signing in.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The charge has the name of the owner of the pizza place where Ivo ate.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "A store sends a package that Nia ordered last week.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The site asks for a new password after Omar pressed “I forgot it.”",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The library writes that a book is due.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The phone bill is higher in the month with the trip abroad.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "A new card arrives because the old one ends this month.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The bank asks at its counter for a signature on a form that Kai picked up.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The streaming service takes its 9 dollars on the usual day.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "A message says that somebody signed in on the new tablet, which Zoe set up an hour ago.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The refund for the returned jacket shows up as money coming in.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "The school sends a bill for the trip that was announced in May.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     },
+     {
+      "t": "A card was refused; the shop's machine refused all cards that day.",
+      "g": "o",
+      "e": {
+       "y": "signorordinary-as-y"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-lock-for-which-door",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichlockforwh",
+    "groups": {
+     "n": "hinders new accounts in your name",
+     "e": "guards an account you have",
+     "d": "keeps data from getting out"
+    },
+    "items": [
+     {
+      "t": "a credit freeze at all three credit bureaus",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a one-year fraud alert, which asks lenders to check who is asking",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a freeze for a person under 16, asked for by a parent",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "setting the freeze again the day after the car loan was signed",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "leaving the freeze on while no loan is wanted",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "an extended fraud alert for seven years, after a theft was reported",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "renewing a fraud alert when its year is over",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "lifting the freeze only for the days when a loan is really asked for",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "an alert that makes a lender call before it opens a card in your name",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a freeze for a child of nine, although no loan was ever asked for",
+      "g": "n",
+      "e": {
+       "e": "whichlockforwh-as-e",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a long password that is used nowhere else",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a second step at sign-in, such as a code from an app",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a message from the bank at each payment",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a password manager that makes a new password for each site",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "reading the card statement line by line each month",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "signing out on the library computer",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "changing the password after the site had a break-in",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a lock on the phone screen",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "having the bank block a lost card at once",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "a sign-in with a fingerprint on one's own device",
+      "g": "e",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "d": "whichlockforwh-as-d"
+      }
+     },
+     {
+      "t": "shredding old statements before they go into the trash",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "asking a clinic: “Why do you need this number, and must I give it?”",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "leaving the social security card at home and not in the wallet",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "emptying the mailbox on the day the mail comes",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "not reading a card number aloud on the bus",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "putting birth certificates into a locked box",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "leaving the field empty when a contest wants an identity number",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "not posting a picture of a new driver's license",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "wiping an old phone before it is sold",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     },
+     {
+      "t": "hanging up when a caller asks for a birth date and a number",
+      "g": "d",
+      "e": {
+       "n": "whichlockforwh-as-n",
+       "e": "whichlockforwh-as-e"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-helps-most-now",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whathelpsmostn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A company lost the identity numbers of its customers. Lin is one of them. No harm so far.",
+      "a": "a credit freeze at all three bureaus",
+      "no": {
+       "a new and longer password for her mail": "one-lock-for-all",
+       "waiting for a strange bill": "waits"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lin has placed a credit freeze. Then somebody guesses her bank password.",
+      "a": "No, it guards against new accounts only.",
+      "no": {
+       "Yes, a freeze locks all accounts.": "one-lock-for-all",
+       "Yes, if it is set at all three of the bureaus.": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "An unknown payment of 80 dollars is on the statement of Mr. Diaz.",
+      "a": "call the bank with the number on the card",
+      "no": {
+       "wait for the next statement": "waits",
+       "answer the text that says it is from the bank": "uses-the-strangers-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A text says: “Your account is locked. Sign in here.”",
+      "a": "go to the bank's own site or app",
+      "no": {
+       "press the link and look closely at the page": "uses-the-strangers-way",
+       "send back a question": "uses-the-strangers-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ravi uses one password for mail, games and shop. The game site is broken into.",
+      "a": "mail and shop as well",
+      "no": {
+       "only the game": "one-lock-for-all",
+       "nothing, if he plays no more": "waits"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Somebody opened a loan in the name of Ines.",
+      "a": "IdentityTheft.gov",
+      "no": {
+       "the shop next door": "makes-it-worse",
+       "nowhere, it is her own fault": "blames-the-victim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ines finds the false loan in a letter.",
+      "a": "it is kept, with the date",
+      "no": {
+       "it is thrown away in anger": "makes-it-worse",
+       "it is sent back unopened": "makes-it-worse"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A friend says: “A freeze ruins your credit score.”",
+      "a": "It does not change the score.",
+      "no": {
+       "It lowers it a little each month.": "one-lock-for-all",
+       "It lowers it until it is lifted.": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Mrs. Wong has a freeze and wants a car loan.",
+      "a": "lift it for the time she needs",
+      "no": {
+       "give up the loan": "one-lock-for-all",
+       "ask the seller for his password": "makes-it-worse"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tim, 12, gets a letter about a credit card debt.",
+      "a": "show it to a parent today",
+      "no": {
+       "throw it away, he is only 12": "waits",
+       "call the number and explain": "uses-the-strangers-way"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A code arrives on Aya's phone. A caller says he is from the bank and needs it.",
+      "a": "it opens her account, so nobody gets it",
+      "no": {
+       "it proves to the bank that he works there": "uses-the-strangers-way",
+       "it is of no use to him": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Jon's wallet is gone, with a debit card in it.",
+      "a": "have the bank block the card",
+      "no": {
+       "look for it until Sunday": "waits",
+       "print a new photo of himself": "makes-it-worse"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A site offers a contest and asks for a social security number.",
+      "a": "leave the site; a contest needs no such number",
+      "no": {
+       "give a friend's number": "makes-it-worse",
+       "give it, since the site has a lock and looks nice": "uses-the-strangers-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Oskar says: “I am careful, so nobody can steal my identity.”",
+      "a": "that companies lose data too",
+      "no": {
+       "that careful people are richer": "blames-the-victim",
+       "nothing, he is right": "blames-the-victim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Bills for the card of Mr. Abadi stopped coming.",
+      "a": "Somebody may have changed his address.",
+      "no": {
+       "It is good, he owes nothing now.": "waits",
+       "The bank has simply forgotten to write to him.": "waits"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A code by text or a code from an app: which is safer than a password alone?",
+      "a": "Both are safer than none.",
+      "no": {
+       "Neither helps at all.": "one-lock-for-all",
+       "With a code, any password will do.": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Sofia finds three strange charges. She is ashamed and tells nobody.",
+      "a": "knowing that it is not her fault, and that time counts",
+      "no": {
+       "being told how to be much more careful from now on": "blames-the-victim",
+       "waiting until she feels better": "waits"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "One bureau is told to freeze the report of Bela.",
+      "a": "Each must be asked separately.",
+      "no": {
+       "They are told by themselves.": "one-lock-for-all",
+       "They do not matter.": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bela places a fraud alert at one bureau.",
+      "a": "The first one must tell them.",
+      "no": {
+       "They never hear of it.": "one-lock-for-all",
+       "Bela has to pay them.": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A thief is in Noah's mail account.",
+      "a": "New passwords for other sites are sent there.",
+      "no": {
+       "It has the most letters, so it needs the longest one.": "waits",
+       "It is not; only the bank counts.": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Grandpa keeps his password on a note under the keyboard at the club.",
+      "a": "Anybody in the room can read it.",
+      "no": {
+       "It is too long.": "one-lock-for-all",
+       "Nothing, it is only a club.": "waits"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A caller knows Mia's birth date and street.",
+      "a": "No, such data can be bought or found.",
+      "no": {
+       "Yes, nobody but the bank can know these things.": "uses-the-strangers-way",
+       "Yes, if he is polite.": "uses-the-strangers-way"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Pavel wants to throw out old bank letters.",
+      "a": "shred them",
+      "no": {
+       "fold them twice": "waits",
+       "put them at the bottom of the trash": "waits"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A page wants a second email and a phone number in case Ana forgets her password.",
+      "a": "She can get her account back.",
+      "no": {
+       "It makes the page look better.": "one-lock-for-all",
+       "The page can then guess her password.": "one-lock-for-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The bank has given back the stolen 200 dollars.",
+      "a": "No: change the password and watch the statement.",
+      "no": {
+       "Yes, the money is back.": "waits",
+       "Yes, for thieves never come back to the same account.": "waits"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A stranger offers to clean Lea's credit report for 300 dollars.",
+      "a": "dispute the errors with the bureau herself",
+      "no": {
+       "nothing, for only the thief can take it back": "uses-the-strangers-way",
+       "pay half now, half later": "makes-it-worse"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Cem wants a password that he can keep in his head.",
+      "a": "several words that have nothing to do with him",
+      "no": {
+       "his name, his birth year and the name of his street": "makes-it-worse",
+       "the word “password” with a 1": "makes-it-worse"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Aunt Ruth has died. Mail about new cards in her name arrives.",
+      "a": "Yes; the family can tell the bureaus.",
+      "no": {
+       "No, all accounts end by themselves on that day.": "waits",
+       "No, that is not theft.": "waits"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A free app wants to read all messages on Kim's phone.",
+      "a": "Why would it need that?",
+      "no": {
+       "What color is the app?": "waits",
+       "Do friends have it too?": "uses-the-strangers-way"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A freeze has been on for two years.",
+      "a": "No, it lasts until you lift it.",
+      "no": {
+       "Yes, after one year.": "one-lock-for-all",
+       "Yes, after 90 days.": "one-lock-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "statement-against-receipts",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "statementagain",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Statement: market 5; pharmacy 6; bike shop 54; post office 36. Receipts: post office 36; pharmacy 6; bike shop 54.",
+      "a": "market, 5 dollars",
+      "no": {
+       "post office, 36 dollars": "takes-a-real-one",
+       "bike shop, 54 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Statement: bakery 6; bus 17; bike shop 7; kiosk 37. Receipts: bus 17; bike shop 7; bakery 6.",
+      "a": "kiosk, 37 dollars",
+      "no": {
+       "bus, 17 dollars": "takes-a-real-one",
+       "bakery, 6 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Statement: music shop 17; toy shop 39; bike shop 61. Receipts: music shop 17; toy shop 39; bike shop 16.",
+      "a": "at the bike shop",
+      "no": {
+       "at the music shop": "takes-a-real-one",
+       "at the toy shop": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Statement: pharmacy 21; pool 37; bus 54; music shop 45. Receipts: bus 54; music shop 45; pharmacy 21.",
+      "a": "pool, 37 dollars",
+      "no": {
+       "music shop, 45 dollars": "takes-a-real-one",
+       "pharmacy, 21 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Statement: pool 5; kiosk 41; bus 15; music shop 33. Receipts: pool 5; bus 15; kiosk 41.",
+      "a": "music shop, 33 dollars",
+      "no": {
+       "pool, 5 dollars": "goes-by-size",
+       "bus, 15 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Statement: market 34; bookshop 42; movie theater 12. Receipts: bookshop 42; movie theater 21; market 34.",
+      "a": "at the movie theater",
+      "no": {
+       "at the market": "takes-a-real-one",
+       "at the bookshop": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Statement: kiosk 6; paint shop 9; bookshop 34; music shop 28. Receipts: music shop 28; kiosk 6; bookshop 34.",
+      "a": "paint shop, 9 dollars",
+      "no": {
+       "music shop, 28 dollars": "takes-a-real-one",
+       "kiosk, 6 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Statement: bakery 38; post office 52; bus 58; pool 54. Receipts: bakery 38; pool 54; post office 52.",
+      "a": "bus, 58 dollars",
+      "no": {
+       "bakery, 38 dollars": "goes-by-size",
+       "pool, 54 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Statement: kiosk 18; post office 50; bus 48. Receipts: post office 50; bus 84; kiosk 18.",
+      "a": "at the bus",
+      "no": {
+       "at the kiosk": "takes-a-real-one",
+       "at the post office": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Statement: post office 24; market 12; bakery 41; paint shop 9. Receipts: market 12; bakery 41; post office 24.",
+      "a": "paint shop, 9 dollars",
+      "no": {
+       "bakery, 41 dollars": "goes-by-size",
+       "post office, 24 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Statement: kiosk 57; movie theater 33; bike shop 7; toy shop 12. Receipts: kiosk 57; bike shop 7; movie theater 33.",
+      "a": "toy shop, 12 dollars",
+      "no": {
+       "bike shop, 7 dollars": "goes-by-size",
+       "movie theater, 33 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Statement: toy shop 46; pool 56; bookshop 59. Receipts: toy shop 64; bookshop 59; pool 56.",
+      "a": "at the toy shop",
+      "no": {
+       "at the pool": "takes-a-real-one",
+       "at the bookshop": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Statement: pharmacy 2; movie theater 33; post office 55; garden shop 39. Receipts: pharmacy 2; garden shop 39; post office 55.",
+      "a": "movie theater, 33 dollars",
+      "no": {
+       "pharmacy, 2 dollars": "goes-by-size",
+       "post office, 55 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Statement: bike shop 38; pool 22; market 10; music shop 46. Receipts: pool 22; music shop 46; market 10.",
+      "a": "bike shop, 38 dollars",
+      "no": {
+       "pool, 22 dollars": "takes-a-real-one",
+       "music shop, 46 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Statement: bike shop 26; bus 18; paint shop 35. Receipts: bike shop 62; bus 18; paint shop 35.",
+      "a": "at the bike shop",
+      "no": {
+       "at the bus": "takes-a-real-one",
+       "at the paint shop": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Statement: bus 8; market 2; music shop 38; bakery 11. Receipts: bakery 11; market 2; music shop 38.",
+      "a": "bus, 8 dollars",
+      "no": {
+       "bakery, 11 dollars": "takes-a-real-one",
+       "music shop, 38 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Statement: music shop 18; bike shop 24; pharmacy 40; post office 25. Receipts: bike shop 24; pharmacy 40; music shop 18.",
+      "a": "post office, 25 dollars",
+      "no": {
+       "bike shop, 24 dollars": "takes-a-real-one",
+       "pharmacy, 40 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Statement: paint shop 21; toy shop 29; bookshop 42. Receipts: toy shop 29; bookshop 24; paint shop 21.",
+      "a": "at the bookshop",
+      "no": {
+       "at the paint shop": "takes-a-real-one",
+       "at the toy shop": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Statement: toy shop 3; kiosk 15; pharmacy 35; pool 25. Receipts: pharmacy 35; toy shop 3; pool 25.",
+      "a": "kiosk, 15 dollars",
+      "no": {
+       "pharmacy, 35 dollars": "goes-by-size",
+       "toy shop, 3 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Statement: post office 35; bus 25; kiosk 12; bookshop 24. Receipts: post office 35; kiosk 12; bookshop 24.",
+      "a": "bus, 25 dollars",
+      "no": {
+       "post office, 35 dollars": "goes-by-size",
+       "bookshop, 24 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Statement: music shop 14; garden shop 62; movie theater 40. Receipts: movie theater 40; garden shop 62; music shop 41.",
+      "a": "at the music shop",
+      "no": {
+       "at the garden shop": "takes-a-real-one",
+       "at the movie theater": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Statement: kiosk 32; bakery 18; garden shop 14; bookshop 46. Receipts: kiosk 32; bookshop 46; bakery 18.",
+      "a": "garden shop, 14 dollars",
+      "no": {
+       "bookshop, 46 dollars": "goes-by-size",
+       "bakery, 18 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Statement: movie theater 14; bus 23; toy shop 15; paint shop 32. Receipts: bus 23; paint shop 32; toy shop 15.",
+      "a": "movie theater, 14 dollars",
+      "no": {
+       "bus, 23 dollars": "takes-a-real-one",
+       "toy shop, 15 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Statement: bike shop 13; kiosk 32; bus 27. Receipts: bike shop 31; kiosk 32; bus 27.",
+      "a": "at the bike shop",
+      "no": {
+       "at the kiosk": "takes-a-real-one",
+       "at the bus": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Statement: music shop 24; toy shop 11; paint shop 37; post office 10. Receipts: paint shop 37; post office 10; toy shop 11.",
+      "a": "music shop, 24 dollars",
+      "no": {
+       "paint shop, 37 dollars": "goes-by-size",
+       "toy shop, 11 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Statement: bike shop 18; movie theater 15; garden shop 20; bakery 34. Receipts: bike shop 18; garden shop 20; bakery 34.",
+      "a": "movie theater, 15 dollars",
+      "no": {
+       "bike shop, 18 dollars": "takes-a-real-one",
+       "garden shop, 20 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Statement: toy shop 56; pharmacy 69; bakery 58. Receipts: pharmacy 69; toy shop 56; bakery 85.",
+      "a": "at the bakery",
+      "no": {
+       "at the toy shop": "takes-a-real-one",
+       "at the pharmacy": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Statement: pool 51; toy shop 13; bakery 40; paint shop 2. Receipts: bakery 40; paint shop 2; pool 51.",
+      "a": "toy shop, 13 dollars",
+      "no": {
+       "paint shop, 2 dollars": "goes-by-size",
+       "pool, 51 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Statement: pool 35; bakery 37; market 32; post office 52. Receipts: market 32; bakery 37; post office 52.",
+      "a": "pool, 35 dollars",
+      "no": {
+       "market, 32 dollars": "goes-by-size",
+       "post office, 52 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Statement: bookshop 57; bakery 68; bus 82. Receipts: bookshop 75; bakery 68; bus 82.",
+      "a": "at the bookshop",
+      "no": {
+       "at the bakery": "takes-a-real-one",
+       "at the bus": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Statement: music shop 14; pool 46; toy shop 19; garden shop 30. Receipts: pool 46; music shop 14; toy shop 19.",
+      "a": "garden shop, 30 dollars",
+      "no": {
+       "pool, 46 dollars": "goes-by-size",
+       "music shop, 14 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Statement: pool 28; movie theater 9; paint shop 27; pharmacy 30. Receipts: movie theater 9; pharmacy 30; pool 28.",
+      "a": "paint shop, 27 dollars",
+      "no": {
+       "pharmacy, 30 dollars": "goes-by-size",
+       "pool, 28 dollars": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Statement: movie theater 62; post office 30; bookshop 57. Receipts: post office 30; movie theater 26; bookshop 57.",
+      "a": "at the movie theater",
+      "no": {
+       "at the post office": "takes-a-real-one",
+       "at the bookshop": "takes-a-real-one"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Statement: movie theater 58; kiosk 33; bus 12; bike shop 44. Receipts: bike shop 44; bus 12; movie theater 58.",
+      "a": "kiosk, 33 dollars",
+      "no": {
+       "bike shop, 44 dollars": "takes-a-real-one",
+       "bus, 12 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Statement: market 22; bike shop 7; movie theater 48; toy shop 25. Receipts: bike shop 7; toy shop 25; movie theater 48.",
+      "a": "market, 22 dollars",
+      "no": {
+       "toy shop, 25 dollars": "takes-a-real-one",
+       "movie theater, 48 dollars": "goes-by-size"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Statement: bike shop 84; market 76; pool 19. Receipts: bike shop 48; pool 19; market 76.",
+      "a": "at the bike shop",
+      "no": {
+       "at the market": "takes-a-real-one",
+       "at the pool": "takes-a-real-one"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-plan-for-the-first-day",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Dana finds two payments she never made on her card",
+      "p": "call the bank with the number on the card\nhave the card blocked\nnew password, second step\nreport at IdentityTheft.gov\nnote day, time and name for each call\nread the next statements line by line"
+     },
+     {
+      "c": "Mr. Sato gets a bill for a loan he never took",
+      "p": "write to the lender that it was not him\nfreeze at all three bureaus\nreport at IdentityTheft.gov, keep the report\nask the bureaus to remove the loan\nkeep all letters"
+     },
+     {
+      "c": "a company lost the data of Yusuf, 13, with his identity number",
+      "p": "tell a parent\nthe parent asks all three bureaus for a freeze for a person under 16\nbe wary of calls that mention the break-in\nnothing is given to callers"
+     },
+     {
+      "c": "somebody has got into the mail account of Ella",
+      "p": "get back in by the official way\nnew password, second step\nsign out all devices\nchange other passwords that could be reset by mail\ntell friends that false mails may come"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {c}",
+   "ask": "write what the thief can do with this, in one sentence | write the steps in order; mark which are for today | write beside each step who does it: the person, a parent, the bank | write one thing that must not be done | compare: {p} | explain to a partner why blocking comes before searching for the thief",
+   "watch": [
+    {
+     "see": "your first step is to find the thief",
+     "means": "that is work for the police; meanwhile money flows",
+     "next": "first close the door"
+    },
+    {
+     "see": "you wrote only: change the password",
+     "means": "that does not stop a new loan",
+     "next": "ask: is it an account the person has, or a new one?"
+    },
+    {
+     "see": "no step has a name beside it",
+     "means": "then everybody waits for somebody else",
+     "next": "write one name for each step"
+    },
+    {
+     "see": "something like this has happened to you or at home",
+     "means": "it is not your fault, and help is there",
+     "next": "put the card away; tell a parent or another adult you trust today; US: IdentityTheft.gov or 1-877-438-4338"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "tricks that callers and messages use": "financial-fraud-types-and-prevention; phishing-and-scams",
+  "what a credit report contains": "credit-reports-contents-and-history",
+  "how thieves get data": "only as far as needed to protect oneself"
+ },
+ "sources": [
+  "https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts",
+  "https://consumer.ftc.gov/articles/what-know-about-identity-theft",
+  "https://consumer.ftc.gov/articles/free-credit-reports",
+  "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards"
+ ],
+ "lines": {
+  "signorordinary": "is this a warning sign, or an ordinary event?",
+  "signorordinary.y": "it does not fit with what the person did; somebody else may be behind it",
+  "signorordinary.o": "it fits with something the person did or knows",
+  "whichlockforwh": "what does this do?",
+  "whichlockforwh.n": "it works at the place where lenders look before they open an account",
+  "whichlockforwh.e": "it works at the sign-in, or shows quickly that somebody got in",
+  "whichlockforwh.d": "it leaves less to find or to copy",
+  "whathelpsmostn.i1": "Which step hinders new loans in her name?",
+  "whathelpsmostn.i1.why": "a new password guards an account she has; a loan would be a new one",
+  "whathelpsmostn.i2": "Did the freeze stop that?",
+  "whathelpsmostn.i2.why": "for the account she has, the password and a second step count",
+  "whathelpsmostn.i3": "What does he do first?",
+  "whathelpsmostn.i3.why": "the number on the card leads to the real bank, and time counts",
+  "whathelpsmostn.i4": "How does Emma find out whether it is true?",
+  "whathelpsmostn.i4.why": "a false page can look perfect; her own way cannot be faked by the text",
+  "whathelpsmostn.i5": "What is in danger?",
+  "whathelpsmostn.i5.why": "thieves try the same password elsewhere",
+  "whathelpsmostn.i6": "Where can she report it in the US and get a plan?",
+  "whathelpsmostn.i6.why": "the site of the Federal Trade Commission gives steps and ready letters",
+  "whathelpsmostn.i7": "What should happen to the letter?",
+  "whathelpsmostn.i7.why": "letters and dates are proof when the loan is disputed",
+  "whathelpsmostn.i8": "What is true?",
+  "whathelpsmostn.i8.why": "the Federal Trade Commission says so plainly",
+  "whathelpsmostn.i9": "What does she do?",
+  "whathelpsmostn.i9.why": "lifting is free, and afterward the freeze can go back on",
+  "whathelpsmostn.i10": "What does he do?",
+  "whathelpsmostn.i10.why": "a person under 16 can be a victim too; a parent can ask the bureaus for a freeze",
+  "whathelpsmostn.i11": "What is the code for?",
+  "whathelpsmostn.i11.why": "whoever has password and code is inside",
+  "whathelpsmostn.i12": "What comes first?",
+  "whathelpsmostn.i12.why": "the sooner it is reported, the less can be lost, also by law",
+  "whathelpsmostn.i13": "What is a good answer?",
+  "whathelpsmostn.i13.why": "a contest has no good reason to ask; and somebody else's number is not yours to give",
+  "whathelpsmostn.i14": "What does he overlook?",
+  "whathelpsmostn.i14.why": "his data are also stored where he has no say",
+  "whathelpsmostn.i15": "Why does that matter?",
+  "whathelpsmostn.i15.why": "the debt goes on; a thief may have sent the mail elsewhere",
+  "whathelpsmostn.i16": "What is true?",
+  "whathelpsmostn.i16.why": "the second step stops a thief who has only the password; the password should still be strong",
+  "whathelpsmostn.i17": "What would help her most?",
+  "whathelpsmostn.i17.why": "shame costs time, and time helps the thief",
+  "whathelpsmostn.i18": "What about the other two?",
+  "whathelpsmostn.i18.why": "for a freeze you ask all three; only with a fraud alert does one tell the others",
+  "whathelpsmostn.i19": "What about the other two?",
+  "whathelpsmostn.i19.why": "that is how alerts differ from a freeze",
+  "whathelpsmostn.i20": "Why is mail so important?",
+  "whathelpsmostn.i20.why": "whoever reads the mail can set new passwords elsewhere",
+  "whathelpsmostn.i21": "What is the matter?",
+  "whathelpsmostn.i21.why": "the place is the problem; a password manager or a locked drawer at home is better",
+  "whathelpsmostn.i22": "Does this prove that he is from the bank?",
+  "whathelpsmostn.i22.why": "data from a break-in are sold; knowing them proves nothing",
+  "whathelpsmostn.i23": "What is the safest way?",
+  "whathelpsmostn.i23.why": "a shredded paper gives nobody a full number",
+  "whathelpsmostn.i24": "Why can that be useful?",
+  "whathelpsmostn.i24.why": "a way back in helps when a thief has changed the password",
+  "whathelpsmostn.i25": "Is everything done?",
+  "whathelpsmostn.i25.why": "as long as the thief has the password, it can happen again",
+  "whathelpsmostn.i26": "What can she do for free?",
+  "whathelpsmostn.i26.why": "everybody may dispute errors, and it costs nothing",
+  "whathelpsmostn.i27": "Which idea is best?",
+  "whathelpsmostn.i27.why": "length and surprise count; a name is the first thing a thief tries. Never use an example you have seen",
+  "whathelpsmostn.i28": "Can the dead be victims?",
+  "whathelpsmostn.i28.why": "a name can still be used; the family reports it",
+  "whathelpsmostn.i29": "What is the best question?",
+  "whathelpsmostn.i29.why": "codes and private things stand in messages",
+  "whathelpsmostn.i30": "Has it run out?",
+  "whathelpsmostn.i30.why": "the one year belongs to a first fraud alert",
+  "statementagain.i1": "Which payment has no receipt?",
+  "statementagain.i1.why": "post office, pharmacy, bike shop have receipts; market for 5 dollars has none, so somebody should ask the bank",
+  "statementagain.i2": "Which payment has no receipt?",
+  "statementagain.i2.why": "bus, bike shop, bakery have receipts; kiosk for 37 dollars has none, so somebody should ask the bank",
+  "statementagain.i3": "Where do statement and receipt differ?",
+  "statementagain.i3.why": "at the bike shop the receipt says 16 and the statement 61",
+  "statementagain.i4": "Which payment has no receipt?",
+  "statementagain.i4.why": "bus, music shop, pharmacy have receipts; pool for 37 dollars has none, so somebody should ask the bank",
+  "statementagain.i5": "Which payment has no receipt?",
+  "statementagain.i5.why": "pool, bus, kiosk have receipts; music shop for 33 dollars has none, so somebody should ask the bank",
+  "statementagain.i6": "Where do statement and receipt differ?",
+  "statementagain.i6.why": "at the movie theater the receipt says 21 and the statement 12",
+  "statementagain.i7": "Which payment has no receipt?",
+  "statementagain.i7.why": "music shop, kiosk, bookshop have receipts; paint shop for 9 dollars has none, so somebody should ask the bank",
+  "statementagain.i8": "Which payment has no receipt?",
+  "statementagain.i8.why": "bakery, pool, post office have receipts; bus for 58 dollars has none, so somebody should ask the bank",
+  "statementagain.i9": "Where do statement and receipt differ?",
+  "statementagain.i9.why": "at the bus the receipt says 84 and the statement 48",
+  "statementagain.i10": "Which payment has no receipt?",
+  "statementagain.i10.why": "market, bakery, post office have receipts; paint shop for 9 dollars has none, so somebody should ask the bank",
+  "statementagain.i11": "Which payment has no receipt?",
+  "statementagain.i11.why": "kiosk, bike shop, movie theater have receipts; toy shop for 12 dollars has none, so somebody should ask the bank",
+  "statementagain.i12": "Where do statement and receipt differ?",
+  "statementagain.i12.why": "at the toy shop the receipt says 64 and the statement 46",
+  "statementagain.i13": "Which payment has no receipt?",
+  "statementagain.i13.why": "pharmacy, garden shop, post office have receipts; movie theater for 33 dollars has none, so somebody should ask the bank",
+  "statementagain.i14": "Which payment has no receipt?",
+  "statementagain.i14.why": "pool, music shop, market have receipts; bike shop for 38 dollars has none, so somebody should ask the bank",
+  "statementagain.i15": "Where do statement and receipt differ?",
+  "statementagain.i15.why": "at the bike shop the receipt says 62 and the statement 26",
+  "statementagain.i16": "Which payment has no receipt?",
+  "statementagain.i16.why": "bakery, market, music shop have receipts; bus for 8 dollars has none, so somebody should ask the bank",
+  "statementagain.i17": "Which payment has no receipt?",
+  "statementagain.i17.why": "bike shop, pharmacy, music shop have receipts; post office for 25 dollars has none, so somebody should ask the bank",
+  "statementagain.i18": "Where do statement and receipt differ?",
+  "statementagain.i18.why": "at the bookshop the receipt says 24 and the statement 42",
+  "statementagain.i19": "Which payment has no receipt?",
+  "statementagain.i19.why": "pharmacy, toy shop, pool have receipts; kiosk for 15 dollars has none, so somebody should ask the bank",
+  "statementagain.i20": "Which payment has no receipt?",
+  "statementagain.i20.why": "post office, kiosk, bookshop have receipts; bus for 25 dollars has none, so somebody should ask the bank",
+  "statementagain.i21": "Where do statement and receipt differ?",
+  "statementagain.i21.why": "at the music shop the receipt says 41 and the statement 14",
+  "statementagain.i22": "Which payment has no receipt?",
+  "statementagain.i22.why": "kiosk, bookshop, bakery have receipts; garden shop for 14 dollars has none, so somebody should ask the bank",
+  "statementagain.i23": "Which payment has no receipt?",
+  "statementagain.i23.why": "bus, paint shop, toy shop have receipts; movie theater for 14 dollars has none, so somebody should ask the bank",
+  "statementagain.i24": "Where do statement and receipt differ?",
+  "statementagain.i24.why": "at the bike shop the receipt says 31 and the statement 13",
+  "statementagain.i25": "Which payment has no receipt?",
+  "statementagain.i25.why": "paint shop, post office, toy shop have receipts; music shop for 24 dollars has none, so somebody should ask the bank",
+  "statementagain.i26": "Which payment has no receipt?",
+  "statementagain.i26.why": "bike shop, garden shop, bakery have receipts; movie theater for 15 dollars has none, so somebody should ask the bank",
+  "statementagain.i27": "Where do statement and receipt differ?",
+  "statementagain.i27.why": "at the bakery the receipt says 85 and the statement 58",
+  "statementagain.i28": "Which payment has no receipt?",
+  "statementagain.i28.why": "bakery, paint shop, pool have receipts; toy shop for 13 dollars has none, so somebody should ask the bank",
+  "statementagain.i29": "Which payment has no receipt?",
+  "statementagain.i29.why": "market, bakery, post office have receipts; pool for 35 dollars has none, so somebody should ask the bank",
+  "statementagain.i30": "Where do statement and receipt differ?",
+  "statementagain.i30.why": "at the bookshop the receipt says 75 and the statement 57",
+  "statementagain.i31": "Which payment has no receipt?",
+  "statementagain.i31.why": "pool, music shop, toy shop have receipts; garden shop for 30 dollars has none, so somebody should ask the bank",
+  "statementagain.i32": "Which payment has no receipt?",
+  "statementagain.i32.why": "movie theater, pharmacy, pool have receipts; paint shop for 27 dollars has none, so somebody should ask the bank",
+  "statementagain.i33": "Where do statement and receipt differ?",
+  "statementagain.i33.why": "at the movie theater the receipt says 26 and the statement 62",
+  "statementagain.i34": "Which payment has no receipt?",
+  "statementagain.i34.why": "bike shop, bus, movie theater have receipts; kiosk for 33 dollars has none, so somebody should ask the bank",
+  "statementagain.i35": "Which payment has no receipt?",
+  "statementagain.i35.why": "bike shop, toy shop, movie theater have receipts; market for 22 dollars has none, so somebody should ask the bank",
+  "statementagain.i36": "Where do statement and receipt differ?",
+  "statementagain.i36.why": "at the bike shop the receipt says 48 and the statement 84"
+ }
+}

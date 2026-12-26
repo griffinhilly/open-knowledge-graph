@@ -1,0 +1,792 @@
+{
+ "topic": "water-properties-in-cooking",
+ "learner": "self",
+ "understand": {
+  "boil": "boiling water stays at one heat: 212°F (100°C) by the sea, less in the mountains; more fire makes more steam",
+  "simmer": "a simmer is a little cooler than a boil, and it moves less",
+  "steam": "water that turns to steam takes a lot of heat with it; so wet food stays cool and does not brown",
+  "store": "it takes much heat to warm water, and it cools slowly",
+  "dissolve": "salt and sugar dissolve and spread through it; oil does not",
+  "cold": "take cold tap water for cooking and drinking: hot tap water can bring more lead from old pipes, and boiling does not take lead out",
+  "hard": "hard water holds calcium and magnesium; dry beans stay harder in it",
+  "burn": "boiling water and steam burn; a grown-up handles both"
+ },
+ "can": {
+  "which": {
+   "claim": "explain",
+   "does": "names the property behind a kitchen event"
+  },
+  "predict": {
+   "claim": "transfer",
+   "does": "predicts what will happen and says why"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "does a cold-water test and explains it"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "answers a false claim"
+  }
+ },
+ "errors": {
+  "more-heat-is-hotter": {
+   "looks": "thinks boiling water gets hotter with more fire",
+   "suggests": "it looks wilder",
+   "next": "ask: where does the extra heat go?"
+  },
+  "forgets-steam-takes-heat": {
+   "looks": "forgets that steam carries heat away",
+   "suggests": "steam feels hot, so it seems to bring heat",
+   "next": "think of wet skin in the wind"
+  },
+  "dissolved-is-gone": {
+   "looks": "thinks salt or sugar is gone",
+   "suggests": "nothing can be seen",
+   "next": "taste tells; or let the water dry up"
+  },
+  "oil-dissolves-too": {
+   "looks": "lets water take up oil or their smells",
+   "suggests": "both are liquid",
+   "next": "shake them and wait"
+  },
+  "boiling-cleans-all": {
+   "looks": "thinks boiling takes everything bad out",
+   "suggests": "boiling does kill germs",
+   "next": "germs die; metals and salt stay"
+  },
+  "same-heat-same-speed": {
+   "looks": "thinks that equal heat means equal cooking",
+   "suggests": "one number seems enough",
+   "next": "ask how big the pieces are and how much water there is"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-property",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prop",
+    "groups": {
+     "b": "boiling water stays at one heat",
+     "s": "turning to steam takes heat away",
+     "d": "water dissolves things and spreads them"
+    },
+    "items": [
+     {
+      "t": "Eggs take as long in a wild boil as in a calm one.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A cook turns the burner down once the pot boils, and nothing slows down.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A sauce over a pot of boiling water does not scorch.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The thermometer in the soup climbs to 212°F and stops.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "On a high mountain potatoes need longer.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Food in boiling water never turns brown.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A pot that has boiled dry burns within minutes.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Cook’s notes: 5 minutes of boiling, 212°F; 20 minutes, 212°F.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A pressure cooker cooks faster.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A chef checks a thermometer in boiling water.",
+      "g": "b",
+      "e": {
+       "s": "forgets-steam-takes-heat",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Wet tofu stays pale in the hot pan for minutes.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Sweat cools a runner.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Blowing over soup cools it.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Rinsed potatoes do not get crisp in the oven.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A wet cloth round a jug keeps the milk cool on a dry day.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The crust of bread browns only when its surface has dried.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The hiss stops, and then the onions begin to brown.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Uncovered soup cools faster than covered soup.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Dry hands feel warmer than wet ones in the same wind.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Fries go in dry, so the oil does not cool so much.",
+      "g": "s",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "d": "dissolved-is-gone"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The potatoes taste salty to the middle.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Tea colors the whole cup without a spoon.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Boiled beets turn their water red.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Soup is less salty after more water goes in.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The kettle has a white crust inside.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Sugar goes out of sight in lemonade.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Boiled kale can lose some of its vitamin C to the water.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Bones and vegetables turn water into broth.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Soaking salty olives makes them milder.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Seawater dries up in a dish, and crystals lie there.",
+      "g": "d",
+      "e": {
+       "b": "more-heat-is-hotter",
+       "s": "forgets-steam-takes-heat"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-will-happen",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pred",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Pot A boils gently, pot B wildly. Same pasta, by the sea.",
+      "a": "neither",
+      "no": {
+       "pot B": "more-heat-is-hotter",
+       "pot A": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“A simmer is exactly as hot as a boil,” says a page.",
+      "a": "a simmer is a little cooler",
+      "no": {
+       "a simmer is hotter": "more-heat-is-hotter",
+       "the page is right": "same-heat-same-speed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "At 5,000 feet water boils at 203°F. A cook wants 212°F and turns up the fire.",
+      "a": "203°F",
+      "no": {
+       "212°F": "more-heat-is-hotter",
+       "220°F": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "One cup of water and one gallon stand on equal burners.",
+      "a": "the cup",
+      "no": {
+       "the gallon": "same-heat-same-speed",
+       "both at once": "same-heat-same-speed"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Soup boils down from 4 cups to 2. Nobody adds salt.",
+      "a": "saltier",
+      "no": {
+       "less salty": "dissolved-is-gone",
+       "as before": "dissolved-is-gone"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Salt water dries up in a dish on the sill.",
+      "a": "the salt",
+      "no": {
+       "nothing": "dissolved-is-gone",
+       "half of the water": "forgets-steam-takes-heat"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Hot tap water boils sooner than cold. A cook wants to use it for rice.",
+      "a": "it can bring more lead from old pipes",
+      "no": {
+       "it makes rice taste sweet": "dissolved-is-gone",
+       "none, boiling cleans it": "boiling-cleans-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Water with lead in it is boiled for ten minutes.",
+      "a": "it is all still there",
+      "no": {
+       "it leaves with the steam": "boiling-cleans-all",
+       "it is killed by the heat": "boiling-cleans-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Dry beans in very hard water are still firm after two hours.",
+      "a": "the minerals in the water",
+      "no": {
+       "the water was too soft": "same-heat-same-speed",
+       "beans dissolve slowly": "dissolved-is-gone"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Steak is patted dry. A second one goes in wet.",
+      "a": "the dry one",
+      "no": {
+       "the wet one": "forgets-steam-takes-heat",
+       "both at once, same pan": "same-heat-same-speed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A cook covers the browning onions with a lid.",
+      "a": "they get soft and stay pale",
+      "no": {
+       "they brown faster": "forgets-steam-takes-heat",
+       "they dry out": "forgets-steam-takes-heat"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Garlic smell is wanted all through a dish. One cook warms it in water, one in oil.",
+      "a": "the oil",
+      "no": {
+       "the water": "oil-dissolves-too",
+       "both the same, both are liquid": "oil-dissolves-too"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Oil and water are shaken in a jar and left alone.",
+      "a": "two layers",
+      "no": {
+       "one clear liquid": "oil-dissolves-too",
+       "water on top of the oil": "oil-dissolves-too"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A cold egg goes into 2 cups of boiling water, another into 10 cups.",
+      "a": "the pot with 2 cups",
+      "no": {
+       "the pot with 10 cups": "same-heat-same-speed",
+       "in neither": "same-heat-same-speed"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Whole potatoes and cubes boil in one pot.",
+      "a": "the cubes",
+      "no": {
+       "the whole ones": "same-heat-same-speed",
+       "both, the water is the same": "same-heat-same-speed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A spoon of salt goes into a pot that is about to boil.",
+      "a": "hardly at all",
+      "no": {
+       "about 50 degrees": "more-heat-is-hotter",
+       "it cannot boil any more": "dissolved-is-gone"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Steam meets a cold window in the kitchen.",
+      "a": "drops of water",
+      "no": {
+       "drops of oil": "oil-dissolves-too",
+       "salt crystals": "dissolved-is-gone"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Steam burns worse than you would expect.",
+      "a": "it gives off heat as it turns to water",
+      "no": {
+       "it is mixed with fire": "more-heat-is-hotter",
+       "it has salt in it": "dissolved-is-gone"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A soup is far too salty. A cook boils it longer “to get the salt out”.",
+      "a": "it gets saltier",
+      "no": {
+       "it gets milder": "dissolved-is-gone",
+       "the salt burns off": "boiling-cleans-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Tea in cold water and tea in hot water, five minutes each.",
+      "a": "the hot one",
+      "no": {
+       "the cold one": "dissolved-is-gone",
+       "both the same": "same-heat-same-speed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mia puts an ice cube into a bowl of cold water. Tom puts his on a plate, in air just as cool.",
+      "a": "Mia’s",
+      "no": {
+       "Tom’s": "same-heat-same-speed",
+       "both at once, same temperature": "same-heat-same-speed"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pan juice is boiled down with no lid.",
+      "a": "the taste",
+      "no": {
+       "the heat of the liquid": "more-heat-is-hotter",
+       "nothing, it only gets less": "dissolved-is-gone"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A meat broth is boiling. A piece of chicken in it reads 150°F inside.",
+      "a": "the middle warms up last",
+      "no": {
+       "the thermometer is broken": "same-heat-same-speed",
+       "broth boils at 150°F": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A cook adds ice to boiling pasta water “so that it boils harder”.",
+      "a": "the boiling stops for a while",
+      "no": {
+       "it boils harder": "more-heat-is-hotter",
+       "nothing at all": "same-heat-same-speed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cold-water-lab",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "does salt leave with the water?",
+      "plan": "a teaspoon of salt water on a dark plate, plain water on another; leave both on the sill until they are dry",
+      "see": "crystals on the first plate, next to nothing on the second"
+     },
+     {
+      "q": "does drying cool things?",
+      "plan": "wet the back of one hand and wave both hands",
+      "see": "the wet hand feels cooler, though both are in the same air"
+     },
+     {
+      "q": "what mixes with water?",
+      "plan": "four clear plastic cups of cold water; stir in sugar, salt, flour and a few drops of oil",
+      "see": "sugar and salt go out of sight; flour makes it cloudy and sinks; oil floats"
+     },
+     {
+      "q": "does small go faster?",
+      "plan": "a sugar cube and a spoon of loose sugar, each in half a cup of cold water, stirred alike",
+      "see": "the loose sugar is gone first: more of it touches the water"
+     }
+    ]
+   },
+   "materials": "cold water, plastic cups or plates, a spoon, and what the plan names",
+   "setup": "the question: {q}",
+   "ask": "write what you expect and why | the plan: {plan} | what must be the same in both? | look, and write down only what you see | usual result: {see} | now the kitchen: name one dish or job where the same thing happens | draw where the water, the heat or the salt went",
+   "watch": [
+    {
+     "see": "when you write what you expected and not what you saw",
+     "means": "that happens to scientists too",
+     "next": "look again and say it aloud"
+    },
+    {
+     "see": "when nothing happens",
+     "means": "time or amount may be too small",
+     "next": "wait longer, or change one thing"
+    },
+    {
+     "see": "when you find the same thing in a pot",
+     "means": "you have left the lab",
+     "next": "tell a cook why it helps to know it"
+    }
+   ],
+   "safety": "cold water only, plastic and no glass, nothing heated | nobody drinks or tastes a test, and no raw flour goes in the mouth | wipe up spills at once | pour the cup with oil into an old plastic bottle, close it and put it in the trash; wash your hands"
+  },
+  {
+   "id": "answer-the-cook",
+   "can": "claim",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Turn it up! Then the potatoes are done in half the time",
+      "answer": "it boils at 212°F either way, by the sea; smaller pieces would help"
+     },
+     {
+      "claim": "I boiled the water, so everything bad is out of it",
+      "answer": "germs die; lead and other metals stay"
+     },
+     {
+      "claim": "The salt has melted away",
+      "answer": "it has dissolved; the water tastes of it and leaves crystals when it dries"
+     },
+     {
+      "claim": "Steam is only fog",
+      "answer": "steam is water as a gas, cannot be seen and burns; the fog is small drops"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a cook says: {claim}",
+   "ask": "what is right in it? | what is wrong? | the point: {answer} | draw one picture that would convince the cook | plan how one could check it: which part could you do with cold water, and which only a grown-up at the stove? | say it all in three sentences, friendly enough for a busy kitchen",
+   "watch": [
+    {
+     "see": "when you only say wrong",
+     "means": "the cook will not remember it",
+     "next": "say what happens instead"
+    },
+    {
+     "see": "when the word melted comes up",
+     "means": "melting needs heat, dissolving needs a liquid",
+     "next": "give one example of each"
+    },
+    {
+     "see": "when you find what is right in the claim",
+     "means": "then the cook listens",
+     "next": "start with it"
+    }
+   ],
+   "safety": "talk and paper; no hot water"
+  }
+ ],
+ "left_out": {
+  "ions and polar molecules": "water-as-universal-solvent",
+  "boiling step by step": "boiling-and-simmering",
+  "filters and which water to buy": "depends on the pipes at home; the water company knows"
+ },
+ "sources": [
+  "https://extension.colostate.edu/resource/high-elevation-food-preparation/",
+  "https://www.epa.gov/ground-water-and-drinking-water/basic-information-about-lead-drinking-water",
+  "https://extension.colostate.edu/?p=18550",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://en.wikipedia.org/wiki/Maillard_reaction",
+  "https://medlineplus.gov/ency/article/002404.htm (opened by the second reader: vitamin C dissolves in water, cooking can reduce it)"
+ ],
+ "lines": {
+  "prop": "which property of water explains this best?",
+  "prop.b": "extra heat only makes steam, so the temperature stands still",
+  "prop.s": "the water leaves and takes heat along",
+  "prop.d": "the stuff goes into the water and moves with it",
+  "prop.r1": "both boil at the same temperature",
+  "prop.r2": "less fire still keeps it boiling",
+  "prop.r3": "the pot below never gets hotter than boiling",
+  "prop.r4": "by the sea that is the limit",
+  "prop.r5": "there the limit is lower",
+  "prop.r6": "boiling water is not hot enough for browning",
+  "prop.r7": "the water had held the heat down; now nothing does",
+  "prop.r8": "the number stands still",
+  "prop.r9": "under pressure the limit is higher",
+  "prop.r10": "the boiling point is a known number, once one knows how high one lives",
+  "prop.r11": "the heat goes into making steam",
+  "prop.r12": "the water leaves the skin and takes heat along",
+  "prop.r13": "more water leaves the surface",
+  "prop.r14": "the water has to go first",
+  "prop.r15": "the water dries off and takes heat along",
+  "prop.r16": "the oven’s heat first goes into turning the water to steam",
+  "prop.r17": "the water has left",
+  "prop.r18": "the lid keeps the steam in",
+  "prop.r19": "drying takes heat",
+  "prop.r20": "less water to turn to steam",
+  "prop.r21": "salt went in with the water",
+  "prop.r22": "the color spreads through the water",
+  "prop.r23": "the red stuff goes into water",
+  "prop.r24": "the same salt in more water",
+  "prop.r25": "minerals that were in the water stay behind",
+  "prop.r26": "the drink is sweet all through",
+  "prop.r27": "vitamin C goes into water",
+  "prop.r28": "taste goes from them into the water",
+  "prop.r29": "salt moves out into the water",
+  "prop.r30": "the salt had been in it all the time",
+  "pred.i1": "which water is hotter?",
+  "pred.i1.why": "both are at about 212°F",
+  "pred.i2": "what is right?",
+  "pred.i2.why": "a few small bubbles, somewhat below 212°F",
+  "pred.i3": "what will the thermometer say?",
+  "pred.i3.why": "the boiling point there is the limit in an open pot",
+  "pred.i4": "which boils first?",
+  "pred.i4.why": "less water needs less heat",
+  "pred.i5": "how does it taste now?",
+  "pred.i5.why": "the water leaves, the salt stays",
+  "pred.i6": "what is left?",
+  "pred.i6.why": "only the water goes into the air",
+  "pred.i7": "what is the catch?",
+  "pred.i7.why": "take cold tap water; boiling does not take lead out",
+  "pred.i8": "what about the lead?",
+  "pred.i8.why": "boiling kills germs; a metal stays, in a little less water",
+  "pred.i9": "what may be one reason?",
+  "pred.i9.why": "calcium keeps the skins firm; old beans are another reason",
+  "pred.i10": "which browns first?",
+  "pred.i10.why": "on the wet one the heat first goes into steam",
+  "pred.i11": "what happens?",
+  "pred.i11.why": "the lid keeps the water in",
+  "pred.i12": "which carries more of the smell?",
+  "pred.i12.why": "many smells dissolve better in oil than in water",
+  "pred.i13": "what does the jar show after ten minutes?",
+  "pred.i13.why": "oil does not dissolve in water, and it floats",
+  "pred.i14": "in which pot does the water cool down more?",
+  "pred.i14.why": "much water has more heat in store",
+  "pred.i15": "which are done first?",
+  "pred.i15.why": "the heat has a shorter way to the middle",
+  "pred.i16": "how much hotter must the water get to boil now?",
+  "pred.i16.why": "salt is for the taste",
+  "pred.i17": "what forms?",
+  "pred.i17.why": "the steam cools and is water again",
+  "pred.i18": "why?",
+  "pred.i18.why": "the heat it took along on leaving comes back on the skin; a grown-up lifts the lid",
+  "pred.i19": "what happens?",
+  "pred.i19.why": "the water goes, the salt stays; more unsalted soup helps",
+  "pred.i20": "which is darker?",
+  "pred.i20.why": "most things dissolve faster in hot water; a grown-up pours it",
+  "pred.i21": "whose is gone first?",
+  "pred.i21.why": "water brings heat to the ice much faster than air does",
+  "pred.i22": "what gets stronger?",
+  "pred.i22.why": "water leaves; salt and most taste stay",
+  "pred.i23": "how can that be?",
+  "pred.i23.why": "the grown-up cooks on until it reads 165°F",
+  "pred.i24": "what happens?",
+  "pred.i24.why": "the ice takes up heat first"
+ }
+}

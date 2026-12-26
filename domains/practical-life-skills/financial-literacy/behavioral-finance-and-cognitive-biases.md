@@ -18,59 +18,95 @@ status: validated
 # Behavioral Finance and Cognitive Biases
 
 ## Core Idea
-Humans are not purely rational economic actors; cognitive biases (present bias, loss aversion, anchoring, herding, sunk cost fallacy) systematically distort financial decisions. Recognizing these patterns and creating systems to counteract them is essential for financial success.
+People do not judge money like calculators; some slants are so common that they have names. Such a slant is called a cognitive bias. Five to know: present bias, loss aversion, anchoring, herding and sunk cost. They hit clever people too; a rule made on a calm day helps more than a strong will.
 
 ## How It's Best Learned
-Reflect on a financial decision you regret and identify which bias(es) influenced it. Design a system (rule, automation, accountability check) to prevent that bias from affecting future decisions.
+1. Learn one name a day, each with one sentence somebody might say.
+2. Read a thought and ask: now or later? loss or gain? first number? others? money that is gone?
+3. For sunk cost, strike out what is spent on both sides and compare the rest.
+4. For anchoring, cover the first number and look again.
+5. Write a rule: when ..., then ...
+6. Look for a way round your own rule and mend it.
+Stuck between two names: say which reason would have to go for the thought to change.
+Use stories about invented people; nobody has to tell about a mistake of their own.
 
 ## Common Misconceptions
-Biases only affect others or the less educated; understanding a bias prevents it from affecting you; the solution is always better information; willpower alone can overcome biases.
+- “Only other people have biases.” Everybody does.
+- “Knowing the name is enough.” The pull is still there.
+- “A bias means a wrong decision each time.” It is a pull, and the choice can still be right.
+- “What is paid must be used up.” It is gone either way.
+- “Following others is always herding.” If they know something and you check it, it is advice.
 
 ## Questions
 
 ```yaml
-- question: "An investor has studied behavioral finance and knows about loss aversion. Despite this, she holds a stock that has lost 40% of its value, telling herself she will sell 'when it gets back to my purchase price.' This example most directly illustrates:"
+- question: "The film is awful. Eli paid 12 dollars and stays only for that reason. Which bias is this?"
   type: multiple-choice
   options:
-    - "That loss aversion only affects financially unsophisticated investors"
-    - "That knowing about a cognitive bias does not prevent it from influencing your behavior"
-    - "The anchoring bias but not loss aversion — she is anchored to the purchase price"
-    - "A rational strategy, since holding allows the stock to potentially recover"
-  answer: 1
-  explanation: "This example illustrates both loss aversion and the key meta-lesson: knowledge of a bias does not confer immunity. The investor is holding to avoid 'locking in' a loss — a classic loss aversion pattern — even though she intellectually understands the bias. Research shows that financially educated people fall for these biases just as often as others, sometimes constructing elaborate justifications for irrational behavior. The decision should be based on future expected returns, not on avoiding the psychological pain of realizing a loss."
-
-- question: "The most reliable method for overcoming present bias in retirement saving is to:"
-  type: multiple-choice
-  options:
-    - "Study compound interest more deeply until the long-term benefits feel as real as immediate spending"
-    - "Rely on willpower to consciously choose to save each month instead of spending"
-    - "Set up automatic savings contributions that transfer money before you can spend it"
-    - "Remind yourself of your retirement goals each time you feel tempted to spend"
+    - "anchoring"
+    - "present bias"
+    - "sunk cost"
+    - "herding"
   answer: 2
-  explanation: "Present bias causes the future to feel abstract and discounted relative to immediate rewards — and this feeling persists even when you understand it intellectually. Options A, B, and D all try to defeat the bias in the moment of decision, which is exactly when the bias is most powerful. Automating savings removes the decision from the moment entirely: the money is gone before present bias can activate. Systems design short-circuits the bias rather than trying to overpower it with information or willpower that the bias consistently defeats."
+  explanation: "The 12 dollars are gone whether he stays or leaves. Only the next hour can still be chosen."
 
-- question: "A person who understands cognitive biases is significantly less susceptible to them in financial decisions than someone who has not studied behavioral finance."
+- question: "Which rule works best against present bias?"
+  type: multiple-choice
+  options:
+    - "Think harder about money each Friday."
+    - "Put the money away before spending any."
+    - "Read more about interest and how it grows."
+    - "Be stricter with yourself."
+  answer: 1
+  explanation: "It is settled before the pull begins. The others need strength at the very moment of the pull."
+
+- question: "Whoever has learned about biases no longer has them."
   type: true-false
   answer: false
-  explanation: "Research consistently shows that financially educated and cognitively sophisticated people fall for cognitive biases just as much as others — sometimes more, because they construct more elaborate post-hoc rationalizations for biased choices. Understanding a bias operates at the intellectual level; the bias operates at the emotional and automatic-processing level. These are different systems. The reliable protection is not comprehension but behavioral systems design — removing the decision from the moment when the bias fires."
+  explanation: "The pull stays. What helps is a rule or a pause made beforehand."
 
-- question: "The sunk cost fallacy involves letting past irreversible expenditures influence future decisions, rather than focusing solely on expected future outcomes."
+- question: "Money that is spent and cannot come back should not decide what you do next."
   type: true-false
   answer: true
-  explanation: "This is precisely what defines the sunk cost fallacy. Money already spent cannot be recovered regardless of what you do next; only future expected returns and costs should drive future decisions. Holding a losing investment 'because I've already put so much into it' is irrational because the past investment is gone whether you hold or sell. The rational question is: given what this investment is worth today, is holding or selling better going forward? The sunk cost is irrelevant to that calculation."
+  explanation: "It is the same in both ways. Compare what still lies ahead."
 
-- question: "Why does behavioral finance recommend systems design — automation, pre-set rules, accountability structures — rather than better financial education or stronger willpower as the primary solution to cognitive biases?"
+- question: "A sign says “Was 90, now 60.” Which number pulls, and what is a better question?"
   type: short-answer
-  answer: "Cognitive biases operate at the level of automatic emotional processing, not deliberate reasoning. Better information and willpower both require engaging the rational, deliberate system in the moment of decision — but that is precisely when the emotional system (which generates the bias) is strongest. Automation removes the decision from the dangerous moment entirely: if savings are auto-transferred before the paycheck hits a spending account, present bias never gets a vote. Pre-set rules (like 'I will sell any stock that drops 20%') make the decision when emotions are calm rather than when panic or greed is active."
-  explanation: "The deeper principle is that good financial behavior is not about defeating your own psychology in real time — it is about designing your environment so that the desired behavior is the default, and the biased behavior requires active effort to override. This reframes the problem from one of character or intelligence to one of system architecture, which is both more accurate and more tractable."
+  answer: "The 90; a better question: what does it cost elsewhere, and what is it worth to me?"
+  explanation: "Nobody pays 90. The first number only makes 60 look small."
 ```
 
 ## Explainer
 
-Classical economics assumed that people make financial decisions rationally: they gather information, calculate expected outcomes, and choose the option that maximizes their benefit. Behavioral finance is the field that emerged when researchers actually studied how people make decisions — and found systematic, predictable patterns of irrationality. These are not random mistakes; they are **cognitive biases**, mental shortcuts that evolved for good reasons in other contexts but reliably misfire when applied to money.
+For a long time, many models in economics treated people as if they worked out what was best and did it. Studies then showed common slants, called cognitive biases.
 
-**Present bias** is the tendency to over-weight immediate rewards relative to future ones, even when the future reward is objectively much larger. This is why saving for retirement feels abstract and painful while spending money today feels concrete and satisfying, even if you intellectually know that a dollar saved at 25 is worth many times a dollar saved at 45. **Loss aversion** is the discovery that losses feel roughly twice as painful as equivalent gains feel pleasurable — which is why investors hold losing stocks too long (to avoid "locking in" the loss) and sell winners too early. The stock price doesn't know you own it; the psychology of loss aversion creates real costs. **Anchoring** occurs when the first number you see distorts all subsequent estimates: a mutual fund that fell from $100 to $60 looks "cheap" to the person who remembers $100, even if $60 is still overvalued on fundamentals.
+Here are five of them:
 
-**Herding** is the tendency to follow the crowd, especially in conditions of uncertainty — which leads people to buy assets at market peaks (when everyone seems to be doing it) and sell at troughs (when panic is widespread). This is the behavioral explanation for asset bubbles and crashes. The **sunk cost fallacy** is continuing to invest in something because of what you've already spent, rather than what you expect to gain going forward: holding a losing investment because "I've already put so much into it" is a classic example. The money already spent cannot be recovered regardless of future action; only future returns should drive future decisions.
+- Present bias: now weighs more than later.
+- Loss aversion: losing 10 feels worse than finding 10 feels good. In many studies it is almost twice as strong, though people differ.
+- Anchoring: the first number pulls.
+- Herding: others do it, so I do it.
+- Sunk cost: I paid, so I must go on.
 
-The most important lesson is that knowing about a bias does not make you immune to it. Research shows that educated, financially sophisticated people fall for these biases just as much as anyone — sometimes more, because they construct elaborate post-hoc justifications. The reliable solution is **systems design**: automating savings so present bias never gets a vote, setting rules in advance for selling investments before emotions activate, and creating a trusted accountability structure that slows down major financial decisions. The enemy of good financial behavior is not ignorance but the in-the-moment emotional state that overrides rational intent. Building systems that short-circuit that moment is the practical application of behavioral finance knowledge.
+Here is one invented case. Mira has already paid 120 dollars for repairs on an old bike. Now it needs 70 more. A used bike that runs costs 50.
+
+One voice says: “I have put 120 into it, so I cannot stop now.” That is the sunk cost.
+
+Write down both ways:
+
+- Go on: 120 gone and 70 to come.
+- Change: 120 gone and 50 to come.
+
+The 120 stands on both sides, so strike it. That leaves 70 against 50.
+
+70 less 50 is 20.
+
+Changing costs 20 less from here on. If she loves the old bike, she may still keep it. That is a reason. The 120 is not.
+
+Knowing the name does not make the pull go away, not even for experts.
+
+What helps is a rule from a calm day: “Before each repair I ask: would I buy it today, as it is?”
+
+A jar that is filled before shopping works in the same way. So do a night of waiting and a covered price tag.
+
+Not every choice for today is a bias. Somebody who needs 10 dollars for food today is right to take them.

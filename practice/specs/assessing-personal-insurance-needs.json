@@ -1,0 +1,1578 @@
+{
+ "topic": "assessing-personal-insurance-needs",
+ "learner": "self",
+ "understand": {
+  "idea": "insurance: many pay a little, so that the few who have a great loss are helped",
+  "test": "ask how large the loss could be, and whether this person could carry it alone",
+  "words": "premium: the regular price; deductible: the part of a loss you pay first; limit: the most the insurance pays",
+  "life": "needs follow the life: who depends on the pay, what is owned, what is driven, whether one rents or owns",
+  "gap": "too little cover leaves a great loss; cover for something that cannot happen to you costs for nothing",
+  "money": "not having insurance is often a matter of price, not of care"
+ },
+ "can": {
+  "size": {
+   "claim": "recognize",
+   "does": "judges a loss by its size for this person"
+  },
+  "who": {
+   "claim": "recognize",
+   "does": "names the kind of insurance that a case is about"
+  },
+  "pay": {
+   "claim": "produce",
+   "does": "works out who pays how much"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "finds the weak step in an argument about cover"
+  },
+  "case": {
+   "claim": "transfer",
+   "does": "weighs the needs of an invented person"
+  }
+ },
+ "errors": {
+  "whichinsurance-as-h": {
+   "looks": "puts something else under \"health\"",
+   "suggests": "may have thought of any accident",
+   "next": "is it the cost of getting well?"
+  },
+  "whichinsurance-as-r": {
+   "looks": "puts something else under \"home or renters\"",
+   "suggests": "may think that the owner of the house pays for everything",
+   "next": "is it about things at home?"
+  },
+  "whichinsurance-as-c": {
+   "looks": "puts something else under \"car\"",
+   "suggests": "may think of a car with every accident",
+   "next": "did it come from driving?"
+  },
+  "whichinsurance-as-d": {
+   "looks": "puts something else under \"disability\"",
+   "suggests": "may mix up the hospital bill and the lost pay",
+   "next": "is it the pay that is missing?"
+  },
+  "whichinsurance-as-l": {
+   "looks": "puts something else under \"life\"",
+   "suggests": "may take life insurance for health insurance",
+   "next": "who needs money after a death?"
+  },
+  "carryitorshare-as-a": {
+   "looks": "puts something else under \"yes, from savings\"",
+   "suggests": "may have looked at how rare it is, not how large",
+   "next": "compare the loss with the savings"
+  },
+  "carryitorshare-as-b": {
+   "looks": "puts something else under \"no, it is far too large\"",
+   "suggests": "may find every loss frightening",
+   "next": "could the savings of this person pay it?"
+  },
+  "carryitorshare-as-x": {
+   "looks": "puts something else under \"there is no loss for this person\"",
+   "suggests": "may have missed who would lose something",
+   "next": "what exactly would be lost, and who would miss it?"
+  },
+  "forgets-the-deductible": {
+   "looks": "lets the insurance pay all of it",
+   "suggests": "may have missed the first part",
+   "next": "the insured person pays the deductible. Where does it go in this sum?"
+  },
+  "swaps-who-pays": {
+   "looks": "gives the part of the other side",
+   "suggests": "may have mixed up you and the insurance",
+   "next": "who pays the deductible, and who pays the rest?"
+  },
+  "adds-the-deductible": {
+   "looks": "adds the deductible to the loss",
+   "suggests": "may see it as an extra fee",
+   "next": "it is a part of the loss, not more on top"
+  },
+  "pays-below-the-deductible": {
+   "looks": "takes the deductible though the loss is smaller",
+   "suggests": "may use a rule without a look",
+   "next": "nobody pays more than the loss"
+  },
+  "ignores-the-limit": {
+   "looks": "passes over the highest sum",
+   "suggests": "may have stopped after the deductible",
+   "next": "the insurance never pays more than the limit"
+  },
+  "forgets-the-premiums": {
+   "looks": "leaves out the monthly price",
+   "suggests": "may have looked at the loss only",
+   "next": "a year of premiums is paid in any case"
+  },
+  "goes-by-how-often": {
+   "looks": "judges by how likely it is",
+   "suggests": "may leave out how large it would be",
+   "next": "rare and huge is what insurance is for"
+  },
+  "more-is-better": {
+   "looks": "thinks that more cover is always better",
+   "suggests": "may see cover as free",
+   "next": "each cover costs money every month"
+  },
+  "mixes-up-the-parts": {
+   "looks": "mixes up premium, deductible and limit",
+   "suggests": "the words are new",
+   "next": "premium: regular price; deductible: your first part; limit: the most that is paid"
+  },
+  "wrong-cover": {
+   "looks": "takes one kind of insurance for another",
+   "suggests": "may go by the name",
+   "next": "who or what does this policy really cover?"
+  },
+  "takes-deductible-from-limit": {
+   "looks": "gives the limit less the deductible",
+   "suggests": "may have taken the deductible off the limit",
+   "next": "take it off the damage. Then look whether the limit is passed"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-insurance",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichinsurance",
+    "groups": {
+     "h": "health",
+     "r": "home or renters",
+     "c": "car",
+     "d": "disability",
+     "l": "life"
+    },
+    "items": [
+     {
+      "t": "An operation on the knee costs 30,000 dollars.",
+      "g": "h",
+      "e": {
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "Medicine for asthma costs 200 dollars a month.",
+      "g": "h",
+      "e": {
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "Two nights in the hospital after a fall from the stairs.",
+      "g": "h",
+      "e": {
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A broken arm needs a cast and four visits.",
+      "g": "h",
+      "e": {
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "The blood test before an operation.",
+      "g": "h",
+      "e": {
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A long illness needs treatment every week.",
+      "g": "h",
+      "e": {
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "Water from the apartment above ruins the bed and the laptop.",
+      "g": "r",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A bike is stolen from the locked basement.",
+      "g": "r",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A guest trips over the carpet and wants the doctor's bill paid.",
+      "g": "r",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A fire in the kitchen burns the furniture of a tenant.",
+      "g": "r",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "Thieves take the television while the family is away.",
+      "g": "r",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A child's ball breaks a neighbor's expensive window.",
+      "g": "r",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A driver slides into a parked van.",
+      "g": "c",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "Hail dents a parked car from front to back.",
+      "g": "c",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A driver hurts a cyclist and must pay for the damage.",
+      "g": "c",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "The car is stolen from the street.",
+      "g": "c",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A deer runs into the front of the car.",
+      "g": "c",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A driver backs into a garden wall.",
+      "g": "c",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "d": "whichinsurance-as-d",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A roofer hurts his back and cannot work for two years.",
+      "g": "d",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A pianist loses the use of one hand; the pay stops.",
+      "g": "d",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "After an illness a bus driver may not drive for a year and has no pay.",
+      "g": "d",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A teacher is too ill to work until next summer; the rent goes on.",
+      "g": "d",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A cook burns both hands and cannot earn for eight months.",
+      "g": "d",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A self-employed painter is in bed for half a year; no jobs, no money.",
+      "g": "d",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "l": "whichinsurance-as-l"
+      }
+     },
+     {
+      "t": "A father of two dies; the family lived on his pay.",
+      "g": "l",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d"
+      }
+     },
+     {
+      "t": "A mother who paid the home loan dies, and the loan goes on.",
+      "g": "l",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d"
+      }
+     },
+     {
+      "t": "A grandmother raised two grandchildren on her pay and dies.",
+      "g": "l",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d"
+      }
+     },
+     {
+      "t": "After the death of the shop owner the partner and the children have no income.",
+      "g": "l",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d"
+      }
+     },
+     {
+      "t": "A man supported his ill brother with his pay; now he has died.",
+      "g": "l",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d"
+      }
+     },
+     {
+      "t": "A couple needs both pays for the rent; one of them dies.",
+      "g": "l",
+      "e": {
+       "h": "whichinsurance-as-h",
+       "r": "whichinsurance-as-r",
+       "c": "whichinsurance-as-c",
+       "d": "whichinsurance-as-d"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "carry-it-or-share-it",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "carryitorshare",
+    "groups": {
+     "a": "yes, from savings",
+     "b": "no, it is far too large",
+     "x": "there is no loss for this person"
+    },
+    "items": [
+     {
+      "t": "The toaster of a cook with 1,000 dollars in the bank gives up.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Headphones for 60 dollars break. Their owner has 3,000 saved.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Rita drops a phone worth 250 dollars into the lake; she has 6,000 put aside.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Two bike tires, 50 dollars in all, for a nurse with a reserve of 4,000.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "A lost coat: 90 dollars. In the savings account: 2,500.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "After ten years the washing machine stops. A new one costs 550, and the family has 10,000 saved.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Glasses for 200 dollars are sat on. The owner keeps 7,000 for bad days.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "A pane of the kitchen window: 180 dollars, savings 5,000.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "A stolen bike lock: 35 dollars. Its owner has 1,500 put aside.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "The microwave dies. A new one costs 90, and Lou has 2,000 saved.",
+      "g": "a",
+      "e": {
+       "b": "carryitorshare-as-b",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Fire takes a house worth 250,000 dollars. The owners have 8,000 saved.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Eighty thousand dollars for a stay in the hospital; Kai has 3,000.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "A driver with 1,000 dollars in the bank hurts somebody and must pay 150,000.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Ada lives on her pay and cannot work for three years; her reserve lasts four months.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "A visitor falls on the stairs and is awarded 120,000 dollars by a court. In the bank: 10,000.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "His shop, worth 90,000 dollars, stands under water. Sven has saved 4,000.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Two small children would need their father's pay for fifteen more years. He has 7,000 dollars.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "A treatment for 45,000 dollars, and a savings jar with 300.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Lightning burns a barn worth 80,000 dollars. The farmer has 5,000 saved.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "After an accident Nia needs care for 60,000 dollars. Her savings are 2,500.",
+      "g": "b",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "x": "carryitorshare-as-x"
+      }
+     },
+     {
+      "t": "Kai has no car, and somebody offers him car insurance.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "Life insurance for Mara, on whose pay nobody lives.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "A tenant is told to insure the building itself.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "Cover for vet bills, offered to a man without a pet.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "Rita sold her boat in May; its insurance runs on.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "The rented van went back on Monday. A bill comes for its insurance in June.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "A policy that pays off a loan, for a woman who has no loan.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "Ben's phone is fully insured already; a second policy would pay nothing more.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Dana sold her motorcycle last year. An offer comes to insure it.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     },
+     {
+      "t": "A man without a home of his own is offered insurance for a swimming pool.",
+      "g": "x",
+      "e": {
+       "a": "carryitorshare-as-a",
+       "b": "carryitorshare-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-pays-what",
+   "can": "pay",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whopayswhat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Mateo has damage of $4,700. The deductible is $500. The insurance pays the rest.",
+      "a": "$500",
+      "no": {
+       "$4,200": "swaps-who-pays",
+       "$5,200": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ben has damage of $500. The deductible is $750.",
+      "a": "$500",
+      "no": {
+       "$750": "pays-below-the-deductible",
+       "$250": "pays-below-the-deductible"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Damage: $5,150. Deductible: $250. The insurance pays at most $2,000.",
+      "a": "$2,000",
+      "no": {
+       "$1,750": "takes-deductible-from-limit",
+       "$250": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Premium: $20 a month. Deductible: $250. In this year there is one loss of $650.",
+      "a": "$490",
+      "no": {
+       "$890": "swaps-who-pays",
+       "$640": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Lena has damage of $6,500. The deductible is $1,000.",
+      "a": "$5,500",
+      "no": {
+       "$1,000": "swaps-who-pays",
+       "$7,500": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Priya has damage of $950. The deductible is $1,000.",
+      "a": "$950",
+      "no": {
+       "$1,000": "pays-below-the-deductible",
+       "$50": "pays-below-the-deductible"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Damage: $6,700. Deductible: $500. The insurance pays at most $5,000.",
+      "a": "$5,000",
+      "no": {
+       "$6,200": "ignores-the-limit",
+       "$5,500": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Premium: $45 a month. Deductible: $750. In this year there is one loss of $3,450.",
+      "a": "$1,290",
+      "no": {
+       "$750": "forgets-the-premiums",
+       "$3,240": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Kiri has damage of $8,100. The deductible is $500.",
+      "a": "$7,600",
+      "no": {
+       "$500": "swaps-who-pays",
+       "$8,600": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Hana has damage of $100. The deductible is $750.",
+      "a": "$100",
+      "no": {
+       "$750": "pays-below-the-deductible",
+       "$650": "pays-below-the-deductible"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Damage: $5,600. Deductible: $500. The insurance pays at most $3,000.",
+      "a": "$3,000",
+      "no": {
+       "$2,500": "takes-deductible-from-limit",
+       "$5,600": "ignores-the-limit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Premium: $60 a month. Deductible: $500. In this year there is one loss of $1,100.",
+      "a": "$1,220",
+      "no": {
+       "$500": "forgets-the-premiums",
+       "$720": "forgets-the-deductible"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Mateo has damage of $7,600. The deductible is $500.",
+      "a": "$7,100",
+      "no": {
+       "$7,600": "forgets-the-deductible",
+       "$8,100": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Amara has damage of $550. The deductible is $750.",
+      "a": "$550",
+      "no": {
+       "$200": "pays-below-the-deductible",
+       "$1,300": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Damage: $3,950. Deductible: $250. The insurance pays at most $3,000.",
+      "a": "$3,000",
+      "no": {
+       "$3,700": "ignores-the-limit",
+       "$250": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Premium: $45 a month. Deductible: $750. In this year there is one loss of $2,850.",
+      "a": "$1,290",
+      "no": {
+       "$3,390": "swaps-who-pays",
+       "$2,640": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Jamal has damage of $9,000. The deductible is $500.",
+      "a": "$8,500",
+      "no": {
+       "$9,000": "forgets-the-deductible",
+       "$500": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Diego has damage of $300. The deductible is $500.",
+      "a": "$300",
+      "no": {
+       "$200": "pays-below-the-deductible",
+       "$800": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Damage: $5,050. Deductible: $250. The insurance pays at most $3,000.",
+      "a": "$3,000",
+      "no": {
+       "$4,800": "ignores-the-limit",
+       "$5,050": "ignores-the-limit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Premium: $20 a month. Deductible: $250. In this year there is one loss of $3,250.",
+      "a": "$490",
+      "no": {
+       "$250": "forgets-the-premiums",
+       "$3,490": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mateo has damage of $8,500. The deductible is $750.",
+      "a": "$7,750",
+      "no": {
+       "$750": "swaps-who-pays",
+       "$9,250": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Hana has damage of $950. The deductible is $1,000.",
+      "a": "$950",
+      "no": {
+       "$1,000": "pays-below-the-deductible",
+       "$1,950": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Damage: $5,350. Deductible: $250. The insurance pays at most $3,000.",
+      "a": "$3,000",
+      "no": {
+       "$5,350": "ignores-the-limit",
+       "$250": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Premium: $30 a month. Deductible: $250. In this year there is one loss of $3,250.",
+      "a": "$610",
+      "no": {
+       "$360": "forgets-the-deductible",
+       "$250": "forgets-the-premiums"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Chloe has damage of $5,200. The deductible is $500.",
+      "a": "$4,700",
+      "no": {
+       "$5,200": "forgets-the-deductible",
+       "$5,700": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Viktor has damage of $400. The deductible is $500.",
+      "a": "$400",
+      "no": {
+       "$500": "pays-below-the-deductible",
+       "$100": "pays-below-the-deductible"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Damage: $12,600. Deductible: $500. The insurance pays at most $10,000.",
+      "a": "$10,000",
+      "no": {
+       "$9,500": "takes-deductible-from-limit",
+       "$500": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Premium: $45 a month. Deductible: $250. In this year there is one loss of $2,650.",
+      "a": "$790",
+      "no": {
+       "$3,190": "swaps-who-pays",
+       "$2,940": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Hana has damage of $3,400. The deductible is $250.",
+      "a": "$3,150",
+      "no": {
+       "$3,400": "forgets-the-deductible",
+       "$250": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Ivo has damage of $50. The deductible is $500.",
+      "a": "$50",
+      "no": {
+       "$500": "pays-below-the-deductible",
+       "$550": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Damage: $7,650. Deductible: $250. The insurance pays at most $5,000.",
+      "a": "$5,000",
+      "no": {
+       "$7,400": "ignores-the-limit",
+       "$7,650": "ignores-the-limit"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Premium: $80 a month. Deductible: $250. In this year there is one loss of $2,650.",
+      "a": "$1,210",
+      "no": {
+       "$3,610": "swaps-who-pays",
+       "$250": "forgets-the-premiums"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Hana has damage of $8,800. The deductible is $250.",
+      "a": "$8,550",
+      "no": {
+       "$250": "swaps-who-pays",
+       "$9,050": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Zoe has damage of $450. The deductible is $500.",
+      "a": "$450",
+      "no": {
+       "$500": "pays-below-the-deductible",
+       "$950": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Damage: $10,700. Deductible: $500. The insurance pays at most $10,000.",
+      "a": "$10,000",
+      "no": {
+       "$10,700": "ignores-the-limit",
+       "$500": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Premium: $25 a month. Deductible: $750. In this year there is one loss of $2,950.",
+      "a": "$1,050",
+      "no": {
+       "$750": "forgets-the-premiums",
+       "$300": "forgets-the-deductible"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Lena has damage of $6,700. The deductible is $1,000. The insurance pays the rest.",
+      "a": "$1,000",
+      "no": {
+       "$6,700": "forgets-the-deductible",
+       "$7,700": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Kiri has damage of $650. The deductible is $1,000.",
+      "a": "$650",
+      "no": {
+       "$350": "pays-below-the-deductible",
+       "$1,650": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Damage: $13,250. Deductible: $250. The insurance pays at most $10,000.",
+      "a": "$10,000",
+      "no": {
+       "$9,750": "takes-deductible-from-limit",
+       "$13,000": "ignores-the-limit"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Premium: $20 a month. Deductible: $750. In this year there is one loss of $2,150.",
+      "a": "$990",
+      "no": {
+       "$2,390": "swaps-who-pays",
+       "$1,640": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Mateo has damage of $4,900. The deductible is $250.",
+      "a": "$4,650",
+      "no": {
+       "$4,900": "forgets-the-deductible",
+       "$250": "swaps-who-pays"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Rosa has damage of $450. The deductible is $500.",
+      "a": "$450",
+      "no": {
+       "$500": "pays-below-the-deductible",
+       "$950": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i43",
+      "show": "Damage: $8,050. Deductible: $250. The insurance pays at most $5,000.",
+      "a": "$5,000",
+      "no": {
+       "$8,050": "ignores-the-limit",
+       "$5,250": "adds-the-deductible"
+      }
+     },
+     {
+      "id": "i44",
+      "show": "Premium: $20 a month. Deductible: $750. In this year there is one loss of $3,050.",
+      "a": "$990",
+      "no": {
+       "$750": "forgets-the-premiums",
+       "$3,290": "swaps-who-pays"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "four-lives",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "Noor, 23, rents a room, has no car, nobody lives on her pay, 2,000 dollars saved",
+      "k": "health first; renters insurance for her things and for harm she might do; no life insurance yet"
+     },
+     {
+      "p": "the Lopez family: two children, a home with a loan, two jobs, one car",
+      "k": "health; home; car; both pays carry the family, so life and disability"
+     },
+     {
+      "p": "Mr. Tan, 68, owns a small apartment without a loan, no car, children grown up",
+      "k": "health; home; life insurance mostly no longer, if nobody lives on his pension"
+     },
+     {
+      "p": "Jess, 30, a self-employed roofer with a van, rents, sends money to her mother each month",
+      "k": "health; car; disability, for without her hands there is no pay; her mother depends on her, so perhaps life; renters"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented person: {p}",
+   "ask": "list the losses that could happen in this life | mark each: could this person carry it alone? | write beside each large one what could share it: health, home or renters, car, disability, life | strike what cannot happen here | change one thing: a baby, a car, a move; what changes in the list? | compare: {k} | with a partner: one of you speaks for less cover, the other for more",
+   "watch": [
+    {
+     "see": "you insure everything",
+     "means": "each cover costs money every month",
+     "next": "which losses are smaller than the savings?"
+    },
+    {
+     "see": "you began with what is likely",
+     "means": "small losses are likely, large ones are rare",
+     "next": "ask first how large, then how often"
+    },
+    {
+     "see": "you forgot harm to other people",
+     "means": "many overlook it, since nothing of their own breaks",
+     "next": "think of a visitor, a cyclist, a neighbor"
+    },
+    {
+     "see": "you wrote that the person cannot afford it",
+     "means": "that is a real reason, not a mistake",
+     "next": "note which one you would keep if there is money for only one, and why"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  },
+  {
+   "id": "where-is-the-weak-step",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whereistheweak",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“Fires are rare, so I need no cover for the house.”",
+      "a": "how large the loss would be",
+      "no": {
+       "that fires are in fact very common": "goes-by-how-often",
+       "that houses do not burn": "goes-by-how-often"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“I paid all year and nothing happened. The money was wasted.”",
+      "a": "cover during that year",
+      "no": {
+       "nothing at all": "mixes-up-the-parts",
+       "a claim on the money next year": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The landlord is insured, so my laptop is too.”",
+      "a": "The landlord's policy covers the building.",
+      "no": {
+       "Laptops can never be insured by anybody.": "wrong-cover",
+       "Tenants must insure the whole house.": "wrong-cover"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“A deductible of 1,000 dollars means that I pay 1,000 every year.”",
+      "a": "when there is a loss",
+      "no": {
+       "each January": "mixes-up-the-parts",
+       "together with the first premium": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“The policy with the lowest premium is the cheapest.”",
+      "a": "the deductible",
+      "no": {
+       "the age of the company": "mixes-up-the-parts",
+       "the number of customers": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Everybody in my class has it, so I need it.”",
+      "a": "what this person could lose",
+      "no": {
+       "what most of the class can afford": "more-is-better",
+       "how old the class is": "more-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“My phone is covered twice, so I get two new ones.”",
+      "a": "The loss is paid once.",
+      "no": {
+       "Both pay the full price.": "more-is-better",
+       "Neither has to pay anything.": "more-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“I have car insurance, so my operation is paid.”",
+      "a": "health",
+      "no": {
+       "life": "wrong-cover",
+       "disability, for the time in bed": "wrong-cover"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“My children are grown and earn their own money. I must keep my large life insurance.”",
+      "a": "Does anybody still live on my pay?",
+      "no": {
+       "Is a larger one on offer?": "more-is-better",
+       "Is my car paid off?": "wrong-cover"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“I am 25 and healthy, so nothing can stop my pay.”",
+      "a": "an accident at work or at home",
+      "no": {
+       "only old age": "goes-by-how-often",
+       "nothing before the age of 40": "goes-by-how-often"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The limit is 5,000, so I always get 5,000.”",
+      "a": "the most that can be paid",
+      "no": {
+       "the least that is paid": "mixes-up-the-parts",
+       "the price of the policy per year": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“We are poor, so we have nothing to insure.”",
+      "a": "a claim if they hurt somebody",
+      "no": {
+       "that poor people are more careful": "wrong-cover",
+       "that insurance is free for them": "more-is-better"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two policies cost the same. One pays the price of a new sofa, the other the worth of the old one.",
+      "a": "the one for a new sofa",
+      "no": {
+       "the one for the old sofa, by a little": "mixes-up-the-parts",
+       "both pay the same": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“I moved to another state. My policy is fine as it is.”",
+      "a": "tell the insurer and check",
+      "no": {
+       "nothing, a policy moves by itself": "more-is-better",
+       "end it before asking": "wrong-cover"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“I told them I have no pets. The dog will not matter.”",
+      "a": "A claim about the dog may be refused.",
+      "no": {
+       "The dog must then be given away at once.": "wrong-cover",
+       "None, dogs are never asked about.": "wrong-cover"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A loss of 400 dollars, a deductible of 500. “They cheated me, they paid nothing.”",
+      "a": "The insurer: the loss is under the deductible.",
+      "no": {
+       "The owner: some part of a loss is always paid.": "mixes-up-the-parts",
+       "Nobody: each should have paid exactly half of it.": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“A flood ruined the basement. My home policy pays for everything.”",
+      "a": "whether floods are left out",
+      "no": {
+       "whether the basement was tidy": "wrong-cover",
+       "whether it rained elsewhere too": "wrong-cover"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“My sister has a cheap policy, so I will get the same price.”",
+      "a": "Their lives and homes differ.",
+      "no": {
+       "Sisters always pay more than brothers do.": "mixes-up-the-parts",
+       "Prices are drawn by lot.": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“I have 20,000 dollars saved, so I need no health insurance.”",
+      "a": "the cost of a long stay in a hospital",
+      "no": {
+       "the price of a toothbrush": "goes-by-how-often",
+       "the interest on the savings": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I drive only on Sundays, so I cannot cause a large loss.”",
+      "a": "how often, and how large",
+      "no": {
+       "Sundays and holidays": "goes-by-how-often",
+       "the car and the driver": "wrong-cover"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“If I choose the higher deductible, I pay less in every case.”",
+      "a": "in a year with a large loss",
+      "no": {
+       "in a year without any loss": "mixes-up-the-parts",
+       "in no case at all": "more-is-better"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Life insurance pays my hospital bills.”",
+      "a": "the people named in it, after a death",
+      "no": {
+       "the hospital": "wrong-cover",
+       "the insured person, when ill": "wrong-cover"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“We insured the house for 100,000. Building it again costs 300,000.”",
+      "a": "underinsurance",
+      "no": {
+       "overinsurance": "more-is-better",
+       "a deductible": "mixes-up-the-parts"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“I cancel the old policy now and look for a new one next month.”",
+      "a": "a loss in between is not covered",
+      "no": {
+       "the new one will be free": "more-is-better",
+       "the old one pays twice": "mixes-up-the-parts"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "left_out": {
+  "which company or product": "no advice to buy",
+  "how insurers work out prices": "insurance principles",
+  "exact rules by state": "they differ; a professional or the state office answers"
+ },
+ "sources": [
+  "https://www.healthcare.gov/glossary/deductible/",
+  "https://content.naic.org/article/consumer-insight-renting-your-home-protect-your-belongings-renters-insurance",
+  "https://content.naic.org/article/consumer-insight-understanding-your-homeowners-or-renters-policy",
+  "https://content.naic.org/consumer/auto-insurance.htm"
+ ],
+ "lines": {
+  "whichinsurance": "which kind of insurance is this case about?",
+  "whichinsurance.h": "the cost of a doctor, a hospital or medicine",
+  "whichinsurance.r": "things at home are damaged or stolen, or somebody must pay for harm to a visitor or a neighbor",
+  "whichinsurance.c": "a car does damage or is damaged",
+  "whichinsurance.d": "a person cannot work for a long time and the pay stops",
+  "whichinsurance.l": "a person dies, and others lived on that pay",
+  "carryitorshare": "could this person carry the loss alone?",
+  "carryitorshare.a": "the loss is clearly smaller than what this person has put aside",
+  "carryitorshare.b": "the loss is many times what this person has",
+  "carryitorshare.x": "what would be insured does not exist in this life",
+  "carryitorshare.w1": "the first policy already pays the whole loss; the second adds nothing",
+  "whopayswhat.i1": "How many dollars does Mateo pay?",
+  "whopayswhat.i1.why": "the first 500 of the 4,700 are for Mateo",
+  "whopayswhat.i2": "How many dollars does Ben pay?",
+  "whopayswhat.i2.why": "the loss is smaller than the deductible, so Ben pays all of the 500 and the insurance nothing",
+  "whopayswhat.i3": "How many dollars does the insurance pay?",
+  "whopayswhat.i3.why": "5,150 less 250 is 4,900; that is above the limit, so 2,000",
+  "whopayswhat.i4": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i4.why": "12 times 20 is 240; plus the deductible of 250 is 490",
+  "whopayswhat.i5": "How many dollars does the insurance pay?",
+  "whopayswhat.i5.why": "6,500 less 1,000 is 5,500",
+  "whopayswhat.i6": "How many dollars does Priya pay?",
+  "whopayswhat.i6.why": "the loss is smaller than the deductible, so Priya pays all of the 950 and the insurance nothing",
+  "whopayswhat.i7": "How many dollars does the insurance pay?",
+  "whopayswhat.i7.why": "6,700 less 500 is 6,200; that is above the limit, so 5,000",
+  "whopayswhat.i8": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i8.why": "12 times 45 is 540; plus the deductible of 750 is 1,290",
+  "whopayswhat.i9": "How many dollars does the insurance pay?",
+  "whopayswhat.i9.why": "8,100 less 500 is 7,600",
+  "whopayswhat.i10": "How many dollars does Hana pay?",
+  "whopayswhat.i10.why": "the loss is smaller than the deductible, so Hana pays all of the 100 and the insurance nothing",
+  "whopayswhat.i11": "How many dollars does the insurance pay?",
+  "whopayswhat.i11.why": "5,600 less 500 is 5,100; that is above the limit, so 3,000",
+  "whopayswhat.i12": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i12.why": "12 times 60 is 720; plus the deductible of 500 is 1,220",
+  "whopayswhat.i13": "How many dollars does the insurance pay?",
+  "whopayswhat.i13.why": "7,600 less 500 is 7,100",
+  "whopayswhat.i14": "How many dollars does Amara pay?",
+  "whopayswhat.i14.why": "the loss is smaller than the deductible, so Amara pays all of the 550 and the insurance nothing",
+  "whopayswhat.i15": "How many dollars does the insurance pay?",
+  "whopayswhat.i15.why": "3,950 less 250 is 3,700; that is above the limit, so 3,000",
+  "whopayswhat.i16": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i16.why": "12 times 45 is 540; plus the deductible of 750 is 1,290",
+  "whopayswhat.i17": "How many dollars does the insurance pay?",
+  "whopayswhat.i17.why": "9,000 less 500 is 8,500",
+  "whopayswhat.i18": "How many dollars does Diego pay?",
+  "whopayswhat.i18.why": "the loss is smaller than the deductible, so Diego pays all of the 300 and the insurance nothing",
+  "whopayswhat.i19": "How many dollars does the insurance pay?",
+  "whopayswhat.i19.why": "5,050 less 250 is 4,800; that is above the limit, so 3,000",
+  "whopayswhat.i20": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i20.why": "12 times 20 is 240; plus the deductible of 250 is 490",
+  "whopayswhat.i21": "How many dollars does the insurance pay?",
+  "whopayswhat.i21.why": "8,500 less 750 is 7,750",
+  "whopayswhat.i22": "How many dollars does Hana pay?",
+  "whopayswhat.i22.why": "the loss is smaller than the deductible, so Hana pays all of the 950 and the insurance nothing",
+  "whopayswhat.i23": "How many dollars does the insurance pay?",
+  "whopayswhat.i23.why": "5,350 less 250 is 5,100; that is above the limit, so 3,000",
+  "whopayswhat.i24": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i24.why": "12 times 30 is 360; plus the deductible of 250 is 610",
+  "whopayswhat.i25": "How many dollars does the insurance pay?",
+  "whopayswhat.i25.why": "5,200 less 500 is 4,700",
+  "whopayswhat.i26": "How many dollars does Viktor pay?",
+  "whopayswhat.i26.why": "the loss is smaller than the deductible, so Viktor pays all of the 400 and the insurance nothing",
+  "whopayswhat.i27": "How many dollars does the insurance pay?",
+  "whopayswhat.i27.why": "12,600 less 500 is 12,100; that is above the limit, so 10,000",
+  "whopayswhat.i28": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i28.why": "12 times 45 is 540; plus the deductible of 250 is 790",
+  "whopayswhat.i29": "How many dollars does the insurance pay?",
+  "whopayswhat.i29.why": "3,400 less 250 is 3,150",
+  "whopayswhat.i30": "How many dollars does Ivo pay?",
+  "whopayswhat.i30.why": "the loss is smaller than the deductible, so Ivo pays all of the 50 and the insurance nothing",
+  "whopayswhat.i31": "How many dollars does the insurance pay?",
+  "whopayswhat.i31.why": "7,650 less 250 is 7,400; that is above the limit, so 5,000",
+  "whopayswhat.i32": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i32.why": "12 times 80 is 960; plus the deductible of 250 is 1,210",
+  "whopayswhat.i33": "How many dollars does the insurance pay?",
+  "whopayswhat.i33.why": "8,800 less 250 is 8,550",
+  "whopayswhat.i34": "How many dollars does Zoe pay?",
+  "whopayswhat.i34.why": "the loss is smaller than the deductible, so Zoe pays all of the 450 and the insurance nothing",
+  "whopayswhat.i35": "How many dollars does the insurance pay?",
+  "whopayswhat.i35.why": "10,700 less 500 is 10,200; that is above the limit, so 10,000",
+  "whopayswhat.i36": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i36.why": "12 times 25 is 300; plus the deductible of 750 is 1,050",
+  "whopayswhat.i37": "How many dollars does Lena pay?",
+  "whopayswhat.i37.why": "the first 1,000 of the 6,700 are for Lena",
+  "whopayswhat.i38": "How many dollars does Kiri pay?",
+  "whopayswhat.i38.why": "the loss is smaller than the deductible, so Kiri pays all of the 650 and the insurance nothing",
+  "whopayswhat.i39": "How many dollars does the insurance pay?",
+  "whopayswhat.i39.why": "13,250 less 250 is 13,000; that is above the limit, so 10,000",
+  "whopayswhat.i40": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i40.why": "12 times 20 is 240; plus the deductible of 750 is 990",
+  "whopayswhat.i41": "How many dollars does the insurance pay?",
+  "whopayswhat.i41.why": "4,900 less 250 is 4,650",
+  "whopayswhat.i42": "How many dollars does Rosa pay?",
+  "whopayswhat.i42.why": "the loss is smaller than the deductible, so Rosa pays all of the 450 and the insurance nothing",
+  "whopayswhat.i43": "How many dollars does the insurance pay?",
+  "whopayswhat.i43.why": "8,050 less 250 is 7,800; that is above the limit, so 5,000",
+  "whopayswhat.i44": "What does the insured person pay in this year, premiums and all?",
+  "whopayswhat.i44.why": "12 times 20 is 240; plus the deductible of 750 is 990",
+  "whereistheweak.i1": "What does this leave out?",
+  "whereistheweak.i1.why": "a rare loss can still be one that nobody can carry",
+  "whereistheweak.i2": "What did the money buy?",
+  "whereistheweak.i2.why": "the risk was carried by others all year, whether or not something happened",
+  "whereistheweak.i3": "What is wrong?",
+  "whereistheweak.i3.why": "what the tenant owns needs a policy of the tenant",
+  "whereistheweak.i4": "When is it really paid?",
+  "whereistheweak.i4.why": "no loss, no deductible; the premium is what comes regularly",
+  "whereistheweak.i5": "Which number is missing?",
+  "whereistheweak.i5.why": "a low premium often comes with a larger part to pay in a loss",
+  "whereistheweak.i6": "What decides instead?",
+  "whereistheweak.i6.why": "needs follow a life, not a group",
+  "whereistheweak.i7": "What happens in a loss?",
+  "whereistheweak.i7.why": "insurance makes good a loss; it does not make a gain",
+  "whereistheweak.i8": "Which kind is needed for an operation?",
+  "whereistheweak.i8.why": "health insurance is for the cost of treatment",
+  "whereistheweak.i9": "What is worth asking?",
+  "whereistheweak.i9.why": "life insurance replaces pay for people who depend on it",
+  "whereistheweak.i10": "What could?",
+  "whereistheweak.i10.why": "disability can begin at any age",
+  "whereistheweak.i11": "What does the limit say?",
+  "whereistheweak.i11.why": "for a loss of 800 nobody gets 5,000",
+  "whereistheweak.i12": "What is overlooked?",
+  "whereistheweak.i12.why": "harm done to others can cost far more than one owns",
+  "whereistheweak.i13": "Which pays more for a ten-year-old sofa?",
+  "whereistheweak.i13.why": "an old sofa is worth much less than a new one costs",
+  "whereistheweak.i14": "What should happen?",
+  "whereistheweak.i14.why": "rules and prices differ from state to state",
+  "whereistheweak.i15": "What is the risk?",
+  "whereistheweak.i15.why": "a policy rests on true answers",
+  "whereistheweak.i16": "Who is right?",
+  "whereistheweak.i16.why": "the first 500 are for the owner",
+  "whereistheweak.i17": "What should be checked?",
+  "whereistheweak.i17.why": "floods and earthquakes are typically not in a home or renters policy",
+  "whereistheweak.i18": "Why may that be wrong?",
+  "whereistheweak.i18.why": "the price follows what could be lost and how likely it is",
+  "whereistheweak.i19": "Which number tests this?",
+  "whereistheweak.i19.why": "a serious illness can cost far more than 20,000",
+  "whereistheweak.i20": "What is mixed up?",
+  "whereistheweak.i20.why": "fewer trips make an accident less likely, not smaller",
+  "whereistheweak.i21": "In which case is it false?",
+  "whereistheweak.i21.why": "then the larger first part has to be paid",
+  "whereistheweak.i22": "Who gets money from life insurance?",
+  "whereistheweak.i22.why": "for hospital bills there is health insurance",
+  "whereistheweak.i23": "What is this called?",
+  "whereistheweak.i23.why": "the limit is far below the loss that could come",
+  "whereistheweak.i24": "What can go wrong?",
+  "whereistheweak.i24.why": "the new one should begin before the old one ends"
+ }
+}

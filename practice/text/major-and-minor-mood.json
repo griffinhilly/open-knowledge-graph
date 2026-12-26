@@ -1,0 +1,219 @@
+{
+ "title": "Major and minor",
+ "intro": "You are learning to tell major from minor by counting half steps. You also learn to keep facts about notes apart from what listeners feel.",
+ "errors": {
+  "swaps-major-and-minor": {
+   "means": "You may have the two pairs of numbers in the wrong order.",
+   "next": "Say it aloud: major is 4 then 3, minor is 3 then 4."
+  },
+  "miscounts-a-half-step": {
+   "means": "You are one half step off. You may have counted a key that is not there, such as one between E and F.",
+   "next": "Write the twelve names in a row and count the moves."
+  },
+  "counts-only-one-gap": {
+   "means": "You may have stopped counting after the first gap.",
+   "next": "Count both gaps before you answer."
+  },
+  "goes-the-wrong-way": {
+   "means": "You moved in the other direction. You may have swapped up and down.",
+   "next": "Say the direction first, then the size."
+  },
+  "changes-the-wrong-note": {
+   "means": "You moved a note that should stay. You may know that notes move, but not which.",
+   "next": "In a chord only the middle one moves. In a scale only steps 3, 6 and 7 move."
+  },
+  "stops-after-one-note": {
+   "means": "You changed too few notes. You may be thinking of the chord, where one note is enough.",
+   "next": "Tick off steps 3, 6 and 7 one by one."
+  },
+  "takes-a-habit-for-a-fact": {
+   "means": "You may not have asked who is listening.",
+   "next": "Ask: would somebody who grew up with other music say so too?"
+  },
+  "calls-a-feeling-false": {
+   "means": "You may be looking for one right mood.",
+   "next": "Remember that a report of a feeling can be true for that person."
+  },
+  "takes-a-rule-of-thumb-for-a-law": {
+   "means": "You may have heard this often, but it has clear exceptions.",
+   "next": "Look for one case that breaks it."
+  },
+  "takes-a-fact-for-a-feeling": {
+   "means": "You may think that everything about music is a matter of feeling.",
+   "next": "Ask: could I check this by counting?"
+  }
+ },
+ "tasks": {
+  "count-it-out": {
+   "title": "Count it out",
+   "about": "This checks that you can count half steps and name the chord."
+  },
+  "which-note-moves": {
+   "title": "Which note moves?",
+   "about": "This checks that you can turn major into minor and back."
+  },
+  "fact-or-habit": {
+   "title": "Fact or habit?",
+   "about": "This checks that you can tell a fact about notes from a habit, and spot a false claim."
+  },
+  "one-tune-two-ways": {
+   "title": "One tune, two ways",
+   "materials": "paper; if you like: a keyboard or another instrument, or your voice",
+   "setup": "Major tune:\n{t}",
+   "say": "Write the minor version: E, A and B each go down a half step. Check:\n{m}\nIn both, count half steps from C to step 3 of the scale: E is 4, E♭ is 3. Draw them as two bars. Play, sing or only look. Then keep the minor notes and change something else: quick and bouncy, then slow and low. Write down what changed the mood more for you, the notes or the playing. Without hearing: compare the bar drawings, and ask two people who hear the tunes for one word each.",
+   "watch": [
+    {
+     "see": "If you also changed C, D or G:",
+     "means": "You may be lowering every note.",
+     "next": "Lower only steps 3, 6 and 7."
+    },
+    {
+     "see": "If the quick minor tune does not feel sad:",
+     "means": "Speed and rhythm count too.",
+     "next": "Write one sentence that starts: “Minor is not always sad, for example.”"
+    },
+    {
+     "see": "If two people choose different words:",
+     "means": "Moods differ from listener to listener.",
+     "next": "Ask each what in the tune made them say it."
+    },
+    {
+     "see": "If you hear no difference:",
+     "means": "The change is only one half step.",
+     "next": "Play only C and E, then C and E♭, or compare the numbers 4 and 3."
+    }
+   ],
+   "safety": "Sing, do not shout. Keep anything loud away from your ears. Play music at a volume you can talk over. Keep headphones low, or use none."
+  }
+ },
+ "lines": {
+  "kind": "Count half steps from note to note: C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, and round again. What kind of chord is it? Tap one. Then tap the check mark.",
+  "kind.ma": "Four half steps, then three.",
+  "kind.mi": "Three half steps, then four.",
+  "kind.no": "Another pair of numbers, so another kind of chord.",
+  "kind.w1": "C to E is 4 half steps, E to G is 3.",
+  "kind.w2": "G to B is 4 half steps, B to D is 3.",
+  "kind.w3": "D to F♯ is 4 half steps, F♯ to A is 3.",
+  "kind.w4": "A to C♯ is 4 half steps, C♯ to E is 3.",
+  "kind.w5": "E to G♯ is 4 half steps, G♯ to B is 3.",
+  "kind.w6": "F to A is 4 half steps, A to C is 3.",
+  "kind.w7": "B♭ to D is 4 half steps, D to F is 3.",
+  "kind.w8": "E♭ to G is 4 half steps, G to B♭ is 3.",
+  "kind.w9": "A♭ to C is 4 half steps, C to E♭ is 3.",
+  "kind.w10": "B to D♯ is 4 half steps, D♯ to F♯ is 3.",
+  "kind.w11": "F♯ to A♯ is 4 half steps, A♯ to C♯ is 3.",
+  "kind.w12": "D♭ to F is 4 half steps, F to A♭ is 3.",
+  "kind.w13": "C to E♭ is 3 half steps, E♭ to G is 4.",
+  "kind.w14": "G to B♭ is 3 half steps, B♭ to D is 4.",
+  "kind.w15": "D to F is 3 half steps, F to A is 4.",
+  "kind.w16": "A to C is 3 half steps, C to E is 4.",
+  "kind.w17": "E to G is 3 half steps, G to B is 4.",
+  "kind.w18": "F to A♭ is 3 half steps, A♭ to C is 4.",
+  "kind.w19": "B♭ to D♭ is 3 half steps, D♭ to F is 4.",
+  "kind.w20": "E♭ to G♭ is 3 half steps, G♭ to B♭ is 4.",
+  "kind.w21": "B to D is 3 half steps, D to F♯ is 4.",
+  "kind.w22": "F♯ to A is 3 half steps, A to C♯ is 4.",
+  "kind.w23": "C♯ to E is 3 half steps, E to G♯ is 4.",
+  "kind.w24": "G♯ to B is 3 half steps, B to D♯ is 4.",
+  "kind.w25": "C to E♭ is 3 half steps, E♭ to G♭ is 3, so it is neither major nor minor.",
+  "kind.w26": "G to B♭ is 3 half steps, B♭ to D♭ is 3, so it is neither major nor minor.",
+  "kind.w27": "D to F is 3 half steps, F to A♭ is 3, so it is neither major nor minor.",
+  "kind.w28": "A to C is 3 half steps, C to E♭ is 3, so it is neither major nor minor.",
+  "kind.w29": "E to G is 3 half steps, G to B♭ is 3, so it is neither major nor minor.",
+  "kind.w30": "B to D is 3 half steps, D to F is 3, so it is neither major nor minor.",
+  "kind.w31": "C to E is 4 half steps, E to G♯ is 4, so it is neither major nor minor.",
+  "kind.w32": "G to B is 4 half steps, B to D♯ is 4, so it is neither major nor minor.",
+  "kind.w33": "D to F♯ is 4 half steps, F♯ to A♯ is 4, so it is neither major nor minor.",
+  "kind.w34": "F to A is 4 half steps, A to C♯ is 4, so it is neither major nor minor.",
+  "kind.w35": "C to F is 5 half steps, F to G is 2, so it is neither major nor minor.",
+  "kind.w36": "G to C is 5 half steps, C to D is 2, so it is neither major nor minor.",
+  "kind.w37": "D to G is 5 half steps, G to A is 2, so it is neither major nor minor.",
+  "move.i1": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i1.why": "The middle note goes down one half step: E becomes E♭.",
+  "move.i2": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i2.why": "The middle note goes up one half step: E♭ becomes E.",
+  "move.i3": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i3.why": "The middle note goes down one half step: B becomes B♭.",
+  "move.i4": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i4.why": "The middle note goes up one half step: B♭ becomes B.",
+  "move.i5": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i5.why": "The middle note goes down one half step: F♯ becomes F.",
+  "move.i6": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i6.why": "The middle note goes up one half step: F becomes F♯.",
+  "move.i7": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i7.why": "The middle note goes down one half step: C♯ becomes C.",
+  "move.i8": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i8.why": "The middle note goes up one half step: C becomes C♯.",
+  "move.i9": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i9.why": "The middle note goes down one half step: G♯ becomes G.",
+  "move.i10": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i10.why": "The middle note goes up one half step: G becomes G♯.",
+  "move.i11": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i11.why": "The middle note goes down one half step: A becomes A♭.",
+  "move.i12": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i12.why": "The middle note goes up one half step: A♭ becomes A.",
+  "move.i13": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i13.why": "The middle note goes down one half step: D becomes D♭.",
+  "move.i14": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i14.why": "The middle note goes up one half step: D♭ becomes D.",
+  "move.i15": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i15.why": "The middle note goes up one half step: G♭ becomes G.",
+  "move.i16": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i16.why": "The middle note goes up one half step: C♭ becomes C; C♭ is the same key as B.",
+  "move.i17": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i17.why": "The middle note goes down one half step: D♯ becomes D.",
+  "move.i18": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i18.why": "The middle note goes down one half step: A♯ becomes A.",
+  "move.i19": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i19.why": "The middle note goes down one half step: E♯ becomes E; E♯ is the same key as F.",
+  "move.i20": "Which row is the major chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i20.why": "The middle note goes up one half step: F♭ becomes F; F♭ is the same key as E.",
+  "move.i21": "Which row is the minor chord on the same lowest note? Tap one. Then tap the check mark.",
+  "move.i21.why": "The middle note goes down one half step: B♯ becomes B; B♯ is the same key as C.",
+  "move.i22": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i22.why": "E, A and B each go down one half step.",
+  "move.i23": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i23.why": "F♯, B and C♯ each go down one half step.",
+  "move.i24": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i24.why": "G♯, C♯ and D♯ each go down one half step.",
+  "move.i25": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i25.why": "A, D and E each go down one half step.",
+  "move.i26": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i26.why": "B, E and F♯ each go down one half step.",
+  "move.i27": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i27.why": "C♯, F♯ and G♯ each go down one half step.",
+  "move.i28": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i28.why": "D♯, G♯ and A♯ each go down one half step.",
+  "move.i29": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i29.why": "D, G and A each go down one half step.",
+  "move.i30": "Natural minor lowers steps 3, 6 and 7: which row is it? Tap one. Then tap the check mark.",
+  "move.i30.why": "G, C and D each go down one half step; C♭ is the same key as B.",
+  "claim": "What kind of claim is it? Tap one. Then tap the check mark.",
+  "claim.f": "You can check it by counting half steps.",
+  "claim.h": "It tells how people hear, and people differ.",
+  "claim.x": "One example is enough to break it.",
+  "claim.w1": "E and E♭ differ, and the other two notes are the same.",
+  "claim.w2": "There are 4 half steps below and 3 above.",
+  "claim.w3": "4 + 3 and 3 + 4 are both 7.",
+  "claim.w4": "The notes are shared, and only the home note differs.",
+  "claim.w5": "B – D – F has 3 and 3.",
+  "claim.w6": "All the gaps stay the same.",
+  "claim.w7": "This is a true report of one listener, not a rule for all.",
+  "claim.w8": "This is a custom of film makers.",
+  "claim.w9": "He may well be right about himself.",
+  "claim.w10": "This is a finding about these listeners.",
+  "claim.w11": "This is a choice, not something in the notes.",
+  "claim.w12": "The study in Papua New Guinea and Sydney found this.",
+  "claim.w13": "This is his own choice, and another writer picks major.",
+  "claim.w14": "Many quick dances are in minor.",
+  "claim.w15": "In Papua New Guinea, listeners with little contact with Western music showed no clear link.",
+  "claim.w16": "Many scales and many kinds of music are neither.",
+  "claim.w17": "Loudness has nothing to do with the gaps.",
+  "claim.w18": "Both chords have three notes.",
+  "claim.w19": "Many listeners hear a difference without knowing the names.",
+  "claim.w20": "Many songs in major do have sad words.",
+  "claim.w21": "Then all gaps stay the same, and so does the kind.",
+  "claim.w22": "Both kinds are played high and low.",
+  "claim.w23": "Both scales have seven different notes."
+ }
+}

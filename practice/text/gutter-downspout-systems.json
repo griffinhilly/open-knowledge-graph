@@ -1,0 +1,156 @@
+{
+ "title": "Gutter systems: slope, size and ends",
+ "intro": "You are learning the four things that must fit for a gutter to work. You calculate and check plans; installers climb.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "bought-once-means-for-ever": {
+   "means": "You may think that one purchase settles the matter for good.",
+   "next": "Ask: what wears out, clogs or runs down here?"
+  }
+ },
+ "tasks": {
+  "what-holds-it-back": {
+   "title": "What holds it back?",
+   "about": "This checks that you can find the part of a design that is too weak."
+  },
+  "size-it-up": {
+   "title": "Size it up",
+   "about": "This checks that you can work out slope, pipes and roof area for a plan."
+  },
+  "design-office": {
+   "title": "Plan a whole system",
+   "materials": "paper, a ruler, a pencil",
+   "setup": "You are the planner.\nThe roof: {roof}.\nSomething to think about: {trap}.",
+   "say": "Draw the gutter from the front. Allow 1 square inch of pipe opening for 100 square feet of roof. One good answer: {need}.\nMark the high point and draw arrows to each pipe. Each pipe lets go at least 5 feet from the wall.\nWrite three sentences for the owner: why these pipes, why this slope, why this end.\nThen attack your own plan. A leaf blocks one pipe. What happens now?",
+   "watch": [
+    {
+     "see": "If the pipes fit but the arrows run away from them:",
+     "means": "Slope and pipes were planned apart.",
+     "next": "Start again at the high point."
+    },
+    {
+     "see": "If all pipes end on a sidewalk or at the neighbor’s:",
+     "means": "The water has only moved.",
+     "next": "Find ground that can soak it up."
+    },
+    {
+     "see": "If one blocked pipe floods your plan:",
+     "means": "Real leaves do that.",
+     "next": "Add a second pipe as a reserve."
+    },
+    {
+     "see": "If you round 2.5 pipes down to 2:",
+     "means": "Two may not be enough, and there is no half pipe.",
+     "next": "Check, then round up."
+    }
+   ],
+   "safety": "This is desk work. Installers hang gutters.",
+   "values": {
+    "8 square inches of pipe: two pipes of 2 by 3 inches, or one of 3 by 4": "8 square inches of pipe, so two pipes of 2 by 3 inches or one of 3 by 4",
+    "12 square inches: two pipes of 2 by 3 inches, one at each end": "12 square inches, so two pipes of 2 by 3 inches, one at each end",
+    "1.2 square inches: one small pipe is plenty": "1.2 square inches, so one small pipe is plenty",
+    "15 square inches: three pipes of 2 by 3 inches": "15 square inches, so three pipes of 2 by 3 inches"
+   }
+  },
+  "paper-gutter-race": {
+   "title": "A paper gutter race",
+   "materials": "a strip of cereal-box cardboard folded into a channel and covered with wide tape, a tray, a cup of cold water, a spoon, a pencil, a piece of net from a fruit bag, torn paper, a cloth",
+   "setup": "Race two gutters in the tray.\nFirst: {one}.\nSecond: {two}.",
+   "say": "Bet which one takes more spoons of water in ten seconds before it spills.\nPour evenly and count. Likely result: {out}.\nPoint to the place that set the limit.\nSay it as a rule: “The system is only as good as …”\nWhere else does the narrowest place decide? Think of a door, a road or a slow internet line.",
+   "watch": [
+    {
+     "see": "If water creeps under the card:",
+     "means": "The tape has a gap.",
+     "next": "Tape it again."
+    },
+    {
+     "see": "If both take the same:",
+     "means": "The spoon may be the limit, not the gutter.",
+     "next": "Pour faster, from a cup."
+    },
+    {
+     "see": "If your rule is about this channel only:",
+     "means": "You can go one step further.",
+     "next": "Try it on a crowd that leaves a hall."
+    }
+   ],
+   "safety": "Use cold water and a tray only. Wipe the floor.",
+   "values": {
+    "both spill: one at the end, one along the way": "both spill, one at the end and one along the way",
+    "level: some water stays; lifted: it runs out": "on the level one some water stays, and the lifted one runs empty"
+   }
+  }
+ },
+ "lines": {
+  "lim": "Nothing is clogged. What does this gutter lack? Tap one. Then tap the check mark.",
+  "lim.s": "Water moves only downhill, and here it is not led to the pipe.",
+  "lim.z": "The water is led the right way, but gutter or pipe cannot take so much at once.",
+  "lim.e": "The water gets through the system and is then let go in a bad place.",
+  "lim.w1": "They need standing water.",
+  "lim.w2": "The narrowest point sets the limit.",
+  "lim.w3": "Water that leaves well can still end where people slip.",
+  "size.q1": "How much does it fall in all? Tap one. Then tap the check mark.",
+  "size.q1.why": "Four times 10 feet, so four times 1/4 inch.",
+  "size.q2": "How much does it fall in all? Tap one. Then tap the check mark.",
+  "size.q2.why": "Twice 10 feet, so twice 1/4 inch.",
+  "size.q3": "How long is it? Tap one. Then tap the check mark.",
+  "size.q3.why": "3/4 is three times 1/4, so three times 10 feet.",
+  "size.q4": "How much must it fall at least? Tap one. Then tap the check mark.",
+  "size.q4.why": "32 sixteenths are 2 whole inches.",
+  "size.q5": "How much does it fall? Tap one. Then tap the check mark.",
+  "size.q5.why": "8 times 3 is 24.",
+  "size.q6": "Which sentence is true? Tap one. Then tap the check mark.",
+  "size.q6.why": "Guides differ in the figure. They agree on the direction and that it is small.",
+  "size.q7": "How much opening does it need? Tap one. Then tap the check mark.",
+  "size.q7.why": "900 divided by 100 is 9.",
+  "size.q8": "How much roof can it serve? Tap one. Then tap the check mark.",
+  "size.q8.why": "2 times 3 is 6 square inches, and 6 times 100 is 600.",
+  "size.q9": "How much roof can it serve? Tap one. Then tap the check mark.",
+  "size.q9.why": "3 times 4 is 12, and 12 times 100 is 1,200.",
+  "size.q10": "How many of them does it need? Tap one. Then tap the check mark.",
+  "size.q10.why": "One serves 600, which is not enough. Two serve 1,200. You round up.",
+  "size.q11": "How many pipes? Tap one. Then tap the check mark.",
+  "size.q11.why": "120 divided by 40 is 3.",
+  "size.q12": "Why? Tap one. Then tap the check mark.",
+  "size.q12.why": "Water leaves only as fast as the narrowest part lets it.",
+  "size.q13": "What is a good change on paper? Tap one. Then tap the check mark.",
+  "size.q13.why": "From the middle the water has only 30 feet to go on each side.",
+  "size.q14": "What happens on the right? Tap one. Then tap the check mark.",
+  "size.q14.why": "It runs down to the right and finds no way out.",
+  "size.q15": "What speaks against it? Tap one. Then tap the check mark.",
+  "size.q15.why": "Size only helps where size was the limit.",
+  "size.q16": "What is wrong? Tap one. Then tap the check mark.",
+  "size.q16.why": "A narrow gutter would still send water down the pipe. Here nothing arrives.",
+  "size.q17": "What is wrong? Tap one. Then tap the check mark.",
+  "size.q17.why": "The water arrives at the pipe, so the slope is right. The pipe cannot take more.",
+  "size.q18": "Which part of the plan is missing? Tap one. Then tap the check mark.",
+  "size.q18.why": "The end of the way is part of the design.",
+  "size.q19": "What changes in a downpour? Tap one. Then tap the check mark.",
+  "size.q19.why": "A guard keeps leaves out. It adds no room and no slope.",
+  "size.q20": "Why? Tap one. Then tap the check mark.",
+  "size.q20.why": "Even a good guard has to be looked at and cleared.",
+  "size.q21": "How much must the overflow lead away? Tap one. Then tap the check mark.",
+  "size.q21.why": "300 minus 50 is 250. That is why a barrel needs an overflow that ends away from the wall.",
+  "size.q22": "How much does it fall in all? Tap one. Then tap the check mark.",
+  "size.q22.why": "Half an inch, ten times.",
+  "size.q23": "What will people notice? Tap one. Then tap the check mark.",
+  "size.q23.why": "Too much slope looks odd and leaves a gap under the roof edge. That is one reason for the small figure.",
+  "size.q24": "Which copes better? Tap one. Then tap the check mark.",
+  "size.q24.why": "Only open pipes count: two and two."
+ }
+}

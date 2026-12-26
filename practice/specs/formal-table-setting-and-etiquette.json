@@ -1,0 +1,858 @@
+{
+ "topic": "formal-table-setting-and-etiquette",
+ "learner": "self",
+ "understand": {
+  "outside-in": "in a formal Western setting the tools lie in the order of use; you begin at the outside and work toward the plate",
+  "sides": "forks left, knives and spoons right, bread plate left above the forks, glasses right above the knives",
+  "exceptions": "a small oyster fork may lie on the right; dessert tools may lie above the plate or come with the dessert; hosts vary",
+  "why": "many table customs do a job: clean food, clear order, everybody included and unhurt; others are simply what people there are used to",
+  "no-rude-culture": "hands, chopsticks, spoon or fork: each has its own fine manners; what is polite in one home may be strange in the next, and neither is wrong",
+  "unsure": "look at the host, wait a moment, or ask in a low voice; a mistake at table harms nobody",
+  "say-no": "you may always say no to a food, for allergy, faith, taste or no reason given"
+ },
+ "can": {
+  "order": {
+   "claim": "explain",
+   "does": "reads a table setting and says what to use or whose it is"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "says which job a table custom does"
+  },
+  "lay": {
+   "claim": "transfer",
+   "does": "plans and draws a setting for a menu"
+  },
+  "host": {
+   "claim": "produce",
+   "does": "writes words that make a guest feel at ease"
+  }
+ },
+ "errors": {
+  "turns-the-order-round": {
+   "looks": "begins at the plate and works outward",
+   "suggests": "the tool next to the plate is nearest to the hand",
+   "next": "say the courses aloud and lay one tool for each, starting at the outside"
+  },
+  "goes-by-size": {
+   "looks": "chooses by the size of the tool",
+   "suggests": "a big tool looks important",
+   "next": "ask which course comes now, not which tool is large"
+  },
+  "mixes-the-sides": {
+   "looks": "takes the plate or glass of the neighbor",
+   "suggests": "round tables make this easy to do",
+   "next": "bread left, drink right"
+  },
+  "makes-one-custom-the-rule": {
+   "looks": "treats one home or country as the measure for all",
+   "suggests": "the custom you grew up with feels like the only one",
+   "next": "ask what the hosts here do, and what the text says"
+  },
+  "makes-it-a-big-thing": {
+   "looks": "draws all eyes to a small slip",
+   "suggests": "may think that rules matter more than people",
+   "next": "ask what would let the talk go on"
+  },
+  "misses-the-job": {
+   "looks": "names another job for the custom",
+   "suggests": "some customs could do two jobs",
+   "next": "ask what would go wrong first without it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-table",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tab",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Three courses that need a fork: salad, then fish, then main dish. All three forks lie on the left.",
+      "a": "farthest from the plate",
+      "no": {
+       "in the middle": "turns-the-order-round",
+       "next to the plate": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Three courses that need a fork: fish, then main dish, then salad. All three forks lie on the left.",
+      "a": "in the middle",
+      "no": {
+       "next to the plate": "turns-the-order-round",
+       "farthest from the plate": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Three courses that need a fork: fish, then salad, then main dish. All three forks lie on the left.",
+      "a": "next to the plate",
+      "no": {
+       "farthest from the plate": "turns-the-order-round",
+       "in the middle": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Menu: soup, then fish, then a main dish. Each course has its own tools, and nobody serves oysters.",
+      "a": "three",
+      "no": {
+       "two": "turns-the-order-round",
+       "five": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The fish plate has gone, and its fork and knife with it. One fork and one knife still lie beside your plate.",
+      "a": "one more course",
+      "no": {
+       "two more courses": "turns-the-order-round",
+       "nothing more": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Three courses that need a fork: salad, then pasta, then main dish. All three forks lie on the left.",
+      "a": "next to the plate",
+      "no": {
+       "farthest from the plate": "turns-the-order-round",
+       "in the middle": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The menu card says: soup, then fish, then main dish, then dessert. Each course has its own tools.",
+      "a": "the outermost ones",
+      "no": {
+       "the ones next to the plate": "turns-the-order-round",
+       "the largest ones": "goes-by-size"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The menu card says: salad, then soup, then main dish, then dessert. Each course has its own tools.",
+      "a": "the last ones beside the plate",
+      "no": {
+       "the first ones, wiped clean": "turns-the-order-round",
+       "the smallest ones on the table": "goes-by-size"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The menu card says: soup, then salad, then main dish, then dessert. Each course has its own tools.",
+      "a": "the outermost ones still there",
+      "no": {
+       "the ones next to the plate": "turns-the-order-round",
+       "the smallest ones on the table": "goes-by-size"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The menu card says: soup, then pasta, then main dish, then dessert. Each course has its own tools.",
+      "a": "the last ones beside the plate",
+      "no": {
+       "the first ones, wiped clean": "turns-the-order-round",
+       "the smallest ones on the table": "goes-by-size"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ten people sit at a round table. A small plate stands left of you, above your forks.",
+      "a": "yours",
+      "no": {
+       "the left neighbor’s": "mixes-the-sides",
+       "free for anybody": "mixes-the-sides"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A water glass stands to your left, above the knives of the person beside you.",
+      "a": "your neighbor’s",
+      "no": {
+       "yours": "mixes-the-sides",
+       "free for anybody": "mixes-the-sides"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Your neighbor has started on your bread roll and has not noticed.",
+      "a": "let it go and ask for another roll",
+      "no": {
+       "point it out so that the table learns": "makes-it-a-big-thing",
+       "take it back from the plate": "makes-it-a-big-thing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Three forks lie on the left, two knives and a soup spoon on the right.",
+      "a": "about how many courses there will be",
+      "no": {
+       "how much you must eat": "misses-the-job",
+       "which person is the most important": "misses-the-job"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A spoon and a small fork lie across the top, above the plate.",
+      "a": "dessert",
+      "no": {
+       "soup": "turns-the-order-round",
+       "serving others": "misses-the-job"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A very small fork lies at the far right, beside the soup spoon. The first course is oysters.",
+      "a": "no, the oyster fork may lie there",
+      "no": {
+       "yes, forks never lie on the right": "makes-one-custom-the-rule",
+       "yes, it belongs to the neighbor": "mixes-the-sides"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A helper lays the knives with the sharp edge toward the next guest.",
+      "a": "edge toward the plate",
+      "no": {
+       "edge toward the glasses": "mixes-the-sides",
+       "edge up, so that it shows": "misses-the-job"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You used the salad fork for the fish. Now the salad comes.",
+      "a": "use the fork that is left",
+      "no": {
+       "stand up and say sorry to all": "makes-it-a-big-thing",
+       "send the salad back": "makes-it-a-big-thing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Menu: soup, then chicken, then dessert. A helper lays the dinner knife on the outside and the soup spoon next to the plate.",
+      "a": "the spoon should be outside",
+      "no": {
+       "the knife should be on the left": "mixes-the-sides",
+       "nothing, the order is free": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Menu: salad, then lasagna. A helper lays three forks, “to look rich”.",
+      "a": "that another course is coming",
+      "no": {
+       "that the big fork is for sharing": "goes-by-size",
+       "that they should begin at the plate": "turns-the-order-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In Home A people eat rice with the right hand from one large dish. In Home B each person has a fork. Sam eats at Home A today.",
+      "a": "the hand is the polite way here",
+      "no": {
+       "ask for a fork, as is proper": "makes-one-custom-the-rule",
+       "a fork is the cleaner choice": "makes-one-custom-the-rule"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "At Noor’s table, noisy noodles show that you like them. At Ida’s table, people try to eat noodles without a sound.",
+      "a": "each one, in its own place",
+      "no": {
+       "Ida’s, because quiet is polite": "makes-one-custom-the-rule",
+       "Noor’s, because it is honest": "makes-one-custom-the-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Lee’s grandmother fills an empty plate again, as a kind host. Lee is full.",
+      "a": "leave a little on the plate",
+      "no": {
+       "empty the plate quickly": "makes-one-custom-the-rule",
+       "push the plate to a neighbor": "makes-it-a-big-thing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A guest folds their hands before eating. The others were about to begin.",
+      "a": "wait a moment without a remark",
+      "no": {
+       "ask them to explain it now": "makes-it-a-big-thing",
+       "join in, whether you want to or not": "makes-one-custom-the-rule"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You are at a table where you know none of the customs.",
+      "a": "watch what the host does",
+      "no": {
+       "do as you do at home, only slower": "makes-one-custom-the-rule",
+       "start first, to get it over with": "makes-it-a-big-thing"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A dish with nuts goes round. A guest with a nut allergy is not sure about it.",
+      "a": "ask the host what is in it",
+      "no": {
+       "take some and hide it": "misses-the-job",
+       "eat a little to be kind": "makes-it-a-big-thing"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A host says “Just taste it” for the third time. You said no, thank you.",
+      "a": "say no, thank you, again",
+      "no": {
+       "eat it, because the host decides": "makes-one-custom-the-rule",
+       "give a long list of reasons": "makes-it-a-big-thing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Ana says: “People who eat with chopsticks do not need table manners.”",
+      "a": "chopsticks have many rules of their own",
+      "no": {
+       "a fork is older": "misses-the-job",
+       "most people there use forks now": "makes-one-custom-the-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A napkin falls under the table at a restaurant.",
+      "a": "ask for a clean one",
+      "no": {
+       "crawl under the table for it": "makes-it-a-big-thing",
+       "use the neighbor’s": "mixes-the-sides"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "One guest has a sore hand and cannot cut the meat.",
+      "a": "ask quietly: may I help?",
+      "no": {
+       "cut it without asking": "makes-it-a-big-thing",
+       "say nothing, it is private": "misses-the-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-it-for",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "c": "it keeps food and hands clean",
+     "o": "it shows whose, or what comes next",
+     "p": "it includes people or keeps them unhurt"
+    },
+    "items": [
+     {
+      "t": "Everybody washes their hands before eating from one dish.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A shared bowl gets its own big spoon.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "You sneeze into your elbow, away from the table.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A dropped fork is replaced, not wiped on the cloth.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "You break off bread for yourself and do not put a bitten piece back.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Water is poured over the guests’ hands before the meal.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Dip goes on your own plate; the bitten chip stays out of the bowl.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A napkin lies in the lap and wipes the fingers.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Long hair is tied back by those who serve.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Extra chopsticks lie beside the shared plate for serving.",
+      "g": "c",
+      "e": {
+       "o": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The tools lie in the order of the courses.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The bread plate always stands on the left.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Glasses stand above the owner’s knives.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A small card with a name stands at each seat.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Knife and fork laid side by side on the plate: I have finished, in many places.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The napkin on the chair means: I am coming back, in one custom.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A menu card stands in the middle of the table.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The dessert spoon lies apart from the others, above the plate.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Used tools leave the table with their plate.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Each guest’s glass gets a ring of another color.",
+      "g": "o",
+      "e": {
+       "c": "misses-the-job",
+       "p": "misses-the-job"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The sharp edge of the knife points to the plate.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The host asks each guest about allergies in good time.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "People wait until everyone has food.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "You ask for the salt instead of reaching across.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "There is a dish without meat for those who do not eat it.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The talk turns to a guest who has been silent, with an easy question.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Nobody comments on how much or how little a person eats.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The hot dish is announced: careful, hot handles.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A chair is moved so that a wheelchair fits.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Someone who does not know the custom is shown it in a low voice.",
+      "g": "p",
+      "e": {
+       "c": "misses-the-job",
+       "o": "misses-the-job"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lay-it-on-paper",
+   "can": "lay",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "menu": "soup, then fish, then a main dish with salad beside it",
+      "left": "fish fork outside, dinner fork next to the plate",
+      "right": "soup spoon outside, then fish knife, dinner knife next to the plate"
+     },
+     {
+      "menu": "salad, then noodle soup, then a main dish",
+      "left": "salad fork outside, dinner fork next to the plate",
+      "right": "salad knife outside, then soup spoon, dinner knife next to the plate"
+     },
+     {
+      "menu": "a main dish, then salad, then dessert",
+      "left": "dinner fork outside, salad fork next to the plate",
+      "right": "dinner knife outside, salad knife next to the plate; dessert tools above the plate"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "cut out a plate, a bread plate, a glass and tools, and write the name on each | the menu: {menu}",
+   "ask": "lay the setting for one person in the formal Western way | check: on the left {left}; on the right {right} | bread plate left above the forks, glass right above the knives | now a guest eats with chopsticks and another with the hand: what does each need, and where would you put it? | write one line for each guest that says how to begin",
+   "watch": [
+    {
+     "see": "when the tools next to the plate are for the first course",
+     "means": "the order runs the other way",
+     "next": "say the menu aloud and lay from the outside"
+    },
+    {
+     "see": "when your setting differs from a book you know",
+     "means": "hosts and countries vary",
+     "next": "ask whether a guest could still read it"
+    },
+    {
+     "see": "when the guest with chopsticks gets a fork as well, just in case",
+     "means": "kind, if both lie there for everybody",
+     "next": "think how it feels to be the only one with a fork"
+    },
+    {
+     "see": "when all guests could begin without asking",
+     "means": "the setting does its job",
+     "next": "plan it for a table where nobody can see well"
+    }
+   ],
+   "safety": "paper only: no knives, no glass"
+  },
+  {
+   "id": "words-for-a-guest",
+   "can": "host",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "a guest has drunk from the wrong glass and turns red",
+      "easy": "There is another glass here. Please tell me about your trip."
+     },
+     {
+      "scene": "a guest says no to the dish you made",
+      "easy": "Of course. There is bread and salad too."
+     },
+     {
+      "scene": "a guest does not know how to eat what is on the plate",
+      "easy": "We tear the bread and scoop with it. Any way you like is fine."
+     },
+     {
+      "scene": "a guest arrives late, and the others have begun",
+      "easy": "Good that you are here. This seat is yours."
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you are the host | {scene}",
+   "ask": "write what you say, in two short sentences | the first takes the weight off, the second leads on | one way: {easy} | cross out every word that could make the guest feel small | then write the line for the guest: how could they answer?",
+   "watch": [
+    {
+     "see": "when your line explains the rule",
+     "means": "true, but now all look at the guest",
+     "next": "leave the rule out"
+    },
+    {
+     "see": "when the line has a joke",
+     "means": "it helps if the guest can laugh too",
+     "next": "turn the joke on yourself, or drop it"
+    },
+    {
+     "see": "when you ask why",
+     "means": "the reason may be private",
+     "next": "offer something instead"
+    },
+    {
+     "see": "when you would like to hear it yourself",
+     "means": "that is a good test",
+     "next": "keep the line for a real table"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one true table": "customs differ; the games name the setting they mean",
+  "thanks at the table for small children": "pages for younger children",
+  "wine": "not for this age; the glasses are only named as glasses"
+ },
+ "sources": [
+  "https://emilypost.com/advice/formal-place-setting",
+  "https://www.cathaypacific.com/cx/en_US/inspiration/dining/guide-to-table-manners-around-the-world.html (summary only)"
+ ],
+ "lines": {
+  "tab.i1": "where does the salad fork lie?",
+  "tab.i1.why": "the courses come in the order salad, fish, main dish, so the forks lie in that order from the outside in; the salad fork is number 1",
+  "tab.i2": "where does the main dish fork lie?",
+  "tab.i2.why": "the courses come in the order fish, main dish, salad, so the forks lie in that order from the outside in; the main dish fork is number 2",
+  "tab.i3": "where does the main dish fork lie?",
+  "tab.i3.why": "the courses come in the order fish, salad, main dish, so the forks lie in that order from the outside in; the main dish fork is number 3",
+  "tab.i4": "how many tools lie on the right?",
+  "tab.i4.why": "the soup spoon, the fish knife and the dinner knife lie there; the two forks lie on the left",
+  "tab.i5": "what is still to come before dessert?",
+  "tab.i5.why": "each course has its own tools, so one pair means one course",
+  "tab.i6": "where does the main dish fork lie?",
+  "tab.i6.why": "the courses come in the order salad, pasta, main dish, so the forks lie in that order from the outside in; the main dish fork is number 3",
+  "tab.i7": "which tools do you take for the first course?",
+  "tab.i7.why": "after each course its tools leave with the plate, so the next ones out are always yours",
+  "tab.i8": "which tools do you take for the third course?",
+  "tab.i8.why": "after each course its tools leave with the plate, so the next ones out are always yours",
+  "tab.i9": "which tools do you take for the second course?",
+  "tab.i9.why": "after each course its tools leave with the plate, so the next ones out are always yours",
+  "tab.i10": "which tools do you take for the third course?",
+  "tab.i10.why": "after each course its tools leave with the plate, so the next ones out are always yours",
+  "tab.i11": "whose bread plate is it?",
+  "tab.i11.why": "in this setting the bread plate stands on the left, the glasses on the right",
+  "tab.i12": "whose glass is it?",
+  "tab.i12.why": "glasses stand above the owner’s own knives, on the right",
+  "tab.i13": "what keeps the evening easy?",
+  "tab.i13.why": "a roll is easy to replace; an embarrassed guest is not",
+  "tab.i14": "what can you guess before any food comes?",
+  "tab.i14.why": "each course has its own tools, so the setting is a small timetable",
+  "tab.i15": "what are they for?",
+  "tab.i15.why": "tools above the plate wait for the end of the meal",
+  "tab.i16": "is that a mistake?",
+  "tab.i16.why": "it is the one fork that this custom puts on the right",
+  "tab.i17": "how does this setting want them?",
+  "tab.i17.why": "then the edge points at nobody",
+  "tab.i18": "what do you do?",
+  "tab.i18.why": "any fork carries salad; you can also ask for another in a low voice",
+  "tab.i19": "what is wrong with it?",
+  "tab.i19.why": "soup comes first, so its spoon is farthest from the plate",
+  "tab.i20": "what will the guests think?",
+  "tab.i20.why": "guests read the forks as a list of courses",
+  "tab.i21": "what does the scene tell Sam?",
+  "tab.i21.why": "at Home A washed hands are the tool, and there are fine manners for it",
+  "tab.i22": "which table is right?",
+  "tab.i22.why": "the same sound carries two messages",
+  "tab.i23": "what could tell her so, by the custom in this scene?",
+  "tab.i23.why": "here an empty plate asks for more, so a little left says enough; words work too",
+  "tab.i24": "what is the easiest courtesy?",
+  "tab.i24.why": "a short pause costs nothing, and nobody has to explain or take part",
+  "tab.i25": "what helps in nearly every place?",
+  "tab.i25.why": "the host knows the custom and will be glad that you look",
+  "tab.i26": "which is good manners?",
+  "tab.i26.why": "safety comes before any table rule; if the host is not sure, the guest does not eat it",
+  "tab.i27": "what may you do?",
+  "tab.i27.why": "a friendly no needs no reason",
+  "tab.i28": "which fact answers her?",
+  "tab.i28.why": "for example, in Japan people do not pass food from chopsticks to chopsticks",
+  "tab.i29": "what causes the least trouble?",
+  "tab.i29.why": "the talk goes on, and the cloth in your lap is clean",
+  "tab.i30": "what is the kindest move?",
+  "tab.i30.why": "a quiet question leaves the choice to the guest",
+  "job": "which job does this custom do first of all?",
+  "job.c": "without it, germs or dirt could get to the food",
+  "job.o": "without it, people would mix things up",
+  "job.p": "without it, somebody would be left out, hurt or ill at ease",
+  "job.r1": "many hands go to one dish",
+  "job.r2": "nobody’s own spoon goes back into the bowl",
+  "job.r3": "the food stays free of it",
+  "job.r4": "the floor was on it",
+  "job.r5": "a bitten piece carries your mouth with it",
+  "job.r6": "clean hands are the tools here",
+  "job.r7": "others eat from that bowl",
+  "job.r8": "fingers do not go on to glass, cloth and bread",
+  "job.r9": "hair stays out of the dishes",
+  "job.r10": "the ones from your mouth stay with you",
+  "job.r11": "the row is a small timetable",
+  "job.r12": "with one side for all, nobody takes the wrong plate",
+  "job.r13": "each person finds their own",
+  "job.r14": "guests find their place",
+  "job.r15": "the helper can see it without asking",
+  "job.r16": "nobody clears the plate away",
+  "job.r17": "everybody knows what is still to come",
+  "job.r18": "it shows that its turn is last",
+  "job.r19": "only what is still needed lies there",
+  "job.r20": "after a walk round the room you know which is yours",
+  "job.r21": "it points at no guest",
+  "job.r22": "one dish could make a guest very ill",
+  "job.r23": "nobody has to watch the others eat",
+  "job.r24": "no sleeve in a plate, no elbow in a face",
+  "job.r25": "they are guests, not an exception",
+  "job.r26": "the guest can join in or not",
+  "job.r27": "eating is easier when nobody watches",
+  "job.r28": "the next hand is warned",
+  "job.r29": "the seat is ready before anybody has to ask",
+  "job.r30": "the guest learns it and is not shown up"
+ }
+}

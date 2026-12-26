@@ -1,0 +1,766 @@
+{
+ "topic": "power-tools-safety-and-operation",
+ "learner": "self",
+ "understand": {
+  "fast": "a hand tool stops when you stop; a motor goes on by itself, and faster than a person can react",
+  "three": "three ways it hurts: it catches loose things, it throws things, it starts or goes on when nobody expects it",
+  "rules": "each rule answers one of these: nothing loose, work clamped, eyes covered, power off before a change",
+  "who": "trained grown-ups run power tools; in the US paid work with most power saws and woodworking machines is barred under 18",
+  "you": "you know the rules, read the manual, find the fault in a plan, and stay out of the work area while a tool runs"
+ },
+ "can": {
+  "danger": {
+   "claim": "recognize",
+   "does": "names the kind of danger in a short scene"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "finds the reason behind a rule, and the step where a plan goes wrong"
+  },
+  "sheet": {
+   "claim": "produce",
+   "does": "writes a check sheet in the right order with a reason for each line"
+  },
+  "refuse": {
+   "claim": "transfer",
+   "does": "answers pressure to use a power tool with a reason and another offer"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "bought-once-means-for-ever": {
+   "looks": "trusts a thing or a repair for ever",
+   "suggests": "may have heard that in an advertisement",
+   "next": "ask: what wears out, clogs or runs down here?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-could-go-wrong",
+   "can": "danger",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "c": "it can catch something",
+     "t": "it can throw something",
+     "s": "it can start or run on"
+    },
+    "items": [
+     {
+      "t": "long hair hangs over a drill",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a scarf dangles beside a spinning bit",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "wide sleeves near a drill press",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "work gloves worn at a drill press",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a necklace swings above a lathe",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a hood string hangs near a turning shaft",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a loose bracelet close to a drill bit",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a rag lies against a turning rod",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "an untucked shirt touches a spinning brush",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a ring worn beside turning rollers",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "an apron tie hangs into a running lathe",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a short board on a saw table, held by nothing",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "bare eyes beside a grinding wheel",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a blade meets a hidden nail",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a cracked grinding disc",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "somebody stands right behind a circular saw",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a sander on dry wood, with no mask",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "loose screws lie on a shaking saw table",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a blunt blade jams in thick wood",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "metal is ground beside a visitor",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a saw tooth breaks in hard wood",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a new bit goes in while the plug is in the wall",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a finger rests on the trigger on the way to the shed",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a saw is laid down while its blade still turns",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the battery stays in while sawdust is brushed off",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a cord is plugged in with the switch at “on”",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the guard is taped open and the saw is live",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "a drill with its battery lies in a toy basket",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "power comes back after an outage, and the sander was left switched on",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "somebody clears a jam before unplugging",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a blade is changed right after a cut, plug still in",
+      "g": "s",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-weak-reason",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "q1",
+      "show": "A grown-up takes the gloves off before drilling.",
+      "a": "A turning bit can catch them",
+      "no": {
+       "Gloves make the drill heavier": "does-not-know-it-yet",
+       "Gloves wear out the motor sooner": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "The manual says: battery out before you change the bit.",
+      "a": "A bump on the trigger can start it",
+      "no": {
+       "The battery lasts longer that way": "does-not-know-it-yet",
+       "The bit turns more easily when cold": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "A grown-up clamps a small board before cutting.",
+      "a": "Both hands stay away from the blade",
+      "no": {
+       "The cut looks smoother afterward": "does-not-know-it-yet",
+       "The clamp keeps the blade cool while it is running": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "The saw user stands beside the line of the cut.",
+      "a": "A kickback comes back along that line",
+      "no": {
+       "The light is better from the side": "does-not-know-it-yet",
+       "The motor is much quieter when you stand at the side": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Everybody in the room wears safety glasses, also the one who only watches.",
+      "a": "Chips do not choose whom they hit",
+      "no": {
+       "The glasses make small parts look bigger": "does-not-know-it-yet",
+       "Watching is harder without them": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "“I will put the glasses on when I see dust.”",
+      "a": "The first chip comes unannounced",
+      "no": {
+       "Dust is no danger to eyes": "does-not-know-it-yet",
+       "Glasses must be put on an hour before": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "“The saw is off, so I can touch the blade.” The trigger was let go one second ago.",
+      "a": "The blade is still turning",
+      "no": {
+       "The blade is too cold to touch": "does-not-know-it-yet",
+       "The switch needs oil first": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "“This saw has a guard, so I need not think about my hands.”",
+      "a": "The guard covers part of the blade only",
+      "no": {
+       "The guard makes the blade faster": "does-not-know-it-yet",
+       "Guards last for ever, so the plan is quite all right": "bought-once-means-for-ever"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A circular saw at work must be shouted over.",
+      "a": "Ear protection for all of them",
+      "no": {
+       "They stand closer to hear better": "does-not-know-it-yet",
+       "One ear is enough to protect": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Paid work with most power saws is barred for people under 18 in the US.",
+      "a": "Training and age limits have a reason",
+      "no": {
+       "Saws are lighter for grown-ups": "does-not-know-it-yet",
+       "At home the blade is less sharp": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A hand saw and a power saw both cut wood.",
+      "a": "Who gives the force",
+      "no": {
+       "Which wood they can cut": "does-not-know-it-yet",
+       "How straight the cut can be": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A neighbor says: a small drill is a toy, it needs no rules.",
+      "a": "It can still catch hair in a moment",
+      "no": {
+       "Small drills cost less money": "does-not-know-it-yet",
+       "Its battery is lighter than those of other drills": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A grown-up wants to drill into a wall.",
+      "a": "Whether wires or pipes run behind it",
+      "no": {
+       "Whether the wall is painted white": "does-not-know-it-yet",
+       "How old the drill is and who used it last time": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "The house was built in 1965. A grown-up wants to sand an old window frame.",
+      "a": "A test for lead in the paint",
+      "no": {
+       "A coat of new paint on top": "does-not-know-it-yet",
+       "A look: smooth paint is fine": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A tool is put away after work.",
+      "a": "Unplugged, in a locked place",
+      "no": {
+       "On the bench, ready for tomorrow": "does-not-know-it-yet",
+       "Plugged in, high on a shelf": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A video shows a person cutting wood on their knee, laughing.",
+      "a": "How often this ends in a hospital",
+      "no": {
+       "The name of the wood": "does-not-know-it-yet",
+       "The price of the saw": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "A checklist reads: glasses on, plug in, change blade, clamp wood, cut.",
+      "a": "Plug in",
+      "no": {
+       "Glasses on": "does-not-know-it-yet",
+       "Clamp wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A checklist reads: read manual, battery out, change bit, battery in, clamp wood, tie back hair, drill.",
+      "a": "Tie back hair",
+      "no": {
+       "Read manual": "does-not-know-it-yet",
+       "Change bit": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A drill gets stuck in the wood and jerks.",
+      "a": "Lets go of the trigger",
+      "no": {
+       "Pulls hard with the motor on": "takes-on-a-trained-job",
+       "Turns the bit by hand": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Somebody says: more protection is always safer, so gloves always.",
+      "a": "A glove at a turning drill",
+      "no": {
+       "A glove for carrying rough boards": "does-not-know-it-yet",
+       "Glasses at a grinding wheel": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "A drill's cord has a cut, and copper shows.",
+      "a": "Nobody uses it until it is repaired or replaced",
+      "no": {
+       "Some tape, and it goes on": "takes-on-a-trained-job",
+       "It is fine if the floor is dry": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A friend of 13 says: my uncle lets me use his table saw.",
+      "a": "That is a job for trained grown-ups",
+      "no": {
+       "Then it must be allowed for all": "does-not-know-it-yet",
+       "Only if the saw is a big one": "more-is-better"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "You hear the sander start in the garage. Your job is to bring a message.",
+      "a": "Wait outside until it is quiet",
+      "no": {
+       "Tap the user on the shoulder": "stays-in-danger",
+       "Step in and wave both arms": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A rental shop lends a big sander with a leaflet.",
+      "a": "Read it before the first start",
+      "no": {
+       "The leaflet is only for repairs": "does-not-know-it-yet",
+       "The shop has told you all you need": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-one-page-manual",
+   "can": "sheet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "tool": "a cordless drill",
+      "parts": "trigger, chuck (the jaws that hold the bit), bit, battery",
+      "special": "hair and strings near the bit"
+     },
+     {
+      "tool": "a circular saw",
+      "parts": "blade, guard, trigger, base plate, cord or battery",
+      "special": "kickback: nobody stands behind the line of the cut"
+     },
+     {
+      "tool": "an electric sander",
+      "parts": "switch, moving pad, paper, dust bag, cord",
+      "special": "dust for lungs, and lead in paint from before 1978"
+     },
+     {
+      "tool": "a jigsaw",
+      "parts": "thin blade that moves up and down, trigger, base plate, cord or battery",
+      "special": "the blade comes out under the wood, where nobody sees it"
+     }
+    ]
+   },
+   "materials": "paper and pencil; no tool: this is desk work",
+   "setup": "you write one page that a trained grown-up could hang above the workbench | the tool: {tool} | its parts: {parts}",
+   "ask": "draw the tool from its parts, with labels | circle the part that moves | write six lines in the right order: before, during, after | behind each line write because and the reason | put this danger in: {special} | last test: cover the reasons; can a partner, or you tomorrow, guess them from the lines?",
+   "watch": [
+    {
+     "see": "a line has no reason",
+     "means": "it may be copied, not thought through",
+     "next": "ask what happens if somebody leaves it out"
+    },
+    {
+     "see": "plug or battery comes first",
+     "means": "the order is easy to miss",
+     "next": "move it behind every change of bit or blade"
+    },
+    {
+     "see": "the page says be careful",
+     "means": "nobody can do that",
+     "next": "write what a person does with hands, eyes or plug"
+    },
+    {
+     "see": "the order and all reasons fit",
+     "means": "you may see how the rules hang together",
+     "next": "find the one line that prevents the worst accident"
+    }
+   ],
+   "safety": "paper only: no tool is fetched, switched on or taken apart | power tools are for trained grown-ups"
+  },
+  {
+   "id": "letter-to-the-uncle",
+   "can": "refuse",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "an uncle",
+      "line": "Come on, one cut with the table saw. I did it at your age.",
+      "other": "drawing the cutting plan at a table in another room"
+     },
+     {
+      "who": "a friend",
+      "line": "My parents are out. Let us try the drill.",
+      "other": "drawing the plan for the shelf together"
+     },
+     {
+      "who": "a neighbor",
+      "line": "Just hold the board for me while I cut.",
+      "other": "asking them to use two clamps, while you stay outside"
+     },
+     {
+      "who": "an older cousin",
+      "line": "The guard is in the way, so I taped it up. Watch this.",
+      "other": "leaving the garage and telling a grown-up"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody you like says this | {who}: “{line}”",
+   "ask": "write an answer of three sentences: no, the reason, another offer | one offer that works: {other} | say it aloud, calm and short | then write what the other one could say next, and your second answer | last: what do you do if they start the tool anyway? (leave the area, and tell a grown-up)",
+   "watch": [
+    {
+     "see": "the answer has no reason",
+     "means": "a no is enough; a reason helps the other one",
+     "next": "name what the tool can do, not what the person is"
+    },
+    {
+     "see": "the answer is a long excuse",
+     "means": "it invites a debate",
+     "next": "cut it to three sentences"
+    },
+    {
+     "see": "the offer still holds a hand near the tool",
+     "means": "the danger has only moved",
+     "next": "choose something with the tool off, or in another room"
+    },
+    {
+     "see": "it feels rude",
+     "means": "saying no to somebody you like is hard",
+     "next": "start with a thank you"
+    }
+   ],
+   "safety": "a made-up scene; nobody has to tell about their own family"
+  }
+ ],
+ "left_out": {
+  "any use of a real tool": "grown-ups with training; no card asks for a tool, a blade or a cord",
+  "who does which job": "power-tool-safety"
+ },
+ "sources": [
+  "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture (opened)",
+  "https://www.osha.gov/etools/woodworking/production/machines-tools/handheld-circular-saws (opened)",
+  "https://osha.gov/Publications/osha3080.pdf (summary only)",
+  "https://doa.wi.gov/DEO/Hand_Power_Tool_Safety.pdf (summary only: gloves can be a hazard near rotating parts)",
+  "from memory: hearing harm adds up for good; a blade runs on after the trigger is let go"
+ ],
+ "lines": {
+  "way": "the tool belongs to a grown-up. Which danger does the scene show?",
+  "way.c": "a turning part grips what is loose and winds it in faster than a hand can let go",
+  "way.t": "a fast blade, bit or disc sends chips, dust or the work itself through the air",
+  "way.s": "a tool that still has power can start; a moving part needs time to stop",
+  "way.w1": "gloves protect from splinters, but a turning bit can grip the cloth",
+  "way.w2": "a ring can be gripped, and the finger goes with it",
+  "way.w3": "the blade can grab a loose board and hurl it back",
+  "way.w4": "in a kickback the saw or the wood comes back along the line of the cut",
+  "way.w5": "a jammed blade can kick the saw back",
+  "way.w6": "the tape leaves a live blade open; a touch on the switch is enough",
+  "why.q1": "what is the best reason?",
+  "why.q1.why": "Gloves are good for carrying rough wood. Near a turning bit they are something to catch.",
+  "why.q2": "what is the best reason?",
+  "why.q2.why": "Without power the trigger can do nothing, whoever bumps it.",
+  "why.q3": "what is the best reason?",
+  "why.q3.why": "A clamp holds the wood still, so no hand has to come near.",
+  "why.q4": "what is the best reason?",
+  "why.q4.why": "When a blade jams, saw or wood jumps back along the cut. Beside it, you are not in the way.",
+  "why.q5": "what is the best reason?",
+  "why.q5.why": "A chip flies in any direction, and faster than a blink.",
+  "why.q6": "what is wrong with this plan?",
+  "why.q6.why": "Glasses go on before the tool starts. Waiting for a chip means one has already flown.",
+  "why.q7": "what is wrong with this plan?",
+  "why.q7.why": "Many blades run on for some seconds after the trigger is let go.",
+  "why.q8": "what is wrong with this plan?",
+  "why.q8.why": "The part that cuts has to be open. A guard lowers the danger and does not remove it.",
+  "why.q9": "what follows for people nearby?",
+  "why.q9.why": "Noise that you must shout over can harm hearing, and the harm does not heal.",
+  "why.q10": "what does that tell you?",
+  "why.q10.why": "The law looks at who gets hurt. A blade at home is the same blade.",
+  "why.q11": "what is the big difference?",
+  "why.q11.why": "The hand saw stops when your arm stops. The motor does not wait for you.",
+  "why.q12": "which fact answers this best?",
+  "why.q12.why": "Being small does not make a turning part slow.",
+  "why.q13": "what do they find out first?",
+  "why.q13.why": "A bit can go into a live wire, a gas pipe or a water pipe that nobody sees.",
+  "why.q14": "what comes before any sanding?",
+  "why.q14.why": "US homes from before 1978 may have lead paint. Sanding makes dust that harms children most.",
+  "why.q15": "which way is best?",
+  "why.q15.why": "Locked and without power, nobody can start it by accident or out of curiosity.",
+  "why.q16": "what does the video leave out?",
+  "why.q16.why": "One lucky cut is no proof. A knee does not hold wood still, and the leg lies in the way.",
+  "why.q17": "which step is in the wrong place?",
+  "why.q17.why": "Changing a blade comes before any power. The plug goes in last.",
+  "why.q18": "which step comes too late?",
+  "why.q18.why": "Hair is tied back before the tool has power, not just before the hole.",
+  "why.q19": "what does the trained user do first?",
+  "why.q19.why": "First the motion stops, then the power is taken away. Only then does anybody look at the bit.",
+  "why.q20": "which case breaks this rule?",
+  "why.q20.why": "One clear counterexample is enough: at a turning part the glove itself is the danger.",
+  "why.q21": "what is right?",
+  "why.q21.why": "Bare copper can give a deadly shock. Tape is no repair for a power cord.",
+  "why.q22": "what is the honest answer?",
+  "why.q22.why": "Being allowed once does not change how fast a blade is. You can say no and stay out.",
+  "why.q23": "what do you do?",
+  "why.q23.why": "A startled user looks away from the tool. A message can wait.",
+  "why.q24": "what do you tell the grown-up who rents it?",
+  "why.q24.why": "Each model has its own switch, guard and limits. The manual names them."
+ }
+}

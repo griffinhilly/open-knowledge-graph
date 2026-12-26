@@ -1,0 +1,818 @@
+{
+ "topic": "roasting-techniques",
+ "learner": "self",
+ "understand": {
+  "dry": "roasting: dry, hot air in the oven, food uncovered",
+  "brown": "the outside browns only when it is dry and much hotter than boiling water; wet food stays near 212°F (100°C)",
+  "space": "pieces need gaps, or they steam",
+  "size": "pieces of one size are done at one time; big pieces need longer",
+  "trade": "a hot oven browns fast and can dry the outside before the middle is done; a cooler one cooks more evenly and browns less",
+  "safe": "a food thermometer in the thickest part decides, not color, juice or time",
+  "rest": "whole cuts of beef, pork, veal and lamb: 145°F and then at least 3 minutes of rest; that is part of making them safe",
+  "seal": "searing gives flavor and seals nothing in",
+  "who": "the oven, the hot pan and raw meat are a grown-up’s job"
+ },
+ "can": {
+  "temp": {
+   "claim": "recognize",
+   "does": "reads an inside temperature and says what comes next"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "finds the cause of a result"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans one pan with foods that need different times"
+  },
+  "teach": {
+   "claim": "explain",
+   "does": "explains a roasting saying that is wrong"
+  }
+ },
+ "errors": {
+  "stops-too-soon": {
+   "looks": "calls food safe below its number",
+   "suggests": "one number is easy to keep for all foods",
+   "next": "ask: which food is it? is it ground, whole or poultry?"
+  },
+  "forgets-the-rest": {
+   "looks": "leaves out the 3 minutes of rest",
+   "suggests": "the number is reached, so it seems done",
+   "next": "whole cuts: 145°F and 3 minutes"
+  },
+  "back-in-for-nothing": {
+   "looks": "sends food back that has reached its number",
+   "suggests": "may use 165°F for everything",
+   "next": "compare with the list"
+  },
+  "color-shows-it": {
+   "looks": "goes by color or juice",
+   "suggests": "brown looks done",
+   "next": "brown is about flavor, the thermometer about safety"
+  },
+  "hotter-is-better": {
+   "looks": "turns the oven up as the cure for all",
+   "suggests": "heat browns",
+   "next": "ask: is the outside dry? is there space?"
+  },
+  "forgets-the-water": {
+   "looks": "forgets the water in and on the food",
+   "suggests": "it cannot be seen in the oven",
+   "next": "ask: where does the steam go?"
+  },
+  "believes-the-saying": {
+   "looks": "repeats that searing seals the juice in",
+   "suggests": "it is told everywhere",
+   "next": "listen: the hiss in the pan is juice leaving"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-thermometer-say",
+   "can": "temp",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "temp",
+    "groups": {
+     "s": "it is hot enough: serve it",
+     "r": "take it out and let it rest 3 minutes",
+     "n": "not yet: back into the heat"
+    },
+    "items": [
+     {
+      "t": "a whole chicken, in the thigh: 165°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "a turkey breast: 167°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "meatballs of ground chicken: 166°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "duck legs: 170°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "a meatloaf of ground beef: 161°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "patties of ground pork: 163°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "a side of salmon: 146°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a baked trout: 148°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "a frittata, a baked omelet, with spinach: 162°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "leftover lasagna, warmed up: 168°F",
+      "g": "s",
+      "e": {
+       "r": "back-in-for-nothing",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a beef roast: 146°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "a leg of lamb: 148°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "a pork loin: 145°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "a rack of veal: 147°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "a roast of fresh pork shoulder: 150°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "a fillet of beef: 149°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "a thick beef steak: 151°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "pork chops on the bone: 152°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "lamb chops: 146°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "a whole pork tenderloin: 148°F",
+      "g": "r",
+      "e": {
+       "s": "forgets-the-rest",
+       "n": "back-in-for-nothing"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "a whole chicken, in the thigh: 158°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a turkey breast: 160°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "meatballs of ground chicken: 161°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "duck legs: 155°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "a meatloaf of ground beef: 145°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "patties of ground pork: 152°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "a beef roast: 138°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "a leg of lamb: 141°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a pork loin: 140°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "a side of salmon: 131°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "a frittata, a baked omelet, with spinach: 150°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "leftover lasagna, warmed up: 149°F",
+      "g": "n",
+      "e": {
+       "s": "stops-too-soon",
+       "r": "stops-too-soon"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-went-wrong",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "oven",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Broccoli lies on the pan in three layers. It comes out gray-green and soft.",
+      "a": "no room for the steam to leave",
+      "no": {
+       "the oven was much too hot for it": "hotter-is-better",
+       "too little salt": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Potatoes were washed and went into the oven dripping wet. They stay pale.",
+      "a": "drying them first",
+      "no": {
+       "more salt on them": "forgets-the-water",
+       "a lid on the pan": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The chicken skin is dark brown. The thermometer says 150°F.",
+      "a": "cover the skin loosely and cook on",
+      "no": {
+       "serve it, brown means done": "color-shows-it",
+       "let it rest and serve it": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Carrot sticks and whole beets share a pan. The carrots burn, the beets are hard.",
+      "a": "different sizes, one time",
+      "no": {
+       "too much space between the pieces": "forgets-the-water",
+       "the oven was too cool": "hotter-is-better"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A lean roast at 450°F is dry outside and just right in the middle.",
+      "a": "a cooler oven, for longer",
+      "no": {
+       "a hotter oven, for less time": "hotter-is-better",
+       "the same oven, with more salt": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Sear it first, that seals the juice in.”",
+      "a": "it browns and adds flavor",
+      "no": {
+       "it closes the meat like a jar": "believes-the-saying",
+       "it cools the inside down": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Two cooks roast the same squash. One uses 400°F, the other a pan that was stacked full.",
+      "a": "little, since two things differ",
+      "no": {
+       "that 400°F is always the best heat": "hotter-is-better",
+       "that full pans are best": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The recipe says 40 minutes. After 40 minutes the pork loin reads 139°F.",
+      "a": "the thermometer",
+      "no": {
+       "the recipe": "stops-too-soon",
+       "the color of the crust": "color-shows-it"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The juice of a chicken runs clear. Nobody has a thermometer.",
+      "a": "not enough",
+      "no": {
+       "that it is done": "color-shows-it",
+       "that it needs salt": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A cook sets the raw chicken plate down, then puts the roasted chicken on it.",
+      "a": "raw juice gets on cooked food",
+      "no": {
+       "the plate cools the meat": "forgets-the-rest",
+       "the chicken cannot rest on a plate": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The thermometer touches the bone and shows 170°F.",
+      "a": "not sure: measure in the meat",
+      "no": {
+       "yes, 170 is above 165": "stops-too-soon",
+       "yes, bone is the thickest part": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mushrooms on a pan sit in a puddle.",
+      "a": "water from the mushrooms",
+      "no": {
+       "oil from the mushrooms": "forgets-the-water",
+       "salt that has melted in the oven": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A tray of vegetables is brown below and pale on top.",
+      "a": "turn the pieces over once",
+      "no": {
+       "cover the pan with a tight lid": "forgets-the-water",
+       "add a cup of water": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The oven was not warmed up. The cook starts the clock at once.",
+      "a": "the time in the recipe is too short",
+      "no": {
+       "nothing, time is time": "forgets-the-water",
+       "the food burns in the first minutes": "hotter-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A roast leaves the oven at 146°F. Five minutes later it reads 151°F.",
+      "a": "heat still moves from outside to inside",
+      "no": {
+       "the thermometer is broken": "back-in-for-nothing",
+       "the plate heats it": "forgets-the-rest"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Baking and roasting are two sorts of heat.”",
+      "a": "both are dry heat in an oven",
+      "no": {
+       "roasting is wet heat": "forgets-the-water",
+       "baking has no heat from below": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Foil lies tight over a pan of peppers.",
+      "a": "soft and not brown",
+      "no": {
+       "brown and crisp": "forgets-the-water",
+       "black at the edges": "hotter-is-better"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cook wants browner sprouts and turns the oven up. They are still wet and crowded.",
+      "a": "they still steam",
+      "no": {
+       "they brown at once": "hotter-is-better",
+       "they cool the oven to 212°F": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Turkey: 165°F in the breast, 156°F in the thigh.",
+      "a": "cook on until the thigh is at 165°F",
+      "no": {
+       "serve the whole bird": "stops-too-soon",
+       "rest it for 3 minutes, then serve": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A vegetable tray smells sharp and the edges are black.",
+      "a": "browning went too far",
+      "no": {
+       "it was too wet": "forgets-the-water",
+       "it had too much space": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Oil drips from a pan and the oven smokes.",
+      "a": "get out and shout for a grown-up",
+      "no": {
+       "open the oven door to look inside": "hotter-is-better",
+       "pour water into the oven": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Celery and squash have equal cubes. The squash browns, the celery stays pale.",
+      "a": "celery holds much more water",
+      "no": {
+       "celery is thicker": "forgets-the-water",
+       "squash is always hotter than celery": "hotter-is-better"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A ground beef loaf reads 146°F. “Beef is fine at 145,” says the cook.",
+      "a": "that is for whole cuts",
+      "no": {
+       "none, beef is beef": "stops-too-soon",
+       "it needs 3 minutes of rest": "stops-too-soon"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The recipe shows 200 degrees. The oven dial goes up to 500.",
+      "a": "Celsius or Fahrenheit",
+      "no": {
+       "whether the oven is gas or electric": "hotter-is-better",
+       "the size of the pan": "hotter-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-pan-one-clock",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "foods": "potato cubes 40 minutes, pepper strips 20, cherry tomatoes 10",
+      "time": "6:30",
+      "plan": "potatoes in at 5:50, peppers at 6:10, tomatoes at 6:20"
+     },
+     {
+      "foods": "beet pieces 50 minutes, carrot sticks 30, broccoli 15",
+      "time": "7:00",
+      "plan": "beets in at 6:10, carrots at 6:30, broccoli at 6:45"
+     },
+     {
+      "foods": "squash cubes 35 minutes, onion pieces 25, kale 10",
+      "time": "6:00",
+      "plan": "squash in at 5:25, onions at 5:35, kale at 5:50"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a grown-up will roast one evening | the pan holds: {foods} | dinner is at {time}",
+   "ask": "draw the pan from above, with space between the pieces | work backward from dinner: when does each food go in? | answer: {plan} | a second way: all go in together, but in other sizes; which must be small, and which large? | write three orders for the cook, one of them about drying the vegetables, and the reason for each",
+   "watch": [
+    {
+     "see": "when you counted forward from the first food",
+     "means": "then dinner is late",
+     "next": "start at the end and go back"
+    },
+    {
+     "see": "when the pan has no gaps",
+     "means": "the vegetables will steam",
+     "next": "use two pans"
+    },
+    {
+     "see": "when meat should go on the same pan",
+     "means": "raw juice runs to the vegetables",
+     "next": "give it a pan of its own, and a thermometer"
+    },
+    {
+     "see": "when both ways give one dinner time",
+     "means": "then you see how size and time go together",
+     "next": "which way would you choose, and why?"
+    }
+   ],
+   "safety": "paper only, no oven and no knife | cooking is something to do with a grown-up in the kitchen, who does the work at the oven"
+  },
+  {
+   "id": "answer-the-saying",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "claim": "Searing seals in the juice",
+      "fact": "the hiss is juice leaving; seared meat still loses water; searing is for flavor"
+     },
+     {
+      "claim": "If the juice is clear, the chicken is done",
+      "fact": "only 165°F in the thickest part shows it"
+     },
+     {
+      "claim": "A hotter oven always means better roast vegetables",
+      "fact": "wet or crowded ones steam at any heat; very hot ovens burn small pieces"
+     },
+     {
+      "claim": "145°F is safe for all meat",
+      "fact": "only for whole cuts of beef, pork, veal and lamb, with 3 minutes of rest; ground 160°F, poultry 165°F"
+     }
+    ]
+   },
+   "materials": "none",
+   "setup": "somebody at the table says: {claim}",
+   "ask": "say first what is right in it, or why people believe it | then the fact: {fact} | how could one find out, without trusting you? plan a fair test or name a source | end with one sentence that they can keep",
+   "watch": [
+    {
+     "see": "when you win and the other is silent",
+     "means": "they may not have changed their mind",
+     "next": "ask what would convince them"
+    },
+    {
+     "see": "when your proof is: my book says so",
+     "means": "a start",
+     "next": "say who wrote it and how they know"
+    },
+    {
+     "see": "when the plan has one difference only",
+     "means": "then the test can answer",
+     "next": "say what you would write down"
+    }
+   ],
+   "safety": "talk and paper only"
+  }
+ ],
+ "left_out": {
+  "oven safety and preheating": "oven-baking-basics-and-safety, oven-temperature-and-preheating",
+  "how much juice resting saves": "tests differ; only the 3 minutes for safety and the rising number are asked",
+  "temperatures of other foods": "cooking pages on meat"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://en.wikipedia.org/wiki/Carryover_cooking (summary only)",
+  "https://www.americastestkitchen.com/how-tos/6070-resting-meat",
+  "https://en.wikipedia.org/wiki/Maillard_reaction",
+  "https://modernistcuisine.com/mc/the-maillard-reaction/"
+ ],
+ "lines": {
+  "temp": "a grown-up measures in the thickest part; what comes next?",
+  "temp.s": "it has reached the safe number for this food",
+  "temp.r": "a whole cut has reached 145°F, and the rest belongs to it",
+  "temp.n": "it is below the safe number for this food",
+  "temp.r1": "all poultry, also ground, needs 165°F; 165 is just enough",
+  "temp.r2": "all poultry, also ground, needs 165°F; 167 is above it",
+  "temp.r3": "all poultry, also ground, needs 165°F; 166 is above it",
+  "temp.r4": "all poultry, also ground, needs 165°F; 170 is above it",
+  "temp.r5": "ground beef and pork need 160°F, since grinding spreads germs all through; 161 is above it",
+  "temp.r6": "ground beef and pork need 160°F, since grinding spreads germs all through; 163 is above it",
+  "temp.r7": "fish needs 145°F; 146 is above it",
+  "temp.r8": "fish needs 145°F; 148 is above it",
+  "temp.r9": "egg dishes need 160°F; 162 is above it",
+  "temp.r10": "leftovers and casseroles need 165°F; 168 is above it",
+  "temp.r11": "whole cuts need 145°F and then 3 minutes of rest; 146 is above it",
+  "temp.r12": "whole cuts need 145°F and then 3 minutes of rest; 148 is above it",
+  "temp.r13": "whole cuts need 145°F and then 3 minutes of rest; 145 is just enough",
+  "temp.r14": "whole cuts need 145°F and then 3 minutes of rest; 147 is above it",
+  "temp.r15": "whole cuts need 145°F and then 3 minutes of rest; 150 is above it",
+  "temp.r16": "whole cuts need 145°F and then 3 minutes of rest; 149 is above it",
+  "temp.r17": "whole cuts need 145°F and then 3 minutes of rest; 151 is above it",
+  "temp.r18": "whole cuts need 145°F and then 3 minutes of rest; 152 is above it",
+  "temp.r19": "whole cuts need 145°F and then 3 minutes of rest; 146 is above it",
+  "temp.r20": "whole cuts need 145°F and then 3 minutes of rest; 148 is above it",
+  "temp.r21": "all poultry, also ground, needs 165°F; 158 is 7 too few",
+  "temp.r22": "all poultry, also ground, needs 165°F; 160 is 5 too few",
+  "temp.r23": "all poultry, also ground, needs 165°F; 161 is 4 too few",
+  "temp.r24": "all poultry, also ground, needs 165°F; 155 is 10 too few",
+  "temp.r25": "ground beef and pork need 160°F, since grinding spreads germs all through; 145 is 15 too few",
+  "temp.r26": "ground beef and pork need 160°F, since grinding spreads germs all through; 152 is 8 too few",
+  "temp.r27": "whole cuts need 145°F and then 3 minutes of rest; 138 is 7 too few",
+  "temp.r28": "whole cuts need 145°F and then 3 minutes of rest; 141 is 4 too few",
+  "temp.r29": "whole cuts need 145°F and then 3 minutes of rest; 140 is 5 too few",
+  "temp.r30": "fish needs 145°F; 131 is 14 too few",
+  "temp.r31": "egg dishes need 160°F; 150 is 10 too few",
+  "temp.r32": "leftovers and casseroles need 165°F; 149 is 16 too few",
+  "oven.i1": "what was the cause?",
+  "oven.i1.why": "the pieces steamed one another",
+  "oven.i2": "what would help?",
+  "oven.i2.why": "the oven’s heat first has to turn the water into steam",
+  "oven.i3": "what does the cook do?",
+  "oven.i3.why": "the skin is ready, the middle is not: 165°F",
+  "oven.i4": "what was the cause?",
+  "oven.i4.why": "cut the beets smaller, or put the carrots in later",
+  "oven.i5": "what would the cook try next time?",
+  "oven.i5.why": "the outer part got far too hot while the middle warmed up",
+  "oven.i6": "what does searing really do?",
+  "oven.i6.why": "seared meat goes on losing juice; the crust is not waterproof",
+  "oven.i7": "what can they learn from it?",
+  "oven.i7.why": "a fair test changes one thing only",
+  "oven.i8": "what counts?",
+  "oven.i8.why": "ovens and pieces differ; 145°F and 3 minutes of rest is the goal",
+  "oven.i9": "what does the cook know?",
+  "oven.i9.why": "clear juice can come before 165°F",
+  "oven.i10": "what is the mistake?",
+  "oven.i10.why": "a clean plate for cooked food, every time",
+  "oven.i11": "is the chicken done?",
+  "oven.i11.why": "bone heats in another way than meat, so the number misleads",
+  "oven.i12": "what is the puddle?",
+  "oven.i12.why": "it has to leave as steam before they can brown",
+  "oven.i13": "what would the grown-up do?",
+  "oven.i13.why": "the hot pan browns the side that touches it",
+  "oven.i14": "what happens?",
+  "oven.i14.why": "the recipe counts from a hot oven",
+  "oven.i15": "why?",
+  "oven.i15.why": "the outside was hotter; the heat goes on inward",
+  "oven.i16": "what is right?",
+  "oven.i16.why": "the words differ by the food: bread is baked, vegetables and meat are roasted",
+  "oven.i17": "how will they come out?",
+  "oven.i17.why": "the foil keeps the steam in",
+  "oven.i18": "what is the likeliest result?",
+  "oven.i18.why": "first dry them and give them space",
+  "oven.i19": "what comes next?",
+  "oven.i19.why": "every part has to get there",
+  "oven.i20": "what happened?",
+  "oven.i20.why": "brown is sweet and nutty; black is bitter",
+  "oven.i21": "what does a young person do?",
+  "oven.i21.why": "the grown-up turns the oven off and keeps the door shut",
+  "oven.i22": "why?",
+  "oven.i22.why": "more water has to leave first",
+  "oven.i23": "what is the slip?",
+  "oven.i23.why": "grinding carries germs from the outside to the inside: 160°F",
+  "oven.i24": "what must the cook find out?",
+  "oven.i24.why": "200°C is about 390°F; 200°F is far too cool"
+ }
+}

@@ -1,0 +1,1539 @@
+{
+ "topic": "harmonic-accompaniment-fundamentals",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: accompaniment, chord tone, root position, first and second inversion, harmonic rhythm, block chord, broken chord (arpeggio), Alberti bass, pedal",
+  "fit": "a chord fits a bar well when it holds the long or strong notes of the tune; passing notes may lie outside",
+  "three": "in many songs three chords do most of the work: those on steps 1, 4 and 5",
+  "rhythm": "harmonic rhythm: how long each chord lasts; it can be slow, fast or mixed",
+  "pattern": "the same chord can be played all at once, note by note, or over a held bass",
+  "inversion": "inversion: another chord note than the root is lowest",
+  "serve": "the aim: the tune can be heard; how full or quiet that is depends on style, and at a high point some styles hold back while others swell",
+  "taste": "more than one chord often fits"
+ },
+ "can": {
+  "fit": {
+   "claim": "produce",
+   "does": "finds a chord that holds the notes of the tune"
+  },
+  "pace": {
+   "claim": "recognize",
+   "does": "works out how often the chords change"
+  },
+  "pattern": {
+   "claim": "recognize",
+   "does": "names the pattern from a row of notes"
+  },
+  "low": {
+   "claim": "explain",
+   "does": "says which inversion it is and does not take the lowest note for the root (counterexample job)"
+  },
+  "add": {
+   "claim": "transfer",
+   "does": "sets chords under a tune and compares two versions"
+  }
+ },
+ "errors": {
+  "fits-no-note": {
+   "looks": "chooses a chord that holds none of the notes",
+   "suggests": "may have gone by the sound of the letter",
+   "next": "spell the chord"
+  },
+  "fits-only-one-note": {
+   "looks": "chooses a chord that holds only one of the notes",
+   "suggests": "may have looked at the first note only",
+   "next": "check both notes"
+  },
+  "forgets-to-divide": {
+   "looks": "stops one step early and gives a number from the way there",
+   "suggests": "may have stopped at the beats, or at one of the numbers in the text",
+   "next": "read what is asked: chords, bars or beats?"
+  },
+  "half-or-double": {
+   "looks": "is off by a factor of two",
+   "suggests": "may have counted each chord twice, or every second one only",
+   "next": "draw one bar and put a mark under each new chord"
+  },
+  "one-off": {
+   "looks": "is off by a small number",
+   "suggests": "may have lost count",
+   "next": "draw the bars as boxes and point at each chord"
+  },
+  "mixes-up-the-patterns": {
+   "looks": "mixes up two patterns",
+   "suggests": "may look at the notes, not at the order",
+   "next": "say the order: low, high, middle, high?"
+  },
+  "goes-by-the-lowest-note": {
+   "looks": "takes the lowest note for the root",
+   "suggests": "that is right only in root position",
+   "next": "stack the letters in thirds; the bottom one is the root"
+  },
+  "mixes-up-inversions": {
+   "looks": "mixes up first and second inversion",
+   "suggests": "the names do not tell the note",
+   "next": "third at the bottom: first; fifth at the bottom: second"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-chord-fits",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "i1",
+      "a": "C major: C E G",
+      "no": {
+       "F major: F A C": "fits-only-one-note",
+       "D minor: D F A": "fits-no-note"
+      },
+      "show": "Key of C major. The long notes of this bar are C and G."
+     },
+     {
+      "id": "i2",
+      "a": "F major: F A C",
+      "no": {
+       "D minor: D F A": "fits-only-one-note",
+       "G major: G B D": "fits-no-note"
+      },
+      "show": "Key of C major. A singer stays on C and A."
+     },
+     {
+      "id": "i3",
+      "a": "F major: F A C",
+      "no": {
+       "D minor: D F A": "fits-only-one-note",
+       "G major: G B D": "fits-no-note"
+      },
+      "show": "Key of C major. Bar 3 of a tune: strong beats on F and C."
+     },
+     {
+      "id": "i4",
+      "a": "G major: G B D",
+      "no": {
+       "C major: C E G": "fits-only-one-note",
+       "D minor: D F A": "fits-no-note"
+      },
+      "show": "Key of C major. The flute leans on G and B."
+     },
+     {
+      "id": "i5",
+      "a": "G major: G B D",
+      "no": {
+       "D minor: D F A": "fits-only-one-note",
+       "A minor: A C E": "fits-no-note"
+      },
+      "show": "Key of C major. A piano left hand must support G and D."
+     },
+     {
+      "id": "i6",
+      "a": "A minor: A C E",
+      "no": {
+       "F major: F A C": "fits-only-one-note",
+       "D minor: D F A": "fits-no-note"
+      },
+      "show": "Key of C major. The bar begins on one and ends on the other of these: C and E."
+     },
+     {
+      "id": "i7",
+      "a": "A minor: A C E",
+      "no": {
+       "C major: C E G": "fits-only-one-note",
+       "G major: G B D": "fits-no-note"
+      },
+      "show": "Key of C major. Written above the bar: E and A."
+     },
+     {
+      "id": "i8",
+      "a": "D minor: D F A",
+      "no": {
+       "F major: F A C": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of C major. You wrote F and D on the strong beats."
+     },
+     {
+      "id": "i9",
+      "a": "D minor: D F A",
+      "no": {
+       "A minor: A C E": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of C major. Two singers hold A and F."
+     },
+     {
+      "id": "i10",
+      "a": "D minor: D F A",
+      "no": {
+       "A minor: A C E": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of C major. Bar 3 of a tune: strong beats on A and D."
+     },
+     {
+      "id": "i11",
+      "a": "G major: G B D",
+      "no": {
+       "E minor: E G B": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of G major. The flute leans on B and D."
+     },
+     {
+      "id": "i12",
+      "a": "C major: C E G",
+      "no": {
+       "E minor: E G B": "fits-only-one-note",
+       "G major: G B D": "fits-no-note"
+      },
+      "show": "Key of G major. The long notes of this bar are C and E."
+     },
+     {
+      "id": "i13",
+      "a": "C major: C E G",
+      "no": {
+       "A minor: A C E": "fits-only-one-note",
+       "D major: D F♯ A": "fits-no-note"
+      },
+      "show": "Key of G major. A singer stays on E and G."
+     },
+     {
+      "id": "i14",
+      "a": "D major: D F♯ A",
+      "no": {
+       "G major: G B D": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of G major. The bar begins on one and ends on the other of these: A and D."
+     },
+     {
+      "id": "i15",
+      "a": "E minor: E G B",
+      "no": {
+       "A minor: A C E": "fits-only-one-note",
+       "D major: D F♯ A": "fits-no-note"
+      },
+      "show": "Key of G major. Written above the bar: E and G."
+     },
+     {
+      "id": "i16",
+      "a": "E minor: E G B",
+      "no": {
+       "C major: C E G": "fits-only-one-note",
+       "D major: D F♯ A": "fits-no-note"
+      },
+      "show": "Key of G major. A piano left hand must support G and B."
+     },
+     {
+      "id": "i17",
+      "a": "A minor: A C E",
+      "no": {
+       "D major: D F♯ A": "fits-only-one-note",
+       "G major: G B D": "fits-no-note"
+      },
+      "show": "Key of G major. Bar 3 of a tune: strong beats on A and E."
+     },
+     {
+      "id": "i18",
+      "a": "F major: F A C",
+      "no": {
+       "C major: C E G": "fits-only-one-note",
+       "B♭ major: B♭ D F": "fits-no-note"
+      },
+      "show": "Key of F major. The flute leans on A and C."
+     },
+     {
+      "id": "i19",
+      "a": "B♭ major: B♭ D F",
+      "no": {
+       "G minor: G B♭ D": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of F major. You wrote F and D on the strong beats."
+     },
+     {
+      "id": "i20",
+      "a": "B♭ major: B♭ D F",
+      "no": {
+       "F major: F A C": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of F major. Two singers hold F and B♭."
+     },
+     {
+      "id": "i21",
+      "a": "C major: C E G",
+      "no": {
+       "F major: F A C": "fits-only-one-note",
+       "B♭ major: B♭ D F": "fits-no-note"
+      },
+      "show": "Key of F major. The bar begins on one and ends on the other of these: C and E."
+     },
+     {
+      "id": "i22",
+      "a": "C major: C E G",
+      "no": {
+       "F major: F A C": "fits-only-one-note",
+       "B♭ major: B♭ D F": "fits-no-note"
+      },
+      "show": "Key of F major. Written above the bar: C and G."
+     },
+     {
+      "id": "i23",
+      "a": "D minor: D F A",
+      "no": {
+       "G minor: G B♭ D": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of F major. The long notes of this bar are D and F."
+     },
+     {
+      "id": "i24",
+      "a": "D minor: D F A",
+      "no": {
+       "B♭ major: B♭ D F": "fits-only-one-note",
+       "C major: C E G": "fits-no-note"
+      },
+      "show": "Key of F major. A singer stays on A and F."
+     },
+     {
+      "id": "i25",
+      "a": "G minor: G B♭ D",
+      "no": {
+       "D minor: D F A": "fits-only-one-note",
+       "F major: F A C": "fits-no-note"
+      },
+      "show": "Key of F major. Bar 3 of a tune: strong beats on B♭ and D."
+     },
+     {
+      "id": "i26",
+      "a": "D major: D F♯ A",
+      "no": {
+       "B minor: B D F♯": "fits-only-one-note",
+       "E minor: E G B": "fits-no-note"
+      },
+      "show": "Key of D major. The flute leans on F♯ and A."
+     },
+     {
+      "id": "i27",
+      "a": "D major: D F♯ A",
+      "no": {
+       "A major: A C♯ E": "fits-only-one-note",
+       "E minor: E G B": "fits-no-note"
+      },
+      "show": "Key of D major. A piano left hand must support A and D."
+     },
+     {
+      "id": "i28",
+      "a": "G major: G B D",
+      "no": {
+       "B minor: B D F♯": "fits-only-one-note",
+       "A major: A C♯ E": "fits-no-note"
+      },
+      "show": "Key of D major. Two singers hold D and G."
+     },
+     {
+      "id": "i29",
+      "a": "A major: A C♯ E",
+      "no": {
+       "D major: D F♯ A": "fits-only-one-note",
+       "B minor: B D F♯": "fits-no-note"
+      },
+      "show": "Key of D major. The bar begins on one and ends on the other of these: A and C♯."
+     },
+     {
+      "id": "i30",
+      "a": "A major: A C♯ E",
+      "no": {
+       "E minor: E G B": "fits-only-one-note",
+       "G major: G B D": "fits-no-note"
+      },
+      "show": "Key of D major. Written above the bar: E and A."
+     },
+     {
+      "id": "i31",
+      "a": "B minor: B D F♯",
+      "no": {
+       "D major: D F♯ A": "fits-only-one-note",
+       "A major: A C♯ E": "fits-no-note"
+      },
+      "show": "Key of D major. You wrote D and B on the strong beats."
+     },
+     {
+      "id": "i32",
+      "a": "B minor: B D F♯",
+      "no": {
+       "G major: G B D": "fits-only-one-note",
+       "A major: A C♯ E": "fits-no-note"
+      },
+      "show": "Key of D major. A singer stays on F♯ and D."
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-often-does-it-change",
+   "can": "pace",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pace",
+    "items": [
+     {
+      "id": "i1",
+      "a": "16",
+      "no": {
+       "20": "one-off",
+       "32": "half-or-double"
+      },
+      "show": "A song has 8 bars of 4 beats. A new chord comes every 2 beats."
+     },
+     {
+      "id": "i2",
+      "a": "8",
+      "no": {
+       "4": "half-or-double",
+       "16": "half-or-double"
+      },
+      "show": "Your left hand moves to a new chord every 4 beats, for 8 bars of 4 beats."
+     },
+     {
+      "id": "i3",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "11": "one-off"
+      },
+      "show": "A song has 12 bars of 4 beats. A new chord comes every 4 beats."
+     },
+     {
+      "id": "i4",
+      "a": "8",
+      "no": {
+       "16": "half-or-double",
+       "64": "forgets-to-divide"
+      },
+      "show": "Your left hand moves to a new chord every 8 beats, for 16 bars of 4 beats."
+     },
+     {
+      "id": "i5",
+      "a": "8",
+      "no": {
+       "4": "half-or-double",
+       "16": "half-or-double"
+      },
+      "show": "A song has 8 bars of 3 beats. A new chord comes every 3 beats."
+     },
+     {
+      "id": "i6",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "11": "one-off"
+      },
+      "show": "Your left hand moves to a new chord every 2 beats, for 6 bars of 4 beats."
+     },
+     {
+      "id": "i7",
+      "a": "6",
+      "no": {
+       "12": "half-or-double",
+       "36": "forgets-to-divide"
+      },
+      "show": "A song has 12 bars of 3 beats. A new chord comes every 6 beats."
+     },
+     {
+      "id": "i8",
+      "a": "16",
+      "no": {
+       "8": "half-or-double",
+       "32": "half-or-double"
+      },
+      "show": "Your left hand moves to a new chord every beat, for 4 bars of 4 beats."
+     },
+     {
+      "id": "i9",
+      "a": "4",
+      "no": {
+       "2": "half-or-double",
+       "3": "one-off"
+      },
+      "show": "8 chords of equal length fill 8 bars of 4 beats."
+     },
+     {
+      "id": "i10",
+      "a": "8",
+      "no": {
+       "16": "half-or-double",
+       "32": "forgets-to-divide"
+      },
+      "show": "You have 8 bars, 4 beats each, and want 4 chords spread evenly."
+     },
+     {
+      "id": "i11",
+      "a": "2",
+      "no": {
+       "1": "half-or-double",
+       "4": "half-or-double"
+      },
+      "show": "16 chords of equal length fill 8 bars of 4 beats."
+     },
+     {
+      "id": "i12",
+      "a": "2",
+      "no": {
+       "4": "half-or-double",
+       "24": "forgets-to-divide"
+      },
+      "show": "You have 6 bars, 4 beats each, and want 12 chords spread evenly."
+     },
+     {
+      "id": "i13",
+      "a": "6",
+      "no": {
+       "3": "half-or-double",
+       "5": "one-off"
+      },
+      "show": "6 chords of equal length fill 12 bars of 3 beats."
+     },
+     {
+      "id": "i14",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "24": "forgets-to-divide"
+      },
+      "show": "You have 6 bars, 4 beats each, and want 2 chords spread evenly."
+     },
+     {
+      "id": "i15",
+      "a": "16",
+      "no": {
+       "7": "one-off",
+       "8": "half-or-double"
+      },
+      "show": "3 chords of equal length fill 12 bars of 4 beats."
+     },
+     {
+      "id": "i16",
+      "a": "1.5",
+      "no": {
+       "3": "half-or-double",
+       "36": "forgets-to-divide"
+      },
+      "show": "You have 12 bars, 3 beats each, and want 24 chords spread evenly."
+     },
+     {
+      "id": "i17",
+      "a": "4",
+      "no": {
+       "3": "one-off",
+       "5": "forgets-to-divide"
+      },
+      "show": "Chord lengths in beats: 4, 4, 2, 2, 4. Every bar has 4 beats."
+     },
+     {
+      "id": "i18",
+      "a": "3",
+      "no": {
+       "2": "one-off",
+       "12": "forgets-to-divide"
+      },
+      "show": "Bars of 4 beats; the chords last 2, 2, 2, 2, 4 beats."
+     },
+     {
+      "id": "i19",
+      "a": "5",
+      "no": {
+       "4": "one-off",
+       "10": "half-or-double"
+      },
+      "show": "Chord lengths in beats: 8, 4, 4, 4. Every bar has 4 beats."
+     },
+     {
+      "id": "i20",
+      "a": "4",
+      "no": {
+       "3": "forgets-to-divide",
+       "8": "half-or-double"
+      },
+      "show": "Bars of 3 beats; the chords last 3, 3, 6 beats."
+     },
+     {
+      "id": "i21",
+      "a": "6",
+      "no": {
+       "3": "half-or-double",
+       "5": "one-off"
+      },
+      "show": "Chord lengths in beats: 4, 2, 2, 8, 4, 4. Every bar has 4 beats."
+     },
+     {
+      "id": "i22",
+      "a": "6",
+      "no": {
+       "7": "one-off",
+       "12": "half-or-double"
+      },
+      "show": "Bars of 3 beats; the chords last 6, 3, 3, 6 beats."
+     },
+     {
+      "id": "i23",
+      "a": "2",
+      "no": {
+       "1": "one-off",
+       "4": "forgets-to-divide"
+      },
+      "show": "Chord lengths in beats: 1, 1, 2, 4. Every bar has 4 beats."
+     },
+     {
+      "id": "i24",
+      "a": "7",
+      "no": {
+       "8": "one-off",
+       "28": "forgets-to-divide"
+      },
+      "show": "Bars of 4 beats; the chords last 4, 4, 4, 4, 2, 2, 8 beats."
+     },
+     {
+      "id": "i25",
+      "a": "20",
+      "no": {
+       "10": "half-or-double",
+       "19": "one-off"
+      },
+      "show": "You change the chord on beats 1 and 3 of every bar. The song has 10 bars of 4 beats."
+     },
+     {
+      "id": "i26",
+      "a": "14",
+      "no": {
+       "28": "half-or-double",
+       "42": "forgets-to-divide"
+      },
+      "show": "A waltz has 14 bars of 3 beats. A new chord comes on each beat 1 and at no other time."
+     },
+     {
+      "id": "i27",
+      "a": "13",
+      "no": {
+       "12": "one-off",
+       "26": "half-or-double"
+      },
+      "show": "One row has four chords. You play the row three times, then one last chord."
+     },
+     {
+      "id": "i28",
+      "a": "16",
+      "no": {
+       "12": "forgets-to-divide",
+       "14": "one-off"
+      },
+      "show": "Bars of 4 beats. For 8 bars the chord changes once a bar; for 4 more bars it changes every 2 beats."
+     },
+     {
+      "id": "i29",
+      "a": "3",
+      "no": {
+       "2": "one-off",
+       "12": "forgets-to-divide"
+      },
+      "show": "You play 18 chords in 6 bars, all of the same length."
+     },
+     {
+      "id": "i30",
+      "a": "1",
+      "no": {
+       "2": "half-or-double",
+       "3": "forgets-to-divide"
+      },
+      "show": "A song of 8 bars, 3 beats each, has 24 chords, all of the same length."
+     }
+    ]
+   }
+  },
+  {
+   "id": "name-the-pattern",
+   "can": "pattern",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "pat",
+    "groups": {
+     "b": "block chords",
+     "a": "a broken chord in order (arpeggio)",
+     "l": "Alberti bass",
+     "p": "a held bass note (pedal)"
+    },
+    "items": [
+     {
+      "t": "C+E+G C+E+G C+E+G",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "F+A+C . F+A+C .",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "G+B+D G+B+D G+B+D",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A+C+E . A+C+E .",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "D+F+A D+F+A D+F+A",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "E+G+B . E+G+B .",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "D+F♯+A D+F♯+A D+F♯+A",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "E+G♯+B E+G♯+B E+G♯+B",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "C E G C’",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "F A C F’ C A",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "G B D G’",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A C E A’ E C",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "D F A D’",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "E G B E’ B G",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "D F♯ A D’",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "B♭ D F B♭’ F D",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "C G E G C G E G",
+      "g": "l",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "F C A C F C A C",
+      "g": "l",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "G D B D G D B D",
+      "g": "l",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A E C E A E C E",
+      "g": "l",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "D A F A D A F A",
+      "g": "l",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "E B G B E B G B",
+      "g": "l",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "D A F♯ A D A F♯ A",
+      "g": "l",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "p": "mixes-up-the-patterns"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "bass holds C; above it C+E+G, then G+B+D, then C+E+G",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "bass holds F; above it F+A+C, then A+C+E, then F+A+C",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "bass holds G; above it G+B+D, then D+F+A, then G+B+D",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "bass holds A; above it A+C+E, then E+G+B, then A+C+E",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "bass holds D; above it D+F+A, then D+F♯+A, then D+F+A",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "bass holds E; above it E+G+B, then C+E+G, then E+G+B",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "bass holds D; above it D+F♯+A, then F+A+C, then D+F♯+A",
+      "g": "p",
+      "e": {
+       "b": "mixes-up-the-patterns",
+       "a": "mixes-up-the-patterns",
+       "l": "mixes-up-the-patterns"
+      },
+      "w": "w28"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-note-is-lowest",
+   "can": "low",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "inv",
+    "groups": {
+     "r": "root position",
+     "f": "first inversion",
+     "s": "second inversion"
+    },
+    "items": [
+     {
+      "t": "C E G, from low to high",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The bass has F; above it sound A and C.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Lowest string G, then B, then D",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A C E, from low to high",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The bass has D; above it sound F and A.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Lowest string E, then G, then B",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "B♭ D F, from low to high",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The bass has D; above it sound F♯ and A.",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Lowest string A, then C♯, then E",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "E G♯ B, from low to high",
+      "g": "r",
+      "e": {
+       "f": "mixes-up-inversions",
+       "s": "mixes-up-inversions"
+      },
+      "w": "n1"
+     },
+     {
+      "t": "The bass has E; above it sound G and C.",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Lowest string A, then C, then F",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "B D G, from low to high",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The bass has C; above it sound E and A.",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Lowest string F, then A, then D",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "G B E, from low to high",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The bass has D; above it sound F and B♭.",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Lowest string F♯, then A, then D",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "C♯ E A, from low to high",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The bass has G♯; above it sound B and E.",
+      "g": "f",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "s": "mixes-up-inversions"
+      },
+      "w": "n2"
+     },
+     {
+      "t": "Lowest string G, then C, then E",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "C F A, from low to high",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The bass has D; above it sound G and B.",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Lowest string E, then A, then C",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A D F, from low to high",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The bass has B; above it sound E and G.",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Lowest string F, then B♭, then D",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A D F♯, from low to high",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The bass has E; above it sound A and C♯.",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Lowest string B, then E, then G♯",
+      "g": "s",
+      "e": {
+       "r": "goes-by-the-lowest-note",
+       "f": "mixes-up-inversions"
+      },
+      "w": "n3"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-ways-under-one-tune",
+   "can": "add",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "C D E C / C D E C / E F G . / E F G .",
+      "n": "Frère Jacques",
+      "x": "C major alone fits every bar"
+     },
+     {
+      "t": "E D C D / E E E . / D D D . / E G G .",
+      "n": "Mary Had a Little Lamb",
+      "x": "C, C, G, C is one good way"
+     },
+     {
+      "t": "E E F G / G F E D / C C D E / E D D .",
+      "n": "Ode to Joy, by Beethoven",
+      "x": "C, C, C, G is one good way"
+     }
+    ]
+   },
+   "materials": "paper; if you like: a keyboard, a guitar or a free music program; or a partner",
+   "setup": "tune, one letter for a beat, a dot for a held beat: {t} ({n})",
+   "ask": "chords: C major C E G, F major F A C, G major G B D | under each bar write a chord that holds the notes on beats 1 and 3, if there is one | compare: {x} | version A: one chord for each bar, held; version B: a chord on every beat | without sound: draw both as blocks under the tune | which version leaves more room for the tune? when would you want the other?",
+   "watch": [
+    {
+     "see": "no chord holds every note of the bar",
+     "means": "some notes just pass by",
+     "next": "fit beats 1 and 3 first"
+    },
+    {
+     "see": "you chose another chord than the example",
+     "means": "often more than one fits",
+     "next": "check which strong notes yours holds, then trust your ear or eye"
+    },
+    {
+     "see": "the tune gets lost",
+     "means": "too much may happen at once, or it is too loud",
+     "next": "take away notes before you take away volume"
+    },
+    {
+     "see": "every bar has the same pattern and it feels stiff",
+     "means": "a pattern may change",
+     "next": "let the last bar of the line rest"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "the best chord for a mood": "taste and style",
+  "sevenths and ornaments": "later pages"
+ },
+ "sources": [
+  "https://musictheory.pugetsound.edu/mt21c/HarmonicRhythm.html",
+  "https://musictheory.pugetsound.edu/mt21c/AccompanimentalTexture.html"
+ ],
+ "lines": {
+  "fit.i1": "which chord holds both?",
+  "fit.i1.why": "C and G are both in C E G",
+  "fit.i2": "which chord has both notes in it?",
+  "fit.i2.why": "A and C are both in F A C",
+  "fit.i3": "which chord fits both strong beats?",
+  "fit.i3.why": "F and C are both in F A C",
+  "fit.i4": "the guitar wants a chord with both notes: which one?",
+  "fit.i4.why": "G and B are both in G B D",
+  "fit.i5": "which chord contains the two?",
+  "fit.i5.why": "G and D are both in G B D",
+  "fit.i6": "which chord covers the whole bar?",
+  "fit.i6.why": "C and E are both in A C E",
+  "fit.i7": "which chord has them as two of its three notes?",
+  "fit.i7.why": "A and E are both in A C E",
+  "fit.i8": "which chord can carry them?",
+  "fit.i8.why": "D and F are both in D F A",
+  "fit.i9": "which chord can a guitar put under them?",
+  "fit.i9.why": "F and A are both in D F A",
+  "fit.i10": "which chord fits both strong beats?",
+  "fit.i10.why": "D and A are both in D F A",
+  "fit.i11": "the guitar wants a chord with both notes: which one?",
+  "fit.i11.why": "B and D are both in G B D",
+  "fit.i12": "which chord holds both?",
+  "fit.i12.why": "C and E are both in C E G",
+  "fit.i13": "which chord has both notes in it?",
+  "fit.i13.why": "E and G are both in C E G",
+  "fit.i14": "which chord covers the whole bar?",
+  "fit.i14.why": "D and A are both in D F♯ A",
+  "fit.i15": "which chord has them as two of its three notes?",
+  "fit.i15.why": "E and G are both in E G B",
+  "fit.i16": "which chord contains the two?",
+  "fit.i16.why": "G and B are both in E G B",
+  "fit.i17": "which chord fits both strong beats?",
+  "fit.i17.why": "A and E are both in A C E",
+  "fit.i18": "the guitar wants a chord with both notes: which one?",
+  "fit.i18.why": "A and C are both in F A C",
+  "fit.i19": "which chord can carry them?",
+  "fit.i19.why": "D and F are both in B♭ D F",
+  "fit.i20": "which chord can a guitar put under them?",
+  "fit.i20.why": "B♭ and F are both in B♭ D F",
+  "fit.i21": "which chord covers the whole bar?",
+  "fit.i21.why": "C and E are both in C E G",
+  "fit.i22": "which chord has them as two of its three notes?",
+  "fit.i22.why": "C and G are both in C E G",
+  "fit.i23": "which chord holds both?",
+  "fit.i23.why": "D and F are both in D F A",
+  "fit.i24": "which chord has both notes in it?",
+  "fit.i24.why": "F and A are both in D F A",
+  "fit.i25": "which chord fits both strong beats?",
+  "fit.i25.why": "B♭ and D are both in G B♭ D",
+  "fit.i26": "the guitar wants a chord with both notes: which one?",
+  "fit.i26.why": "F♯ and A are both in D F♯ A",
+  "fit.i27": "which chord contains the two?",
+  "fit.i27.why": "D and A are both in D F♯ A",
+  "fit.i28": "which chord can a guitar put under them?",
+  "fit.i28.why": "G and D are both in G B D",
+  "fit.i29": "which chord covers the whole bar?",
+  "fit.i29.why": "A and C♯ are both in A C♯ E",
+  "fit.i30": "which chord has them as two of its three notes?",
+  "fit.i30.why": "A and E are both in A C♯ E",
+  "fit.i31": "which chord can carry them?",
+  "fit.i31.why": "B and D are both in B D F♯",
+  "fit.i32": "which chord has both notes in it?",
+  "fit.i32.why": "D and F♯ are both in B D F♯",
+  "pace.i1": "how many chords do you play?",
+  "pace.i1.why": "8 × 4 = 32 beats; ÷ 2 = 16",
+  "pace.i2": "how many chords is that in all?",
+  "pace.i2.why": "8 × 4 = 32 beats; ÷ 4 = 8",
+  "pace.i3": "how many chords do you play?",
+  "pace.i3.why": "12 × 4 = 48 beats; ÷ 4 = 12",
+  "pace.i4": "how many chords is that in all?",
+  "pace.i4.why": "16 × 4 = 64 beats; ÷ 8 = 8",
+  "pace.i5": "how many chords do you play?",
+  "pace.i5.why": "8 × 3 = 24 beats; ÷ 3 = 8",
+  "pace.i6": "how many chords is that in all?",
+  "pace.i6.why": "6 × 4 = 24 beats; ÷ 2 = 12",
+  "pace.i7": "how many chords do you play?",
+  "pace.i7.why": "12 × 3 = 36 beats; ÷ 6 = 6",
+  "pace.i8": "how many chords is that in all?",
+  "pace.i8.why": "4 × 4 = 16 beats; ÷ 1 = 16",
+  "pace.i9": "how many beats does each chord last?",
+  "pace.i9.why": "32 beats ÷ 8 chords = 4",
+  "pace.i10": "how long is each, in beats?",
+  "pace.i10.why": "32 beats ÷ 4 chords = 8",
+  "pace.i11": "how many beats does each chord last?",
+  "pace.i11.why": "32 beats ÷ 16 chords = 2",
+  "pace.i12": "how long is each, in beats?",
+  "pace.i12.why": "24 beats ÷ 12 chords = 2",
+  "pace.i13": "how many beats does each chord last?",
+  "pace.i13.why": "36 beats ÷ 6 chords = 6",
+  "pace.i14": "how long is each, in beats?",
+  "pace.i14.why": "24 beats ÷ 2 chords = 12",
+  "pace.i15": "how many beats does each chord last?",
+  "pace.i15.why": "48 beats ÷ 3 chords = 16",
+  "pace.i16": "how long is each, in beats?",
+  "pace.i16.why": "36 beats ÷ 24 chords = 1.5",
+  "pace.i17": "how many bars is that?",
+  "pace.i17.why": "4 + 4 + 2 + 2 + 4 = 16; ÷ 4 = 4",
+  "pace.i18": "how many bars do they fill?",
+  "pace.i18.why": "2 + 2 + 2 + 2 + 4 = 12; ÷ 4 = 3",
+  "pace.i19": "how many bars is that?",
+  "pace.i19.why": "8 + 4 + 4 + 4 = 20; ÷ 4 = 5",
+  "pace.i20": "how many bars do they fill?",
+  "pace.i20.why": "3 + 3 + 6 = 12; ÷ 3 = 4",
+  "pace.i21": "how many bars is that?",
+  "pace.i21.why": "4 + 2 + 2 + 8 + 4 + 4 = 24; ÷ 4 = 6",
+  "pace.i22": "how many bars do they fill?",
+  "pace.i22.why": "6 + 3 + 3 + 6 = 18; ÷ 3 = 6",
+  "pace.i23": "how many bars is that?",
+  "pace.i23.why": "1 + 1 + 2 + 4 = 8; ÷ 4 = 2",
+  "pace.i24": "how many bars do they fill?",
+  "pace.i24.why": "4 + 4 + 4 + 4 + 2 + 2 + 8 = 28; ÷ 4 = 7",
+  "pat": "the left hand plays this, from left to right: which pattern is it? (+ means together)",
+  "pat.b": "all notes of the chord at once",
+  "pat.a": "one note after another, up or up and down",
+  "pat.l": "low, high, middle, high",
+  "pat.p": "one low note stays under changing chords",
+  "pat.w1": "the notes joined by + sound together",
+  "pat.w2": "the notes joined by + sound together",
+  "pat.w3": "the notes joined by + sound together",
+  "pat.w4": "the notes joined by + sound together",
+  "pat.w5": "the notes joined by + sound together",
+  "pat.w6": "the notes joined by + sound together",
+  "pat.w7": "the notes joined by + sound together",
+  "pat.w8": "the notes come one by one, in order; ’ means an octave higher",
+  "pat.w9": "the notes come one by one, in order; ’ means an octave higher",
+  "pat.w10": "the notes come one by one, in order; ’ means an octave higher",
+  "pat.w11": "the notes come one by one, in order; ’ means an octave higher",
+  "pat.w12": "the notes come one by one, in order; ’ means an octave higher",
+  "pat.w13": "the notes come one by one, in order; ’ means an octave higher",
+  "pat.w14": "the notes come one by one, in order; ’ means an octave higher",
+  "pat.w15": "low, high, middle, high: C, G, E, G",
+  "pat.w16": "low, high, middle, high: F, C, A, C",
+  "pat.w17": "low, high, middle, high: G, D, B, D",
+  "pat.w18": "low, high, middle, high: A, E, C, E",
+  "pat.w19": "low, high, middle, high: D, A, F, A",
+  "pat.w20": "low, high, middle, high: E, B, G, B",
+  "pat.w21": "low, high, middle, high: D, A, F♯, A",
+  "pat.w22": "the C stays while the chords change",
+  "pat.w23": "the F stays while the chords change",
+  "pat.w24": "the G stays while the chords change",
+  "pat.w25": "the A stays while the chords change",
+  "pat.w26": "the D stays while the chords change",
+  "pat.w27": "the E stays while the chords change",
+  "pat.w28": "the D stays while the chords change",
+  "inv": "which position is this chord in?",
+  "inv.r": "the root is at the bottom",
+  "inv.f": "the third is at the bottom",
+  "inv.s": "the fifth is at the bottom",
+  "inv.w1": "the root C of C major is at the bottom",
+  "inv.w2": "the root F of F major is at the bottom",
+  "inv.w3": "the root G of G major is at the bottom",
+  "inv.w4": "the root A of A minor is at the bottom",
+  "inv.w5": "the root D of D minor is at the bottom",
+  "inv.w6": "the root E of E minor is at the bottom",
+  "inv.w7": "the root B♭ of B♭ major is at the bottom",
+  "inv.w8": "the root D of D major is at the bottom",
+  "inv.w9": "the root A of A major is at the bottom",
+  "inv.w10": "stack the letters in thirds: C E G; the third E is at the bottom",
+  "inv.w11": "stack the letters in thirds: F A C; the third A is at the bottom",
+  "inv.w12": "stack the letters in thirds: G B D; the third B is at the bottom",
+  "inv.w13": "stack the letters in thirds: A C E; the third C is at the bottom",
+  "inv.w14": "stack the letters in thirds: D F A; the third F is at the bottom",
+  "inv.w15": "stack the letters in thirds: E G B; the third G is at the bottom",
+  "inv.w16": "stack the letters in thirds: B♭ D F; the third D is at the bottom",
+  "inv.w17": "stack the letters in thirds: D F♯ A; the third F♯ is at the bottom",
+  "inv.w18": "stack the letters in thirds: A C♯ E; the third C♯ is at the bottom",
+  "inv.w19": "stack the letters in thirds: C E G; the fifth G is at the bottom",
+  "inv.w20": "stack the letters in thirds: F A C; the fifth C is at the bottom",
+  "inv.w21": "stack the letters in thirds: G B D; the fifth D is at the bottom",
+  "inv.w22": "stack the letters in thirds: A C E; the fifth E is at the bottom",
+  "inv.w23": "stack the letters in thirds: D F A; the fifth A is at the bottom",
+  "inv.w24": "stack the letters in thirds: E G B; the fifth B is at the bottom",
+  "inv.w25": "stack the letters in thirds: B♭ D F; the fifth F is at the bottom",
+  "inv.w26": "stack the letters in thirds: D F♯ A; the fifth A is at the bottom",
+  "inv.w27": "stack the letters in thirds: A C♯ E; the fifth E is at the bottom",
+  "pace.i25": "how many chords do you play?",
+  "pace.i25.why": "2 chords in each bar; 10 × 2 = 20",
+  "pace.i26": "how many chords do you play?",
+  "pace.i26.why": "1 chord in each bar; 14 × 1 = 14",
+  "pace.i27": "how many chords do you play?",
+  "pace.i27.why": "3 × 4 = 12; + 1 = 13",
+  "pace.i28": "how many chords do you play?",
+  "pace.i28.why": "8 × 1 = 8 and 4 × 2 = 8; 8 + 8 = 16",
+  "pace.i29": "how many chords does each bar have?",
+  "pace.i29.why": "18 chords ÷ 6 bars = 3",
+  "pace.i30": "how many beats does each chord last?",
+  "pace.i30.why": "24 beats ÷ 24 chords = 1",
+  "inv.n1": "the root E of E major is at the bottom",
+  "inv.n2": "stack the letters in thirds: E G♯ B; the third G♯ is at the bottom",
+  "inv.n3": "stack the letters in thirds: E G♯ B; the fifth B is at the bottom"
+ }
+}

@@ -1,0 +1,1476 @@
+{
+ "topic": "voice-spacing-rules-registers",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: soprano, alto, tenor, bass (S A T B), adjacent voices, spacing, register, close and open position",
+  "numbers": "C4 is middle C; the number changes at each C",
+  "rule": "soprano–alto and alto–tenor: no more than an octave (12 half steps); tenor–bass may be wider",
+  "style": "these rules describe European four-part choral writing, above all of the time of J. S. Bach (died 1750); other music does other things on purpose",
+  "close": "close position: soprano and tenor within an octave; open: farther apart; the bass does not count",
+  "low": "close chords low down sound thick, because the overtones of low notes crowd together in the ear; that is one reason for wide gaps at the bottom",
+  "range": "ranges used here: S C4–G5, A G3–D5, T C3–G4, B E2–C4; books differ by a note or two, and people differ more"
+ },
+ "can": {
+  "range": {
+   "claim": "recognize",
+   "does": "finds the voice that leaves its range"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds the pair that is too far apart, or none (find-the-error job)"
+  },
+  "pos": {
+   "claim": "recognize",
+   "does": "tells close from open position"
+  },
+  "mend": {
+   "claim": "produce",
+   "does": "chooses the move that mends the spacing"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds one chord in several ways and says what the rule is for"
+  }
+ },
+ "errors": {
+  "blames-a-right-note": {
+   "looks": "points to a voice that stays in its range",
+   "suggests": "may have compared it with the range of another voice",
+   "next": "take one voice at a time and look up its own range"
+  },
+  "overlooks-a-wide-gap": {
+   "looks": "does not see a gap wider than an octave",
+   "suggests": "may go by the letters without the numbers",
+   "next": "count the half steps: more than 12 is too wide"
+  },
+  "checks-the-wrong-pair": {
+   "looks": "blames another pair",
+   "suggests": "may have mixed up the order of the voices",
+   "next": "write them from the top: soprano, alto, tenor, bass"
+  },
+  "flags-the-free-pair": {
+   "looks": "blames the gap between tenor and bass",
+   "suggests": "may use one rule for all pairs",
+   "next": "only soprano–alto and alto–tenor are limited here"
+  },
+  "measures-from-the-bass": {
+   "looks": "measures from the bass",
+   "suggests": "close and open look only at the upper three",
+   "next": "cover the bass"
+  },
+  "moves-the-wrong-voice": {
+   "looks": "makes a move after which the wide gap is still too wide",
+   "suggests": "may have changed the easiest voice, or moved the right one too little",
+   "next": "measure the wide gap again after the move"
+  },
+  "moves-it-too-far": {
+   "looks": "mends one gap and opens another",
+   "suggests": "may have checked only one pair",
+   "next": "check both pairs after the move"
+  }
+ },
+ "tasks": [
+  {
+   "id": "out-of-range",
+   "can": "range",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "range",
+    "items": [
+     {
+      "id": "i1",
+      "a": "alto",
+      "no": {
+       "soprano": "blames-a-right-note",
+       "tenor": "blames-a-right-note"
+      },
+      "show": "S G5, A D3, T D3, B G2."
+     },
+     {
+      "id": "i2",
+      "a": "tenor",
+      "no": {
+       "bass": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "From the top: E5 – G4 – G2 – E3."
+     },
+     {
+      "id": "i3",
+      "a": "alto",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "From the bottom: E3 – E4 – G5 – B4."
+     },
+     {
+      "id": "i4",
+      "a": "tenor",
+      "no": {
+       "soprano": "blames-a-right-note",
+       "alto": "blames-a-right-note"
+      },
+      "show": "Soprano G5, alto B4; tenor G5, bass E3."
+     },
+     {
+      "id": "i5",
+      "a": "soprano",
+      "no": {
+       "alto": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "Bass E2, tenor G3, alto G4, soprano B5."
+     },
+     {
+      "id": "i6",
+      "a": "soprano",
+      "no": {
+       "alto": "blames-a-right-note",
+       "tenor": "blames-a-right-note"
+      },
+      "show": "S B3, A F4, T A3, B F3."
+     },
+     {
+      "id": "i7",
+      "a": "tenor",
+      "no": {
+       "alto": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "From the top: B4 – E4 – G2 – E2."
+     },
+     {
+      "id": "i8",
+      "a": "alto",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "From the bottom: D3 – A3 – D3 – D5."
+     },
+     {
+      "id": "i9",
+      "a": "tenor",
+      "no": {
+       "bass": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "Soprano G5, alto G4; tenor E5, bass C3."
+     },
+     {
+      "id": "i10",
+      "a": "bass",
+      "no": {
+       "alto": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "Bass C2, tenor G3, alto G4, soprano E5."
+     },
+     {
+      "id": "i11",
+      "a": "alto",
+      "no": {
+       "soprano": "blames-a-right-note",
+       "tenor": "blames-a-right-note"
+      },
+      "show": "S E5, A B5, T B3, B E2."
+     },
+     {
+      "id": "i12",
+      "a": "soprano",
+      "no": {
+       "alto": "blames-a-right-note",
+       "tenor": "blames-a-right-note"
+      },
+      "show": "From the top: B5 – G4 – D3 – G2."
+     },
+     {
+      "id": "i13",
+      "a": "bass",
+      "no": {
+       "alto": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "From the bottom: C2 – G3 – C5 – G5."
+     },
+     {
+      "id": "i14",
+      "a": "alto",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "Soprano C5, alto C3; tenor C3, bass A2."
+     },
+     {
+      "id": "i15",
+      "a": "tenor",
+      "no": {
+       "alto": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "Bass D3, tenor F2, alto D4, soprano A4."
+     },
+     {
+      "id": "i16",
+      "a": "soprano",
+      "no": {
+       "alto": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "S A3, A A3, T C3, B A2."
+     },
+     {
+      "id": "i17",
+      "a": "soprano",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "From the top: A3 – A3 – C3 – F2."
+     },
+     {
+      "id": "i18",
+      "a": "bass",
+      "no": {
+       "soprano": "blames-a-right-note",
+       "alto": "blames-a-right-note"
+      },
+      "show": "From the bottom: F4 – F4 – C5 – F5."
+     },
+     {
+      "id": "i19",
+      "a": "alto",
+      "no": {
+       "bass": "blames-a-right-note",
+       "tenor": "blames-a-right-note"
+      },
+      "show": "Soprano E4, alto B2; tenor G3, bass E3."
+     },
+     {
+      "id": "i20",
+      "a": "tenor",
+      "no": {
+       "bass": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "Bass G3, tenor D5, alto D5, soprano G5."
+     },
+     {
+      "id": "i21",
+      "a": "alto",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "S F5, A A5, T C3, B F2."
+     },
+     {
+      "id": "i22",
+      "a": "soprano",
+      "no": {
+       "alto": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "From the top: A5 – C4 – A3 – A2."
+     },
+     {
+      "id": "i23",
+      "a": "bass",
+      "no": {
+       "soprano": "blames-a-right-note",
+       "alto": "blames-a-right-note"
+      },
+      "show": "From the bottom: D2 – F3 – F4 – D5."
+     },
+     {
+      "id": "i24",
+      "a": "soprano",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "Soprano B5, alto B4; tenor B3, bass G2."
+     },
+     {
+      "id": "i25",
+      "a": "tenor",
+      "no": {
+       "soprano": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "Bass F2, tenor C2, alto A3, soprano C5."
+     },
+     {
+      "id": "i26",
+      "a": "alto",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "S F5, A C3, T A3, B F2."
+     },
+     {
+      "id": "i27",
+      "a": "soprano",
+      "no": {
+       "alto": "blames-a-right-note",
+       "tenor": "blames-a-right-note"
+      },
+      "show": "From the top: G3 – E4 – G3 – C3."
+     },
+     {
+      "id": "i28",
+      "a": "bass",
+      "no": {
+       "tenor": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "From the bottom: D4 – A3 – A4 – D5."
+     },
+     {
+      "id": "i29",
+      "a": "tenor",
+      "no": {
+       "soprano": "blames-a-right-note",
+       "bass": "blames-a-right-note"
+      },
+      "show": "Soprano F5, alto C5; tenor C2, bass F2."
+     },
+     {
+      "id": "i30",
+      "a": "bass",
+      "no": {
+       "alto": "blames-a-right-note",
+       "soprano": "blames-a-right-note"
+      },
+      "show": "Bass E4, tenor G3, alto B3, soprano B4."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-gap-is-too-wide",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "groups": {
+     "o": "no, the spacing is fine",
+     "s": "yes: soprano to alto",
+     "t": "yes: alto to tenor"
+    },
+    "items": [
+     {
+      "t": "S G5, A G4, T E4, B E2",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "From the top: F5 – A4 – F4 – D3",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "From the bottom: F2 – A3 – A4 – C5",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Soprano G5, alto C5; tenor G4, bass C3",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Bass G2, tenor B3, alto D4, soprano D5",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "S G5, A G4, T B3, B E2",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "From the top: F5 – C5 – F4 – F2",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "From the bottom: A2 – E4 – A4 – C5",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Soprano D5, alto B4; tenor D4, bass G3",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Bass C3, tenor E3, alto C4, soprano G4",
+      "g": "o",
+      "e": {
+       "s": "flags-the-free-pair",
+       "t": "flags-the-free-pair"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "S G5, A D4, T B3, B G2",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "From the top: F5 – A3 – C3 – F2",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "From the bottom: F2 – F3 – A3 – F5",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Soprano E5, alto C4; tenor E3, bass A2",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Bass C3, tenor E3, alto C4, soprano G5",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "S E5, A C4, T C3, B A2",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "From the top: F5 – D4 – A3 – D3",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "From the bottom: A2 – E3 – A3 – E5",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Soprano G5, alto E4; tenor B3, bass E2",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Bass E3, tenor B3, alto E4, soprano G5",
+      "g": "s",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "t": "checks-the-wrong-pair"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "S E5, A C5, T A3, B A2",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "From the top: G5 – B4 – G3 – G2",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "From the bottom: F2 – F3 – A4 – C5",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Soprano D5, alto B4; tenor D3, bass G2",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Bass E3, tenor G3, alto B4, soprano G5",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "S G5, A C5, T E3, B C3",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "From the top: B4 – G4 – D3 – G2",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "From the bottom: A2 – E3 – C5 – E5",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Soprano F5, alto C5; tenor A3, bass F3",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Bass C3, tenor G3, alto C5, soprano G5",
+      "g": "t",
+      "e": {
+       "o": "overlooks-a-wide-gap",
+       "s": "checks-the-wrong-pair"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "close-or-open",
+   "can": "pos",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "pos",
+    "groups": {
+     "c": "close",
+     "o": "open"
+    },
+    "items": [
+     {
+      "t": "S B4, A G4, T D4, B G2",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "From the top: B4 – G4 – B3 – E2",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "From the bottom: G2 – B3 – D4 – B4",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Soprano E5, alto B4; tenor G4, bass E3",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Bass D3, tenor F4, alto A4, soprano D5",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "S C5, A A4, T F4, B F2",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "From the top: G4 – E4 – B3 – E2",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "From the bottom: A2 – E4 – C5 – E5",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Soprano F4, alto C4; tenor A3, bass F2",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Bass E3, tenor B3, alto E4, soprano G4",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "S C4, A A3, T E3, B A2",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "From the top: F4 – D4 – A3 – D3",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "From the bottom: A2 – E3 – C4 – E4",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Soprano A4, alto F4; tenor C4, bass F3",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "S A4, A E4, T C4, B A2",
+      "g": "c",
+      "e": {
+       "o": "measures-from-the-bass"
+      },
+      "w": "n1"
+     },
+     {
+      "t": "Bass A2, tenor E3, alto E4, soprano C5",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "S G4, A E4, T E3, B C3",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "From the top: A4 – D4 – F3 – D3",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "From the bottom: A3 – C4 – C5 – E5",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Soprano B4, alto G4; tenor G3, bass E3",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Bass G3, tenor D4, alto B4, soprano G5",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "S F5, A A4, T A3, B D3",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "From the top: A4 – A3 – C3 – F2",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "From the bottom: F2 – C3 – C4 – A4",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Soprano G5, alto B4; tenor E4, bass E2",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Bass A2, tenor C4, alto C5, soprano E5",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "S G5, A B4, T B3, B E2",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "From the top: C5 – E4 – A3 – A2",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "From the bottom: G2 – G3 – D4 – B4",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "From the bottom: G2 – B3 – G4 – D5",
+      "g": "o",
+      "e": {
+       "c": "measures-from-the-bass"
+      },
+      "w": "n2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mend-the-spacing",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mend",
+    "items": [
+     {
+      "id": "i1",
+      "a": "S to E4",
+      "no": {
+       "S to B4": "moves-the-wrong-voice",
+       "T to G3": "moves-the-wrong-voice"
+      },
+      "show": "S G5, A G3, T E3, B E2."
+     },
+     {
+      "id": "i2",
+      "a": "S to G4",
+      "no": {
+       "A to E4": "moves-the-wrong-voice",
+       "B to B2": "moves-the-wrong-voice"
+      },
+      "show": "From the top: G5 – B3 – G3 – E3."
+     },
+     {
+      "id": "i3",
+      "a": "T to B3",
+      "no": {
+       "T to G3": "moves-the-wrong-voice",
+       "S to E5": "moves-the-wrong-voice"
+      },
+      "show": "From the bottom: E2 – E3 – B4 – G5."
+     },
+     {
+      "id": "i4",
+      "a": "S to C5",
+      "no": {
+       "A to C5": "moves-it-too-far",
+       "B to E2": "moves-the-wrong-voice"
+      },
+      "show": "Soprano E5, alto C4; tenor E3, bass C3."
+     },
+     {
+      "id": "i5",
+      "a": "T to C4",
+      "no": {
+       "A to C4": "moves-it-too-far",
+       "T to F3": "moves-the-wrong-voice"
+      },
+      "show": "Bass F2, tenor A3, alto C5, soprano F5."
+     },
+     {
+      "id": "i6",
+      "a": "S to C5",
+      "no": {
+       "A to C5": "moves-it-too-far",
+       "T to C3": "moves-the-wrong-voice"
+      },
+      "show": "S F5, A C4, T A3, B F2."
+     },
+     {
+      "id": "i7",
+      "a": "S to G4",
+      "no": {
+       "S to C5": "moves-the-wrong-voice",
+       "T to C3": "moves-the-wrong-voice"
+      },
+      "show": "From the top: E5 – G3 – E3 – C3."
+     },
+     {
+      "id": "i8",
+      "a": "S to B4",
+      "no": {
+       "A to D5": "moves-it-too-far",
+       "B to D3": "moves-the-wrong-voice"
+      },
+      "show": "From the bottom: G2 – B3 – D4 – G5."
+     },
+     {
+      "id": "i9",
+      "a": "S to G4",
+      "no": {
+       "S to E5": "moves-the-wrong-voice",
+       "T to G3": "moves-the-wrong-voice"
+      },
+      "show": "Soprano G5, alto B3; tenor E3, bass E2."
+     },
+     {
+      "id": "i10",
+      "a": "T to G4",
+      "no": {
+       "A to E4": "moves-it-too-far",
+       "B to E2": "moves-the-wrong-voice"
+      },
+      "show": "Bass C3, tenor G3, alto C5, soprano G5."
+     },
+     {
+      "id": "i11",
+      "a": "A to E4",
+      "no": {
+       "A to A4": "moves-it-too-far",
+       "T to C3": "moves-the-wrong-voice"
+      },
+      "show": "S E5, A C4, T E3, B A2."
+     },
+     {
+      "id": "i12",
+      "a": "S to A4",
+      "no": {
+       "A to E4": "moves-it-too-far",
+       "T to E3": "moves-the-wrong-voice"
+      },
+      "show": "From the top: C5 – A3 – C3 – A2."
+     },
+     {
+      "id": "i13",
+      "a": "T to D4",
+      "no": {
+       "A to B3": "moves-it-too-far",
+       "T to G3": "moves-the-wrong-voice"
+      },
+      "show": "From the bottom: G2 – D3 – B4 – D5."
+     },
+     {
+      "id": "i14",
+      "a": "A to F4",
+      "no": {
+       "A to D4": "moves-it-too-far",
+       "B to F3": "moves-the-wrong-voice"
+      },
+      "show": "Soprano F5, alto D5; tenor A3, bass D3."
+     },
+     {
+      "id": "i15",
+      "a": "S to D5",
+      "no": {
+       "A to D5": "moves-it-too-far",
+       "T to F3": "moves-the-wrong-voice"
+      },
+      "show": "Bass D3, tenor A3, alto D4, soprano F5."
+     },
+     {
+      "id": "i16",
+      "a": "A to E4",
+      "no": {
+       "A to B4": "moves-it-too-far",
+       "B to B2": "moves-the-wrong-voice"
+      },
+      "show": "S E5, A B3, T G3, B E2."
+     },
+     {
+      "id": "i17",
+      "a": "S to C4",
+      "no": {
+       "S to C5": "moves-the-wrong-voice",
+       "A to C4": "moves-the-wrong-voice"
+      },
+      "show": "From the top: G5 – G3 – E3 – C3."
+     },
+     {
+      "id": "i18",
+      "a": "T to F4",
+      "no": {
+       "T to C3": "moves-the-wrong-voice",
+       "B to C3": "moves-the-wrong-voice"
+      },
+      "show": "From the bottom: F2 – F3 – A4 – F5."
+     },
+     {
+      "id": "i19",
+      "a": "T to F4",
+      "no": {
+       "T to A3": "moves-the-wrong-voice",
+       "S to D5": "moves-the-wrong-voice"
+      },
+      "show": "Soprano F5, alto D5; tenor F3, bass D3."
+     },
+     {
+      "id": "i20",
+      "a": "T to E3",
+      "no": {
+       "A to A4": "moves-the-wrong-voice",
+       "S to E5": "moves-the-wrong-voice"
+      },
+      "show": "Bass A2, tenor C3, alto E4, soprano C5."
+     },
+     {
+      "id": "i21",
+      "a": "S to C5",
+      "no": {
+       "A to A3": "moves-the-wrong-voice",
+       "T to F3": "moves-the-wrong-voice"
+      },
+      "show": "S F5, A C4, T C3, B F2."
+     },
+     {
+      "id": "i22",
+      "a": "T to C4",
+      "no": {
+       "A to E4": "moves-it-too-far",
+       "S to E5": "moves-the-wrong-voice"
+      },
+      "show": "From the top: G5 – G4 – E3 – C3."
+     },
+     {
+      "id": "i23",
+      "a": "S to B4",
+      "no": {
+       "A to B4": "moves-it-too-far",
+       "T to B3": "moves-the-wrong-voice"
+      },
+      "show": "From the bottom: G2 – D3 – D4 – G5."
+     },
+     {
+      "id": "i24",
+      "a": "T to E4",
+      "no": {
+       "A to E4": "moves-the-wrong-voice",
+       "B to E2": "moves-the-wrong-voice"
+      },
+      "show": "Soprano E5, alto C5; tenor C3, bass A2."
+     },
+     {
+      "id": "i25",
+      "a": "A to A4",
+      "no": {
+       "A to C5": "moves-it-too-far",
+       "T to C4": "moves-the-wrong-voice"
+      },
+      "show": "Bass F3, tenor A3, alto C4, soprano F5."
+     },
+     {
+      "id": "i26",
+      "a": "S to B4",
+      "no": {
+       "A to B4": "moves-it-too-far",
+       "B to B2": "moves-the-wrong-voice"
+      },
+      "show": "S D5, A B3, T G3, B G2."
+     },
+     {
+      "id": "i27",
+      "a": "S to C5",
+      "no": {
+       "A to E4": "moves-it-too-far",
+       "T to E3": "moves-the-wrong-voice"
+      },
+      "show": "From the top: E5 – C4 – C3 – A2."
+     },
+     {
+      "id": "i28",
+      "a": "S to C5",
+      "no": {
+       "S to G5": "moves-the-wrong-voice",
+       "B to E2": "moves-the-wrong-voice"
+      },
+      "show": "From the bottom: C3 – G3 – C4 – E5."
+     },
+     {
+      "id": "i29",
+      "a": "S to A4",
+      "no": {
+       "A to A3": "moves-the-wrong-voice",
+       "T to D3": "moves-the-wrong-voice"
+      },
+      "show": "Soprano F5, alto D4; tenor F3, bass D3."
+     },
+     {
+      "id": "i30",
+      "a": "A to F4",
+      "no": {
+       "T to A3": "moves-the-wrong-voice",
+       "B to A2": "moves-the-wrong-voice"
+      },
+      "show": "Bass F2, tenor F3, alto C5, soprano F5."
+     },
+     {
+      "id": "i31",
+      "a": "A to E4",
+      "no": {
+       "A to A4": "moves-the-wrong-voice",
+       "S to C5": "moves-the-wrong-voice"
+      },
+      "show": "S E5, A C5, T E3, B A2."
+     },
+     {
+      "id": "i32",
+      "a": "S to G4",
+      "no": {
+       "A to C4": "moves-the-wrong-voice",
+       "B to G2": "moves-the-wrong-voice"
+      },
+      "show": "From the top: G5 – E4 – G3 – C3."
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-chord-many-heights",
+   "can": "build",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "C major: C E G",
+      "a": "G4 E4 C4 C3",
+      "b": "G4 C4 E3 C3"
+     },
+     {
+      "c": "F major: F A C",
+      "a": "C4 A3 F3 F2",
+      "b": "F4 A3 C3 F2"
+     },
+     {
+      "c": "G major: G B D",
+      "a": "D4 B3 G3 G2",
+      "b": "G4 B3 D3 G2"
+     },
+     {
+      "c": "A minor: A C E",
+      "a": "E4 C4 A3 A2",
+      "b": "E4 A3 C3 A2"
+     }
+    ]
+   },
+   "materials": "paper, four small paper strips marked S, A, T, B; if you like: a keyboard or a free music program",
+   "setup": "chord: {c} | draw a ladder of notes from E2 up to G5 and mark every note of this chord",
+   "ask": "lay the four strips in close position, bass where you like; one way from the top: {a} | then in open position; one way: {b} | write the three gaps in half steps each time | now break the rule on purpose: soprano more than an octave above alto | say when a composer might want just that | if you can, play the chord low and close, then high; without hearing, feel it with a hand on the instrument | end with: this is a rule of ..., and it is good for ...",
+   "watch": [
+    {
+     "see": "you count letters, not half steps",
+     "means": "an octave is 12 half steps, or the same letter with the next number",
+     "next": "compare letter and number"
+    },
+    {
+     "see": "your alto crosses above the soprano",
+     "means": "the order of the voices is part of the style too",
+     "next": "start from the soprano and go down"
+    },
+    {
+     "see": "you flag a wide gap above the bass",
+     "means": "that pair is free here",
+     "next": "cover the bass strip"
+    },
+    {
+     "see": "you like the broken version better",
+     "means": "that is allowed; the rule is a habit of one style",
+     "next": "say which style yours sounds like"
+    }
+   ],
+   "safety": "keep low notes soft; nothing loud close to an ear; hand on the case, never inside a machine"
+  }
+ ],
+ "left_out": {
+  "which spacing is more beautiful": "taste and style",
+  "voice crossing": "one line on the card"
+ },
+ "sources": [
+  "https://musictheory.pugetsound.edu/mt21c/RulesOfSpacing.html",
+  "https://musictheory.pugetsound.edu/mt21c/VoiceRanges.html"
+ ],
+ "lines": {
+  "range.i1": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i1.why": "D3 is below G3",
+  "range.i2": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i2.why": "G2 is below C3",
+  "range.i3": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i3.why": "G5 is above D5",
+  "range.i4": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i4.why": "G5 is above G4",
+  "range.i5": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i5.why": "B5 is above G5",
+  "range.i6": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i6.why": "B3 is below C4",
+  "range.i7": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i7.why": "G2 is below C3",
+  "range.i8": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i8.why": "D3 is below G3",
+  "range.i9": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i9.why": "E5 is above G4",
+  "range.i10": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i10.why": "C2 is below E2",
+  "range.i11": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i11.why": "B5 is above D5",
+  "range.i12": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i12.why": "B5 is above G5",
+  "range.i13": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i13.why": "C2 is below E2",
+  "range.i14": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i14.why": "C3 is below G3",
+  "range.i15": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i15.why": "F2 is below C3",
+  "range.i16": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i16.why": "A3 is below C4",
+  "range.i17": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i17.why": "A3 is below C4",
+  "range.i18": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i18.why": "F4 is above C4",
+  "range.i19": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i19.why": "B2 is below G3",
+  "range.i20": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i20.why": "D5 is above G4",
+  "range.i21": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i21.why": "A5 is above D5",
+  "range.i22": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i22.why": "A5 is above G5",
+  "range.i23": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i23.why": "D2 is below E2",
+  "range.i24": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i24.why": "B5 is above G5",
+  "range.i25": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i25.why": "C2 is below C3",
+  "range.i26": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i26.why": "C3 is below G3",
+  "range.i27": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i27.why": "G3 is below C4",
+  "range.i28": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i28.why": "D4 is above C4",
+  "range.i29": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; which voice leaves its range?",
+  "range.i29.why": "C2 is below C3",
+  "range.i30": "ranges here: soprano C4 to G5, alto G3 to D5, tenor C3 to G4, bass E2 to C4; who would complain?",
+  "range.i30.why": "E4 is above C4",
+  "gap": "rule of this style: soprano to alto and alto to tenor at most an octave (12 half steps). Is a gap too wide?",
+  "gap.o": "only the gap above the bass may pass 12, and it is free",
+  "gap.s": "more than 12 half steps between the top two",
+  "gap.t": "more than 12 half steps between the middle two",
+  "gap.w1": "soprano to alto 12 half steps, alto to tenor 3, tenor to bass 24",
+  "gap.w2": "soprano to alto 8 half steps, alto to tenor 4, tenor to bass 15",
+  "gap.w3": "soprano to alto 3 half steps, alto to tenor 12, tenor to bass 16",
+  "gap.w4": "soprano to alto 7 half steps, alto to tenor 5, tenor to bass 19",
+  "gap.w5": "soprano to alto 12 half steps, alto to tenor 3, tenor to bass 16",
+  "gap.w6": "soprano to alto 12 half steps, alto to tenor 8, tenor to bass 19",
+  "gap.w7": "soprano to alto 5 half steps, alto to tenor 7, tenor to bass 24",
+  "gap.w8": "soprano to alto 3 half steps, alto to tenor 5, tenor to bass 19",
+  "gap.w9": "soprano to alto 3 half steps, alto to tenor 9, tenor to bass 7",
+  "gap.w10": "soprano to alto 7 half steps, alto to tenor 8, tenor to bass 4",
+  "gap.w11": "soprano to alto 17 half steps, alto to tenor 3, tenor to bass 16",
+  "gap.w12": "soprano to alto 20 half steps, alto to tenor 9, tenor to bass 7",
+  "gap.w13": "soprano to alto 20 half steps, alto to tenor 4, tenor to bass 12",
+  "gap.w14": "soprano to alto 16 half steps, alto to tenor 8, tenor to bass 7",
+  "gap.w15": "soprano to alto 19 half steps, alto to tenor 8, tenor to bass 4",
+  "gap.w16": "soprano to alto 16 half steps, alto to tenor 12, tenor to bass 3",
+  "gap.w17": "soprano to alto 15 half steps, alto to tenor 5, tenor to bass 7",
+  "gap.w18": "soprano to alto 19 half steps, alto to tenor 5, tenor to bass 7",
+  "gap.w19": "soprano to alto 15 half steps, alto to tenor 5, tenor to bass 19",
+  "gap.w20": "soprano to alto 15 half steps, alto to tenor 5, tenor to bass 7",
+  "gap.w21": "soprano to alto 4 half steps, alto to tenor 15, tenor to bass 12",
+  "gap.w22": "soprano to alto 8 half steps, alto to tenor 16, tenor to bass 12",
+  "gap.w23": "soprano to alto 3 half steps, alto to tenor 16, tenor to bass 12",
+  "gap.w24": "soprano to alto 3 half steps, alto to tenor 21, tenor to bass 7",
+  "gap.w25": "soprano to alto 8 half steps, alto to tenor 16, tenor to bass 3",
+  "gap.w26": "soprano to alto 7 half steps, alto to tenor 20, tenor to bass 4",
+  "gap.w27": "soprano to alto 4 half steps, alto to tenor 17, tenor to bass 7",
+  "gap.w28": "soprano to alto 4 half steps, alto to tenor 20, tenor to bass 7",
+  "gap.w29": "soprano to alto 5 half steps, alto to tenor 15, tenor to bass 4",
+  "gap.w30": "soprano to alto 7 half steps, alto to tenor 17, tenor to bass 7",
+  "pos": "look at the upper three voices only: close or open position?",
+  "pos.c": "soprano and tenor lie within an octave",
+  "pos.o": "soprano and tenor are more than an octave apart",
+  "pos.w1": "soprano to tenor: 9 half steps",
+  "pos.w2": "soprano to tenor: 12 half steps",
+  "pos.w3": "soprano to tenor: 12 half steps",
+  "pos.w4": "soprano to tenor: 9 half steps",
+  "pos.w5": "soprano to tenor: 9 half steps",
+  "pos.w6": "soprano to tenor: 7 half steps",
+  "pos.w7": "soprano to tenor: 8 half steps",
+  "pos.w8": "soprano to tenor: 12 half steps",
+  "pos.w9": "soprano to tenor: 8 half steps",
+  "pos.w10": "soprano to tenor: 8 half steps",
+  "pos.w11": "soprano to tenor: 8 half steps",
+  "pos.w12": "soprano to tenor: 8 half steps",
+  "pos.w13": "soprano to tenor: 12 half steps",
+  "pos.w14": "soprano to tenor: 9 half steps",
+  "pos.w15": "soprano to tenor: 20 half steps",
+  "pos.w16": "soprano to tenor: 15 half steps",
+  "pos.w17": "soprano to tenor: 16 half steps",
+  "pos.w18": "soprano to tenor: 16 half steps",
+  "pos.w19": "soprano to tenor: 16 half steps",
+  "pos.w20": "soprano to tenor: 17 half steps",
+  "pos.w21": "soprano to tenor: 20 half steps",
+  "pos.w22": "soprano to tenor: 21 half steps",
+  "pos.w23": "soprano to tenor: 21 half steps",
+  "pos.w24": "soprano to tenor: 15 half steps",
+  "pos.w25": "soprano to tenor: 16 half steps",
+  "pos.w26": "soprano to tenor: 20 half steps",
+  "pos.w27": "soprano to tenor: 15 half steps",
+  "pos.w28": "soprano to tenor: 16 half steps",
+  "mend.i1": "which one move mends the spacing?",
+  "mend.i1.why": "before: soprano to alto 24, alto to tenor 3; after: 9 and 3",
+  "mend.i2": "the choir asks for one change: which one closes the gap?",
+  "mend.i2.why": "before: soprano to alto 20, alto to tenor 4; after: 8 and 4",
+  "mend.i3": "which single change makes both upper gaps an octave or less?",
+  "mend.i3.why": "before: soprano to alto 8, alto to tenor 19; after: 8 and 12",
+  "mend.i4": "one voice may move: which move works?",
+  "mend.i4.why": "before: soprano to alto 16, alto to tenor 8; after: 12 and 8",
+  "mend.i5": "which one move mends the spacing?",
+  "mend.i5.why": "before: soprano to alto 5, alto to tenor 15; after: 5 and 12",
+  "mend.i6": "the choir asks for one change: which one closes the gap?",
+  "mend.i6.why": "before: soprano to alto 17, alto to tenor 3; after: 12 and 3",
+  "mend.i7": "which single change makes both upper gaps an octave or less?",
+  "mend.i7.why": "before: soprano to alto 21, alto to tenor 3; after: 12 and 3",
+  "mend.i8": "one voice may move: which move works?",
+  "mend.i8.why": "before: soprano to alto 17, alto to tenor 3; after: 9 and 3",
+  "mend.i9": "which one move mends the spacing?",
+  "mend.i9.why": "before: soprano to alto 20, alto to tenor 7; after: 8 and 7",
+  "mend.i10": "the choir asks for one change: which one closes the gap?",
+  "mend.i10.why": "before: soprano to alto 7, alto to tenor 17; after: 7 and 5",
+  "mend.i11": "which single change makes both upper gaps an octave or less?",
+  "mend.i11.why": "before: soprano to alto 16, alto to tenor 8; after: 12 and 12",
+  "mend.i12": "one voice may move: which move works?",
+  "mend.i12.why": "before: soprano to alto 15, alto to tenor 9; after: 12 and 9",
+  "mend.i13": "which one move mends the spacing?",
+  "mend.i13.why": "before: soprano to alto 3, alto to tenor 21; after: 3 and 9",
+  "mend.i14": "the choir asks for one change: which one closes the gap?",
+  "mend.i14.why": "before: soprano to alto 3, alto to tenor 17; after: 12 and 8",
+  "mend.i15": "which single change makes both upper gaps an octave or less?",
+  "mend.i15.why": "before: soprano to alto 15, alto to tenor 5; after: 12 and 5",
+  "mend.i16": "one voice may move: which move works?",
+  "mend.i16.why": "before: soprano to alto 17, alto to tenor 4; after: 12 and 9",
+  "mend.i17": "which one move mends the spacing?",
+  "mend.i17.why": "before: soprano to alto 24, alto to tenor 3; after: 5 and 3",
+  "mend.i18": "the choir asks for one change: which one closes the gap?",
+  "mend.i18.why": "before: soprano to alto 8, alto to tenor 16; after: 8 and 4",
+  "mend.i19": "which single change makes both upper gaps an octave or less?",
+  "mend.i19.why": "before: soprano to alto 3, alto to tenor 21; after: 3 and 9",
+  "mend.i20": "one voice may move: which move works?",
+  "mend.i20.why": "before: soprano to alto 8, alto to tenor 16; after: 8 and 12",
+  "mend.i21": "which one move mends the spacing?",
+  "mend.i21.why": "before: soprano to alto 17, alto to tenor 12; after: 12 and 12",
+  "mend.i22": "the choir asks for one change: which one closes the gap?",
+  "mend.i22.why": "before: soprano to alto 12, alto to tenor 15; after: 12 and 7",
+  "mend.i23": "which single change makes both upper gaps an octave or less?",
+  "mend.i23.why": "before: soprano to alto 17, alto to tenor 12; after: 9 and 12",
+  "mend.i24": "one voice may move: which move works?",
+  "mend.i24.why": "before: soprano to alto 4, alto to tenor 24; after: 4 and 8",
+  "mend.i25": "which one move mends the spacing?",
+  "mend.i25.why": "before: soprano to alto 17, alto to tenor 3; after: 8 and 12",
+  "mend.i26": "the choir asks for one change: which one closes the gap?",
+  "mend.i26.why": "before: soprano to alto 15, alto to tenor 4; after: 12 and 4",
+  "mend.i27": "which single change makes both upper gaps an octave or less?",
+  "mend.i27.why": "before: soprano to alto 16, alto to tenor 12; after: 12 and 12",
+  "mend.i28": "one voice may move: which move works?",
+  "mend.i28.why": "before: soprano to alto 16, alto to tenor 5; after: 12 and 5",
+  "mend.i29": "which one move mends the spacing?",
+  "mend.i29.why": "before: soprano to alto 15, alto to tenor 9; after: 7 and 9",
+  "mend.i30": "the choir asks for one change: which one closes the gap?",
+  "mend.i30.why": "before: soprano to alto 5, alto to tenor 19; after: 12 and 12",
+  "mend.i31": "which single change makes both upper gaps an octave or less?",
+  "mend.i31.why": "before: soprano to alto 4, alto to tenor 20; after: 12 and 12",
+  "mend.i32": "one voice may move: which move works?",
+  "mend.i32.why": "before: soprano to alto 15, alto to tenor 9; after: 3 and 9",
+  "pos.n1": "soprano to tenor: 9 half steps",
+  "pos.n2": "soprano to tenor: 15 half steps"
+ }
+}

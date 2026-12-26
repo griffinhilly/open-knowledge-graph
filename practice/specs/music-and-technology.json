@@ -1,0 +1,855 @@
+{
+ "topic": "music-and-technology",
+ "learner": "self",
+ "understand": {
+  "chain": "sound can be made, changed, stored and sent; each machine has its place in this chain",
+  "digital": "digital recording measures the signal many thousand times a second and stores numbers; a speaker needs a signal that moves again",
+  "midi": "MIDI (shown in January 1983) sends messages such as note on and note off, not sound",
+  "time": "dates: 1857 phonautograph, 1877 phonograph, 1892 discs on sale, 1925 electrical recording, 1948 LP, 1982 compact disc, 1983 MIDI",
+  "skill": "a tool does some of the work; people still choose and listen",
+  "trade": "each change opens something and costs something, for listeners and for musicians",
+  "ears": "sound of 85 decibels and more can harm hearing over time; headphones at full volume reach 94 to 110"
+ },
+ "can": {
+  "chain": {
+   "claim": "recognize",
+   "does": "says which job a machine does"
+  },
+  "time": {
+   "claim": "recognize",
+   "does": "puts inventions and the steps of a recording in order"
+  },
+  "loop": {
+   "claim": "produce",
+   "does": "works out loops and samples in numbers"
+  },
+  "weigh": {
+   "claim": "explain",
+   "does": "weighs one change for two people and finds the claim that goes too far"
+  }
+ },
+ "errors": {
+  "mixes-up-the-job": {
+   "looks": "chooses another job in the chain",
+   "suggests": "one machine can do several jobs",
+   "next": "ask: was there a sound before? is it kept? sent?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse order",
+   "suggests": "may have read the question the other way round",
+   "next": "say which one comes first, then go on"
+  },
+  "swaps-two-steps": {
+   "looks": "puts two steps in the wrong order",
+   "suggests": "may be sure of the ends but not of the middle",
+   "next": "take only two of them and ask which comes before"
+  },
+  "one-off": {
+   "looks": "is off by a small number",
+   "suggests": "may have lost count",
+   "next": "draw the boxes or beats and point at each one as you count"
+  },
+  "half-or-double": {
+   "looks": "is off by a factor of two",
+   "suggests": "may have counted something twice, or only every second one",
+   "next": "check one second or one bar first"
+  },
+  "forgets-to-divide": {
+   "looks": "stops one step early and gives a number from the text",
+   "suggests": "may have stopped one step early",
+   "next": "read what is asked: seconds, copies, boxes or numbers?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-job-is-it",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "m": "makes a new sound",
+     "c": "changes a sound",
+     "s": "stores a sound",
+     "t": "sends a sound to listeners"
+    },
+    "items": [
+     {
+      "t": "A synthesizer turns an electric wave into a tone.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A drum machine plays a snare that nobody hits.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A program works out a wave from numbers and plays it.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "You press a key, and an electronic organ answers.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A theremin hums when a hand comes near its rods.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A game console beeps out a tune of its own.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "An electric buzzer hums when the current is switched on.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A tuner app gives out a tone of its own when you ask for an A.",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A pedal makes a guitar note rough.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "An echo is added to a voice.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A slider makes the bass weaker and the high part stronger.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A singer’s note is moved up a little to fit the key.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A take is slowed down, and the pitch stays.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "Two tracks are mixed, one of them softer than before.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A filter takes the hiss out of an old recording.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A program makes one voice sound like a whole crowd.",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-job",
+       "s": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A needle cuts a groove into tinfoil.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A laptop writes 44,100 numbers a second to its disk.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A tape keeps last night’s rehearsal.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "You press “record” and put your phone down.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A disc from 1930 still holds a song.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A choir keeps its concert as a file.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "An archive copies wax cylinders before they crumble.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A phone keeps a hummed idea until tomorrow.",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "t": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A radio station plays a song for a whole city.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A streaming service plays the same song in two countries.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A concert is shown live on screens far away.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A cable brings the stage sound to the back rows.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A friend mails you an audio file.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A satellite passes on a program of music.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "Wireless headphones get the song from a phone.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     },
+     {
+      "t": "A loudspeaker on a pole carries the music across the square.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-the-job",
+       "c": "mixes-up-the-job",
+       "s": "mixes-up-the-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-came-first",
+   "can": "time",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "inventions",
+      "steps": [
+       "The phonautograph draws sound but cannot play it.",
+       "Edison’s phonograph plays back a voice from tinfoil.",
+       "Flat discs and gramophones go on sale.",
+       "Records are made with electric microphones.",
+       "The long-playing record holds a whole concert piece on one side.",
+       "The first compact discs are sold in Japan.",
+       "Two synthesizers of different makers talk by MIDI."
+      ]
+     },
+     {
+      "id": "recording",
+      "steps": [
+       "A voice shakes the air.",
+       "A microphone turns the shaking into an electric signal.",
+       "A converter measures the signal thousands of times a second.",
+       "The numbers are saved as a file.",
+       "The phone turns the numbers back into a signal.",
+       "The loudspeaker shakes the air."
+      ]
+     },
+     {
+      "id": "song",
+      "steps": [
+       "They hum an idea and write it down.",
+       "Each player records a few takes.",
+       "They pick the best takes and cut out the rest.",
+       "They set how loud each track is.",
+       "They save one finished file.",
+       "Listeners hear it."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "loops-in-numbers",
+   "can": "loop",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "loop",
+    "items": [
+     {
+      "id": "i1",
+      "a": "4 seconds",
+      "no": {
+       "8 seconds": "forgets-to-divide",
+       "3 seconds": "one-off"
+      },
+      "show": "A loop is 8 beats long. The program runs at 120 beats a minute."
+     },
+     {
+      "id": "i2",
+      "a": "4 seconds",
+      "no": {
+       "2 seconds": "half-or-double",
+       "8 seconds": "half-or-double"
+      },
+      "show": "At 60 beats a minute, a sampler repeats a phrase of 4 beats."
+     },
+     {
+      "id": "i3",
+      "a": "8 seconds",
+      "no": {
+       "4 seconds": "half-or-double",
+       "7 seconds": "one-off"
+      },
+      "show": "A loop is 12 beats long. The program runs at 90 beats a minute."
+     },
+     {
+      "id": "i4",
+      "a": "8 seconds",
+      "no": {
+       "16 seconds": "forgets-to-divide",
+       "4 seconds": "half-or-double"
+      },
+      "show": "At 120 beats a minute, a sampler repeats a phrase of 16 beats."
+     },
+     {
+      "id": "i5",
+      "a": "6 seconds",
+      "no": {
+       "3 seconds": "half-or-double",
+       "10 seconds": "forgets-to-divide"
+      },
+      "show": "A loop is 10 beats long. The program runs at 100 beats a minute."
+     },
+     {
+      "id": "i6",
+      "a": "6 seconds",
+      "no": {
+       "3 seconds": "half-or-double",
+       "5 seconds": "one-off"
+      },
+      "show": "At 80 beats a minute, a sampler repeats a phrase of 8 beats."
+     },
+     {
+      "id": "i7",
+      "a": "8 seconds",
+      "no": {
+       "20 seconds": "forgets-to-divide",
+       "16 seconds": "half-or-double"
+      },
+      "show": "A loop is 20 beats long. The program runs at 150 beats a minute."
+     },
+     {
+      "id": "i8",
+      "a": "8 seconds",
+      "no": {
+       "4 seconds": "half-or-double",
+       "32 seconds": "forgets-to-divide"
+      },
+      "show": "At 240 beats a minute, a sampler repeats a phrase of 32 beats."
+     },
+     {
+      "id": "i9",
+      "a": "4 times",
+      "no": {
+       "5 times": "one-off",
+       "8 times": "half-or-double"
+      },
+      "show": "A drum loop has 8 beats. Your song has 32 beats."
+     },
+     {
+      "id": "i10",
+      "a": "6 times",
+      "no": {
+       "3 times": "half-or-double",
+       "5 times": "one-off"
+      },
+      "show": "You must fill 24 beats with copies of a pattern of 4 beats."
+     },
+     {
+      "id": "i11",
+      "a": "3 times",
+      "no": {
+       "2 times": "one-off",
+       "6 times": "half-or-double"
+      },
+      "show": "A drum loop has 16 beats. Your song has 48 beats."
+     },
+     {
+      "id": "i12",
+      "a": "5 times",
+      "no": {
+       "6 times": "one-off",
+       "10 times": "half-or-double"
+      },
+      "show": "You must fill 60 beats with copies of a pattern of 12 beats."
+     },
+     {
+      "id": "i13",
+      "a": "7 times",
+      "no": {
+       "8 times": "one-off",
+       "6 times": "one-off"
+      },
+      "show": "A drum loop has 6 beats. Your song has 42 beats."
+     },
+     {
+      "id": "i14",
+      "a": "9 times",
+      "no": {
+       "10 times": "one-off",
+       "18 times": "half-or-double"
+      },
+      "show": "You must fill 45 beats with copies of a pattern of 5 beats."
+     },
+     {
+      "id": "i15",
+      "a": "88,200",
+      "no": {
+       "44,100": "forgets-to-divide",
+       "176,400": "half-or-double"
+      },
+      "show": "A recorder measures the signal 44,100 times a second. You record for 2 seconds."
+     },
+     {
+      "id": "i16",
+      "a": "441,000",
+      "no": {
+       "44,100": "forgets-to-divide",
+       "220,500": "half-or-double"
+      },
+      "show": "Sampling rate: 44,100 numbers a second. Your clip runs 10 seconds, in one channel."
+     },
+     {
+      "id": "i17",
+      "a": "144,000",
+      "no": {
+       "48,000": "forgets-to-divide",
+       "288,000": "half-or-double"
+      },
+      "show": "A recorder measures the signal 48,000 times a second. You record for 3 seconds."
+     },
+     {
+      "id": "i18",
+      "a": "240,000",
+      "no": {
+       "48,000": "forgets-to-divide",
+       "120,000": "half-or-double"
+      },
+      "show": "Sampling rate: 48,000 numbers a second. Your clip runs 5 seconds, in one channel."
+     },
+     {
+      "id": "i19",
+      "a": "48,000",
+      "no": {
+       "24,000": "half-or-double",
+       "8,000": "forgets-to-divide"
+      },
+      "show": "A recorder measures the signal 8,000 times a second. You record for 6 seconds."
+     },
+     {
+      "id": "i20",
+      "a": "88,200",
+      "no": {
+       "22,050": "forgets-to-divide",
+       "176,400": "half-or-double"
+      },
+      "show": "Sampling rate: 22,050 numbers a second. Your clip runs 4 seconds, in one channel."
+     },
+     {
+      "id": "i21",
+      "a": "24 boxes",
+      "no": {
+       "25 boxes": "one-off",
+       "48 boxes": "half-or-double"
+      },
+      "show": "A step sequencer has 4 boxes for each bar. You fill 6 bars."
+     },
+     {
+      "id": "i22",
+      "a": "32 boxes",
+      "no": {
+       "16 boxes": "half-or-double",
+       "31 boxes": "one-off"
+      },
+      "show": "One bar is a row of 16 boxes. The beat you are building is 2 bars long."
+     },
+     {
+      "id": "i23",
+      "a": "24 boxes",
+      "no": {
+       "23 boxes": "one-off",
+       "48 boxes": "half-or-double"
+      },
+      "show": "A step sequencer has 8 boxes for each bar. You fill 3 bars."
+     },
+     {
+      "id": "i24",
+      "a": "36 boxes",
+      "no": {
+       "37 boxes": "one-off",
+       "72 boxes": "half-or-double"
+      },
+      "show": "One bar is a row of 4 boxes. The beat you are building is 9 bars long."
+     },
+     {
+      "id": "i25",
+      "a": "80 boxes",
+      "no": {
+       "40 boxes": "half-or-double",
+       "79 boxes": "one-off"
+      },
+      "show": "A step sequencer has 16 boxes for each bar. You fill 5 bars."
+     },
+     {
+      "id": "i26",
+      "a": "56 boxes",
+      "no": {
+       "57 boxes": "one-off",
+       "112 boxes": "half-or-double"
+      },
+      "show": "One bar is a row of 8 boxes. The beat you are building is 7 bars long."
+     },
+     {
+      "id": "i27",
+      "a": "12 clips",
+      "no": {
+       "11 clips": "one-off",
+       "6 clips": "half-or-double"
+      },
+      "show": "A sampler holds 60 seconds of sound. Each clip lasts 5 seconds."
+     },
+     {
+      "id": "i28",
+      "a": "48 beats",
+      "no": {
+       "24 beats": "half-or-double",
+       "47 beats": "one-off"
+      },
+      "show": "Two bars of 4 beats make one loop. The loop runs 6 times."
+     },
+     {
+      "id": "i29",
+      "a": "36 clips",
+      "no": {
+       "37 clips": "one-off",
+       "72 clips": "half-or-double"
+      },
+      "show": "A song file has 4 tracks. Each track holds 9 clips."
+     },
+     {
+      "id": "i30",
+      "a": "100 clicks",
+      "no": {
+       "50 clicks": "half-or-double",
+       "25 clicks": "forgets-to-divide"
+      },
+      "show": "A click sounds on each beat. The song has 25 bars of 4 beats."
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-change-two-people",
+   "can": "weigh",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "songs can be streamed for a small monthly fee",
+      "a": "a listener in a village",
+      "b": "a band with two thousand fans"
+     },
+     {
+      "c": "a laptop can stand in for a whole string section",
+      "a": "a composer with little money",
+      "b": "a violinist who used to play in recordings"
+     },
+     {
+      "c": "a program can move wrong notes into tune",
+      "a": "a singer with a cold",
+      "b": "a listener who believes every note is live"
+     },
+     {
+      "c": "a computer program writes background music on order",
+      "a": "a small shop that needs a jingle",
+      "b": "a composer of jingles"
+     }
+    ]
+   },
+   "materials": "paper",
+   "setup": "the change: {c}",
+   "ask": "write what {a} gains and loses, and what {b} gains and loses: one line each | next to each line write F for a fact you could look up, or G for a guess | write the strongest case for the change, then the strongest case against it, in words each side would sign | cross out every “always”, “never” and “everybody” that you cannot prove | end with one sentence: it depends on ... | a partner may argue one side while you argue the other",
+   "watch": [
+    {
+     "see": "one side gets three lines and the other none",
+     "means": "you may have made up your mind at the start",
+     "next": "write one honest gain for the side you like less"
+    },
+    {
+     "see": "every line is marked F",
+     "means": "some may be guesses",
+     "next": "write next to it where you would look it up"
+    },
+    {
+     "see": "you write that machines make the music",
+     "means": "someone still chooses, builds and listens",
+     "next": "name one choice a person made"
+    },
+    {
+     "see": "your last sentence is long and careful",
+     "means": "that is fine if it names a condition",
+     "next": "underline the condition"
+    }
+   ],
+   "safety": "no real accounts, no payments, no messages to strangers; a made-up case is enough; headphones low"
+  }
+ ],
+ "left_out": {
+  "pay per stream in cents": "changes and is disputed",
+  "whether machine-made music is art": "open question; card"
+ },
+ "sources": [
+  "https://midi.org/midi-history-chapter-6-midi-begins-1981-1983",
+  "https://en.wikipedia.org/wiki/Phonograph",
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss",
+  "https://www.classical-music.com/features/articles/a-brief-history-of-sound-recording/ (summary only)",
+  "https://en.wikipedia.org/wiki/Sound_recording_and_reproduction",
+  "https://en.wikipedia.org/wiki/Phonograph_record",
+  "https://en.wikipedia.org/wiki/Compact_disc"
+ ],
+ "lines": {
+  "job": "which job is done here?",
+  "job.m": "before this moment that sound was not there",
+  "job.c": "a sound is already there and comes out different",
+  "job.s": "it can be heard again later",
+  "job.t": "the sound travels to somebody somewhere else",
+  "inventions": "put them in order, the oldest first",
+  "inventions.why": "1857, 1877, about 1890, 1925, 1948, 1982, 1983",
+  "recording": "a singer is recorded and heard on a phone: put the steps in order",
+  "recording.why": "air, signal, numbers, file, signal, air",
+  "song": "a band makes a song at home: put the steps in order",
+  "song.why": "an idea, takes, choice, mix, the finished file, the public",
+  "loop.i1": "how many seconds does the loop last?",
+  "loop.i1.why": "one beat lasts 60 ÷ 120 seconds; 8 beats last 4",
+  "loop.i2": "how much time does one repeat take?",
+  "loop.i2.why": "one beat lasts 60 ÷ 60 seconds; 4 beats last 4",
+  "loop.i3": "how many seconds does the loop last?",
+  "loop.i3.why": "one beat lasts 60 ÷ 90 seconds; 12 beats last 8",
+  "loop.i4": "how much time does one repeat take?",
+  "loop.i4.why": "one beat lasts 60 ÷ 120 seconds; 16 beats last 8",
+  "loop.i5": "how many seconds does the loop last?",
+  "loop.i5.why": "one beat lasts 60 ÷ 100 seconds; 10 beats last 6",
+  "loop.i6": "how much time does one repeat take?",
+  "loop.i6.why": "one beat lasts 60 ÷ 80 seconds; 8 beats last 6",
+  "loop.i7": "how many seconds does the loop last?",
+  "loop.i7.why": "one beat lasts 60 ÷ 150 seconds; 20 beats last 8",
+  "loop.i8": "how much time does one repeat take?",
+  "loop.i8.why": "one beat lasts 60 ÷ 240 seconds; 32 beats last 8",
+  "loop.i9": "how many times must the loop run?",
+  "loop.i9.why": "32 ÷ 8 = 4",
+  "loop.i10": "how often do you paste it?",
+  "loop.i10.why": "24 ÷ 4 = 6",
+  "loop.i11": "how many times must the loop run?",
+  "loop.i11.why": "48 ÷ 16 = 3",
+  "loop.i12": "how often do you paste it?",
+  "loop.i12.why": "60 ÷ 12 = 5",
+  "loop.i13": "how many times must the loop run?",
+  "loop.i13.why": "42 ÷ 6 = 7",
+  "loop.i14": "how often do you paste it?",
+  "loop.i14.why": "45 ÷ 5 = 9",
+  "loop.i15": "how many numbers does it store for one channel?",
+  "loop.i15.why": "44,100 × 2 = 88,200",
+  "loop.i16": "how many numbers are in the file?",
+  "loop.i16.why": "44,100 × 10 = 441,000",
+  "loop.i17": "how many numbers does it store for one channel?",
+  "loop.i17.why": "48,000 × 3 = 144,000",
+  "loop.i18": "how many numbers are in the file?",
+  "loop.i18.why": "48,000 × 5 = 240,000",
+  "loop.i19": "how many numbers does it store for one channel?",
+  "loop.i19.why": "8,000 × 6 = 48,000",
+  "loop.i20": "how many numbers are in the file?",
+  "loop.i20.why": "22,050 × 4 = 88,200",
+  "loop.i21": "how many boxes are there in all?",
+  "loop.i21.why": "6 × 4 = 24",
+  "loop.i22": "how many boxes do you see?",
+  "loop.i22.why": "2 × 16 = 32",
+  "loop.i23": "how many boxes are there in all?",
+  "loop.i23.why": "3 × 8 = 24",
+  "loop.i24": "how many boxes do you see?",
+  "loop.i24.why": "9 × 4 = 36",
+  "loop.i25": "how many boxes are there in all?",
+  "loop.i25.why": "5 × 16 = 80",
+  "loop.i26": "how many boxes do you see?",
+  "loop.i26.why": "7 × 8 = 56",
+  "loop.i27": "how many clips fit in?",
+  "loop.i27.why": "60 ÷ 5 = 12",
+  "loop.i28": "how many beats go by?",
+  "loop.i28.why": "2 × 4 = 8 beats; 6 × 8 = 48",
+  "loop.i29": "how many clips does the file hold?",
+  "loop.i29.why": "4 × 9 = 36",
+  "loop.i30": "how many clicks are there?",
+  "loop.i30.why": "25 × 4 = 100"
+ }
+}

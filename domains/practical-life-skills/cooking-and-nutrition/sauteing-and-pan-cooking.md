@@ -28,43 +28,68 @@ status: validated
 # Sautéing and Pan Cooking
 
 ## Core Idea
-Sautéing uses a small amount of hot fat in a wide pan to cook food quickly over medium-high heat. The Maillard reaction — a chemical browning that occurs above ~140°C — develops complex flavors impossible in boiling or steaming. Key variables are pan temperature (preheat before adding oil), food moisture (pat dry for better browning), and not overcrowding (which causes steaming instead of searing).
+To sauté means to cook small pieces fast in a wide pan with a little hot fat. Food browns when it is dry, has space and lies still for a moment. Wet or crowded food steams and stays pale. Hot fat is a grown-up’s job, and you can learn to read what a pan does and why.
 
 ## How It's Best Learned
-Listen for the sizzle when food hits the pan — no sizzle means the pan is too cold. Practice cooking garlic and onions to different stages of translucency. Sauté mushrooms in two batches (crowded vs. uncrowded) and compare browning.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. You can learn everything on this page at a table with paper.
+
+1. Play the pan with paper: slices on a sheet and blue bits as water. Try it with gaps and then crowded.
+2. Write three rules, each with its reason: dry, space, leave it alone.
+3. Look at a cooked vegetable on your plate. Is it brown, pale or black? Say what may have happened.
+4. Plan two batches of mushrooms for a grown-up to cook. Afterward, ask what the pan sounded like: a steady hiss, then quieter?
+5. Taste both plates when they have cooled.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+If you are stuck, ask: where does the water go?
 
 ## Common Misconceptions
-- Adding more oil prevents sticking — a properly preheated pan with minimal oil is more effective than a cold pan with excess oil.
-- You should stir constantly — occasional stirring allows the Maillard reaction to develop; constant movement keeps food pale.
+- “More oil stops sticking.” A plain metal pan that is hot first does more. A nonstick pan is never heated empty.
+- “You must stir all the time.” Food needs a moment on one side to brown.
+- “Pale means wrong.” For soup or white sauce, soft and pale is the goal.
+- “Brown means done.” Meat is done when the food thermometer says so.
+- “One full pan saves time.” Two small batches can be faster.
 
 ## Questions
 
 ```yaml
-- question: "You add onions to a cold pan and then turn on the heat. Compared to adding them to a preheated pan, what is the most likely result?"
+- question: "Onions go into a cold pan, and then the heat goes on. What happens most likely?"
   type: multiple-choice
-  options: ["The onions brown more evenly because they heat up gradually", "The onions release more moisture and soften without browning", "The onions cook faster because they have more contact time with the heat", "The onions will burn because the gradual heat concentrates sugars too quickly"]
+  options: ["They burn at once.", "They soften in their own water.", "They brown faster than in a hot pan.", "They stay raw."]
   answer: 1
-  explanation: "A cold pan gives the onions time to release their water before the surface gets hot enough for browning. The steam from that moisture keeps the temperature below the ~140°C Maillard threshold. The onions soften and become translucent but don't develop the browned, caramelized flavor that comes from a preheated pan."
+  explanation: "They let their water out before the pan is hot, so they steam first. For a soup that is fine; for brown onions it takes longer."
 
-- question: "Stirring food constantly while sautéing produces better browning because the food stays in contact with the hot pan surface more evenly."
+- question: "If you stir food in a pan without a stop, it browns better."
   type: true-false
   answer: false
-  explanation: "The Maillard reaction requires sustained surface contact at high temperature. Constant stirring continuously moves food away from the hot surface before browning can develop. Leaving food undisturbed for 30–60 seconds at a time allows the surface temperature to build and the reaction to occur. Constant stirring produces pale, steamed-tasting food."
+  explanation: "Each side needs some time on the hot metal. Cooks turn the food now and then."
 
-- question: "What happens when you add too much food to a sauté pan at once, and why?"
+- question: "A pan is filled to the rim with mushrooms. Why do they turn gray and wet?"
   type: short-answer
-  answer: "The pan temperature drops sharply, and the food releases moisture that cannot evaporate fast enough. This creates steam, causing the food to stew or steam rather than sear, resulting in pale, soft food instead of browned food."
-  explanation: "A hot pan has a finite amount of stored heat. Overcrowding absorbs that heat and introduces large amounts of moisture. The steam keeps the surface temperature at 100°C (water's boiling point), which is below the ~140°C Maillard threshold. Cooking in smaller batches maintains pan temperature and achieves browning."
+  answer: "They let out a lot of water. It cannot get away between them, so they cook in steam near 212°F (100°C), too cool for browning."
+  explanation: "Small batches with gaps let the steam out. Browning needs far more heat than that."
 ```
 
 ## Explainer
 
-Sautéing is the most versatile stovetop technique precisely because it is fast and creates flavor that no other method can — the Maillard reaction. Named for the French chemist who described it, the Maillard reaction is a cascade of chemical changes that occurs when proteins and sugars are heated above roughly 140°C. The result is the brown crust on garlic, the golden color of sautéed mushrooms, and the savory depth that makes a simple vegetable dish taste complex. Boiling and steaming stay at 100°C — well below this threshold — which is why boiled vegetables taste flat compared to sautéed ones.
+To sauté is to cook small pieces in a wide pan with a little hot fat. The word is French for “jumped.”
 
-The three variables you control are temperature, moisture, and crowding. Temperature comes first: always preheat your pan before adding oil. A hot pan immediately sears food on contact; a cold pan lets food sit in warming fat, cooking it slowly and releasing moisture before browning can begin. You can test readiness by flicking a drop of water into the pan — it should dance and evaporate immediately. Then add oil and let it shimmer before adding food.
+A pan browns food by three rules, and water is the reason behind them. As long as water is there, the food stays near 212°F (100°C). Browning needs far more heat. It is called the Maillard reaction.
 
-Moisture is the enemy of browning. If food is wet when it hits the pan, the water must evaporate before the surface temperature can rise high enough for the Maillard reaction. Pat proteins dry with a paper towel. Don't crowd the pan — overcrowding traps steam from the food's own moisture, effectively turning your sauté into a steaming operation. Cook in batches if needed; two good batches beat one pale, soggy batch.
+- **Dry:** the food is patted dry.
+- **Space:** there are gaps, so the steam can get out.
+- **Still:** each side lies for a moment.
 
-The stirring instinct is strong, but resist it. Leave food undisturbed for 30–60 seconds at a time and check the underside. You're looking for color, not just heat. Once you see browning, flip or stir, then let it rest again. The kitchen safety foundation you've built — understanding hot surfaces, using proper tools, keeping handles turned in — is especially important here because sautéing uses high heat and hot fat, which can splatter.
+Why does a full pan stay pale? Each piece lets out water. With no gaps, the steam is caught between the pieces, and they sit in it. Why does stirring without a stop keep food pale? No side touches the hot metal long enough.
 
-Over time, you develop a feel for this through sound: a confident sizzle means the pan is right; silence means it's too cold; violent spitting means it's too wet or too crowded. Let the pan tell you what's happening.
+The oil goes into the pan and is hot when it shimmers, or glitters in moving ripples. If it smokes, the grown-up turns the burner off at once. Nobody leaves a pan that is on. No water test belongs here. The page on preheating says how a grown-up does it.
+
+**One example from start to end.** A plate of mushrooms is gray. What can you tell? There is a puddle, so the water stayed. There were 36 slices in a pan with space for 12. So the grown-up cooks three batches next time, for 5 minutes each. The first plate comes out brown. The garlic goes in for the last half minute, because it is tiny.
+
+You can plan a pan like this on paper. Count the pieces, and draw how many fit flat with gaps. Divide one number by the other to find the batches. Then write the sign for done, for a grown-up to watch.
+
+Small things need less time than big ones. Garlic in tiny pieces can burn within a minute or two, so it often goes in near the end. Old brown crumbs from the last batch can turn black and taste bitter.
+
+Pale is right for some dishes, such as onions for a soup. Brown is not a test for meat. Chicken needs 165°F (74°C) inside, whatever the color.

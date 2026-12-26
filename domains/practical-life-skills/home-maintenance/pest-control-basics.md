@@ -18,60 +18,88 @@ status: validated
 # Pest Control Basics
 
 ## Core Idea
-Pest management follows an 'Integrated Pest Management' hierarchy: first eliminate food, water, and entry points (prevention); then use targeted mechanical traps; finally use chemical treatments only when necessary and in the minimum effective amount. Most common household pests — ants, mice, cockroaches — enter through gaps in the building envelope and sustain on food and water left accessible. Sealing cracks, fixing leaks, and storing food in airtight containers resolves the majority of infestations before chemicals are needed.
+Ants, mice and roaches come into a home for food, water and shelter. So the first question is not how to kill them, but why they came and how they got in. Closed food, dry sinks and sealed gaps solve many cases without poison. Traps, baits and sprays come later, and a grown-up or a service uses them exactly by the label. You find out which animal it is, put food away and tell somebody early.
 
 ## How It's Best Learned
-Identify the pest accurately before treating — ant bait for the wrong species is ineffective, and some 'ants' are termites requiring professional treatment. A flashlight inspection of your home's perimeter for cracks and gaps is the most productive first step.
+1. Choose one animal, such as ants. Find out what it eats, where it hides and how it gets in.
+2. Look at your kitchen from where you stand, as if you were that animal. What stands open, what drips, what can it reach? Do not reach behind the stove or under the sink.
+3. Write a list: food, water, gaps.
+4. Do your part. Shut jars, wipe crumbs, take out trash and put pet food up at night.
+5. Give the list of gaps to a grown-up. A mouse needs only 1/4 inch, 6 millimeters.
+6. Look again after a week. Are there more or fewer?
+7. Do not touch droppings, nests, dead animals, traps, baits or sprays. Tell somebody.
+
+For wings, wood dust or bites, take a photo. A grown-up then asks a service or a doctor.
+
+If you are stuck, ask what this place gives them for free.
 
 ## Common Misconceptions
-- Spraying pesticide in one area drives pests to another room rather than eliminating them.
-- DIY pest control is equivalent to professional treatment for all infestations — termites, bed bugs, and large rodent infestations consistently require professional tools and training.
+- “Spray is the first step.” It leaves the reason where it was.
+- More poison is not better. Too much harms people.
+- “Only dirty homes have pests.” Bed bugs and mice come to clean ones too.
+- Flying ants and termites are not the same. Look at waist, feelers and wings.
+- “Droppings can be swept up.” A grown-up with gloves wets them first.
+- Not each small animal is a pest. Many do no harm, and some eat flies.
 
 ## Questions
 
 ```yaml
-- question: "You notice ants in your kitchen. What does Integrated Pest Management say you should do first?"
+- question: "Ants have found the kitchen. What comes first?"
   type: multiple-choice
   options:
-    - "Apply a broad-spectrum pesticide spray along the baseboards"
-    - "Set appropriate ant bait after identifying the species"
-    - "Find and eliminate the food, water, and entry points attracting the ants"
-    - "Call a professional exterminator immediately"
+    - "Spray along every wall and corner of the kitchen"
+    - "Buy the strongest bait in the shop and lay it in each room"
+    - "Put away the food and close the gap they use"
+    - "Set a saucer of sugar outside to draw them away"
   answer: 2
-  explanation: "IPM follows a clear hierarchy: prevention first (eliminate attractants and entry points), then mechanical control (traps, barriers), then targeted chemical treatment as a last resort. The most effective first step is changing the environment — sealing food, fixing leaks, caulking gaps — because it addresses why the ants are there, not just the individual ants. Option B is the last resort, not the first; option D escalates prematurely for a common household ant problem."
+  explanation: "Without food and a way in, they stop coming. A closed bait can follow if needed, and sprays come last. Sugar would bring more ants."
 
-- question: "You spray insecticide throughout a room to eliminate cockroaches. Two weeks later, cockroaches appear in a nearby room. What does this most likely illustrate?"
+- question: "A room was sprayed against roaches. Two weeks later they are in the next room. What is the best explanation?"
   type: multiple-choice
   options:
-    - "The cockroaches developed rapid resistance to the insecticide"
-    - "Chemical spraying dispersed rather than eliminated the colony, and failed to address the underlying attractants"
-    - "The original infestation was too large for any treatment to work"
-    - "A separate cockroach colony entered from outside after the first was eliminated"
+    - "The spray was too old to work well"
+    - "Food, water and gaps were still there"
+    - "Roaches move rooms every two weeks"
+    - "The next room was much cleaner"
   answer: 1
-  explanation: "Broadcast pesticide spraying is documented to drive pests to adjacent areas rather than eliminating them — they follow pheromone trails to new harborage rather than dying in place. The underlying attractants (food, water, entry points) remain intact, so the infestation continues in new locations. This is why IPM deprioritizes broadcast spraying in favor of targeted treatment (bait stations, crack-and-crevice) combined with eliminating conditions that sustain the infestation."
+  explanation: "A spray hits those in the open. The others find a new corner as long as they find food and water."
 
-- question: "Pesticide spray is the most effective first step in a household pest infestation because it kills pests immediately."
+- question: "Bug spray is the best first step, because it works at once."
   type: true-false
   answer: false
-  explanation: "Pesticide is the last step in IPM, not the first. Broadcast spraying often disperses pests rather than eliminating them, and it fails to address the root cause — the food, water, and entry points that attracted and sustain the infestation. Prevention is more effective as an initial step because it changes the environment rather than fighting individual insects. A home that offers no food, no accessible water, and no entry points is genuinely hostile to pests and prevents reinfestation without ongoing chemical application."
+  explanation: "Spray hits the animals that are there and leaves the reason why they came. The EPA says to try prevention first."
 
-- question: "Termites, bed bugs, and large rodent infestations consistently require professional treatment because DIY methods reliably fail for these specific pest categories."
+- question: "Termites are a job for a licensed service."
   type: true-false
   answer: true
-  explanation: "This reflects a genuine categorical distinction. Termites require soil treatment or fumigation that penetrates structures beyond DIY reach. Bed bugs require simultaneous treatment of every harborage point — missing even one allows the infestation to restart. Rodent exclusion requires sealing every potential entry at ¼-inch or smaller, which requires knowledge of building envelope vulnerabilities that most homeowners lack. The tools and expertise required are genuinely beyond what targeted DIY methods can deliver for these specific categories, even when DIY suffices for ants, flies, or common mice."
+  explanation: "Termites live hidden in wood and soil. The EPA says that in most cases only trained people can treat them properly."
 
-- question: "Why does pest identification come before treatment in IPM, rather than treating the problem generically?"
+- question: "Why should you know which insect it is before anybody treats it?"
   type: short-answer
-  answer: "Different pest species have different behaviors, food preferences, and vulnerabilities — a treatment effective against one species may do nothing for another. Ant bait for pavement ants uses different attractants than carpenter ant bait. More critically, winged 'ants' in spring are often termites — misidentifying them and treating for ants creates dangerous delay while termites continue structural damage. Identification also determines whether DIY is appropriate: a few ants warrant prevention; an established termite colony warrants immediate professional assessment."
-  explanation: "The IPM principle is: diagnose before treating. Generic treatment is both inefficient (you may apply the wrong thing) and risky (you may delay the right treatment for a serious infestation). Species-level identification ensures the intervention matches the problem, which maximizes effectiveness and minimizes unnecessary chemical use."
+  answer: "Different animals need different steps. A bait for one ant may not attract another, and winged termites look like flying ants but need a service."
+  explanation: "A good answer gives an example in which the wrong name leads to the wrong step."
 ```
 
 ## Explainer
 
-Most pest problems in homes follow a simple causal chain: pests need food, water, and shelter, your home provides all three, and they entered through a gap in the building envelope. **Integrated Pest Management (IPM)** is a framework built on this causal chain. Rather than defaulting immediately to pesticide — which addresses neither the entry points nor the attractants — IPM works through a hierarchy: eliminate the conditions that attract and sustain pests first, then use mechanical control, then use targeted chemical treatment only if the first two steps are insufficient.
+Look at your kitchen with the eyes of a mouse. A crumb is a meal, a drip is a well and a gap is a door.
 
-The prevention layer is the most effective and the most underused. Ants, mice, and cockroaches don't appear randomly — they follow pheromone trails to reliable food and water sources. A few crumbs behind the stove, a leaky pipe under the sink, and a gap around a utility penetration are sufficient to establish and sustain an infestation. Eliminating these conditions — sealing food in airtight containers, fixing drips, caulking gaps — doesn't just reduce the current infestation; it prevents the next one. A home that offers no food, no water, and no entry is genuinely hostile to pests. This is the insight that makes prevention cheaper than treatment: you're changing the environment rather than fighting individual pests.
+Pests come for three things: food, water and shelter. They also need a way in. Take away what they came for, and many have no reason to stay.
 
-When prevention isn't enough, **mechanical control** is the next layer — physical traps and barriers that target pests directly without dispersing chemicals through the home. Snap traps for mice, sticky traps for monitoring insect activity, door sweeps on exterior doors. The key advantage over chemical spraying is precision: you know exactly what you're targeting and where. Broadcast spraying of pesticides throughout a room has a significant downside noted in the misconceptions: it often disperses pests rather than eliminating them, and it leaves chemical residue on surfaces while missing the pests' harboring areas. When chemicals are necessary, targeted application — bait stations, crack-and-crevice treatment — is more effective because pests take the bait back to the colony or harborage.
+The US agency EPA calls its order of work integrated pest management. First, name the animal. Second, take away food and water. Third, close the gaps. Fourth, use traps or closed baits. Sprays come only where needed, and by the label.
 
-**Pest identification** is prerequisite to everything else. Ant bait for pavement ants does nothing for carpenter ants. "Ants" that swarm with wings in spring are very often termites — identical treatment is not just ineffective but dangerous delay. Termites, bed bugs, and established rodent infestations represent a category where DIY is reliably insufficient: termites require soil treatment or fumigation; bed bugs require heat treatment or targeted chemical application to all harborage points simultaneously; rodent infestations require exclusion work (sealing every possible entry point at ¼-inch or smaller) that most homeowners lack the tools and expertise to execute completely. The decision point is clear: identify first, use IPM hierarchy, and escalate to professional treatment when the pest or scale of infestation exceeds what targeted DIY methods can address.
+**One example from start to end.** You see black grains behind the oats. You leave them, shut the door and tell a grown-up. The grains and a chewed corner point to mice.
+
+The food is oats in a paper bag, so they go into a jar. The gap is a hole behind the stove, as wide as a pencil, or 1/4 inch.
+
+A grown-up with gloves wets the droppings with disinfectant, waits and wipes. They never sweep or vacuum them. Then they fill the hole with steel wool, seal it and set a trap. After two weeks there are no new grains. In October everybody looks again.
+
+**Look-alikes.** Flying ants have a thin waist, bent feelers and longer front wings. Termites have no waist, straight feelers and wings of one length. Termites are for a licensed service.
+
+Clean homes get bed bugs too, so say it early. High heat for washing and drying helps, and often a service is needed.
+
+**Poisons** are for grown-ups. The label says where and how much. Outdoor products never go inside, and nothing goes into another bottle. Lock them up.
+
+If poison is on skin or in an eye, rinse at once under running water for at least 20 minutes. Then a grown-up calls Poison Help, 1-800-222-1222, or you if nobody is there. If it was breathed in, get out to fresh air at once, then call. If it was swallowed, call at once. Never make the person throw up. Call 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken. Other countries have their own numbers. After many stings, or swelling of face or throat, call 911 at once.
+
+In an apartment building, pests use the pipes of the whole building, so tell the manager. Not each animal is a pest.

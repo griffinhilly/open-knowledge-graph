@@ -1,0 +1,194 @@
+{
+ "title": "Setting the table and table manners",
+ "intro": "You are learning how a formal Western table is laid and what table customs are for. Other tables have fine manners of their own.",
+ "errors": {
+  "turns-the-order-round": {
+   "means": "You may be beginning at the plate, since that tool is nearest to your hand.",
+   "next": "Say the courses aloud. Lay one tool for each, starting at the outside."
+  },
+  "goes-by-size": {
+   "means": "A big tool looks important, so size may have decided it.",
+   "next": "Ask which course comes now, not which tool is large."
+  },
+  "mixes-the-sides": {
+   "means": "Round tables make it easy to take a neighbor’s plate or glass.",
+   "next": "Remember: bread left, drink right."
+  },
+  "makes-one-custom-the-rule": {
+   "means": "The custom you grew up with may feel like the only one.",
+   "next": "Ask what the hosts here do, and what the text says."
+  },
+  "makes-it-a-big-thing": {
+   "means": "You may think that rules matter more than people.",
+   "next": "Ask what would let the talk go on."
+  },
+  "misses-the-job": {
+   "means": "Some customs could do two jobs, so you may have picked another one.",
+   "next": "Ask what would go wrong first without it."
+  }
+ },
+ "tasks": {
+  "read-the-table": {
+   "title": "Read the table",
+   "about": "This checks that you can read a table setting and say what to use or whose it is."
+  },
+  "what-is-it-for": {
+   "title": "What is it for?",
+   "about": "This checks that you can say which job a table custom does."
+  },
+  "lay-it-on-paper": {
+   "title": "Lay it on paper",
+   "materials": "paper, scissors and a pencil",
+   "setup": "Cut out a plate, a bread plate, a glass and tools, and write the name on each.\nThe menu: {menu}.",
+   "say": "Lay the setting for one person in the formal Western way.\nCheck the left side: {left}.\nCheck the right side: {right}.\nThe bread plate goes left above the forks. The glass goes right above the knives.\nNow one guest eats with chopsticks and another with the hand. What does each need, and where would you put it?\nWrite one line for each guest that says how to begin.",
+   "watch": [
+    {
+     "see": "If the tools next to the plate are for the first course:",
+     "means": "The order runs the other way.",
+     "next": "Say the menu aloud and lay from the outside."
+    },
+    {
+     "see": "If your setting differs from a book you know:",
+     "means": "Hosts and countries vary.",
+     "next": "Ask whether a guest could still read it."
+    },
+    {
+     "see": "If the guest with chopsticks gets a fork as well, just in case:",
+     "means": "That is kind, if both lie there for everybody.",
+     "next": "Think how it feels to be the only one with a fork."
+    },
+    {
+     "see": "If all guests could begin without asking:",
+     "means": "The setting does its job.",
+     "next": "Plan it for a table where nobody can see well."
+    }
+   ],
+   "safety": "Use paper only, with no knives and no glass."
+  },
+  "words-for-a-guest": {
+   "title": "Words for a guest",
+   "materials": "paper and pencil",
+   "setup": "You are the host. In this scene, {scene}.",
+   "say": "Write what you say, in two short sentences. The first takes the weight off, and the second leads on.\nOne way: “{easy}”\nCross out every word that could make the guest feel small.\nThen write the line for the guest. How could they answer?",
+   "watch": [
+    {
+     "see": "If your line explains the rule:",
+     "means": "It may be true, but now all look at the guest.",
+     "next": "Leave the rule out."
+    },
+    {
+     "see": "If the line has a joke:",
+     "means": "It helps if the guest can laugh too.",
+     "next": "Turn the joke on yourself, or drop it."
+    },
+    {
+     "see": "If you ask why:",
+     "means": "The reason may be private.",
+     "next": "Offer something instead."
+    },
+    {
+     "see": "If you would like to hear it yourself:",
+     "means": "That is a good test.",
+     "next": "Keep the line for a real table."
+    }
+   ],
+   "safety": ""
+  }
+ },
+ "lines": {
+  "tab.i1": "Where does the salad fork lie? Tap one. Then tap the check mark.",
+  "tab.i1.why": "The courses come in the order salad, fish, main dish. So the forks lie in that order from the outside in. The salad fork is number 1.",
+  "tab.i2": "Where does the main dish fork lie? Tap one. Then tap the check mark.",
+  "tab.i2.why": "The courses come in the order fish, main dish, salad. So the forks lie in that order from the outside in. The main dish fork is number 2.",
+  "tab.i3": "Where does the main dish fork lie? Tap one. Then tap the check mark.",
+  "tab.i3.why": "The courses come in the order fish, salad, main dish. So the forks lie in that order from the outside in. The main dish fork is number 3.",
+  "tab.i4": "How many tools lie on the right? Tap one. Then tap the check mark.",
+  "tab.i4.why": "The soup spoon, the fish knife and the dinner knife lie there. The two forks lie on the left.",
+  "tab.i5": "What is still to come before dessert? Tap one. Then tap the check mark.",
+  "tab.i5.why": "Each course has its own tools, so one pair means one course.",
+  "tab.i6": "Where does the main dish fork lie? Tap one. Then tap the check mark.",
+  "tab.i6.why": "The courses come in the order salad, pasta, main dish. So the forks lie in that order from the outside in. The main dish fork is number 3.",
+  "tab.i7": "Which tools do you take for the first course? Tap one. Then tap the check mark.",
+  "tab.i7.why": "After each course its tools leave with the plate, so the next ones out are always yours.",
+  "tab.i8": "Which tools do you take for the third course? Tap one. Then tap the check mark.",
+  "tab.i8.why": "After each course its tools leave with the plate, so the next ones out are always yours.",
+  "tab.i9": "Which tools do you take for the second course? Tap one. Then tap the check mark.",
+  "tab.i9.why": "After each course its tools leave with the plate, so the next ones out are always yours.",
+  "tab.i10": "Which tools do you take for the third course? Tap one. Then tap the check mark.",
+  "tab.i10.why": "After each course its tools leave with the plate, so the next ones out are always yours.",
+  "tab.i11": "Whose bread plate is it? Tap one. Then tap the check mark.",
+  "tab.i11.why": "In this setting the bread plate stands on the left, the glasses on the right.",
+  "tab.i12": "Whose glass is it? Tap one. Then tap the check mark.",
+  "tab.i12.why": "Glasses stand above the owner’s own knives, on the right.",
+  "tab.i13": "What keeps the evening easy? Tap one. Then tap the check mark.",
+  "tab.i13.why": "A roll is easy to replace. An embarrassed guest is not.",
+  "tab.i14": "What can you guess before any food comes? Tap one. Then tap the check mark.",
+  "tab.i14.why": "Each course has its own tools, so the setting is a small timetable.",
+  "tab.i15": "What are they for? Tap one. Then tap the check mark.",
+  "tab.i15.why": "Tools above the plate wait for the end of the meal.",
+  "tab.i16": "Is that a mistake? Tap one. Then tap the check mark.",
+  "tab.i16.why": "It is the one fork that this custom puts on the right.",
+  "tab.i17": "How does this setting want them? Tap one. Then tap the check mark.",
+  "tab.i17.why": "Then the edge points at nobody.",
+  "tab.i18": "What do you do? Tap one. Then tap the check mark.",
+  "tab.i18.why": "Any fork carries salad. You can also ask for another in a low voice.",
+  "tab.i19": "What is wrong with it? Tap one. Then tap the check mark.",
+  "tab.i19.why": "Soup comes first, so its spoon is farthest from the plate.",
+  "tab.i20": "What will the guests think? Tap one. Then tap the check mark.",
+  "tab.i20.why": "Guests read the forks as a list of courses.",
+  "tab.i21": "What does the scene tell Sam? Tap one. Then tap the check mark.",
+  "tab.i21.why": "At Home A washed hands are the tool, and there are fine manners for it.",
+  "tab.i22": "Which table is right? Tap one. Then tap the check mark.",
+  "tab.i22.why": "The same sound carries two messages.",
+  "tab.i23": "What could tell her so, by the custom in this scene? Tap one. Then tap the check mark.",
+  "tab.i23.why": "Here an empty plate asks for more, so a little left says enough. Words work too.",
+  "tab.i24": "What is the easiest courtesy? Tap one. Then tap the check mark.",
+  "tab.i24.why": "A short pause costs nothing, and nobody has to explain or take part.",
+  "tab.i25": "What helps in nearly every place? Tap one. Then tap the check mark.",
+  "tab.i25.why": "The host knows the custom and will be glad that you look.",
+  "tab.i26": "Which is good manners? Tap one. Then tap the check mark.",
+  "tab.i26.why": "Safety comes before any table rule. If the host is not sure, the guest does not eat it.",
+  "tab.i27": "What may you do? Tap one. Then tap the check mark.",
+  "tab.i27.why": "A friendly no needs no reason.",
+  "tab.i28": "Which fact answers her? Tap one. Then tap the check mark.",
+  "tab.i28.why": "For example, in Japan people do not pass food from chopsticks to chopsticks.",
+  "tab.i29": "What causes the least trouble? Tap one. Then tap the check mark.",
+  "tab.i29.why": "The talk goes on, and the cloth in your lap is clean.",
+  "tab.i30": "What is the kindest move? Tap one. Then tap the check mark.",
+  "tab.i30.why": "A quiet question leaves the choice to the guest.",
+  "job": "Which job does this custom do first of all? Tap one. Then tap the check mark.",
+  "job.c": "without it, germs or dirt could get to the food",
+  "job.o": "without it, people would mix things up",
+  "job.p": "without it, somebody would be left out, hurt or ill at ease",
+  "job.r1": "Many hands go to one dish.",
+  "job.r2": "Nobody’s own spoon goes back into the bowl.",
+  "job.r3": "The food stays free of it.",
+  "job.r4": "The floor was on it.",
+  "job.r5": "A bitten piece carries your mouth with it.",
+  "job.r6": "Clean hands are the tools here.",
+  "job.r7": "Others eat from that bowl.",
+  "job.r8": "Fingers do not go on to glass, cloth and bread.",
+  "job.r9": "Hair stays out of the dishes.",
+  "job.r10": "The ones from your mouth stay with you.",
+  "job.r11": "The row is a small timetable.",
+  "job.r12": "With one side for all, nobody takes the wrong plate.",
+  "job.r13": "Each person finds their own.",
+  "job.r14": "Guests find their place.",
+  "job.r15": "The helper can see it without asking.",
+  "job.r16": "Nobody clears the plate away.",
+  "job.r17": "Everybody knows what is still to come.",
+  "job.r18": "It shows that its turn is last.",
+  "job.r19": "Only what is still needed lies there.",
+  "job.r20": "After a walk round the room you know which is yours.",
+  "job.r21": "It points at no guest.",
+  "job.r22": "One dish could make a guest very ill.",
+  "job.r23": "Nobody has to watch the others eat.",
+  "job.r24": "No sleeve in a plate, no elbow in a face.",
+  "job.r25": "They are guests, not an exception.",
+  "job.r26": "The guest can join in or not.",
+  "job.r27": "Eating is easier when nobody watches.",
+  "job.r28": "The next hand is warned.",
+  "job.r29": "The seat is ready before anybody has to ask.",
+  "job.r30": "The guest learns it and is not shown up."
+ }
+}

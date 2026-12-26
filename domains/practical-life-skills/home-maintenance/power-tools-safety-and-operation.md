@@ -22,58 +22,88 @@ status: validated
 # Power Tools: Safety and Operation
 
 ## Core Idea
-Power tools like drills, saws, and sanders make jobs faster but require extra safety awareness because they have moving parts and use electricity. Adults use power tools, after they have read the manual and been shown how; nobody under 18 runs one alone. Children stay out of the room or the work area while one runs.
+A hand tool stops when you stop, but a power tool has a motor that goes on by itself. It can catch loose things, throw chips or start when nobody expects it. Each safety rule answers one of these three dangers. Trained grown-ups run power tools. Under 18 you do not, also not with a friend or with somebody watching. You can know the rules, read a manual and find the mistake in a plan.
 
 ## How It's Best Learned
-An adult has the tool unplugged or the battery out. The learner looks from beside the adult, hands off the blade and bit, and names the parts: trigger, guard, blade or bit, cord or battery. Then make a check card: manual read, battery out before a change, work clamped, eye and ear protection, hair and sleeves tied back, no gloves at a spinning tool, nobody near. Watch a running tool only from outside the work area or on a video.
+1. Take a picture of a drill or a saw from a shop page or a printed manual. You need no real tool.
+2. Find the part that moves, the trigger, the guard and where the power comes in.
+3. For each part, ask: can it catch, throw or start by itself?
+4. Write the rule that answers it. At a turning part, tie back hair and wear no gloves. Everybody near wears glasses and ear protection. Clamp the work. Take the plug or battery out before a change.
+5. Put the rules in order: before, during, after.
+6. While a real tool runs, you are outside the work area. A message waits until it is quiet.
+
+If you are stuck, ask what goes on moving when the hand lets go.
+
+## Common Misconceptions
+
+- “A small tool is a toy.” A small drill winds up hair in a moment.
+- Gloves do not always protect. At a turning bit they can pull a hand in.
+- “Glasses are for when dust flies.” The first chip gives no warning.
+- Off does not mean still. Many blades turn on for some seconds.
+- “The guard makes a tool safe.” The cutting part is always open.
+- Being let once does not make it fine. The blade is as fast as before.
 
 ## Questions
 
 ```yaml
-- question: "A hobbyist is about to use a drill press to bore holes in a piece of wood. They reach for their work gloves before starting. What should they know?"
+- question: "A trained grown-up picks up work gloves before using a drill press. What should they know?"
   type: multiple-choice
   options:
-    - "Gloves are always required when operating any power tool"
-    - "Gloves should not be worn on rotating tools like drills — loose material can catch and pull a hand in"
-    - "Thin latex gloves are safe but thick work gloves are not"
-    - "Gloves are only needed if the material being drilled is rough or splintered"
-  answer: 1
-  explanation: "Gloves are useful for material handling but are a hazard when operating rotating tools like drills, lathes, or drill presses. A loose glove can catch on a spinning bit, pulling a hand toward the tool faster than a person can react. The guidance is specific: wear gloves for handling materials before and after the cut, but remove them before operating any tool with a rotating component. This is one of the counterintuitive safety rules — more protection is not always more safe."
+    - "Gloves are for carrying wood, not for a turning bit"
+    - "Any glove is right, as long as it is thick and fits"
+    - "Gloves are needed only if the wood is rough or has splinters"
+    - "Thin rubber gloves are the safe choice for such work"
+  answer: 0
+  explanation: "A turning bit can catch cloth, leather or rubber and pull the hand in. Thick and thin gloves both can. For carrying rough wood, gloves are good."
 
-- question: "Before changing the blade on a circular saw, what is the FIRST and most important step?"
+- question: "A grown-up wants to change the blade of a circular saw. What comes first?"
   type: multiple-choice
   options:
-    - "Put on heavy gloves to protect against the blade"
-    - "Set the saw down on a stable surface"
-    - "Disconnect the power source — unplug the cord or remove the battery"
-    - "Lock the blade guard in the open position to access the blade"
-  answer: 2
-  explanation: "Disconnecting power is always the first step before changing any accessory on a power tool. Tools can have stored energy in trigger mechanisms, and a saw that can still receive power can still spin — even accidentally. Then set the saw down on a stable surface and let the blade stop and cool. Gloves only while the power is disconnected, to hold the sharp blade; off again before the tool runs. Professional tradespeople treat 'power off and disconnected' as the non-negotiable prerequisite for any maintenance or accessory change."
+    - "Put on thick work gloves"
+    - "Lock the guard wide open"
+    - "Wipe the sawdust off the blade first"
+    - "Pull the plug or take the battery out"
+  answer: 3
+  explanation: "As long as the saw has power, a bump on the trigger can start it. Gloves, the guard and wiping do not take the power away. After that, the blade must stand still and cool down."
 
-- question: "Standing to the side of a circular saw — rather than directly behind it — is correct technique because kickback, when it occurs, moves the saw away from the cut in a predictable direction."
+- question: "In a kickback, the saw or the wood can jump back toward the person who stands behind the cut."
   type: true-false
   answer: true
-  explanation: "When a circular saw blade binds in the material, the saw can kick back rapidly in the direction away from the cut — toward the operator if they are standing directly behind it. Positioning yourself to the side of the cut line keeps you out of this kickback path. This isn't timid or overly cautious; it reflects accurate knowledge of how the tool fails and where the energy goes. Understanding failure modes, not just normal operation, is what real safety knowledge looks like."
+  explanation: "The blade catches the wood and throws it back. So the trained user stands beside the line of the cut, and everybody else stays outside the work area."
 
-- question: "Safety glasses only need to be worn when visible debris or sawdust is being actively produced during a cut."
+- question: "Safety glasses can wait until you see chips or dust flying."
   type: true-false
   answer: false
-  explanation: "Safety glasses or goggles are required whenever any power tool is running — not just when debris is visibly flying. Chips, fragments, and fine particles move at high speed and can travel unpredictably from any direction. Additionally, fine dust may not be visible but still poses eye hazard. The correct habit is: tool running → eye protection on. Waiting until you observe debris means reacting after the hazard is already present."
+  explanation: "A chip is faster than a blink. Glasses go on before the tool starts, for everybody near."
 
-- question: "What is the fundamental property of power tools that makes them more dangerous than hand tools, and how does this property drive the core safety rules?"
+- question: "A hand saw and a power saw both have sharp teeth. Why does the power saw need more rules?"
   type: short-answer
-  answer: "Power tools provide their own energy source and continue moving under their own power independent of the operator's hand. Unlike a hand tool that stops the instant you stop, a power tool can cause harm faster than a person can react — the tool has stored or flowing energy that doesn't obey the operator's intent in the moment of failure."
-  explanation: "Every major safety rule follows from this single insight. Securing the workpiece matters because a spinning blade hitting loose material acts faster than you can pull back. Positioning your body out of the path matters because a kickback happens in milliseconds. Disconnecting power before blade changes matters because the tool's own energy, not yours, is what makes it dangerous. Understanding WHY the rules exist — not just memorizing them — is what produces safe habits in novel situations."
+  answer: "The motor gives the force, and it goes on when the hand slips. It is faster than a person can react."
+  explanation: "Each rule follows from the motor: clamp the work, stand beside the cut, power off before a change. A good answer names the motor, not only the sharp blade."
 ```
 
 ## Explainer
 
-You've already used hand tools — hammers, screwdrivers, chisels — where the force comes entirely from your own muscles and the tool stops the moment you stop. Power tools change that relationship fundamentally: the tool provides its own force, continues moving under its own power, and can do significant work (or harm) faster than a person can react. That single difference — the tool has stored or flowing energy independent of your hand — is the foundation of every safety principle for power tools.
+Push a hand saw. When your arm stops, the saw stops.
 
-This lesson explains the tools; it does not make anybody ready to use one. An adult learns each tool from its manual and from somebody trained. Children stay away while it runs; tools are put away unplugged and locked up.
+A drill, a power saw or a sander has a motor. It goes on even when a hand slips. There are three families to know. Drills turn a bit. Saws move a blade. Sanders and grinders rub.
 
-The most common power tools for home maintenance fall into three families. **Drills and drivers** spin a bit to make holes or drive screws. **Saws** (circular saws, jigsaws, reciprocating saws) cut through wood, metal, or other materials with moving blades. **Sanders and grinders** use abrasive surfaces at high speed to shape or smooth materials. Each has its own hazards, but they share common safety logic: the rotating or moving component is the danger zone, and keeping body parts, clothing, and hair away from it is the primary rule.
+A motor is strong and fast, faster than a person can react. It brings three dangers, and each one is worth a name.
 
-Three safety principles apply universally. Before drilling or cutting into a wall, floor or ceiling, know what is behind it: live cables, pipes, gas. Not sure: do not. Old painted wood (before 1978) is not sanded or cut before a lead test. First, **secure the workpiece** before cutting or drilling — material that can shift or spin is unpredictable and dangerous. Clamps are inexpensive; they're not optional. Second, **position your body out of the tool's path**. When a circular saw blade binds and kicks back, it travels in a predictable direction — away from the cut. Standing to the side rather than directly behind the saw is not timid, it's correct technique. Third, **disconnect power before changing accessories** (bits, blades, discs). Tools can have stored energy in the trigger mechanism, and changing a blade while it can still spin is how serious injuries happen.
+**Catch.** A turning part can grab hair, strings, sleeves or gloves.
 
-**Personal protective equipment** is matched to the specific hazard. Safety glasses or goggles protect against chips, sawdust, and fragments moving at high speed — always required when any power tool is running. Hearing protection matters for prolonged use of loud tools; a circular saw can exceed 100 decibels. Dust masks or respirators matter when sanding, cutting treated lumber, or generating fine particles. Gloves are useful for material handling but should generally not be worn when operating rotating tools like drills or lathes — loose material can catch. The right protective equipment for the specific tool and task is what professional tradespeople use; these habits come together with training on the tool, not in place of it.
+**Throw.** Chips fly, a saw tooth breaks off, or the board itself is hurled. In a kickback, the blade catches the wood and throws it back toward the user.
+
+**Start or run on.** A bump on the trigger can start a tool. A blade can turn on after the trigger is let go.
+
+Each rule you will ever read about these tools answers one of these three.
+
+**One example from start to end.** A trained grown-up wants one hole in a shelf board. They read the manual. With the battery out, they put in the bit: nothing can start. They tie back their hair and wear no gloves: nothing gets caught. They put on glasses, and nobody else is in the work area: nothing thrown can reach a bare eye. They clamp the board so it cannot spin. Then the battery goes in, and they drill. They let go of the trigger, wait until the bit stands still and take the battery out. The tool is locked away.
+
+**Hidden things.** Wires, gas pipes and water pipes can hide in walls. Paint from before 1978 is tested for lead before anybody sands or cuts it. Old wall filler, tiles and pipe wrap can hold asbestos, and only trained people handle them.
+
+**Who may use them?** Trained grown-ups. In the US, the law bars paid work with most power saws and woodworking machines under 18. Other countries have their own age rules.
+
+**Your part.** You can plan, measure while the tool is unplugged and put away, and check the list. You stay outside the work area while it runs.
+
+A rule you can explain is a rule you will remember.

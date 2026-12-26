@@ -1,0 +1,1178 @@
+{
+ "topic": "opportunity-cost-in-financial-decisions",
+ "learner": "self",
+ "understand": {
+  "def": "opportunity cost: the value of the best other thing you give up",
+  "one": "only the best of the others counts, not all of them together",
+  "net": "compare both ways fully: what each brings and what each costs",
+  "time": "time has such a cost too; a free thing can cost an afternoon",
+  "not": "money that is spent whatever you choose is no part of it",
+  "own": "what the best other thing is depends on the person; a cost does not make a choice wrong"
+ },
+ "can": {
+  "find": {
+   "claim": "recognize",
+   "does": "finds the opportunity cost in a scene"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works it out in dollars"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "finds the slip in an argument about cost"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "writes a choice with its best alternative"
+  }
+ },
+ "errors": {
+  "costofchoosing-as-y": {
+   "looks": "puts something else under \"yes, the best thing given up\"",
+   "suggests": "may call every loss an opportunity cost",
+   "next": "would the person have had it otherwise?"
+  },
+  "costofchoosing-as-s": {
+   "looks": "puts something else under \"no, it is spent in any case\"",
+   "suggests": "may think that the choice changes nothing here",
+   "next": "does it differ between the two ways?"
+  },
+  "costofchoosing-as-o": {
+   "looks": "puts something else under \"no, only a weaker alternative\"",
+   "suggests": "may think that something else came first",
+   "next": "which one would the person have taken instead?"
+  },
+  "adds-all-the-others": {
+   "looks": "adds up everything that was not chosen",
+   "suggests": "may think each lost chance counts",
+   "next": "only one of them could have been taken"
+  },
+  "takes-the-second-best": {
+   "looks": "takes a weaker alternative",
+   "suggests": "may have missed the best one",
+   "next": "which of the others was worth most?"
+  },
+  "gives-the-chosen-one": {
+   "looks": "gives what was chosen",
+   "suggests": "may mix up gain and cost",
+   "next": "what was given up?"
+  },
+  "forgets-its-costs": {
+   "looks": "leaves out what the other way would have cost",
+   "suggests": "may have looked at the income only",
+   "next": "take off what it would have cost"
+  },
+  "takes-the-price-only": {
+   "looks": "gives the price in dollars",
+   "suggests": "may think that cost means price",
+   "next": "what else would have come in?"
+  },
+  "wrong-year": {
+   "looks": "counts one year too few or too many",
+   "suggests": "may have lost count",
+   "next": "one year at a time"
+  },
+  "cost-makes-it-wrong": {
+   "looks": "thinks a cost shows that the choice was bad",
+   "suggests": "may hear blame in the word cost",
+   "next": "every choice has one, a good choice too"
+  },
+  "counts-what-is-spent-anyway": {
+   "looks": "counts money that is gone in any case",
+   "suggests": "may not see that both ways share it",
+   "next": "strike what is the same on both sides"
+  }
+ },
+ "tasks": [
+  {
+   "id": "cost-of-choosing-or-not",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "costofchoosing",
+    "groups": {
+     "y": "yes, the best thing given up",
+     "s": "no, it is spent in any case",
+     "o": "no, only a weaker alternative"
+    },
+    "items": [
+     {
+      "t": "Ada works on Saturday and misses the trip, the thing she wanted most.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "For the concert Theo gives up the shift that would have brought him 60 dollars.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "The town builds a pool on the land where it would otherwise have put the school.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Because Mia lends out her 200 dollars, she misses 6 dollars of interest.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "The band spends its evening on a video and does not practice, its second choice.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Sol studies for a year and earns nothing in that year; before that he earned 28,000.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "The shop puts bikes in the window; the skis, next in line, stay in the basement.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Two free hours go into the repair; Jan had meant to visit his aunt.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Lou spends 30 dollars on a game. The book he wanted next stays in the shop.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "For the choir trip Ana misses a day of paid work for 90 dollars, her next best plan.",
+      "g": "y",
+      "e": {
+       "s": "costofchoosing-as-s",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "The gym fee is paid until June, whether Kim goes swimming today or not.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Rent is due on the first, with either of the two jobs.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Last year the club bought a tent; now it chooses between two trips.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Both ways to the lake need the same tank of fuel.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Raj has already paid 15 dollars for the ticket and thinks about staying at home.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Insurance costs the same, whether they take the red car or the blue one.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "The first month of the course is over and paid; Lea thinks about the second.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Either phone needs the same plan for 20 dollars a month.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "The music lesson is paid for this month, whether Tim plays drums or guitar.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "The hall costs the club 100 dollars, for a concert as well as for a play.",
+      "g": "s",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "o": "costofchoosing-as-o"
+      }
+     },
+     {
+      "t": "Ben buys a drum. Second on his list was a bike, fifth was a lamp. The lamp?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "Zoe goes to the sea. Otherwise she would have hiked. Sleeping all day came last. The sleep?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "They paint the hall blue. Green came second, gray last. The gray?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "Omar takes the job for 18 an hour. He turned down 17 and 12. The 12?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "Uma reads a novel. Next came a film; far behind it, ironing. The ironing?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "The class visits the zoo. Eleven voted for the museum, one for the quarry. The quarry?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "Ivo saves the 50 dollars. Next he would have bought shoes; a kite was a passing thought. The kite?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "Nora learns the flute. The violin was her second choice, the horn her eighth. The horn?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "Rob bakes bread. Next he would have baked a cake; a pie was far down the list. The pie?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     },
+     {
+      "t": "The team trains on Friday. Six wanted Thursday instead, and one wanted Sunday. The Sunday?",
+      "g": "o",
+      "e": {
+       "y": "costofchoosing-as-y",
+       "s": "costofchoosing-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "put-a-number-on-it",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "putanumberonit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "One free Saturday. Sami could earn: painting a fence $50, washing cars $80, raking leaves $90. The choice is raking leaves.",
+      "a": "$80",
+      "no": {
+       "$130": "adds-all-the-others",
+       "$90": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Chloe goes to a game: ticket $18. For it a shift of 3 hours at $12 an hour is given up; the way to work would have cost $9.",
+      "a": "$45",
+      "no": {
+       "$54": "forgets-its-costs",
+       "$18": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Jamal lends a friend $600 for 4 years without interest. In the bank it would have brought 1% of $600 each year.",
+      "a": "$24",
+      "no": {
+       "$6": "wrong-year",
+       "$18": "wrong-year"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "One free Saturday. Nia could earn: walking dogs $120, tuning bikes $35, raking leaves $60. The choice is raking leaves.",
+      "a": "$120",
+      "no": {
+       "$155": "adds-all-the-others",
+       "$35": "takes-the-second-best"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Hana goes to a game: ticket $27. For it a shift of 5 hours at $14 an hour is given up; the way to work would have cost $5.",
+      "a": "$92",
+      "no": {
+       "$97": "forgets-its-costs",
+       "$27": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Kiri lends a friend $500 for 2 years without interest. In the bank it would have brought 4% of $500 each year.",
+      "a": "$40",
+      "no": {
+       "$60": "wrong-year",
+       "$20": "wrong-year"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "One free Saturday. Viktor could earn: raking leaves $105, painting a fence $40, mowing lawns $35. The choice is painting a fence.",
+      "a": "$105",
+      "no": {
+       "$35": "takes-the-second-best",
+       "$40": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Lena goes to a game: ticket $19. For it a shift of 8 hours at $16 an hour is given up; the way to work would have cost $3.",
+      "a": "$144",
+      "no": {
+       "$147": "forgets-its-costs",
+       "$19": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Chloe lends a friend $1,400 for 3 years without interest. In the bank it would have brought 4% of $1,400 each year.",
+      "a": "$168",
+      "no": {
+       "$56": "wrong-year",
+       "$224": "wrong-year"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "One free Saturday. Farah could earn: painting a fence $90, washing cars $85, selling cakes $95. The choice is selling cakes.",
+      "a": "$90",
+      "no": {
+       "$175": "adds-all-the-others",
+       "$95": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Jamal goes to a game: ticket $13. For it a shift of 6 hours at $20 an hour is given up; the way to work would have cost $5.",
+      "a": "$128",
+      "no": {
+       "$133": "forgets-its-costs",
+       "$13": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mateo lends a friend $1,600 for 3 years without interest. In the bank it would have brought 4% of $1,600 each year.",
+      "a": "$192",
+      "no": {
+       "$64": "wrong-year",
+       "$128": "wrong-year"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "One free Saturday. Diego could earn: tuning bikes $55, washing cars $45, mowing lawns $100. The choice is mowing lawns.",
+      "a": "$55",
+      "no": {
+       "$100": "adds-all-the-others",
+       "$45": "takes-the-second-best"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Chloe goes to a game: ticket $5. For it a shift of 3 hours at $16 an hour is given up; the way to work would have cost $12.",
+      "a": "$41",
+      "no": {
+       "$5": "takes-the-price-only",
+       "$53": "forgets-its-costs"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Priya lends a friend $500 for 3 years without interest. In the bank it would have brought 4% of $500 each year.",
+      "a": "$60",
+      "no": {
+       "$80": "wrong-year",
+       "$40": "wrong-year"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One free Saturday. Yara could earn: mowing lawns $60, tuning bikes $110, selling cakes $30. The choice is selling cakes.",
+      "a": "$110",
+      "no": {
+       "$60": "takes-the-second-best",
+       "$30": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Farah goes to a game: ticket $16. For it a shift of 8 hours at $15 an hour is given up; the way to work would have cost $11.",
+      "a": "$125",
+      "no": {
+       "$136": "forgets-its-costs",
+       "$16": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Priya lends a friend $900 for 4 years without interest. In the bank it would have brought 2% of $900 each year.",
+      "a": "$72",
+      "no": {
+       "$18": "wrong-year",
+       "$90": "wrong-year"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One free Saturday. Hana could earn: painting a fence $85, washing cars $120, selling cakes $100. The choice is washing cars.",
+      "a": "$100",
+      "no": {
+       "$185": "adds-all-the-others",
+       "$120": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Viktor goes to a game: ticket $20. For it a shift of 7 hours at $20 an hour is given up; the way to work would have cost $3.",
+      "a": "$157",
+      "no": {
+       "$20": "takes-the-price-only",
+       "$160": "forgets-its-costs"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Mateo lends a friend $1,200 for 4 years without interest. In the bank it would have brought 1% of $1,200 each year.",
+      "a": "$48",
+      "no": {
+       "$12": "wrong-year",
+       "$36": "wrong-year"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "One free Saturday. Wen could earn: walking dogs $50, tuning bikes $120, painting a fence $100. The choice is painting a fence.",
+      "a": "$120",
+      "no": {
+       "$170": "adds-all-the-others",
+       "$100": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Zoe goes to a game: ticket $21. For it a shift of 3 hours at $11 an hour is given up; the way to work would have cost $4.",
+      "a": "$50",
+      "no": {
+       "$21": "takes-the-price-only",
+       "$54": "forgets-its-costs"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Kiri lends a friend $1,800 for 4 years without interest. In the bank it would have brought 2% of $1,800 each year.",
+      "a": "$144",
+      "no": {
+       "$180": "wrong-year",
+       "$108": "wrong-year"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "One free Saturday. Amara could earn: raking leaves $50, selling cakes $115, tuning bikes $110. The choice is tuning bikes.",
+      "a": "$115",
+      "no": {
+       "$50": "takes-the-second-best",
+       "$110": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Zoe goes to a game: ticket $24. For it a shift of 4 hours at $13 an hour is given up; the way to work would have cost $10.",
+      "a": "$66",
+      "no": {
+       "$76": "forgets-its-costs",
+       "$24": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Ben lends a friend $900 for 3 years without interest. In the bank it would have brought 2% of $900 each year.",
+      "a": "$54",
+      "no": {
+       "$18": "wrong-year",
+       "$72": "wrong-year"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One free Saturday. Yara could earn: painting a fence $75, washing cars $60, selling cakes $40. The choice is painting a fence.",
+      "a": "$60",
+      "no": {
+       "$100": "adds-all-the-others",
+       "$75": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Priya goes to a game: ticket $17. For it a shift of 6 hours at $14 an hour is given up; the way to work would have cost $4.",
+      "a": "$97",
+      "no": {
+       "$17": "takes-the-price-only",
+       "$101": "forgets-its-costs"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Chloe lends a friend $800 for 3 years without interest. In the bank it would have brought 3% of $800 each year.",
+      "a": "$72",
+      "no": {
+       "$24": "wrong-year",
+       "$48": "wrong-year"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "One free Saturday. Diego could earn: selling cakes $75, painting a fence $110, washing cars $125. The choice is painting a fence.",
+      "a": "$125",
+      "no": {
+       "$200": "adds-all-the-others",
+       "$110": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Ivo goes to a game: ticket $26. For it a shift of 5 hours at $13 an hour is given up; the way to work would have cost $9.",
+      "a": "$82",
+      "no": {
+       "$26": "takes-the-price-only",
+       "$91": "forgets-its-costs"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Amara lends a friend $1,500 for 3 years without interest. In the bank it would have brought 1% of $1,500 each year.",
+      "a": "$45",
+      "no": {
+       "$60": "wrong-year",
+       "$30": "wrong-year"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "One free Saturday. Emre could earn: mowing lawns $80, tuning bikes $30, walking dogs $115. The choice is mowing lawns.",
+      "a": "$115",
+      "no": {
+       "$30": "takes-the-second-best",
+       "$80": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Viktor goes to a game: ticket $14. For it a shift of 3 hours at $13 an hour is given up; the way to work would have cost $6.",
+      "a": "$47",
+      "no": {
+       "$53": "forgets-its-costs",
+       "$14": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Amara lends a friend $200 for 2 years without interest. In the bank it would have brought 3% of $200 each year.",
+      "a": "$12",
+      "no": {
+       "$6": "wrong-year",
+       "$18": "wrong-year"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "One free Saturday. Amara could earn: selling cakes $75, painting a fence $35, mowing lawns $65. The choice is selling cakes.",
+      "a": "$65",
+      "no": {
+       "$100": "adds-all-the-others",
+       "$75": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Amara goes to a game: ticket $21. For it a shift of 7 hours at $14 an hour is given up; the way to work would have cost $6.",
+      "a": "$113",
+      "no": {
+       "$21": "takes-the-price-only",
+       "$119": "forgets-its-costs"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Hana lends a friend $1,100 for 4 years without interest. In the bank it would have brought 3% of $1,100 each year.",
+      "a": "$132",
+      "no": {
+       "$33": "wrong-year",
+       "$99": "wrong-year"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "One free Saturday. Viktor could earn: tuning bikes $50, washing cars $125, raking leaves $75. The choice is raking leaves.",
+      "a": "$125",
+      "no": {
+       "$175": "adds-all-the-others",
+       "$75": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Amara goes to a game: ticket $7. For it a shift of 8 hours at $20 an hour is given up; the way to work would have cost $6.",
+      "a": "$161",
+      "no": {
+       "$7": "takes-the-price-only",
+       "$167": "forgets-its-costs"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Ivo lends a friend $1,900 for 3 years without interest. In the bank it would have brought 2% of $1,900 each year.",
+      "a": "$114",
+      "no": {
+       "$76": "wrong-year",
+       "$152": "wrong-year"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-slip",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "findtheslip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“I will learn to cook from a free video, so it costs nothing.” Wen gives up two evenings with friends.",
+      "a": "the two evenings",
+      "no": {
+       "the price of a course": "takes-the-second-best",
+       "nothing, it was free": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A theater has one empty seat five minutes before the start. An usher lets a student in for free.",
+      "a": "almost nothing",
+      "no": {
+       "the full price of a ticket": "takes-the-price-only",
+       "a whole evening of pay": "adds-all-the-others"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The shop has 50 bikes in the basement, already paid. Lending them out costs nothing.” They could be sold for 80 each.",
+      "a": "the money from selling them",
+      "no": {
+       "what they cost at the time": "counts-what-is-spent-anyway",
+       "nothing, they are paid": "counts-what-is-spent-anyway"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Reading was a waste, since I could have earned money.” Jo loved the book.",
+      "a": "The pay was the cost, the joy the gain.",
+      "no": {
+       "Only what brings dollars is worth an hour.": "takes-the-price-only",
+       "Reading has no cost of any kind at all.": "cost-makes-it-wrong"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“The tent was a gift, so camping costs me nothing.” The weekend could have been spent earning 80 dollars.",
+      "a": "at least the 80 dollars",
+      "no": {
+       "nothing, it was a gift": "takes-the-price-only",
+       "the price of such a tent": "counts-what-is-spent-anyway"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I gave up a film, a walk and a nap for this party, so it cost me three things.”",
+      "a": "Only one of them could have been done then.",
+      "no": {
+       "Films are no real cost.": "cost-makes-it-wrong",
+       "She forgot the money that a long nap saves.": "adds-all-the-others"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“I must use the pass today, it cost 40 dollars.” Tara is tired and would rather read.",
+      "a": "nothing, it is paid either way",
+      "no": {
+       "all of it, or it is lost": "counts-what-is-spent-anyway",
+       "half of it, since the year is half over": "counts-what-is-spent-anyway"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“My choice had an opportunity cost, so it was a mistake.”",
+      "a": "Good choices have one too.",
+      "no": {
+       "Only bad choices have none.": "cost-makes-it-wrong",
+       "Costs are always mistakes.": "cost-makes-it-wrong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“College costs 9,000 a year.” Dario earned 24,000 a year before.",
+      "a": "the pay he gives up",
+      "no": {
+       "the pay of his teachers": "takes-the-price-only",
+       "nothing, 9,000 is the price": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Both jobs need a bus pass for 50 dollars. Ola lists it as a cost of job A.",
+      "a": "strike it, it is on both sides",
+      "no": {
+       "count it double for job A": "counts-what-is-spent-anyway",
+       "choose the job that needs no bus at all": "cost-makes-it-wrong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A town gets a park bench as a gift. Putting it up takes two workers a day.",
+      "a": "the work they would have done that day",
+      "no": {
+       "the price of such a bench in the shop, in full": "takes-the-price-only",
+       "none, it was a gift": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“I saved 200 dollars by not going to the show.” It then went on things she cannot name.",
+      "a": "the things she cannot name",
+      "no": {
+       "200 more dollars in the bank": "gives-the-chosen-one",
+       "nothing at all": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two coats: 60 and 90 dollars. Lin buys the one for 60. “I earned 30.”",
+      "a": "I kept 30 for something else.",
+      "no": {
+       "I got 30 as a present from the shop.": "gives-the-chosen-one",
+       "I lost 90.": "adds-all-the-others"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Sven keeps 500 dollars in a drawer in case the heater breaks. The bank would add 10 a year.",
+      "a": "He pays 10 a year for having it at hand.",
+      "no": {
+       "He is foolish; a drawer is always wrong.": "cost-makes-it-wrong",
+       "He loses 500 a year.": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Time is free, only money counts.” Pia stands in line for three hours to save 5 dollars.",
+      "a": "What would I do with three hours?",
+      "no": {
+       "How long is the line behind me now?": "takes-the-price-only",
+       "Is 5 a round number?": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A farmer grows corn. Beans would have brought 300 less, wheat 100 less.",
+      "a": "what the wheat would have brought",
+      "no": {
+       "what the beans would have brought": "takes-the-second-best",
+       "both sums together": "adds-all-the-others"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two siblings have the same hour. One gives up a game she loves, the other one he finds dull.",
+      "a": "No, it depends on what is given up.",
+      "no": {
+       "Yes, an hour is an hour for all.": "takes-the-price-only",
+       "Yes, both games are games.": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Card debt costs Ray 20% a year; his savings bring 1%. He keeps 300 dollars for emergencies.",
+      "a": "about 57 dollars",
+      "no": {
+       "about 3 dollars": "takes-the-second-best",
+       "about 300 dollars": "gives-the-chosen-one"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The free game took all weekend.”",
+      "a": "the best other use of the weekend",
+      "no": {
+       "nothing, the price was zero": "takes-the-price-only",
+       "the price of the console he already had": "counts-what-is-spent-anyway"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A school can fix the roof or buy instruments. It fixes the roof.",
+      "a": "the bill, and with it the instruments",
+      "no": {
+       "only the bill for the tiles and the work": "takes-the-price-only",
+       "nothing, a roof is needed": "cost-makes-it-wrong"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“I will do both: work the shift and go to the game.” Both are at 3 o'clock.",
+      "a": "One time can be used only once.",
+      "no": {
+       "Games begin late.": "takes-the-price-only",
+       "Work is always the better way to choose.": "cost-makes-it-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A free sample makes Jo walk 40 minutes.",
+      "a": "It is fine if she likes the walk.",
+      "no": {
+       "It is never worth it, whatever she likes.": "cost-makes-it-wrong",
+       "It costs nothing in any way.": "takes-the-price-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“We spent ten years on this plan, so we lose ten years if we stop.”",
+      "a": "The ten years are gone either way.",
+      "no": {
+       "Ten years are too few to count.": "counts-what-is-spent-anyway",
+       "They would get the years back by going on.": "counts-what-is-spent-anyway"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Mina sells her old guitar for 80. She thinks: “I could have rented it out for 10 a month.”",
+      "a": "after more than 8 months",
+      "no": {
+       "after one month": "wrong-year",
+       "never": "takes-the-price-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-road-not-taken",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Hugo has 120 dollars from mowing lawns",
+      "o": "a skateboard, a day at the fair with friends, a course in cutting films, keeping it"
+     },
+     {
+      "c": "the club has one free evening a week in the hall",
+      "o": "chess, theater, a repair workshop, renting it out for 40 dollars"
+     },
+     {
+      "c": "a town has an empty piece of land",
+      "o": "a sports field, homes, a wood, a market"
+     },
+     {
+      "c": "Selin has one summer of ten weeks",
+      "o": "a job for 3,000 dollars, a language course, helping an aunt, a long hike"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "invented: {c} | what could be done: {o}",
+   "ask": "put the four into an order, as this person or group might; say why | the first is chosen: write its opportunity cost in one sentence | now the second falls away: what is the cost of the first one now? | change the person: when would the order turn? | write one cost that is the same in all four cases and strike it | with a partner: each makes an own order; compare the costs",
+   "watch": [
+    {
+     "see": "you wrote down all three others",
+     "means": "only one of them would have been done",
+     "next": "keep the second in your order"
+    },
+    {
+     "see": "your cost is a price",
+     "means": "that is the plain cost; the chance given up is missing",
+     "next": "write: instead, ..."
+    },
+    {
+     "see": "your partner has another order",
+     "means": "values differ, and so do the costs",
+     "next": "find the one point on which you differ"
+    },
+    {
+     "see": "the cost seems so large that you change your choice",
+     "means": "that is what the question is for",
+     "next": "good; or stay with it, now knowing the price"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "the first look at the idea": "scarcity-and-opportunity-cost",
+  "what 5,000 dollars would become in 40 years": "left out: it takes a yearly gain for granted",
+  "whether a treat is worth it": "never scored"
+ },
+ "sources": [
+  "practice/specs/scarcity-and-opportunity-cost.json (the page for younger learners)"
+ ],
+ "lines": {
+  "costofchoosing": "does this belong to the opportunity cost of the choice?",
+  "costofchoosing.y": "it would have been taken if this had not been chosen",
+  "costofchoosing.s": "the money is gone or due whichever way is chosen",
+  "costofchoosing.o": "it could have been done, but another thing would have come first",
+  "putanumberonit.i1": "How many dollars is the opportunity cost?",
+  "putanumberonit.i1.why": "the best of the others is washing cars with 80; only one of them could have been done",
+  "putanumberonit.i2": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i2.why": "3 times 12 is 36, less 9 is 27; plus the ticket for 18 is 45",
+  "putanumberonit.i3": "How many dollars of interest are given up?",
+  "putanumberonit.i3.why": "1% of 600 is 6; times 4 is 24",
+  "putanumberonit.i4": "How many dollars is the opportunity cost?",
+  "putanumberonit.i4.why": "the best of the others is walking dogs with 120; only one of them could have been done",
+  "putanumberonit.i5": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i5.why": "5 times 14 is 70, less 5 is 65; plus the ticket for 27 is 92",
+  "putanumberonit.i6": "How many dollars of interest are given up?",
+  "putanumberonit.i6.why": "4% of 500 is 20; times 2 is 40",
+  "putanumberonit.i7": "How many dollars is the opportunity cost?",
+  "putanumberonit.i7.why": "the best of the others is raking leaves with 105; only one of them could have been done",
+  "putanumberonit.i8": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i8.why": "8 times 16 is 128, less 3 is 125; plus the ticket for 19 is 144",
+  "putanumberonit.i9": "How many dollars of interest are given up?",
+  "putanumberonit.i9.why": "4% of 1,400 is 56; times 3 is 168",
+  "putanumberonit.i10": "How many dollars is the opportunity cost?",
+  "putanumberonit.i10.why": "the best of the others is painting a fence with 90; only one of them could have been done",
+  "putanumberonit.i11": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i11.why": "6 times 20 is 120, less 5 is 115; plus the ticket for 13 is 128",
+  "putanumberonit.i12": "How many dollars of interest are given up?",
+  "putanumberonit.i12.why": "4% of 1,600 is 64; times 3 is 192",
+  "putanumberonit.i13": "How many dollars is the opportunity cost?",
+  "putanumberonit.i13.why": "the best of the others is tuning bikes with 55; only one of them could have been done",
+  "putanumberonit.i14": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i14.why": "3 times 16 is 48, less 12 is 36; plus the ticket for 5 is 41",
+  "putanumberonit.i15": "How many dollars of interest are given up?",
+  "putanumberonit.i15.why": "4% of 500 is 20; times 3 is 60",
+  "putanumberonit.i16": "How many dollars is the opportunity cost?",
+  "putanumberonit.i16.why": "the best of the others is tuning bikes with 110; only one of them could have been done",
+  "putanumberonit.i17": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i17.why": "8 times 15 is 120, less 11 is 109; plus the ticket for 16 is 125",
+  "putanumberonit.i18": "How many dollars of interest are given up?",
+  "putanumberonit.i18.why": "2% of 900 is 18; times 4 is 72",
+  "putanumberonit.i19": "How many dollars is the opportunity cost?",
+  "putanumberonit.i19.why": "the best of the others is selling cakes with 100; only one of them could have been done",
+  "putanumberonit.i20": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i20.why": "7 times 20 is 140, less 3 is 137; plus the ticket for 20 is 157",
+  "putanumberonit.i21": "How many dollars of interest are given up?",
+  "putanumberonit.i21.why": "1% of 1,200 is 12; times 4 is 48",
+  "putanumberonit.i22": "How many dollars is the opportunity cost?",
+  "putanumberonit.i22.why": "the best of the others is tuning bikes with 120; only one of them could have been done",
+  "putanumberonit.i23": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i23.why": "3 times 11 is 33, less 4 is 29; plus the ticket for 21 is 50",
+  "putanumberonit.i24": "How many dollars of interest are given up?",
+  "putanumberonit.i24.why": "2% of 1,800 is 36; times 4 is 144",
+  "putanumberonit.i25": "How many dollars is the opportunity cost?",
+  "putanumberonit.i25.why": "the best of the others is selling cakes with 115; only one of them could have been done",
+  "putanumberonit.i26": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i26.why": "4 times 13 is 52, less 10 is 42; plus the ticket for 24 is 66",
+  "putanumberonit.i27": "How many dollars of interest are given up?",
+  "putanumberonit.i27.why": "2% of 900 is 18; times 3 is 54",
+  "putanumberonit.i28": "How many dollars is the opportunity cost?",
+  "putanumberonit.i28.why": "the best of the others is washing cars with 60; only one of them could have been done",
+  "putanumberonit.i29": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i29.why": "6 times 14 is 84, less 4 is 80; plus the ticket for 17 is 97",
+  "putanumberonit.i30": "How many dollars of interest are given up?",
+  "putanumberonit.i30.why": "3% of 800 is 24; times 3 is 72",
+  "putanumberonit.i31": "How many dollars is the opportunity cost?",
+  "putanumberonit.i31.why": "the best of the others is washing cars with 125; only one of them could have been done",
+  "putanumberonit.i32": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i32.why": "5 times 13 is 65, less 9 is 56; plus the ticket for 26 is 82",
+  "putanumberonit.i33": "How many dollars of interest are given up?",
+  "putanumberonit.i33.why": "1% of 1,500 is 15; times 3 is 45",
+  "putanumberonit.i34": "How many dollars is the opportunity cost?",
+  "putanumberonit.i34.why": "the best of the others is walking dogs with 115; only one of them could have been done",
+  "putanumberonit.i35": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i35.why": "3 times 13 is 39, less 6 is 33; plus the ticket for 14 is 47",
+  "putanumberonit.i36": "How many dollars of interest are given up?",
+  "putanumberonit.i36.why": "3% of 200 is 6; times 2 is 12",
+  "putanumberonit.i37": "How many dollars is the opportunity cost?",
+  "putanumberonit.i37.why": "the best of the others is mowing lawns with 65; only one of them could have been done",
+  "putanumberonit.i38": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i38.why": "7 times 14 is 98, less 6 is 92; plus the ticket for 21 is 113",
+  "putanumberonit.i39": "How many dollars of interest are given up?",
+  "putanumberonit.i39.why": "3% of 1,100 is 33; times 4 is 132",
+  "putanumberonit.i40": "How many dollars is the opportunity cost?",
+  "putanumberonit.i40.why": "the best of the others is washing cars with 125; only one of them could have been done",
+  "putanumberonit.i41": "What does the afternoon cost in all: the ticket and what is given up?",
+  "putanumberonit.i41.why": "8 times 20 is 160, less 6 is 154; plus the ticket for 7 is 161",
+  "putanumberonit.i42": "How many dollars of interest are given up?",
+  "putanumberonit.i42.why": "2% of 1,900 is 38; times 3 is 114",
+  "findtheslip.i1": "What is the cost?",
+  "findtheslip.i1.why": "time with friends was the best other thing",
+  "findtheslip.i2": "What does the theater give up?",
+  "findtheslip.i2.why": "at that hour nobody else would have bought the seat",
+  "findtheslip.i3": "What is given up?",
+  "findtheslip.i3.why": "what they cost is past; what they would bring now counts",
+  "findtheslip.i4": "Which view is fairer?",
+  "findtheslip.i4.why": "both sides belong on the scale",
+  "findtheslip.i5": "What is the cost of the weekend?",
+  "findtheslip.i5.why": "free things can use time that is worth something",
+  "findtheslip.i6": "What is the slip?",
+  "findtheslip.i6.why": "the one she would have done is the cost",
+  "findtheslip.i7": "What does the 40 count today?",
+  "findtheslip.i7.why": "compare only the pool today with the book today",
+  "findtheslip.i8": "What is wrong?",
+  "findtheslip.i8.why": "each choice gives something up; the question is whether it was worth it",
+  "findtheslip.i9": "What did he leave out?",
+  "findtheslip.i9.why": "his year costs the fees and the lost pay; whether it is worth it is another question",
+  "findtheslip.i10": "What should she do with it?",
+  "findtheslip.i10.why": "what is the same both ways cannot decide",
+  "findtheslip.i11": "What is the opportunity cost?",
+  "findtheslip.i11.why": "their day could have mended a road",
+  "findtheslip.i12": "What did she really give up the show for?",
+  "findtheslip.i12.why": "money not spent on one thing is still used for another",
+  "findtheslip.i13": "What is fairer to say?",
+  "findtheslip.i13.why": "nothing came in; the 30 are free for the next best use",
+  "findtheslip.i14": "What is a fair view?",
+  "findtheslip.i14.why": "the 10 are the cost; having it at hand may be worth that to him",
+  "findtheslip.i15": "Which question helps?",
+  "findtheslip.i15.why": "if she likes the line, it may be fine; the point is to ask",
+  "findtheslip.i16": "What does corn cost him in chances?",
+  "findtheslip.i16.why": "one field, one crop; wheat was the best of the others",
+  "findtheslip.i17": "Is the cost the same?",
+  "findtheslip.i17.why": "the same hour is worth different things to different people",
+  "findtheslip.i18": "What does keeping it cost him in a year?",
+  "findtheslip.i18.why": "20% of 300 is 60, less the 3 he gets; having a reserve may still be worth 57 to him",
+  "findtheslip.i19": "What did it cost?",
+  "findtheslip.i19.why": "the console was paid before",
+  "findtheslip.i20": "What is the cost of the roof?",
+  "findtheslip.i20.why": "a needed thing also has something that is given up",
+  "findtheslip.i21": "What does this overlook?",
+  "findtheslip.i21.why": "that is why choosing has a cost",
+  "findtheslip.i22": "Which statement is best?",
+  "findtheslip.i22.why": "the walk can be a cost for one and a joy for another",
+  "findtheslip.i23": "What is the slip?",
+  "findtheslip.i23.why": "only what comes next can be chosen",
+  "findtheslip.i24": "When would renting have been ahead in dollars?",
+  "findtheslip.i24.why": "8 times 10 is 80; but she would still own the guitar as well"
+ }
+}

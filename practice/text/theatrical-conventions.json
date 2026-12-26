@@ -1,0 +1,156 @@
+{
+ "title": "Theater conventions",
+ "intro": "You are learning the silent agreements between stage and audience, and how you can make one of your own.",
+ "errors": {
+  "takes-an-order-for-a-custom": {
+   "means": "Both shape what you see, so they are easy to confuse.",
+   "next": "Ask: does it hold for this play only?"
+  },
+  "takes-the-story-for-the-rule": {
+   "means": "You may be staying inside the story.",
+   "next": "Ask: does it happen to the characters, or between stage and audience?"
+  },
+  "mixes-up-near-ones": {
+   "means": "You chose a neighbor of the right one. You may know the family but not the difference.",
+   "next": "Say in one sentence what sets the two apart."
+  },
+  "mixes-up-who-hears": {
+   "means": "You may be thinking of the actors, not of the characters.",
+   "next": "Ask of each character: do they react to it?"
+  }
+ },
+ "tasks": {
+  "what-kind-of-thing-is-it": {
+   "title": "What kind of thing?",
+   "about": "This checks that you can tell a convention from a stage direction and from an event."
+  },
+  "name-the-convention": {
+   "title": "Name it",
+   "about": "This checks that you know the names of conventions."
+  },
+  "who-hears-it": {
+   "title": "Who hears it?",
+   "about": "This checks that you can work out who hears a line."
+  },
+  "a-storm-from-nearly-nothing": {
+   "title": "A storm from nearly nothing",
+   "materials": "{t}; paper; a watcher if you like, or a phone to film yourself",
+   "setup": "Show this: {e}.\nUse only this: {t}.",
+   "say": "Write the agreement in one sentence: “When we do ..., it means ...” Show it once without a word of explanation. Ask the watcher what they saw, or look at your film after an hour. Then show it again in a short scene of six lines; now it should be read at once. Break your own convention once on purpose: what happens? Write which sign did the most work.",
+   "watch": [
+    {
+     "see": "If the watcher sees something else:",
+     "means": "The sign is not clear yet.",
+     "next": "Change one thing, such as speed or height."
+    },
+    {
+     "see": "If you explain it in words:",
+     "means": "Then it is a narrator, which is also a convention.",
+     "next": "Try it once without."
+    },
+    {
+     "see": "If the sign means two things:",
+     "means": "An agreement needs one meaning.",
+     "next": "Choose another sign for the second."
+    },
+    {
+     "see": "If it looks childish to you:",
+     "means": "Big theaters use a cloth for the sea too.",
+     "next": "Do it seriously and slowly."
+    }
+   ],
+   "safety": "Stand on the floor, not on the table or chair. Keep cloth away from necks, lamps and flames."
+  }
+ },
+ "lines": {
+  "thkind": "What is this: a convention, a stage direction or an event in the story? Tap one. Then tap the check mark.",
+  "thkind.c": "An agreement about how the audience takes it.",
+  "thkind.d": "The script tells the actors or the crew what to do.",
+  "thkind.e": "It happens to the people in the play.",
+  "th": "What is this called? Tap one. Then tap the check mark.",
+  "th.flip": "Which description fits this term? Tap one. Then tap the check mark.",
+  "th.why": "The term names just this.",
+  "th.p1": "Only we in the audience are let in.",
+  "th.p2": "Being alone is the point.",
+  "th.p3": "It differs from a soliloquy, since others may be there.",
+  "th.p4": "Lines go back and forth.",
+  "th.p5": "It is known from ancient Greek plays.",
+  "th.p6": "This one stands between the story and the audience.",
+  "th.p7": "We know, and they do not.",
+  "th.p8": "This is the audience’s half of the agreement.",
+  "th.p9": "It is a living picture.",
+  "th.p10": "It often marks the end of a scene.",
+  "th.p11": "The wall is not there, yet we see it.",
+  "th.p12": "The parts are laid down by one actor and taken up again.",
+  "th.p13": "Another hat makes another person.",
+  "th.p14": "Light or music often marks the jump.",
+  "th.p15": "You often notice it only later.",
+  "th.p16": "The start “pro-” means before.",
+  "th.p17": "The start “epi-” means added on.",
+  "th.p18": "The others are fooled and we are not.",
+  "hear.i1": "Who learns these thoughts? Tap one. Then tap the check mark.",
+  "hear.i1.why": "A soliloquy lets us in; nobody else is there.",
+  "hear.i2": "Who hears Mara read it? Tap one. Then tap the check mark.",
+  "hear.i2.why": "The listener in hiding hears it, and we know that.",
+  "hear.i3": "Who does not know about the swap? Tap one. Then tap the check mark.",
+  "hear.i3.why": "Dramatic irony: we know more than the person on stage.",
+  "hear.i4": "Who hears the sentence about the key? Tap one. Then tap the check mark.",
+  "hear.i4.why": "An aside is for the audience.",
+  "hear.i5": "Who hears it? Tap one. Then tap the check mark.",
+  "hear.i5.why": "A stage whisper reaches the person meant, and us.",
+  "hear.i6": "Who hears Ilya read it? Tap one. Then tap the check mark.",
+  "hear.i6.why": "The listener in hiding hears it, and we know that.",
+  "hear.i7": "Who hears the narrator? Tap one. Then tap the check mark.",
+  "hear.i7.why": "The narrator stands outside the story here.",
+  "hear.i8": "Who learns these thoughts? Tap one. Then tap the check mark.",
+  "hear.i8.why": "A soliloquy lets us in; nobody else is there.",
+  "hear.i9": "Who does not know about the swap? Tap one. Then tap the check mark.",
+  "hear.i9.why": "Dramatic irony: we know more than the person on stage.",
+  "hear.i10": "Who hears the narrator? Tap one. Then tap the check mark.",
+  "hear.i10.why": "The narrator stands outside the story here.",
+  "hear.i11": "Who hears the sentence about the key? Tap one. Then tap the check mark.",
+  "hear.i11.why": "An aside is for the audience.",
+  "hear.i12": "Who learns these thoughts? Tap one. Then tap the check mark.",
+  "hear.i12.why": "A soliloquy lets us in; nobody else is there.",
+  "hear.i13": "Who does not know about the swap? Tap one. Then tap the check mark.",
+  "hear.i13.why": "Dramatic irony: we know more than the person on stage.",
+  "hear.i14": "Who hears the sentence about the key? Tap one. Then tap the check mark.",
+  "hear.i14.why": "An aside is for the audience.",
+  "hear.i15": "Who hears it? Tap one. Then tap the check mark.",
+  "hear.i15.why": "A stage whisper reaches the person meant, and us.",
+  "hear.i16": "Who hears Hugo read it? Tap one. Then tap the check mark.",
+  "hear.i16.why": "The listener in hiding hears it, and we know that.",
+  "hear.i17": "Who hears the narrator? Tap one. Then tap the check mark.",
+  "hear.i17.why": "The narrator stands outside the story here.",
+  "hear.i18": "Who learns these thoughts? Tap one. Then tap the check mark.",
+  "hear.i18.why": "A soliloquy lets us in; nobody else is there.",
+  "hear.i19": "Who hears it? Tap one. Then tap the check mark.",
+  "hear.i19.why": "A stage whisper reaches the person meant, and us.",
+  "hear.i20": "Who does not know about the swap? Tap one. Then tap the check mark.",
+  "hear.i20.why": "Dramatic irony: we know more than the person on stage.",
+  "hear.i21": "Who knows what it said? Tap one. Then tap the check mark.",
+  "hear.i21.why": "No one reads it aloud or shows it, so we are left out too.",
+  "hear.i22": "Who knows what was said? Tap one. Then tap the check mark.",
+  "hear.i22.why": "The play keeps this secret from us.",
+  "hear.i23": "Who hears both sides of the talk? Tap one. Then tap the check mark.",
+  "hear.i23.why": "We hear one side and must guess the other.",
+  "hear.i24": "Who has seen it arrive? Tap one. Then tap the check mark.",
+  "hear.i24.why": "No character is there, but we are.",
+  "hear.i25": "Who has heard the name? Tap one. Then tap the check mark.",
+  "hear.i25.why": "Selma is awake and near, and we hear it too.",
+  "hear.i26": "Who knows who is coming? Tap one. Then tap the check mark.",
+  "hear.i26.why": "We see her look, not what she sees.",
+  "hear.i27": "Who has been warned? Tap one. Then tap the check mark.",
+  "hear.i27.why": "The sailors do not react, so they have not heard it.",
+  "hear.i28": "Who is fooled? Tap one. Then tap the check mark.",
+  "hear.i28.why": "We know the plan, and Jan does not.",
+  "hear.i29": "Who knows the name now? Tap one. Then tap the check mark.",
+  "hear.i29.why": "The name was not spoken, so we must wait.",
+  "hear.i30": "Who hears him? Tap one. Then tap the check mark.",
+  "hear.i30.why": "The speech is meant for the crowd, and we hear all of it.",
+  "hear.i31": "Who listens in? Tap one. Then tap the check mark.",
+  "hear.i31.why": "She can hear it where she stands, and so can we.",
+  "hear.i32": "Who knows what is in it? Tap one. Then tap the check mark.",
+  "hear.i32.why": "The letter is still closed, and we have not seen it."
+ }
+}

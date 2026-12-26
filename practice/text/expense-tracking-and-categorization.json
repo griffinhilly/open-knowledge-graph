@@ -1,0 +1,229 @@
+{
+ "title": "Keeping track of spending",
+ "intro": "You are learning to write down what was really spent. Then you check the record against the wallet.",
+ "errors": {
+  "recordplanorgu-as-r": {
+   "means": "You may take any number for a fact.",
+   "next": "Has it been paid already, and is there a number?"
+  },
+  "recordplanorgu-as-p": {
+   "means": "You may mix up looking back and looking ahead.",
+   "next": "Is it over, or is it still to come?"
+  },
+  "recordplanorgu-as-g": {
+   "means": "You may doubt a line because it sounds everyday.",
+   "next": "Did somebody write it down?"
+  },
+  "whatiswrongwit-as-k": {
+   "means": "You may know what is meant and fill it in yourself.",
+   "next": "If you can tell when, how much and what for, the line is enough."
+  },
+  "whatiswrongwit-as-a": {
+   "means": "You may have read past the number.",
+   "next": "Try to add the line up."
+  },
+  "whatiswrongwit-as-w": {
+   "means": "You may expect a longer text.",
+   "next": "In two months, which category would it be?"
+  },
+  "forgets-what-came-in": {
+   "means": "You may look at the start and the end only.",
+   "next": "Start plus what came in: that much could be spent."
+  },
+  "gives-the-list-sum": {
+   "means": "You may have stopped at the first sum.",
+   "next": "Compare the list with what really went."
+  },
+  "gives-what-really-went": {
+   "means": "You may have stopped one step early.",
+   "next": "Take away what the list explains."
+  },
+  "adds-the-list": {
+   "means": "You may have lost the direction.",
+   "next": "Written costs explain a part of what is gone."
+  },
+  "gives-what-is-left": {
+   "means": "You may have answered another question.",
+   "next": "The gap is what nobody wrote down."
+  },
+  "slips-in-the-sum": {
+   "means": "You may have slipped in adding.",
+   "next": "Add once more in another order."
+  },
+  "counts-the-lines": {
+   "means": "You may take each line for one.",
+   "next": "Read the numbers at the side."
+  },
+  "adds-instead": {
+   "means": "You may have read more as plus.",
+   "next": "How much would the shorter bar need to catch up?"
+  },
+  "reads-one-bar": {
+   "means": "You may have stopped early.",
+   "next": "Read every bar the question names."
+  },
+  "leaves-a-bar-out": {
+   "means": "You may have lost count.",
+   "next": "Write each number down first."
+  },
+  "reads-the-wrong-bar": {
+   "means": "You may have looked one place off.",
+   "next": "Put a finger on the name."
+  },
+  "one-line-off": {
+   "means": "You may have read the scale one step off.",
+   "next": "Go across from the top of the bar."
+  }
+ },
+ "tasks": {
+  "record-plan-or-guess": {
+   "title": "Record, plan or guess?",
+   "about": "This checks that you can tell a record, a plan and a guess apart."
+  },
+  "what-is-wrong-with-the-line": {
+   "title": "What is wrong with the line?",
+   "about": "This checks that you can see what is missing in a record."
+  },
+  "find-the-gap": {
+   "title": "Find the gap",
+   "about": "This checks that you can find the gap between the record and the wallet."
+  },
+  "read-the-month": {
+   "title": "Read the month",
+   "about": "This checks that you can read sums and differences from a chart of costs."
+  },
+  "a-record-somebody-would-keep": {
+   "title": "A record somebody would keep",
+   "materials": "Paper, pencil and a ruler, or a spreadsheet.",
+   "setup": "Invented:\n{w}",
+   "say": "1. Draw the form. Which columns are needed, and which are not?\n2. Fill in five invented lines. Make one a refund or a rare cost.\n3. Choose at most seven categories. Does each line fit in just one?\n4. Write when it is filled in, and how long that takes.\n5. Write how a mistake would show.\n6. Compare:\n{h}",
+   "watch": [
+    {
+     "see": "If your form has more than six columns:",
+     "means": "A record with much to fill in is soon given up.",
+     "next": "Strike each column that answers no question."
+    },
+    {
+     "see": "If one line fits in two categories:",
+     "means": "The categories overlap.",
+     "next": "Write one rule, for example: food at work counts as food."
+    },
+    {
+     "see": "If “other” is the largest category:",
+     "means": "It hides what you wanted to see.",
+     "next": "Split it."
+    },
+    {
+     "see": "If nothing would show a mistake:",
+     "means": "A slip then stays forever.",
+     "next": "Add a check: start plus in less out."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Bo pays almost everything with a card and hates writing": "Bo pays almost everything with a card and hates writing.",
+    "the statement does the writing; Bo only names the category once a week": "The statement does the writing.\nBo only names the category once a week.",
+    "Sila sells cakes at the market and is paid in cash": "Sila sells cakes at the market and is paid in cash.",
+    "a small book in the cash box; two columns, in and out; the box is counted every evening": "A small book in the cash box.\nTwo columns, in and out.\nThe box is counted every evening.",
+    "three friends share an apartment and take turns buying food": "Three friends share an apartment and take turns buying food.",
+    "one sheet on the fridge with name, day, amount, what for; settled on the first of the month": "One sheet on the fridge with name, day, amount, what for.\nSettled on the first of the month.",
+    "Mr. Novak has a small pension and forgets the yearly bills": "Mr. Novak has a small pension and forgets the yearly bills.",
+    "one page for each month; the rare bills are written into the coming months at once": "One page for each month.\nThe rare bills are written into the coming months at once."
+   }
+  }
+ },
+ "lines": {
+  "recordplanorgu": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "recordplanorgu.r": "It says what was really paid, on a day that is over.",
+  "recordplanorgu.p": "It says what is meant to happen. It is not over yet.",
+  "recordplanorgu.g": "It talks about the past or about a habit without having counted.",
+  "whatiswrongwit": "Somebody looks at this line in two months; what is the matter? Tap one. Then tap the check mark.",
+  "whatiswrongwit.k": "Day, amount and use are there.",
+  "whatiswrongwit.a": "Without a clear number nothing can be added up.",
+  "whatiswrongwit.w": "The number is there, but it cannot be put into any category.",
+  "findthegap.i1": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i1.why": "40 plus 39 is 79.\n30 are left, so 49 went.\nThe list explains 45.\n4 are missing.",
+  "findthegap.i2": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i2.why": "35 plus 45 is 80.\n17 and 5 and 22 are 44.\n80 less 44 is 36.",
+  "findthegap.i3": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i3.why": "23 plus 48 is 71.\n30 are left, so 41 went.\nThe list explains 34.\n7 are missing.",
+  "findthegap.i4": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i4.why": "53 plus 16 is 69.\n21 and 6 and 22 are 49.\n69 less 49 is 20.",
+  "findthegap.i5": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i5.why": "25 plus 41 is 66.\n4 are left, so 62 went.\nThe list explains 55.\n7 are missing.",
+  "findthegap.i6": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i6.why": "72 plus 24 is 96.\n4 and 19 and 22 are 45.\n96 less 45 is 51.",
+  "findthegap.i7": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i7.why": "28 plus 85 is 113.\n27 are left, so 86 went.\nThe list explains 72.\n14 are missing.",
+  "findthegap.i8": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i8.why": "34 plus 23 is 57.\n18 and 9 and 7 are 34.\n57 less 34 is 23.",
+  "findthegap.i9": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i9.why": "56 plus 39 is 95.\n40 are left, so 55 went.\nThe list explains 43.\n12 are missing.",
+  "findthegap.i10": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i10.why": "59 plus 40 is 99.\n19 and 13 and 6 are 38.\n99 less 38 is 61.",
+  "findthegap.i11": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i11.why": "26 plus 30 is 56.\n12 are left, so 44 went.\nThe list explains 29.\n15 are missing.",
+  "findthegap.i12": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i12.why": "74 plus 30 is 104.\n6 and 12 and 5 are 23.\n104 less 23 is 81.",
+  "findthegap.i13": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i13.why": "24 plus 53 is 77.\n40 are left, so 37 went.\nThe list explains 29.\n8 are missing.",
+  "findthegap.i14": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i14.why": "49 plus 50 is 99.\n13 and 20 and 10 are 43.\n99 less 43 is 56.",
+  "findthegap.i15": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i15.why": "35 plus 77 is 112.\n47 are left, so 65 went.\nThe list explains 56.\n9 are missing.",
+  "findthegap.i16": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i16.why": "62 plus 52 is 114.\n13 and 11 and 13 are 37.\n114 less 37 is 77.",
+  "findthegap.i17": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i17.why": "24 plus 46 is 70.\n4 are left, so 66 went.\nThe list explains 60.\n6 are missing.",
+  "findthegap.i18": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i18.why": "50 plus 25 is 75.\n15 and 12 and 22 are 49.\n75 less 49 is 26.",
+  "findthegap.i19": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i19.why": "41 plus 27 is 68.\n7 are left, so 61 went.\nThe list explains 53.\n8 are missing.",
+  "findthegap.i20": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i20.why": "57 plus 29 is 86.\n4 and 8 and 5 are 17.\n86 less 17 is 69.",
+  "findthegap.i21": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i21.why": "26 plus 48 is 74.\n25 are left, so 49 went.\nThe list explains 36.\n13 are missing.",
+  "findthegap.i22": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i22.why": "42 plus 34 is 76.\n12 and 11 and 4 are 27.\n76 less 27 is 49.",
+  "findthegap.i23": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i23.why": "49 plus 36 is 85.\n5 are left, so 80 went.\nThe list explains 67.\n13 are missing.",
+  "findthegap.i24": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i24.why": "38 plus 31 is 69.\n18 and 11 and 20 are 49.\n69 less 49 is 20.",
+  "findthegap.i25": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i25.why": "29 plus 51 is 80.\n15 are left, so 65 went.\nThe list explains 57.\n8 are missing.",
+  "findthegap.i26": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i26.why": "57 plus 27 is 84.\n10 and 7 and 7 are 24.\n84 less 24 is 60.",
+  "findthegap.i27": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i27.why": "52 plus 57 is 109.\n72 are left, so 37 went.\nThe list explains 30.\n7 are missing.",
+  "findthegap.i28": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i28.why": "71 plus 17 is 88.\n18 and 17 and 14 are 49.\n88 less 49 is 39.",
+  "findthegap.i29": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i29.why": "50 plus 20 is 70.\n19 are left, so 51 went.\nThe list explains 38.\n13 are missing.",
+  "findthegap.i30": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i30.why": "80 plus 18 is 98.\n20 and 15 and 22 are 57.\n98 less 57 is 41.",
+  "findthegap.i31": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i31.why": "57 plus 38 is 95.\n49 are left, so 46 went.\nThe list explains 38.\n8 are missing.",
+  "findthegap.i32": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i32.why": "72 plus 17 is 89.\n21 and 7 and 12 are 40.\n89 less 40 is 49.",
+  "findthegap.i33": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i33.why": "56 plus 83 is 139.\n75 are left, so 64 went.\nThe list explains 56.\n8 are missing.",
+  "findthegap.i34": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i34.why": "73 plus 57 is 130.\n14 and 7 and 20 are 41.\n130 less 41 is 89.",
+  "findthegap.i35": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i35.why": "56 plus 20 is 76.\n12 are left, so 64 went.\nThe list explains 53.\n11 are missing.",
+  "findthegap.i36": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i36.why": "63 plus 44 is 107.\n8 and 4 and 11 are 23.\n107 less 23 is 84.",
+  "findthegap.i37": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i37.why": "60 plus 79 is 139.\n86 are left, so 53 went.\nThe list explains 49.\n4 are missing.",
+  "findthegap.i38": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i38.why": "37 plus 35 is 72.\n8 and 21 and 22 are 51.\n72 less 51 is 21.",
+  "findthegap.i39": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i39.why": "45 plus 41 is 86.\n28 are left, so 58 went.\nThe list explains 44.\n14 are missing.",
+  "findthegap.i40": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i40.why": "66 plus 30 is 96.\n16 and 21 and 5 are 42.\n96 less 42 is 54.",
+  "findthegap.i41": "How many dollars are missing from the list? Tap one. Then tap the check mark.",
+  "findthegap.i41.why": "33 plus 26 is 59.\n3 are left, so 56 went.\nThe list explains 44.\n12 are missing.",
+  "findthegap.i42": "How many dollars should be in the wallet now? Tap one. Then tap the check mark.",
+  "findthegap.i42.why": "35 plus 14 is 49.\n22 and 14 and 8 are 44.\n49 less 44 is 5."
+ }
+}

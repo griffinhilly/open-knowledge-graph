@@ -1,0 +1,782 @@
+{
+ "topic": "sealant-selection-and-application-basics",
+ "learner": "self",
+ "understand": {
+  "age": "every sealant ages; the way it fails tells you why",
+  "edge": "let go at one edge: the surface was dirty, damp or still had old caulk on it",
+  "middle": "torn down the middle: the joint moved more than the bead could stretch, or the bead was too stiff or too thin",
+  "price": "price per year, with the work counted, says more than the price on the tube",
+  "prep": "old bead out, clean, dry: that is most of the job, and in an old home a test for lead and asbestos comes before it",
+  "who": "you look, date, compare and work out; blades, solvents and real sealant are for a grown-up"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads a failed joint and names the kind of failure"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "explains a failure or finds the gap in a plan"
+  },
+  "cost": {
+   "claim": "produce",
+   "does": "works out the cost for each year or unit"
+  },
+  "log": {
+   "claim": "transfer",
+   "does": "keeps a joint log and predicts the next check"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-did-it-fail",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fail",
+    "groups": {
+     "e": "it let go at an edge",
+     "m": "it tore in the middle",
+     "k": "it still works: note the date"
+    },
+    "items": [
+     {
+      "t": "You see a dark line between bead and tile. The bead itself is whole.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The bead lifts off the tub like a ribbon and hangs on the wall side.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A strip of paper slides in between sealant and window frame.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The new bead was laid on soap film. Now it peels off the sink in one piece.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Water runs in behind the bead at the brick. The bead stretches and does not break.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The bead came off the metal with a layer of dust on its back.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It was laid on a damp joint. A week later one side curls up.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The old bead under the new one came loose from the tile and took the new one along.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The bead is clean and stretchy, but you can look under it from the counter side.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "One side never touched the wood, because nobody smoothed the bead.",
+      "g": "e",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A split runs along the center. Both edges sit tight.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The bead has pulled as thin as skin in the middle and has holes there.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "In winter the joint opens, and the bead rips along its center line.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The sealant has turned hard as plastic and shows cross cracks. The edges still hold.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A joint as wide as a thumb was filled with a thin film. It has torn open.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Stiff trim caulk was used between metal and brick. It broke in two halves, one stuck to each side.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The bead looks like a zipper: both sides hold, and there is a gap between them.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The deck moved in a storm. The sealant tore, and each side kept a strip.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The bead was squeezed and stretched for years and now has a long tear in its center.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Small bubbles from the first day have joined into a long hole inside the bead.",
+      "g": "m",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "k": "waits-too-long"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The bead has turned a little yellow. It is soft, and both edges sit tight.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The bead is wavy, because somebody had an unsteady hand. No gap at either side.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "It is six years old, stretches under a fingertip and holds on both sides.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A drop of paint sits on the bead. Edges and middle are whole.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Dust lies on it. After a wipe it is smooth from edge to edge.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "One end is thicker than the other. Water runs off at both ends.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The bead is gray, and the tile is white. No crack, no gap.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A dark spot on top wipes off with soap and does not come back.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "It gives when the door slams and goes back to its shape.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The log says: checked last spring, no change to the photo this spring.",
+      "g": "k",
+      "e": {
+       "e": "too-careful",
+       "m": "too-careful"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-gap",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "gap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A bead tore in the middle after one winter. The owner buys the same tube again.",
+      "a": "It tears again, since the joint still moves as much",
+      "no": {
+       "It holds, because it is new": "goes-by-the-look",
+       "It holds, because the joint is used to it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A bead peeled off the tile in one strip, with soap film on its back.",
+      "a": "The cleaning",
+      "no": {
+       "The stretch of the sealant": "mixes-up-near-ones",
+       "The color of the sealant": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Tube A: 6 dollars, lasts about 5 years. Tube B: 14 dollars, lasts about 20 years.",
+      "a": "Tube B",
+      "no": {
+       "Tube A, it is 8 dollars cheaper": "goes-by-price",
+       "Both cost the same for each year": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A worker charges 90 dollars for the work, whatever tube you choose. A: 6 dollars, 5 years. B: 14 dollars, 20 years.",
+      "a": "19.20 dollars",
+      "no": {
+       "1.20 dollars": "wrong-number",
+       "96 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The same job with tube B: 90 dollars for the work and 14 for the tube, for 20 years.",
+      "a": "5.20 dollars",
+      "no": {
+       "0.70 dollars": "wrong-number",
+       "104 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A plan: “Buy the tube, lay the bead, take out the old bead, clean.”",
+      "a": "The order",
+      "no": {
+       "The number of steps is too small to be true": "does-not-know-it-yet",
+       "Buying the tube is not needed": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A home from 1949. The plan says: “Scrape out the old window sealant on Saturday.”",
+      "a": "A test for lead and asbestos",
+      "no": {
+       "A sharper scraper": "does-too-much",
+       "A cheaper tube of sealant": "goes-by-price"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Somebody wipes the joint with rubbing alcohol while a gas flame burns in the same room.",
+      "a": "The fumes can catch fire at the flame",
+      "no": {
+       "The joint gets too clean": "does-not-know-it-yet",
+       "The joint dries too slowly": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Silicone lasts 20 years. So I need not look at it for 20 years.”",
+      "a": "20 years is a guess for good conditions",
+      "no": {
+       "Silicone never lasts so long": "does-not-know-it-yet",
+       "Nobody can see a failure": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two photos of one joint, a year apart. In the second, a dark line runs along the tile.",
+      "a": "That the gap is new",
+      "no": {
+       "That the tile is made of poor material": "jumps-to-the-end",
+       "Which brand was used": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The bead under the window has failed. The one over it is whole. Water stains show below.",
+      "a": "Find out where the water gets in",
+      "no": {
+       "Seal every joint at once": "more-is-better",
+       "Paint over the stains": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Three kinds of tubes are on sale. The label of one has lost its text.",
+      "a": "You cannot check use, time and danger",
+      "no": {
+       "It must be dried up inside": "does-not-know-it-yet",
+       "It would be too cheap": "goes-by-price"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A tester presses a bead with a fingertip. It dents and comes back. Both edges are tight.",
+      "a": "“Holds; look again in a year”",
+      "no": {
+       "“Soft: replace it”": "too-careful",
+       "“Never check again”": "waits-too-long"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A corner bead looks torn in the middle, but the split wipes off with a cloth.",
+      "a": "A line of dirt",
+      "no": {
+       "A tear that has healed by itself overnight": "does-not-know-it-yet",
+       "A sign of too much movement": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The tub is empty when the bead is laid. When it is full, the tub sinks a little.",
+      "a": "So the joint is at its widest",
+      "no": {
+       "So the sealant gets wet and hardens much faster": "does-not-know-it-yet",
+       "So that the tub is clean": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Bathroom sealant is black with mold under its surface. Cleaning does nothing.",
+      "a": "Damp has got into or behind it",
+      "no": {
+       "The tile was the wrong color for it": "goes-by-the-look",
+       "It needs a coat of paint on top": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You compare two jobs: same tube, same day. One joint was dried for a day, one for ten minutes.",
+      "a": "The drying time",
+      "no": {
+       "The brand of the sealant and its price": "does-not-know-it-yet",
+       "The width of the joint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A joint has been resealed in 2021, 2023 and 2025, each time at the same spot.",
+      "a": "Something there keeps breaking it",
+      "no": {
+       "A bead lasts two years": "old-rule",
+       "The bead was too pretty": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The joint gets a tube “for indoor trim” although it sits outside in rain and sun.",
+      "a": "Reading where it may be used",
+      "no": {
+       "Asking how much the tube weighs when full": "does-not-know-it-yet",
+       "Shaking the tube": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Lee says: “It leaked, so the sealant was bad.”",
+      "a": "Dust on the back of the bead",
+      "no": {
+       "A label with a very well-known brand name on it": "goes-by-the-look",
+       "A high price on the bill": "goes-by-price"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You are 12 and see a gap at the tub.",
+      "a": "A dated photo with a coin for size",
+      "no": {
+       "Pushing toothpaste into the gap as a quick seal": "treats-the-sign",
+       "Pulling the whole bead out": "does-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A grown-up has 15 feet of joint. A tube covers 24 feet at that width.",
+      "a": "62.5 percent",
+      "no": {
+       "160 percent of one tube, so nearly two": "wrong-number",
+       "15 percent of the tube": "wrong-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An opened tube lies in the garage for two years. A plug has formed in its tip.",
+      "a": "Test it on scrap, or buy a new one",
+      "no": {
+       "Surely yes, because sealant in a tube never ages": "old-rule",
+       "Surely, if it was a costly one": "goes-by-price"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A sealed joint fails after 3 years. The tube says “25-year”.",
+      "a": "The surface was not ready",
+      "no": {
+       "The tube counts a year as eight times shorter": "does-not-know-it-yet",
+       "The joint was too clean": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "price-for-one",
+   "can": "cost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "price"
+    ]
+   }
+  },
+  {
+   "id": "joint-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "log": "May 2024: smooth, both edges tight. May 2025: a dark line, 2 inches long, at the tile. May 2026: the line is 7 inches long",
+      "key": "it lets go at the tile edge, and the gap grew by 5 inches in a year. A grown-up plans the renewal now: old bead out, clean, dry, new bead"
+     },
+     {
+      "log": "October: whole. January: split in the center, 1/8 inch wide. July: split closed, still there",
+      "key": "torn in the middle by winter movement. The joint opens in the cold. It needs a kind that stretches more"
+     },
+     {
+      "log": "2023: a little yellow. 2024: a little yellow. 2025: a little yellow, springy, edges tight",
+      "key": "it holds. The color says nothing. Look again in a year"
+     },
+     {
+      "log": "March: new bead over the old one. June: bubbles. September: both beads hang loose from the tub",
+      "key": "it lets go at the tub edge, because the old bead was left in. Next time the old one comes out first"
+     }
+    ]
+   },
+   "materials": "paper and a pencil; a ruler if you like",
+   "setup": "here are three entries from a log for one joint: {log}",
+   "ask": "draw the joint for each entry, seen from the front and cut through | name the kind of failure, or write “holds” | write the next entry: date, what to look at, who does what | compare: {key}",
+   "watch": [
+    {
+     "see": "If your drawing shows where the gap is",
+     "means": "Edge or middle can be told at a glance.",
+     "next": "Add an arrow for the way of the water."
+    },
+    {
+     "see": "If you wrote “bad sealant”",
+     "means": "The entries do not show that.",
+     "next": "Write what gave way: an edge or the middle."
+    },
+    {
+     "see": "If your next entry has a date and a person",
+     "means": "The plan can be kept.",
+     "next": "Add what would make you act sooner."
+    },
+    {
+     "see": "If you want to tear out the yellow one",
+     "means": "Age and color are reasons to look.",
+     "next": "Ask: does it hold on both sides?"
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | at a real joint you look and take photos; blades, alcohol and sealant are for a grown-up"
+  }
+ ],
+ "left_out": {
+  "choosing the tube by water, paint and movement": "in caulk-selection-and-application",
+  "outside walls": "in exterior-caulking-and-sealant-maintenance"
+ },
+ "lines": {
+  "fail": "Somebody describes a sealant joint. What is going on?",
+  "fail.e": "the bead is whole, but it no longer holds on to one side",
+  "fail.m": "both edges hold, and the bead itself gave way",
+  "fail.k": "both edges hold and nothing is torn; looks alone do not make it fail",
+  "fail.w1": "the line is a gap at the tile",
+  "fail.w2": "it holds on one side only",
+  "fail.w3": "paper needs a gap, and the gap is at the frame",
+  "fail.w4": "soap kept it from sticking",
+  "fail.w5": "the brick side has let go",
+  "fail.w6": "it stuck to dust and not to metal",
+  "fail.w7": "damp kept it from sticking",
+  "fail.w8": "the old edge let go, and the new bead hung on it",
+  "fail.w9": "there is a gap at the counter",
+  "fail.w10": "no contact, no hold",
+  "fail.w11": "the material tore, and its hold is fine",
+  "fail.w12": "it stretched too far",
+  "fail.w13": "the parts shrink in the cold, and the gap gets wider than the bead can follow",
+  "fail.w14": "with age it lost its stretch",
+  "fail.w15": "a thin film has too little to stretch",
+  "fail.w16": "both halves still stick, so the stiff middle was the weak part",
+  "fail.w17": "the gap is inside the bead",
+  "fail.w18": "movement was stronger than the bead",
+  "fail.w19": "each move wears it out a little",
+  "fail.w20": "the hole runs through the material",
+  "fail.w21": "color is no failure",
+  "fail.w22": "ugly is not leaky",
+  "fail.w23": "age is a reason to look, not to rip it out",
+  "fail.w24": "paint does not hurt the seal",
+  "fail.w25": "dust on top says nothing about the hold",
+  "fail.w26": "it is uneven and still does its job",
+  "fail.w27": "a matter of taste",
+  "fail.w28": "dirt on the surface",
+  "fail.w29": "that is what a flexible bead should do",
+  "fail.w30": "the same picture a year later is good news",
+  "gap.i1": "What will probably happen?",
+  "gap.i1.why": "the joint still moves as much; it needs a kind that stretches more",
+  "gap.i2": "What has to change next time?",
+  "gap.i2.why": "soap was between bead and tile; a stretchier kind would peel too",
+  "gap.i3": "Which costs less for each year of use?",
+  "gap.i3.why": "6 / 5 = 1.20 dollars a year, 14 / 20 = 0.70 dollars a year",
+  "gap.i4": "What does A cost for each year, work counted?",
+  "gap.i4.why": "90 + 6 = 96, and 96 / 5 = 19.20",
+  "gap.i5": "What is that for each year?",
+  "gap.i5.why": "90 + 14 = 104, and 104 / 20 = 5.20",
+  "gap.i6": "What is wrong with it?",
+  "gap.i6.why": "the old bead comes out and the joint is cleaned before the new one goes in",
+  "gap.i7": "What is missing?",
+  "gap.i7.why": "both can sit in old paint, putty and caulk, and nobody can see them",
+  "gap.i8": "What is the danger?",
+  "gap.i8.why": "rubbing alcohol burns easily; it is a grown-up's job, with fresh air and no flame near",
+  "gap.i9": "What is wrong with that?",
+  "gap.i9.why": "movement, dirt and a bad start shorten its life; a look each year finds it early",
+  "gap.i10": "What do the photos show that one photo cannot?",
+  "gap.i10.why": "one picture shows a state, two show a change",
+  "gap.i11": "What comes first in the plan?",
+  "gap.i11.why": "water may run in high up and come out low; a grown-up follows its way",
+  "gap.i12": "Why leave that one?",
+  "gap.i12.why": "place of use, waiting time and warnings all stand on the label",
+  "gap.i13": "What should the log say?",
+  "gap.i13.why": "soft and springy is what a sealant should be",
+  "gap.i14": "What was it?",
+  "gap.i14.why": "look twice before you name a failure",
+  "gap.i15": "Why do some plumbers fill the tub before sealing?",
+  "gap.i15.why": "a bead laid in a wide joint is only squeezed later and not torn",
+  "gap.i16": "What does that suggest?",
+  "gap.i16.why": "mold behind a clear bead cannot be reached; bead and cause both need work",
+  "gap.i17": "What does this test tell you about?",
+  "gap.i17.why": "only one thing differs, so a difference in the result comes from that",
+  "gap.i18": "What does the log tell you?",
+  "gap.i18.why": "a pattern points to movement or water, and that has to be found",
+  "gap.i19": "What was skipped?",
+  "gap.i19.why": "the line “where to use” rules a tube in or out",
+  "gap.i20": "Which finding would speak against that?",
+  "gap.i20.why": "dust on the back means that the surface was not clean, so the tube is not to blame",
+  "gap.i21": "What is a real help?",
+  "gap.i21.why": "the photo shows size and change; pulling lets water in at once",
+  "gap.i22": "What share of the tube is needed?",
+  "gap.i22.why": "15 / 24 = 0.625",
+  "gap.i23": "What is the honest answer to “Is it still good?”",
+  "gap.i23.why": "many labels name a date; old sealant may never set",
+  "gap.i24": "What might still be true?",
+  "gap.i24.why": "the promise holds for a clean, dry joint of the right size"
+ },
+ "sources": [
+  "https://pubs.ext.vt.edu/2908/2908-9017/2908-9017.html",
+  "https://nachi.org/life-expectancy.htm (caulking 5 to 10 years)",
+  "https://www.epa.gov/lead/lead-safe-renovations-diyers (from SAFETY-FACTS.md)",
+  "from memory, please check: adhesive and cohesive failure; a tub filled before sealing"
+ ]
+}

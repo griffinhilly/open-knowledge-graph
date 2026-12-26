@@ -1,0 +1,1444 @@
+{
+ "topic": "musical-cultures-around-the-world",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: tradition, ensemble, improvisation, drone, interlocking parts, polyrhythm, cycle",
+  "many": "there are far more traditions than countries; one country can have many, one tradition can cross borders",
+  "name": "name the people, the place and the instrument; never let one song stand for a continent",
+  "now": "these musics are played today, and they change",
+  "rules": "every tradition has its own rules and its own aims; Western theory describes one family of them",
+  "same": "improvising is not guessing: people learn for years how to do it here"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "finds in a short text what it says about a tradition"
+  },
+  "lock": {
+   "claim": "produce",
+   "does": "finds the part that fills the gaps"
+  },
+  "cycle": {
+   "claim": "transfer",
+   "does": "works out when two cycles meet"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "says what is wrong with a sweeping claim"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "plays two parts that fit into each other"
+  }
+ },
+ "errors": {
+  "not-in-the-text": {
+   "looks": "chooses something the text does not say",
+   "suggests": "may add from memory",
+   "next": "point to the words that say it"
+  },
+  "says-the-opposite": {
+   "looks": "chooses the opposite of the text",
+   "suggests": "may have read too fast",
+   "next": "read the sentence again, word by word"
+  },
+  "leaves-a-hole": {
+   "looks": "leaves a beat empty",
+   "suggests": "may have looked at the first beats only",
+   "next": "write 1 to 8 and cross out"
+  },
+  "plays-on-top": {
+   "looks": "plays where the other already plays",
+   "suggests": "may have looked for a match, not for a gap",
+   "next": "cross out what the first part plays"
+  },
+  "adds-wrongly": {
+   "looks": "adds the two numbers",
+   "suggests": "may look for one number made of both",
+   "next": "write both rows: every 3 is 3, 6, 9; every 4 is 4, 8, 12"
+  },
+  "half-or-double": {
+   "looks": "finds a meeting that is not the first, or half of one",
+   "suggests": "may have stopped too late or too early in the rows",
+   "next": "take the smallest number that is in both rows"
+  },
+  "only-multiplies": {
+   "looks": "multiplies although a smaller number works",
+   "suggests": "two numbers may share a factor",
+   "next": "write both rows of multiples and find the first that is in both"
+  },
+  "one-off": {
+   "looks": "chooses a number that is in one row only",
+   "suggests": "may have checked only one of the two",
+   "next": "look for the number in the other row too"
+  },
+  "one-for-many": {
+   "looks": "lets one example stand for a whole continent",
+   "suggests": "may not know how many peoples live there",
+   "next": "name the people or the place"
+  },
+  "one-measure-for-all": {
+   "looks": "judges by the rules of one tradition",
+   "suggests": "may think these rules are nature",
+   "next": "ask what this music itself aims at"
+  },
+  "too-careful": {
+   "looks": "calls a fair sentence unfair",
+   "suggests": "may be wary of any statement",
+   "next": "does it name who, where and how it is known?"
+  },
+  "only-the-past": {
+   "looks": "treats a living music as finished",
+   "suggests": "may know it from old pictures",
+   "next": "who plays it today?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-about-it",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "a": "men, women and children",
+      "no": {
+       "only the old masters": "says-the-opposite",
+       "only the men of one family": "not-in-the-text"
+      },
+      "show": "Gamelan orchestras of Indonesia have gongs, xylophones, drums and more, mostly of hand-forged metal. Men, women and children play them, at rituals, in theaters, at festivals and in concerts."
+     },
+     {
+      "id": "i2",
+      "a": "at rituals and in concerts too",
+      "no": {
+       "in museums for old instruments": "says-the-opposite",
+       "only at weddings": "not-in-the-text"
+      },
+      "show": "Gamelan orchestras of Indonesia have gongs, xylophones, drums and more, mostly of hand-forged metal. Men, women and children play them, at rituals, in theaters, at festivals and in concerts."
+     },
+     {
+      "id": "i3",
+      "a": "metal",
+      "no": {
+       "bamboo": "says-the-opposite",
+       "clay": "not-in-the-text"
+      },
+      "show": "Gamelan orchestras of Indonesia have gongs, xylophones, drums and more, mostly of hand-forged metal. Men, women and children play them, at rituals, in theaters, at festivals and in concerts."
+     },
+     {
+      "id": "i4",
+      "a": "it returns, slightly changed",
+      "no": {
+       "it returns exactly as it was": "says-the-opposite",
+       "it is played only once": "not-in-the-text"
+      },
+      "show": "The mbira of Zimbabwe and Malawi has metal keys on a wooden board. Thumbs and fingers pluck them. A theme goes round and round, and each time it changes a little."
+     },
+     {
+      "id": "i5",
+      "a": "by plucking",
+      "no": {
+       "by blowing": "says-the-opposite",
+       "by bowing": "not-in-the-text"
+      },
+      "show": "The mbira of Zimbabwe and Malawi has metal keys on a wooden board. Thumbs and fingers pluck them. A theme goes round and round, and each time it changes a little."
+     },
+     {
+      "id": "i6",
+      "a": "All Africans play the mbira.",
+      "no": {
+       "The keys are of metal.": "says-the-opposite",
+       "It is at home in Malawi.": "not-in-the-text"
+      },
+      "show": "The mbira of Zimbabwe and Malawi has metal keys on a wooden board. Thumbs and fingers pluck them. A theme goes round and round, and each time it changes a little."
+     },
+     {
+      "id": "i7",
+      "a": "one",
+      "no": {
+       "two": "says-the-opposite",
+       "a choir": "not-in-the-text"
+      },
+      "show": "Khöömei is sung in Mongolia, in neighboring Tuva and elsewhere. One singer makes two sounds at once: a low note that stays, and a melody of high overtones above it. Herders sing it at work, and parents sing it to babies."
+     },
+     {
+      "id": "i8",
+      "a": "overtones above a held note",
+      "no": {
+       "a flute played behind the singer": "says-the-opposite",
+       "a second low voice": "not-in-the-text"
+      },
+      "show": "Khöömei is sung in Mongolia, in neighboring Tuva and elsewhere. One singer makes two sounds at once: a low note that stays, and a melody of high overtones above it. Herders sing it at work, and parents sing it to babies."
+     },
+     {
+      "id": "i9",
+      "a": "at work and at home",
+      "no": {
+       "only on a concert stage": "says-the-opposite",
+       "only in winter": "not-in-the-text"
+      },
+      "show": "Khöömei is sung in Mongolia, in neighboring Tuva and elsewhere. One singer makes two sounds at once: a low note that stays, and a melody of high overtones above it. Herders sing it at work, and parents sing it to babies."
+     },
+     {
+      "id": "i10",
+      "a": "by joining in",
+      "no": {
+       "from printed scores": "says-the-opposite",
+       "by passing an exam": "not-in-the-text"
+      },
+      "show": "The Aka live in the south-west of the Central African Republic. They sing in four interlocking parts and vary them as they go. Children learn by taking part from an early age. Nothing is written down."
+     },
+     {
+      "id": "i11",
+      "a": "Singing in parts needs notation.",
+      "no": {
+       "Children can learn by ear.": "says-the-opposite",
+       "Parts can be varied.": "not-in-the-text"
+      },
+      "show": "The Aka live in the south-west of the Central African Republic. They sing in four interlocking parts and vary them as they go. Children learn by taking part from an early age. Nothing is written down."
+     },
+     {
+      "id": "i12",
+      "a": "four",
+      "no": {
+       "two": "says-the-opposite",
+       "as many as singers": "not-in-the-text"
+      },
+      "show": "The Aka live in the south-west of the Central African Republic. They sing in four interlocking parts and vary them as they go. Children learn by taking part from an early age. Nothing is written down."
+     },
+     {
+      "id": "i13",
+      "a": "the singer",
+      "no": {
+       "a conductor": "says-the-opposite",
+       "the drummer": "not-in-the-text"
+      },
+      "show": "In the Iraqi maqam a singer leads. Santur (struck strings), jawzah (a fiddle with four strings), dumbak and daff (drums) go with the voice. Much of the singing is improvised."
+     },
+     {
+      "id": "i14",
+      "a": "a bowed string instrument",
+      "no": {
+       "a drum played with the hands": "says-the-opposite",
+       "a flute": "not-in-the-text"
+      },
+      "show": "In the Iraqi maqam a singer leads. Santur (struck strings), jawzah (a fiddle with four strings), dumbak and daff (drums) go with the voice. Much of the singing is improvised."
+     },
+     {
+      "id": "i15",
+      "a": "much is made up as they sing",
+      "no": {
+       "nobody ever has to practice": "says-the-opposite",
+       "every note is written": "not-in-the-text"
+      },
+      "show": "In the Iraqi maqam a singer leads. Santur (struck strings), jawzah (a fiddle with four strings), dumbak and daff (drums) go with the voice. Much of the singing is improvised."
+     },
+     {
+      "id": "i16",
+      "a": "their bass holds long notes",
+      "no": {
+       "they have no bass": "says-the-opposite",
+       "they are sung by one person alone": "not-in-the-text"
+      },
+      "show": "Songs with three voices belong to many parts of life in Georgia, a country in the Caucasus: field work, feasts, healing, Christmas. In Kakheti two voices move over a long bass; in the west all three lines go their own way."
+     },
+     {
+      "id": "i17",
+      "a": "One country can have several styles.",
+      "no": {
+       "Every country has one style.": "says-the-opposite",
+       "Georgians sing only at work.": "not-in-the-text"
+      },
+      "show": "Songs with three voices belong to many parts of life in Georgia, a country in the Caucasus: field work, feasts, healing, Christmas. In Kakheti two voices move over a long bass; in the west all three lines go their own way."
+     },
+     {
+      "id": "i18",
+      "a": "work in the fields",
+      "no": {
+       "marching to war": "says-the-opposite",
+       "selling goods": "not-in-the-text"
+      },
+      "show": "Songs with three voices belong to many parts of life in Georgia, a country in the Caucasus: field work, feasts, healing, Christmas. In Kakheti two voices move over a long bass; in the west all three lines go their own way."
+     },
+     {
+      "id": "i19",
+      "a": "trumpets came in later",
+      "no": {
+       "it is played at public feasts": "says-the-opposite",
+       "it began in the west": "not-in-the-text"
+      },
+      "show": "Mariachi began in western Mexico with strings. Trumpets joined later. The songs are in Spanish and also in Indigenous languages of the region. Groups play at feasts and in public ceremonies."
+     },
+     {
+      "id": "i20",
+      "a": "Spanish and Indigenous languages",
+      "no": {
+       "only Spanish, as in the capital": "says-the-opposite",
+       "only English": "not-in-the-text"
+      },
+      "show": "Mariachi began in western Mexico with strings. Trumpets joined later. The songs are in Spanish and also in Indigenous languages of the region. Groups play at feasts and in public ceremonies."
+     },
+     {
+      "id": "i21",
+      "a": "strings",
+      "no": {
+       "trumpets": "says-the-opposite",
+       "drums": "not-in-the-text"
+      },
+      "show": "Mariachi began in western Mexico with strings. Trumpets joined later. The songs are in Spanish and also in Indigenous languages of the region. Groups play at feasts and in public ceremonies."
+     },
+     {
+      "id": "i22",
+      "a": "ska and rock steady",
+      "no": {
+       "opera and march": "says-the-opposite",
+       "gamelan and mbira": "not-in-the-text"
+      },
+      "show": "Reggae grew in Kingston, Jamaica, out of ska and rock steady, with ideas from the Caribbean and from soul in North America. Today schools in Jamaica teach it, and people in many countries play it."
+     },
+     {
+      "id": "i23",
+      "a": "the style mixed ideas from several places",
+      "no": {
+       "the style was copied from soul music alone": "says-the-opposite",
+       "the style took nothing in": "not-in-the-text"
+      },
+      "show": "Reggae grew in Kingston, Jamaica, out of ska and rock steady, with ideas from the Caribbean and from soul in North America. Today schools in Jamaica teach it, and people in many countries play it."
+     },
+     {
+      "id": "i24",
+      "a": "pupils in Jamaican schools, among others",
+      "no": {
+       "only people whose family is from Kingston": "says-the-opposite",
+       "nobody any more": "not-in-the-text"
+      },
+      "show": "Reggae grew in Kingston, Jamaica, out of ska and rock steady, with ideas from the Caribbean and from soul in North America. Today schools in Jamaica teach it, and people in many countries play it."
+     },
+     {
+      "id": "i25",
+      "a": "a cycle of beats",
+      "no": {
+       "a scale": "says-the-opposite",
+       "a drum": "not-in-the-text"
+      },
+      "show": "In the classical music of northern India a raga gives the player notes, turns and an order of importance. A tala gives a cycle of beats. A tanpura holds a drone. Much is improvised inside these rules."
+     },
+     {
+      "id": "i26",
+      "a": "Free playing has rules here.",
+      "no": {
+       "Improvising means that anything goes.": "says-the-opposite",
+       "Every note is fixed.": "not-in-the-text"
+      },
+      "show": "In the classical music of northern India a raga gives the player notes, turns and an order of importance. A tala gives a cycle of beats. A tanpura holds a drone. Much is improvised inside these rules."
+     },
+     {
+      "id": "i27",
+      "a": "it holds a drone",
+      "no": {
+       "it keeps the beat": "says-the-opposite",
+       "it plays the tune": "not-in-the-text"
+      },
+      "show": "In the classical music of northern India a raga gives the player notes, turns and an order of importance. A tala gives a cycle of beats. A tanpura holds a drone. Much is improvised inside these rules."
+     },
+     {
+      "id": "i28",
+      "a": "what we know shapes what we feel",
+      "no": {
+       "major sounds happy to everyone on earth": "says-the-opposite",
+       "villagers feel nothing in music": "not-in-the-text"
+      },
+      "show": "In a study, people in Sydney and in villages of Papua New Guinea heard music in major and in minor. In Sydney, major was clearly called happier. Where people hardly knew Western music, no such link was found."
+     },
+     {
+      "id": "i29",
+      "a": "It proves that no one there could ever hear it so.",
+      "no": {
+       "The result was not the same in all of the places.": "says-the-opposite",
+       "Familiar music may matter.": "not-in-the-text"
+      },
+      "show": "In a study, people in Sydney and in villages of Papua New Guinea heard music in major and in minor. In Sydney, major was clearly called happier. Where people hardly knew Western music, no such link was found."
+     },
+     {
+      "id": "i30",
+      "a": "in Sydney",
+      "no": {
+       "in all the villages": "says-the-opposite",
+       "nowhere": "not-in-the-text"
+      },
+      "show": "In a study, people in Sydney and in villages of Papua New Guinea heard music in major and in minor. In Sydney, major was clearly called happier. Where people hardly knew Western music, no such link was found."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fill-the-gaps",
+   "can": "lock",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lock",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1, 5, 8",
+      "no": {
+       "3, 5, 8": "plays-on-top",
+       "1, 4, 8": "leaves-a-hole"
+      },
+      "show": "Drum A strikes on 2, 3, 4, 6, 7 in a round of eight."
+     },
+     {
+      "id": "i2",
+      "a": "1, 2, 6, 7",
+      "no": {
+       "2, 4, 6, 7": "plays-on-top",
+       "1, 3, 6, 7": "leaves-a-hole"
+      },
+      "show": "The left hand taps on 3, 4, 5, 8 in a round of eight."
+     },
+     {
+      "id": "i3",
+      "a": "2, 3, 5, 8",
+      "no": {
+       "2, 3, 6, 8": "plays-on-top",
+       "1, 2, 3, 5": "leaves-a-hole"
+      },
+      "show": "One metal bar of a pair sounds on 1, 4, 6, 7 in a round of eight."
+     },
+     {
+      "id": "i4",
+      "a": "1, 4, 5, 7, 8",
+      "no": {
+       "1, 3, 5, 7, 8": "plays-on-top",
+       "1, 4, 6, 7, 8": "leaves-a-hole"
+      },
+      "show": "The first row of clappers claps on 2, 3, 6 in a round of eight."
+     },
+     {
+      "id": "i5",
+      "a": "1, 3, 5, 7, 8",
+      "no": {
+       "2, 3, 5, 7, 8": "plays-on-top",
+       "1, 5, 6, 7, 8": "leaves-a-hole"
+      },
+      "show": "Red lights flash on 2, 4, 6 in a round of eight."
+     },
+     {
+      "id": "i6",
+      "a": "1, 3, 8",
+      "no": {
+       "1, 3, 5": "plays-on-top",
+       "3, 6, 8": "leaves-a-hole"
+      },
+      "show": "Drum A strikes on 2, 4, 5, 6, 7 in a round of eight."
+     },
+     {
+      "id": "i7",
+      "a": "1, 2, 5, 6",
+      "no": {
+       "2, 4, 5, 6": "plays-on-top",
+       "1, 5, 6, 7": "leaves-a-hole"
+      },
+      "show": "The left hand taps on 3, 4, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i8",
+      "a": "1, 3, 7",
+      "no": {
+       "1, 2, 3": "plays-on-top",
+       "3, 7, 8": "leaves-a-hole"
+      },
+      "show": "One metal bar of a pair sounds on 2, 4, 5, 6, 8 in a round of eight."
+     },
+     {
+      "id": "i9",
+      "a": "4, 5, 6, 8",
+      "no": {
+       "5, 6, 7, 8": "plays-on-top",
+       "3, 4, 6, 8": "leaves-a-hole"
+      },
+      "show": "The first row of clappers claps on 1, 2, 3, 7 in a round of eight."
+     },
+     {
+      "id": "i10",
+      "a": "1, 2, 4",
+      "no": {
+       "1, 2, 6": "plays-on-top",
+       "2, 4, 7": "leaves-a-hole"
+      },
+      "show": "Red lights flash on 3, 5, 6, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i11",
+      "a": "1, 3, 6, 7, 8",
+      "no": {
+       "1, 4, 6, 7, 8": "plays-on-top",
+       "1, 3, 5, 7, 8": "leaves-a-hole"
+      },
+      "show": "Drum A strikes on 2, 4, 5 in a round of eight."
+     },
+     {
+      "id": "i12",
+      "a": "4, 6, 7",
+      "no": {
+       "3, 4, 6": "plays-on-top",
+       "1, 6, 7": "leaves-a-hole"
+      },
+      "show": "The left hand taps on 1, 2, 3, 5, 8 in a round of eight."
+     },
+     {
+      "id": "i13",
+      "a": "2, 3, 7",
+      "no": {
+       "3, 7, 8": "plays-on-top",
+       "2, 6, 7": "leaves-a-hole"
+      },
+      "show": "One metal bar of a pair sounds on 1, 4, 5, 6, 8 in a round of eight."
+     },
+     {
+      "id": "i14",
+      "a": "1, 2, 4, 5, 6",
+      "no": {
+       "1, 2, 3, 4, 6": "plays-on-top",
+       "1, 2, 4, 5, 8": "leaves-a-hole"
+      },
+      "show": "The first row of clappers claps on 3, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i15",
+      "a": "1, 2, 3, 5, 6",
+      "no": {
+       "1, 2, 3, 4, 5": "plays-on-top",
+       "2, 3, 5, 6, 7": "leaves-a-hole"
+      },
+      "show": "Red lights flash on 4, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i16",
+      "a": "1, 2, 3",
+      "no": {
+       "2, 3, 4": "plays-on-top",
+       "1, 3, 5": "leaves-a-hole"
+      },
+      "show": "Drum A strikes on 4, 5, 6, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i17",
+      "a": "1, 4, 5",
+      "no": {
+       "1, 3, 4": "plays-on-top",
+       "4, 5, 6": "leaves-a-hole"
+      },
+      "show": "The left hand taps on 2, 3, 6, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i18",
+      "a": "1, 3, 4, 7",
+      "no": {
+       "1, 3, 4, 8": "plays-on-top",
+       "3, 4, 6, 7": "leaves-a-hole"
+      },
+      "show": "One metal bar of a pair sounds on 2, 5, 6, 8 in a round of eight."
+     },
+     {
+      "id": "i19",
+      "a": "2, 3, 5, 6, 7",
+      "no": {
+       "3, 5, 6, 7, 8": "plays-on-top",
+       "2, 4, 5, 6, 7": "leaves-a-hole"
+      },
+      "show": "The first row of clappers claps on 1, 4, 8 in a round of eight."
+     },
+     {
+      "id": "i20",
+      "a": "3, 4, 6, 7, 8",
+      "no": {
+       "4, 5, 6, 7, 8": "plays-on-top",
+       "1, 3, 6, 7, 8": "leaves-a-hole"
+      },
+      "show": "Red lights flash on 1, 2, 5 in a round of eight."
+     },
+     {
+      "id": "i21",
+      "a": "2, 4, 6, 8",
+      "no": {
+       "1, 4, 6, 8": "plays-on-top",
+       "2, 6, 7, 8": "leaves-a-hole"
+      },
+      "show": "Drum A strikes on 1, 3, 5, 7 in a round of eight."
+     },
+     {
+      "id": "i22",
+      "a": "1, 2, 5, 8",
+      "no": {
+       "1, 5, 7, 8": "plays-on-top",
+       "1, 2, 6, 8": "leaves-a-hole"
+      },
+      "show": "The left hand taps on 3, 4, 6, 7 in a round of eight."
+     },
+     {
+      "id": "i23",
+      "a": "3, 4, 5, 8",
+      "no": {
+       "2, 3, 5, 8": "plays-on-top",
+       "3, 4, 7, 8": "leaves-a-hole"
+      },
+      "show": "One metal bar of a pair sounds on 1, 2, 6, 7 in a round of eight."
+     },
+     {
+      "id": "i24",
+      "a": "1, 2, 3, 4, 5",
+      "no": {
+       "1, 3, 4, 5, 7": "plays-on-top",
+       "1, 2, 4, 5, 6": "leaves-a-hole"
+      },
+      "show": "The first row of clappers claps on 6, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i25",
+      "a": "1, 3, 4, 5, 8",
+      "no": {
+       "1, 4, 5, 6, 8": "plays-on-top",
+       "1, 2, 3, 5, 8": "leaves-a-hole"
+      },
+      "show": "Red lights flash on 2, 6, 7 in a round of eight."
+     },
+     {
+      "id": "i26",
+      "a": "2, 3, 5, 6",
+      "no": {
+       "2, 3, 4, 5": "plays-on-top",
+       "3, 5, 6, 8": "leaves-a-hole"
+      },
+      "show": "Drum A strikes on 1, 4, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i27",
+      "a": "2, 3, 4",
+      "no": {
+       "3, 4, 8": "plays-on-top",
+       "2, 4, 6": "leaves-a-hole"
+      },
+      "show": "The left hand taps on 1, 5, 6, 7, 8 in a round of eight."
+     },
+     {
+      "id": "i28",
+      "a": "2, 5, 7, 8",
+      "no": {
+       "1, 2, 7, 8": "plays-on-top",
+       "2, 3, 5, 8": "leaves-a-hole"
+      },
+      "show": "One metal bar of a pair sounds on 1, 3, 4, 6 in a round of eight."
+     },
+     {
+      "id": "i29",
+      "a": "3, 6, 7, 8",
+      "no": {
+       "2, 3, 6, 8": "plays-on-top",
+       "1, 3, 6, 7": "leaves-a-hole"
+      },
+      "show": "The first row of clappers claps on 1, 2, 4, 5 in a round of eight."
+     },
+     {
+      "id": "i30",
+      "a": "1, 2, 3, 4",
+      "no": {
+       "1, 2, 3, 5": "plays-on-top",
+       "2, 3, 4, 6": "leaves-a-hole"
+      },
+      "show": "Red lights flash on 5, 6, 7, 8 in a round of eight."
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-do-they-meet",
+   "can": "cycle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "cycle",
+    "items": [
+     {
+      "id": "i1",
+      "a": "6",
+      "no": {
+       "8": "one-off",
+       "12": "half-or-double"
+      },
+      "show": "One player has a pattern of 2 beats, the other of 3. Both start together."
+     },
+     {
+      "id": "i2",
+      "a": "12",
+      "no": {
+       "7": "adds-wrongly",
+       "24": "half-or-double"
+      },
+      "show": "A cycle of 3 beats runs beside a cycle of 4. They begin on the same beat."
+     },
+     {
+      "id": "i3",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "10": "adds-wrongly"
+      },
+      "show": "A gong marks every 4 beats, a small bell every 6. Now both have just sounded at once."
+     },
+     {
+      "id": "i4",
+      "a": "15",
+      "no": {
+       "18": "one-off",
+       "30": "half-or-double"
+      },
+      "show": "Two lamps blink: one every 3 beats, one every 5. They have just blinked together."
+     },
+     {
+      "id": "i5",
+      "a": "24",
+      "no": {
+       "14": "adds-wrongly",
+       "48": "only-multiplies"
+      },
+      "show": "One player has a pattern of 6 beats, the other of 8. Both start together."
+     },
+     {
+      "id": "i6",
+      "a": "20",
+      "no": {
+       "9": "adds-wrongly",
+       "10": "half-or-double"
+      },
+      "show": "A cycle of 4 beats runs beside a cycle of 5. They begin on the same beat."
+     },
+     {
+      "id": "i7",
+      "a": "18",
+      "no": {
+       "36": "half-or-double",
+       "54": "only-multiplies"
+      },
+      "show": "A gong marks every 6 beats, a small bell every 9. Now both have just sounded at once."
+     },
+     {
+      "id": "i8",
+      "a": "35",
+      "no": {
+       "12": "adds-wrongly",
+       "70": "half-or-double"
+      },
+      "show": "Two lamps blink: one every 5 beats, one every 7. They have just blinked together."
+     },
+     {
+      "id": "i9",
+      "a": "24",
+      "no": {
+       "12": "half-or-double",
+       "20": "adds-wrongly"
+      },
+      "show": "One player has a pattern of 8 beats, the other of 12. Both start together."
+     },
+     {
+      "id": "i10",
+      "a": "14",
+      "no": {
+       "16": "one-off",
+       "28": "half-or-double"
+      },
+      "show": "A cycle of 2 beats runs beside a cycle of 7. They begin on the same beat."
+     },
+     {
+      "id": "i11",
+      "a": "24",
+      "no": {
+       "11": "adds-wrongly",
+       "48": "half-or-double"
+      },
+      "show": "A gong marks every 3 beats, a small bell every 8. Now both have just sounded at once."
+     },
+     {
+      "id": "i12",
+      "a": "30",
+      "no": {
+       "15": "half-or-double",
+       "25": "adds-wrongly"
+      },
+      "show": "Two lamps blink: one every 10 beats, one every 15. They have just blinked together."
+     },
+     {
+      "id": "i13",
+      "a": "20",
+      "no": {
+       "24": "one-off",
+       "40": "only-multiplies"
+      },
+      "show": "One player has a pattern of 4 beats, the other of 10. Both start together."
+     },
+     {
+      "id": "i14",
+      "a": "21",
+      "no": {
+       "10": "adds-wrongly",
+       "42": "half-or-double"
+      },
+      "show": "A cycle of 7 beats runs beside a cycle of 3. They begin on the same beat."
+     },
+     {
+      "id": "i15",
+      "a": "36",
+      "no": {
+       "18": "half-or-double",
+       "21": "adds-wrongly"
+      },
+      "show": "A gong marks every 9 beats, a small bell every 12. Now both have just sounded at once."
+     },
+     {
+      "id": "i16",
+      "a": "48",
+      "no": {
+       "96": "half-or-double",
+       "192": "only-multiplies"
+      },
+      "show": "Two lamps blink: one every 16 beats, one every 12. They have just blinked together."
+     },
+     {
+      "id": "i17",
+      "a": "48",
+      "no": {
+       "22": "adds-wrongly",
+       "96": "only-multiplies"
+      },
+      "show": "One player has a pattern of 16 beats, the other of 6. Both start together."
+     },
+     {
+      "id": "i18",
+      "a": "30",
+      "no": {
+       "11": "adds-wrongly",
+       "15": "half-or-double"
+      },
+      "show": "A cycle of 5 beats runs beside a cycle of 6. They begin on the same beat."
+     },
+     {
+      "id": "i19",
+      "a": "14",
+      "no": {
+       "21": "adds-wrongly",
+       "98": "only-multiplies"
+      },
+      "show": "A gong marks every 7 beats, a small bell every 14. Now both have just sounded at once."
+     },
+     {
+      "id": "i20",
+      "a": "40",
+      "no": {
+       "18": "adds-wrongly",
+       "80": "only-multiplies"
+      },
+      "show": "Two lamps blink: one every 8 beats, one every 10. They have just blinked together."
+     },
+     {
+      "id": "i21",
+      "a": "21",
+      "no": {
+       "7": "one-off",
+       "10": "adds-wrongly"
+      },
+      "show": "One player has a pattern of 3 beats, the other of 7. Both start together."
+     },
+     {
+      "id": "i22",
+      "a": "30",
+      "no": {
+       "40": "one-off",
+       "60": "only-multiplies"
+      },
+      "show": "A cycle of 10 beats runs beside a cycle of 6. They begin on the same beat."
+     },
+     {
+      "id": "i23",
+      "a": "36",
+      "no": {
+       "13": "adds-wrongly",
+       "72": "half-or-double"
+      },
+      "show": "A gong marks every 9 beats, a small bell every 4. Now both have just sounded at once."
+     },
+     {
+      "id": "i24",
+      "a": "80",
+      "no": {
+       "26": "adds-wrongly",
+       "40": "half-or-double"
+      },
+      "show": "Two lamps blink: one every 16 beats, one every 10. They have just blinked together."
+     }
+    ]
+   }
+  },
+  {
+   "id": "is-that-fair-to-say",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "o": "fair: it says who, where or how",
+     "m": "one example stands for many",
+     "p": "it treats a living music as past",
+     "w": "it measures by one system only"
+    },
+    "items": [
+     {
+      "t": "“Some mbira players in Zimbabwe also use electric amplifiers.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“This lullaby was recorded in Kakheti, in eastern Georgia.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“Khöömei singers hold a low note and shape overtones above it.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“My neighbor from Bali learned gamelan at school.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“I heard two songs from Mali, and both had a harp-like kora.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“Reggae took up ideas from soul music.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“I do not know this drum; the label says it is from Ghana.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“The label names the player, the village and the year.”",
+      "g": "o",
+      "e": {
+       "m": "too-careful",
+       "p": "too-careful",
+       "w": "too-careful"
+      }
+     },
+     {
+      "t": "“African music sounds like this song.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“Chinese songs all sound like this film tune.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“I know Indian music: I have heard one sitar piece.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“South American music means panpipes.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“One mariachi band was loud, so Mexicans like it loud.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“Arab music is this one drum pattern.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“Native American music is flute music.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“I met one drummer from Ghana, so I know how Ghana drums.”",
+      "g": "m",
+      "e": {
+       "o": "one-for-many",
+       "p": "one-for-many",
+       "w": "one-for-many"
+      }
+     },
+     {
+      "t": "“Gamelan is what people in Java used to play.”",
+      "g": "p",
+      "e": {
+       "o": "only-the-past",
+       "m": "only-the-past",
+       "w": "only-the-past"
+      }
+     },
+     {
+      "t": "“A real tradition has not changed for a thousand years.”",
+      "g": "p",
+      "e": {
+       "o": "only-the-past",
+       "m": "only-the-past",
+       "w": "only-the-past"
+      }
+     },
+     {
+      "t": "“With trumpets it is no true mariachi any more.”",
+      "g": "p",
+      "e": {
+       "o": "only-the-past",
+       "m": "only-the-past",
+       "w": "only-the-past"
+      }
+     },
+     {
+      "t": "“Nobody writes new ragas or new songs in old styles.”",
+      "g": "p",
+      "e": {
+       "o": "only-the-past",
+       "m": "only-the-past",
+       "w": "only-the-past"
+      }
+     },
+     {
+      "t": "“Joik was the song of the Sámi in former days.”",
+      "g": "p",
+      "e": {
+       "o": "only-the-past",
+       "m": "only-the-past",
+       "w": "only-the-past"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“If they use a phone to learn it, it is not their music.”",
+      "g": "p",
+      "e": {
+       "o": "only-the-past",
+       "m": "only-the-past",
+       "w": "only-the-past"
+      }
+     },
+     {
+      "t": "“Folk musicians all died long ago.”",
+      "g": "p",
+      "e": {
+       "o": "only-the-past",
+       "m": "only-the-past",
+       "w": "only-the-past"
+      }
+     },
+     {
+      "t": "“They have no harmony, so the music is unfinished.”",
+      "g": "w",
+      "e": {
+       "o": "one-measure-for-all",
+       "m": "one-measure-for-all",
+       "p": "one-measure-for-all"
+      }
+     },
+     {
+      "t": "“Those notes between the piano keys are wrong.”",
+      "g": "w",
+      "e": {
+       "o": "one-measure-for-all",
+       "m": "one-measure-for-all",
+       "p": "one-measure-for-all"
+      }
+     },
+     {
+      "t": "“It has no notation, so it has no rules.”",
+      "g": "w",
+      "e": {
+       "o": "one-measure-for-all",
+       "m": "one-measure-for-all",
+       "p": "one-measure-for-all"
+      }
+     },
+     {
+      "t": "“Without a conductor nobody can be together.”",
+      "g": "w",
+      "e": {
+       "o": "one-measure-for-all",
+       "m": "one-measure-for-all",
+       "p": "one-measure-for-all"
+      }
+     },
+     {
+      "t": "“Real music has a verse and a chorus.”",
+      "g": "w",
+      "e": {
+       "o": "one-measure-for-all",
+       "m": "one-measure-for-all",
+       "p": "one-measure-for-all"
+      }
+     },
+     {
+      "t": "“This scale lacks two notes.”",
+      "g": "w",
+      "e": {
+       "o": "one-measure-for-all",
+       "m": "one-measure-for-all",
+       "p": "one-measure-for-all"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“A drum is no proper instrument; it plays no tune.”",
+      "g": "w",
+      "e": {
+       "o": "one-measure-for-all",
+       "m": "one-measure-for-all",
+       "p": "one-measure-for-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-against-two",
+   "can": "play",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "1 3 5",
+      "b": "1 4",
+      "x": "three against two"
+     },
+     {
+      "a": "1 2 4 5",
+      "b": "3 6",
+      "x": "two parts with no gap"
+     },
+     {
+      "a": "1 4 6",
+      "b": "2 3 5",
+      "x": "two uneven parts that lock"
+     }
+    ]
+   },
+   "materials": "a table, paper",
+   "setup": "count evenly from 1 to 6, over and over | part A taps on {a}, part B on {b}: {x}",
+   "ask": "draw six boxes and mark A above, B below | tap A alone, then B alone, each until it runs by itself | then both: with a partner, or A with the right hand and B with the left | without hearing: watch the boxes or the hands, or feel the table | change part A by one tap and write how the whole feels now | many traditions use parts like these; choose one by name, listen or read, and write two things you noticed and one question",
+   "watch": [
+    {
+     "see": "you speed up when both join",
+     "means": "you may be following the taps, not the count",
+     "next": "let one person count softly, or nod on 1"
+    },
+    {
+     "see": "one hand copies the other",
+     "means": "that is usual at first",
+     "next": "say the taps as words: both, right, left, right"
+    },
+    {
+     "see": "you write that it sounds strange",
+     "means": "that tells about your habits",
+     "next": "write what the sound does instead: goes round, answers, stays"
+    },
+    {
+     "see": "your notes speak of a whole continent",
+     "means": "one piece is one piece",
+     "next": "write the name of the piece, the players and the place"
+    }
+   ],
+   "safety": "tap softly, not close to an ear; music at a volume you can talk over; no messages to people you do not know"
+  }
+ ],
+ "left_out": {
+  "sacred songs as exercises": "some songs belong to a ritual or to a group; we do not ask anybody to perform them",
+  "guess the country by ear": "one sound cannot stand for a country"
+ },
+ "sources": [
+  "https://ich.unesco.org/en/RL/gamelan-01607",
+  "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+  "https://ich.unesco.org/en/RL/mongolian-traditional-art-of-khoomei-00396",
+  "https://ich.unesco.org/en/RL/polyphonic-singing-of-the-aka-pygmies-of-central-africa-00082",
+  "https://ich.unesco.org/en/RL/iraqi-maqam-00076",
+  "https://ich.unesco.org/en/RL/georgian-polyphonic-singing-00008",
+  "https://ich.unesco.org/en/RL/mariachi-string-music-song-and-trumpet-00575",
+  "https://ich.unesco.org/en/RL/reggae-music-of-jamaica-01398",
+  "https://en.wikipedia.org/wiki/Hindustani_classical_music",
+  "https://www.westernsydney.edu.au/news-centre/stories/2022/perceptions-of-happy-and-sad-music-may-not-be-universal-across-cultures-new-research-finds"
+ ],
+ "lines": {
+  "read.i1": "who plays?",
+  "read.i1.why": "the text names men, women and children",
+  "read.i2": "where can you meet this music?",
+  "read.i2.why": "rituals, theaters, festivals and concerts are named",
+  "read.i3": "what are most of the instruments made of?",
+  "read.i3.why": "hand-forged metal, says the text",
+  "read.i4": "what happens to a theme?",
+  "read.i4.why": "each round changes a little",
+  "read.i5": "how is it played?",
+  "read.i5.why": "thumbs and fingers pluck the keys",
+  "read.i6": "which claim goes too far?",
+  "read.i6.why": "the text names two countries, not a continent",
+  "read.i7": "how many singers make the two sounds?",
+  "read.i7.why": "one singer makes both",
+  "read.i8": "what makes the melody?",
+  "read.i8.why": "a melody of high overtones",
+  "read.i9": "when is it sung?",
+  "read.i9.why": "herders at work, parents with babies",
+  "read.i10": "how do children learn it?",
+  "read.i10.why": "they take part from an early age",
+  "read.i11": "which claim does the text break?",
+  "read.i11.why": "four parts, and nothing written down",
+  "read.i12": "how many parts are there?",
+  "read.i12.why": "four interlocking parts",
+  "read.i13": "who leads?",
+  "read.i13.why": "a singer leads",
+  "read.i14": "what is the jawzah?",
+  "read.i14.why": "a fiddle with four strings",
+  "read.i15": "what does “improvised” tell you?",
+  "read.i15.why": "improvised: shaped in the moment, by people who have learned how",
+  "read.i16": "how do the songs of Kakheti differ from those of the west?",
+  "read.i16.why": "two voices move over a long bass",
+  "read.i17": "what follows from the text?",
+  "read.i17.why": "Kakheti and the west sing in different ways",
+  "read.i18": "which use is named?",
+  "read.i18.why": "field work is in the list",
+  "read.i19": "what shows that this tradition changes?",
+  "read.i19.why": "a new instrument joined",
+  "read.i20": "in which languages are the songs?",
+  "read.i20.why": "both are named",
+  "read.i21": "which instruments came first?",
+  "read.i21.why": "it began with strings",
+  "read.i22": "what did it grow out of?",
+  "read.i22.why": "ska, then rock steady, then reggae",
+  "read.i23": "what does the text say about borrowing?",
+  "read.i23.why": "the Caribbean and North America are named",
+  "read.i24": "who learns it today?",
+  "read.i24.why": "schools in Jamaica teach it",
+  "read.i25": "what is a tala?",
+  "read.i25.why": "the tala gives the cycle",
+  "read.i26": "which sentence fits?",
+  "read.i26.why": "much is improvised inside the rules",
+  "read.i27": "what does the tanpura do?",
+  "read.i27.why": "the text says so in one line",
+  "read.i28": "what does the study suggest?",
+  "read.i28.why": "the link was missing where the music was little known",
+  "read.i29": "what would go too far?",
+  "read.i29.why": "finding no link is not proof that there can be none",
+  "read.i30": "where was the link clear?",
+  "read.i30.why": "Sydney is named",
+  "lock.i1": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i1.why": "cross out 2, 3, 4, 6, 7 in the row from 1 to 8, and 1, 5, 8 are left",
+  "lock.i2": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i2.why": "cross out 3, 4, 5, 8 in the row from 1 to 8, and 1, 2, 6, 7 are left",
+  "lock.i3": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i3.why": "cross out 1, 4, 6, 7 in the row from 1 to 8, and 2, 3, 5, 8 are left",
+  "lock.i4": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i4.why": "cross out 2, 3, 6 in the row from 1 to 8, and 1, 4, 5, 7, 8 are left",
+  "lock.i5": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i5.why": "cross out 2, 4, 6 in the row from 1 to 8, and 1, 3, 5, 7, 8 are left",
+  "lock.i6": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i6.why": "cross out 2, 4, 5, 6, 7 in the row from 1 to 8, and 1, 3, 8 are left",
+  "lock.i7": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i7.why": "cross out 3, 4, 7, 8 in the row from 1 to 8, and 1, 2, 5, 6 are left",
+  "lock.i8": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i8.why": "cross out 2, 4, 5, 6, 8 in the row from 1 to 8, and 1, 3, 7 are left",
+  "lock.i9": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i9.why": "cross out 1, 2, 3, 7 in the row from 1 to 8, and 4, 5, 6, 8 are left",
+  "lock.i10": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i10.why": "cross out 3, 5, 6, 7, 8 in the row from 1 to 8, and 1, 2, 4 are left",
+  "lock.i11": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i11.why": "cross out 2, 4, 5 in the row from 1 to 8, and 1, 3, 6, 7, 8 are left",
+  "lock.i12": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i12.why": "cross out 1, 2, 3, 5, 8 in the row from 1 to 8, and 4, 6, 7 are left",
+  "lock.i13": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i13.why": "cross out 1, 4, 5, 6, 8 in the row from 1 to 8, and 2, 3, 7 are left",
+  "lock.i14": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i14.why": "cross out 3, 7, 8 in the row from 1 to 8, and 1, 2, 4, 5, 6 are left",
+  "lock.i15": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i15.why": "cross out 4, 7, 8 in the row from 1 to 8, and 1, 2, 3, 5, 6 are left",
+  "lock.i16": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i16.why": "cross out 4, 5, 6, 7, 8 in the row from 1 to 8, and 1, 2, 3 are left",
+  "lock.i17": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i17.why": "cross out 2, 3, 6, 7, 8 in the row from 1 to 8, and 1, 4, 5 are left",
+  "lock.i18": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i18.why": "cross out 2, 5, 6, 8 in the row from 1 to 8, and 1, 3, 4, 7 are left",
+  "lock.i19": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i19.why": "cross out 1, 4, 8 in the row from 1 to 8, and 2, 3, 5, 6, 7 are left",
+  "lock.i20": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i20.why": "cross out 1, 2, 5 in the row from 1 to 8, and 3, 4, 6, 7, 8 are left",
+  "lock.i21": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i21.why": "cross out 1, 3, 5, 7 in the row from 1 to 8, and 2, 4, 6, 8 are left",
+  "lock.i22": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i22.why": "cross out 3, 4, 6, 7 in the row from 1 to 8, and 1, 2, 5, 8 are left",
+  "lock.i23": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i23.why": "cross out 1, 2, 6, 7 in the row from 1 to 8, and 3, 4, 5, 8 are left",
+  "lock.i24": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i24.why": "cross out 6, 7, 8 in the row from 1 to 8, and 1, 2, 3, 4, 5 are left",
+  "lock.i25": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i25.why": "cross out 2, 6, 7 in the row from 1 to 8, and 1, 3, 4, 5, 8 are left",
+  "lock.i26": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i26.why": "cross out 1, 4, 7, 8 in the row from 1 to 8, and 2, 3, 5, 6 are left",
+  "lock.i27": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i27.why": "cross out 1, 5, 6, 7, 8 in the row from 1 to 8, and 2, 3, 4 are left",
+  "lock.i28": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i28.why": "cross out 1, 3, 4, 6 in the row from 1 to 8, and 2, 5, 7, 8 are left",
+  "lock.i29": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i29.why": "cross out 1, 2, 4, 5 in the row from 1 to 8, and 3, 6, 7, 8 are left",
+  "lock.i30": "the second part should fill every gap and never sound together with the first: which is it?",
+  "lock.i30.why": "cross out 5, 6, 7, 8 in the row from 1 to 8, and 1, 2, 3, 4 are left",
+  "cycle.i1": "after how many beats do they meet again for the first time?",
+  "cycle.i1.why": "6 is the first number that is in both rows: 6 = 3 × 2 = 2 × 3",
+  "cycle.i2": "how many beats go by until both fall together again?",
+  "cycle.i2.why": "12 is the first number that is in both rows: 12 = 4 × 3 = 3 × 4",
+  "cycle.i3": "you count on from there: at which count do both come at once again?",
+  "cycle.i3.why": "12 is the first number that is in both rows: 12 = 3 × 4 = 2 × 6",
+  "cycle.i4": "after how many beats do they meet again for the first time?",
+  "cycle.i4.why": "15 is the first number that is in both rows: 15 = 5 × 3 = 3 × 5",
+  "cycle.i5": "how many beats go by until both fall together again?",
+  "cycle.i5.why": "24 is the first number that is in both rows: 24 = 4 × 6 = 3 × 8",
+  "cycle.i6": "you count on from there: at which count do both come at once again?",
+  "cycle.i6.why": "20 is the first number that is in both rows: 20 = 5 × 4 = 4 × 5",
+  "cycle.i7": "after how many beats do they meet again for the first time?",
+  "cycle.i7.why": "18 is the first number that is in both rows: 18 = 3 × 6 = 2 × 9",
+  "cycle.i8": "how many beats go by until both fall together again?",
+  "cycle.i8.why": "35 is the first number that is in both rows: 35 = 7 × 5 = 5 × 7",
+  "cycle.i9": "you count on from there: at which count do both come at once again?",
+  "cycle.i9.why": "24 is the first number that is in both rows: 24 = 3 × 8 = 2 × 12",
+  "cycle.i10": "after how many beats do they meet again for the first time?",
+  "cycle.i10.why": "14 is the first number that is in both rows: 14 = 7 × 2 = 2 × 7",
+  "cycle.i11": "how many beats go by until both fall together again?",
+  "cycle.i11.why": "24 is the first number that is in both rows: 24 = 8 × 3 = 3 × 8",
+  "cycle.i12": "you count on from there: at which count do both come at once again?",
+  "cycle.i12.why": "30 is the first number that is in both rows: 30 = 3 × 10 = 2 × 15",
+  "cycle.i13": "after how many beats do they meet again for the first time?",
+  "cycle.i13.why": "20 is the first number that is in both rows: 20 = 5 × 4 = 2 × 10",
+  "cycle.i14": "how many beats go by until both fall together again?",
+  "cycle.i14.why": "21 is the first number that is in both rows: 21 = 3 × 7 = 7 × 3",
+  "cycle.i15": "you count on from there: at which count do both come at once again?",
+  "cycle.i15.why": "36 is the first number that is in both rows: 36 = 4 × 9 = 3 × 12",
+  "cycle.i16": "after how many beats do they meet again for the first time?",
+  "cycle.i16.why": "48 is the first number that is in both rows: 48 = 3 × 16 = 4 × 12",
+  "cycle.i17": "how many beats go by until both fall together again?",
+  "cycle.i17.why": "48 is the first number that is in both rows: 48 = 3 × 16 = 8 × 6",
+  "cycle.i18": "you count on from there: at which count do both come at once again?",
+  "cycle.i18.why": "30 is the first number that is in both rows: 30 = 6 × 5 = 5 × 6",
+  "cycle.i19": "after how many beats do they meet again for the first time?",
+  "cycle.i19.why": "14 is the first number that is in both rows: 14 = 2 × 7 = 1 × 14",
+  "cycle.i20": "how many beats go by until both fall together again?",
+  "cycle.i20.why": "40 is the first number that is in both rows: 40 = 5 × 8 = 4 × 10",
+  "cycle.i21": "you count on from there: at which count do both come at once again?",
+  "cycle.i21.why": "21 is the first number that is in both rows: 21 = 7 × 3 = 3 × 7",
+  "cycle.i22": "after how many beats do they meet again for the first time?",
+  "cycle.i22.why": "30 is the first number that is in both rows: 30 = 3 × 10 = 5 × 6",
+  "cycle.i23": "how many beats go by until both fall together again?",
+  "cycle.i23.why": "36 is the first number that is in both rows: 36 = 4 × 9 = 9 × 4",
+  "cycle.i24": "you count on from there: at which count do both come at once again?",
+  "cycle.i24.why": "80 is the first number that is in both rows: 80 = 5 × 16 = 8 × 10",
+  "claim": "somebody says something about a music: what is the matter with it, if anything?",
+  "claim.o": "it names a people, a place or a source, and claims no more",
+  "claim.m": "a few songs cannot speak for a continent or a whole people",
+  "claim.p": "people play it today, and it changes",
+  "claim.w": "another system has other rules, not missing ones",
+  "claim.w1": "Sámi singers joik today, also on big stages",
+  "claim.w2": "it is complete in its own system"
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "title": "Keeping spices fresh",
+ "intro": "You are learning why spices lose their smell, how to test them, and where to keep them.",
+ "errors": {
+  "stale-is-poison": {
+   "means": "Old food is often dangerous, so old spice may seem so too.",
+   "next": "Ask: is it only weak, or damp and moldy?"
+  },
+  "forgets-damp": {
+   "means": "Steam looks harmless, so it may have been overlooked.",
+   "next": "Ask where the steam goes when the lid is off."
+  },
+  "forgets-heat-and-light": {
+   "means": "Near the stove is handy, so heat and light may be easy to forget.",
+   "next": "Ask how warm and bright it is there at noon."
+  },
+  "date-only": {
+   "means": "A date looks exact, and you may have stopped at it.",
+   "next": "Smell the spice."
+  },
+  "whole-equals-ground": {
+   "means": "Both are the same plant, so you may treat them alike.",
+   "next": "Ask how much of each touches the air."
+  },
+  "more-makes-up": {
+   "means": "More may seem stronger.",
+   "next": "What is gone is not in the second spoon either."
+  }
+ },
+ "tasks": {
+  "faster-slower-same": {
+   "title": "Faster, slower or the same?",
+   "about": "This checks that you can say what makes a spice fade faster or slower."
+  },
+  "keep-it-or-not": {
+   "title": "Keep it or not?",
+   "about": "This checks that you can decide about a jar and give the reason."
+  },
+  "the-nose-knows": {
+   "title": "The nose knows",
+   "materials": "small papers, a pencil and {pair}",
+   "setup": "Ask first whether you may use a pinch.",
+   "say": "Put a pinch on each paper.\nKeep this the same: {same}.\nHide which is which: {blind}.\nRub, then wave the smell toward you with your hand.\nGive marks from 0 to 5 before anybody speaks. Do it three times. Do your marks agree?\nDecide for each jar: keep, use soon or replace.\nWrite the date on the lid.",
+   "watch": [
+    {
+     "see": "If your third mark is lower than the first:",
+     "means": "The nose gets tired.",
+     "next": "Wait a few minutes, or smell your own sleeve in between."
+    },
+    {
+     "see": "If you peeked at the date:",
+     "means": "Then the date speaks, not the nose.",
+     "next": "Let a partner mix the papers again."
+    },
+    {
+     "see": "If the old one wins:",
+     "means": "That happens, above all with whole spices.",
+     "next": "Write it down as it is."
+    }
+   ],
+   "safety": "Use no chili and no hot pepper in this test.\nDo not sniff powder up close or swallow a spoonful. It can get into the lungs, and chili or pepper burns the eyes.\nWash your hands before you touch your face. Leave out spices you are allergic to."
+  },
+  "a-place-for-the-jars": {
+   "title": "A place for the jars",
+   "materials": "paper and pencil",
+   "setup": "The kitchen: {home}.",
+   "say": "Draw it from above. Mark in four colors: heat, light, steam and hands.\nFind the place with the least of the first three that a cook can still reach.\nWhich spices would you buy whole, which ground, and how much?\nWrite the rule for the lid in one sentence.\nWhat would you change if the only cool place is the most expensive one?",
+   "watch": [
+    {
+     "see": "If the best place is far away:",
+     "means": "Then nobody will use it.",
+     "next": "Keep a small jar near and the stock far."
+    },
+    {
+     "see": "If you draw the jars over the stove:",
+     "means": "That is handy, but it is the worst place.",
+     "next": "Follow the steam with your pencil."
+    },
+    {
+     "see": "If each choice has a reason:",
+     "means": "You can defend your plan.",
+     "next": "Ask a partner to find a better place."
+    }
+   ],
+   "safety": "This is a plan on paper."
+  }
+ },
+ "lines": {
+  "fade": "What does this do to the smell of the spice over the next months? Tap one. Then tap the check mark.",
+  "fade.f": "heat, light, air or damp gets to it",
+  "fade.s": "less heat, light, air or damp gets to it",
+  "fade.n": "it does not touch heat, light, air or damp",
+  "fade.r1": "Heat and steam rise to it.",
+  "fade.r2": "Light and warmth, every day.",
+  "fade.r3": "Air goes in and out.",
+  "fade.r4": "Damp gets in.",
+  "fade.r5": "Grinding opens new surfaces to the air.",
+  "fade.r6": "Damp makes lumps and mold.",
+  "fade.r7": "Warm air rises there.",
+  "fade.r8": "Air and damp get in.",
+  "fade.r9": "There is much air above it.",
+  "fade.r10": "Warm steam each evening.",
+  "fade.r11": "Less of it touches the air.",
+  "fade.r12": "The air inside stays the same.",
+  "fade.r13": "No light, little heat.",
+  "fade.r14": "No damp gets in.",
+  "fade.r15": "The steam does not reach the jar.",
+  "fade.r16": "The nut keeps its smell inside.",
+  "fade.r17": "Less air in each, and one stays shut.",
+  "fade.r18": "Out of the light and warmth.",
+  "fade.r19": "Whole seeds hold their oils.",
+  "fade.r20": "No light and hardly any air.",
+  "fade.r21": "A label touches nothing.",
+  "fade.r22": "Only easier to find.",
+  "fade.r23": "Useful to know, but the spice does not read it.",
+  "fade.r24": "Nothing reaches the spice.",
+  "fade.r25": "Good to know. The jar stays the same.",
+  "fade.r26": "Both places are alike.",
+  "fade.r27": "The shape does not matter.",
+  "fade.r28": "The price does not go into the jar.",
+  "fade.r29": "Nothing happens to it.",
+  "fade.r30": "The color of a tight lid does nothing.",
+  "jar.i1": "What is it? Tap one. Then tap the check mark.",
+  "jar.i1.why": "Its oils have gone into the air.",
+  "jar.i2": "What do you do? Tap one. Then tap the check mark.",
+  "jar.i2.why": "Damp got in, and mold spreads farther than you can see.",
+  "jar.i3": "What do you do? Tap one. Then tap the check mark.",
+  "jar.i3.why": "On spices the date is about quality. The nose tells how strong it is.",
+  "jar.i4": "What makes more sense? Tap one. Then tap the check mark.",
+  "jar.i4.why": "Much weak spice makes the food dusty and bitter and gives little smell.",
+  "jar.i5": "Which smells stronger? Tap one. Then tap the check mark.",
+  "jar.i5.why": "Whole grains keep their oils inside.",
+  "jar.i6": "What is a better way? Tap one. Then tap the check mark.",
+  "jar.i6.why": "Steam goes up into the jar, and you do not see how much falls.",
+  "jar.i7": "What is the careful next step? Tap one. Then tap the check mark.",
+  "jar.i7.why": "Water from the air settles on cold things, like on a cold bottle.",
+  "jar.i8": "What do both agree on? Tap one. Then tap the check mark.",
+  "jar.i8.why": "Where guides differ, look for what they share.",
+  "jar.i9": "What is the catch? Tap one. Then tap the check mark.",
+  "jar.i9.why": "Cheap for each ounce, expensive for each good meal.",
+  "jar.i10": "What is a better test? Tap one. Then tap the check mark.",
+  "jar.i10.why": "Color can hint, but the smell is what you want from a spice.",
+  "jar.i11": "What do you do? Tap one. Then tap the check mark.",
+  "jar.i11.why": "Whole cloves can stay good for years.",
+  "jar.i12": "What do you do? Tap one. Then tap the check mark.",
+  "jar.i12.why": "And check the jars and bags beside it.",
+  "jar.i13": "What does he trade away? Tap one. Then tap the check mark.",
+  "jar.i13.why": "For a few days it is little. For months it is a lot.",
+  "jar.i14": "What is the weak point? Tap one. Then tap the check mark.",
+  "jar.i14.why": "Dried spices are not free of germs. Food stays out of the cold for at most 2 hours.",
+  "jar.i15": "What does the test show? Tap one. Then tap the check mark.",
+  "jar.i15.why": "The salt may have done it.",
+  "jar.i16": "What is the difference? Tap one. Then tap the check mark.",
+  "jar.i16.why": "Fresh from the mill it is stronger, so a little less may do.",
+  "jar.i17": "Where do spices go? Tap one. Then tap the check mark.",
+  "jar.i17.why": "Spices keep best cool and dark. And nobody has to reach over a hot burner.",
+  "jar.i18": "What has happened? Tap one. Then tap the check mark.",
+  "jar.i18.why": "Damp makes powder cake. Keep the lid shut and use a dry spoon.",
+  "jar.i19": "What is the better rule? Tap one. Then tap the check mark.",
+  "jar.i19.why": "Some have faded after months, some whole ones are fine for years.",
+  "jar.i20": "What went wrong? Tap one. Then tap the check mark.",
+  "jar.i20.why": "Seeds are tiny and burn in seconds. A grown-up stirs and stays there.",
+  "jar.i21": "How can they manage their jars? Tap one. Then tap the check mark.",
+  "jar.i21.why": "The nose is one tool. A date and a friend are others.",
+  "jar.i22": "Where does the tube go? Tap one. Then tap the check mark.",
+  "jar.i22.why": "Light fades it.",
+  "jar.i23": "What do you do? Tap one. Then tap the check mark.",
+  "jar.i23.why": "Heat and age do not make an allergy safe.",
+  "jar.i24": "How much dried is a usual start? Tap one. Then tap the check mark.",
+  "jar.i24.why": "Drying takes the water out, so a third is a common rule: 3 teaspoons make 1 tablespoon."
+ }
+}

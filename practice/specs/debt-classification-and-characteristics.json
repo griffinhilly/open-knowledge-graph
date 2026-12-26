@@ -1,0 +1,1505 @@
+{
+ "topic": "debt-classification-and-characteristics",
+ "learner": "self",
+ "understand": {
+  "q": "four questions sort any debt: is there security? once or again and again? does the rate stay? how long?",
+  "sec": "secured: a thing stands behind it and can be taken if it is not paid; unsecured: no thing, often a higher rate",
+  "rev": "installment: a fixed sum, paid back in set parts; revolving: borrow, repay, borrow again up to a limit",
+  "rate": "fixed: the rate stays; variable: it can change",
+  "len": "a longer time makes each payment smaller and the whole dearer",
+  "no": "good debt and bad debt are not kinds; what a debt costs and what happens if it is not paid can be looked up",
+  "shame": "to have debts is no fault"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "sorts a debt by security and by how it is repaid"
+  },
+  "rate": {
+   "claim": "recognize",
+   "does": "tells what is fixed and what can change"
+  },
+  "cost": {
+   "claim": "produce",
+   "does": "works out what a loan costs in all"
+  },
+  "result": {
+   "claim": "explain",
+   "does": "says what follows from the kind of debt"
+  },
+  "sheet": {
+   "claim": "transfer",
+   "does": "writes a fact sheet for an invented debt"
+  }
+ },
+ "errors": {
+  "twoquestionsfo-as-si": {
+   "looks": "puts something else under \"secured, installment\"",
+   "suggests": "may look at one question only",
+   "next": "what could the lender take? are there set parts?"
+  },
+  "twoquestionsfo-as-ui": {
+   "looks": "puts something else under \"unsecured, installment\"",
+   "suggests": "may look at one question only",
+   "next": "what could the lender take? are there set parts?"
+  },
+  "twoquestionsfo-as-sr": {
+   "looks": "puts something else under \"secured, revolving\"",
+   "suggests": "may not know that both go together",
+   "next": "can it be used again after repaying?"
+  },
+  "twoquestionsfo-as-ur": {
+   "looks": "puts something else under \"unsecured, revolving\"",
+   "suggests": "may take a loan with set parts for a card",
+   "next": "can it be used again after repaying?"
+  },
+  "whatcanchange-as-f": {
+   "looks": "puts something else under \"they stay as they are\"",
+   "suggests": "may have read only the first number",
+   "next": "is there any word that lets it change?"
+  },
+  "whatcanchange-as-v": {
+   "looks": "puts something else under \"they can change\"",
+   "suggests": "may think that every rate moves",
+   "next": "look for: until, then, follows, may"
+  },
+  "whatcanchange-as-n": {
+   "looks": "puts something else under \"it says nothing about that\"",
+   "suggests": "may have passed over a word",
+   "next": "does it speak of a rate or a sum to be paid later?"
+  },
+  "gives-the-whole": {
+   "looks": "gives all that is paid back",
+   "suggests": "may have stopped before taking away",
+   "next": "take off what was borrowed, or the total of the other loan"
+  },
+  "one-year-only": {
+   "looks": "counts one year",
+   "suggests": "may have passed over the time",
+   "next": "how many months in all?"
+  },
+  "gives-the-smaller-payment": {
+   "looks": "looks at the monthly sum",
+   "suggests": "the small number draws the eye",
+   "next": "times all months"
+  },
+  "forgets-the-fee": {
+   "looks": "leaves out the fee",
+   "suggests": "it stands in the second line",
+   "next": "the fee is part of the cost"
+  },
+  "wrong-count": {
+   "looks": "one payment too many or too few",
+   "suggests": "may have lost count",
+   "next": "count the payments again"
+  },
+  "takes-the-thing-anyway": {
+   "looks": "thinks a thing can always be taken at once",
+   "suggests": "may think each loan has a security",
+   "next": "does a thing stand behind this debt?"
+  },
+  "nothing-happens": {
+   "looks": "thinks that nothing follows without security",
+   "suggests": "may take unsecured for harmless",
+   "next": "fees, collectors, a court, the credit report"
+  },
+  "judges-the-person": {
+   "looks": "judges the person and not the debt",
+   "suggests": "the labels good and bad invite it",
+   "next": "look at rate, time and what is at risk"
+  },
+  "smaller-is-cheaper": {
+   "looks": "takes the smaller payment for the cheaper loan",
+   "suggests": "only the month is in view",
+   "next": "payment times months"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-questions-for-a-debt",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "twoquestionsfo",
+    "groups": {
+     "si": "secured, installment",
+     "ui": "unsecured, installment",
+     "sr": "secured, revolving",
+     "ur": "unsecured, revolving"
+    },
+    "items": [
+     {
+      "t": "A home loan over 30 years; the house can be taken.",
+      "g": "si",
+      "e": {
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A car loan with 60 equal payments; the car stands behind it.",
+      "g": "si",
+      "e": {
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A tractor bought in 48 parts; if they stop, the dealer takes it back.",
+      "g": "si",
+      "e": {
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A loan on a boat, paid off in ten years, with the boat as security.",
+      "g": "si",
+      "e": {
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A farmer borrows once for land; the land is the security.",
+      "g": "si",
+      "e": {
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A piano in 24 monthly parts; until then it can be taken back.",
+      "g": "si",
+      "e": {
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A motorcycle in 36 equal payments; if they stop, the lender takes it.",
+      "g": "si",
+      "e": {
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A student loan with set payments; nothing can be taken back.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A personal loan of 3,000 dollars in 36 parts, on a signature only.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A hospital lets a patient pay in 12 equal parts, without interest.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A loan for a wedding: 24 payments, no security.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A bank lends 1,500 for a course; it asks for proof of income, no thing.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "An employer lends 600 dollars; 50 come off each month's pay, twelve times.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A loan of 900 dollars for a new roof, in 18 parts, with nothing as security.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A dentist's bill, split into 6 equal parts, on a signature only.",
+      "g": "ui",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "sr": "twoquestionsfo-as-sr",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A credit card for which 300 dollars lie at the bank as a deposit.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A line of credit on a house: borrow, repay, borrow again.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A shop's credit line; the goods in the store are the security.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A line of credit backed by a savings account.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A farm draws money each spring and repays in the fall; machines stand behind it.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A firm may owe up to 50,000 at any time; its trucks are the security.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A line of credit for a bakery; its ovens are the security.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "A card for which 500 dollars lie at the bank; what is repaid can be used again.",
+      "g": "sr",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "ur": "twoquestionsfo-as-ur"
+      }
+     },
+     {
+      "t": "An ordinary credit card with a limit of 1,000.",
+      "g": "ur",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr"
+      }
+     },
+     {
+      "t": "A store's own card for clothes, with a limit and no deposit.",
+      "g": "ur",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr"
+      }
+     },
+     {
+      "t": "A bank lets a customer go down to 500 below zero, again and again.",
+      "g": "ur",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr"
+      }
+     },
+     {
+      "t": "A personal line of credit: up to 2,000, whenever it is needed, on a signature.",
+      "g": "ur",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr"
+      }
+     },
+     {
+      "t": "A fuel card with a limit; what is repaid can be used again.",
+      "g": "ur",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr"
+      }
+     },
+     {
+      "t": "A card for travel, limit 4,000, no deposit.",
+      "g": "ur",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr"
+      }
+     },
+     {
+      "t": "A card from a department store, limit 700, no deposit.",
+      "g": "ur",
+      "e": {
+       "si": "twoquestionsfo-as-si",
+       "ui": "twoquestionsfo-as-ui",
+       "sr": "twoquestionsfo-as-sr"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-can-change",
+   "can": "rate",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatcanchange",
+    "groups": {
+     "f": "they stay as they are",
+     "v": "they can change",
+     "n": "it says nothing about that"
+    },
+    "items": [
+     {
+      "t": "“6% a year until the last payment.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“48 payments of 210 dollars each.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The rate is set on the day of signing and does not move.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“No interest; twelve parts of 40 dollars.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“Fixed rate for the whole 15 years.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The same sum is due on the first of each month until 2031.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The lender can never change the rate.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“Interest: 90 dollars in all, already in the payments.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“Twenty payments of 55 dollars, the last one on May 1.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The rate of 7% holds for the whole time.”",
+      "g": "f",
+      "e": {
+       "v": "whatcanchange-as-v",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The rate follows the prime rate.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“3% for the first year, after that the usual rate of the bank.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The rate may be raised after a notice of 45 days.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“0% until June, then 24% on what is still owed.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“Adjusted once a year.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The least payment is 2% of what is owed.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“Variable rate, at most 18%.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“From the sixth year on the rate is set anew.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The rate moves with the rate of the central bank.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“After 12 months the bank sets a new rate.”",
+      "g": "v",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "n": "whatcanchange-as-n"
+      }
+     },
+     {
+      "t": "“The car stays insured until the loan is paid.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“Please write to our address in Ohio.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“The customer must be 18 or older.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“The house is the security for this loan.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“Two copies were signed.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“The money is paid out within three days.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“A change of address has to be reported.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“Questions? Call us on weekdays.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“This contract has six pages.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     },
+     {
+      "t": "“Payments go to the account named below.”",
+      "g": "n",
+      "e": {
+       "f": "whatcanchange-as-f",
+       "v": "whatcanchange-as-v"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-loan-costs",
+   "can": "cost",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whattheloancos",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Borrowed: $1,520. Paid back: 24 payments of $75. Fee at the start: $60.",
+      "a": "$340",
+      "no": {
+       "$900": "one-year-only",
+       "$415": "wrong-count"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same loan in two ways. A: 24 payments of $100. B: 36 payments of $70.",
+      "a": "$120",
+      "no": {
+       "$50": "wrong-count",
+       "$190": "wrong-count"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Borrowed: $3,060. Paid back: 18 payments of $200.",
+      "a": "$540",
+      "no": {
+       "$740": "wrong-count",
+       "$340": "wrong-count"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The same loan in two ways. A: 12 payments of $110. B: 24 payments of $60.",
+      "a": "$120",
+      "no": {
+       "$50": "gives-the-smaller-payment",
+       "$60": "wrong-count"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Borrowed: $2,460. Paid back: 24 payments of $125. Fee at the start: $25.",
+      "a": "$565",
+      "no": {
+       "$440": "wrong-count",
+       "$125": "gives-the-smaller-payment"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same loan in two ways. A: 24 payments of $105. B: 36 payments of $80.",
+      "a": "$360",
+      "no": {
+       "$2,880": "gives-the-whole",
+       "$960": "one-year-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Borrowed: $8,260. Paid back: 48 payments of $185. Fee at the start: $60.",
+      "a": "$680",
+      "no": {
+       "$8,940": "gives-the-whole",
+       "$865": "wrong-count"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The same loan in two ways. A: 36 payments of $155. B: 60 payments of $105.",
+      "a": "$720",
+      "no": {
+       "$50": "gives-the-smaller-payment",
+       "$2,520": "one-year-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Borrowed: $5,190. Paid back: 36 payments of $155. Fee at the start: $60.",
+      "a": "$450",
+      "no": {
+       "$5,640": "gives-the-whole",
+       "$390": "forgets-the-fee"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The same loan in two ways. A: 24 payments of $100. B: 36 payments of $75.",
+      "a": "$300",
+      "no": {
+       "$25": "gives-the-smaller-payment",
+       "$225": "wrong-count"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Borrowed: $5,180. Paid back: 48 payments of $130. Fee at the start: $25.",
+      "a": "$1,085",
+      "no": {
+       "$1,060": "forgets-the-fee",
+       "$130": "gives-the-smaller-payment"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The same loan in two ways. A: 24 payments of $95. B: 36 payments of $75.",
+      "a": "$420",
+      "no": {
+       "$495": "wrong-count",
+       "$900": "one-year-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Borrowed: $2,450. Paid back: 48 payments of $60. Fee at the start: $40.",
+      "a": "$470",
+      "no": {
+       "$720": "one-year-only",
+       "$530": "wrong-count"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The same loan in two ways. A: 36 payments of $175. B: 60 payments of $110.",
+      "a": "$300",
+      "no": {
+       "$190": "wrong-count",
+       "$410": "wrong-count"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Borrowed: $3,230. Paid back: 18 payments of $195. Fee at the start: $40.",
+      "a": "$320",
+      "no": {
+       "$515": "wrong-count",
+       "$195": "gives-the-smaller-payment"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The same loan in two ways. A: 24 payments of $185. B: 36 payments of $135.",
+      "a": "$420",
+      "no": {
+       "$50": "gives-the-smaller-payment",
+       "$285": "wrong-count"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Borrowed: $3,290. Paid back: 36 payments of $110. Fee at the start: $25.",
+      "a": "$695",
+      "no": {
+       "$585": "wrong-count",
+       "$110": "gives-the-smaller-payment"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The same loan in two ways. A: 12 payments of $240. B: 24 payments of $125.",
+      "a": "$120",
+      "no": {
+       "$3,000": "gives-the-whole",
+       "$1,500": "one-year-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Borrowed: $2,510. Paid back: 36 payments of $85. Fee at the start: $60.",
+      "a": "$610",
+      "no": {
+       "$3,120": "gives-the-whole",
+       "$695": "wrong-count"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The same loan in two ways. A: 12 payments of $170. B: 24 payments of $95.",
+      "a": "$240",
+      "no": {
+       "$75": "gives-the-smaller-payment",
+       "$1,140": "one-year-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Borrowed: $2,060. Paid back: 12 payments of $195. Fee at the start: $25.",
+      "a": "$305",
+      "no": {
+       "$280": "forgets-the-fee",
+       "$500": "wrong-count"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The same loan in two ways. A: 24 payments of $130. B: 36 payments of $90.",
+      "a": "$120",
+      "no": {
+       "$40": "gives-the-smaller-payment",
+       "$30": "wrong-count"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Borrowed: $2,510. Paid back: 36 payments of $85.",
+      "a": "$550",
+      "no": {
+       "$465": "wrong-count",
+       "$85": "gives-the-smaller-payment"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The same loan in two ways. A: 24 payments of $105. B: 36 payments of $75.",
+      "a": "$180",
+      "no": {
+       "$2,700": "gives-the-whole",
+       "$900": "one-year-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Borrowed: $1,740. Paid back: 12 payments of $170. Fee at the start: $40.",
+      "a": "$340",
+      "no": {
+       "$2,080": "gives-the-whole",
+       "$510": "wrong-count"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The same loan in two ways. A: 36 payments of $180. B: 60 payments of $120.",
+      "a": "$720",
+      "no": {
+       "$60": "gives-the-smaller-payment",
+       "$7,200": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Borrowed: $3,940. Paid back: 36 payments of $130.",
+      "a": "$740",
+      "no": {
+       "$870": "wrong-count",
+       "$130": "gives-the-smaller-payment"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The same loan in two ways. A: 24 payments of $110. B: 36 payments of $90.",
+      "a": "$600",
+      "no": {
+       "$20": "gives-the-smaller-payment",
+       "$510": "wrong-count"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Borrowed: $6,550. Paid back: 48 payments of $155. Fee at the start: $40.",
+      "a": "$930",
+      "no": {
+       "$890": "forgets-the-fee",
+       "$155": "gives-the-smaller-payment"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The same loan in two ways. A: 24 payments of $170. B: 36 payments of $125.",
+      "a": "$420",
+      "no": {
+       "$545": "wrong-count",
+       "$4,500": "gives-the-whole"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Borrowed: $3,200. Paid back: 24 payments of $155. Fee at the start: $25.",
+      "a": "$545",
+      "no": {
+       "$3,745": "gives-the-whole",
+       "$700": "wrong-count"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The same loan in two ways. A: 36 payments of $200. B: 60 payments of $125.",
+      "a": "$300",
+      "no": {
+       "$175": "wrong-count",
+       "$425": "wrong-count"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Borrowed: $1,450. Paid back: 24 payments of $70.",
+      "a": "$230",
+      "no": {
+       "$840": "one-year-only",
+       "$160": "wrong-count"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The same loan in two ways. A: 36 payments of $220. B: 60 payments of $160.",
+      "a": "$1,680",
+      "no": {
+       "$60": "gives-the-smaller-payment",
+       "$1,520": "wrong-count"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Borrowed: $3,940. Paid back: 48 payments of $90. Fee at the start: $60.",
+      "a": "$440",
+      "no": {
+       "$380": "forgets-the-fee",
+       "$350": "wrong-count"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The same loan in two ways. A: 24 payments of $200. B: 36 payments of $160.",
+      "a": "$960",
+      "no": {
+       "$5,760": "gives-the-whole",
+       "$1,920": "one-year-only"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Borrowed: $1,530. Paid back: 12 payments of $150. Fee at the start: $40.",
+      "a": "$310",
+      "no": {
+       "$1,840": "gives-the-whole",
+       "$460": "wrong-count"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "The same loan in two ways. A: 36 payments of $105. B: 60 payments of $70.",
+      "a": "$420",
+      "no": {
+       "$350": "wrong-count",
+       "$1,680": "one-year-only"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Borrowed: $3,190. Paid back: 18 payments of $190.",
+      "a": "$230",
+      "no": {
+       "$420": "wrong-count",
+       "$40": "wrong-count"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "The same loan in two ways. A: 24 payments of $135. B: 36 payments of $100.",
+      "a": "$360",
+      "no": {
+       "$35": "gives-the-smaller-payment",
+       "$260": "wrong-count"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Borrowed: $1,900. Paid back: 12 payments of $190. Fee at the start: $60.",
+      "a": "$440",
+      "no": {
+       "$380": "forgets-the-fee",
+       "$250": "wrong-count"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "The same loan in two ways. A: 36 payments of $120. B: 60 payments of $75.",
+      "a": "$180",
+      "no": {
+       "$4,500": "gives-the-whole",
+       "$1,800": "one-year-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-the-kind",
+   "can": "result",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatfollowsfro",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A lender offers to add three missed payments to the end of the loan.",
+      "a": "It ends later and may cost more.",
+      "no": {
+       "The three payments are canceled.": "nothing-happens",
+       "The rate falls to zero from then on.": "smaller-is-cheaper"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A tool shop offers: buy now, pay in four parts, no interest, 7 dollars for each late part.",
+      "a": "from paying late",
+      "no": {
+       "from the zero interest": "smaller-is-cheaper",
+       "from nowhere at all": "nothing-happens"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two loans of 5,000: one with a car behind it, one with nothing.",
+      "a": "the one with nothing: the lender risks more",
+      "no": {
+       "the one with the car: cars are expensive": "takes-the-thing-anyway",
+       "neither: 5,000 is 5,000": "smaller-is-cheaper"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Payments on a car loan stop for months.",
+      "a": "take back the car",
+      "no": {
+       "take any car in the street": "takes-the-thing-anyway",
+       "nothing until the last month": "nothing-happens"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A credit card is not paid. “They can take nothing, it is unsecured.”",
+      "a": "fees, a collector, even a court",
+      "no": {
+       "the color of the card": "nothing-happens",
+       "that the shop takes back the food": "takes-the-thing-anyway"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“This loan is cheaper: 90 a month, the other is 150.” 90 runs 60 months, 150 runs 30.",
+      "a": "the one with 150",
+      "no": {
+       "the one with 90": "smaller-is-cheaper",
+       "both the same": "smaller-is-cheaper"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lou pays off 200 of his card debt.",
+      "a": "borrow the 200 again",
+      "no": {
+       "ask the bank to give him the 200 back": "takes-the-thing-anyway",
+       "pay less than nothing next month": "nothing-happens"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“A student loan is good debt, so its size does not matter.”",
+      "a": "What will each month cost later?",
+      "no": {
+       "Which debt do good people have?": "judges-the-person",
+       "Is it larger than a friend's?": "judges-the-person"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ada owes money after an operation. A neighbor says: “She was careless.”",
+      "a": "that a bill was larger than her means",
+      "no": {
+       "that she cannot plan": "judges-the-person",
+       "that she will never pay": "judges-the-person"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Variable rate, 5% now.",
+      "a": "the payment if the rate goes up",
+      "no": {
+       "the payment if the rate were zero forever": "nothing-happens",
+       "nothing, 5% is written there": "nothing-happens"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A home loan of 200,000 at 6% and a card with 2,000 at 24%.",
+      "a": "the home loan: about 12,000",
+      "no": {
+       "the card: 24 is more than 6": "smaller-is-cheaper",
+       "the card: about 48,000": "smaller-is-cheaper"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Each dollar of debt: 6% there, 24% here.",
+      "a": "one at 24%",
+      "no": {
+       "one at 6%, since that loan is larger": "smaller-is-cheaper",
+       "both save the same": "smaller-is-cheaper"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A friend lends Juno 50 dollars, no paper, no date.",
+      "a": "unsecured, without interest",
+      "no": {
+       "secured by the friendship": "takes-the-thing-anyway",
+       "no debt, there is no bank": "nothing-happens"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "0% until June, then 24% on what is left. 300 is owed in June.",
+      "a": "interest on the 300",
+      "no": {
+       "interest on nothing, it said 0%": "nothing-happens",
+       "the shop takes the sofa": "takes-the-thing-anyway"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A card with a deposit of 300 and a limit of 300.",
+      "a": "the deposit",
+      "no": {
+       "the holder's furniture": "takes-the-thing-anyway",
+       "nothing at all": "nothing-happens"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two contracts: “early repayment free” and “fee for early repayment.”",
+      "a": "for somebody who may pay it off sooner",
+      "no": {
+       "for somebody who never reads": "nothing-happens",
+       "for the neighbors": "judges-the-person"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Long loans are for people who cannot handle money.”",
+      "a": "A smaller payment fits the month.",
+      "no": {
+       "It costs less in the end.": "smaller-is-cheaper",
+       "There is none for clever people.": "judges-the-person"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ravi co-signs a loan for his cousin. The cousin stops paying.",
+      "a": "Ravi",
+      "no": {
+       "the cousin's friends": "takes-the-thing-anyway",
+       "nobody, it ends": "nothing-happens"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Debt from last year is gone, for I have a new year.”",
+      "a": "paying it, or a rule of law",
+      "no": {
+       "a new calendar": "nothing-happens",
+       "not opening the mail": "nothing-happens"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Payments: 100 a month, of which 80 are interest at first.",
+      "a": "It falls by 20.",
+      "no": {
+       "It falls by 100.": "smaller-is-cheaper",
+       "It rises by 80.": "smaller-is-cheaper"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A loan is sold to another bank.",
+      "a": "where the payments go",
+      "no": {
+       "the borrower owes twice": "takes-the-thing-anyway",
+       "the debt is canceled": "nothing-happens"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two people owe 3,000 each. One pays 8%, one 29%.",
+      "a": "which debt costs more",
+      "no": {
+       "who is the wiser of the two": "judges-the-person",
+       "who has the better job": "judges-the-person"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A sofa in 24 parts. After 10 parts Mia sees the same one cheaper.",
+      "a": "No, she agreed to all 24.",
+      "no": {
+       "Yes, prices have changed.": "nothing-happens",
+       "Yes, after 10 parts it is hers.": "nothing-happens"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "No interest, no security, 12 parts for a hospital bill.",
+      "a": "Yes, an installment debt.",
+      "no": {
+       "No, without interest it is none.": "nothing-happens",
+       "No, it is about health.": "nothing-happens"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-sheet-for-a-debt",
+   "can": "sheet",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a car loan of 6,000 dollars; 36 payments of 190; fixed; the car can be taken",
+      "k": "6,840 paid, 840 interest; secured, installment",
+      "e": "Pat loses some hours at work and is 60 short each month"
+     },
+     {
+      "d": "a card with 900 owed; 2% a month on what is owed; the rate can change; no security",
+      "k": "18 dollars of interest in the first month; unsecured, revolving",
+      "e": "only 25 can be paid this month: 7 make the debt smaller"
+     },
+     {
+      "d": "a personal loan of 2,000; 24 payments of 95; fee 40; fixed; no security",
+      "k": "2,280 and 40 are 2,320, so 320 of cost; unsecured, installment",
+      "e": "an aunt offers to pay the rest after a year; is there a fee for that?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented debt of an invented person: {d}",
+   "ask": "answer four questions: is there security? once or again and again? does the rate stay? how long? | work out what it costs, or what it costs in the first month | compare: {k} | write what can happen if a payment is missed | now this happens: {e} | write two questions to the lender, and one sentence to begin the call",
+   "watch": [
+    {
+     "see": "you wrote good or bad",
+     "means": "these words do not say what it costs",
+     "next": "write rate, time and what is at risk"
+    },
+    {
+     "see": "you left out the fee",
+     "means": "it is easy to miss",
+     "next": "what is paid that was not borrowed?"
+    },
+    {
+     "see": "your first step is to wait",
+     "means": "letters are hard to open",
+     "next": "the first call before a payment is missed opens more ways"
+    },
+    {
+     "see": "you guessed the rate",
+     "means": "then the sum cannot be right",
+     "next": "look for the number in the contract, or write that it is missing"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "how much of a limit to use, closing a card": "revolving-vs-installment-credit",
+  "which debt to pay first": "a value and risk question; only what each dollar costs is shown",
+  "usual rates for each kind": "they change; only invented numbers"
+ },
+ "sources": [
+  "https://www.fdic.gov/consumer-resource-center/loans",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-prepayment-penalty-en-1957/"
+ ],
+ "lines": {
+  "twoquestionsfo": "is there a thing behind it, and how is it paid back?",
+  "twoquestionsfo.si": "a thing can be taken, and the loan is paid back in set parts",
+  "twoquestionsfo.ui": "no thing stands behind it, and it is paid back in set parts",
+  "twoquestionsfo.sr": "something stands behind it, and one can borrow again up to a limit",
+  "twoquestionsfo.ur": "no thing stands behind it, and one can borrow again up to a limit",
+  "whatcanchange": "what does this line of a contract tell about the coming payments?",
+  "whatcanchange.f": "the rate or the sum is set to the end",
+  "whatcanchange.v": "the rate or the payment follows something else, or changes after a time",
+  "whatcanchange.n": "the line is about something else",
+  "whattheloancos.i1": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i1.why": "24 times 75 is 1,800; less 1,520 is 280; plus the fee of 60 is 340",
+  "whattheloancos.i2": "How many dollars more does B cost in all?",
+  "whattheloancos.i2.why": "A: 24 times 100 is 2,400; B: 36 times 70 is 2,520; the difference is 120",
+  "whattheloancos.i3": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i3.why": "18 times 200 is 3,600; less 3,060 is 540",
+  "whattheloancos.i4": "How many dollars more does B cost in all?",
+  "whattheloancos.i4.why": "A: 12 times 110 is 1,320; B: 24 times 60 is 1,440; the difference is 120",
+  "whattheloancos.i5": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i5.why": "24 times 125 is 3,000; less 2,460 is 540; plus the fee of 25 is 565",
+  "whattheloancos.i6": "How many dollars more does B cost in all?",
+  "whattheloancos.i6.why": "A: 24 times 105 is 2,520; B: 36 times 80 is 2,880; the difference is 360",
+  "whattheloancos.i7": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i7.why": "48 times 185 is 8,880; less 8,260 is 620; plus the fee of 60 is 680",
+  "whattheloancos.i8": "How many dollars more does B cost in all?",
+  "whattheloancos.i8.why": "A: 36 times 155 is 5,580; B: 60 times 105 is 6,300; the difference is 720",
+  "whattheloancos.i9": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i9.why": "36 times 155 is 5,580; less 5,190 is 390; plus the fee of 60 is 450",
+  "whattheloancos.i10": "How many dollars more does B cost in all?",
+  "whattheloancos.i10.why": "A: 24 times 100 is 2,400; B: 36 times 75 is 2,700; the difference is 300",
+  "whattheloancos.i11": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i11.why": "48 times 130 is 6,240; less 5,180 is 1,060; plus the fee of 25 is 1,085",
+  "whattheloancos.i12": "How many dollars more does B cost in all?",
+  "whattheloancos.i12.why": "A: 24 times 95 is 2,280; B: 36 times 75 is 2,700; the difference is 420",
+  "whattheloancos.i13": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i13.why": "48 times 60 is 2,880; less 2,450 is 430; plus the fee of 40 is 470",
+  "whattheloancos.i14": "How many dollars more does B cost in all?",
+  "whattheloancos.i14.why": "A: 36 times 175 is 6,300; B: 60 times 110 is 6,600; the difference is 300",
+  "whattheloancos.i15": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i15.why": "18 times 195 is 3,510; less 3,230 is 280; plus the fee of 40 is 320",
+  "whattheloancos.i16": "How many dollars more does B cost in all?",
+  "whattheloancos.i16.why": "A: 24 times 185 is 4,440; B: 36 times 135 is 4,860; the difference is 420",
+  "whattheloancos.i17": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i17.why": "36 times 110 is 3,960; less 3,290 is 670; plus the fee of 25 is 695",
+  "whattheloancos.i18": "How many dollars more does B cost in all?",
+  "whattheloancos.i18.why": "A: 12 times 240 is 2,880; B: 24 times 125 is 3,000; the difference is 120",
+  "whattheloancos.i19": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i19.why": "36 times 85 is 3,060; less 2,510 is 550; plus the fee of 60 is 610",
+  "whattheloancos.i20": "How many dollars more does B cost in all?",
+  "whattheloancos.i20.why": "A: 12 times 170 is 2,040; B: 24 times 95 is 2,280; the difference is 240",
+  "whattheloancos.i21": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i21.why": "12 times 195 is 2,340; less 2,060 is 280; plus the fee of 25 is 305",
+  "whattheloancos.i22": "How many dollars more does B cost in all?",
+  "whattheloancos.i22.why": "A: 24 times 130 is 3,120; B: 36 times 90 is 3,240; the difference is 120",
+  "whattheloancos.i23": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i23.why": "36 times 85 is 3,060; less 2,510 is 550",
+  "whattheloancos.i24": "How many dollars more does B cost in all?",
+  "whattheloancos.i24.why": "A: 24 times 105 is 2,520; B: 36 times 75 is 2,700; the difference is 180",
+  "whattheloancos.i25": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i25.why": "12 times 170 is 2,040; less 1,740 is 300; plus the fee of 40 is 340",
+  "whattheloancos.i26": "How many dollars more does B cost in all?",
+  "whattheloancos.i26.why": "A: 36 times 180 is 6,480; B: 60 times 120 is 7,200; the difference is 720",
+  "whattheloancos.i27": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i27.why": "36 times 130 is 4,680; less 3,940 is 740",
+  "whattheloancos.i28": "How many dollars more does B cost in all?",
+  "whattheloancos.i28.why": "A: 24 times 110 is 2,640; B: 36 times 90 is 3,240; the difference is 600",
+  "whattheloancos.i29": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i29.why": "48 times 155 is 7,440; less 6,550 is 890; plus the fee of 40 is 930",
+  "whattheloancos.i30": "How many dollars more does B cost in all?",
+  "whattheloancos.i30.why": "A: 24 times 170 is 4,080; B: 36 times 125 is 4,500; the difference is 420",
+  "whattheloancos.i31": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i31.why": "24 times 155 is 3,720; less 3,200 is 520; plus the fee of 25 is 545",
+  "whattheloancos.i32": "How many dollars more does B cost in all?",
+  "whattheloancos.i32.why": "A: 36 times 200 is 7,200; B: 60 times 125 is 7,500; the difference is 300",
+  "whattheloancos.i33": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i33.why": "24 times 70 is 1,680; less 1,450 is 230",
+  "whattheloancos.i34": "How many dollars more does B cost in all?",
+  "whattheloancos.i34.why": "A: 36 times 220 is 7,920; B: 60 times 160 is 9,600; the difference is 1,680",
+  "whattheloancos.i35": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i35.why": "48 times 90 is 4,320; less 3,940 is 380; plus the fee of 60 is 440",
+  "whattheloancos.i36": "How many dollars more does B cost in all?",
+  "whattheloancos.i36.why": "A: 24 times 200 is 4,800; B: 36 times 160 is 5,760; the difference is 960",
+  "whattheloancos.i37": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i37.why": "12 times 150 is 1,800; less 1,530 is 270; plus the fee of 40 is 310",
+  "whattheloancos.i38": "How many dollars more does B cost in all?",
+  "whattheloancos.i38.why": "A: 36 times 105 is 3,780; B: 60 times 70 is 4,200; the difference is 420",
+  "whattheloancos.i39": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i39.why": "18 times 190 is 3,420; less 3,190 is 230",
+  "whattheloancos.i40": "How many dollars more does B cost in all?",
+  "whattheloancos.i40.why": "A: 24 times 135 is 3,240; B: 36 times 100 is 3,600; the difference is 360",
+  "whattheloancos.i41": "How many dollars does the loan cost beyond what was borrowed?",
+  "whattheloancos.i41.why": "12 times 190 is 2,280; less 1,900 is 380; plus the fee of 60 is 440",
+  "whattheloancos.i42": "How many dollars more does B cost in all?",
+  "whattheloancos.i42.why": "A: 36 times 120 is 4,320; B: 60 times 75 is 4,500; the difference is 180",
+  "whatfollowsfro.i1": "What does that change?",
+  "whatfollowsfro.i1.why": "it can help in a hard month; ask what it costs",
+  "whatfollowsfro.i2": "Where can a cost come from?",
+  "whatfollowsfro.i2.why": "who has several such plans at once loses track easily",
+  "whatfollowsfro.i3": "Which often has the higher rate, and why?",
+  "whatfollowsfro.i3.why": "a thing that can be sold makes the loan safer for the lender",
+  "whatfollowsfro.i4": "What can the lender do?",
+  "whatfollowsfro.i4.why": "the car is the security; that is why it helps to call before a payment is missed",
+  "whatfollowsfro.i5": "What is left out?",
+  "whatfollowsfro.i5.why": "without security there is still a duty to pay",
+  "whatfollowsfro.i6": "Which costs less in all?",
+  "whatfollowsfro.i6.why": "90 times 60 is 5,400; 150 times 30 is 4,500",
+  "whatfollowsfro.i7": "What can he do now that he could not do with a car loan?",
+  "whatfollowsfro.i7.why": "that is what revolving means",
+  "whatfollowsfro.i8": "What should be asked?",
+  "whatfollowsfro.i8.why": "a label does not pay; rate, time and later income count",
+  "whatfollowsfro.i9": "What does the debt show?",
+  "whatfollowsfro.i9.why": "a debt has a cause, and from outside nobody sees it",
+  "whatfollowsfro.i10": "What should a borrower work out before signing?",
+  "whatfollowsfro.i10.why": "variable means that today's number is only today's",
+  "whatfollowsfro.i11": "Which costs more interest in the first year?",
+  "whatfollowsfro.i11.why": "6% of 200,000 is 12,000; 24% of 2,000 is 480",
+  "whatfollowsfro.i12": "Which dollar saves more interest in a year if it is repaid?",
+  "whatfollowsfro.i12.why": "24 cents against 6; whether a person can spare the dollar is another question",
+  "whatfollowsfro.i13": "Which kind is it?",
+  "whatfollowsfro.i13.why": "a debt needs no bank; a short note with a date can save a friendship",
+  "whatfollowsfro.i14": "What begins in June?",
+  "whatfollowsfro.i14.why": "zero percent had an end",
+  "whatfollowsfro.i15": "What stands behind it?",
+  "whatfollowsfro.i15.why": "this makes it secured, and still revolving",
+  "whatfollowsfro.i16": "For whom does it matter most?",
+  "whatfollowsfro.i16.why": "such a fee is called a prepayment penalty; some loans have it",
+  "whatfollowsfro.i17": "What is a fair reason to take one?",
+  "whatfollowsfro.i17.why": "it costs more in all, and can still be what is possible",
+  "whatfollowsfro.i18": "Who must pay?",
+  "whatfollowsfro.i18.why": "who co-signs promises to pay if the other does not",
+  "whatfollowsfro.i19": "What really ends a debt?",
+  "whatfollowsfro.i19.why": "unopened letters make it larger; asking early opens more ways",
+  "whatfollowsfro.i20": "What happens to the sum owed?",
+  "whatfollowsfro.i20.why": "only what is above the interest makes the debt smaller",
+  "whatfollowsfro.i21": "What changes for the borrower?",
+  "whatfollowsfro.i21.why": "the terms stay; check the letter by a number you know, for cheats use this as well",
+  "whatfollowsfro.i22": "What does the table tell you?",
+  "whatfollowsfro.i22.why": "the rate can hang on many things: history, state, lender, luck",
+  "whatfollowsfro.i23": "Can she stop paying?",
+  "whatfollowsfro.i23.why": "a contract runs on; what she can do is ask to pay it off early",
+  "whatfollowsfro.i24": "Is it a debt?",
+  "whatfollowsfro.i24.why": "what must be paid later is a debt, also at 0%"
+ }
+}

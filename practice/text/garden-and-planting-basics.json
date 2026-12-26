@@ -1,0 +1,191 @@
+{
+ "title": "Planting basics",
+ "intro": "You are learning to match a plant to light, winter cold and soil. You read tags and plan a bed on paper.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  }
+ },
+ "tasks": {
+  "what-is-wrong": {
+   "title": "What is wrong?",
+   "about": "This checks that you can read a plant’s trouble and name the likely lack."
+  },
+  "tag-and-number": {
+   "title": "Tags and numbers",
+   "about": "This checks that you can judge plant choices from tags, zones and numbers."
+  },
+  "volume-of-a-bed": {
+   "title": "How much soil?",
+   "about": "This checks that you can work out the volume of a bed."
+  },
+  "a-bed-on-paper": {
+   "title": "Plan a bed on paper",
+   "materials": "Squared paper, a pencil, a ruler; seed packets or plant tags if you have some.",
+   "setup": "Your place:\n{place}\nPlants to choose from:\nTomato: 6 to 8 hours of sun, 24 inches apart.\nBush bean: 6 to 8 hours, 4 inches apart.\nLettuce: 4 hours are enough, 8 inches apart.\nLavender: 6 hours, dry soil, zones 5 to 9.",
+   "say": "Draw the bed, one square for 6 inches. Choose two plants and mark where each stands when grown. Work out the compost for a layer of 3 inches. Write why you left the other two out.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If each plant has the room of a grown plant:",
+     "means": "July will look the way you drew it.",
+     "next": "Draw the bed again for the month of sowing."
+    },
+    {
+     "see": "If you chose by taste and forgot the sun:",
+     "means": "Everybody does that once.",
+     "next": "Write the hours of sun on top of the page."
+    },
+    {
+     "see": "If your compost number has cubic feet:",
+     "means": "That is what stands on the bag.",
+     "next": "Check that you turned 3 inches into 1/4 foot."
+    },
+    {
+     "see": "If you planned the bed by the old wall:",
+     "means": "Look at the year of the wall.",
+     "next": "Move the bed or use pots with clean soil."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. In a real garden: gloves, only plants you know, nothing in the mouth, hands washed after; no digging before a grown-up has called 811.",
+   "values": {
+    "8 feet by 4 feet, sun from 9 to 5, zone 6, new bed": "8 feet by 4 feet, sun from 9 to 5, zone 6, new bed.",
+    "all four get enough sun, and lavender lives through a zone 6 winter if the soil drains. Compost: 8 × 4 × 1/4 = 8 cubic feet": "All four get enough sun, and lavender lives through a zone 6 winter if the soil drains. Compost: 8 × 4 × 1/4 = 8 cubic feet.",
+    "6 feet by 2 feet, sun from 7 to 11, zone 6, new bed": "6 feet by 2 feet, sun from 7 to 11, zone 6, new bed.",
+    "4 hours: lettuce fits, the others want more. Compost: 6 × 2 × 1/4 = 3 cubic feet": "4 hours: lettuce fits, the others want more. Compost: 6 × 2 × 1/4 = 3 cubic feet.",
+    "4 feet by 4 feet, sun all day, zone 3, new bed": "4 feet by 4 feet, sun all day, zone 3, new bed.",
+    "tomato, bean and lettuce are for one summer, so the zone does not stop them. Lavender would die in winter. Compost: 4 × 4 × 1/4 = 4 cubic feet": "Tomato, bean and lettuce are for one summer, so the zone does not stop them. Lavender would die in winter. Compost: 4 × 4 × 1/4 = 4 cubic feet.",
+    "10 feet by 2 feet, sun all day, zone 7, beside a painted wall of 1950": "10 feet by 2 feet, sun all day, zone 7, beside a painted wall of 1950.",
+    "first a soil test for lead by a grown-up, or another place. Until then the bed stays on paper. Compost: 10 × 2 × 1/4 = 5 cubic feet": "First a soil test for lead by a grown-up, or another place. Until then the bed stays on paper. Compost: 10 × 2 × 1/4 = 5 cubic feet."
+   }
+  }
+ },
+ "lines": {
+  "plant": "A garden note. What is the most likely trouble? Tap one. Then tap the check mark.",
+  "plant.l": "The place is too dark for this plant, and water or food cannot make up for it.",
+  "plant.w": "The soil stays wet, and roots without air die.",
+  "plant.z": "The plant's zone number is higher than the garden's.",
+  "plant.w1": "They stretch toward the light.",
+  "plant.w2": "They grow to where the light is.",
+  "plant.w3": "Full sun means at least 6 hours.",
+  "plant.w4": "Much leaf and no fruit in the shade.",
+  "plant.w5": "Beans need more sun than lettuce.",
+  "plant.w6": "Same pot, same water, another light.",
+  "plant.w7": "The tree took the sun away.",
+  "plant.w8": "Only the light differs.",
+  "plant.w9": "They stretch in the dark.",
+  "plant.w10": "Food does not take the place of light.",
+  "plant.w11": "Wet and still limp: the roots cannot breathe.",
+  "plant.w12": "The water cannot leave.",
+  "plant.w13": "The base rots.",
+  "plant.w14": "Healthy roots are pale and firm.",
+  "plant.w15": "Nobody asks the soil.",
+  "plant.w16": "Roof water runs to it, and clay holds it.",
+  "plant.w17": "The soil never dries at the top.",
+  "plant.w18": "Water was not what it lacked.",
+  "plant.w19": "It is wet all the time.",
+  "plant.w20": "Wet soil lets stem rot in.",
+  "plant.w21": "Zone 5 has much colder nights than zone 8.",
+  "plant.w22": "4 is colder than 7.",
+  "plant.w23": "Its limit is far above that cold.",
+  "plant.w24": "Snow shields the lower part. The air above it was too cold.",
+  "plant.w25": "It cannot live through that winter outside.",
+  "plant.w26": "Three zones too warm for the place.",
+  "plant.w27": "The twin met the cold.",
+  "plant.w28": "It is a plant for places with hardly any frost.",
+  "plant.w29": "What counts is the zone where it will stand.",
+  "plant.w30": "Sun and drainage were right, the winter was not.",
+  "tag.i1": "Can it live there in winter? Tap one. Then tap the check mark.",
+  "tag.i1.why": "The higher the number, the milder the winter.",
+  "tag.i2": "What does the zone leave out? Tap one. Then tap the check mark.",
+  "tag.i2.why": "The map rests on the average coldest winter night only.",
+  "tag.i3": "What helps both? Tap one. Then tap the check mark.",
+  "tag.i3.why": "It loosens clay and helps sand to hold water; a little sand in clay can set hard.",
+  "tag.i4": "How many cubic feet? Tap one. Then tap the check mark.",
+  "tag.i4.why": "3 inches are 1/4 foot; 8 × 3 × 1/4 = 6.",
+  "tag.i5": "How many bags for 1 inch? Tap one. Then tap the check mark.",
+  "tag.i5.why": "48 / 12 = 4.",
+  "tag.i6": "How many plants fit? Tap one. Then tap the check mark.",
+  "tag.i6.why": "6 feet are 72 inches; 72 / 18 = 4 gaps, and 4 gaps need 5 plants.",
+  "tag.i7": "What happens by July? Tap one. Then tap the check mark.",
+  "tag.i7.why": "The spacing is for the grown plant; tight leaves also stay wet and get sick.",
+  "tag.i8": "What do you do? Tap one. Then tap the check mark.",
+  "tag.i8.why": "Some plants droop in the heat and come back by themselves.",
+  "tag.i9": "What do you check before you water? Tap one. Then tap the check mark.",
+  "tag.i9.why": "Dry soil: water; wet soil: wait.",
+  "tag.i10": "What comes first? Tap one. Then tap the check mark.",
+  "tag.i10.why": "Old paint can leave lead in the soil; until the result is known, stay out of that soil.",
+  "tag.i11": "Which garden still works? Tap one. Then tap the check mark.",
+  "tag.i11.why": "EPA advises raised beds with clean soil above a barrier; leaves and roots carry soil dust.",
+  "tag.i12": "What is the risk? Tap one. Then tap the check mark.",
+  "tag.i12.why": "A small seed carries little food.",
+  "tag.i13": "What goes wrong? Tap one. Then tap the check mark.",
+  "tag.i13.why": "Wide is good, deep is not; a buried stem can rot.",
+  "tag.i14": "What is the honest advice? Tap one. Then tap the check mark.",
+  "tag.i14.why": "Plants make their food with light; fertilizer is not a meal.",
+  "tag.i15": "Which plan fits? Tap one. Then tap the check mark.",
+  "tag.i15.why": "Seven hours of sun suit herbs. The pot stands inside, where it cannot fall out of the window.",
+  "tag.i16": "What is wrong? Tap one. Then tap the check mark.",
+  "tag.i16.why": "Natural does not mean harmless; use finished compost, and wash what you eat raw.",
+  "tag.i17": "Why not take it? Tap one. Then tap the check mark.",
+  "tag.i17.why": "Deck wood from before 2004 was often treated with it; do not saw, sand or burn it.",
+  "tag.i18": "Why does this test prove nothing about water? Tap one. Then tap the check mark.",
+  "tag.i18.why": "Sun or water: nobody can say which one made the difference.",
+  "tag.i19": "How much soil fills it? Tap one. Then tap the check mark.",
+  "tag.i19.why": "6 × 4 × 1 = 24.",
+  "tag.i20": "How much compost is that? Tap one. Then tap the check mark.",
+  "tag.i20.why": "24 / 4 = 6, and the other 18 are soil.",
+  "tag.i21": "When about? Tap one. Then tap the check mark.",
+  "tag.i21.why": "21 days are left in May, June has 30, that makes 51; 9 more lead to July 9.",
+  "tag.i22": "Which is it, and does the zone matter? Tap one. Then tap the check mark.",
+  "tag.i22.why": "It has to live through the winter where it stands.",
+  "tag.i23": "What do you do with it? Tap one. Then tap the check mark.",
+  "tag.i23.why": "Some are deadly, also when cooked; nobody can tell from a picture in a book alone.",
+  "tag.i24": "What do you say? Tap one. Then tap the check mark.",
+  "tag.i24.why": "Any digging with a shovel needs the call, at least three working days ahead. Some states ask for more."
+ }
+}

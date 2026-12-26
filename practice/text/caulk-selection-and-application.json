@@ -1,0 +1,191 @@
+{
+ "title": "Choosing caulk",
+ "intro": "You are learning to choose a caulk for a joint and to read its label. A grown-up does the real work.",
+ "errors": {
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  }
+ },
+ "tasks": {
+  "which-tube": {
+   "title": "Which tube?",
+   "about": "This checks that you can pick a kind of caulk for a joint."
+  },
+  "why-did-it-fail": {
+   "title": "Why did it fail?",
+   "about": "This checks that you can find why a caulk job failed, or what a label allows."
+  },
+  "part-of-the-price": {
+   "title": "Part of the price",
+   "about": "This checks that you can work out what a percent of a length or price is."
+  },
+  "defend-the-tube": {
+   "title": "Defend your tube",
+   "materials": "Paper and a pencil.",
+   "setup": "On paper, write three made-up labels.\nA: indoors, acrylic latex, paint after 2 hours, not for standing water.\nB: kitchen and bath, silicone, mold-resistant, no paint, water after 24 hours.\nC: outdoors, stays flexible, joints up to 1/2 inch, paint after 7 days, strong smell: gloves and fresh air.",
+   "say": "The job:\n{job}\nChoose a tube, or none. Write two reasons from the label and one reason against your choice.\nThen compare:\n{key}\nNow change one fact of the job, so that another tube wins.",
+   "watch": [
+    {
+     "see": "If both of your reasons quote the label:",
+     "means": "You choose by facts.",
+     "next": "Ask what the label leaves out."
+    },
+    {
+     "see": "If you found nothing against your choice:",
+     "means": "Every tube has a weak side.",
+     "next": "Look at paint, water, time and smell."
+    },
+    {
+     "see": "If you took the strongest tube each time:",
+     "means": "Strong is not the same as fitting.",
+     "next": "Ask the three questions: wet, painted, moving?"
+    },
+    {
+     "see": "If you changed the job so that another tube won:",
+     "means": "You know what decides.",
+     "next": "Do it once more with only one word."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. Real caulk, blades and solvents are for a grown-up.",
+   "values": {
+    "a white baseboard in a dry hall, painted tomorrow": "A white baseboard in a dry hall, painted tomorrow.",
+    "A. It takes paint in 2 hours, and the hall is dry. Against it: it would not stand water": "A. It takes paint in 2 hours, and the hall is dry. Against it: it would not stand water.",
+    "the joint between tub and tile; the shower is needed in 30 hours": "The joint between tub and tile; the shower is needed in 30 hours.",
+    "B. It is made for water, and 24 hours are enough. Against it: nobody can paint it later": "B. It is made for water, and 24 hours are enough. Against it: nobody can paint it later.",
+    "the still joint between brick and window frame outside, 3/8 inch wide, painted in two weeks": "The still joint between brick and window frame outside, 3/8 inch wide, painted in two weeks.",
+    "C. It bends, it fits 3/8 inch and takes paint after 7 days. Against it: strong smell, so a grown-up with gloves lays it": "C. It bends, it fits 3/8 inch and takes paint after 7 days. Against it: strong smell, so a grown-up with gloves lays it.",
+    "around the hot exhaust pipe of a furnace": "Around the hot exhaust pipe of a furnace.",
+    "none of them. That is work for a heating professional with material made for heat": "None of them. That is work for a heating professional with material made for heat."
+   }
+  }
+ },
+ "lines": {
+  "tube": "A joint in a newer home. Which kind of caulk fits best? Tap one. Then tap the check mark.",
+  "tube.a": "The place stays dry and gets paint, and paint sticks to acrylic latex.",
+  "tube.s": "Water stands or splashes there, and silicone does not mind water. No paint is planned there.",
+  "tube.n": "Caulk is for a still, narrow, cool gap that is meant to be closed; this is something else.",
+  "tube.w1": "Dry and painted.",
+  "tube.w2": "High up, dry and painted.",
+  "tube.w3": "The frame stays still, and the paint must run across.",
+  "tube.w4": "Dry, and paint hides it.",
+  "tube.w5": "Primer is there for paint.",
+  "tube.w6": "Dry and painted.",
+  "tube.w7": "The board is fixed, and paint goes over it.",
+  "tube.w8": "Dry, indoors, painted.",
+  "tube.w9": "No heat here, only paint.",
+  "tube.w10": "The rail gets the same paint as the wall.",
+  "tube.w11": "Water runs over it every day.",
+  "tube.w12": "It is wet daily and moves a little.",
+  "tube.w13": "Splashes sit there, and nobody paints it.",
+  "tube.w14": "Two walls move, and water runs down.",
+  "tube.w15": "Wet hands and splashes, no paint.",
+  "tube.w16": "Glass and tile, wet, never painted.",
+  "tube.w17": "Wet work, no paint.",
+  "tube.w18": "Water splashes there each wash day.",
+  "tube.w19": "Puddles stand there after a bath.",
+  "tube.w20": "Steel, water and no paint.",
+  "tube.w21": "Damp air must leave here.",
+  "tube.w22": "Hot gas passes there. Only a heating professional seals it, with material made for heat.",
+  "tube.w23": "A door moves; a strip of weatherstripping belongs there.",
+  "tube.w24": "Rain that got in runs out here.",
+  "tube.w25": "Far too wide; caulk would sag, so another filler comes first.",
+  "tube.w26": "It must slide.",
+  "tube.w27": "Water pushes the bead off; the leak is mended first.",
+  "tube.w28": "A cover hides the rot; the wall is mended first.",
+  "tube.w29": "Closed up, it traps damp air and lint, which can burn.",
+  "tube.w30": "Somebody must open it in a hurry.",
+  "fail.i1": "What was the main mistake? Tap one. Then tap the check mark.",
+  "fail.i1.why": "Plain acrylic latex is for dry places; the tub joint is wet every day.",
+  "fail.i2": "What would have worked? Tap one. Then tap the check mark.",
+  "fail.i2.why": "Paint does not stick to cured silicone, however many coats.",
+  "fail.i3": "What was mixed up? Tap one. Then tap the check mark.",
+  "fail.i3.why": "The outside dries first; the label gives the hours until water, often 24.",
+  "fail.i4": "What did the new bead hold on to? Tap one. Then tap the check mark.",
+  "fail.i4.why": "A bead is only as firm as what lies under it.",
+  "fail.i5": "What will water do? Tap one. Then tap the check mark.",
+  "fail.i5.why": "A seal needs both sides; smoothing presses it on to both.",
+  "fail.i6": "Which job does it rule out? Tap one. Then tap the check mark.",
+  "fail.i6.why": "Water stands at a sink rim.",
+  "fail.i7": "What decides here? Tap one. Then tap the check mark.",
+  "fail.i7.why": "From 6 tonight to 6 tomorrow is 24 hours, so B is ready; for A nobody has read the hours yet.",
+  "fail.i8": "Which joint breaks this rule? Tap one. Then tap the check mark.",
+  "fail.i8.why": "Best depends on the job; paint does not stick to silicone.",
+  "fail.i9": "How many tubes? Tap one. Then tap the check mark.",
+  "fail.i9.why": "12 + 9 + 14 = 35 feet, more than one tube and less than two.",
+  "fail.i10": "How long is it in feet? Tap one. Then tap the check mark.",
+  "fail.i10.why": "30 + 30 + 60 = 120 inches, and 120 / 12 = 10 feet.",
+  "fail.i11": "What now? Tap one. Then tap the check mark.",
+  "fail.i11.why": "1/2 is wider than 1/4; a thick lump of caulk sags and cracks.",
+  "fail.i12": "What comes before removing it? Tap one. Then tap the check mark.",
+  "fail.i12.why": "Old paint and caulk may hold either, and nobody can tell by looking.",
+  "fail.i13": "What does a careful grown-up do? Tap one. Then tap the check mark.",
+  "fail.i13.why": "Many caulks give off fumes while they cure.",
+  "fail.i14": "What is the cause to mend? Tap one. Then tap the check mark.",
+  "fail.i14.why": "Mold needs damp; new caulk without a working fan molds again.",
+  "fail.i15": "What is missing? Tap one. Then tap the check mark.",
+  "fail.i15.why": "A seal fails at its edges first, and a pretty top says nothing about them.",
+  "fail.i16": "What is right? Tap one. Then tap the check mark.",
+  "fail.i16.why": "Below its limit it does not stick or cure as it should.",
+  "fail.i17": "What part of the job is yours? Tap one. Then tap the check mark.",
+  "fail.i17.why": "Blades and solvents are for the grown-up; the plan decides whether the job works.",
+  "fail.i18": "Which costs less for each year? Tap one. Then tap the check mark.",
+  "fail.i18.why": "4 / 5 = 0.80 and 9 / 15 = 0.60.",
+  "fail.i19": "What is it closest to? Tap one. Then tap the check mark.",
+  "fail.i19.why": "It takes paint; it stands damp better than plain acrylic latex and less than pure silicone.",
+  "fail.i20": "Does it matter? Tap one. Then tap the check mark.",
+  "fail.i20.why": "Water needs only one way in, and it is there all day.",
+  "fail.i21": "What was mended? Tap one. Then tap the check mark.",
+  "fail.i21.why": "Caulk does not mend a pipe under pressure; a plumber does.",
+  "fail.i22": "Is she right? Tap one. Then tap the check mark.",
+  "fail.i22.why": "Old caulk out, clean and dry: that decides how long the bead lasts.",
+  "fail.i23": "What do you send? Tap one. Then tap the check mark.",
+  "fail.i23.why": "Water gets behind the wall, so the owner should know now.",
+  "fail.i24": "What tells them apart? Tap one. Then tap the check mark.",
+  "fail.i24.why": "One brand sells many kinds; the use stands on the back."
+ }
+}

@@ -1,0 +1,1260 @@
+{
+ "topic": "personal-budget-fundamentals",
+ "learner": "self",
+ "understand": {
+  "eq": "income less expenses is what is left: a surplus if above zero, a deficit if below",
+  "plan": "a budget is a plan for money that has not been spent yet",
+  "rare": "rare costs belong in it: a yearly bill, shared by 12",
+  "order": "what must be paid first: home, food, way to work, medicine, what the law or a contract asks",
+  "mend": "when a plan does not fit, you change the plan; it is no failure",
+  "limit": "if income is too small for the needs, planning alone cannot close the gap; then help or more income is the point",
+  "share": "set shares, such as half for needs, do not fit every income"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "finds surplus, deficit and monthly part"
+  },
+  "compare": {
+   "claim": "produce",
+   "does": "compares plan and what was spent"
+  },
+  "line": {
+   "claim": "recognize",
+   "does": "sorts what a line of a budget is"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds what is wrong with a budget"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "builds a budget for an invented person"
+  }
+ },
+ "errors": {
+  "whatkindofline-as-i": {
+   "looks": "puts something else under \"income\"",
+   "suggests": "may take each sum that comes in for income",
+   "next": "does it come in, and does it have to go back?"
+  },
+  "whatkindofline-as-f": {
+   "looks": "puts something else under \"a fixed expense\"",
+   "suggests": "may think that fixed means needed",
+   "next": "is the sum set before the month begins?"
+  },
+  "whatkindofline-as-v": {
+   "looks": "puts something else under \"a variable expense\"",
+   "suggests": "may think that every bill moves",
+   "next": "can the sum be known before the month ends?"
+  },
+  "whatkindofline-as-r": {
+   "looks": "puts something else under \"money moved, no income and no expense\"",
+   "suggests": "may think that this money only moved",
+   "next": "is anybody richer or poorer because of it?"
+  },
+  "forgets-a-line": {
+   "looks": "leaves out one line",
+   "suggests": "may have lost a number or slipped in adding",
+   "next": "write all of them down, then add"
+  },
+  "forgets-the-yearly-bill": {
+   "looks": "leaves out the yearly bill",
+   "suggests": "it does not fall into this month",
+   "next": "share it by 12"
+  },
+  "yearly-bill-in-full": {
+   "looks": "counts the yearly bill in full each month",
+   "suggests": "may have read past the word year",
+   "next": "share it by 12"
+  },
+  "adds-instead-of-takes": {
+   "looks": "adds expenses to income",
+   "suggests": "may have lost the direction",
+   "next": "expenses go off"
+  },
+  "sum-of-expenses": {
+   "looks": "gives the sum of what goes out",
+   "suggests": "may have stopped early",
+   "next": "income less this sum"
+  },
+  "wrong-side-of-zero": {
+   "looks": "has the size right and the direction wrong",
+   "suggests": "may have taken the larger from the smaller without a sign",
+   "next": "did more come in, or go out?"
+  },
+  "gives-the-change-only": {
+   "looks": "gives the change, not the new price",
+   "suggests": "may have stopped one step early",
+   "next": "add or take away the change"
+  },
+  "adds-the-percent-as-an-amount": {
+   "looks": "adds 20 for 20%",
+   "suggests": "may treat percent as dollars",
+   "next": "work out the percent of the old price first"
+  },
+  "takes-the-percent-as-an-amount": {
+   "looks": "takes 20 away for 20%",
+   "suggests": "may treat percent as dollars",
+   "next": "work out the percent of the old price first"
+  },
+  "goes-the-wrong-way": {
+   "looks": "goes up for down, or down for up",
+   "suggests": "may have missed the direction",
+   "next": "say first: more or less than before?"
+  },
+  "blames-the-person": {
+   "looks": "looks for weak will",
+   "suggests": "may think that money trouble is always a fault",
+   "next": "do the numbers add up at all?"
+  },
+  "believes-in-the-paper": {
+   "looks": "trusts the plan more than the month",
+   "suggests": "a neat plan looks true",
+   "next": "what was really spent?"
+  },
+  "strikes-what-is-needed": {
+   "looks": "cuts something that cannot be left out",
+   "suggests": "may look for the largest line",
+   "next": "what happens next week without it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-line",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whatkindofline",
+    "groups": {
+     "i": "income",
+     "f": "a fixed expense",
+     "v": "a variable expense",
+     "r": "money moved, no income and no expense"
+    },
+    "items": [
+     {
+      "t": "the pay from the bakery, 1,450 dollars",
+      "g": "i",
+      "e": {
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "tips from four Saturdays",
+      "g": "i",
+      "e": {
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "a birthday gift of 30 dollars from an aunt",
+      "g": "i",
+      "e": {
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "12 dollars that a neighbor pays for watering plants",
+      "g": "i",
+      "e": {
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "the monthly pension",
+      "g": "i",
+      "e": {
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "a prize of 50 dollars in a drawing contest",
+      "g": "i",
+      "e": {
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "the pay for eight hours of babysitting",
+      "g": "i",
+      "e": {
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "rent, 640 on the first",
+      "g": "f",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "the bus pass, 55",
+      "g": "f",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "the loan payment for the van, 210 each month",
+      "g": "f",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "a music lesson, always 80 a month",
+      "g": "f",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "insurance, 45, on the tenth of each month",
+      "g": "f",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "the phone plan with one set price",
+      "g": "f",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "the monthly fee for the gym, always 25",
+      "g": "f",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "v": "whatkindofline-as-v",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "groceries",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "heating by use",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "fuel for the car",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "a haircut now and then",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "movies and cake",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "medicine for a cold",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "gifts for birthdays",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "repairs, some months none",
+      "g": "v",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "r": "whatkindofline-as-r"
+      }
+     },
+     {
+      "t": "200 dollars go from the checking to the savings account",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     },
+     {
+      "t": "50 dollars are taken out of the ATM",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     },
+     {
+      "t": "a friend lends 40 dollars until Friday",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     },
+     {
+      "t": "coins from the jar are changed into bills",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     },
+     {
+      "t": "the bank pays out a loan of 1,000 dollars",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     },
+     {
+      "t": "100 dollars go from one of your accounts to another",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     },
+     {
+      "t": "Mia puts 30 dollars from her wallet into the savings jar",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     },
+     {
+      "t": "a neighbor gives back the 15 dollars she had borrowed",
+      "g": "r",
+      "e": {
+       "i": "whatkindofline-as-i",
+       "f": "whatkindofline-as-f",
+       "v": "whatkindofline-as-v"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-does-the-month-end",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "howdoesthemont",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Comes in: $1,800. Goes out: rent $400, food $220, bus $100, other things $180.",
+      "a": "a surplus of $900",
+      "no": {
+       "a deficit of $900": "wrong-side-of-zero",
+       "a surplus of $1,120": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Comes in each month: $1,500. Goes out each month: $1,000. Once a year a bill of $480 arrives; for it an equal part is put aside each month.",
+      "a": "$460",
+      "no": {
+       "$20": "yearly-bill-in-full",
+       "$1,040": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Plan: school $100, fun $40, food $150. Spent: school $70, fun $25, food $120.",
+      "a": "75 dollars less than planned",
+      "no": {
+       "75 dollars more than planned": "wrong-side-of-zero",
+       "85 dollars less than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Comes in: $1,300. Goes out: rent $800, food $260, bus $110, other things $220.",
+      "a": "a deficit of $90",
+      "no": {
+       "a surplus of $90": "wrong-side-of-zero",
+       "a surplus of $20": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Comes in each month: $2,100. Goes out each month: $1,600. Once a year a bill of $336 arrives; for it an equal part is put aside each month.",
+      "a": "$472",
+      "no": {
+       "$164": "yearly-bill-in-full",
+       "$1,628": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Plan: school $50, bus $120, phone $190. Spent: school $55, bus $115, phone $215.",
+      "a": "25 dollars more than planned",
+      "no": {
+       "25 dollars less than planned": "wrong-side-of-zero",
+       "5 dollars more than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Comes in: $1,400. Goes out: rent $400, food $360, bus $100, other things $100.",
+      "a": "a surplus of $440",
+      "no": {
+       "a surplus of $540": "forgets-a-line",
+       "a surplus of $960": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Comes in each month: $1,800. Goes out each month: $900. Once a year a bill of $564 arrives; for it an equal part is put aside each month.",
+      "a": "$853",
+      "no": {
+       "$336": "yearly-bill-in-full",
+       "$947": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Plan: gifts $180, phone $170, school $50. Spent: gifts $155, phone $160, school $55.",
+      "a": "30 dollars less than planned",
+      "no": {
+       "30 dollars more than planned": "wrong-side-of-zero",
+       "40 dollars less than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Comes in: $1,300. Goes out: rent $900, food $420, bus $80, other things $250.",
+      "a": "a deficit of $350",
+      "no": {
+       "a surplus of $350": "wrong-side-of-zero",
+       "a deficit of $100": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Comes in each month: $2,600. Goes out each month: $1,900. Once a year a bill of $324 arrives; for it an equal part is put aside each month.",
+      "a": "$673",
+      "no": {
+       "$376": "yearly-bill-in-full",
+       "$1,927": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Plan: gifts $60, bus $180, fun $40. Spent: gifts $45, bus $210, fun $30.",
+      "a": "5 dollars more than planned",
+      "no": {
+       "5 dollars less than planned": "wrong-side-of-zero",
+       "15 dollars more than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Comes in: $1,600. Goes out: rent $500, food $410, bus $70, other things $50.",
+      "a": "a surplus of $570",
+      "no": {
+       "a deficit of $570": "wrong-side-of-zero",
+       "a surplus of $1,030": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Comes in each month: $1,600. Goes out each month: $1,300. Once a year a bill of $60 arrives; for it an equal part is put aside each month.",
+      "a": "$295",
+      "no": {
+       "$240": "yearly-bill-in-full",
+       "$1,305": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Plan: fun $130, gifts $70, school $190. Spent: fun $145, gifts $90, school $210.",
+      "a": "55 dollars more than planned",
+      "no": {
+       "55 dollars less than planned": "wrong-side-of-zero",
+       "65 dollars more than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Comes in: $1,300. Goes out: rent $400, food $200, bus $60, other things $220.",
+      "a": "a surplus of $420",
+      "no": {
+       "a surplus of $620": "forgets-a-line",
+       "a surplus of $880": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Comes in each month: $1,300. Goes out each month: $1,200. Once a year a bill of $528 arrives; for it an equal part is put aside each month.",
+      "a": "$56",
+      "no": {
+       "$2,500": "adds-instead-of-takes",
+       "$1,244": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Plan: phone $140, gifts $180, school $60. Spent: phone $115, gifts $185, school $65.",
+      "a": "15 dollars less than planned",
+      "no": {
+       "15 dollars more than planned": "wrong-side-of-zero",
+       "25 dollars less than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Comes in: $1,500. Goes out: rent $900, food $300, bus $80, other things $200.",
+      "a": "a surplus of $20",
+      "no": {
+       "a deficit of $20": "wrong-side-of-zero",
+       "a surplus of $1,480": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Comes in each month: $2,600. Goes out each month: $900. Once a year a bill of $636 arrives; for it an equal part is put aside each month.",
+      "a": "$1,647",
+      "no": {
+       "$1,700": "forgets-the-yearly-bill",
+       "$1,064": "yearly-bill-in-full"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Plan: phone $190, food $140, gifts $80. Spent: phone $185, food $170, gifts $65.",
+      "a": "10 dollars more than planned",
+      "no": {
+       "10 dollars less than planned": "wrong-side-of-zero",
+       "5 dollars less than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Comes in: $1,900. Goes out: rent $800, food $450, bus $70, other things $120.",
+      "a": "a surplus of $460",
+      "no": {
+       "a deficit of $460": "wrong-side-of-zero",
+       "a surplus of $1,440": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Comes in each month: $1,600. Goes out each month: $1,200. Once a year a bill of $588 arrives; for it an equal part is put aside each month.",
+      "a": "$351",
+      "no": {
+       "$400": "forgets-the-yearly-bill",
+       "$2,800": "adds-instead-of-takes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Plan: clothes $140, phone $50, gifts $100. Spent: clothes $115, phone $35, gifts $105.",
+      "a": "35 dollars less than planned",
+      "no": {
+       "25 dollars less than planned": "forgets-a-line",
+       "45 dollars less than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Comes in: $1,800. Goes out: rent $700, food $390, bus $40, other things $200.",
+      "a": "a surplus of $470",
+      "no": {
+       "a surplus of $670": "forgets-a-line",
+       "a surplus of $1,330": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Comes in each month: $2,500. Goes out each month: $1,900. Once a year a bill of $144 arrives; for it an equal part is put aside each month.",
+      "a": "$588",
+      "no": {
+       "$456": "yearly-bill-in-full",
+       "$1,912": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Plan: clothes $130, bus $50, school $150. Spent: clothes $135, bus $50, school $175.",
+      "a": "30 dollars more than planned",
+      "no": {
+       "30 dollars less than planned": "wrong-side-of-zero",
+       "40 dollars more than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Comes in: $1,700. Goes out: rent $500, food $200, bus $60, other things $230.",
+      "a": "a surplus of $710",
+      "no": {
+       "a deficit of $710": "wrong-side-of-zero",
+       "a surplus of $990": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Comes in each month: $2,100. Goes out each month: $1,800. Once a year a bill of $420 arrives; for it an equal part is put aside each month.",
+      "a": "$265",
+      "no": {
+       "$300": "forgets-the-yearly-bill",
+       "$3,900": "adds-instead-of-takes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Plan: bus $70, fun $30, phone $30. Spent: bus $100, fun $55, phone $50.",
+      "a": "75 dollars more than planned",
+      "no": {
+       "75 dollars less than planned": "wrong-side-of-zero",
+       "85 dollars more than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Comes in: $1,800. Goes out: rent $600, food $360, bus $70, other things $230.",
+      "a": "a surplus of $540",
+      "no": {
+       "a deficit of $540": "wrong-side-of-zero",
+       "a surplus of $610": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Comes in each month: $2,500. Goes out each month: $1,100. Once a year a bill of $96 arrives; for it an equal part is put aside each month.",
+      "a": "$1,392",
+      "no": {
+       "$1,400": "forgets-the-yearly-bill",
+       "$1,304": "yearly-bill-in-full"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Plan: clothes $190, phone $160, fun $190. Spent: clothes $170, phone $170, fun $170.",
+      "a": "30 dollars less than planned",
+      "no": {
+       "30 dollars more than planned": "wrong-side-of-zero",
+       "40 dollars less than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Comes in: $1,700. Goes out: rent $500, food $350, bus $50, other things $220.",
+      "a": "a surplus of $580",
+      "no": {
+       "a deficit of $580": "wrong-side-of-zero",
+       "a surplus of $930": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Comes in each month: $2,400. Goes out each month: $1,000. Once a year a bill of $480 arrives; for it an equal part is put aside each month.",
+      "a": "$1,360",
+      "no": {
+       "$1,400": "forgets-the-yearly-bill",
+       "$1,040": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Plan: food $190, clothes $190, gifts $90. Spent: food $215, clothes $180, gifts $95.",
+      "a": "20 dollars more than planned",
+      "no": {
+       "20 dollars less than planned": "wrong-side-of-zero",
+       "25 dollars more than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Comes in: $1,500. Goes out: rent $700, food $340, bus $90, other things $70.",
+      "a": "a surplus of $300",
+      "no": {
+       "a surplus of $370": "forgets-a-line",
+       "a surplus of $1,200": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Comes in each month: $1,300. Goes out each month: $1,200. Once a year a bill of $564 arrives; for it an equal part is put aside each month.",
+      "a": "$53",
+      "no": {
+       "$2,500": "adds-instead-of-takes",
+       "$1,247": "sum-of-expenses"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Plan: school $70, bus $110, gifts $70. Spent: school $75, bus $95, gifts $95.",
+      "a": "15 dollars more than planned",
+      "no": {
+       "5 dollars more than planned": "forgets-a-line",
+       "25 dollars more than planned": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Comes in: $1,800. Goes out: rent $600, food $300, bus $50, other things $160.",
+      "a": "a surplus of $690",
+      "no": {
+       "a deficit of $690": "wrong-side-of-zero",
+       "a surplus of $990": "forgets-a-line"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Comes in each month: $1,800. Goes out each month: $1,400. Once a year a bill of $456 arrives; for it an equal part is put aside each month.",
+      "a": "$362",
+      "no": {
+       "$400": "forgets-the-yearly-bill",
+       "$3,200": "adds-instead-of-takes"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Plan: fun $100, food $60, phone $50. Spent: fun $90, food $50, phone $20.",
+      "a": "50 dollars less than planned",
+      "no": {
+       "10 dollars less than planned": "forgets-a-line",
+       "60 dollars less than planned": "forgets-a-line"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-and-month",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "up",
+     "down"
+    ]
+   }
+  },
+  {
+   "id": "what-is-wrong-with-this-budget",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatiswrongwit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ella adds: rent 500, food 240, bus 50, and writes 690.",
+      "a": "add it again",
+      "no": {
+       "strike the bus": "strikes-what-is-needed",
+       "trust the sum": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A birthday present of 200 dollars came in May. The plan now counts 200 more each month.",
+      "a": "A gift does not come monthly.",
+      "no": {
+       "A gift may not be written down.": "believes-in-the-paper",
+       "200 is too much for a present.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Phil plans with 2,000, the pay in his contract. 1,610 reach his account.",
+      "a": "1,610",
+      "no": {
+       "2,000": "believes-in-the-paper",
+       "3,610": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two roommates have one plan. Only one of them knows it.",
+      "a": "The other one spends without it.",
+      "no": {
+       "The plan is not valid by law.": "believes-in-the-paper",
+       "Nothing, for one is enough.": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In: 1,500. Out: rent 700, food 0, bus 60, phone 30. “710 left!”",
+      "a": "Food cannot be zero.",
+      "no": {
+       "Phone is too low to be true.": "strikes-what-is-needed",
+       "Nothing, it adds up.": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In March the plan was broken by a dentist bill. “I cannot budget.”",
+      "a": "The plan had no line for rare costs.",
+      "no": {
+       "Plans are for people with strong wills.": "blames-the-person",
+       "The dentist should wait.": "strikes-what-is-needed"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Needs cost 1,300 a month, 1,200 come in.",
+      "a": "make 1,200 cover 1,300",
+      "no": {
+       "show how large the gap is": "believes-in-the-paper",
+       "put the bills in an order": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A loan of 500 dollars is written under income.",
+      "a": "The month looks better than it is.",
+      "no": {
+       "A loan must stand in a list of its own color.": "believes-in-the-paper",
+       "Nothing, 500 came in.": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two plans: A lists 40 lines, B lists 9. A was given up after a week.",
+      "a": "A plan must be one you can keep up.",
+      "no": {
+       "More lines are always better than few.": "believes-in-the-paper",
+       "The person is lazy.": "blames-the-person"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“I plan 100 for food, since last month it was 280.”",
+      "a": "The plan will not hold.",
+      "no": {
+       "Food will become cheaper.": "believes-in-the-paper",
+       "They save 180 for sure.": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Fun was planned with 40, and 40 were spent. “I feel bad about it.”",
+      "a": "It went just as planned.",
+      "no": {
+       "Fun should be zero in a good plan.": "blames-the-person",
+       "40 is a deficit.": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Pay comes every two weeks, 600 each time. The plan says 1,200 a month.",
+      "a": "two months a year with three pays",
+      "no": {
+       "every month, by 600": "believes-in-the-paper",
+       "none, 26 pays are 12 months": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Income changes: 900, 1,400, 1,100, 1,300.",
+      "a": "900, the lowest",
+      "no": {
+       "1,400, the best": "believes-in-the-paper",
+       "4,700, all of it": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "200 dollars went from checking to savings. The plan counts them as spent.",
+      "a": "not at all",
+      "no": {
+       "by 200 dollars": "believes-in-the-paper",
+       "by 400 dollars": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A friend says: “Half for needs, or you do it wrong.” Ana's rent alone takes 55%.",
+      "a": "Such shares do not fit every income.",
+      "no": {
+       "Ana wastes too much money on her rent.": "blames-the-person",
+       "She should stop paying for heat.": "strikes-what-is-needed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The plan ends with exactly 0 left.",
+      "a": "No, if saving has its own line.",
+      "no": {
+       "Yes, 0 means that one is broke.": "believes-in-the-paper",
+       "Yes, a plan must end above 500.": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Spent: 310 on food, planned 250, three months in a row.",
+      "a": "the number in the plan",
+      "no": {
+       "the pencil": "believes-in-the-paper",
+       "nothing, 250 is right": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Leo pays the game first and is short for the bus to work.",
+      "a": "putting needs at the top",
+      "no": {
+       "a better and longer game": "strikes-what-is-needed",
+       "not going to work": "strikes-what-is-needed"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A yearly bill of 360 arrives in June. Each June is a disaster.",
+      "a": "30 aside each month",
+      "no": {
+       "360 aside each month": "believes-in-the-paper",
+       "hoping that June is late": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two people with the same pay end differently: one pays for a sick father.",
+      "a": "nothing from this",
+      "no": {
+       "the one with more left": "blames-the-person",
+       "the one without a father": "blames-the-person"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The budget of the club: in 300, out 280. In fact 340 went out.",
+      "a": "a deficit of 40",
+      "no": {
+       "a surplus of 20": "believes-in-the-paper",
+       "a surplus of 40": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The line “other” is 35% of all costs.",
+      "a": "find out what is in it",
+      "no": {
+       "cut it to zero": "strikes-what-is-needed",
+       "rename it “needs” and go on": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "To close a gap of 60, Rui strikes medicine for 60.",
+      "a": "It can harm him, and cost more later.",
+      "no": {
+       "60 is too small a sum.": "believes-in-the-paper",
+       "Medicine does not belong in a budget.": "believes-in-the-paper"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Plan in January, looked at again in December.",
+      "a": "a look each week or month",
+      "no": {
+       "a second plan for February": "believes-in-the-paper",
+       "more colors": "believes-in-the-paper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-month-for-somebody",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Lina, 20, earns 1,520 a month after taxes; rent 610, food about 260, bus 48, phone 25; a yearly bill of 180",
+      "k": "15 a month for the yearly bill; without joy or a reserve 562 are left to share out",
+      "e": "her bike to work breaks: 90"
+     },
+     {
+      "w": "Tom and Ida earn 2,900 together; rent 1,150, food 520, car 310, daycare 480; a yearly bill of 600",
+      "k": "50 a month for the yearly bill; 390 are left to share out",
+      "e": "Ida's hours are cut: 250 less a month"
+     },
+     {
+      "w": "a theater group takes in 420 a month; hall 200, lights 60, paint about 45; a yearly license of 240",
+      "k": "20 a month for the license; 95 are left",
+      "e": "ten costumes are needed: 150"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a spreadsheet",
+   "setup": "invented: {w}",
+   "ask": "write what comes in | write what goes out: fixed first, then variable, then a twelfth of the yearly bill | work out what is left: {k} | give every dollar of it a job, and one of them is joy | now this happens: {e} | mend the plan: which lines give, and by how much? | write one line that must not be touched, and why",
+   "watch": [
+    {
+     "see": "you cut food or medicine first",
+     "means": "large lines draw the eye",
+     "next": "ask what happens next week without it"
+    },
+    {
+     "see": "there is no line for joy",
+     "means": "such plans are soon given up",
+     "next": "put in a small one"
+    },
+    {
+     "see": "it does not add up whatever you do",
+     "means": "some months cannot be mended by planning",
+     "next": "write what else could help: more time to pay, help from an office, extra hours"
+    },
+    {
+     "see": "a partner planned it otherwise",
+     "means": "both plans can hold",
+     "next": "compare: does each end at zero or above?"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "writing costs down": "expense-tracking-and-categorization",
+  "yearly effect of a change, shares": "expense-categorization-and-analysis",
+  "the 50/30/20 rule": "left out as a rule: it does not fit low incomes or high rents"
+ },
+ "sources": [
+  "https://www.stern.nyu.edu/experience-stern/faculty-research/adam-alter-exceptional-expense"
+ ],
+ "lines": {
+  "whatkindofline": "in a budget for one month, what is this line?",
+  "whatkindofline.i": "money comes in that need not go back",
+  "whatkindofline.f": "the same sum is due each month",
+  "whatkindofline.v": "the sum depends on what is used or bought",
+  "whatkindofline.r": "it only changes its place, or it is borrowed and must go back",
+  "howdoesthemont.i1": "What does the month end with?",
+  "howdoesthemont.i1.why": "400 and 220 and 100 and 180 are 900; 1,800 less 900 is 900",
+  "howdoesthemont.i2": "How many dollars are left in a month?",
+  "howdoesthemont.i2.why": "480 shared by 12 is 40; 1,500 less 1,000 less 40 is 460",
+  "howdoesthemont.i3": "How do plan and month compare in all?",
+  "howdoesthemont.i3.why": "planned 290, spent 215",
+  "howdoesthemont.i4": "What does the month end with?",
+  "howdoesthemont.i4.why": "800 and 260 and 110 and 220 are 1,390; 1,300 less 1,390 is 90 below zero",
+  "howdoesthemont.i5": "How many dollars are left in a month?",
+  "howdoesthemont.i5.why": "336 shared by 12 is 28; 2,100 less 1,600 less 28 is 472",
+  "howdoesthemont.i6": "How do plan and month compare in all?",
+  "howdoesthemont.i6.why": "planned 360, spent 385",
+  "howdoesthemont.i7": "What does the month end with?",
+  "howdoesthemont.i7.why": "400 and 360 and 100 and 100 are 960; 1,400 less 960 is 440",
+  "howdoesthemont.i8": "How many dollars are left in a month?",
+  "howdoesthemont.i8.why": "564 shared by 12 is 47; 1,800 less 900 less 47 is 853",
+  "howdoesthemont.i9": "How do plan and month compare in all?",
+  "howdoesthemont.i9.why": "planned 400, spent 370",
+  "howdoesthemont.i10": "What does the month end with?",
+  "howdoesthemont.i10.why": "900 and 420 and 80 and 250 are 1,650; 1,300 less 1,650 is 350 below zero",
+  "howdoesthemont.i11": "How many dollars are left in a month?",
+  "howdoesthemont.i11.why": "324 shared by 12 is 27; 2,600 less 1,900 less 27 is 673",
+  "howdoesthemont.i12": "How do plan and month compare in all?",
+  "howdoesthemont.i12.why": "planned 280, spent 285",
+  "howdoesthemont.i13": "What does the month end with?",
+  "howdoesthemont.i13.why": "500 and 410 and 70 and 50 are 1,030; 1,600 less 1,030 is 570",
+  "howdoesthemont.i14": "How many dollars are left in a month?",
+  "howdoesthemont.i14.why": "60 shared by 12 is 5; 1,600 less 1,300 less 5 is 295",
+  "howdoesthemont.i15": "How do plan and month compare in all?",
+  "howdoesthemont.i15.why": "planned 390, spent 445",
+  "howdoesthemont.i16": "What does the month end with?",
+  "howdoesthemont.i16.why": "400 and 200 and 60 and 220 are 880; 1,300 less 880 is 420",
+  "howdoesthemont.i17": "How many dollars are left in a month?",
+  "howdoesthemont.i17.why": "528 shared by 12 is 44; 1,300 less 1,200 less 44 is 56",
+  "howdoesthemont.i18": "How do plan and month compare in all?",
+  "howdoesthemont.i18.why": "planned 380, spent 365",
+  "howdoesthemont.i19": "What does the month end with?",
+  "howdoesthemont.i19.why": "900 and 300 and 80 and 200 are 1,480; 1,500 less 1,480 is 20",
+  "howdoesthemont.i20": "How many dollars are left in a month?",
+  "howdoesthemont.i20.why": "636 shared by 12 is 53; 2,600 less 900 less 53 is 1,647",
+  "howdoesthemont.i21": "How do plan and month compare in all?",
+  "howdoesthemont.i21.why": "planned 410, spent 420",
+  "howdoesthemont.i22": "What does the month end with?",
+  "howdoesthemont.i22.why": "800 and 450 and 70 and 120 are 1,440; 1,900 less 1,440 is 460",
+  "howdoesthemont.i23": "How many dollars are left in a month?",
+  "howdoesthemont.i23.why": "588 shared by 12 is 49; 1,600 less 1,200 less 49 is 351",
+  "howdoesthemont.i24": "How do plan and month compare in all?",
+  "howdoesthemont.i24.why": "planned 290, spent 255",
+  "howdoesthemont.i25": "What does the month end with?",
+  "howdoesthemont.i25.why": "700 and 390 and 40 and 200 are 1,330; 1,800 less 1,330 is 470",
+  "howdoesthemont.i26": "How many dollars are left in a month?",
+  "howdoesthemont.i26.why": "144 shared by 12 is 12; 2,500 less 1,900 less 12 is 588",
+  "howdoesthemont.i27": "How do plan and month compare in all?",
+  "howdoesthemont.i27.why": "planned 330, spent 360",
+  "howdoesthemont.i28": "What does the month end with?",
+  "howdoesthemont.i28.why": "500 and 200 and 60 and 230 are 990; 1,700 less 990 is 710",
+  "howdoesthemont.i29": "How many dollars are left in a month?",
+  "howdoesthemont.i29.why": "420 shared by 12 is 35; 2,100 less 1,800 less 35 is 265",
+  "howdoesthemont.i30": "How do plan and month compare in all?",
+  "howdoesthemont.i30.why": "planned 130, spent 205",
+  "howdoesthemont.i31": "What does the month end with?",
+  "howdoesthemont.i31.why": "600 and 360 and 70 and 230 are 1,260; 1,800 less 1,260 is 540",
+  "howdoesthemont.i32": "How many dollars are left in a month?",
+  "howdoesthemont.i32.why": "96 shared by 12 is 8; 2,500 less 1,100 less 8 is 1,392",
+  "howdoesthemont.i33": "How do plan and month compare in all?",
+  "howdoesthemont.i33.why": "planned 540, spent 510",
+  "howdoesthemont.i34": "What does the month end with?",
+  "howdoesthemont.i34.why": "500 and 350 and 50 and 220 are 1,120; 1,700 less 1,120 is 580",
+  "howdoesthemont.i35": "How many dollars are left in a month?",
+  "howdoesthemont.i35.why": "480 shared by 12 is 40; 2,400 less 1,000 less 40 is 1,360",
+  "howdoesthemont.i36": "How do plan and month compare in all?",
+  "howdoesthemont.i36.why": "planned 470, spent 490",
+  "howdoesthemont.i37": "What does the month end with?",
+  "howdoesthemont.i37.why": "700 and 340 and 90 and 70 are 1,200; 1,500 less 1,200 is 300",
+  "howdoesthemont.i38": "How many dollars are left in a month?",
+  "howdoesthemont.i38.why": "564 shared by 12 is 47; 1,300 less 1,200 less 47 is 53",
+  "howdoesthemont.i39": "How do plan and month compare in all?",
+  "howdoesthemont.i39.why": "planned 250, spent 265",
+  "howdoesthemont.i40": "What does the month end with?",
+  "howdoesthemont.i40.why": "600 and 300 and 50 and 160 are 1,110; 1,800 less 1,110 is 690",
+  "howdoesthemont.i41": "How many dollars are left in a month?",
+  "howdoesthemont.i41.why": "456 shared by 12 is 38; 1,800 less 1,400 less 38 is 362",
+  "howdoesthemont.i42": "How do plan and month compare in all?",
+  "howdoesthemont.i42.why": "planned 210, spent 160",
+  "whatiswrongwit.i1": "What is the first thing to do?",
+  "whatiswrongwit.i1.why": "500 and 240 and 50 are 790; the plan was 100 too kind",
+  "whatiswrongwit.i2": "What is wrong?",
+  "whatiswrongwit.i2.why": "what comes once can go to a goal or a reserve, not into every month",
+  "whatiswrongwit.i3": "Which number belongs in the plan?",
+  "whatiswrongwit.i3.why": "taxes and insurance are taken off before the pay arrives",
+  "whatiswrongwit.i4": "What will likely go wrong?",
+  "whatiswrongwit.i4.why": "a shared plan works if both have made it",
+  "whatiswrongwit.i5": "What is wrong?",
+  "whatiswrongwit.i5.why": "the sum is right, but nobody lives a month without food",
+  "whatiswrongwit.i6": "What is a fairer view?",
+  "whatiswrongwit.i6.why": "a small sum set aside each month catches such bills",
+  "whatiswrongwit.i7": "What can the best plan not do?",
+  "whatiswrongwit.i7.why": "then it takes help, lower rent or more income; it is no lack of will",
+  "whatiswrongwit.i8": "What goes wrong?",
+  "whatiswrongwit.i8.why": "it must go back, with interest",
+  "whatiswrongwit.i9": "What does this show?",
+  "whatiswrongwit.i9.why": "a plan nobody uses helps nobody",
+  "whatiswrongwit.i10": "What is likely to happen?",
+  "whatiswrongwit.i10.why": "a wish is no plan; begin with what was spent",
+  "whatiswrongwit.i11": "What does the plan say?",
+  "whatiswrongwit.i11.why": "money planned for joy may be spent on joy",
+  "whatiswrongwit.i12": "Which months surprise this person?",
+  "whatiswrongwit.i12.why": "26 pays in a year are two more than 24",
+  "whatiswrongwit.i13": "Which sum is safest to plan with?",
+  "whatiswrongwit.i13.why": "what comes in above that can fill a reserve for thin months",
+  "whatiswrongwit.i14": "How much poorer is the person?",
+  "whatiswrongwit.i14.why": "the money has only moved",
+  "whatiswrongwit.i15": "What is true?",
+  "whatiswrongwit.i15.why": "where rents are high and pay is low, needs take more",
+  "whatiswrongwit.i16": "Is it a bad plan?",
+  "whatiswrongwit.i16.why": "every dollar can have a job, and saving is one of them",
+  "whatiswrongwit.i17": "What should change?",
+  "whatiswrongwit.i17.why": "three months say that 250 is too low; then another line must give 60",
+  "whatiswrongwit.i18": "What helps next month?",
+  "whatiswrongwit.i18.why": "what other things depend on comes first",
+  "whatiswrongwit.i19": "What is the simple mend?",
+  "whatiswrongwit.i19.why": "360 shared by 12 is 30",
+  "whatiswrongwit.i20": "What can you tell about who plans better?",
+  "whatiswrongwit.i20.why": "what is left depends on more than planning",
+  "whatiswrongwit.i21": "With what did the month end?",
+  "whatiswrongwit.i21.why": "what counts is what happened: 300 less 340",
+  "whatiswrongwit.i22": "What is the next step?",
+  "whatiswrongwit.i22.why": "nobody can plan what has no name",
+  "whatiswrongwit.i23": "What is wrong?",
+  "whatiswrongwit.i23.why": "a doctor, a pharmacy or an office may know cheaper ways",
+  "whatiswrongwit.i24": "What is missing?",
+  "whatiswrongwit.i24.why": "small drifts are easy to mend early"
+ }
+}

@@ -1,0 +1,1235 @@
+{
+ "topic": "reading-simple-staff-notation",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: staff, clef, ledger line, note value, rest, dot, accidental, key signature, bar line",
+  "count": "lines and spaces are counted from the bottom; line, space, line, space: each place is the next letter",
+  "treble": "treble clef curls round line 2: G; lines E G B D F, spaces F A C E",
+  "bass": "bass clef: its two dots stand on both sides of line 4: F; lines G B D F A, spaces A C E G",
+  "values": "whole 4, half 2, quarter 1, eighth 1/2 quarter beats; a dot adds half of the note itself",
+  "signs": "a sharp, flat or natural in front of a note holds to the end of the bar, at that height; the key signature holds all through",
+  "one": "staff notation is one way of writing music; guitar tablature and number notation are others; many musicians use none"
+ },
+ "can": {
+  "place": {
+   "claim": "recognize",
+   "does": "names a note from clef and place"
+  },
+  "length": {
+   "claim": "produce",
+   "does": "adds note values, dots and rests"
+  },
+  "sign": {
+   "claim": "explain",
+   "does": "says which sign holds here and finds the reader’s mistake"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes a short message on a staff of your own"
+  }
+ },
+ "errors": {
+  "mixes-up-line-and-space": {
+   "looks": "is one place off",
+   "suggests": "may count lines and spaces apart",
+   "next": "line, space, line, space: the letters go on one by one"
+  },
+  "other-clef": {
+   "looks": "gives the name from the other clef",
+   "suggests": "may know one clef only",
+   "next": "say the clef first"
+  },
+  "adds-wrongly": {
+   "looks": "adds wrongly",
+   "suggests": "may have mixed up half and quarter notes",
+   "next": "write the length of each note above it"
+  },
+  "forgets-the-dot": {
+   "looks": "leaves out the dot",
+   "suggests": "the dot is small",
+   "next": "a dot adds half of the note itself"
+  },
+  "forgets-an-accidental": {
+   "looks": "forgets a sharp or flat",
+   "suggests": "may look only at the note",
+   "next": "look left: in this bar, then at the start of the line"
+  },
+  "keeps-an-accidental-too-long": {
+   "looks": "lets a sign count where it does not",
+   "suggests": "may think it holds for the whole piece, or for other letters too",
+   "next": "a sign is for one letter, from its place to the bar line; the signature is for its own letters"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-note-is-here",
+   "can": "place",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "place",
+    "items": [
+     {
+      "id": "i1",
+      "a": "E",
+      "no": {
+       "G": "other-clef",
+       "D": "mixes-up-line-and-space"
+      },
+      "show": "Clef: treble. Place: line 1."
+     },
+     {
+      "id": "i2",
+      "a": "F",
+      "no": {
+       "A": "other-clef",
+       "G": "mixes-up-line-and-space"
+      },
+      "show": "A flute player reads the treble clef. The note sits in space 1."
+     },
+     {
+      "id": "i3",
+      "a": "G",
+      "no": {
+       "B": "other-clef",
+       "F": "mixes-up-line-and-space"
+      },
+      "show": "You draw a treble clef and one note head on line 2."
+     },
+     {
+      "id": "i4",
+      "a": "A",
+      "no": {
+       "C": "other-clef",
+       "B": "mixes-up-line-and-space"
+      },
+      "show": "Somebody hides a letter in notes: treble clef, space 2."
+     },
+     {
+      "id": "i5",
+      "a": "B",
+      "no": {
+       "D": "other-clef",
+       "A": "mixes-up-line-and-space"
+      },
+      "show": "Clef: treble. Place: line 3."
+     },
+     {
+      "id": "i6",
+      "a": "C",
+      "no": {
+       "E": "other-clef",
+       "D": "mixes-up-line-and-space"
+      },
+      "show": "A flute player reads the treble clef. The note sits in space 3."
+     },
+     {
+      "id": "i7",
+      "a": "D",
+      "no": {
+       "F": "other-clef",
+       "C": "mixes-up-line-and-space"
+      },
+      "show": "You draw a treble clef and one note head on line 4."
+     },
+     {
+      "id": "i8",
+      "a": "E",
+      "no": {
+       "G": "other-clef",
+       "F": "mixes-up-line-and-space"
+      },
+      "show": "Somebody hides a letter in notes: treble clef, space 4."
+     },
+     {
+      "id": "i9",
+      "a": "F",
+      "no": {
+       "A": "other-clef",
+       "E": "mixes-up-line-and-space"
+      },
+      "show": "Clef: treble. Place: line 5."
+     },
+     {
+      "id": "i10",
+      "a": "C",
+      "no": {
+       "D": "mixes-up-line-and-space",
+       "B": "mixes-up-line-and-space"
+      },
+      "show": "A flute player reads the treble clef. The note sits on the first extra line below the staff."
+     },
+     {
+      "id": "i11",
+      "a": "G",
+      "no": {
+       "E": "other-clef",
+       "F": "mixes-up-line-and-space"
+      },
+      "show": "You draw a bass clef and one note head on line 1."
+     },
+     {
+      "id": "i12",
+      "a": "A",
+      "no": {
+       "F": "other-clef",
+       "B": "mixes-up-line-and-space"
+      },
+      "show": "Somebody hides a letter in notes: bass clef, space 1."
+     },
+     {
+      "id": "i13",
+      "a": "B",
+      "no": {
+       "G": "other-clef",
+       "A": "mixes-up-line-and-space"
+      },
+      "show": "Clef: bass. Place: line 2."
+     },
+     {
+      "id": "i14",
+      "a": "C",
+      "no": {
+       "A": "other-clef",
+       "D": "mixes-up-line-and-space"
+      },
+      "show": "A tuba player reads the bass clef. The note sits in space 2."
+     },
+     {
+      "id": "i15",
+      "a": "D",
+      "no": {
+       "B": "other-clef",
+       "C": "mixes-up-line-and-space"
+      },
+      "show": "You draw a bass clef and one note head on line 3."
+     },
+     {
+      "id": "i16",
+      "a": "E",
+      "no": {
+       "C": "other-clef",
+       "F": "mixes-up-line-and-space"
+      },
+      "show": "Somebody hides a letter in notes: bass clef, space 3."
+     },
+     {
+      "id": "i17",
+      "a": "F",
+      "no": {
+       "D": "other-clef",
+       "E": "mixes-up-line-and-space"
+      },
+      "show": "Clef: bass. Place: line 4."
+     },
+     {
+      "id": "i18",
+      "a": "G",
+      "no": {
+       "E": "other-clef",
+       "A": "mixes-up-line-and-space"
+      },
+      "show": "A tuba player reads the bass clef. The note sits in space 4."
+     },
+     {
+      "id": "i19",
+      "a": "A",
+      "no": {
+       "F": "other-clef",
+       "G": "mixes-up-line-and-space"
+      },
+      "show": "You draw a bass clef and one note head on line 5."
+     },
+     {
+      "id": "i20",
+      "a": "C",
+      "no": {
+       "D": "mixes-up-line-and-space",
+       "B": "mixes-up-line-and-space"
+      },
+      "show": "Somebody hides a letter in notes: bass clef, the first extra line above the staff."
+     },
+     {
+      "id": "i21",
+      "a": "line 2",
+      "no": {
+       "line 3": "mixes-up-line-and-space",
+       "line 1": "mixes-up-line-and-space"
+      },
+      "show": "A violin part uses the treble clef. You want to write the note G."
+     },
+     {
+      "id": "i22",
+      "a": "space 3",
+      "no": {
+       "line 2": "mixes-up-line-and-space",
+       "space 2": "mixes-up-line-and-space"
+      },
+      "show": "Treble clef: you are looking for the letter C."
+     },
+     {
+      "id": "i23",
+      "a": "line 4",
+      "no": {
+       "space 4": "mixes-up-line-and-space",
+       "line 3": "mixes-up-line-and-space"
+      },
+      "show": "A violin part uses the treble clef. You want to write the note D."
+     },
+     {
+      "id": "i24",
+      "a": "space 1",
+      "no": {
+       "line 3": "mixes-up-line-and-space",
+       "space 2": "mixes-up-line-and-space"
+      },
+      "show": "Treble clef: you are looking for the letter F."
+     },
+     {
+      "id": "i25",
+      "a": "line 3",
+      "no": {
+       "line 2": "mixes-up-line-and-space",
+       "space 1": "mixes-up-line-and-space"
+      },
+      "show": "A violin part uses the treble clef. You want to write the note B."
+     },
+     {
+      "id": "i26",
+      "a": "line 2",
+      "no": {
+       "line 1": "mixes-up-line-and-space",
+       "space 2": "mixes-up-line-and-space"
+      },
+      "show": "A cello part uses the bass clef. You want to write the note B."
+     },
+     {
+      "id": "i27",
+      "a": "space 3",
+      "no": {
+       "line 2": "mixes-up-line-and-space",
+       "line 5": "mixes-up-line-and-space"
+      },
+      "show": "Bass clef: you are looking for the letter E."
+     },
+     {
+      "id": "i28",
+      "a": "line 4",
+      "no": {
+       "line 3": "mixes-up-line-and-space",
+       "space 2": "mixes-up-line-and-space"
+      },
+      "show": "A cello part uses the bass clef. You want to write the note F."
+     },
+     {
+      "id": "i29",
+      "a": "space 1",
+      "no": {
+       "line 3": "mixes-up-line-and-space",
+       "line 2": "mixes-up-line-and-space"
+      },
+      "show": "Bass clef: you are looking for the letter A."
+     },
+     {
+      "id": "i30",
+      "a": "line 3",
+      "no": {
+       "space 1": "mixes-up-line-and-space",
+       "line 2": "mixes-up-line-and-space"
+      },
+      "show": "A cello part uses the bass clef. You want to write the note D."
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-in-all",
+   "can": "length",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "len",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1",
+      "no": {
+       "2": "adds-wrongly",
+       "1 1/2": "adds-wrongly"
+      },
+      "show": "You read: an eighth rest, an eighth note."
+     },
+     {
+      "id": "i2",
+      "a": "5",
+      "no": {
+       "3 1/2": "forgets-the-dot",
+       "5 1/2": "adds-wrongly"
+      },
+      "show": "A drummer plays: a dotted half note, an eighth note, a dotted quarter note."
+     },
+     {
+      "id": "i3",
+      "a": "3 1/2",
+      "no": {
+       "3": "adds-wrongly",
+       "2 1/2": "forgets-the-dot"
+      },
+      "show": "One hand pats while the other counts: a dotted half note, an eighth note."
+     },
+     {
+      "id": "i4",
+      "a": "7",
+      "no": {
+       "8": "adds-wrongly",
+       "7 1/2": "adds-wrongly"
+      },
+      "show": "A bar is made of: a quarter rest, a half note, a whole note."
+     },
+     {
+      "id": "i5",
+      "a": "7",
+      "no": {
+       "6": "forgets-the-dot",
+       "7 1/2": "adds-wrongly"
+      },
+      "show": "A light stays on for each note and off for each rest: a dotted half note, a whole note."
+     },
+     {
+      "id": "i6",
+      "a": "5 1/2",
+      "no": {
+       "3": "adds-wrongly",
+       "4 1/2": "forgets-the-dot"
+      },
+      "show": "You read: an eighth rest, a half rest, a dotted half note."
+     },
+     {
+      "id": "i7",
+      "a": "1 1/2",
+      "no": {
+       "2": "adds-wrongly",
+       "2 1/2": "adds-wrongly"
+      },
+      "show": "A drummer plays: an eighth note, a quarter rest."
+     },
+     {
+      "id": "i8",
+      "a": "4 1/2",
+      "no": {
+       "4": "forgets-the-dot",
+       "5": "adds-wrongly"
+      },
+      "show": "One hand pats while the other counts: a dotted quarter note, a half rest, a quarter note."
+     },
+     {
+      "id": "i9",
+      "a": "4",
+      "no": {
+       "3": "forgets-the-dot",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "A bar is made of: a dotted half note, a quarter note."
+     },
+     {
+      "id": "i10",
+      "a": "3 1/2",
+      "no": {
+       "4": "adds-wrongly",
+       "4 1/2": "adds-wrongly"
+      },
+      "show": "A light stays on for each note and off for each rest: an eighth rest, a half rest, a quarter note."
+     },
+     {
+      "id": "i11",
+      "a": "3 1/2",
+      "no": {
+       "3": "forgets-the-dot",
+       "4": "adds-wrongly"
+      },
+      "show": "You read: a half rest, a dotted quarter note."
+     },
+     {
+      "id": "i12",
+      "a": "6",
+      "no": {
+       "5": "forgets-the-dot",
+       "5 1/2": "adds-wrongly"
+      },
+      "show": "A drummer plays: a quarter rest, a half note, a dotted half note."
+     },
+     {
+      "id": "i13",
+      "a": "2 1/2",
+      "no": {
+       "3": "adds-wrongly",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "One hand pats while the other counts: a dotted quarter note, a quarter note."
+     },
+     {
+      "id": "i14",
+      "a": "6 1/2",
+      "no": {
+       "5": "forgets-the-dot",
+       "7": "adds-wrongly"
+      },
+      "show": "A bar is made of: a dotted quarter note, a dotted half note, a half note."
+     },
+     {
+      "id": "i15",
+      "a": "4",
+      "no": {
+       "3": "forgets-the-dot",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "A light stays on for each note and off for each rest: a quarter rest, a dotted half note."
+     },
+     {
+      "id": "i16",
+      "a": "4",
+      "no": {
+       "5": "adds-wrongly",
+       "4 1/2": "adds-wrongly"
+      },
+      "show": "You read: a half note, an eighth note, a dotted quarter note."
+     },
+     {
+      "id": "i17",
+      "a": "5",
+      "no": {
+       "4": "forgets-the-dot",
+       "5 1/2": "adds-wrongly"
+      },
+      "show": "A drummer plays: a half rest, a dotted half note."
+     },
+     {
+      "id": "i18",
+      "a": "5 1/2",
+      "no": {
+       "4": "forgets-the-dot",
+       "4 1/2": "adds-wrongly"
+      },
+      "show": "One hand pats while the other counts: a dotted half note, a quarter rest, a dotted quarter note."
+     },
+     {
+      "id": "i19",
+      "a": "6",
+      "no": {
+       "7": "adds-wrongly",
+       "6 1/2": "adds-wrongly"
+      },
+      "show": "A bar is made of: a whole note, a half rest."
+     },
+     {
+      "id": "i20",
+      "a": "3",
+      "no": {
+       "2 1/2": "forgets-the-dot",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "A light stays on for each note and off for each rest: a quarter rest, a dotted quarter note, an eighth note."
+     },
+     {
+      "id": "i21",
+      "a": "4 1/2",
+      "no": {
+       "3": "forgets-the-dot",
+       "4": "adds-wrongly"
+      },
+      "show": "You read: a dotted quarter note, a dotted half note."
+     },
+     {
+      "id": "i22",
+      "a": "4",
+      "no": {
+       "5": "adds-wrongly",
+       "4 1/2": "adds-wrongly"
+      },
+      "show": "A drummer plays: a half rest, a dotted quarter note, an eighth note."
+     },
+     {
+      "id": "i23",
+      "a": "5 1/2",
+      "no": {
+       "5": "forgets-the-dot",
+       "6": "adds-wrongly"
+      },
+      "show": "One hand pats while the other counts: a whole note, a dotted quarter note."
+     },
+     {
+      "id": "i24",
+      "a": "4 1/2",
+      "no": {
+       "4": "forgets-the-dot",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "A bar is made of: a quarter note, a half note, a dotted quarter note."
+     },
+     {
+      "id": "i25",
+      "a": "2",
+      "no": {
+       "3": "adds-wrongly",
+       "2 1/2": "adds-wrongly"
+      },
+      "show": "A light stays on for each note and off for each rest: an eighth rest, a dotted quarter note."
+     },
+     {
+      "id": "i26",
+      "a": "6",
+      "no": {
+       "5": "forgets-the-dot",
+       "6 1/2": "adds-wrongly"
+      },
+      "show": "You read: a quarter note, a dotted half note, a half rest."
+     },
+     {
+      "id": "i27",
+      "a": "2 1/2",
+      "no": {
+       "2": "forgets-the-dot",
+       "1 1/2": "adds-wrongly"
+      },
+      "show": "A drummer plays: a dotted quarter note, a quarter rest."
+     },
+     {
+      "id": "i28",
+      "a": "3",
+      "no": {
+       "4": "adds-wrongly",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "One hand pats while the other counts: a dotted quarter note, a quarter rest, an eighth rest."
+     },
+     {
+      "id": "i29",
+      "a": "3 1/2",
+      "no": {
+       "3": "forgets-the-dot",
+       "4": "adds-wrongly"
+      },
+      "show": "A bar is made of: a half note, a dotted quarter note."
+     },
+     {
+      "id": "i30",
+      "a": "5",
+      "no": {
+       "3 1/2": "forgets-the-dot",
+       "4 1/2": "adds-wrongly"
+      },
+      "show": "A light stays on for each note and off for each rest: a dotted half note, a dotted quarter note, an eighth rest."
+     },
+     {
+      "id": "i31",
+      "a": "2 1/2",
+      "no": {
+       "3": "adds-wrongly",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "You read: a half note, an eighth note."
+     },
+     {
+      "id": "i32",
+      "a": "4 1/2",
+      "no": {
+       "4": "forgets-the-dot",
+       "5": "adds-wrongly"
+      },
+      "show": "A drummer plays: a quarter rest, a half note, a dotted quarter note."
+     },
+     {
+      "id": "i33",
+      "a": "3 1/2",
+      "no": {
+       "3": "adds-wrongly",
+       "2 1/2": "forgets-the-dot"
+      },
+      "show": "One hand pats while the other counts: an eighth rest, a dotted half note."
+     },
+     {
+      "id": "i34",
+      "a": "2 1/2",
+      "no": {
+       "3": "adds-wrongly",
+       "3 1/2": "adds-wrongly"
+      },
+      "show": "A bar is made of: an eighth note, a quarter rest, a quarter note."
+     },
+     {
+      "id": "i35",
+      "a": "5",
+      "no": {
+       "4": "forgets-the-dot",
+       "5 1/2": "adds-wrongly"
+      },
+      "show": "A light stays on for each note and off for each rest: a dotted half note, a half note."
+     },
+     {
+      "id": "i36",
+      "a": "6",
+      "no": {
+       "5": "forgets-the-dot",
+       "5 1/2": "adds-wrongly"
+      },
+      "show": "You read: a half note, a quarter note, a dotted half note."
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-sign-holds",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "items": [
+     {
+      "id": "i1",
+      "a": "F♯",
+      "no": {
+       "F natural": "forgets-an-accidental",
+       "F♭": "forgets-an-accidental"
+      },
+      "show": "The key signature shows F♯. In bar 7 you read an F with no sign in front."
+     },
+     {
+      "id": "i2",
+      "a": "F natural",
+      "no": {
+       "F♯": "forgets-an-accidental",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "Key signature: F♯. A natural sign stands in front of the first F of a bar; a second F follows in the same bar, at the same height."
+     },
+     {
+      "id": "i3",
+      "a": "F♯",
+      "no": {
+       "F natural": "keeps-an-accidental-too-long",
+       "F♭": "forgets-an-accidental"
+      },
+      "show": "The piece is in G major (F♯ at the start of the line). Bar 3 has a natural sign on F. In bar 4 an F comes without a sign."
+     },
+     {
+      "id": "i4",
+      "a": "C♯",
+      "no": {
+       "C natural": "forgets-an-accidental",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "The key signature shows F♯ and C♯. In bar 7 you read a C with no sign in front."
+     },
+     {
+      "id": "i5",
+      "a": "C natural",
+      "no": {
+       "C♯": "forgets-an-accidental",
+       "C♭": "forgets-an-accidental"
+      },
+      "show": "Key signature: F♯ and C♯. A natural sign stands in front of the first C of a bar; a second C follows in the same bar, at the same height."
+     },
+     {
+      "id": "i6",
+      "a": "C♯",
+      "no": {
+       "C natural": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "The piece is in D major (F♯ and C♯ at the start of the line). Bar 3 has a natural sign on C. In bar 4 a C comes without a sign."
+     },
+     {
+      "id": "i7",
+      "a": "B♭",
+      "no": {
+       "B natural": "forgets-an-accidental",
+       "B♯": "forgets-an-accidental"
+      },
+      "show": "The key signature shows B♭. In bar 7 you read a B with no sign in front."
+     },
+     {
+      "id": "i8",
+      "a": "B natural",
+      "no": {
+       "B♭": "forgets-an-accidental",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "Key signature: B♭. A natural sign stands in front of the first B of a bar; a second B follows in the same bar, at the same height."
+     },
+     {
+      "id": "i9",
+      "a": "B♭",
+      "no": {
+       "B natural": "keeps-an-accidental-too-long",
+       "B♯": "forgets-an-accidental"
+      },
+      "show": "The piece is in F major (B♭ at the start of the line). Bar 3 has a natural sign on B. In bar 4 a B comes without a sign."
+     },
+     {
+      "id": "i10",
+      "a": "E♭",
+      "no": {
+       "E natural": "forgets-an-accidental",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "The key signature shows B♭ and E♭. In bar 7 you read an E with no sign in front."
+     },
+     {
+      "id": "i11",
+      "a": "E natural",
+      "no": {
+       "E♭": "forgets-an-accidental",
+       "E♯": "forgets-an-accidental"
+      },
+      "show": "Key signature: B♭ and E♭. A natural sign stands in front of the first E of a bar; a second E follows in the same bar, at the same height."
+     },
+     {
+      "id": "i12",
+      "a": "E♭",
+      "no": {
+       "E natural": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "The piece is in B♭ major (B♭ and E♭ at the start of the line). Bar 3 has a natural sign on E. In bar 4 an E comes without a sign."
+     },
+     {
+      "id": "i13",
+      "a": "E♭",
+      "no": {
+       "E natural": "forgets-an-accidental",
+       "E♯": "forgets-an-accidental"
+      },
+      "show": "Key of C, no signs at the start. On beat 1 stands E♭. On beat 4 of the same bar comes E, bare, on the same line or space."
+     },
+     {
+      "id": "i14",
+      "a": "A♭",
+      "no": {
+       "A natural": "forgets-an-accidental",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "Key of C, no signs at the start. On beat 1 stands A♭. On beat 4 of the same bar comes A, bare, on the same line or space."
+     },
+     {
+      "id": "i15",
+      "a": "B♭",
+      "no": {
+       "B natural": "forgets-an-accidental",
+       "B♯": "forgets-an-accidental"
+      },
+      "show": "Key of C, no signs at the start. On beat 1 stands B♭. On beat 4 of the same bar comes B, bare, on the same line or space."
+     },
+     {
+      "id": "i16",
+      "a": "D♭",
+      "no": {
+       "D natural": "forgets-an-accidental",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "Key of C, no signs at the start. On beat 1 stands D♭. On beat 4 of the same bar comes D, bare, on the same line or space."
+     },
+     {
+      "id": "i17",
+      "a": "C♯",
+      "no": {
+       "C natural": "forgets-an-accidental",
+       "C♭": "forgets-an-accidental"
+      },
+      "show": "No sharps or flats at the start. In bar 2 a sharp stands in front of the first C; two notes later the same C comes again."
+     },
+     {
+      "id": "i18",
+      "a": "C natural",
+      "no": {
+       "C♯": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "No key signature. Bar 5 has C♯. After the bar line comes another C, with no sign."
+     },
+     {
+      "id": "i19",
+      "a": "F♯",
+      "no": {
+       "F natural": "forgets-an-accidental",
+       "F♭": "forgets-an-accidental"
+      },
+      "show": "No sharps or flats at the start. In bar 2 a sharp stands in front of the first F; two notes later the same F comes again."
+     },
+     {
+      "id": "i20",
+      "a": "F natural",
+      "no": {
+       "F♯": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "No key signature. Bar 5 has F♯. After the bar line comes another F, with no sign."
+     },
+     {
+      "id": "i21",
+      "a": "G♯",
+      "no": {
+       "G natural": "forgets-an-accidental",
+       "G♭": "forgets-an-accidental"
+      },
+      "show": "No sharps or flats at the start. In bar 2 a sharp stands in front of the first G; two notes later the same G comes again."
+     },
+     {
+      "id": "i22",
+      "a": "G natural",
+      "no": {
+       "G♯": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "No key signature. Bar 5 has G♯. After the bar line comes another G, with no sign."
+     },
+     {
+      "id": "i23",
+      "a": "D♯",
+      "no": {
+       "D natural": "forgets-an-accidental",
+       "D♭": "forgets-an-accidental"
+      },
+      "show": "No sharps or flats at the start. In bar 2 a sharp stands in front of the first D; two notes later the same D comes again."
+     },
+     {
+      "id": "i24",
+      "a": "D natural",
+      "no": {
+       "D♯": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "No key signature. Bar 5 has D♯. After the bar line comes another D, with no sign."
+     },
+     {
+      "id": "i25",
+      "a": "A natural",
+      "no": {
+       "A♭": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "Key signature: B♭. In bar 3 you read an A with no sign in front."
+     },
+     {
+      "id": "i26",
+      "a": "G natural",
+      "no": {
+       "G♯": "keeps-an-accidental-too-long",
+       "G♭": "forgets-an-accidental"
+      },
+      "show": "Key signature: F♯ and C♯. In bar 5 you read a G with no sign in front."
+     },
+     {
+      "id": "i27",
+      "a": "F natural",
+      "no": {
+       "F♯": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "No key signature. One bar holds three notes in the same place: F with a sharp, F with a natural sign, F with no sign."
+     },
+     {
+      "id": "i28",
+      "a": "B♭",
+      "no": {
+       "B natural": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "Key signature: B♭. One bar holds three notes in the same place: B with a natural sign, B with a flat, B with no sign."
+     },
+     {
+      "id": "i29",
+      "a": "E♭",
+      "no": {
+       "E natural": "keeps-an-accidental-too-long",
+       "E♯": "forgets-an-accidental"
+      },
+      "show": "Key signature: B♭ and E♭. In one bar an E without a sign stands on beat 1, and an E with a natural sign on beat 3."
+     },
+     {
+      "id": "i30",
+      "a": "G natural",
+      "no": {
+       "G♯": "keeps-an-accidental-too-long",
+       "either one, as you like": "forgets-an-accidental"
+      },
+      "show": "No key signature. In one bar a G without a sign stands on beat 2, and a G with a sharp on beat 4."
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-it-play-it",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "CABBAGE",
+      "n": "seven notes: C A B B A G E"
+     },
+     {
+      "w": "FACED",
+      "n": "five notes: F A C E D"
+     },
+     {
+      "w": "BAGGAGE",
+      "n": "seven notes: B A G G A G E"
+     },
+     {
+      "w": "DECADE",
+      "n": "six notes: D E C A D E"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; if you like: an instrument",
+   "setup": "draw five lines, evenly spaced, and put a treble clef at the left, its curl round line 2",
+   "ask": "write {w} in notes: {n} | give the notes lengths so that they fill bars of four beats, with a rest where you need one; draw the bar lines | add one sharp and write under it how long it holds | check it with the table of places, or let a partner read the letters back to you | then write the same tune another way: letters with dashes for length, or numbers 1 to 7 | which way shows the shape better, and which is quicker to write?",
+   "watch": [
+    {
+     "see": "your bars have different sums",
+     "means": "a dot or a rest may be left out",
+     "next": "write each length above its note and add"
+    },
+    {
+     "see": "the word comes out wrong when read back",
+     "means": "you may have counted lines and spaces apart",
+     "next": "count place by place from line 2, which is G"
+    },
+    {
+     "see": "one letter could go in two places",
+     "means": "right: E and F come twice on the staff",
+     "next": "choose the one that makes the smaller jump"
+    },
+    {
+     "see": "the other way of writing feels easier",
+     "means": "many players use tablature or numbers",
+     "next": "say one thing the staff shows that your way does not"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "pictures of a staff on the screen": "the engine draws none, so places are given in words",
+  "names in other countries": "crotchet, quaver, Do Re Mi: one line in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Musical_notation",
+  "https://openmusictheory.github.io/meter.html"
+ ],
+ "lines": {
+  "place.i1": "which letter is it?",
+  "place.i1.why": "treble: line 2 is G; count on or back from there to E",
+  "place.i2": "which letter is it?",
+  "place.i2.why": "treble: line 2 is G; count on or back from there to F",
+  "place.i3": "which letter is it?",
+  "place.i3.why": "treble: line 2 is G, and the curl of the clef goes round that line",
+  "place.i4": "which letter is it?",
+  "place.i4.why": "treble: line 2 is G; count on or back from there to A",
+  "place.i5": "which letter is it?",
+  "place.i5.why": "treble: line 2 is G; count on or back from there to B",
+  "place.i6": "which letter is it?",
+  "place.i6.why": "treble: line 2 is G; count on or back from there to C",
+  "place.i7": "which letter is it?",
+  "place.i7.why": "treble: line 2 is G; count on or back from there to D",
+  "place.i8": "which letter is it?",
+  "place.i8.why": "treble: line 2 is G; count on or back from there to E",
+  "place.i9": "which letter is it?",
+  "place.i9.why": "treble: line 2 is G; count on or back from there to F",
+  "place.i10": "which letter is it?",
+  "place.i10.why": "treble: line 2 is G; count on or back from there to C",
+  "place.i11": "which letter is it?",
+  "place.i11.why": "bass: line 4 is F; count on or back from there to G",
+  "place.i12": "which letter is it?",
+  "place.i12.why": "bass: line 4 is F; count on or back from there to A",
+  "place.i13": "which letter is it?",
+  "place.i13.why": "bass: line 4 is F; count on or back from there to B",
+  "place.i14": "which letter is it?",
+  "place.i14.why": "bass: line 4 is F; count on or back from there to C",
+  "place.i15": "which letter is it?",
+  "place.i15.why": "bass: line 4 is F; count on or back from there to D",
+  "place.i16": "which letter is it?",
+  "place.i16.why": "bass: line 4 is F; count on or back from there to E",
+  "place.i17": "which letter is it?",
+  "place.i17.why": "bass: line 4 is F, and the two dots of the clef stand above and below that line",
+  "place.i18": "which letter is it?",
+  "place.i18.why": "bass: line 4 is F; count on or back from there to G",
+  "place.i19": "which letter is it?",
+  "place.i19.why": "bass: line 4 is F; count on or back from there to A",
+  "place.i20": "which letter is it?",
+  "place.i20.why": "bass: line 4 is F; count on or back from there to C",
+  "place.i21": "which place is right?",
+  "place.i21.why": "treble: line 2 is G, and the curl of the clef goes round that line",
+  "place.i22": "where can it stand?",
+  "place.i22.why": "treble: line 2 is G; counting place by place, space 3 is C",
+  "place.i23": "which place is right?",
+  "place.i23.why": "treble: line 2 is G; counting place by place, line 4 is D",
+  "place.i24": "where can it stand?",
+  "place.i24.why": "treble: line 2 is G; counting place by place, space 1 is F",
+  "place.i25": "which place is right?",
+  "place.i25.why": "treble: line 2 is G; counting place by place, line 3 is B",
+  "place.i26": "which place is right?",
+  "place.i26.why": "bass: line 4 is F; counting place by place, line 2 is B",
+  "place.i27": "where can it stand?",
+  "place.i27.why": "bass: line 4 is F; counting place by place, space 3 is E",
+  "place.i28": "which place is right?",
+  "place.i28.why": "bass: line 4 is F, and the two dots of the clef stand above and below that line",
+  "place.i29": "where can it stand?",
+  "place.i29.why": "bass: line 4 is F; counting place by place, space 1 is A",
+  "place.i30": "which place is right?",
+  "place.i30.why": "bass: line 4 is F; counting place by place, line 3 is D",
+  "len.i1": "how many quarter beats is that?",
+  "len.i1.why": "1/2 + 1/2 = 1",
+  "len.i2": "how many quarter beats go by?",
+  "len.i2.why": "3 + 1/2 + 1 1/2 = 5",
+  "len.i3": "how far does the count get?",
+  "len.i3.why": "3 + 1/2 = 3 1/2",
+  "len.i4": "how many quarter beats does it hold?",
+  "len.i4.why": "1 + 2 + 4 = 7",
+  "len.i5": "how many quarter beats does it take in all?",
+  "len.i5.why": "3 + 4 = 7",
+  "len.i6": "how many quarter beats is that?",
+  "len.i6.why": "1/2 + 2 + 3 = 5 1/2",
+  "len.i7": "how many quarter beats go by?",
+  "len.i7.why": "1/2 + 1 = 1 1/2",
+  "len.i8": "how far does the count get?",
+  "len.i8.why": "1 1/2 + 2 + 1 = 4 1/2",
+  "len.i9": "how many quarter beats does it hold?",
+  "len.i9.why": "3 + 1 = 4",
+  "len.i10": "how many quarter beats does it take in all?",
+  "len.i10.why": "1/2 + 2 + 1 = 3 1/2",
+  "len.i11": "how many quarter beats is that?",
+  "len.i11.why": "2 + 1 1/2 = 3 1/2",
+  "len.i12": "how many quarter beats go by?",
+  "len.i12.why": "1 + 2 + 3 = 6",
+  "len.i13": "how far does the count get?",
+  "len.i13.why": "1 1/2 + 1 = 2 1/2",
+  "len.i14": "how many quarter beats does it hold?",
+  "len.i14.why": "1 1/2 + 3 + 2 = 6 1/2",
+  "len.i15": "how many quarter beats does it take in all?",
+  "len.i15.why": "1 + 3 = 4",
+  "len.i16": "how many quarter beats is that?",
+  "len.i16.why": "2 + 1/2 + 1 1/2 = 4",
+  "len.i17": "how many quarter beats go by?",
+  "len.i17.why": "2 + 3 = 5",
+  "len.i18": "how far does the count get?",
+  "len.i18.why": "3 + 1 + 1 1/2 = 5 1/2",
+  "len.i19": "how many quarter beats does it hold?",
+  "len.i19.why": "4 + 2 = 6",
+  "len.i20": "how many quarter beats does it take in all?",
+  "len.i20.why": "1 + 1 1/2 + 1/2 = 3",
+  "len.i21": "how many quarter beats is that?",
+  "len.i21.why": "1 1/2 + 3 = 4 1/2",
+  "len.i22": "how many quarter beats go by?",
+  "len.i22.why": "2 + 1 1/2 + 1/2 = 4",
+  "len.i23": "how far does the count get?",
+  "len.i23.why": "4 + 1 1/2 = 5 1/2",
+  "len.i24": "how many quarter beats does it hold?",
+  "len.i24.why": "1 + 2 + 1 1/2 = 4 1/2",
+  "len.i25": "how many quarter beats does it take in all?",
+  "len.i25.why": "1/2 + 1 1/2 = 2",
+  "len.i26": "how many quarter beats is that?",
+  "len.i26.why": "1 + 3 + 2 = 6",
+  "len.i27": "how many quarter beats go by?",
+  "len.i27.why": "1 1/2 + 1 = 2 1/2",
+  "len.i28": "how far does the count get?",
+  "len.i28.why": "1 1/2 + 1 + 1/2 = 3",
+  "len.i29": "how many quarter beats does it hold?",
+  "len.i29.why": "2 + 1 1/2 = 3 1/2",
+  "len.i30": "how many quarter beats does it take in all?",
+  "len.i30.why": "3 + 1 1/2 + 1/2 = 5",
+  "len.i31": "how many quarter beats is that?",
+  "len.i31.why": "2 + 1/2 = 2 1/2",
+  "len.i32": "how many quarter beats go by?",
+  "len.i32.why": "1 + 2 + 1 1/2 = 4 1/2",
+  "len.i33": "how far does the count get?",
+  "len.i33.why": "1/2 + 3 = 3 1/2",
+  "len.i34": "how many quarter beats does it hold?",
+  "len.i34.why": "1/2 + 1 + 1 = 2 1/2",
+  "len.i35": "how many quarter beats does it take in all?",
+  "len.i35.why": "3 + 2 = 5",
+  "len.i36": "how many quarter beats is that?",
+  "len.i36.why": "2 + 1 + 3 = 6",
+  "sign.i1": "which note do you play?",
+  "sign.i1.why": "the key signature holds in every bar",
+  "sign.i2": "how do you play the second F?",
+  "sign.i2.why": "the natural sign holds until the bar line",
+  "sign.i3": "how is the F in bar 4 played?",
+  "sign.i3.why": "the bar line ends the natural sign, and the key signature holds again",
+  "sign.i4": "which note do you play?",
+  "sign.i4.why": "the key signature holds in every bar",
+  "sign.i5": "how do you play the second C?",
+  "sign.i5.why": "the natural sign holds until the bar line",
+  "sign.i6": "how is the C in bar 4 played?",
+  "sign.i6.why": "the bar line ends the natural sign, and the key signature holds again",
+  "sign.i7": "which note do you play?",
+  "sign.i7.why": "the key signature holds in every bar",
+  "sign.i8": "how do you play the second B?",
+  "sign.i8.why": "the natural sign holds until the bar line",
+  "sign.i9": "how is the B in bar 4 played?",
+  "sign.i9.why": "the bar line ends the natural sign, and the key signature holds again",
+  "sign.i10": "which note do you play?",
+  "sign.i10.why": "the key signature holds in every bar",
+  "sign.i11": "how do you play the second E?",
+  "sign.i11.why": "the natural sign holds until the bar line",
+  "sign.i12": "how is the E in bar 4 played?",
+  "sign.i12.why": "the bar line ends the natural sign, and the key signature holds again",
+  "sign.i13": "how should beat 4 sound?",
+  "sign.i13.why": "beats 1 and 4 are in one bar, so the flat still holds",
+  "sign.i14": "how should beat 4 sound?",
+  "sign.i14.why": "beats 1 and 4 are in one bar, so the flat still holds",
+  "sign.i15": "how should beat 4 sound?",
+  "sign.i15.why": "beats 1 and 4 are in one bar, so the flat still holds",
+  "sign.i16": "how should beat 4 sound?",
+  "sign.i16.why": "beats 1 and 4 are in one bar, so the flat still holds",
+  "sign.i17": "which note is the second C?",
+  "sign.i17.why": "a sharp holds for that place until the bar line",
+  "sign.i18": "what is the C in bar 6?",
+  "sign.i18.why": "the bar line wipes the sharp out",
+  "sign.i19": "which note is the second F?",
+  "sign.i19.why": "a sharp holds for that place until the bar line",
+  "sign.i20": "what is the F in bar 6?",
+  "sign.i20.why": "the bar line wipes the sharp out",
+  "sign.i21": "which note is the second G?",
+  "sign.i21.why": "a sharp holds for that place until the bar line",
+  "sign.i22": "what is the G in bar 6?",
+  "sign.i22.why": "the bar line wipes the sharp out",
+  "sign.i23": "which note is the second D?",
+  "sign.i23.why": "a sharp holds for that place until the bar line",
+  "sign.i24": "what is the D in bar 6?",
+  "sign.i24.why": "the bar line wipes the sharp out",
+  "sign.i25": "which note do you play?",
+  "sign.i25.why": "the flat in the signature is for B only",
+  "sign.i26": "which note do you play?",
+  "sign.i26.why": "the sharps in the signature are for F and C only",
+  "sign.i27": "which note is the third one?",
+  "sign.i27.why": "the last sign before a note counts, and that is the natural",
+  "sign.i28": "which note is the third one?",
+  "sign.i28.why": "the last sign before a note counts, and that is the flat",
+  "sign.i29": "which note is the E on beat 1?",
+  "sign.i29.why": "a sign counts from its place on, not backward",
+  "sign.i30": "which note is the G on beat 2?",
+  "sign.i30.why": "a sign counts from its place on, not backward"
+ }
+}

@@ -1,0 +1,845 @@
+{
+ "topic": "mise-en-place",
+ "learner": "self",
+ "understand": {
+  "word": "mise en place (say: meez on plahss) is French for put in place: all is read, measured and at hand before the heat goes on",
+  "why": "heat does not wait: once the pan is hot, minutes and hands are short",
+  "two": "two parts: a quiet one that can be stopped at any time, and a hot one that cannot",
+  "order": "things stand in the order in which they go in; what goes in together shares a bowl",
+  "clean": "raw meat, fish and eggs apart; hands, board and knife washed; what must be cold stays cold until its turn",
+  "not": "it does not always save time; it moves the work to a calmer place",
+  "when": "with long, slow dishes some work can be done while they simmer; quick ones need all of it before",
+  "beyond": "other work has it too: a painter, a nurse, a science lab, a packed school bag"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "says whether a job belongs before, during or after the heat"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the jobs in order"
+  },
+  "think": {
+   "claim": "explain",
+   "does": "finds what the plan has missed"
+  },
+  "start": {
+   "claim": "transfer",
+   "does": "works out when to start"
+  },
+  "card": {
+   "claim": "transfer",
+   "does": "plans a real recipe or another job"
+  }
+ },
+ "errors": {
+  "starts-the-heat-early": {
+   "looks": "turns the heat on before all is ready",
+   "suggests": "it seems to save time",
+   "next": "ask: what is not cut yet?"
+  },
+  "takes-cold-food-out-early": {
+   "looks": "puts raw or cold food out with everything else",
+   "suggests": "all at hand sounds like all on the table",
+   "next": "ask: how long will it stand there?"
+  },
+  "thinks-it-is-only-speed": {
+   "looks": "takes it for a way to be faster",
+   "suggests": "cooks on TV are fast",
+   "next": "ask: when can you be interrupted, and when not?"
+  },
+  "wrong-order": {
+   "looks": "lines things up without the recipe",
+   "suggests": "bowls look tidy in any order",
+   "next": "read the steps and number the bowls"
+  },
+  "waits-for-everything": {
+   "looks": "does nothing while something simmers",
+   "suggests": "the rule sounds strict",
+   "next": "ask: is this minute calm or hot?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in the opposite order",
+   "suggests": "may have tapped from the last to the first",
+   "next": "ask: what must be there before anything else can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "has two of the three steps the wrong way round",
+   "suggests": "may know the steps but not what each one needs",
+   "next": "ask what the second step needs"
+  },
+  "wrong-hour": {
+   "looks": "has the minutes right and the hour wrong",
+   "suggests": "the full hour lies in between",
+   "next": "go back to the full hour first"
+  },
+  "takes-the-smaller-from-the-larger": {
+   "looks": "takes the smaller minutes from the larger ones",
+   "suggests": "it works in plain numbers",
+   "next": "an hour has 60 minutes: go back in two steps"
+  },
+  "goes-the-wrong-way": {
+   "looks": "adds where it should go back",
+   "suggests": "most time questions go forward",
+   "next": "the start is earlier than the end"
+  }
+ },
+ "tasks": [
+  {
+   "id": "before-during-after",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "when",
+    "groups": {
+     "b": "before the heat goes on",
+     "d": "while it cooks",
+     "a": "after the burner is off"
+    },
+    "items": [
+     {
+      "t": "Read the recipe to the end.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Measure the soy sauce into a small bowl.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Slice all the peppers.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Dry the washed broccoli.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Look whether there is any rice in the house.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Put a lid beside the stove.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Ask the guests about allergies.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Put a clean plate out for the cooked food.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Mix the sauce.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Clear the counter.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Turn the pan handle inward.",
+      "g": "b",
+      "e": {
+       "d": "starts-the-heat-early",
+       "a": "wrong-order"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Turn the pieces when their underside is brown.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Listen to the hiss.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Add the garlic for the last minute.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Pour the mixed sauce over the vegetables.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Turn the heat down when it spits.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Stay at the stove.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Check the thickest piece with the thermometer.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Push the browned pieces to the side for the next ones.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Say aloud: hot pan, coming through!",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Sprinkle fresh herbs on top.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Fill the plates.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Let the pan cool before it is washed.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Put the leftovers into flat boxes.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Write on the recipe what you would change.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Squeeze lemon over the dish.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Call people to the table with full plates.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Wipe the stove when it is cold.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Taste a cooled bite from your plate.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Stir the pieces so that no side burns.",
+      "g": "d",
+      "e": {
+       "b": "starts-the-heat-early",
+       "a": "waits-for-everything"
+      },
+      "w": "nstir"
+     },
+     {
+      "t": "Ask the guests how the dish was.",
+      "g": "a",
+      "e": {
+       "b": "starts-the-heat-early",
+       "d": "wrong-order"
+      },
+      "w": "nask"
+     }
+    ]
+   }
+  },
+  {
+   "id": "line-them-up",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "plan-day",
+      "steps": [
+       "Read the whole recipe",
+       "Check what is in the house",
+       "Buy what is missing",
+       "Wash the vegetables, which the grown-up cuts",
+       "Set the bowls in order",
+       "The grown-up turns on the heat"
+      ]
+     },
+     {
+      "id": "raw-chicken",
+      "steps": [
+       "Wash the hands",
+       "The grown-up cuts the cucumber",
+       "Move the salad out of the way",
+       "The grown-up cuts the raw chicken",
+       "The grown-up washes board, knife and hands",
+       "The grown-up turns on the burner"
+      ]
+     },
+     {
+      "id": "oven-day",
+      "steps": [
+       "Read which oven heat is needed",
+       "The grown-up turns the oven on",
+       "Lay the dry pieces on the tray with gaps",
+       "The grown-up slides the tray in",
+       "The grown-up takes the tray out",
+       "The grown-up turns the oven off and serves"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-missed",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "miss",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The oil is hot. The cook starts to peel the garlic.",
+      "a": "the garlic should be ready",
+      "no": {
+       "the oil should be much hotter": "starts-the-heat-early",
+       "garlic is never peeled": "wrong-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Reading ahead, Zoe finds in step 5: “add the chilled dough”. Step 1 says: “make the dough, chill 2 hours”. It is 6 o’clock.",
+      "a": "a dinner at 9 o’clock",
+      "no": {
+       "the price of the dough": "thinks-it-is-only-speed",
+       "nothing, dough needs no chilling": "wrong-order"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "All is set out at noon for a dinner at 6: rice, spices, cut chicken, sauce.",
+      "a": "the chicken belongs in the cold",
+      "no": {
+       "the spices belong in the cold": "takes-cold-food-out-early",
+       "the rice should be cooked by noon": "takes-cold-food-out-early"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A bean stew simmers for two hours. The salad is not cut yet.",
+      "a": "while the stew simmers",
+      "no": {
+       "only before the stew starts": "waits-for-everything",
+       "only when all have sat down": "wrong-order"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Three bowls: salt, sugar, baking soda. No labels.",
+      "a": "they look alike",
+      "no": {
+       "they take up the same space": "wrong-order",
+       "they have to be cold": "takes-cold-food-out-early"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A recipe lists: garlic, chicken, sauce. Garlic burns after a minute, and chicken needs eight.",
+      "a": "chicken, garlic, sauce",
+      "no": {
+       "garlic, chicken, sauce": "wrong-order",
+       "sauce, garlic, chicken": "wrong-order"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Omar prepares for 25 minutes and cooks for 5. Pia starts at once and cooks for 30, with burnt onions.",
+      "a": "calm, and onions that are not burnt",
+      "no": {
+       "25 minutes that he did not have to work": "thinks-it-is-only-speed",
+       "5 minutes": "thinks-it-is-only-speed"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“That is only for restaurants,” says a neighbor.",
+      "a": "a baby cries while you measure",
+      "no": {
+       "a cook wears a tall hat": "thinks-it-is-only-speed",
+       "a meal comes from a box": "thinks-it-is-only-speed"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The bowl with the raw egg stands above the open salad.",
+      "a": "egg drips on food that is eaten raw",
+      "no": {
+       "the egg gets too warm for the salad": "wrong-order",
+       "the salad gets into the egg": "wrong-order"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Carrots, celery and onion all go in at the same moment.",
+      "a": "one",
+      "no": {
+       "three": "wrong-order",
+       "none, cut them over the pan": "starts-the-heat-early"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A cook has 14 tiny bowls for a potato soup that cooks for an hour.",
+      "a": "fewer would do",
+      "no": {
+       "every dish needs 14": "waits-for-everything",
+       "soup needs no plan at all": "starts-the-heat-early"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The recipe is on a phone. The screen goes dark while both hands are in the dough.",
+      "a": "a note with the steps",
+      "no": {
+       "a second phone": "thinks-it-is-only-speed",
+       "clean gloves for the phone": "wrong-order"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Everything is cut. Then somebody finds that the oven is still cold.",
+      "a": "heat the oven to 400°F",
+      "no": {
+       "serve it warm with some lemon": "wrong-order",
+       "cut in cubes": "wrong-order"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Jun has one good hand. Chopping takes long.",
+      "a": "a lot of time before the heat",
+      "no": {
+       "a pan that is as hot as it can be": "starts-the-heat-early",
+       "cutting while it cooks": "starts-the-heat-early"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A lab student lights the burner and then looks for the glass tube.",
+      "a": "first all at hand, then the heat",
+      "no": {
+       "work as fast as you can": "thinks-it-is-only-speed",
+       "the longest job comes last": "wrong-order"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A painter opens the paint, climbs up, and sees that the brush is in the car.",
+      "a": "a look at all the tools first",
+      "no": {
+       "a better and more expensive kind of paint": "thinks-it-is-only-speed",
+       "a second painter": "waits-for-everything"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The guest is allergic to sesame. The sauce is mixed, with sesame oil in it.",
+      "a": "before anything was mixed",
+      "no": {
+       "when the plates are filled": "wrong-order",
+       "after the first bite": "wrong-order"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two cooks share a small counter.",
+      "a": "who uses which space, and when",
+      "no": {
+       "who is the faster one of the two cooks": "thinks-it-is-only-speed",
+       "who may taste first": "wrong-order"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The plan says: cook the noodles, then make the sauce for 20 minutes.",
+      "a": "the noodles stick while they wait",
+      "no": {
+       "the sauce burns the noodles": "wrong-order",
+       "both are ready at once": "wrong-order"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The recipe says: “meanwhile, whisk the eggs”.",
+      "a": "something else is going on",
+      "no": {
+       "do this one last of all": "wrong-order",
+       "do it very fast": "thinks-it-is-only-speed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The knife work is done. Peels cover the board, and the raw meat is next.",
+      "a": "clear up, then go on",
+      "no": {
+       "push the peels aside": "wrong-order",
+       "turn the heat on first": "starts-the-heat-early"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A team packs for a hike on the evening before. In the morning one bottle is missing.",
+      "a": "there is time to find it",
+      "no": {
+       "the hike gets shorter": "thinks-it-is-only-speed",
+       "bottles are not needed": "wrong-order"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A recipe for four has to feed two.",
+      "a": "before measuring",
+      "no": {
+       "while pouring": "starts-the-heat-early",
+       "when it tastes too salty": "wrong-order"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A friend has laid everything out in the order of the shopping list.",
+      "a": "the order in which it goes in",
+      "no": {
+       "the order of size": "wrong-order",
+       "the alphabet": "wrong-order"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-do-we-start",
+   "can": "start",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "timeWhen",
+   "items": 8,
+   "params": {
+    "ask": "start",
+    "step": 5,
+    "long": [
+     15,
+     55
+    ],
+    "over": 0.7
+   }
+  },
+  {
+   "id": "set-the-stage",
+   "can": "card",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "vegetable stir-fry: broccoli, carrots, garlic, soy sauce, rice; five minutes in the pan",
+      "trap": "the garlic goes in last, and the rice needs 20 minutes before all that"
+     },
+     {
+      "job": "pancakes for six: flour, eggs, milk, butter",
+      "trap": "raw egg and raw flour on the hands; a warm plate for the first ones"
+     },
+     {
+      "job": "a poster for the hallway: letters, glue, photos",
+      "trap": "the glue dries quickly, so the letters are cut first"
+     },
+     {
+      "job": "a birthday party in the park for ten",
+      "trap": "cold food out for at most 2 hours, 1 hour above 90°F; where is water?"
+     }
+    ]
+   },
+   "materials": "paper, scissors, pencil",
+   "setup": "the job: {job}",
+   "ask": "cut out paper circles as bowls and write one thing on each | lay them down in the order in which they are used | put things that go in together on one circle | draw a line: left of it is what can be stopped at any time, right of it is what cannot | look for the trap: {trap} | then close your eyes and play it through: does your hand ever find nothing?",
+   "watch": [
+    {
+     "see": "when the line is far to the left",
+     "means": "much has to be done in a hurry",
+     "next": "what could you move over?"
+    },
+    {
+     "see": "when a circle has no place",
+     "means": "something is missing in the steps",
+     "next": "read once more"
+    },
+    {
+     "see": "when the raw thing lies next to the ready food",
+     "means": "a drip is enough",
+     "next": "give it a corner of its own"
+    },
+    {
+     "see": "when it runs through without a stop",
+     "means": "the stage is set",
+     "next": "try it on a job of this week"
+    }
+   ],
+   "safety": "paper only | cooking is something to do with a grown-up in the kitchen, who does the work at the stove and with sharp knives"
+  }
+ ],
+ "left_out": {
+  "a trial cook without preparation": "taken out of the page: it leaves a hot pan alone",
+  "reading and scaling": "reading-recipes",
+  "knife work": "knife pages"
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+ ],
+ "lines": {
+  "when": "a quick stir-fry; a grown-up cooks; when is this job best done?",
+  "when.b": "it can be done in peace, and later there is no time",
+  "when.d": "it belongs to the food in the pan",
+  "when.a": "the food is done, and the heat is off",
+  "when.r1": "surprises should come now",
+  "when.r2": "later it goes in with one move",
+  "when.r3": "they need minutes, and the pan gives seconds",
+  "when.r4": "wet food makes hot oil spit",
+  "when.r5": "the shop is far when the pan is hot",
+  "when.r6": "it has to be there before it is needed",
+  "when.r7": "then the dish can still change",
+  "when.r8": "it must not be the raw one",
+  "when.r9": "its parts go in together",
+  "when.r10": "the bowls need room",
+  "when.r11": "nobody knocks it later",
+  "when.r12": "only the pan can tell when",
+  "when.r13": "it tells how much water is left",
+  "when.r14": "it burns if it goes in early",
+  "when.r15": "it belongs in the hot pan",
+  "when.r16": "an answer to what you see",
+  "when.r17": "a pan that is on is never left alone",
+  "when.r18": "it shows whether it is done",
+  "when.r19": "there must be pieces in the pan first",
+  "when.r20": "the others must know it now",
+  "when.r21": "they lose their smell in the heat",
+  "when.r22": "burner off first, then serving",
+  "when.r23": "cold water in a hot pan spits",
+  "when.r24": "into the cold within 2 hours",
+  "when.r25": "now you have tasted it",
+  "when.r26": "the fresh smell stays",
+  "when.r27": "nobody stands in the way of the pan",
+  "when.r28": "a hot stove burns",
+  "when.r29": "it is done and no longer too hot",
+  "plan-day": "a home cook plans a new dish; what is the order?",
+  "plan-day.why": "each step uses what the one before has found out",
+  "raw-chicken": "one board, chicken and salad; a grown-up works; what is the order?",
+  "raw-chicken.why": "the raw meat comes last, and then everything is washed",
+  "oven-day": "a tray of vegetables; what is the order?",
+  "oven-day.why": "the oven is hot when the tray is ready, and off before the plates are filled",
+  "miss.i1": "what is the slip?",
+  "miss.i1.why": "hot oil does not wait; it can smoke before the garlic is cut",
+  "miss.i2": "what did reading ahead save?",
+  "miss.i2.why": "hidden waiting time is the most common surprise",
+  "miss.i3": "what is wrong?",
+  "miss.i3.why": "raw meat: at most 2 hours out, 1 hour when it is hotter than 90°F",
+  "miss.i4": "when can the salad be cut?",
+  "miss.i4.why": "somebody stays in the kitchen; a slow dish gives calm minutes",
+  "miss.i5": "what could go wrong?",
+  "miss.i5.why": "a slip of paper under each bowl helps",
+  "miss.i6": "in which order do the bowls stand?",
+  "miss.i6.why": "what needs longest goes in first; the chicken is done at 165°F inside",
+  "miss.i7": "what did Omar win?",
+  "miss.i7.why": "both took 30 minutes",
+  "miss.i8": "which case shows that it helps at home?",
+  "miss.i8.why": "the quiet part can be stopped at any time",
+  "miss.i9": "what is the risk?",
+  "miss.i9.why": "raw things stand apart, and low",
+  "miss.i10": "how many bowls do they need?",
+  "miss.i10.why": "what goes in together lies together: less to wash",
+  "miss.i11": "what would you say?",
+  "miss.i11.why": "the tool should fit the job",
+  "miss.i12": "what belongs to the preparation?",
+  "miss.i12.why": "five words on paper are enough",
+  "miss.i13": "which line of the recipe was missed?",
+  "miss.i13.why": "the oven takes its own time; it is an exception to heat last, and a grown-up turns it on",
+  "miss.i14": "what helps most?",
+  "miss.i14.why": "frozen cut vegetables are a good way as well",
+  "miss.i15": "which kitchen rule fits?",
+  "miss.i15.why": "the same idea in another place",
+  "miss.i16": "what was missing?",
+  "miss.i16.why": "mise en place without a kitchen",
+  "miss.i17": "when should somebody have asked?",
+  "miss.i17.why": "a separate sauce, clean bowl and clean spoon are needed now",
+  "miss.i18": "what do they settle first?",
+  "miss.i18.why": "space is part of the plan",
+  "miss.i19": "what will happen?",
+  "miss.i19.why": "the job that can wait comes first",
+  "miss.i20": "what does meanwhile tell you?",
+  "miss.i20.why": "ask what else is running, and whether it can be left; if not, whisk before",
+  "miss.i21": "what comes now?",
+  "miss.i21.why": "a clear board is safer; and the meat comes last, on a board that is then washed",
+  "miss.i22": "what is good about that?",
+  "miss.i22.why": "gaps show up while they are still cheap",
+  "miss.i23": "when is the best time for the sums?",
+  "miss.i23.why": "write the new amounts beside the old ones",
+  "miss.i24": "which order is better?",
+  "miss.i24.why": "then the hand always takes the next bowl",
+  "when.nstir": "only food in a hot pan needs it",
+  "when.nask": "they have eaten it now"
+ }
+}

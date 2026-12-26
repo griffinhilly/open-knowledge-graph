@@ -1,0 +1,1137 @@
+{
+ "topic": "dynamics-and-expression-marks",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: dynamics (loudness), articulation (how notes start, stop and connect), crescendo, diminuendo",
+  "scale": "pp, p, mp, mf, f, ff: from very soft to very loud; no fixed decibels, only more or less",
+  "holds": "a dynamic mark holds until the next one",
+  "two": "how loud and how long are two questions: staccato can be loud or soft",
+  "free": "marks leave room: how short is short is for the player",
+  "gone": "some old music has few marks; players then use what they know of the style"
+ },
+ "can": {
+  "rank": {
+   "claim": "recognize",
+   "does": "puts marks in order"
+  },
+  "word": {
+   "claim": "recognize",
+   "does": "knows what a mark asks for"
+  },
+  "both": {
+   "claim": "produce",
+   "does": "puts loudness and articulation together"
+  },
+  "follow": {
+   "claim": "explain",
+   "does": "follows marks through a line and finds where someone went wrong"
+  },
+  "mark": {
+   "claim": "transfer",
+   "does": "marks a sentence and performs it in two ways"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse order",
+   "suggests": "may have read the question the other way round",
+   "next": "say which one comes first, then go on"
+  },
+  "swaps-two-steps": {
+   "looks": "puts two steps in the wrong order",
+   "suggests": "may be sure of the ends but not of the middle",
+   "next": "take only two of them and ask which comes before"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a neighbor of the right one",
+   "suggests": "may know the family but not the difference",
+   "next": "say in one sentence what sets the two apart"
+  },
+  "mixes-up-the-word-family": {
+   "looks": "mixes up mark and meaning",
+   "suggests": "the Italian words are new",
+   "next": "take the pair with its opposite: staccato and legato, forte and piano"
+  },
+  "mixes-up-loud-and-short": {
+   "looks": "takes short for soft, or an accent for loud all the time",
+   "suggests": "two things are changed at once",
+   "next": "ask two questions: how loud? how long?"
+  },
+  "reads-the-next-mark-too-early": {
+   "looks": "uses a mark before its bar",
+   "suggests": "may have looked at the last mark only",
+   "next": "point at the bar and look left"
+  },
+  "forgets-that-a-mark-stays": {
+   "looks": "goes back to the start level",
+   "suggests": "may think a mark holds for one bar",
+   "next": "it holds until a new one comes"
+  }
+ },
+ "tasks": [
+  {
+   "id": "from-soft-to-loud",
+   "can": "rank",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "dyn",
+      "steps": [
+       "pp",
+       "p",
+       "mp",
+       "mf",
+       "f",
+       "ff"
+      ]
+     },
+     {
+      "id": "dynwords",
+      "steps": [
+       "pianissimo",
+       "piano",
+       "mezzo piano",
+       "mezzo forte",
+       "forte",
+       "fortissimo"
+      ]
+     },
+     {
+      "id": "tempo",
+      "steps": [
+       "adagio",
+       "andante",
+       "moderato",
+       "allegro",
+       "presto"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "mark-and-meaning",
+   "can": "word",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mark",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "get louder little by little",
+      "a": "crescendo",
+      "near": [
+       "diminuendo",
+       "ritardando"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "get softer little by little",
+      "a": "diminuendo",
+      "near": [
+       "crescendo",
+       "ritardando"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "hit this one note with sudden force",
+      "a": "sforzando (sfz)",
+      "near": [
+       "fortissimo (ff)",
+       "crescendo"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "play loud, and right after that soft",
+      "a": "fortepiano (fp)",
+      "near": [
+       "diminuendo",
+       "sforzando (sfz)"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "play very loud",
+      "a": "fortissimo (ff)",
+      "near": [
+       "forte (f)",
+       "sforzando (sfz)"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "play loud",
+      "a": "forte (f)",
+      "near": [
+       "fortissimo (ff)",
+       "mezzo forte (mf)"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "play medium loud",
+      "a": "mezzo forte (mf)",
+      "near": [
+       "mezzo piano (mp)",
+       "forte (f)"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "play medium soft",
+      "a": "mezzo piano (mp)",
+      "near": [
+       "mezzo forte (mf)",
+       "pianissimo (pp)"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "play very soft",
+      "a": "pianissimo (pp)",
+      "near": [
+       "mezzo piano (mp)",
+       "diminuendo"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "cut each note short, with a little gap",
+      "a": "staccato",
+      "near": [
+       "legato",
+       "tenuto"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "join the notes smoothly",
+      "a": "legato",
+      "near": [
+       "staccato",
+       "tenuto"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "hold this note for its full length",
+      "a": "tenuto",
+      "near": [
+       "staccato",
+       "fermata"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "stay on this note longer than written, as long as seems right",
+      "a": "fermata",
+      "near": [
+       "tenuto",
+       "ritardando"
+      ],
+      "w": "p13"
+     },
+     {
+      "q": "slow down little by little",
+      "a": "ritardando",
+      "near": [
+       "diminuendo",
+       "adagio"
+      ],
+      "w": "p14"
+     },
+     {
+      "q": "play slowly",
+      "a": "adagio",
+      "near": [
+       "allegro",
+       "ritardando"
+      ],
+      "w": "p15"
+     },
+     {
+      "q": "play at a quick pace",
+      "a": "allegro",
+      "near": [
+       "adagio",
+       "forte (f)"
+      ],
+      "w": "p16"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-marks-at-once",
+   "can": "both",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "two",
+    "items": [
+     {
+      "id": "i1",
+      "a": "pp, staccato",
+      "no": {
+       "f, staccato": "mixes-up-loud-and-short",
+       "pp, legato": "mixes-up-the-word-family"
+      },
+      "show": "A cellist plays. The sound: very soft; short, with a little gap after each note."
+     },
+     {
+      "id": "i2",
+      "a": "the loudness",
+      "no": {
+       "the length of notes": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "The part says “pp” and “staccato”. A listener writes: “It was loud, and short, with a little gap after each note.”"
+     },
+     {
+      "id": "i3",
+      "a": "pp, legato",
+      "no": {
+       "f, legato": "mixes-up-loud-and-short",
+       "f, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A choir sings. The sound: very soft; smooth, one note flowing into the next."
+     },
+     {
+      "id": "i4",
+      "a": "the length of notes",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "Marked: pp, legato. Played: very soft, and short, with a little gap after each note."
+     },
+     {
+      "id": "i5",
+      "a": "pp, tenuto",
+      "no": {
+       "pp, staccato": "mixes-up-the-word-family",
+       "f, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A trumpeter plays. The sound: very soft; each note held for its full length."
+     },
+     {
+      "id": "i6",
+      "a": "nothing at all",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "the length of notes": "mixes-up-loud-and-short"
+      },
+      "show": "Your teacher asks for pp and tenuto. Your recording is very soft, and each note held for its full length."
+     },
+     {
+      "id": "i7",
+      "a": "p, staccato",
+      "no": {
+       "ff, staccato": "mixes-up-loud-and-short",
+       "p, legato": "mixes-up-the-word-family"
+      },
+      "show": "A pianist plays. The sound: soft; short, with a little gap after each note."
+     },
+     {
+      "id": "i8",
+      "a": "the loudness",
+      "no": {
+       "the length of notes": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "The part says “p” and “staccato”. A listener writes: “It was very loud, and short, with a little gap after each note.”"
+     },
+     {
+      "id": "i9",
+      "a": "p, legato",
+      "no": {
+       "ff, legato": "mixes-up-loud-and-short",
+       "ff, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A flute player plays. The sound: soft; smooth, one note flowing into the next."
+     },
+     {
+      "id": "i10",
+      "a": "p, tenuto",
+      "no": {
+       "p, staccato": "mixes-up-the-word-family",
+       "ff, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A cellist plays. The sound: soft; each note held for its full length."
+     },
+     {
+      "id": "i11",
+      "a": "the length of notes",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "Marked: p, tenuto. Played: soft, and short, with a little gap after each note."
+     },
+     {
+      "id": "i12",
+      "a": "mf, staccato",
+      "no": {
+       "pp, staccato": "mixes-up-loud-and-short",
+       "mf, legato": "mixes-up-the-word-family"
+      },
+      "show": "A choir sings. The sound: medium loud; short, with a little gap after each note."
+     },
+     {
+      "id": "i13",
+      "a": "nothing at all",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "the length of notes": "mixes-up-loud-and-short"
+      },
+      "show": "Your teacher asks for mf and staccato. Your recording is medium loud, and short, with a little gap after each note."
+     },
+     {
+      "id": "i14",
+      "a": "mf, legato",
+      "no": {
+       "pp, legato": "mixes-up-loud-and-short",
+       "pp, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A trumpeter plays. The sound: medium loud; smooth, one note flowing into the next."
+     },
+     {
+      "id": "i15",
+      "a": "the loudness",
+      "no": {
+       "the length of notes": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "The part says “mf” and “legato”. A listener writes: “It was very soft, and smooth, one note flowing into the next.”"
+     },
+     {
+      "id": "i16",
+      "a": "mf, tenuto",
+      "no": {
+       "mf, staccato": "mixes-up-the-word-family",
+       "pp, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A pianist plays. The sound: medium loud; each note held for its full length."
+     },
+     {
+      "id": "i17",
+      "a": "the length of notes",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "Marked: mf, tenuto. Played: medium loud, and short, with a little gap after each note."
+     },
+     {
+      "id": "i18",
+      "a": "f, staccato",
+      "no": {
+       "p, staccato": "mixes-up-loud-and-short",
+       "f, legato": "mixes-up-the-word-family"
+      },
+      "show": "A flute player plays. The sound: loud; short, with a little gap after each note."
+     },
+     {
+      "id": "i19",
+      "a": "f, legato",
+      "no": {
+       "p, legato": "mixes-up-loud-and-short",
+       "p, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A cellist plays. The sound: loud; smooth, one note flowing into the next."
+     },
+     {
+      "id": "i20",
+      "a": "nothing at all",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "the length of notes": "mixes-up-loud-and-short"
+      },
+      "show": "Your teacher asks for f and legato. Your recording is loud, and smooth, one note flowing into the next."
+     },
+     {
+      "id": "i21",
+      "a": "f, tenuto",
+      "no": {
+       "f, staccato": "mixes-up-the-word-family",
+       "p, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A choir sings. The sound: loud; each note held for its full length."
+     },
+     {
+      "id": "i22",
+      "a": "the loudness",
+      "no": {
+       "the length of notes": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "The part says “f” and “tenuto”. A listener writes: “It was soft, and each note held for its full length.”"
+     },
+     {
+      "id": "i23",
+      "a": "ff, staccato",
+      "no": {
+       "mf, staccato": "mixes-up-loud-and-short",
+       "ff, legato": "mixes-up-the-word-family"
+      },
+      "show": "A trumpeter plays. The sound: very loud; short, with a little gap after each note."
+     },
+     {
+      "id": "i24",
+      "a": "the length of notes",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "Marked: ff, staccato. Played: very loud, and smooth, one note flowing into the next."
+     },
+     {
+      "id": "i25",
+      "a": "ff, legato",
+      "no": {
+       "mf, legato": "mixes-up-loud-and-short",
+       "mf, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A pianist plays. The sound: very loud; smooth, one note flowing into the next."
+     },
+     {
+      "id": "i26",
+      "a": "nothing at all",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "the length of notes": "mixes-up-loud-and-short"
+      },
+      "show": "Your teacher asks for ff and legato. Your recording is very loud, and smooth, one note flowing into the next."
+     },
+     {
+      "id": "i27",
+      "a": "ff, tenuto",
+      "no": {
+       "ff, staccato": "mixes-up-the-word-family",
+       "mf, staccato": "mixes-up-loud-and-short"
+      },
+      "show": "A flute player plays. The sound: very loud; each note held for its full length."
+     },
+     {
+      "id": "i28",
+      "a": "the length of notes",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "“pp” and “staccato” are written. A listener hears notes that are very soft and flow into one another."
+     },
+     {
+      "id": "i29",
+      "a": "nothing at all",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "the length of notes": "mixes-up-loud-and-short"
+      },
+      "show": "The part says “pp, legato”. The notes come out very soft and smoothly joined."
+     },
+     {
+      "id": "i30",
+      "a": "the loudness",
+      "no": {
+       "the length of notes": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "“p” and “legato” are written. A listener hears notes that are very loud and flow into one another."
+     },
+     {
+      "id": "i31",
+      "a": "the length of notes",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "The part says “p, legato”. The notes come out soft, with a little gap after each one."
+     },
+     {
+      "id": "i32",
+      "a": "the length of notes",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "“mf” and “staccato” are written. A listener hears notes that are medium loud and flow into one another."
+     },
+     {
+      "id": "i33",
+      "a": "nothing at all",
+      "no": {
+       "the loudness": "mixes-up-loud-and-short",
+       "the length of notes": "mixes-up-loud-and-short"
+      },
+      "show": "The part says “mf, legato”. The notes come out medium loud and smoothly joined."
+     },
+     {
+      "id": "i34",
+      "a": "the loudness",
+      "no": {
+       "the length of notes": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "“f” and “staccato” are written. A listener hears notes that are soft and have a little gap after each one."
+     },
+     {
+      "id": "i35",
+      "a": "the loudness",
+      "no": {
+       "the length of notes": "mixes-up-loud-and-short",
+       "nothing at all": "mixes-up-the-word-family"
+      },
+      "show": "The part says “f, legato”. The notes come out medium soft and smoothly joined."
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-marks",
+   "can": "follow",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "follow",
+    "items": [
+     {
+      "id": "i1",
+      "a": "mf",
+      "no": {
+       "f": "reads-the-next-mark-too-early",
+       "ff": "reads-the-next-mark-too-early"
+      },
+      "show": "Bar 1: mf. Bar 5: f. Bar 10: ff."
+     },
+     {
+      "id": "i2",
+      "a": "f",
+      "no": {
+       "ff": "reads-the-next-mark-too-early",
+       "p": "reads-the-next-mark-too-early"
+      },
+      "show": "Bar 1: f. Bars 6 to 7: crescendo to ff. Bar 11: p."
+     },
+     {
+      "id": "i3",
+      "a": "mp",
+      "no": {
+       "pp": "forgets-that-a-mark-stays",
+       "mf": "forgets-that-a-mark-stays"
+      },
+      "show": "The page begins pp. In bar 4 stands mf, in bar 7 mp. The piece has 11 bars."
+     },
+     {
+      "id": "i4",
+      "a": "f",
+      "no": {
+       "ff": "forgets-that-a-mark-stays",
+       "mf": "reads-the-next-mark-too-early"
+      },
+      "show": "The clarinet has f from bar 1. In bar 5 one note is marked sfz, nothing else. In bar 11 stands mf."
+     },
+     {
+      "id": "i5",
+      "a": "f",
+      "no": {
+       "ff": "forgets-that-a-mark-stays",
+       "p": "reads-the-next-mark-too-early"
+      },
+      "show": "You mark a poem to be spoken or signed, small for soft and big for loud. Line 1: ff. Line 6: f. Line 9: p."
+     },
+     {
+      "id": "i6",
+      "a": "ff",
+      "no": {
+       "f": "forgets-that-a-mark-stays",
+       "pp": "forgets-that-a-mark-stays"
+      },
+      "show": "A lamp shows the loudness: the louder, the brighter. Bar 1: f. Bar 4: pp. Bar 7: ff."
+     },
+     {
+      "id": "i7",
+      "a": "p",
+      "no": {
+       "f": "reads-the-next-mark-too-early",
+       "pp": "reads-the-next-mark-too-early"
+      },
+      "show": "The choir has p from bar 1. In bar 5 stands f, in bar 9 stands pp."
+     },
+     {
+      "id": "i8",
+      "a": "mp",
+      "no": {
+       "ff": "forgets-that-a-mark-stays",
+       "f": "reads-the-next-mark-too-early"
+      },
+      "show": "The drums play ff from bar 1. Bars 6 to 7: diminuendo to mp. Bar 10: f."
+     },
+     {
+      "id": "i9",
+      "a": "ff",
+      "no": {
+       "pp": "forgets-that-a-mark-stays",
+       "mf": "reads-the-next-mark-too-early"
+      },
+      "show": "Bar 1: pp. Bar 6: ff. Bar 10: mf."
+     },
+     {
+      "id": "i10",
+      "a": "mp",
+      "no": {
+       "p": "forgets-that-a-mark-stays",
+       "f": "reads-the-next-mark-too-early"
+      },
+      "show": "Bar 1: p. Bars 6 to 7: crescendo to mp. Bar 11: f."
+     },
+     {
+      "id": "i11",
+      "a": "f",
+      "no": {
+       "pp": "forgets-that-a-mark-stays",
+       "ff": "forgets-that-a-mark-stays"
+      },
+      "show": "The page begins pp. In bar 5 stands ff, in bar 8 f. The piece has 12 bars."
+     },
+     {
+      "id": "i12",
+      "a": "mp",
+      "no": {
+       "ff": "forgets-that-a-mark-stays",
+       "pp": "reads-the-next-mark-too-early"
+      },
+      "show": "The clarinet has mp from bar 1. In bar 4 one note is marked sfz, nothing else. In bar 10 stands pp."
+     },
+     {
+      "id": "i13",
+      "a": "f",
+      "no": {
+       "pp": "forgets-that-a-mark-stays",
+       "p": "forgets-that-a-mark-stays"
+      },
+      "show": "You mark a poem to be spoken or signed, small for soft and big for loud. Line 1: pp. Line 4: p. Line 8: f."
+     },
+     {
+      "id": "i14",
+      "a": "ff",
+      "no": {
+       "mf": "forgets-that-a-mark-stays",
+       "f": "reads-the-next-mark-too-early"
+      },
+      "show": "A lamp shows the loudness: the louder, the brighter. Bar 1: mf. Bar 4: ff. Bar 9: f."
+     },
+     {
+      "id": "i15",
+      "a": "p",
+      "no": {
+       "ff": "forgets-that-a-mark-stays",
+       "mp": "reads-the-next-mark-too-early"
+      },
+      "show": "The choir has ff from bar 1. In bar 5 stands p, in bar 8 stands mp."
+     },
+     {
+      "id": "i16",
+      "a": "ff",
+      "no": {
+       "p": "reads-the-next-mark-too-early",
+       "pp": "reads-the-next-mark-too-early"
+      },
+      "show": "The drums play ff from bar 1. Bars 5 to 6: diminuendo to p. Bar 9: pp."
+     },
+     {
+      "id": "i17",
+      "a": "mf",
+      "no": {
+       "pp": "forgets-that-a-mark-stays",
+       "ff": "forgets-that-a-mark-stays"
+      },
+      "show": "Bar 1: pp. Bar 5: ff. Bar 8: mf."
+     },
+     {
+      "id": "i18",
+      "a": "ff",
+      "no": {
+       "p": "forgets-that-a-mark-stays",
+       "f": "reads-the-next-mark-too-early"
+      },
+      "show": "Bar 1: p. Bars 5 to 6: crescendo to ff. Bar 11: f."
+     },
+     {
+      "id": "i19",
+      "a": "mf",
+      "no": {
+       "ff": "forgets-that-a-mark-stays",
+       "pp": "reads-the-next-mark-too-early"
+      },
+      "show": "The page begins ff. In bar 5 stands mf, in bar 9 pp. The piece has 13 bars."
+     },
+     {
+      "id": "i20",
+      "a": "mp",
+      "no": {
+       "p": "forgets-that-a-mark-stays",
+       "ff": "forgets-that-a-mark-stays"
+      },
+      "show": "The clarinet has p from bar 1. In bar 6 one note is marked sfz, nothing else. In bar 11 stands mp."
+     },
+     {
+      "id": "i21",
+      "a": "pp",
+      "no": {
+       "p": "reads-the-next-mark-too-early",
+       "f": "reads-the-next-mark-too-early"
+      },
+      "show": "You mark a poem to be spoken or signed, small for soft and big for loud. Line 1: pp. Line 5: p. Line 10: f."
+     },
+     {
+      "id": "i22",
+      "a": "ff",
+      "no": {
+       "f": "reads-the-next-mark-too-early",
+       "pp": "reads-the-next-mark-too-early"
+      },
+      "show": "A lamp shows the loudness: the louder, the brighter. Bar 1: ff. Bar 4: f. Bar 7: pp."
+     },
+     {
+      "id": "i23",
+      "a": "mp",
+      "no": {
+       "p": "forgets-that-a-mark-stays",
+       "mf": "forgets-that-a-mark-stays"
+      },
+      "show": "The choir has p from bar 1. In bar 4 stands mf, in bar 9 stands mp."
+     },
+     {
+      "id": "i24",
+      "a": "mf",
+      "no": {
+       "p": "forgets-that-a-mark-stays",
+       "pp": "forgets-that-a-mark-stays"
+      },
+      "show": "The drums play p from bar 1. Bars 4 to 5: diminuendo to pp. Bar 8: mf."
+     },
+     {
+      "id": "i25",
+      "a": "f",
+      "no": {
+       "pp": "forgets-that-a-mark-stays",
+       "mp": "reads-the-next-mark-too-early"
+      },
+      "show": "Bar 1: pp. Bar 5: f. Bar 10: mp."
+     },
+     {
+      "id": "i26",
+      "a": "mp",
+      "no": {
+       "p": "forgets-that-a-mark-stays",
+       "mf": "forgets-that-a-mark-stays"
+      },
+      "show": "Bar 1: p. Bars 6 to 7: crescendo to mf. Bar 10: mp."
+     },
+     {
+      "id": "i27",
+      "a": "mp",
+      "no": {
+       "p": "reads-the-next-mark-too-early",
+       "f": "reads-the-next-mark-too-early"
+      },
+      "show": "The page begins mp. In bar 6 stands p, in bar 9 f. The piece has 13 bars."
+     },
+     {
+      "id": "i28",
+      "a": "p",
+      "no": {
+       "f": "forgets-that-a-mark-stays",
+       "ff": "reads-the-next-mark-too-early"
+      },
+      "show": "The clarinet has p from bar 1. In bar 6 one note is marked sfz, nothing else. In bar 11 stands ff."
+     },
+     {
+      "id": "i29",
+      "a": "f",
+      "no": {
+       "mf": "forgets-that-a-mark-stays",
+       "pp": "reads-the-next-mark-too-early"
+      },
+      "show": "You mark a poem to be spoken or signed, small for soft and big for loud. Line 1: mf. Line 5: f. Line 8: pp."
+     },
+     {
+      "id": "i30",
+      "a": "f",
+      "no": {
+       "pp": "forgets-that-a-mark-stays",
+       "ff": "forgets-that-a-mark-stays"
+      },
+      "show": "A lamp shows the loudness: the louder, the brighter. Bar 1: pp. Bar 6: ff. Bar 10: f."
+     },
+     {
+      "id": "i31",
+      "a": "mf",
+      "no": {
+       "p": "forgets-that-a-mark-stays",
+       "mp": "reads-the-next-mark-too-early"
+      },
+      "show": "The choir has p from bar 1. In bar 5 stands mf, in bar 10 stands mp."
+     },
+     {
+      "id": "i32",
+      "a": "p",
+      "no": {
+       "ff": "forgets-that-a-mark-stays",
+       "f": "reads-the-next-mark-too-early"
+      },
+      "show": "The drums play ff from bar 1. Bars 6 to 7: diminuendo to p. Bar 10: f."
+     }
+    ]
+   }
+  },
+  {
+   "id": "mark-this-sentence",
+   "can": "mark",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "“The door was open, and nobody was there.”"
+     },
+     {
+      "s": "“We waited all night, and then the lights came on.”"
+     },
+     {
+      "s": "“Do not wake the dog, he has only just gone to sleep.”"
+     },
+     {
+      "s": "“They said it could not be done, so we did it.”"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "sentence: {s}",
+   "ask": "copy it twice with space above | version 1: write in one crescendo, one word marked sfz and one part marked staccato | version 2: other marks, another meaning | perform both: speak them, sign them, or play them with your hands on a table, from small and light to big and firm | a partner writes down the marks they noticed; or film yourself and do that next day | compare: which marks came across? | change one mark and say what it does to the meaning",
+   "watch": [
+    {
+     "see": "every word is marked",
+     "means": "then nothing stands out",
+     "next": "keep three marks"
+    },
+    {
+     "see": "your staccato comes out soft",
+     "means": "short and soft are two things",
+     "next": "do it short and loud, then short and soft"
+    },
+    {
+     "see": "your crescendo jumps",
+     "means": "you may have started too loud",
+     "next": "begin at p"
+    },
+    {
+     "see": "your partner reads another meaning",
+     "means": "marks leave room",
+     "next": "ask which word made them think so"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "decibels for f or p": "marks are relative",
+  "the drawn signs": "described in the lesson; the screen draws none"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dynamics_(music)",
+  "https://en.wikipedia.org/wiki/Articulation_(music)",
+  "https://www.nidcd.nih.gov/health/noise-induced-hearing-loss"
+ ],
+ "lines": {
+  "dyn": "put the marks in order, the softest first",
+  "dyn.why": "pp very soft, p soft, mp medium soft, mf medium loud, f loud, ff very loud",
+  "dynwords": "put the Italian words in order, the softest first",
+  "dynwords.why": "pianissimo, piano, mezzo piano, mezzo forte, forte, fortissimo",
+  "tempo": "put the tempo words in order, the slowest first",
+  "tempo.why": "adagio slow, andante walking, moderato medium, allegro quick, presto very quick",
+  "mark": "which mark asks for this?",
+  "mark.flip": "what does this mark ask for?",
+  "mark.why": "each mark answers one question: how loud, how joined, how fast, or how long",
+  "mark.p1": "crescendo means growing",
+  "mark.p2": "diminuendo means getting smaller",
+  "mark.p3": "sforzando is for one note or chord only",
+  "mark.p4": "forte and piano stand side by side: both, one right after the other",
+  "mark.p5": "the ending -issimo means very",
+  "mark.p6": "forte means strong",
+  "mark.p7": "mezzo means half",
+  "mark.p8": "mezzo means half; this one lies on the soft side",
+  "mark.p9": "the ending -issimo means very",
+  "mark.p10": "staccato means detached",
+  "mark.p11": "legato means tied together",
+  "mark.p12": "tenuto means held",
+  "mark.p13": "at a fermata the counting stops for a moment",
+  "mark.p14": "ritardando is about speed, not loudness",
+  "mark.p15": "adagio names a speed, not a change of speed",
+  "mark.p16": "allegro is about speed, not loudness",
+  "two.i1": "which two marks fit?",
+  "two.i1.why": "pp means very soft; staccato means short, with a little gap after each note",
+  "two.i2": "what did the player get wrong?",
+  "two.i2.why": "pp asks for very soft; staccato was done as written",
+  "two.i3": "which two marks fit?",
+  "two.i3.why": "pp means very soft; legato means smooth, one note flowing into the next",
+  "two.i4": "which part of the marks was missed?",
+  "two.i4.why": "pp was done as written; legato asks for something else: smooth, one note flowing into the next",
+  "two.i5": "which two marks fit?",
+  "two.i5.why": "pp means very soft; tenuto means each note held for its full length",
+  "two.i6": "what do you change?",
+  "two.i6.why": "very soft is pp, and “each note held for its full length” is tenuto: both marks were followed",
+  "two.i7": "which two marks fit?",
+  "two.i7.why": "p means soft; staccato means short, with a little gap after each note",
+  "two.i8": "what did the player get wrong?",
+  "two.i8.why": "p asks for soft; staccato was done as written",
+  "two.i9": "which two marks fit?",
+  "two.i9.why": "p means soft; legato means smooth, one note flowing into the next",
+  "two.i10": "which two marks fit?",
+  "two.i10.why": "p means soft; tenuto means each note held for its full length",
+  "two.i11": "which part of the marks was missed?",
+  "two.i11.why": "p was done as written; tenuto asks for something else: each note held for its full length",
+  "two.i12": "which two marks fit?",
+  "two.i12.why": "mf means medium loud; staccato means short, with a little gap after each note",
+  "two.i13": "what do you change?",
+  "two.i13.why": "medium loud is mf, and “short, with a little gap after each note” is staccato: both marks were followed",
+  "two.i14": "which two marks fit?",
+  "two.i14.why": "mf means medium loud; legato means smooth, one note flowing into the next",
+  "two.i15": "what did the player get wrong?",
+  "two.i15.why": "mf asks for medium loud; legato was done as written",
+  "two.i16": "which two marks fit?",
+  "two.i16.why": "mf means medium loud; tenuto means each note held for its full length",
+  "two.i17": "which part of the marks was missed?",
+  "two.i17.why": "mf was done as written; tenuto asks for something else: each note held for its full length",
+  "two.i18": "which two marks fit?",
+  "two.i18.why": "f means loud; staccato means short, with a little gap after each note",
+  "two.i19": "which two marks fit?",
+  "two.i19.why": "f means loud; legato means smooth, one note flowing into the next",
+  "two.i20": "what do you change?",
+  "two.i20.why": "loud is f, and “smooth, one note flowing into the next” is legato: both marks were followed",
+  "two.i21": "which two marks fit?",
+  "two.i21.why": "f means loud; tenuto means each note held for its full length",
+  "two.i22": "what did the player get wrong?",
+  "two.i22.why": "f asks for loud; tenuto was done as written",
+  "two.i23": "which two marks fit?",
+  "two.i23.why": "ff means very loud; staccato means short, with a little gap after each note",
+  "two.i24": "which part of the marks was missed?",
+  "two.i24.why": "ff was done as written; staccato asks for something else: short, with a little gap after each note",
+  "two.i25": "which two marks fit?",
+  "two.i25.why": "ff means very loud; legato means smooth, one note flowing into the next",
+  "two.i26": "what do you change?",
+  "two.i26.why": "very loud is ff, and “smooth, one note flowing into the next” is legato: both marks were followed",
+  "two.i27": "which two marks fit?",
+  "two.i27.why": "ff means very loud; tenuto means each note held for its full length",
+  "two.i28": "what went wrong?",
+  "two.i28.why": "pp was right; staccato asks for gaps",
+  "two.i29": "what went wrong?",
+  "two.i29.why": "both marks were followed",
+  "two.i30": "what went wrong?",
+  "two.i30.why": "p asks for soft; legato was done as written",
+  "two.i31": "what went wrong?",
+  "two.i31.why": "p was done as written; legato asks for joined notes",
+  "two.i32": "what went wrong?",
+  "two.i32.why": "mf was right; staccato asks for gaps",
+  "two.i33": "what went wrong?",
+  "two.i33.why": "both marks were followed",
+  "two.i34": "what went wrong?",
+  "two.i34.why": "f asks for loud; staccato was done as written",
+  "two.i35": "what went wrong?",
+  "two.i35.why": "f asks for loud; legato was done as written",
+  "follow.i1": "how is bar 4 played?",
+  "follow.i1.why": "the mark at the start holds until bar 5",
+  "follow.i2": "how is bar 5 played?",
+  "follow.i2.why": "the change begins only in bar 6",
+  "follow.i3": "how loud is the last bar?",
+  "follow.i3.why": "no new mark comes after bar 7",
+  "follow.i4": "how is bar 6 played?",
+  "follow.i4.why": "sfz is for one note only; then the old mark goes on",
+  "follow.i5": "how do you give line 8?",
+  "follow.i5.why": "the mark in line 6 holds until line 9",
+  "follow.i6": "which mark does the lamp show in bar 9?",
+  "follow.i6.why": "no new mark comes after bar 7",
+  "follow.i7": "how is bar 4 played?",
+  "follow.i7.why": "the mark at the start holds until bar 5",
+  "follow.i8": "how is bar 9 played?",
+  "follow.i8.why": "the change has reached mp in bar 7, and that holds until bar 10",
+  "follow.i9": "how is bar 9 played?",
+  "follow.i9.why": "the mark in bar 6 holds until bar 10",
+  "follow.i10": "how is bar 10 played?",
+  "follow.i10.why": "the change has reached mp in bar 7, and that holds until bar 11",
+  "follow.i11": "how loud is the last bar?",
+  "follow.i11.why": "no new mark comes after bar 8",
+  "follow.i12": "how is bar 5 played?",
+  "follow.i12.why": "sfz is for one note only; then the old mark goes on",
+  "follow.i13": "how do you give line 10?",
+  "follow.i13.why": "no new mark comes after line 8",
+  "follow.i14": "which mark does the lamp show in bar 8?",
+  "follow.i14.why": "the mark in bar 4 holds until bar 9",
+  "follow.i15": "how is bar 7 played?",
+  "follow.i15.why": "the mark in bar 5 holds until bar 8",
+  "follow.i16": "how is bar 4 played?",
+  "follow.i16.why": "the change begins only in bar 5",
+  "follow.i17": "how is bar 10 played?",
+  "follow.i17.why": "no new mark comes after bar 8",
+  "follow.i18": "how is bar 10 played?",
+  "follow.i18.why": "the change has reached ff in bar 6, and that holds until bar 11",
+  "follow.i19": "how is bar 8 played?",
+  "follow.i19.why": "the mark in bar 5 holds until bar 9",
+  "follow.i20": "how is bar 12 played?",
+  "follow.i20.why": "the new mark in bar 11 has taken over; sfz was for one note only",
+  "follow.i21": "how do you give line 4?",
+  "follow.i21.why": "the mark at the start holds until line 5",
+  "follow.i22": "which mark does the lamp show in bar 3?",
+  "follow.i22.why": "the mark at the start holds until bar 4",
+  "follow.i23": "how is bar 11 played?",
+  "follow.i23.why": "no new mark comes after bar 9",
+  "follow.i24": "how is bar 10 played?",
+  "follow.i24.why": "no new mark comes after bar 8",
+  "follow.i25": "how is bar 9 played?",
+  "follow.i25.why": "the mark in bar 5 holds until bar 10",
+  "follow.i26": "how is bar 12 played?",
+  "follow.i26.why": "no new mark comes after bar 10",
+  "follow.i27": "how is bar 5 played?",
+  "follow.i27.why": "the mark at the start holds until bar 6",
+  "follow.i28": "how is bar 7 played?",
+  "follow.i28.why": "sfz is for one note only; then the old mark goes on",
+  "follow.i29": "how do you give line 7?",
+  "follow.i29.why": "the mark in line 5 holds until line 8",
+  "follow.i30": "which mark does the lamp show in bar 12?",
+  "follow.i30.why": "no new mark comes after bar 10",
+  "follow.i31": "how is bar 9 played?",
+  "follow.i31.why": "the mark in bar 5 holds until bar 10",
+  "follow.i32": "how is bar 9 played?",
+  "follow.i32.why": "the change has reached p in bar 7, and that holds until bar 10"
+ }
+}

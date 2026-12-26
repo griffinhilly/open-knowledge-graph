@@ -1,0 +1,278 @@
+{
+ "title": "Tempo and time signatures",
+ "intro": "You are learning two different things about a beat: how fast it comes and how it is grouped.",
+ "errors": {
+  "loses-the-strong-beat": {
+   "means": "You may be counting from the first sound instead of from the strong one.",
+   "next": "Start counting at a strong beat and stop before the next."
+  },
+  "fills-too-little": {
+   "means": "The bar is still short. You may have forgotten one of the notes.",
+   "next": "Add the lengths up to the end."
+  },
+  "fills-too-much": {
+   "means": "The bar gets too long. You may have forgotten what is already there.",
+   "next": "Add the lengths up to the end."
+  },
+  "reads-the-top-number-as-beats": {
+   "means": "You may be reading every signature as a simple one.",
+   "next": "Divide 6, 9 and 12 by three to get the main beats."
+  },
+  "one-off": {
+   "means": "You are off by a small number. You may have lost count.",
+   "next": "Write the row of bars or beats and point at each one."
+  },
+  "half-or-double": {
+   "means": "You are off by a factor of two. You may have mixed up beats and seconds.",
+   "next": "Check with something small first: one bar, or ten seconds."
+  },
+  "forgets-to-divide": {
+   "means": "You gave the number of beats. You may have stopped one step early.",
+   "next": "Read what is asked: bars or beats?"
+  },
+  "mixes-up-speed-and-meter": {
+   "means": "Speed and grouping are both told in numbers of beats, so they are easy to confuse.",
+   "next": "Ask: did the time between beats change, or the number of beats in a group?"
+  },
+  "multiplies-instead": {
+   "means": "You multiplied where dividing is needed.",
+   "next": "Ask first: should the answer be larger or smaller?"
+  },
+  "sees-a-change-where-none-is": {
+   "means": "You may take every change for a change of time.",
+   "next": "Tap the beat before and after."
+  },
+  "mixed-up": {
+   "means": "You may have mixed up the words, or not heard the difference.",
+   "next": "Use the game with numbers instead; it teaches the same thing without sound."
+  },
+  "picks-slower-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again: faster or slower?"
+  },
+  "follows-the-loudness": {
+   "means": "The two sounds are not equally loud, and that is a trap.",
+   "next": "Ask only: how fast do the beats follow each other?"
+  },
+  "picks-faster-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again: faster or slower?"
+  }
+ },
+ "tasks": {
+  "how-big-is-the-group": {
+   "title": "How big is the group?",
+   "about": "This checks that you can find the size of a group from strong and weak beats."
+  },
+  "fill-the-bar": {
+   "title": "Fill the bar",
+   "about": "This checks that you can fill a bar and read a time signature."
+  },
+  "bars-beats-and-seconds": {
+   "title": "Bars, beats and seconds",
+   "about": "This checks that you can work out bars, beats and seconds."
+  },
+  "what-changed": {
+   "title": "What changed?",
+   "about": "This checks that you can tell a change of speed from a change of grouping."
+  },
+  "which-beat-is-faster": {
+   "title": "Which is faster?",
+   "about": "This checks that you can hear which beat is faster. If you are deaf or hard of hearing, use the number games instead."
+  },
+  "one-line-two-meters": {
+   "title": "One line, two meters",
+   "materials": "nothing, or paper",
+   "setup": "Line: {l}.",
+   "say": "In three, one beat for each syllable:\n{a}\nIn four, where a dot is a silent beat:\n{b}\nPat the table on each strong beat and move a finger on the weak ones. Keep the pulse the same in both: that changes the meter only. Now go back to three and double the speed: that changes the tempo only. Can a partner count the group with the sound off? Say in one sentence what tempo is and what meter is.",
+   "watch": [
+    {
+     "see": "If you speed up when you go to four:",
+     "means": "You may be squeezing four beats into the time of three.",
+     "next": "Tap the weak beats aloud too, evenly."
+    },
+    {
+     "see": "If your partner counts another group:",
+     "means": "Your strong beat may be too weak.",
+     "next": "Make it bigger, not faster."
+    },
+    {
+     "see": "If you say that three is slower:",
+     "means": "That mixes up tempo and meter.",
+     "next": "Do three very fast and four very slowly."
+    },
+    {
+     "see": "If you find a version in two:",
+     "means": "That is right as well: many lines fit several meters.",
+     "next": "Write it down with strokes."
+    }
+   ],
+   "safety": "Sing, do not shout. Keep anything loud away from your ears. Play music at a volume you can talk over. Keep headphones low, or use none."
+  }
+ },
+ "lines": {
+  "group": "Capital letters are strong beats: how many beats are in one group? Tap one. Then tap the check mark.",
+  "group.two": "Every second beat is strong.",
+  "group.three": "Every third beat is strong.",
+  "group.four": "Every fourth beat is strong.",
+  "group.w1": "From one strong beat to the next you count 2.",
+  "group.w2": "From one strong beat to the next you count 2.",
+  "group.w3": "From one strong beat to the next you count 2.",
+  "group.w4": "From one strong beat to the next you count 2.",
+  "group.w5": "From one strong beat to the next you count 2.",
+  "group.w6": "From one strong beat to the next you count 3.",
+  "group.w7": "From one strong beat to the next you count 3.",
+  "group.w8": "From one strong beat to the next you count 3.",
+  "group.w9": "From one strong beat to the next you count 3.",
+  "group.w10": "From one strong beat to the next you count 3.",
+  "group.w11": "From 3 to 6 you count 3, and a group may begin after a few light beats.",
+  "group.w12": "From one strong beat to the next you count 4.",
+  "group.w13": "From one strong beat to the next you count 4.",
+  "group.w14": "From one strong beat to the next you count 4.",
+  "group.w15": "From one strong beat to the next you count 4.",
+  "group.w16": "From one strong beat to the next you count 4.",
+  "fill.i1": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i1.why": "Count in eighths: the bar holds 8, 5 are there, 3 are missing.",
+  "fill.i2": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i2.why": "Count in eighths: the bar holds 8, 4 are there, 4 are missing.",
+  "fill.i3": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i3.why": "Count in eighths: the bar holds 6, 2 are there, 4 are missing.",
+  "fill.i4": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i4.why": "Count in eighths: the bar holds 6, 3 are there, 3 are missing.",
+  "fill.i5": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i5.why": "Count in eighths: the bar holds 4, 3 are there, 1 is missing.",
+  "fill.i6": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i6.why": "Count in eighths: the bar holds 4, 2 are there, 2 are missing.",
+  "fill.i7": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i7.why": "Count in eighths: the bar holds 6, 3 are there, 3 are missing.",
+  "fill.i8": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i8.why": "Count in eighths: the bar holds 4, 1 is there, 3 are missing.",
+  "fill.i9": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i9.why": "Count in eighths: the bar holds 6, 5 are there, 1 is missing.",
+  "fill.i10": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i10.why": "Count in eighths: the bar holds 6, 2 are there, 4 are missing.",
+  "fill.i11": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i11.why": "Count in eighths: the bar holds 8, 7 are there, 1 is missing.",
+  "fill.i12": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i12.why": "Count in eighths: the bar holds 4, 3 are there, 1 is missing.",
+  "fill.i13": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i13.why": "Count in eighths: the bar holds 8, 5 are there, 3 are missing.",
+  "fill.i14": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i14.why": "Count in eighths: the bar holds 6, 4 are there, 2 are missing.",
+  "fill.i15": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i15.why": "Count in eighths: the bar holds 6, 3 are there, 3 are missing.",
+  "fill.i16": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i16.why": "Count in eighths: the bar holds 6, 4 are there, 2 are missing.",
+  "fill.i17": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i17.why": "Count in eighths: the bar holds 8, 4 are there, 4 are missing.",
+  "fill.i18": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i18.why": "Count in eighths: the bar holds 8, 2 are there, 6 are missing.",
+  "fill.i19": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i19.why": "Count in eighths: the bar holds 6, 5 are there, 1 is missing.",
+  "fill.i20": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i20.why": "Count in eighths: the bar holds 4, 2 are there, 2 are missing.",
+  "fill.i21": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i21.why": "Count in eighths: the bar holds 6, 3 are there, 3 are missing.",
+  "fill.i22": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i22.why": "Count in eighths: the bar holds 6, 4 are there, 2 are missing.",
+  "fill.i23": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i23.why": "Count in eighths: the bar holds 6, 4 are there, 2 are missing.",
+  "fill.i24": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i24.why": "Count in eighths: the bar holds 8, 2 are there, 6 are missing.",
+  "fill.i25": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i25.why": "Count in eighths: the bar holds 8, 6 are there, 2 are missing.",
+  "fill.i26": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i26.why": "Count in eighths: the bar holds 6, 5 are there, 1 is missing.",
+  "fill.i27": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i27.why": "Count in eighths: the bar holds 6, 5 are there, 1 is missing.",
+  "fill.i28": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i28.why": "Count in eighths: the bar holds 6, 3 are there, 3 are missing.",
+  "fill.i29": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i29.why": "Count in eighths: the bar holds 4, 3 are there, 1 is missing.",
+  "fill.i30": "Which one note fills the bar exactly? Tap one. Then tap the check mark.",
+  "fill.i30.why": "Count in eighths: the bar holds 8, 4 are there, 4 are missing.",
+  "fill.i31": "How many main beats does one bar have? Tap one. Then tap the check mark.",
+  "fill.i31.why": "6 eighths go in groups of three: 6 ÷ 3 = 2.",
+  "fill.i32": "How many main beats does one bar have? Tap one. Then tap the check mark.",
+  "fill.i32.why": "9 eighths go in groups of three: 9 ÷ 3 = 3.",
+  "fill.i33": "How many main beats does one bar have? Tap one. Then tap the check mark.",
+  "fill.i33.why": "12 eighths go in groups of three: 12 ÷ 3 = 4.",
+  "fill.i34": "How many beats does one bar have? Tap one. Then tap the check mark.",
+  "fill.i34.why": "In 3/4 the top number counts the beats.",
+  "fill.i35": "How many beats does one bar have? Tap one. Then tap the check mark.",
+  "fill.i35.why": "In 2/4 the top number counts the beats.",
+  "fill.i36": "How many beats does one bar have? Tap one. Then tap the check mark.",
+  "fill.i36.why": "In 4/4 the top number counts the beats.",
+  "bpm.i1": "How many bars go by in one minute? Tap one. Then tap the check mark.",
+  "bpm.i1.why": "60 ÷ 3 = 20.",
+  "bpm.i2": "How many turns are that in a minute? Tap one. Then tap the check mark.",
+  "bpm.i2.why": "120 ÷ 3 = 40.",
+  "bpm.i3": "How many bars go by in one minute? Tap one. Then tap the check mark.",
+  "bpm.i3.why": "96 ÷ 4 = 24.",
+  "bpm.i4": "How many turns are that in a minute? Tap one. Then tap the check mark.",
+  "bpm.i4.why": "84 ÷ 2 = 42.",
+  "bpm.i5": "How many bars go by in one minute? Tap one. Then tap the check mark.",
+  "bpm.i5.why": "90 ÷ 3 = 30.",
+  "bpm.i6": "How many turns are that in a minute? Tap one. Then tap the check mark.",
+  "bpm.i6.why": "160 ÷ 4 = 40.",
+  "bpm.i7": "How many bars go by in one minute? Tap one. Then tap the check mark.",
+  "bpm.i7.why": "144 ÷ 3 = 48.",
+  "bpm.i8": "How many turns are that in a minute? Tap one. Then tap the check mark.",
+  "bpm.i8.why": "132 ÷ 4 = 33.",
+  "bpm.i9": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "bpm.i9.why": "3 × 4 = 12 beats. 12 × 60 ÷ 60 = 12 seconds.",
+  "bpm.i10": "How long is the scene in seconds? Tap one. Then tap the check mark.",
+  "bpm.i10.why": "8 × 4 = 32 beats. 32 × 60 ÷ 120 = 16 seconds.",
+  "bpm.i11": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "bpm.i11.why": "5 × 3 = 15 beats. 15 × 60 ÷ 60 = 15 seconds.",
+  "bpm.i12": "How long is the scene in seconds? Tap one. Then tap the check mark.",
+  "bpm.i12.why": "4 × 3 = 12 beats. 12 × 60 ÷ 120 = 6 seconds.",
+  "bpm.i13": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "bpm.i13.why": "6 × 4 = 24 beats. 24 × 60 ÷ 240 = 6 seconds.",
+  "bpm.i14": "How long is the scene in seconds? Tap one. Then tap the check mark.",
+  "bpm.i14.why": "12 × 3 = 36 beats. 36 × 60 ÷ 180 = 12 seconds.",
+  "bpm.i15": "How many seconds does it last? Tap one. Then tap the check mark.",
+  "bpm.i15.why": "6 × 3 = 18 beats. 18 × 60 ÷ 90 = 12 seconds.",
+  "bpm.i16": "How long is the scene in seconds? Tap one. Then tap the check mark.",
+  "bpm.i16.why": "10 × 4 = 40 beats. 40 × 60 ÷ 80 = 30 seconds.",
+  "bpm.i17": "How many beats does a bar have now? Tap one. Then tap the check mark.",
+  "bpm.i17.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i18": "What is the number of beats in a bar tomorrow? Tap one. Then tap the check mark.",
+  "bpm.i18.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i19": "How many beats does a bar have now? Tap one. Then tap the check mark.",
+  "bpm.i19.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i20": "What is the number of beats in a bar tomorrow? Tap one. Then tap the check mark.",
+  "bpm.i20.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i21": "How many beats does a bar have now? Tap one. Then tap the check mark.",
+  "bpm.i21.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i22": "What is the number of beats in a bar tomorrow? Tap one. Then tap the check mark.",
+  "bpm.i22.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i23": "How many beats does a bar have now? Tap one. Then tap the check mark.",
+  "bpm.i23.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i24": "What is the number of beats in a bar tomorrow? Tap one. Then tap the check mark.",
+  "bpm.i24.why": "Only the speed changed; the group is as large as before.",
+  "bpm.i25": "How many taps do you make? Tap one. Then tap the check mark.",
+  "bpm.i25.why": "60 beats come in 60 seconds. 15 seconds are 15/60 of that, so 15.",
+  "bpm.i26": "How many blinks do you see? Tap one. Then tap the check mark.",
+  "bpm.i26.why": "120 beats come in 60 seconds. 30 seconds are 30/60 of that, so 60.",
+  "bpm.i27": "How many taps do you make? Tap one. Then tap the check mark.",
+  "bpm.i27.why": "90 beats come in 60 seconds. 20 seconds are 20/60 of that, so 30.",
+  "bpm.i28": "How many blinks do you see? Tap one. Then tap the check mark.",
+  "bpm.i28.why": "80 beats come in 60 seconds. 15 seconds are 15/60 of that, so 20.",
+  "bpm.i29": "How many taps do you make? Tap one. Then tap the check mark.",
+  "bpm.i29.why": "100 beats come in 60 seconds. 30 seconds are 30/60 of that, so 50.",
+  "bpm.i30": "How many blinks do you see? Tap one. Then tap the check mark.",
+  "bpm.i30.why": "180 beats come in 60 seconds. 10 seconds are 10/60 of that, so 30.",
+  "bpm.i31": "How many taps do you make? Tap one. Then tap the check mark.",
+  "bpm.i31.why": "150 beats come in 60 seconds. 20 seconds are 20/60 of that, so 50.",
+  "bpm.i32": "How many blinks do you see? Tap one. Then tap the check mark.",
+  "bpm.i32.why": "96 beats come in 60 seconds. 30 seconds are 30/60 of that, so 48.",
+  "change": "Something happens in the music: what has changed for sure? Tap one. Then tap the check mark.",
+  "change.t": "The time between two beats changed.",
+  "change.m": "The number of beats in a group changed.",
+  "change.n": "Speed and grouping stay as they were.",
+  "change.w1": "“Accelerando” means getting faster.",
+  "change.w2": "More notes, the same beats.",
+  "change.w3": "The other beats are still counted."
+ }
+}

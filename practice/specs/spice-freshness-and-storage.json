@@ -1,0 +1,779 @@
+{
+ "topic": "spice-freshness-and-storage",
+ "learner": "self",
+ "understand": {
+  "oils": "the smell of a spice sits in oils that slowly go off into the air; when they are gone, the spice is dull",
+  "four": "heat, light, air and damp speed it up",
+  "whole": "whole spices keep their smell longer than ground ones: grinding opens many new surfaces",
+  "test": "rub a little between the fingers and smell: strong, weak or nothing",
+  "stale": "stale is dull and not dangerous; damp, moldy or full of insects means throw it out",
+  "steam": "shaking a jar over a steaming pot lets damp in",
+  "cold": "guides differ on refrigerator and freezer; if a sealed jar was cold, it warms up closed before it is opened",
+  "germs": "dried spices are not free of germs; the FDA works on this with the makers and does not ask people at home to use spices in another way; keep them dry, and do not let food stand warm",
+  "buy": "small amounts, often, with the date on the jar"
+ },
+ "can": {
+  "effect": {
+   "claim": "explain",
+   "does": "says what makes a spice fade faster or slower"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "decides about a jar and gives the reason"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "plans a smell test that is fair"
+  },
+  "shelf": {
+   "claim": "produce",
+   "does": "plans a place for spices"
+  }
+ },
+ "errors": {
+  "stale-is-poison": {
+   "looks": "takes old spice for dangerous",
+   "suggests": "old food often is",
+   "next": "ask: is it only weak, or damp and moldy?"
+  },
+  "forgets-damp": {
+   "looks": "overlooks steam and water",
+   "suggests": "steam looks harmless",
+   "next": "ask: where does the steam go when the lid is off?"
+  },
+  "forgets-heat-and-light": {
+   "looks": "stores spices where they are handy and hot",
+   "suggests": "near the stove is practical",
+   "next": "ask: how warm and bright is it there at noon?"
+  },
+  "date-only": {
+   "looks": "goes only by the date",
+   "suggests": "a date looks exact",
+   "next": "smell it"
+  },
+  "whole-equals-ground": {
+   "looks": "treats whole and ground alike",
+   "suggests": "both are the same plant",
+   "next": "ask: how much of it touches the air?"
+  },
+  "more-makes-up": {
+   "looks": "uses more and more of a dull spice",
+   "suggests": "more seems stronger",
+   "next": "what is gone is not in the second spoon either"
+  }
+ },
+ "tasks": [
+  {
+   "id": "faster-slower-same",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fade",
+    "groups": {
+     "f": "it fades faster",
+     "s": "it fades more slowly",
+     "n": "it makes no difference"
+    },
+    "items": [
+     {
+      "t": "The rack hangs right above the stove.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The clear jar stands on a sunny sill.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The lid is left half open.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The jar is shaken over a steaming pot.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Peppercorns are ground in January for the whole year.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A wet spoon goes into the paprika.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The jar stands on top of the refrigerator.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The spice stays in a torn paper bag.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A little cumin lies in a very large jar.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The jar stands beside the dishwasher vent.",
+      "g": "f",
+      "e": {
+       "s": "forgets-damp",
+       "n": "forgets-heat-and-light"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The cinnamon is kept as sticks.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The jar closes tight.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The jars stand in a cool, dark drawer.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A dry spoon is used each time.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The spice is poured into the hand, away from the pot.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Nutmeg is grated only when it is needed.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The big bag is split into two small, full, closed jars.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The jars move from the sill to a cupboard.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Coriander is bought as seeds.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The tin has a lid that clicks shut.",
+      "g": "s",
+      "e": {
+       "f": "forgets-heat-and-light",
+       "n": "date-only"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The jars get new, colorful labels.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The jars are put in the order of the alphabet.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The buying date is written on the lid.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The jars are turned so that the names face front.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The cook learns where turmeric grows.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The closed jars move from the left to the right of a dark drawer.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A round jar is swapped for a square one, just as tight.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The price was higher at another shop.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The jar is counted in a list.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The lid is red now and not blue.",
+      "g": "n",
+      "e": {
+       "f": "date-only",
+       "s": "date-only"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-it-or-not",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "jar",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ground cumin, three years old, dry. Rubbed in the hand it smells of almost nothing.",
+      "a": "dull, but not dangerous",
+      "no": {
+       "poison by now": "stale-is-poison",
+       "as good as new, it is dry": "date-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Paprika with a gray, furry lump.",
+      "a": "throw it all out",
+      "no": {
+       "pick the lump out": "forgets-damp",
+       "keep it, dry spice cannot spoil": "forgets-damp"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Chili powder. The date passed last month. It smells strong and is dry.",
+      "a": "go on using it",
+      "no": {
+       "throw it out today": "date-only",
+       "use it, but five times as much": "more-makes-up"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The recipe wants one teaspoon of cinnamon. Yours is weak.",
+      "a": "a fresh small jar or a new stick",
+      "no": {
+       "five teaspoons of the weak one": "more-makes-up",
+       "one teaspoon, and cook it longer": "more-makes-up"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two jars, bought on the same day: whole pepper and ground pepper. A year goes by.",
+      "a": "the whole pepper",
+      "no": {
+       "the ground pepper": "whole-equals-ground",
+       "both alike, they are one plant": "whole-equals-ground"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A cook holds the open jar over the boiling soup and shakes.",
+      "a": "measure into a dry spoon first",
+      "no": {
+       "shake it faster": "forgets-damp",
+       "hold it lower, near the soup": "forgets-damp"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A jar comes out of the freezer, cold and closed.",
+      "a": "let it warm up before opening it",
+      "no": {
+       "open it at once": "forgets-damp",
+       "put it over the warm stove": "forgets-heat-and-light"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Guide A says: spices may be frozen. Guide B says: freezing does not help.",
+      "a": "damp in the jar is bad",
+      "no": {
+       "heat is good for spices": "forgets-heat-and-light",
+       "ground ones keep longest": "whole-equals-ground"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A shop sells a pound of oregano for the price of three small jars. The home uses one small jar a year.",
+      "a": "most of it will fade",
+      "no": {
+       "a pound is lighter than it looks": "date-only",
+       "it turns to poison": "stale-is-poison"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Someone wants to see which jar is stale. They look at the color only.",
+      "a": "rub a little and smell it",
+      "no": {
+       "shake the jar": "date-only",
+       "look at the price tag": "date-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Grandma’s cloves are six years old. One, pressed with a nail, smells strong.",
+      "a": "keep them",
+      "no": {
+       "throw them out, they are six": "date-only",
+       "grind all of them now": "whole-equals-ground"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tiny beetles crawl in the chili flakes.",
+      "a": "tell somebody and throw it out",
+      "no": {
+       "sift them out": "forgets-damp",
+       "put it in the sun": "forgets-heat-and-light"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Kai grinds all the coriander on Sunday “to save time in the week”.",
+      "a": "some of the smell",
+      "no": {
+       "nothing, it is the same": "whole-equals-ground",
+       "the safety of the seeds": "stale-is-poison"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A cook sprinkles pepper on a raw salad that will stand warm for four hours.",
+      "a": "salad and spice carry germs, and time helps them",
+      "no": {
+       "pepper turns sour in salad": "stale-is-poison",
+       "none, dry spices kill all germs": "stale-is-poison"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two curries. One gets old spice, the other fresh spice and also more salt. The second wins.",
+      "a": "little: two things differ",
+      "no": {
+       "that fresh spice is better": "date-only",
+       "that old spice is dangerous": "stale-is-poison"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The jar says: ground. The recipe says: 1 teaspoon seeds, ground.",
+      "a": "the second is ground just now",
+      "no": {
+       "there is none": "whole-equals-ground",
+       "the first is not a spice": "whole-equals-ground"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A kitchen has one shelf over the stove and one low, dark cupboard.",
+      "a": "the cupboard",
+      "no": {
+       "the shelf, they are at hand": "forgets-heat-and-light",
+       "half on each, to be fair": "forgets-heat-and-light"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The curry powder is one hard block. It has no mold and smells fine.",
+      "a": "some damp got in",
+      "no": {
+       "it is too fresh": "forgets-damp",
+       "the oils have frozen": "forgets-heat-and-light"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A blog says: “Throw out all spices on New Year’s Day!”",
+      "a": "smell each one, then decide",
+      "no": {
+       "do it, dates are safest": "date-only",
+       "never throw one out": "date-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cook warms cumin seeds in a dry pan. They turn black and bitter.",
+      "a": "too hot or too long",
+      "no": {
+       "the seeds were whole": "whole-equals-ground",
+       "the pan was too dry": "forgets-damp"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Your friend cannot smell well after an illness.",
+      "a": "write dates and ask somebody to smell",
+      "no": {
+       "use twice as much of all": "more-makes-up",
+       "throw out what has no smell for them": "stale-is-poison"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Saffron, very expensive, comes in a clear glass tube.",
+      "a": "into a dark tin",
+      "no": {
+       "on the table, to be seen": "forgets-heat-and-light",
+       "beside the kettle": "forgets-damp"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The label of a mix says: may contain mustard. A guest is allergic to mustard.",
+      "a": "leave the mix out",
+      "no": {
+       "cook it long enough": "stale-is-poison",
+       "use an older, weaker jar": "more-makes-up"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Dried basil and fresh basil lie side by side. The recipe wants one tablespoon of fresh.",
+      "a": "about one teaspoon",
+      "no": {
+       "one tablespoon as well": "whole-equals-ground",
+       "three tablespoons": "more-makes-up"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-nose-knows",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pair": "one spice in two ages, if there are two jars at home",
+      "same": "the same amount on each paper, the same rub",
+      "blind": "numbers on the papers, and a partner mixes them"
+     },
+     {
+      "pair": "whole cumin or coriander seeds crushed now with a spoon, and the same spice from a jar of powder",
+      "same": "as coarse as you can make both alike",
+      "blind": "fold the papers so that you cannot see in"
+     },
+     {
+      "pair": "three jars from the shelf that nobody has used for long",
+      "same": "a pinch of each",
+      "blind": "name them by the smell only"
+     }
+    ]
+   },
+   "materials": "small papers, a pencil, {pair}",
+   "setup": "ask first whether you may use a pinch",
+   "ask": "put a pinch on each paper | keep the same: {same} | hide which is which: {blind} | rub, then wave the smell toward you with your hand | give marks from 0 to 5 before anybody speaks | do it three times: do your marks agree? | decide for each jar: keep, use soon, replace | write the date on the lid",
+   "watch": [
+    {
+     "see": "when your third mark is lower than the first",
+     "means": "the nose gets tired",
+     "next": "wait a few minutes, or smell your own sleeve in between"
+    },
+    {
+     "see": "when you peeked at the date",
+     "means": "then the date speaks, not the nose",
+     "next": "let a partner mix the papers again"
+    },
+    {
+     "see": "when the old one wins",
+     "means": "that happens, above all with whole spices",
+     "next": "write it down as it is"
+    }
+   ],
+   "safety": "no chili and no hot pepper in this test | do not sniff powder up close or swallow a spoonful: it can get into the lungs, and chili or pepper burns the eyes | wash your hands before you touch your face | not with spices you are allergic to"
+  },
+  {
+   "id": "a-place-for-the-jars",
+   "can": "shelf",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a tiny kitchen: stove, sink, one window, one drawer, one cupboard by the door"
+     },
+     {
+      "home": "a shared kitchen where six people cook"
+     },
+     {
+      "home": "a food truck: warm, bright, always in motion"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the kitchen: {home}",
+   "ask": "draw it from above | mark in four colors: heat, light, steam, hands | find the place with the least of the first three that a cook can still reach | which spices would you buy whole, which ground, and how much? | write the rule for the lid in one sentence | what would you change if the most expensive place is the only cool one?",
+   "watch": [
+    {
+     "see": "when the best place is far away",
+     "means": "then nobody will use it",
+     "next": "keep a small jar near, and the stock far"
+    },
+    {
+     "see": "when you draw them over the stove",
+     "means": "handy, but the worst place",
+     "next": "follow the steam with your pencil"
+    },
+    {
+     "see": "when each choice has a reason",
+     "means": "you can defend your plan",
+     "next": "ask a partner to find a better place"
+    }
+   ],
+   "safety": "a plan on paper"
+  }
+ ],
+ "left_out": {
+  "refrigerator, yes or no": "guides differ; both views are named and none is scored",
+  "toasting at the stove": "something for a grown-up; only named",
+  "which spice for which dish": "culinary-herbs-and-spices"
+ },
+ "sources": [
+  "https://extension.psu.edu/storing-staple-ingredients-in-the-kitchen",
+  "https://www.mccormick.com/gourmet/faq (summary only)",
+  "https://www.fda.gov/food/risk-safety-assessment/questions-answers-improving-safety-spices",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+ ],
+ "lines": {
+  "fade": "what does this do to the smell of the spice over the next months?",
+  "fade.f": "heat, light, air or damp gets to it",
+  "fade.s": "less heat, light, air or damp gets to it",
+  "fade.n": "it does not touch heat, light, air or damp",
+  "fade.r1": "heat and steam rise to it",
+  "fade.r2": "light and warmth, every day",
+  "fade.r3": "air goes in and out",
+  "fade.r4": "damp gets in",
+  "fade.r5": "grinding opens new surfaces to the air",
+  "fade.r6": "damp makes lumps and mold",
+  "fade.r7": "warm air rises there",
+  "fade.r8": "air and damp get in",
+  "fade.r9": "there is much air above it",
+  "fade.r10": "warm steam each evening",
+  "fade.r11": "less of it touches the air",
+  "fade.r12": "the air inside stays the same",
+  "fade.r13": "no light, little heat",
+  "fade.r14": "no damp gets in",
+  "fade.r15": "the steam does not reach the jar",
+  "fade.r16": "the nut keeps its smell inside",
+  "fade.r17": "less air in each, and one stays shut",
+  "fade.r18": "out of the light and warmth",
+  "fade.r19": "whole seeds hold their oils",
+  "fade.r20": "no light and hardly any air",
+  "fade.r21": "a label touches nothing",
+  "fade.r22": "only easier to find",
+  "fade.r23": "useful to know, but the spice does not read it",
+  "fade.r24": "nothing reaches the spice",
+  "fade.r25": "good to know; the jar stays the same",
+  "fade.r26": "both places are alike",
+  "fade.r27": "the shape does not matter",
+  "fade.r28": "the price does not go into the jar",
+  "fade.r29": "nothing happens to it",
+  "fade.r30": "the color of a tight lid does nothing",
+  "jar.i1": "what is it?",
+  "jar.i1.why": "its oils have gone into the air",
+  "jar.i2": "what do you do?",
+  "jar.i2.why": "damp got in, and mold spreads farther than you can see",
+  "jar.i3": "what do you do?",
+  "jar.i3.why": "on spices the date is about quality; the nose tells how strong it is",
+  "jar.i4": "what makes more sense?",
+  "jar.i4.why": "much weak spice makes the food dusty and bitter and gives little smell",
+  "jar.i5": "which smells stronger?",
+  "jar.i5.why": "whole grains keep their oils inside",
+  "jar.i6": "what is a better way?",
+  "jar.i6.why": "steam goes up into the jar, and you do not see how much falls",
+  "jar.i7": "what is the careful next step?",
+  "jar.i7.why": "water from the air settles on cold things, like on a cold bottle",
+  "jar.i8": "what do both agree on?",
+  "jar.i8.why": "where guides differ, look for what they share",
+  "jar.i9": "what is the catch?",
+  "jar.i9.why": "cheap for each ounce, expensive for each good meal",
+  "jar.i10": "what is a better test?",
+  "jar.i10.why": "color can hint, but the smell is what you want from a spice",
+  "jar.i11": "what do you do?",
+  "jar.i11.why": "whole cloves can stay good for years",
+  "jar.i12": "what do you do?",
+  "jar.i12.why": "and check the jars and bags beside it",
+  "jar.i13": "what does he trade away?",
+  "jar.i13.why": "for a few days it is little; for months it is a lot",
+  "jar.i14": "what is the weak point?",
+  "jar.i14.why": "dried spices are not free of germs; out of the cold at most 2 hours",
+  "jar.i15": "what does the test show?",
+  "jar.i15.why": "the salt may have done it",
+  "jar.i16": "what is the difference?",
+  "jar.i16.why": "fresh from the mill it is stronger, so a little less may do",
+  "jar.i17": "where do spices go?",
+  "jar.i17.why": "cool and dark; and nobody reaches over a hot burner",
+  "jar.i18": "what has happened?",
+  "jar.i18.why": "damp makes powder cake; keep the lid shut and use a dry spoon",
+  "jar.i19": "what is the better rule?",
+  "jar.i19.why": "some have faded after months, some whole ones are fine for years",
+  "jar.i20": "what went wrong?",
+  "jar.i20.why": "seeds are tiny and burn in seconds; a grown-up stirs and stays there",
+  "jar.i21": "how can they manage their jars?",
+  "jar.i21.why": "the nose is one tool; a date and a friend are others",
+  "jar.i22": "where does the tube go?",
+  "jar.i22.why": "light fades it",
+  "jar.i23": "what do you do?",
+  "jar.i23.why": "heat and age do not make an allergy safe",
+  "jar.i24": "how much dried is a usual start?",
+  "jar.i24.why": "drying takes the water out, so a third is a common rule: 3 teaspoons make 1 tablespoon"
+ }
+}

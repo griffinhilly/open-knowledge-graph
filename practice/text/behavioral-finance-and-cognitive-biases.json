@@ -1,0 +1,264 @@
+{
+ "title": "Cognitive biases and money",
+ "intro": "You are learning the names of five common biases. You also learn to compare only what still lies ahead.",
+ "errors": {
+  "nametheslant-as-p": {
+   "means": "You may see each wish as present bias.",
+   "next": "Is it about now against later?"
+  },
+  "nametheslant-as-l": {
+   "means": "You may take each worry for it.",
+   "next": "Is an equal gain compared with a loss?"
+  },
+  "nametheslant-as-a": {
+   "means": "You may take any number for an anchor.",
+   "next": "Which number came first, and does it matter?"
+  },
+  "nametheslant-as-h": {
+   "means": "You may confuse asking for advice with following.",
+   "next": "Would the reason still stand if nobody else did it?"
+  },
+  "nametheslant-as-s": {
+   "means": "You may mix it up with loss aversion.",
+   "next": "Can what was spent come back?"
+  },
+  "counts-what-is-gone": {
+   "means": "You may feel that it would be lost otherwise.",
+   "next": "It is gone both ways; strike it out on both sides."
+  },
+  "gives-one-way-only": {
+   "means": "You may have stopped early.",
+   "next": "The question is about the difference."
+  },
+  "adds-both-ways": {
+   "means": "You may have read difference as sum.",
+   "next": "You go only one way."
+  },
+  "looks-at-the-old-price": {
+   "means": "The first number may pull you.",
+   "next": "Nobody pays the old price. Strike it."
+  },
+  "slips-in-the-difference": {
+   "means": "You may have slipped in taking away.",
+   "next": "Check by adding back."
+  },
+  "divides-the-wrong-way-around": {
+   "means": "You may take the larger number first.",
+   "next": "The part goes on top."
+  },
+  "multiplies-instead-of-dividing": {
+   "means": "You may have read one for all.",
+   "next": "One costs less than all."
+  },
+  "takes-the-pull-for-a-reason": {
+   "means": "The feeling, the first number or the others may have pulled you.",
+   "next": "Which fact about the case is left?"
+  },
+  "blames-the-head": {
+   "means": "You may look down on the person.",
+   "next": "These slants are found in all kinds of people."
+  },
+  "knowing-is-enough": {
+   "means": "You may take knowing for doing.",
+   "next": "What is settled beforehand?"
+  }
+ },
+ "tasks": {
+  "name-the-slant": {
+   "title": "Name the bias",
+   "about": "This checks that you can name the bias in a thought."
+  },
+  "only-what-lies-ahead": {
+   "title": "Only what lies ahead",
+   "about": "This checks that you can compare only what still lies ahead."
+  },
+  "price-for-one": {
+   "title": "Price for one",
+   "about": "This checks that you can work out the price for one instead of going by the first number."
+  },
+  "what-does-the-thought-leave-out": {
+   "title": "What is left out?",
+   "about": "This checks that you can say what a thought leaves out."
+  },
+  "a-rule-for-a-calm-day": {
+   "title": "A rule for a calm day",
+   "materials": "Paper and pencil.",
+   "setup": "An invented case:\n{c}.",
+   "say": "1. Name the bias. Say in one sentence how it shows.\n2. Write a rule for a calm day: “When ..., then ...”\n3. How could the person get round the rule? Mend it.\n4. Write one case in which the rule would be wrong.\n5. Compare:\n{b}\nOne rule:\n{r}",
+   "watch": [
+    {
+     "see": "If your rule says “be stronger” or “think more”:",
+     "means": "That asks for strength just when it is lowest.",
+     "next": "Write what is done beforehand: a jar, a note, a waiting time."
+    },
+    {
+     "see": "If your rule forbids everything:",
+     "means": "Such rules are soon given up.",
+     "next": "Leave a part that may be spent freely."
+    },
+    {
+     "see": "If you think the person is foolish:",
+     "means": "These slants are found in people of every kind.",
+     "next": "Find a case where you would do the same."
+    },
+    {
+     "see": "If two biases fit:",
+     "means": "They often come together.",
+     "next": "Say which one your rule works against."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "present bias: now weighs more than later": "Present bias: now weighs more than later.",
+    "the part for the drum goes into a jar on Friday before anything is bought": "The part for the drum goes into a jar on Friday before anything is bought.",
+    "anchoring: the first number pulls": "Anchoring: the first number pulls.",
+    "cover the old price; write down what the thing is worth to you before you look": "Cover the old price.\nWrite down what the thing is worth to you before you look.",
+    "a club keeps paying for a machine that never works, since it cost so much": "A club keeps paying for a machine that never works, since it cost so much",
+    "sunk cost": "Sunk cost.",
+    "before each repair answer: would we buy it today, as it is?": "Before each repair answer: would we buy it today, as it is?",
+    "herding": "Herding.",
+    "one night of waiting, and one reason that has nothing to do with the friends": "One night of waiting, and one reason that has nothing to do with the friends."
+   }
+  }
+ },
+ "lines": {
+  "nametheslant": "Which bias shows in this thought? Tap one. Then tap the check mark.",
+  "nametheslant.p": "Something small now counts more than something larger later.",
+  "nametheslant.l": "The fear of losing something weighs more than an equal gain.",
+  "nametheslant.a": "The first number that was seen pulls the judgment.",
+  "nametheslant.h": "The reason is only that others do it.",
+  "nametheslant.s": "The reason is money or time that is gone in any case.",
+  "onlywhatliesah.i1": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i1.why": "The 50 is gone either way.\n115 less 30 is 85.",
+  "onlywhatliesah.i2": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i2.why": "50 less 48 is 2.\nThe 110 is paid by nobody.",
+  "onlywhatliesah.i3": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i3.why": "The 70 is gone either way.\n115 less 30 is 85.",
+  "onlywhatliesah.i4": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i4.why": "30 less 14 is 16.\nThe 80 is paid by nobody.",
+  "onlywhatliesah.i5": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i5.why": "The 170 is gone either way.\n95 less 35 is 60.",
+  "onlywhatliesah.i6": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i6.why": "90 less 82 is 8.\nThe 140 is paid by nobody.",
+  "onlywhatliesah.i7": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i7.why": "The 70 is gone either way.\n135 less 95 is 40.",
+  "onlywhatliesah.i8": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i8.why": "120 less 118 is 2.\nThe 170 is paid by nobody.",
+  "onlywhatliesah.i9": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i9.why": "The 190 is gone either way.\n135 less 30 is 105.",
+  "onlywhatliesah.i10": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i10.why": "30 less 14 is 16.\nThe 90 is paid by nobody.",
+  "onlywhatliesah.i11": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i11.why": "The 70 is gone either way.\n110 less 15 is 95.",
+  "onlywhatliesah.i12": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i12.why": "30 less 28 is 2.\nThe 90 is paid by nobody.",
+  "onlywhatliesah.i13": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i13.why": "The 130 is gone either way.\n105 less 20 is 85.",
+  "onlywhatliesah.i14": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i14.why": "120 less 116 is 4.\nThe 160 is paid by nobody.",
+  "onlywhatliesah.i15": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i15.why": "The 40 is gone either way.\n75 less 60 is 15.",
+  "onlywhatliesah.i16": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i16.why": "130 less 128 is 2.\nThe 180 is paid by nobody.",
+  "onlywhatliesah.i17": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i17.why": "The 80 is gone either way.\n65 less 20 is 45.",
+  "onlywhatliesah.i18": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i18.why": "40 less 38 is 2.\nThe 80 is paid by nobody.",
+  "onlywhatliesah.i19": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i19.why": "The 170 is gone either way.\n145 less 50 is 95.",
+  "onlywhatliesah.i20": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i20.why": "170 less 156 is 14.\nThe 200 is paid by nobody.",
+  "onlywhatliesah.i21": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i21.why": "The 30 is gone either way.\n150 less 70 is 80.",
+  "onlywhatliesah.i22": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i22.why": "160 less 148 is 12.\nThe 180 is paid by nobody.",
+  "onlywhatliesah.i23": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i23.why": "The 80 is gone either way.\n150 less 85 is 65.",
+  "onlywhatliesah.i24": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i24.why": "130 less 116 is 14.\nThe 170 is paid by nobody.",
+  "onlywhatliesah.i25": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i25.why": "The 100 is gone either way.\n135 less 20 is 115.",
+  "onlywhatliesah.i26": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i26.why": "140 less 126 is 14.\nThe 170 is paid by nobody.",
+  "onlywhatliesah.i27": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i27.why": "The 130 is gone either way.\n110 less 50 is 60.",
+  "onlywhatliesah.i28": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i28.why": "120 less 114 is 6.\nThe 150 is paid by nobody.",
+  "onlywhatliesah.i29": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i29.why": "The 130 is gone either way.\n115 less 25 is 90.",
+  "onlywhatliesah.i30": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i30.why": "130 less 126 is 4.\nThe 190 is paid by nobody.",
+  "onlywhatliesah.i31": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i31.why": "The 140 is gone either way.\n120 less 80 is 40.",
+  "onlywhatliesah.i32": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i32.why": "120 less 110 is 10.\nThe 180 is paid by nobody.",
+  "onlywhatliesah.i33": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i33.why": "The 50 is gone either way.\n150 less 110 is 40.",
+  "onlywhatliesah.i34": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i34.why": "110 less 102 is 8.\nThe 140 is paid by nobody.",
+  "onlywhatliesah.i35": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i35.why": "The 60 is gone either way.\n145 less 110 is 35.",
+  "onlywhatliesah.i36": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i36.why": "150 less 148 is 2.\nThe 200 is paid by nobody.",
+  "onlywhatliesah.i37": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i37.why": "The 100 is gone either way.\n135 less 15 is 120.",
+  "onlywhatliesah.i38": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i38.why": "90 less 86 is 4.\nThe 120 is paid by nobody.",
+  "onlywhatliesah.i39": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i39.why": "The 70 is gone either way.\n100 less 50 is 50.",
+  "onlywhatliesah.i40": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i40.why": "100 less 98 is 2.\nThe 160 is paid by nobody.",
+  "onlywhatliesah.i41": "How much cheaper is the second way from here on? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i41.why": "The 80 is gone either way.\n145 less 25 is 120.",
+  "onlywhatliesah.i42": "How many dollars does it save to buy at shop B and not at shop A? Tap one. Then tap the check mark.",
+  "onlywhatliesah.i42.why": "180 less 176 is 4.\nThe 200 is paid by nobody.",
+  "whatdoesthetho.i1": "Which pull helps the shop? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i1.why": "Once it hangs at home, bringing it back feels like losing it.",
+  "whatdoesthetho.i2": "Which number tells what it is worth today? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i2.why": "The 600 are gone. Today's buyers set today's price.",
+  "whatdoesthetho.i3": "What is true of the 12 dollars? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i3.why": "Only the next hour can still be chosen.",
+  "whatdoesthetho.i4": "What does the thought leave out? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i4.why": "Whoever buys spends 60. Nothing is put aside.",
+  "whatdoesthetho.i5": "Which other reason could a line have? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i5.why": "Many people can have the same wrong reason.",
+  "whatdoesthetho.i6": "What is more likely? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i6.why": "A name does not switch the pull off. Covering the number helps more.",
+  "whatdoesthetho.i7": "What would be unfair to say? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i7.why": "A real need today is a reason, not a slant.",
+  "whatdoesthetho.i8": "What do studies of such slants suggest? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i8.why": "They are common ways of judging, not a lack of brains.",
+  "whatdoesthetho.i9": "Is that so for all people and all sums? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i9.why": "On average losses weigh nearly twice as much in studies, but people and sums differ.",
+  "whatdoesthetho.i10": "Against what does this help most? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i10.why": "Time takes the push out of now.",
+  "whatdoesthetho.i11": "What should be compared? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i11.why": "The first half is paid, whatever comes next.",
+  "whatdoesthetho.i12": "What is the first sofa for? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i12.why": "The first number stays in the head.",
+  "whatdoesthetho.i13": "When would this be a sound reason? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i13.why": "Then their choice really changes what the plan is worth to you.",
+  "whatdoesthetho.i14": "Which question sets him free? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i14.why": "If not even as a gift, the 200 are all that holds him.",
+  "whatdoesthetho.i15": "What repeats itself? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i15.why": "A small part that moves by itself does not wait for the right moment.",
+  "whatdoesthetho.i16": "Why these words? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i16.why": "You cannot lose what you never had.",
+  "whatdoesthetho.i17": "What is likely? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i17.why": "Each first number pulls the guesses its way, though it says nothing about the lamp.",
+  "whatdoesthetho.i18": "What is right? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i18.why": "A slant is about how one decided, not about how it turned out.",
+  "whatdoesthetho.i19": "Is this herding? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i19.why": "Doing the same is not the same as doing it because of them.",
+  "whatdoesthetho.i20": "What would test this? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i20.why": "What is settled beforehand shows whether it holds.",
+  "whatdoesthetho.i21": "Why does it seldom work? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i21.why": "Better: the part for saving leaves the wallet on Thursday.",
+  "whatdoesthetho.i22": "What is the price here? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i22.why": "Try it on, or read what it is made of.",
+  "whatdoesthetho.i23": "What would have helped her? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i23.why": "Then her own view stands on paper before the crowd pulls.",
+  "whatdoesthetho.i24": "What is a fair answer? Tap one. Then tap the check mark.",
+  "whatdoesthetho.i24.why": "The question is what the coming weeks are good for."
+ }
+}

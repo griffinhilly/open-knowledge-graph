@@ -1,0 +1,247 @@
+{
+ "title": "How much risk fits a person?",
+ "intro": "You are learning two questions about risk: how much a person can stand, and how much their life can carry.",
+ "errors": {
+  "willingorable-as-w": {
+   "means": "You may take a fact of life for a feeling.",
+   "next": "Would another person in the same life say it differently?"
+  },
+  "willingorable-as-a": {
+   "means": "You may take a feeling for a fact of life.",
+   "next": "Would it stay true if the person felt braver?"
+  },
+  "willingorable-as-n": {
+   "means": "You may think that it has nothing to do with loss.",
+   "next": "Does it help to say how much loss is possible?"
+  },
+  "same-percent-back": {
+   "means": "Down and up by the same percent may look alike.",
+   "next": "The way up starts from a smaller sum."
+  },
+  "percent-as-dollars": {
+   "means": "You may have read past the sign.",
+   "next": "So many of each hundred."
+  },
+  "gives-the-loss": {
+   "means": "You may have stopped early.",
+   "next": "Take it off."
+  },
+  "gives-what-is-left": {
+   "means": "You may have mixed up what is left and what is missing.",
+   "next": "How much is missing until the goal?"
+  },
+  "ignores-the-fall": {
+   "means": "You may have missed a line.",
+   "next": "Take the fall off first."
+  },
+  "goes-by-the-feeling": {
+   "means": "Courage may sound convincing.",
+   "next": "What would the loss do next month?"
+  },
+  "goes-by-the-means": {
+   "means": "Numbers may look firm.",
+   "next": "What is the money for, and will the person hold on in a fall?"
+  },
+  "risk-pays-for-sure": {
+   "means": "You may have heard this often on the web.",
+   "next": "If it were sure, it would be no risk."
+  },
+  "form-knows-all": {
+   "means": "A number or a rule may look exact.",
+   "next": "What does it leave out about this person?"
+  }
+ },
+ "tasks": {
+  "willing-or-able": {
+   "title": "Willing or able?",
+   "about": "This checks that you can tell how willing a person is from how able they are."
+  },
+  "down-and-back-up": {
+   "title": "Down and back up",
+   "about": "This checks that you can turn a fall in percent into dollars, and work out the way back."
+  },
+  "what-sets-the-limit": {
+   "title": "What sets the limit?",
+   "about": "This checks that you can find what sets the limit in a story."
+  },
+  "a-form-that-asks-better": {
+   "title": "A form that asks better",
+   "materials": "Paper and pencil.",
+   "setup": "A poor question from a form:\n“{q}”\nAn invented person:\n{w}",
+   "say": "1. What is poor about the question?\n2. Write five better ones: two about willing, three about able. Put a loss in dollars in at least one.\n3. Answer them as the invented person.\n4. What sets the limit?\n5. Change one fact of that life and answer again.\n6. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If all your questions are about feelings:",
+     "means": "These come to mind first.",
+     "next": "Ask: when is it needed? who lives on it? what is in reserve?"
+    },
+    {
+     "see": "If your questions can be answered with a clear yes by everybody:",
+     "means": "Then they do not sort.",
+     "next": "Put in a price: a loss, a wait."
+    },
+    {
+     "see": "If you wrote which investment the person should choose:",
+     "means": "That is another question, and an adviser's.",
+     "next": "Stop at the limit."
+    },
+    {
+     "see": "If you would like to answer for yourself:",
+     "means": "You may, in thought.",
+     "next": "No need to say or write what you or your family own."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Hal, 30, rent due each month, 200 dollars saved": "Hal, 30, rent due each month, 200 dollars saved.",
+    "asks for a picture of oneself; better: a loss in dollars and a date": "Asks for a picture of oneself.\nBetter: a loss in dollars and a date.",
+    "Inge, 52, two children in school, a safe job, a reserve of a year": "Inge, 52, two children in school, a safe job, a reserve of a year.",
+    "everybody says yes; better: what would you do if a third of it were gone?": "Everybody says yes.\nBetter: what would you do if a third of it were gone?",
+    "Moe, 24, will need 5,000 in a year for a course": "Moe, 24, will need 5,000 in a year for a course.",
+    "knowing is not carrying; better: when is the money needed?": "Knowing is not carrying.\nBetter: when is the money needed?"
+   }
+  }
+ },
+ "lines": {
+  "willingorable": "What does this sentence tell about risk? Tap one. Then tap the check mark.",
+  "willingorable.w": "It is about feelings toward ups and downs.",
+  "willingorable.a": "It is about time, reserves, income or people who depend on it.",
+  "willingorable.n": "It touches neither feelings about loss nor what a loss would do.",
+  "downandbackup.i1": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i1.why": "15% of 2,400 is 360.\n2,040 are left.",
+  "downandbackup.i2": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i2.why": "After the fall 1,740.\n10% of that is 174.\nTogether that is 1,914.",
+  "downandbackup.i3": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i3.why": "1,950 are missing, and 1,950 are there: that is 100% of it.",
+  "downandbackup.i4": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i4.why": "After the fall 200.\n20% of that is 40.\nTogether that is 240.",
+  "downandbackup.i5": "How many dollars are missing in May? Tap one. Then tap the check mark.",
+  "downandbackup.i5.why": "800 less 80 is 720.\n1,120 less that is 400.",
+  "downandbackup.i6": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i6.why": "After the fall 2,160.\n40% of that is 864.\nTogether that is 3,024.",
+  "downandbackup.i7": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i7.why": "1,000 are missing, and 1,000 are there: that is 100% of it.",
+  "downandbackup.i8": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i8.why": "After the fall 560.\n40% of that is 224.\nTogether that is 784.",
+  "downandbackup.i9": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i9.why": "30% of 5,900 is 1,770.\n4,130 are left.",
+  "downandbackup.i10": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i10.why": "After the fall 1,440.\n40% of that is 576.\nTogether that is 2,016.",
+  "downandbackup.i11": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i11.why": "1,400 are missing, and 1,400 are there: that is 100% of it.",
+  "downandbackup.i12": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i12.why": "After the fall 2,430.\n20% of that is 486.\nTogether that is 2,916.",
+  "downandbackup.i13": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i13.why": "30% of 2,500 is 750.\n1,750 are left.",
+  "downandbackup.i14": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i14.why": "After the fall 770.\n30% of that is 231.\nTogether that is 1,001.",
+  "downandbackup.i15": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i15.why": "2,325 are missing, and 775 are there: that is 300% of it.",
+  "downandbackup.i16": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i16.why": "After the fall 560.\n30% of that is 168.\nTogether that is 728.",
+  "downandbackup.i17": "How many dollars are missing in May? Tap one. Then tap the check mark.",
+  "downandbackup.i17.why": "5,300 less 795 is 4,505.\n4,955 less that is 450.",
+  "downandbackup.i18": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i18.why": "After the fall 630.\n40% of that is 252.\nTogether that is 882.",
+  "downandbackup.i19": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i19.why": "420 are missing, and 280 are there: that is 150% of it.",
+  "downandbackup.i20": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i20.why": "After the fall 960.\n20% of that is 192.\nTogether that is 1,152.",
+  "downandbackup.i21": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i21.why": "15% of 5,600 is 840.\n4,760 are left.",
+  "downandbackup.i22": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i22.why": "After the fall 900.\n30% of that is 270.\nTogether that is 1,170.",
+  "downandbackup.i23": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i23.why": "880 are missing, and 220 are there: that is 400% of it.",
+  "downandbackup.i24": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i24.why": "After the fall 3,600.\n20% of that is 720.\nTogether that is 4,320.",
+  "downandbackup.i25": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i25.why": "10% of 3,900 is 390.\n3,510 are left.",
+  "downandbackup.i26": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i26.why": "After the fall 1,710.\n10% of that is 171.\nTogether that is 1,881.",
+  "downandbackup.i27": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i27.why": "2,040 are missing, and 1,360 are there: that is 150% of it.",
+  "downandbackup.i28": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i28.why": "After the fall 1,500.\n50% of that is 750.\nTogether that is 2,250.",
+  "downandbackup.i29": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i29.why": "40% of 1,700 is 680.\n1,020 are left.",
+  "downandbackup.i30": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i30.why": "After the fall 2,250.\n30% of that is 675.\nTogether that is 2,925.",
+  "downandbackup.i31": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i31.why": "1,725 are missing, and 575 are there: that is 300% of it.",
+  "downandbackup.i32": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i32.why": "After the fall 720.\n10% of that is 72.\nTogether that is 792.",
+  "downandbackup.i33": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i33.why": "10% of 3,100 is 310.\n2,790 are left.",
+  "downandbackup.i34": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i34.why": "After the fall 2,790.\n30% of that is 837.\nTogether that is 3,627.",
+  "downandbackup.i35": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i35.why": "700 are missing, and 2,800 are there: that is 25% of it.",
+  "downandbackup.i36": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i36.why": "After the fall 2,800.\n30% of that is 840.\nTogether that is 3,640.",
+  "downandbackup.i37": "How many dollars are missing in May? Tap one. Then tap the check mark.",
+  "downandbackup.i37.why": "5,500 less 550 is 4,950.\n5,000 less that is 50.",
+  "downandbackup.i38": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i38.why": "After the fall 1,650.\n40% of that is 660.\nTogether that is 2,310.",
+  "downandbackup.i39": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i39.why": "500 are missing, and 500 are there: that is 100% of it.",
+  "downandbackup.i40": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i40.why": "After the fall 420.\n40% of that is 168.\nTogether that is 588.",
+  "downandbackup.i41": "How many dollars are left? Tap one. Then tap the check mark.",
+  "downandbackup.i41.why": "20% of 400 is 80.\n320 are left.",
+  "downandbackup.i42": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i42.why": "After the fall 3,510.\n40% of that is 1,404.\nTogether that is 4,914.",
+  "downandbackup.i43": "By how many percent must this rise to be back where it was? Tap one. Then tap the check mark.",
+  "downandbackup.i43.why": "780 are missing, and 3,120 are there: that is 25% of it.",
+  "downandbackup.i44": "How many dollars are there now? Tap one. Then tap the check mark.",
+  "downandbackup.i44.why": "After the fall 770.\n50% of that is 385.\nTogether that is 1,155.",
+  "whatsetsthelim.i1": "What differs between them? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i1.why": "A goal that can wait can carry more ups and downs.",
+  "whatsetsthelim.i2": "What is wrong with it? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i2.why": "Nobody knows the next year, and an honest leaflet says so.",
+  "whatsetsthelim.i3": "What sets the limit here? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i3.why": "If it falls, there is no time to wait.",
+  "whatsetsthelim.i4": "What sets the limit? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i4.why": "Whoever sells at the bottom turns a fall into a loss.",
+  "whatsetsthelim.i5": "What is wise? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i5.why": "After good months people feel braver than they are.",
+  "whatsetsthelim.i6": "What is missing in this sentence? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i6.why": "If the gain were sure, there would be no risk.",
+  "whatsetsthelim.i7": "What differs? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i7.why": "More people live on the same pay.",
+  "whatsetsthelim.i8": "Which fact weighs most? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i8.why": "A fall in month nine could not be waited out.",
+  "whatsetsthelim.i9": "What does this tell about Omar's limit? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i9.why": "Neither feeling nor means are inherited with the name.",
+  "whatsetsthelim.i10": "What should she do with the result? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i10.why": "Her means have changed, whatever she felt in April.",
+  "whatsetsthelim.i11": "What helps to check this? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i11.why": "Percent sound harmless. The dollars show what it means.",
+  "whatsetsthelim.i12": "What is fairer? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i12.why": "Careful is no fault. Money for next year has no time to wait.",
+  "whatsetsthelim.i13": "What does he leave out, very likely? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i13.why": "People like to tell of gains. It is a poor measure for one's own risk.",
+  "whatsetsthelim.i14": "Which first step is best? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i14.why": "Purpose and date often settle more than temper does.",
+  "whatsetsthelim.i15": "Which risk does he overlook? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i15.why": "The number stays, but it will buy less. No way is without any risk.",
+  "whatsetsthelim.i16": "Why is it a poor question? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i16.why": "A good question names a loss as well.",
+  "whatsetsthelim.i17": "How much is this worth? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i17.why": "People guess their own calm badly.",
+  "whatsetsthelim.i18": "For which part can a loss be carried more easily? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i18.why": "The reserve is for bad days, and those often come when prices fall as well.",
+  "whatsetsthelim.i19": "What do they have in common? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i19.why": "One could not carry a loss, the other would not hold on.",
+  "whatsetsthelim.i20": "What is wrong with it? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i20.why": "A young person may need the money soon or have no reserve.",
+  "whatsetsthelim.i21": "Can one person have two limits? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i21.why": "The date and the purpose differ.",
+  "whatsetsthelim.i22": "What has he learned that no form could tell? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i22.why": "Behavior is better evidence than an answer on paper.",
+  "whatsetsthelim.i23": "Why should Lin know that? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i23.why": "Ask how an adviser is paid.",
+  "whatsetsthelim.i24": "What is wrong with this? Tap one. Then tap the check mark.",
+  "whatsetsthelim.i24.why": "The number describes a fit, not a talent."
+ }
+}

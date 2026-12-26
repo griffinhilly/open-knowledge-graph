@@ -1,0 +1,266 @@
+{
+ "title": "Records you can find again",
+ "intro": "You are learning which papers to keep and where to put them. A good record answers a question that comes later.",
+ "errors": {
+  "whichfolder-as-i": {
+   "means": "You may file by the sender.",
+   "next": "Does money come in here?"
+  },
+  "whichfolder-as-e": {
+   "means": "You may think of spending with every paper.",
+   "next": "Was something bought or paid?"
+  },
+  "whichfolder-as-a": {
+   "means": "You may take each paper with numbers for a statement.",
+   "next": "Does it list a whole month of an account?"
+  },
+  "whichfolder-as-l": {
+   "means": "You may think that every paper proves a right.",
+   "next": "Does it say what holds between two sides, or who somebody is?"
+  },
+  "originalcopyor-as-o": {
+   "means": "You may want to keep every original.",
+   "next": "Who would accept a photo of this?"
+  },
+  "originalcopyor-as-c": {
+   "means": "You may keep all paper out of worry.",
+   "next": "Which question will come up, and does a copy answer it?"
+  },
+  "originalcopyor-as-n": {
+   "means": "You may think that old paper has no use any more.",
+   "next": "What would you look up in it?"
+  },
+  "counts-from-the-tax-year": {
+   "means": "You may have taken the first year named.",
+   "next": "The rule here counts from the day of filing."
+  },
+  "one-year-off": {
+   "means": "You may be one off in counting.",
+   "next": "Start with the year or month after."
+  },
+  "takes-another-rule": {
+   "means": "You may have read the wrong line.",
+   "next": "Read the rule in this folder again."
+  },
+  "mixes-months-and-years": {
+   "means": "You may have lost the turn of the year.",
+   "next": "12 months later is the same month, one year on."
+  },
+  "counts-what-is-there": {
+   "means": "You may have stopped too early.",
+   "next": "Take what the receipts prove off the whole bill."
+  },
+  "wrong-difference": {
+   "means": "You may have skipped a paper.",
+   "next": "Add all papers first."
+  },
+  "takes-a-weak-paper": {
+   "means": "You may have taken something that does not answer the question.",
+   "next": "Who, what, how much, when: which of these is asked?"
+  },
+  "takes-a-memory": {
+   "means": "You may think that being sure is enough.",
+   "next": "A paper speaks also when two people remember differently."
+  }
+ },
+ "tasks": {
+  "which-folder": {
+   "title": "Which folder?",
+   "about": "This checks that you can put a paper where it will be found."
+  },
+  "original-copy-or-nothing": {
+   "title": "Original, copy or nothing?",
+   "about": "This checks that you can say what to keep of a paper, and why."
+  },
+  "how-long-and-how-much": {
+   "title": "How long, how much?",
+   "about": "This checks that you can work out how long a paper has to stay."
+  },
+  "which-paper-settles-it": {
+   "title": "Which paper settles it?",
+   "about": "This checks that you can pick the paper that settles a question."
+  },
+  "a-box-that-works": {
+   "title": "A box that works",
+   "materials": "Paper, scissors and a few envelopes, or folders on a computer.",
+   "setup": "Invented:\n{w}",
+   "say": "1. Write twelve made-up papers on slips, with sums and dates but no real numbers.\n2. Label at most five envelopes, and sort.\n3. On each, write how long things stay, and why.\n4. Test: find this in under half a minute:\n{t}\n5. When are new papers filed, and by whom?\n6. Where does the second copy lie?",
+   "watch": [
+    {
+     "see": "If you have more than five envelopes:",
+     "means": "The more places, the more often a paper lies in the wrong one.",
+     "next": "Put two together and try the test again."
+    },
+    {
+     "see": "If one paper fits two envelopes:",
+     "means": "Then two people would look in two places.",
+     "next": "Write a rule on the envelope."
+    },
+    {
+     "see": "If you kept everything:",
+     "means": "Then the important papers are hard to find.",
+     "next": "Ask of each slip: which question does it answer?"
+    },
+    {
+     "see": "If you found it at once:",
+     "means": "You made the system yourself a minute ago.",
+     "next": "Let a partner look, or try again tomorrow."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Ana, 19, has one job, one bank account, a bike and a shared apartment": "Ana, 19, has one job, one bank account, a bike and a shared apartment.",
+    "the bill for the bike lock": "The bill for the bike lock.",
+    "a couple with a baby, a leased apartment, two jobs and a car": "A couple with a baby, a leased apartment, two jobs and a car.",
+    "the birth certificate": "The birth certificate.",
+    "Mr. Ibe repairs radios at home for money and is paid in cash": "Mr. Ibe repairs radios at home for money and is paid in cash.",
+    "the receipts for parts from May": "The receipts for parts from May.",
+    "a student club with 200 dollars in a box and many small purchases": "A student club with 200 dollars in a box and many small purchases.",
+    "who paid for the paint": "Who paid for the paint."
+   }
+  }
+ },
+ "lines": {
+  "whichfolder": "Which folder does this paper belong in? Tap one. Then tap the check mark.",
+  "whichfolder.i": "It shows money that somebody was paid.",
+  "whichfolder.e": "It shows what was bought or paid.",
+  "whichfolder.a": "The bank or the card company lists what moved in a month.",
+  "whichfolder.l": "It proves a right, a duty or who somebody is.",
+  "originalcopyor": "What should be kept? Tap one. Then tap the check mark.",
+  "originalcopyor.o": "An office or a court may ask for the original, and a new one is hard to get.",
+  "originalcopyor.c": "The question later is what, when and how much. A copy that can be read answers it.",
+  "originalcopyor.n": "It answers no question that could come up later.",
+  "howlongandhowm.i1": "In August of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i1.why": "Filed in 2025.\n3 years later is 2028.",
+  "howlongandhowm.i2": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i2.why": "30 months after June 2024 is December 2026.",
+  "howlongandhowm.i3": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i3.why": "2 times 29 is 58.\n174 less 58 is 116.",
+  "howlongandhowm.i4": "In June of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i4.why": "Filed in 2021.\n7 years later is 2028.",
+  "howlongandhowm.i5": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i5.why": "30 months after June 2024 is December 2026.",
+  "howlongandhowm.i6": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i6.why": "10 times 58 is 580.\n696 less 580 is 116.",
+  "howlongandhowm.i7": "In June of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i7.why": "Filed in 2023.\n3 years later is 2026.",
+  "howlongandhowm.i8": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i8.why": "6 months after May 2024 is November 2024.",
+  "howlongandhowm.i9": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i9.why": "3 times 17 is 51.\n204 less 51 is 153.",
+  "howlongandhowm.i10": "In June of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i10.why": "Filed in 2021.\n3 years later is 2024.",
+  "howlongandhowm.i11": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i11.why": "18 months after November 2027 is May 2029.",
+  "howlongandhowm.i12": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i12.why": "2 times 54 is 108.\n432 less 108 is 324.",
+  "howlongandhowm.i13": "In August of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i13.why": "Filed in 2023.\n6 years later is 2029.",
+  "howlongandhowm.i14": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i14.why": "9 months after September 2026 is June 2027.",
+  "howlongandhowm.i15": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i15.why": "2 times 24 is 48.\n192 less 48 is 144.",
+  "howlongandhowm.i16": "In April of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i16.why": "Filed in 2020.\n6 years later is 2026.",
+  "howlongandhowm.i17": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i17.why": "30 months after September 2026 is March 2029.",
+  "howlongandhowm.i18": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i18.why": "8 times 40 is 320.\n480 less 320 is 160.",
+  "howlongandhowm.i19": "In April of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i19.why": "Filed in 2021.\n3 years later is 2024.",
+  "howlongandhowm.i20": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i20.why": "6 months after June 2024 is December 2024.",
+  "howlongandhowm.i21": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i21.why": "4 times 53 is 212.\n530 less 212 is 318.",
+  "howlongandhowm.i22": "In May of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i22.why": "Filed in 2021.\n3 years later is 2024.",
+  "howlongandhowm.i23": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i23.why": "9 months after September 2024 is June 2025.",
+  "howlongandhowm.i24": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i24.why": "3 times 59 is 177.\n354 less 177 is 177.",
+  "howlongandhowm.i25": "In May of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i25.why": "Filed in 2025.\n3 years later is 2028.",
+  "howlongandhowm.i26": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i26.why": "6 months after June 2024 is December 2024.",
+  "howlongandhowm.i27": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i27.why": "7 times 37 is 259.\n444 less 259 is 185.",
+  "howlongandhowm.i28": "In July of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i28.why": "Filed in 2020.\n6 years later is 2026.",
+  "howlongandhowm.i29": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i29.why": "24 months after August 2025 is August 2027.",
+  "howlongandhowm.i30": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i30.why": "2 times 25 is 50.\n150 less 50 is 100.",
+  "howlongandhowm.i31": "In September of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i31.why": "Filed in 2022.\n7 years later is 2029.",
+  "howlongandhowm.i32": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i32.why": "36 months after January 2024 is January 2027.",
+  "howlongandhowm.i33": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i33.why": "4 times 16 is 64.\n128 less 64 is 64.",
+  "howlongandhowm.i34": "In August of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i34.why": "Filed in 2024.\n7 years later is 2031.",
+  "howlongandhowm.i35": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i35.why": "30 months after September 2025 is March 2028.",
+  "howlongandhowm.i36": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i36.why": "2 times 24 is 48.\n144 less 48 is 96.",
+  "howlongandhowm.i37": "In October of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i37.why": "Filed in 2025.\n7 years later is 2032.",
+  "howlongandhowm.i38": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i38.why": "18 months after April 2025 is October 2026.",
+  "howlongandhowm.i39": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i39.why": "3 times 57 is 171.\n456 less 171 is 285.",
+  "howlongandhowm.i40": "In July of which year is the time over? Tap one. Then tap the check mark.",
+  "howlongandhowm.i40.why": "Filed in 2025.\n3 years later is 2028.",
+  "howlongandhowm.i41": "In which month does the warranty end? Tap one. Then tap the check mark.",
+  "howlongandhowm.i41.why": "30 months after July 2026 is January 2029.",
+  "howlongandhowm.i42": "How many dollars cannot be proved yet? Tap one. Then tap the check mark.",
+  "howlongandhowm.i42.why": "3 times 20 is 60.\n120 less 60 is 60.",
+  "whichpapersett.i1": "Which of these shows when the lamp was bought? Tap one. Then tap the check mark.",
+  "whichpapersett.i1.why": "The date is the question, and the receipt shows it.",
+  "whichpapersett.i2": "What proves that the rent for May was paid? Tap one. Then tap the check mark.",
+  "whichpapersett.i2.why": "The lease shows what is owed. The statement shows what was paid.",
+  "whichpapersett.i3": "What shows which hourly pay was agreed? Tap one. Then tap the check mark.",
+  "whichpapersett.i3.why": "What was agreed stands in the offer.",
+  "whichpapersett.i4": "What helps most? Tap one. Then tap the check mark.",
+  "whichpapersett.i4.why": "The first receipt proves the purchase, not the return.",
+  "whichpapersett.i5": "What is needed? Tap one. Then tap the check mark.",
+  "whichpapersett.i5.why": "Power use changes from month to month.",
+  "whichpapersett.i6": "What proves that the shop worked on this bike? Tap one. Then tap the check mark.",
+  "whichpapersett.i6.why": "The bill names both sides, the bike and the work.",
+  "whichpapersett.i7": "Where does it say how long the old price holds? Tap one. Then tap the check mark.",
+  "whichpapersett.i7.why": "The bills show what was paid, the contract what was agreed until when.",
+  "whichpapersett.i8": "What would have helped? Tap one. Then tap the check mark.",
+  "whichpapersett.i8.why": "A line on the day itself saves a quarrel later.",
+  "whichpapersett.i9": "What helps most? Tap one. Then tap the check mark.",
+  "whichpapersett.i9.why": "A copy in a second place survives the fire.",
+  "whichpapersett.i10": "With what can the owner check the 62 dollars? Tap one. Then tap the check mark.",
+  "whichpapersett.i10.why": "Turned digits are found by laying both papers side by side.",
+  "whichpapersett.i11": "What fits? Tap one. Then tap the check mark.",
+  "whichpapersett.i11.why": "An office made the paper and checked the person.",
+  "whichpapersett.i12": "What shows whose car it was on that day? Tap one. Then tap the check mark.",
+  "whichpapersett.i12.why": "The date shows whose car it was on the day of the fine.",
+  "whichpapersett.i13": "What helps? Tap one. Then tap the check mark.",
+  "whichpapersett.i13.why": "Cash leaves no line on a statement, so the receipt is all there is.",
+  "whichpapersett.i14": "What is good proof? Tap one. Then tap the check mark.",
+  "whichpapersett.i14.why": "The tools do not say when they were bought or for how much.",
+  "whichpapersett.i15": "What helps next time? Tap one. Then tap the check mark.",
+  "whichpapersett.i15.why": "A copy and a date show that it left the house.",
+  "whichpapersett.i16": "What proves on which day the notice came? Tap one. Then tap the check mark.",
+  "whichpapersett.i16.why": "The answer of the club carries a date that both sides know.",
+  "whichpapersett.i17": "What would have helped? Tap one. Then tap the check mark.",
+  "whichpapersett.i17.why": "Names of banks are enough to begin. Passwords in the open are a danger.",
+  "whichpapersett.i18": "What is needed now? Tap one. Then tap the check mark.",
+  "whichpapersett.i18.why": "The receipt shows the start, the terms show the length.",
+  "whichpapersett.i19": "What can he compare it with? Tap one. Then tap the check mark.",
+  "whichpapersett.i19.why": "The stubs add up to the true sum.",
+  "whichpapersett.i20": "What is the real trouble? Tap one. Then tap the check mark.",
+  "whichpapersett.i20.why": "The paper is there. Without an order it cannot be found in time.",
+  "whichpapersett.i21": "What is it worth? Tap one. Then tap the check mark.",
+  "whichpapersett.i21.why": "A copy must show who, what, how much and when.",
+  "whichpapersett.i22": "What is missing? Tap one. Then tap the check mark.",
+  "whichpapersett.i22.why": "One broken laptop would take everything with it.",
+  "whichpapersett.i23": "Choose the strongest. Tap one. Then tap the check mark.",
+  "whichpapersett.i23.why": "Only the lender can say that nothing more is owed.",
+  "whichpapersett.i24": "What helps? Tap one. Then tap the check mark.",
+  "whichpapersett.i24.why": "Such paper goes pale. A scan does not."
+ }
+}

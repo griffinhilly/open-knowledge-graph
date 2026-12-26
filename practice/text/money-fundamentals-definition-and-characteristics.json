@@ -1,0 +1,265 @@
+{
+ "title": "What makes money money",
+ "intro": "You are learning what money does and what makes a thing work as money.",
+ "errors": {
+  "whichjob-as-e": {
+   "means": "You may see trade in every scene with money.",
+   "next": "Does it change hands now?"
+  },
+  "whichjob-as-s": {
+   "means": "You may take keeping for measuring.",
+   "next": "Does it lie and wait?"
+  },
+  "whichjob-as-u": {
+   "means": "You may see only the number in the scene.",
+   "next": "Would the scene work if nobody paid?"
+  },
+  "whatisitlackin-as-d": {
+   "means": "You may think that it spoils sooner than it does.",
+   "next": "What will it be in a year?"
+  },
+  "whatisitlackin-as-p": {
+   "means": "You may have thought of a whole heap of it.",
+   "next": "Take it to the shop: how?"
+  },
+  "whatisitlackin-as-v": {
+   "means": "You may have thought of its price only.",
+   "next": "How would you pay for one apple with it?"
+  },
+  "whatisitlackin-as-l": {
+   "means": "You may think that everybody could have it.",
+   "next": "Could anybody pick up or make as much as they like?"
+  },
+  "adds-the-rates": {
+   "means": "You may see two steps as plus.",
+   "next": "Each of the first things brings several of the second."
+  },
+  "stops-at-the-middle": {
+   "means": "You may have lost the second step.",
+   "next": "Go on: what does each of these bring?"
+  },
+  "turns-a-rate-round": {
+   "means": "You may have mixed up who gives what.",
+   "next": "Write: 1 of this = so many of that."
+  },
+  "counts-the-things": {
+   "means": "You may mix up things and pairs.",
+   "next": "Each thing has a price against each other thing."
+  },
+  "counts-pairs-twice": {
+   "means": "Bread for fish and fish for bread are one pair.",
+   "next": "Take half."
+  },
+  "mixes-up-the-jobs": {
+   "means": "The names may still be new to you.",
+   "next": "Does it change hands, wait, or only measure?"
+  },
+  "worth-is-in-the-paper": {
+   "means": "This was true for some old coins.",
+   "next": "Who would take it, and why?"
+  },
+  "number-is-the-worth": {
+   "means": "You may leave out prices.",
+   "next": "What can be bought with it?"
+  }
+ },
+ "tasks": {
+  "which-job": {
+   "title": "Which job?",
+   "about": "This checks that you can name the job money does in a scene."
+  },
+  "what-is-it-lacking": {
+   "title": "What is it lacking?",
+   "about": "This checks that you can say which trait a would-be money lacks."
+  },
+  "trade-without-money": {
+   "title": "Trade without money",
+   "about": "This checks that you can work out trades without money and count the prices saved."
+  },
+  "does-the-reason-hold": {
+   "title": "Does the reason hold?",
+   "about": "This checks that you can judge a claim about why something is or is not money."
+  },
+  "make-a-money": {
+   "title": "Make a money",
+   "materials": "Paper and pencil, and things from a drawer if you like.",
+   "setup": "The place:\n{p}",
+   "say": "1. Choose something as money. It need not be paper.\n2. Does it last? Can it be carried and divided? Are the pieces alike? Is there not too much? Will people take it?\n3. Write three prices. Pay for one thing and give change.\n4. Now this happens:\n{b}\n5. Does your money still work? Mend it.\n6. Why would somebody take it?",
+   "watch": [
+    {
+     "see": "If you say “because it is pretty or useful”:",
+     "means": "That helps, but people must be able to pass it on.",
+     "next": "Ask why the third person would take it."
+    },
+    {
+     "see": "If there is no change:",
+     "means": "Small purchases are then impossible.",
+     "next": "Add a small piece."
+    },
+    {
+     "see": "If the event ruins your money:",
+     "means": "That has happened to real money too.",
+     "next": "Who could limit how much there is, and how?"
+    },
+    {
+     "see": "If you chose numbers on a list that somebody keeps:",
+     "means": "That is close to how banks work.",
+     "next": "Who keeps the list, and why is that person trusted?"
+    }
+   ],
+   "values": {
+    "an island with fishers, a baker and a boat builder": "An island with fishers, a baker and a boat builder.",
+    "a visitor arrives with a sack full of the same thing": "A visitor arrives with a sack full of the same thing.",
+    "a school fair with forty stands": "A school fair with forty stands.",
+    "somebody has a color copier": "Somebody has a color copier.",
+    "a camp in the desert where water comes once a week": "A camp in the desert where water comes once a week.",
+    "it rains for three days": "It rains for three days.",
+    "a space station with twelve people": "A space station with twelve people.",
+    "half of them fly home": "Half of them fly home."
+   }
+  }
+ },
+ "lines": {
+  "whichjob": "Which job does money do here? Tap one. Then tap the check mark.",
+  "whichjob.e": "Money changes hands for something.",
+  "whichjob.s": "Money is kept so that it can buy something later.",
+  "whichjob.u": "Money is only the measure. Nobody has to pay.",
+  "whatisitlackin": "Somebody proposes this as money; what is the main trouble? Tap one. Then tap the check mark.",
+  "whatisitlackin.d": "It rots, melts, dies or breaks.",
+  "whatisitlackin.p": "It is too heavy or too large to take along.",
+  "whatisitlackin.v": "A part of it is worth far less than its share, so there is no change.",
+  "whatisitlackin.l": "Anybody can pick up or make as much as they like.",
+  "tradewithoutmo.i1": "How many spoons can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i1.why": "1 coat brings 4 pots, and 4 times 8 is 32.",
+  "tradewithoutmo.i2": "How many jars of honey can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i2.why": "1 goat brings 8 sacks of corn, and 8 times 3 is 24.\n24 times 2 is 48.",
+  "tradewithoutmo.i3": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i3.why": "22 times 21 is 462, and each pair was counted twice: 231.\nWith money it would be only 22 prices.",
+  "tradewithoutmo.i4": "How many onions can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i4.why": "1 chair brings 4 blankets, and 4 times 3 is 12.\n12 times 2 is 24.",
+  "tradewithoutmo.i5": "How many spoons can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i5.why": "1 coat brings 5 pots, and 5 times 4 is 20.\n20 times 2 is 40.",
+  "tradewithoutmo.i6": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i6.why": "7 times 6 is 42, and each pair was counted twice: 21.\nWith money it would be only 7 prices.",
+  "tradewithoutmo.i7": "How many eggs can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i7.why": "1 chicken brings 6 loaves, and 6 times 9 is 54.",
+  "tradewithoutmo.i8": "How many spoons can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i8.why": "1 coat brings 4 pots, and 4 times 3 is 12.\n12 times 4 is 48.",
+  "tradewithoutmo.i9": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i9.why": "6 times 5 is 30, and each pair was counted twice: 15.\nWith money it would be only 6 prices.",
+  "tradewithoutmo.i10": "How many beads can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i10.why": "1 drum brings 5 bowls, and 5 times 2 is 10.\n10 times 4 is 40.",
+  "tradewithoutmo.i11": "How many onions can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i11.why": "1 chair brings 7 blankets, and 7 times 4 is 28.",
+  "tradewithoutmo.i12": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i12.why": "5 times 4 is 20, and each pair was counted twice: 10.\nWith money it would be only 5 prices.",
+  "tradewithoutmo.i13": "How many spoons can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i13.why": "1 coat brings 2 pots, and 2 times 3 is 6.\n6 times 2 is 12.",
+  "tradewithoutmo.i14": "How many jars of honey can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i14.why": "1 goat brings 6 sacks of corn, and 6 times 3 is 18.\n18 times 2 is 36.",
+  "tradewithoutmo.i15": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i15.why": "8 times 7 is 56, and each pair was counted twice: 28.\nWith money it would be only 8 prices.",
+  "tradewithoutmo.i16": "How many jars of honey can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i16.why": "1 goat brings 6 sacks of corn, and 6 times 5 is 30.\n30 times 3 is 90.",
+  "tradewithoutmo.i17": "How many spoons can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i17.why": "1 coat brings 5 pots, and 5 times 9 is 45.",
+  "tradewithoutmo.i18": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i18.why": "19 times 18 is 342, and each pair was counted twice: 171.\nWith money it would be only 19 prices.",
+  "tradewithoutmo.i19": "How many eggs can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i19.why": "1 chicken brings 4 loaves, and 4 times 9 is 36.\n36 times 2 is 72.",
+  "tradewithoutmo.i20": "How many beads can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i20.why": "1 drum brings 3 bowls, and 3 times 4 is 12.\n12 times 4 is 48.",
+  "tradewithoutmo.i21": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i21.why": "13 times 12 is 156, and each pair was counted twice: 78.\nWith money it would be only 13 prices.",
+  "tradewithoutmo.i22": "How many jars of honey can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i22.why": "1 goat brings 4 sacks of corn, and 4 times 2 is 8.\n8 times 2 is 16.",
+  "tradewithoutmo.i23": "How many onions can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i23.why": "1 chair brings 2 blankets, and 2 times 7 is 14.\n14 times 4 is 56.",
+  "tradewithoutmo.i24": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i24.why": "21 times 20 is 420, and each pair was counted twice: 210.\nWith money it would be only 21 prices.",
+  "tradewithoutmo.i25": "How many beads can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i25.why": "1 drum brings 6 bowls, and 6 times 5 is 30.\n30 times 4 is 120.",
+  "tradewithoutmo.i26": "How many jars of honey can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i26.why": "1 goat brings 3 sacks of corn, and 3 times 5 is 15.\n15 times 3 is 45.",
+  "tradewithoutmo.i27": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i27.why": "16 times 15 is 240, and each pair was counted twice: 120.\nWith money it would be only 16 prices.",
+  "tradewithoutmo.i28": "How many beads can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i28.why": "1 drum brings 7 bowls, and 7 times 2 is 14.\n14 times 3 is 42.",
+  "tradewithoutmo.i29": "How many eggs can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i29.why": "1 chicken brings 3 loaves, and 3 times 6 is 18.\n18 times 3 is 54.",
+  "tradewithoutmo.i30": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i30.why": "20 times 19 is 380, and each pair was counted twice: 190.\nWith money it would be only 20 prices.",
+  "tradewithoutmo.i31": "How many spoons can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i31.why": "1 coat brings 3 pots, and 3 times 5 is 15.",
+  "tradewithoutmo.i32": "How many eggs can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i32.why": "1 chicken brings 5 loaves, and 5 times 3 is 15.\n15 times 2 is 30.",
+  "tradewithoutmo.i33": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i33.why": "9 times 8 is 72, and each pair was counted twice: 36.\nWith money it would be only 9 prices.",
+  "tradewithoutmo.i34": "How many apples can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i34.why": "1 basket brings 9 candles, and 9 times 3 is 27.\n27 times 4 is 108.",
+  "tradewithoutmo.i35": "How many beads can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i35.why": "1 drum brings 4 bowls, and 4 times 8 is 32.\n32 times 3 is 96.",
+  "tradewithoutmo.i36": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i36.why": "23 times 22 is 506, and each pair was counted twice: 253.\nWith money it would be only 23 prices.",
+  "tradewithoutmo.i37": "How many apples can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i37.why": "1 basket brings 2 candles, and 2 times 6 is 12.\n12 times 2 is 24.",
+  "tradewithoutmo.i38": "How many apples can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i38.why": "1 basket brings 2 candles, and 2 times 3 is 6.\n6 times 3 is 18.",
+  "tradewithoutmo.i39": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i39.why": "4 times 3 is 12, and each pair was counted twice: 6.\nWith money it would be only 4 prices.",
+  "tradewithoutmo.i40": "How many spoons can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i40.why": "1 coat brings 9 pots, and 9 times 4 is 36.\n36 times 3 is 108.",
+  "tradewithoutmo.i41": "How many onions can you get in all? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i41.why": "1 chair brings 2 blankets, and 2 times 5 is 10.",
+  "tradewithoutmo.i42": "How many prices must people know? Tap one. Then tap the check mark.",
+  "tradewithoutmo.i42.why": "24 times 23 is 552, and each pair was counted twice: 276.\nWith money it would be only 24 prices.",
+  "doesthereasonh.i1": "Which job do they do outside the game? Tap one. Then tap the check mark.",
+  "doesthereasonh.i1.why": "Where nobody accepts them, they are no money.",
+  "doesthereasonh.i2": "What did the stick do? Tap one. Then tap the check mark.",
+  "doesthereasonh.i2.why": "A record both sides trust can do a part of the work of money.",
+  "doesthereasonh.i3": "What is the better reason? Tap one. Then tap the check mark.",
+  "doesthereasonh.i3.why": "Printing one cost about 7 cents in 2025.\nIts worth is that people accept it.",
+  "doesthereasonh.i4": "What changed? Tap one. Then tap the check mark.",
+  "doesthereasonh.i4.why": "The number is the same. It buys about half as much.",
+  "doesthereasonh.i5": "Can shells be money there? Tap one. Then tap the check mark.",
+  "doesthereasonh.i5.why": "Shells have been money in many places.",
+  "doesthereasonh.i6": "What happens to prices in shells? Tap one. Then tap the check mark.",
+  "doesthereasonh.i6.why": "With shells everywhere, sellers ask for more of them.",
+  "doesthereasonh.i7": "Which trait is missing? Tap one. Then tap the check mark.",
+  "doesthereasonh.i7.why": "What is eaten cannot store value.",
+  "doesthereasonh.i8": "What is missing? Tap one. Then tap the check mark.",
+  "doesthereasonh.i8.why": "Barter needs two wishes that fit. Money does not.",
+  "doesthereasonh.i9": "Is it money? Tap one. Then tap the check mark.",
+  "doesthereasonh.i9.why": "Most money today is a number in an account.",
+  "doesthereasonh.i10": "Why is it weaker than 50 dollars in bills? Tap one. Then tap the check mark.",
+  "doesthereasonh.i10.why": "What makes money strong is how many people accept it.",
+  "doesthereasonh.i11": "What will people do? Tap one. Then tap the check mark.",
+  "doesthereasonh.i11.why": "Each piece should be worth the same as the next. That is uniformity.",
+  "doesthereasonh.i12": "What is likely? Tap one. Then tap the check mark.",
+  "doesthereasonh.i12.why": "The goods are the same. More bills chase them.",
+  "doesthereasonh.i13": "Why did they take them? Tap one. Then tap the check mark.",
+  "doesthereasonh.i13.why": "A medium of exchange is taken because the next person takes it as well.",
+  "doesthereasonh.i14": "Which job does money do here? Tap one. Then tap the check mark.",
+  "doesthereasonh.i14.why": "The sum only measures. Nothing changes hands.",
+  "doesthereasonh.i15": "What was the trouble? Tap one. Then tap the check mark.",
+  "doesthereasonh.i15.why": "Coins with a stamp saved the weighing.",
+  "doesthereasonh.i16": "What is lacking? Tap one. Then tap the check mark.",
+  "doesthereasonh.i16.why": "Good money in one place may be paper in another.",
+  "doesthereasonh.i17": "What do we know? Tap one. Then tap the check mark.",
+  "doesthereasonh.i17.why": "Researchers of early peoples found few that lived mainly by barter with neighbors.",
+  "doesthereasonh.i18": "What happens to the notes? Tap one. Then tap the check mark.",
+  "doesthereasonh.i18.why": "The promise carried them, not the paper.",
+  "doesthereasonh.i19": "Which trait is lacking? Tap one. Then tap the check mark.",
+  "doesthereasonh.i19.why": "Good money comes in small pieces too.",
+  "doesthereasonh.i20": "What happened to buying power? Tap one. Then tap the check mark.",
+  "doesthereasonh.i20.why": "The number grew, but prices grew faster.",
+  "doesthereasonh.i21": "Which trait does this help? Tap one. Then tap the check mark.",
+  "doesthereasonh.i21.why": "Paper wears out. New bills keep the money going.",
+  "doesthereasonh.i22": "Why is it no money? Tap one. Then tap the check mark.",
+  "doesthereasonh.i22.why": "Money works because everybody can rely on the next person taking it.",
+  "doesthereasonh.i23": "Why will people want them? Tap one. Then tap the check mark.",
+  "doesthereasonh.i23.why": "What the state takes for taxes, others will take too.",
+  "doesthereasonh.i24": "Which job is meant? Tap one. Then tap the check mark.",
+  "doesthereasonh.i24.why": "One measure for all things."
+ }
+}

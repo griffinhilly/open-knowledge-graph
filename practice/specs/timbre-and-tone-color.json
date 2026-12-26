@@ -1,0 +1,1130 @@
+{
+ "topic": "timbre-and-tone-color",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: timbre or tone color (often said TAM-ber), pitch, frequency in hertz, harmonics, fundamental, attack",
+  "def": "timbre is what lets you tell two sounds apart when pitch, loudness and length are the same",
+  "why": "a note is a mixture: the fundamental and its harmonics, 2, 3, 4 ... times as fast; the mixture differs",
+  "start": "the first moment counts: with the start cut off, a piano or a trumpet is harder to recognize",
+  "change": "players change the color: a mute, another place on the string, another stick, another vowel",
+  "words": "bright, warm, rough are comparisons; people do not all choose the same word",
+  "see": "you can see it as a spectrum on a sound program, and feel some of it with a hand on the instrument"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "says which property of a sound changed"
+  },
+  "harm": {
+   "claim": "produce",
+   "does": "works out harmonics"
+  },
+  "act": {
+   "claim": "explain",
+   "does": "says what a player’s action does (counterexample job: brighter is not higher)"
+  },
+  "kitchen": {
+   "claim": "transfer",
+   "does": "tests tone color with things at home"
+  }
+ },
+ "errors": {
+  "names-another-property": {
+   "looks": "names something that stayed the same",
+   "suggests": "may not compare line by line",
+   "next": "compare pitch, loudness, length and instrument one after the other"
+  },
+  "one-multiple-off": {
+   "looks": "takes the neighbor in the row of harmonics",
+   "suggests": "may have started counting at the wrong place",
+   "next": "the first harmonic is the note itself; count on from there"
+  },
+  "doubles-each-time": {
+   "looks": "doubles again and again",
+   "suggests": "octaves double, overtones do not",
+   "next": "take the lowest number that many times"
+  },
+  "adds-one-hertz": {
+   "looks": "adds the number of the overtone",
+   "suggests": "may think that the row goes up by one",
+   "next": "overtones are whole multiples: times 2, times 3"
+  },
+  "takes-color-for-pitch": {
+   "looks": "takes a new color for a new pitch, or the other way round",
+   "suggests": "a brighter sound can seem higher",
+   "next": "ask: could you still sing the same note?"
+  },
+  "expects-every-act-to-change-the-sound": {
+   "looks": "thinks an act changes the sound that does not",
+   "suggests": "may think of the show, not of the air",
+   "next": "ask: what vibrates in another way now?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-has-changed",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "prop",
+    "groups": {
+     "p": "the pitch",
+     "l": "the loudness",
+     "d": "the length",
+     "t": "only the tone color"
+    },
+    "items": [
+     {
+      "t": "First: viola, 262 hertz, 48 decibels, 4 s. Then: viola, 330 hertz, 48 decibels, 4 s.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "First: 294 Hz / 66 dB / 2 s / guitar. Then: 440 Hz / 66 dB / 2 s / guitar.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "First: 1 s of horn at 55 dB, 330 Hz. Then: 1 s of horn at 55 dB, 262 Hz.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "First: flute: 6 s, 392 Hz, 62 dB. Then: flute: 6 s, 294 Hz, 62 dB.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "First: violin, 440 hertz, 50 decibels, 3 s. Then: violin, 349 hertz, 50 decibels, 3 s.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "First: 349 Hz / 70 dB / 2 s / piano. Then: 392 Hz / 70 dB / 2 s / piano.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "First: 1 s of clarinet at 60 dB, 294 Hz. Then: 1 s of clarinet at 60 dB, 262 Hz.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "First: 1 s of harp at 62 dB, 392 Hz. Then: 1 s of harp at 62 dB, 440 Hz.",
+      "g": "p",
+      "e": {
+       "l": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "n1"
+     },
+     {
+      "t": "First: viola, 330 hertz, 50 decibels, 4 s. Then: viola, 330 hertz, 65 decibels, 4 s.",
+      "g": "l",
+      "e": {
+       "p": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "First: 392 Hz / 70 dB / 2 s / guitar. Then: 392 Hz / 55 dB / 2 s / guitar.",
+      "g": "l",
+      "e": {
+       "p": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "First: 1 s of horn at 60 dB, 440 Hz. Then: 1 s of horn at 72 dB, 440 Hz.",
+      "g": "l",
+      "e": {
+       "p": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "First: flute: 6 s, 349 Hz, 48 dB. Then: flute: 6 s, 349 Hz, 62 dB.",
+      "g": "l",
+      "e": {
+       "p": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "First: violin, 294 hertz, 66 decibels, 3 s. Then: violin, 294 hertz, 50 decibels, 3 s.",
+      "g": "l",
+      "e": {
+       "p": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "First: 262 Hz / 55 dB / 2 s / piano. Then: 262 Hz / 68 dB / 2 s / piano.",
+      "g": "l",
+      "e": {
+       "p": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "First: 1 s of clarinet at 62 dB, 294 Hz. Then: 1 s of clarinet at 45 dB, 294 Hz.",
+      "g": "l",
+      "e": {
+       "p": "names-another-property",
+       "d": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "First: viola, 330 hertz, 48 decibels, 1 s. Then: viola, 330 hertz, 48 decibels, 3 s.",
+      "g": "d",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "First: 392 Hz / 66 dB / 4 s / guitar. Then: 392 Hz / 66 dB / 2 s / guitar.",
+      "g": "d",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "First: 2 s of horn at 55 dB, 440 Hz. Then: 5 s of horn at 55 dB, 440 Hz.",
+      "g": "d",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "First: flute: 1 s, 349 Hz, 62 dB. Then: flute: 2 s, 349 Hz, 62 dB.",
+      "g": "d",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "First: violin, 294 hertz, 50 decibels, 6 s. Then: violin, 294 hertz, 50 decibels, 3 s.",
+      "g": "d",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "First: 262 Hz / 70 dB / 3 s / piano. Then: 262 Hz / 70 dB / 1 s / piano.",
+      "g": "d",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "First: 2 s of clarinet at 60 dB, 294 Hz. Then: 4 s of clarinet at 60 dB, 294 Hz.",
+      "g": "d",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "t": "names-another-property"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "First: flute, 330 hertz, 48 decibels, 4 s. Then: oboe, 330 hertz, 48 decibels, 4 s.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "First: 392 Hz / 66 dB / 2 s / violin. Then: 392 Hz / 66 dB / 2 s / trumpet.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "First: 1 s of piano at 55 dB, 440 Hz. Then: 1 s of harp at 55 dB, 440 Hz.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "First: clarinet: 6 s, 349 Hz, 62 dB. Then: saxophone: 6 s, 349 Hz, 62 dB.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "First: viola, 294 hertz, 50 decibels, 3 s. Then: cello, 294 hertz, 50 decibels, 3 s.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "First: 262 Hz / 70 dB / 2 s / guitar. Then: 262 Hz / 70 dB / 2 s / banjo.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "First: 1 s of horn at 60 dB, 294 Hz. Then: 1 s of bassoon at 60 dB, 294 Hz.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "First: oboe: 4 s, 330 Hz, 58 dB. Then: flute: 4 s, 330 Hz, 58 dB.",
+      "g": "t",
+      "e": {
+       "p": "names-another-property",
+       "l": "names-another-property",
+       "d": "names-another-property"
+      },
+      "w": "n2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "harmonics",
+   "can": "harm",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "harm",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1100 Hz",
+      "no": {
+       "1320 Hz": "one-multiple-off",
+       "3520 Hz": "doubles-each-time"
+      },
+      "show": "The fundamental of a voice is 220 hertz."
+     },
+     {
+      "id": "i2",
+      "a": "392 Hz",
+      "no": {
+       "196 Hz": "one-multiple-off",
+       "588 Hz": "one-multiple-off"
+      },
+      "show": "A sound program shows a cello string. Its lowest peak stands at 196 Hz."
+     },
+     {
+      "id": "i3",
+      "a": "880 Hz",
+      "no": {
+       "440 Hz": "one-multiple-off",
+       "442 Hz": "adds-one-hertz"
+      },
+      "show": "A harp string swings 440 times a second as a whole."
+     },
+     {
+      "id": "i4",
+      "a": "196 Hz",
+      "no": {
+       "245 Hz": "one-multiple-off",
+       "975 Hz": "adds-one-hertz"
+      },
+      "show": "One harmonic of an organ pipe stands at 980 hertz. It is the fifth."
+     },
+     {
+      "id": "i5",
+      "a": "330 Hz",
+      "no": {
+       "220 Hz": "one-multiple-off",
+       "440 Hz": "doubles-each-time"
+      },
+      "show": "The fundamental of a cello string is 110 hertz."
+     },
+     {
+      "id": "i6",
+      "a": "300 Hz",
+      "no": {
+       "152 Hz": "adds-one-hertz",
+       "150 Hz": "one-multiple-off"
+      },
+      "show": "A sound program shows a voice. Its lowest peak stands at 150 Hz."
+     },
+     {
+      "id": "i7",
+      "a": "550 Hz",
+      "no": {
+       "1760 Hz": "doubles-each-time",
+       "660 Hz": "one-multiple-off"
+      },
+      "show": "An organ pipe swings 110 times a second as a whole."
+     },
+     {
+      "id": "i8",
+      "a": "200 Hz",
+      "no": {
+       "240 Hz": "one-multiple-off",
+       "1194 Hz": "adds-one-hertz"
+      },
+      "show": "One harmonic of a harp string stands at 1200 hertz. It is the sixth."
+     },
+     {
+      "id": "i9",
+      "a": "1250 Hz",
+      "no": {
+       "1000 Hz": "one-multiple-off",
+       "255 Hz": "adds-one-hertz"
+      },
+      "show": "The fundamental of a guitar string is 250 hertz."
+     },
+     {
+      "id": "i10",
+      "a": "1760 Hz",
+      "no": {
+       "3520 Hz": "doubles-each-time",
+       "2200 Hz": "one-multiple-off"
+      },
+      "show": "A sound program shows a cello string. Its lowest peak stands at 440 Hz."
+     },
+     {
+      "id": "i11",
+      "a": "660 Hz",
+      "no": {
+       "332 Hz": "adds-one-hertz",
+       "990 Hz": "one-multiple-off"
+      },
+      "show": "A voice swings 330 times a second as a whole."
+     },
+     {
+      "id": "i12",
+      "a": "200 Hz",
+      "no": {
+       "160 Hz": "one-multiple-off",
+       "100 Hz": "doubles-each-time"
+      },
+      "show": "One harmonic of an organ pipe stands at 800 hertz. It is the fourth."
+     },
+     {
+      "id": "i13",
+      "a": "900 Hz",
+      "no": {
+       "1050 Hz": "one-multiple-off",
+       "4800 Hz": "doubles-each-time"
+      },
+      "show": "The fundamental of a harp string is 150 hertz."
+     },
+     {
+      "id": "i14",
+      "a": "1176 Hz",
+      "no": {
+       "980 Hz": "one-multiple-off",
+       "1372 Hz": "one-multiple-off"
+      },
+      "show": "A sound program shows an organ pipe. Its lowest peak stands at 196 Hz."
+     },
+     {
+      "id": "i15",
+      "a": "400 Hz",
+      "no": {
+       "202 Hz": "adds-one-hertz",
+       "200 Hz": "one-multiple-off"
+      },
+      "show": "A cello string swings 200 times a second as a whole."
+     },
+     {
+      "id": "i16",
+      "a": "440 Hz",
+      "no": {
+       "1317 Hz": "adds-one-hertz",
+       "660 Hz": "one-multiple-off"
+      },
+      "show": "One harmonic of a voice stands at 1320 hertz. It is the third."
+     },
+     {
+      "id": "i17",
+      "a": "1320 Hz",
+      "no": {
+       "990 Hz": "one-multiple-off",
+       "2640 Hz": "doubles-each-time"
+      },
+      "show": "The fundamental of an organ pipe is 330 hertz."
+     },
+     {
+      "id": "i18",
+      "a": "220 Hz",
+      "no": {
+       "112 Hz": "adds-one-hertz",
+       "110 Hz": "one-multiple-off"
+      },
+      "show": "A sound program shows a harp string. Its lowest peak stands at 110 Hz."
+     },
+     {
+      "id": "i19",
+      "a": "600 Hz",
+      "no": {
+       "3200 Hz": "doubles-each-time",
+       "700 Hz": "one-multiple-off"
+      },
+      "show": "A guitar string swings 100 times a second as a whole."
+     },
+     {
+      "id": "i20",
+      "a": "110 Hz",
+      "no": {
+       "132 Hz": "one-multiple-off",
+       "654 Hz": "adds-one-hertz"
+      },
+      "show": "One harmonic of a cello string stands at 660 hertz. It is the sixth."
+     },
+     {
+      "id": "i21",
+      "a": "524 Hz",
+      "no": {
+       "264 Hz": "adds-one-hertz",
+       "262 Hz": "one-multiple-off"
+      },
+      "show": "The fundamental of an organ pipe is 262 hertz."
+     },
+     {
+      "id": "i22",
+      "a": "784 Hz",
+      "no": {
+       "980 Hz": "one-multiple-off",
+       "1568 Hz": "doubles-each-time"
+      },
+      "show": "A sound program shows a cello string. Its lowest peak stands at 196 Hz."
+     },
+     {
+      "id": "i23",
+      "a": "2640 Hz",
+      "no": {
+       "446 Hz": "adds-one-hertz",
+       "14080 Hz": "doubles-each-time"
+      },
+      "show": "A harp string swings 440 times a second as a whole."
+     },
+     {
+      "id": "i24",
+      "a": "250 Hz",
+      "no": {
+       "375 Hz": "one-multiple-off",
+       "747 Hz": "adds-one-hertz"
+      },
+      "show": "One harmonic of a guitar string stands at 750 hertz. It is the third."
+     },
+     {
+      "id": "i25",
+      "a": "300 Hz",
+      "no": {
+       "103 Hz": "adds-one-hertz",
+       "400 Hz": "doubles-each-time"
+      },
+      "show": "The fundamental of a cello string is 100 hertz."
+     },
+     {
+      "id": "i26",
+      "a": "1500 Hz",
+      "no": {
+       "256 Hz": "adds-one-hertz",
+       "8000 Hz": "doubles-each-time"
+      },
+      "show": "A sound program shows a voice. Its lowest peak stands at 250 Hz."
+     },
+     {
+      "id": "i27",
+      "a": "1572 Hz",
+      "no": {
+       "1310 Hz": "one-multiple-off",
+       "268 Hz": "adds-one-hertz"
+      },
+      "show": "A harp string swings 262 times a second as a whole."
+     },
+     {
+      "id": "i28",
+      "a": "250 Hz",
+      "no": {
+       "200 Hz": "one-multiple-off",
+       "996 Hz": "adds-one-hertz"
+      },
+      "show": "One harmonic of a harp string stands at 1000 hertz. It is the fourth."
+     },
+     {
+      "id": "i29",
+      "a": "500 Hz",
+      "no": {
+       "105 Hz": "adds-one-hertz",
+       "1600 Hz": "doubles-each-time"
+      },
+      "show": "The fundamental of a guitar string is 100 hertz."
+     },
+     {
+      "id": "i30",
+      "a": "786 Hz",
+      "no": {
+       "265 Hz": "adds-one-hertz",
+       "524 Hz": "one-multiple-off"
+      },
+      "show": "A sound program shows a voice. Its lowest peak stands at 262 Hz."
+     },
+     {
+      "id": "i31",
+      "a": "660 Hz",
+      "no": {
+       "223 Hz": "adds-one-hertz",
+       "880 Hz": "doubles-each-time"
+      },
+      "show": "A voice swings 220 times a second as a whole."
+     },
+     {
+      "id": "i32",
+      "a": "150 Hz",
+      "no": {
+       "75 Hz": "doubles-each-time",
+       "200 Hz": "one-multiple-off"
+      },
+      "show": "One harmonic of an organ pipe stands at 600 hertz. It is the fourth."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-do",
+   "can": "act",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "act",
+    "groups": {
+     "c": "it changes the tone color",
+     "p": "it changes the pitch",
+     "n": "it changes nothing in the sound"
+    },
+    "items": [
+     {
+      "t": "A trumpeter puts a mute into the bell.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A violinist bows close to the bridge instead of over the fingerboard.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A guitarist plucks the same string near its end, not in the middle.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A drummer changes from felt mallets to wooden sticks.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A singer holds one note and goes from “oo” to “ee”.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "An organist pulls another stop at the same pitch: reed instead of flute.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A cellist plucks the note instead of bowing it.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A pianist presses felt between hammers and strings.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A guitarist uses a fingertip instead of a hard pick.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A clarinet takes over the same note from a flute.",
+      "g": "c",
+      "e": {
+       "p": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A guitarist presses the string one fret higher.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A trombonist pushes the slide out.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A drummer tightens the skin.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A singer moves from the home note to a higher one.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A violinist tunes a string down.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A flute player opens one more hole.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A harpist plucks a shorter string of the same kind.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "Someone pours water into a bottle and blows across it again.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A bass player slides a finger along the neck.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A timpani player presses the pedal that stretches the skin.",
+      "g": "p",
+      "e": {
+       "c": "takes-color-for-pitch",
+       "n": "takes-color-for-pitch"
+      }
+     },
+     {
+      "t": "A pianist closes her eyes while the finger does the same as before.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "The lights on the stage turn red.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "A violinist wears another jacket.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "A flute player turns the page of the score.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "A drummer counts silently between two strokes.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "The program lists the players in another order.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "A pianist lifts his hand high after the note has died away.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A singer thinks of a sad day but sings exactly the same.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "A label on the drum is replaced by a new one of the same size.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     },
+     {
+      "t": "A listener looks at the trumpet instead of the drum.",
+      "g": "n",
+      "e": {
+       "c": "expects-every-act-to-change-the-sound",
+       "p": "expects-every-act-to-change-the-sound"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-tap-many-colors",
+   "can": "kitchen",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a plastic box",
+      "a": "a fingertip",
+      "b": "a pencil"
+     },
+     {
+      "o": "a wooden table",
+      "a": "a knuckle",
+      "b": "a wooden spoon"
+     },
+     {
+      "o": "an empty carton",
+      "a": "a flat hand",
+      "b": "a pen cap"
+     },
+     {
+      "o": "a thick book",
+      "a": "a fingernail",
+      "b": "the rubber end of a pencil"
+     }
+    ]
+   },
+   "materials": "{o}, a pencil, a spoon, paper",
+   "setup": "use only {o} and light taps; no glass",
+   "ask": "tap a short rhythm with {a}, then the same with {b}, equally loud | write one word for each: dull, bright, dry, hollow, sharp ... | keep the tool and change the place: middle, edge, corner | fair test: change one thing at a time and write what you kept the same | a partner turns around and says which was which, ten times; how many right would guessing give? (about five) | without hearing: lay your other hand flat on it and feel the taps; which one buzzes, which one thuds? a free sound program can also show the peaks",
+   "watch": [
+    {
+     "see": "one version is much louder",
+     "means": "then you compare loudness too",
+     "next": "tap the louder one more softly and test again"
+    },
+    {
+     "see": "you call the bright one higher",
+     "means": "that is a common mix-up: brighter is not always higher",
+     "next": "hum along with both, or look at the lowest peak"
+    },
+    {
+     "see": "your partner uses other words",
+     "means": "there is no fixed dictionary for tone color",
+     "next": "ask what each word is compared with"
+    },
+    {
+     "see": "you change tool and place together",
+     "means": "then you cannot tell which one did it",
+     "next": "go back one step and change one thing"
+    }
+   ],
+   "safety": "light taps; nothing of glass or china; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "which instrument is it, by ear": "the engine has only one tone color",
+  "sad cello, happy trumpet": "habits, not rules; lesson text"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Timbre"
+ ],
+ "lines": {
+  "prop": "compare the two sounds: hertz tells the pitch, decibels the loudness. What has changed?",
+  "prop.p": "higher or lower",
+  "prop.l": "louder or softer",
+  "prop.d": "longer or shorter",
+  "prop.t": "another instrument, all numbers the same",
+  "prop.w1": "only the hertz number changed: 262 to 330",
+  "prop.w2": "only the hertz number changed: 294 to 440",
+  "prop.w3": "only the hertz number changed: 330 to 262",
+  "prop.w4": "only the hertz number changed: 392 to 294",
+  "prop.w5": "only the hertz number changed: 440 to 349",
+  "prop.w6": "only the hertz number changed: 349 to 392",
+  "prop.w7": "only the hertz number changed: 294 to 262",
+  "prop.w8": "only the decibels changed: 50 to 65",
+  "prop.w9": "only the decibels changed: 70 to 55",
+  "prop.w10": "only the decibels changed: 60 to 72",
+  "prop.w11": "only the decibels changed: 48 to 62",
+  "prop.w12": "only the decibels changed: 66 to 50",
+  "prop.w13": "only the decibels changed: 55 to 68",
+  "prop.w14": "only the decibels changed: 62 to 45",
+  "prop.w15": "only the seconds changed: 1 to 3",
+  "prop.w16": "only the seconds changed: 4 to 2",
+  "prop.w17": "only the seconds changed: 2 to 5",
+  "prop.w18": "only the seconds changed: 1 to 2",
+  "prop.w19": "only the seconds changed: 6 to 3",
+  "prop.w20": "only the seconds changed: 3 to 1",
+  "prop.w21": "only the seconds changed: 2 to 4",
+  "prop.w22": "same pitch, loudness and length: only flute and oboe differ",
+  "prop.w23": "same pitch, loudness and length: only violin and trumpet differ",
+  "prop.w24": "same pitch, loudness and length: only piano and harp differ",
+  "prop.w25": "same pitch, loudness and length: only clarinet and saxophone differ",
+  "prop.w26": "same pitch, loudness and length: only viola and cello differ",
+  "prop.w27": "same pitch, loudness and length: only guitar and banjo differ",
+  "prop.w28": "same pitch, loudness and length: only horn and bassoon differ",
+  "harm.i1": "the fundamental counts as the first harmonic: where is the fifth?",
+  "harm.i1.why": "5 × 220 = 1100",
+  "harm.i2": "the fundamental counts as the first harmonic: where is the second?",
+  "harm.i2.why": "2 × 196 = 392",
+  "harm.i3": "the fundamental counts as the first harmonic: where is the second?",
+  "harm.i3.why": "2 × 440 = 880",
+  "harm.i4": "where is the fundamental?",
+  "harm.i4.why": "980 ÷ 5 = 196",
+  "harm.i5": "the fundamental counts as the first harmonic: where is the third?",
+  "harm.i5.why": "3 × 110 = 330",
+  "harm.i6": "the fundamental counts as the first harmonic: where is the second?",
+  "harm.i6.why": "2 × 150 = 300",
+  "harm.i7": "the fundamental counts as the first harmonic: where is the fifth?",
+  "harm.i7.why": "5 × 110 = 550",
+  "harm.i8": "where is the fundamental?",
+  "harm.i8.why": "1200 ÷ 6 = 200",
+  "harm.i9": "the fundamental counts as the first harmonic: where is the fifth?",
+  "harm.i9.why": "5 × 250 = 1250",
+  "harm.i10": "the fundamental counts as the first harmonic: where is the fourth?",
+  "harm.i10.why": "4 × 440 = 1760",
+  "harm.i11": "the fundamental counts as the first harmonic: where is the second?",
+  "harm.i11.why": "2 × 330 = 660",
+  "harm.i12": "where is the fundamental?",
+  "harm.i12.why": "800 ÷ 4 = 200",
+  "harm.i13": "the fundamental counts as the first harmonic: where is the sixth?",
+  "harm.i13.why": "6 × 150 = 900",
+  "harm.i14": "the fundamental counts as the first harmonic: where is the sixth?",
+  "harm.i14.why": "6 × 196 = 1176",
+  "harm.i15": "the fundamental counts as the first harmonic: where is the second?",
+  "harm.i15.why": "2 × 200 = 400",
+  "harm.i16": "where is the fundamental?",
+  "harm.i16.why": "1320 ÷ 3 = 440",
+  "harm.i17": "the fundamental counts as the first harmonic: where is the fourth?",
+  "harm.i17.why": "4 × 330 = 1320",
+  "harm.i18": "the fundamental counts as the first harmonic: where is the second?",
+  "harm.i18.why": "2 × 110 = 220",
+  "harm.i19": "the fundamental counts as the first harmonic: where is the sixth?",
+  "harm.i19.why": "6 × 100 = 600",
+  "harm.i20": "where is the fundamental?",
+  "harm.i20.why": "660 ÷ 6 = 110",
+  "harm.i21": "the fundamental counts as the first harmonic: where is the second?",
+  "harm.i21.why": "2 × 262 = 524",
+  "harm.i22": "the fundamental counts as the first harmonic: where is the fourth?",
+  "harm.i22.why": "4 × 196 = 784",
+  "harm.i23": "the fundamental counts as the first harmonic: where is the sixth?",
+  "harm.i23.why": "6 × 440 = 2640",
+  "harm.i24": "where is the fundamental?",
+  "harm.i24.why": "750 ÷ 3 = 250",
+  "harm.i25": "the fundamental counts as the first harmonic: where is the third?",
+  "harm.i25.why": "3 × 100 = 300",
+  "harm.i26": "the fundamental counts as the first harmonic: where is the sixth?",
+  "harm.i26.why": "6 × 250 = 1500",
+  "harm.i27": "the fundamental counts as the first harmonic: where is the sixth?",
+  "harm.i27.why": "6 × 262 = 1572",
+  "harm.i28": "where is the fundamental?",
+  "harm.i28.why": "1000 ÷ 4 = 250",
+  "harm.i29": "the fundamental counts as the first harmonic: where is the fifth?",
+  "harm.i29.why": "5 × 100 = 500",
+  "harm.i30": "the fundamental counts as the first harmonic: where is the third?",
+  "harm.i30.why": "3 × 262 = 786",
+  "harm.i31": "the fundamental counts as the first harmonic: where is the third?",
+  "harm.i31.why": "3 × 220 = 660",
+  "harm.i32": "where is the fundamental?",
+  "harm.i32.why": "600 ÷ 4 = 150",
+  "act": "a player does something: what does it mainly do to the sound?",
+  "act.c": "the written note stays the same; its mixture of harmonics or its start is new",
+  "act.p": "the sound now swings faster or slower",
+  "act.n": "the air shakes just as before",
+  "act.w1": "the soft felt strip of some upright pianos",
+  "act.w2": "the air space is shorter, so the note is higher",
+  "act.w3": "the string is already still",
+  "prop.n1": "only the hertz number changed: 392 to 440",
+  "prop.n2": "same pitch, loudness and length: only oboe and flute differ"
+ }
+}

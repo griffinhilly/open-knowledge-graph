@@ -1,0 +1,1224 @@
+{
+ "topic": "revolving-vs-installment-credit",
+ "learner": "self",
+ "understand": {
+  "inst": "installment: one sum, set payments, an end date",
+  "rev": "revolving: a limit; borrow, repay, borrow again; no end date",
+  "int": "on a card, interest is on what is still owed; whoever pays all by the due date usually pays none on purchases",
+  "min": "paying only the least sum takes long, because most of it goes to interest",
+  "util": "utilization: the share of the limit that is in use; many experts advise staying below 30% (CFPB); lower is usually better for the score",
+  "fit": "each fits another purpose; none is better in itself"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells the two forms apart"
+  },
+  "interest": {
+   "claim": "produce",
+   "does": "works out interest and what is still owed"
+  },
+  "util": {
+   "claim": "produce",
+   "does": "works out the share of a limit in use"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "finds the slip in a thought about credit"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "chooses a form for an invented purpose"
+  }
+ },
+ "errors": {
+  "setendoropenen-as-i": {
+   "looks": "puts something else under \"installment credit\"",
+   "suggests": "may go by the size of the sum",
+   "next": "is there a last payment on the calendar?"
+  },
+  "setendoropenen-as-r": {
+   "looks": "puts something else under \"revolving credit\"",
+   "suggests": "may take every debt for a card",
+   "next": "can what was repaid be used again?"
+  },
+  "setendoropenen-as-b": {
+   "looks": "puts something else under \"true of both\"",
+   "suggests": "may think that both forms work alike",
+   "next": "would it be false for one of them?"
+  },
+  "year-for-a-month": {
+   "looks": "takes the yearly rate for one month",
+   "suggests": "may have read past the word year",
+   "next": "share the year by 12"
+  },
+  "forgets-the-interest": {
+   "looks": "takes off the payment and forgets the interest",
+   "suggests": "may have missed that interest is added first",
+   "next": "first add, then take off"
+  },
+  "interest-only": {
+   "looks": "gives only the interest",
+   "suggests": "may have stopped early",
+   "next": "what is asked: interest, or what is owed?"
+  },
+  "all-to-the-debt": {
+   "looks": "thinks the whole payment makes the debt smaller",
+   "suggests": "may forget the interest in it",
+   "next": "payment less interest"
+  },
+  "interest-the-wrong-way": {
+   "looks": "takes the interest off instead of adding it",
+   "suggests": "may have lost the direction",
+   "next": "interest makes the debt larger"
+  },
+  "interest-on-the-limit": {
+   "looks": "takes the limit and not what is owed",
+   "suggests": "may have mixed up two numbers",
+   "next": "interest is on what is owed"
+  },
+  "leaves-it-as-a-decimal": {
+   "looks": "types 0.35 for 35%",
+   "suggests": "may have stopped before times 100",
+   "next": "percent means out of 100: move on one step"
+  },
+  "gives-the-rest": {
+   "looks": "gives what is left over",
+   "suggests": "may have taken the other part",
+   "next": "read again which part is asked for"
+  },
+  "takes-the-amount-as-the-percent": {
+   "looks": "types the amount itself",
+   "suggests": "may read an amount as a percent",
+   "next": "divide the part by the whole first"
+  },
+  "divides-the-wrong-way-around": {
+   "looks": "divides the whole by the part",
+   "suggests": "may take the larger number first",
+   "next": "the part goes on top"
+  },
+  "limit-is-money": {
+   "looks": "takes the limit for own money",
+   "suggests": "the app shows it as available",
+   "next": "it is what may be borrowed, not what one has"
+  },
+  "least-payment-is-enough": {
+   "looks": "thinks the least payment settles it",
+   "suggests": "the bill calls it the payment",
+   "next": "how much of it is interest?"
+  },
+  "one-form-is-better": {
+   "looks": "thinks one form is better in every case",
+   "suggests": "may have heard it as a rule",
+   "next": "for which purpose, for how long?"
+  },
+  "goes-by-the-month": {
+   "looks": "looks only at the monthly sum",
+   "suggests": "the month is in view",
+   "next": "what is paid in all, and until when?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "set-end-or-open-end",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "setendoropenen",
+    "groups": {
+     "i": "installment credit",
+     "r": "revolving credit",
+     "b": "true of both"
+    },
+    "items": [
+     {
+      "t": "The last payment is due in June 2029.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "Sixty payments of the same size.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "The money is paid out once, at the start.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "For more money, a new contract is needed.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "After payment 24 the account is closed by itself.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "The plan shows for each month how much is still owed.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "A home loan over fifteen years.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "After half the time, nothing that was repaid can be borrowed again.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "A sofa is paid off in 18 equal parts.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "The contract names the day on which nothing more is owed.",
+      "g": "i",
+      "e": {
+       "r": "setendoropenen-as-r",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "There is a limit but no last day.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "This month 40 were borrowed, last month 300, before that nothing.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "What was repaid on Monday can be used on Tuesday.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "The least payment changes with what is owed.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "Whoever pays the whole bill by the due date usually pays no interest on purchases.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "A line of credit that a shop uses each fall and pays back at Christmas.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "The share of the limit that is in use can be worked out each month.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "It lies unused in a drawer, and nothing is owed.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "Up to 1,500 may be owed at any time.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "Last year it was used twice, and this year not at all.",
+      "g": "r",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "b": "setendoropenen-as-b"
+      }
+     },
+     {
+      "t": "What is borrowed has to be paid back.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "A payment that comes late can cost a fee.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "It can appear in a credit report.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "The contract names a rate of interest.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "The lender may look at the credit report before saying yes.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "Paying on time helps the credit history.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "Whoever cannot pay should call the lender early.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "It is worth reading the contract before signing.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "Interest can make the sum to be repaid larger.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     },
+     {
+      "t": "The lender expects to get the money back.",
+      "g": "b",
+      "e": {
+       "i": "setendoropenen-as-i",
+       "r": "setendoropenen-as-r"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-month-does",
+   "can": "interest",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatthemonthdo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Limit $4,200, owed $2,300. Rate: 12% a year, that is 1% a month.",
+      "a": "$23",
+      "no": {
+       "$276": "year-for-a-month",
+       "$42": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Limit $1,900, owed $400. Rate: 12% a year, that is 1% a month.",
+      "a": "$4",
+      "no": {
+       "$48": "year-for-a-month",
+       "$19": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Owed: $1,000. This month 1% interest is added, then $200 is paid.",
+      "a": "$810",
+      "no": {
+       "$800": "forgets-the-interest",
+       "$790": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Limit $3,100, owed $1,200. Rate: 30% a year, that is 2.5% a month.",
+      "a": "$30",
+      "no": {
+       "$360": "year-for-a-month",
+       "$77.50": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Owed: $1,400, with 1% interest a month. $190 is paid.",
+      "a": "$176",
+      "no": {
+       "$14": "interest-only",
+       "$204": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Owed: $2,700. This month 2% interest is added, then $200 is paid.",
+      "a": "$2,554",
+      "no": {
+       "$2,500": "forgets-the-interest",
+       "$2,446": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Owed: $500. This month 2% interest is added, then $180 is paid.",
+      "a": "$330",
+      "no": {
+       "$10": "interest-only",
+       "$440": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Limit $1,800, owed $600. Rate: 30% a year, that is 2.5% a month.",
+      "a": "$15",
+      "no": {
+       "$180": "year-for-a-month",
+       "$45": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Owed: $400. This month 2% interest is added, then $190 is paid.",
+      "a": "$218",
+      "no": {
+       "$210": "forgets-the-interest",
+       "$202": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Owed: $1,400. This month 1.5% interest is added, then $220 is paid.",
+      "a": "$1,201",
+      "no": {
+       "$21": "interest-only",
+       "$1,432": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Owed: $1,500, with 2% interest a month. $80 is paid.",
+      "a": "$50",
+      "no": {
+       "$80": "all-to-the-debt",
+       "$30": "interest-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Limit $1,700, owed $1,000. Rate: 18% a year, that is 1.5% a month.",
+      "a": "$15",
+      "no": {
+       "$180": "year-for-a-month",
+       "$25.50": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Owed: $1,100. This month 2% interest is added, then $30 is paid.",
+      "a": "$1,092",
+      "no": {
+       "$22": "interest-only",
+       "$1,334": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Limit $2,600, owed $1,800. Rate: 30% a year, that is 2.5% a month.",
+      "a": "$45",
+      "no": {
+       "$540": "year-for-a-month",
+       "$65": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Limit $1,900, owed $1,400. Rate: 24% a year, that is 2% a month.",
+      "a": "$28",
+      "no": {
+       "$336": "year-for-a-month",
+       "$38": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Owed: $2,600, with 2% interest a month. $140 is paid.",
+      "a": "$88",
+      "no": {
+       "$140": "all-to-the-debt",
+       "$52": "interest-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Owed: $700, with 1% interest a month. $170 is paid.",
+      "a": "$163",
+      "no": {
+       "$7": "interest-only",
+       "$177": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Limit $2,800, owed $2,000. Rate: 24% a year, that is 2% a month.",
+      "a": "$40",
+      "no": {
+       "$480": "year-for-a-month",
+       "$56": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Owed: $1,400. This month 1% interest is added, then $20 is paid.",
+      "a": "$1,394",
+      "no": {
+       "$14": "interest-only",
+       "$1,548": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Limit $1,900, owed $1,400. Rate: 12% a year, that is 1% a month.",
+      "a": "$14",
+      "no": {
+       "$19": "interest-on-the-limit",
+       "$168": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Limit $3,000, owed $1,800. Rate: 18% a year, that is 1.5% a month.",
+      "a": "$27",
+      "no": {
+       "$324": "year-for-a-month",
+       "$45": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Limit $3,200, owed $2,600. Rate: 18% a year, that is 1.5% a month.",
+      "a": "$39",
+      "no": {
+       "$468": "year-for-a-month",
+       "$48": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Owed: $2,200, with 2.5% interest a month. $170 is paid.",
+      "a": "$115",
+      "no": {
+       "$55": "interest-only",
+       "$225": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Owed: $3,000. This month 1.5% interest is added, then $110 is paid.",
+      "a": "$2,935",
+      "no": {
+       "$2,890": "forgets-the-interest",
+       "$2,845": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Owed: $400, with 2% interest a month. $150 is paid.",
+      "a": "$142",
+      "no": {
+       "$158": "interest-the-wrong-way",
+       "$150": "all-to-the-debt"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Owed: $1,900, with 1% interest a month. $160 is paid.",
+      "a": "$141",
+      "no": {
+       "$19": "interest-only",
+       "$179": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Owed: $2,200. This month 1% interest is added, then $200 is paid.",
+      "a": "$2,022",
+      "no": {
+       "$2,000": "forgets-the-interest",
+       "$1,978": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Limit $1,300, owed $1,000. Rate: 18% a year, that is 1.5% a month.",
+      "a": "$15",
+      "no": {
+       "$180": "year-for-a-month",
+       "$19.50": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Owed: $1,000. This month 2% interest is added, then $200 is paid.",
+      "a": "$820",
+      "no": {
+       "$780": "interest-the-wrong-way",
+       "$1,040": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Owed: $1,300. This month 1% interest is added, then $130 is paid.",
+      "a": "$1,183",
+      "no": {
+       "$1,170": "forgets-the-interest",
+       "$1,157": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Owed: $1,500, with 2% interest a month. $200 is paid.",
+      "a": "$170",
+      "no": {
+       "$200": "all-to-the-debt",
+       "$30": "interest-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Owed: $1,100. This month 2% interest is added, then $40 is paid.",
+      "a": "$1,082",
+      "no": {
+       "$1,038": "interest-the-wrong-way",
+       "$1,324": "year-for-a-month"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Owed: $2,000. This month 2.5% interest is added, then $160 is paid.",
+      "a": "$1,890",
+      "no": {
+       "$1,840": "forgets-the-interest",
+       "$1,790": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Owed: $300, with 1% interest a month. $90 is paid.",
+      "a": "$87",
+      "no": {
+       "$93": "interest-the-wrong-way",
+       "$90": "all-to-the-debt"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Owed: $300. This month 2% interest is added, then $180 is paid.",
+      "a": "$126",
+      "no": {
+       "$114": "interest-the-wrong-way",
+       "$6": "interest-only"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Owed: $2,300. This month 2% interest is added, then $210 is paid.",
+      "a": "$2,136",
+      "no": {
+       "$2,090": "forgets-the-interest",
+       "$2,044": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Limit $3,100, owed $2,800. Rate: 12% a year, that is 1% a month.",
+      "a": "$28",
+      "no": {
+       "$336": "year-for-a-month",
+       "$31": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Owed: $1,000, with 2.5% interest a month. $60 is paid.",
+      "a": "$35",
+      "no": {
+       "$60": "all-to-the-debt",
+       "$25": "interest-only"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Limit $2,100, owed $1,500. Rate: 24% a year, that is 2% a month.",
+      "a": "$30",
+      "no": {
+       "$360": "year-for-a-month",
+       "$42": "interest-on-the-limit"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Owed: $2,400, with 2% interest a month. $240 is paid.",
+      "a": "$192",
+      "no": {
+       "$240": "all-to-the-debt",
+       "$288": "interest-the-wrong-way"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Owed: $1,100. This month 2% interest is added, then $130 is paid.",
+      "a": "$992",
+      "no": {
+       "$948": "interest-the-wrong-way",
+       "$22": "interest-only"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Owed: $500. This month 2% interest is added, then $40 is paid.",
+      "a": "$470",
+      "no": {
+       "$460": "forgets-the-interest",
+       "$450": "interest-the-wrong-way"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-of-the-limit",
+   "can": "util",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-slip",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whereistheslip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A card is lent to a friend, who buys for 300 dollars.",
+      "a": "the holder of the card",
+      "no": {
+       "the friend who bought": "one-form-is-better",
+       "nobody, it was lent": "limit-is-money"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Cash from a credit card at a machine. “If I repay it on the due date, it costs nothing.”",
+      "a": "Interest starts at once, often with a fee.",
+      "no": {
+       "Cash is always free, unlike any purchase.": "least-payment-is-enough",
+       "The bank adds the sum to the card's limit.": "limit-is-money"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“My limit is 2,000, so I have 2,000 dollars.”",
+      "a": "a limit and own money",
+      "no": {
+       "dollars and cents": "goes-by-the-month",
+       "the bank and the shop": "goes-by-the-month"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I paid the 25 the bill asks for, so I owe nothing.” The bill was 800.",
+      "a": "The rest is still owed, with interest.",
+      "no": {
+       "The rest is canceled for good payers.": "least-payment-is-enough",
+       "Nothing is due until next year.": "least-payment-is-enough"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Kai pays his whole card bill by each due date.",
+      "a": "no interest at all",
+      "no": {
+       "interest for a whole year": "least-payment-is-enough",
+       "the least payment on top": "least-payment-is-enough"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Cards are bad and loans are good.”",
+      "a": "What is it for, and for how long?",
+      "no": {
+       "Which one do good people use?": "one-form-is-better",
+       "Which one is made of plastic?": "one-form-is-better"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A roof costs 9,000 and will last 30 years.",
+      "a": "an installment loan over some years",
+      "no": {
+       "a card with a high limit": "one-form-is-better",
+       "both do so in the same way": "one-form-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A shop has thin months and good months; costs come each week.",
+      "a": "a line that is used and repaid",
+      "no": {
+       "a new five-year loan each week": "one-form-is-better",
+       "a home loan": "one-form-is-better"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The least payment falls each month, so I am nearly done.”",
+      "a": "It is a share of what is owed.",
+      "no": {
+       "The bank gives a present each month.": "least-payment-is-enough",
+       "The rate falls with it, by law.": "least-payment-is-enough"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two cards. A: limit 500, owed 400. B: limit 4,000, owed 800.",
+      "a": "A, with 80% of its limit used",
+      "no": {
+       "B, with 800 dollars": "limit-is-money",
+       "both alike, one bill each": "limit-is-money"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ella has two cards. The limits together are 3,000, and she owes 300 in all. She closes the card on which she owes nothing. Limit left: 1,000.",
+      "a": "It goes from 10% to 30%.",
+      "no": {
+       "It goes from 30% to 10%.": "limit-is-money",
+       "It stays at 300.": "limit-is-money"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“A car loan has no limit, so its share in use is 100%.”",
+      "a": "The share is about revolving credit.",
+      "no": {
+       "Cars have a limit of speed.": "limit-is-money",
+       "It should be 50% for cars.": "limit-is-money"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "0% for a year, then 26%. Rui buys for 600 and pays 30 a month.",
+      "a": "240 dollars",
+      "no": {
+       "nothing, a year is over": "least-payment-is-enough",
+       "600 dollars": "goes-by-the-month"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The payment is only 60 a month!”",
+      "a": "for how many months",
+      "no": {
+       "that 60 is an even number": "goes-by-the-month",
+       "the name of the month": "goes-by-the-month"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Interest this month: 18 dollars. Payment: 20.",
+      "a": "by 2 dollars",
+      "no": {
+       "by 20 dollars": "least-payment-is-enough",
+       "by 38 dollars": "least-payment-is-enough"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Interest this month: 30. Payment: 25. No new purchases.",
+      "a": "The debt grows.",
+      "no": {
+       "The debt falls slowly.": "least-payment-is-enough",
+       "The debt stays the same.": "least-payment-is-enough"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“I repaid half of my car loan, so I can borrow that half again.”",
+      "a": "a revolving one",
+      "no": {
+       "each loan does, after half the time": "limit-is-money",
+       "none in the world": "one-form-is-better"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Below 30% of the limit, says a website, and the score is perfect.",
+      "a": "Lower is usually better; no line makes it perfect.",
+      "no": {
+       "Exactly 30% gives the best score there is.": "one-form-is-better",
+       "The share has nothing to do with it.": "one-form-is-better"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ida has never borrowed. “Then my score must be the best.”",
+      "a": "There may be no score yet.",
+      "no": {
+       "It is 100 points, as in school.": "one-form-is-better",
+       "It is the worst that exists.": "one-form-is-better"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A store offers 15% off today for opening its card.",
+      "a": "the rate, and whether all can be paid at once",
+      "no": {
+       "only the 15%": "goes-by-the-month",
+       "only how the card looks": "goes-by-the-month"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two loans for the same bike: 10 payments of 62, or 20 of 34.",
+      "a": "the 20 payments, by 60",
+      "no": {
+       "the 10 payments, by 28": "goes-by-the-month",
+       "the 10 payments, by 60": "goes-by-the-month"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A line of credit on the house for a vacation.",
+      "a": "the house",
+      "no": {
+       "the vacation": "one-form-is-better",
+       "nothing, it is revolving": "one-form-is-better"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The bill comes on the 5th, due on the 28th. Nils pays on the 2nd of the next month.",
+      "a": "a fee, and interest",
+      "no": {
+       "nothing, it is the same season": "least-payment-is-enough",
+       "a larger limit": "limit-is-money"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“If I pay more than the set sum on my loan, the money is lost.”",
+      "a": "Less is owed, so less interest comes.",
+      "no": {
+       "It goes to other customers.": "goes-by-the-month",
+       "The rate goes up as a punishment.": "goes-by-the-month"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-form-for-what",
+   "can": "fit",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the Okoro family needs a new heating system: 4,800 dollars, once",
+      "k": "one sum, long use: set payments with an end; 24 times 215 is 5,160, so 360 of cost"
+     },
+     {
+      "c": "June sells kites; each spring she buys cloth for 600 and gets it back by August",
+      "k": "comes and goes each year: a line that is used and repaid; if repaid in four months at 1.5% a month, about 36 at most"
+     },
+     {
+      "c": "Amir needs a coat for 90 dollars and gets paid in ten days",
+      "k": "a card, if all is paid by the due date: usually no interest; or wait ten days"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented purpose: {c}\nform A: 24 set payments, for 4,800 dollars 215 each\nform B: a line of credit, 1.5% a month on what is owed",
+   "ask": "write how long the thing will be of use, and how often the need comes | choose A, B, or neither, and write two reasons | work out what it costs | write what could go wrong: a month without pay | write one question for the lender | compare: {k}",
+   "watch": [
+    {
+     "see": "you chose by the smaller payment",
+     "means": "it hides how long it runs",
+     "next": "work out all payments together"
+    },
+    {
+     "see": "you did not think of neither",
+     "means": "waiting or saving is a choice too",
+     "next": "what would waiting cost?"
+    },
+    {
+     "see": "you wrote that one form is always better",
+     "means": "purposes differ",
+     "next": "find a case for the other one"
+    },
+    {
+     "see": "your sum and the one on the card differ",
+     "means": "you may have counted another time",
+     "next": "write down for how many months"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "security, fixed or variable": "debt-classification-and-characteristics",
+  "whether to close a card": "it depends on fees and habits; both sides are named",
+  "which card or lender": "no advice"
+ },
+ "sources": [
+  "https://www.fdic.gov/consumer-resource-center/loans",
+  "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-and-keep-a-good-credit-score-en-318/"
+ ],
+ "lines": {
+  "setendoropenen": "which form of credit does this describe?",
+  "setendoropenen.i": "one sum, set payments, and an end",
+  "setendoropenen.r": "a limit that can be used again and again",
+  "setendoropenen.b": "it holds for each kind of borrowing",
+  "whatthemonthdo.i1": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i1.why": "1% of 2,300 is 23",
+  "whatthemonthdo.i2": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i2.why": "1% of 400 is 4",
+  "whatthemonthdo.i3": "How many dollars are owed afterward?",
+  "whatthemonthdo.i3.why": "1% of 1,000 is 10; 1,000 plus 10 less 200 is 810",
+  "whatthemonthdo.i4": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i4.why": "2.5% of 1,200 is 30",
+  "whatthemonthdo.i5": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i5.why": "14 of the 190 are interest; 176 make the debt smaller",
+  "whatthemonthdo.i6": "How many dollars are owed afterward?",
+  "whatthemonthdo.i6.why": "2% of 2,700 is 54; 2,700 plus 54 less 200 is 2,554",
+  "whatthemonthdo.i7": "How many dollars are owed afterward?",
+  "whatthemonthdo.i7.why": "2% of 500 is 10; 500 plus 10 less 180 is 330",
+  "whatthemonthdo.i8": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i8.why": "2.5% of 600 is 15",
+  "whatthemonthdo.i9": "How many dollars are owed afterward?",
+  "whatthemonthdo.i9.why": "2% of 400 is 8; 400 plus 8 less 190 is 218",
+  "whatthemonthdo.i10": "How many dollars are owed afterward?",
+  "whatthemonthdo.i10.why": "1.5% of 1,400 is 21; 1,400 plus 21 less 220 is 1,201",
+  "whatthemonthdo.i11": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i11.why": "30 of the 80 are interest; 50 make the debt smaller",
+  "whatthemonthdo.i12": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i12.why": "1.5% of 1,000 is 15",
+  "whatthemonthdo.i13": "How many dollars are owed afterward?",
+  "whatthemonthdo.i13.why": "2% of 1,100 is 22; 1,100 plus 22 less 30 is 1,092",
+  "whatthemonthdo.i14": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i14.why": "2.5% of 1,800 is 45",
+  "whatthemonthdo.i15": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i15.why": "2% of 1,400 is 28",
+  "whatthemonthdo.i16": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i16.why": "52 of the 140 are interest; 88 make the debt smaller",
+  "whatthemonthdo.i17": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i17.why": "7 of the 170 are interest; 163 make the debt smaller",
+  "whatthemonthdo.i18": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i18.why": "2% of 2,000 is 40",
+  "whatthemonthdo.i19": "How many dollars are owed afterward?",
+  "whatthemonthdo.i19.why": "1% of 1,400 is 14; 1,400 plus 14 less 20 is 1,394",
+  "whatthemonthdo.i20": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i20.why": "1% of 1,400 is 14",
+  "whatthemonthdo.i21": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i21.why": "1.5% of 1,800 is 27",
+  "whatthemonthdo.i22": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i22.why": "1.5% of 2,600 is 39",
+  "whatthemonthdo.i23": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i23.why": "55 of the 170 are interest; 115 make the debt smaller",
+  "whatthemonthdo.i24": "How many dollars are owed afterward?",
+  "whatthemonthdo.i24.why": "1.5% of 3,000 is 45; 3,000 plus 45 less 110 is 2,935",
+  "whatthemonthdo.i25": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i25.why": "8 of the 150 are interest; 142 make the debt smaller",
+  "whatthemonthdo.i26": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i26.why": "19 of the 160 are interest; 141 make the debt smaller",
+  "whatthemonthdo.i27": "How many dollars are owed afterward?",
+  "whatthemonthdo.i27.why": "1% of 2,200 is 22; 2,200 plus 22 less 200 is 2,022",
+  "whatthemonthdo.i28": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i28.why": "1.5% of 1,000 is 15",
+  "whatthemonthdo.i29": "How many dollars are owed afterward?",
+  "whatthemonthdo.i29.why": "2% of 1,000 is 20; 1,000 plus 20 less 200 is 820",
+  "whatthemonthdo.i30": "How many dollars are owed afterward?",
+  "whatthemonthdo.i30.why": "1% of 1,300 is 13; 1,300 plus 13 less 130 is 1,183",
+  "whatthemonthdo.i31": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i31.why": "30 of the 200 are interest; 170 make the debt smaller",
+  "whatthemonthdo.i32": "How many dollars are owed afterward?",
+  "whatthemonthdo.i32.why": "2% of 1,100 is 22; 1,100 plus 22 less 40 is 1,082",
+  "whatthemonthdo.i33": "How many dollars are owed afterward?",
+  "whatthemonthdo.i33.why": "2.5% of 2,000 is 50; 2,000 plus 50 less 160 is 1,890",
+  "whatthemonthdo.i34": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i34.why": "3 of the 90 are interest; 87 make the debt smaller",
+  "whatthemonthdo.i35": "How many dollars are owed afterward?",
+  "whatthemonthdo.i35.why": "2% of 300 is 6; 300 plus 6 less 180 is 126",
+  "whatthemonthdo.i36": "How many dollars are owed afterward?",
+  "whatthemonthdo.i36.why": "2% of 2,300 is 46; 2,300 plus 46 less 210 is 2,136",
+  "whatthemonthdo.i37": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i37.why": "1% of 2,800 is 28",
+  "whatthemonthdo.i38": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i38.why": "25 of the 60 are interest; 35 make the debt smaller",
+  "whatthemonthdo.i39": "How many dollars of interest come in one month?",
+  "whatthemonthdo.i39.why": "2% of 1,500 is 30",
+  "whatthemonthdo.i40": "By how many dollars does the debt fall?",
+  "whatthemonthdo.i40.why": "48 of the 240 are interest; 192 make the debt smaller",
+  "whatthemonthdo.i41": "How many dollars are owed afterward?",
+  "whatthemonthdo.i41.why": "2% of 1,100 is 22; 1,100 plus 22 less 130 is 992",
+  "whatthemonthdo.i42": "How many dollars are owed afterward?",
+  "whatthemonthdo.i42.why": "2% of 500 is 10; 500 plus 10 less 40 is 470",
+  "whereistheslip.i1": "Who owes the bank the 300?",
+  "whereistheslip.i1.why": "the contract is between the bank and the holder",
+  "whereistheslip.i2": "What is usually different here?",
+  "whereistheslip.i2.why": "the days without interest usually hold for purchases only",
+  "whereistheslip.i3": "What is mixed up?",
+  "whereistheslip.i3.why": "the limit says how much may be borrowed",
+  "whereistheslip.i4": "What is true?",
+  "whereistheslip.i4.why": "25 is the least that must be paid, not the whole",
+  "whereistheslip.i5": "What does he usually pay for his purchases beyond the price?",
+  "whereistheslip.i5.why": "for purchases there is usually no interest if all is paid on time; cash advances are different",
+  "whereistheslip.i6": "Which question helps more?",
+  "whereistheslip.i6.why": "each form fits another purpose",
+  "whereistheslip.i7": "Which form gives an end date and a set payment?",
+  "whereistheslip.i7.why": "with a card the time is open, and the rate can change",
+  "whereistheslip.i8": "What fits this pattern?",
+  "whereistheslip.i8.why": "the need comes and goes, and so does the debt",
+  "whereistheslip.i9": "Why does it fall?",
+  "whereistheslip.i9.why": "smaller payments make the end come later",
+  "whereistheslip.i10": "On which one is more of the limit in use?",
+  "whereistheslip.i10.why": "400 of 500 is 80%; 800 of 4,000 is 20%",
+  "whereistheslip.i11": "What happens to the share in use?",
+  "whereistheslip.i11.why": "the same 300, a smaller limit; there can still be good reasons to close a card, such as a yearly fee",
+  "whereistheslip.i12": "What is off?",
+  "whereistheslip.i12.why": "with an installment loan one looks at how much is left to pay",
+  "whereistheslip.i13": "What is still owed when the 26% begin?",
+  "whereistheslip.i13.why": "12 times 30 is 360; 600 less 360 is 240",
+  "whereistheslip.i14": "What is not said?",
+  "whereistheslip.i14.why": "60 for 12 months or for 60 months: that is 720 or 3,600",
+  "whereistheslip.i15": "How fast does the debt fall?",
+  "whereistheslip.i15.why": "only what is above the interest counts",
+  "whereistheslip.i16": "What happens?",
+  "whereistheslip.i16.why": "5 more are owed than before",
+  "whereistheslip.i17": "Which form would allow that?",
+  "whereistheslip.i17.why": "an installment loan is paid out once",
+  "whereistheslip.i18": "What is more exact?",
+  "whereistheslip.i18.why": "the score hangs on several things, paying on time above all",
+  "whereistheslip.i19": "What is more likely?",
+  "whereistheslip.i19.why": "without a record there is nothing to work out; that is no bad mark",
+  "whereistheslip.i20": "What should be known before?",
+  "whereistheslip.i20.why": "15% off 100 saves 15; at 30% a year, 100 dollars owed for a year cost about twice as much",
+  "whereistheslip.i21": "Which one costs more?",
+  "whereistheslip.i21.why": "620 against 680",
+  "whereistheslip.i22": "What stands behind it?",
+  "whereistheslip.i22.why": "revolving does not mean unsecured",
+  "whereistheslip.i23": "What can follow?",
+  "whereistheslip.i23.why": "the due date counts; a few days can cost money",
+  "whereistheslip.i24": "What is usually true?",
+  "whereistheslip.i24.why": "some loans charge a fee for it; look into the contract"
+ }
+}

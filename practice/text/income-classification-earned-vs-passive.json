@@ -1,0 +1,255 @@
+{
+ "title": "Where income comes from",
+ "intro": "You are learning three kinds of income in the United States tax rules. The kind decides which taxes fall on it.",
+ "errors": {
+  "whichkindofinc-as-e": {
+   "means": "You may go by the size or by who pays.",
+   "next": "Did the person work for exactly this money?"
+  },
+  "whichkindofinc-as-o": {
+   "means": "You may put here whatever is not a wage.",
+   "next": "Does it come from savings, shares or bonds?"
+  },
+  "whichkindofinc-as-p": {
+   "means": "You may think that passive means without any work.",
+   "next": "Is it rent, or a business run by others?"
+  },
+  "whichkindofinc-as-n": {
+   "means": "You may think that only pay for work is income.",
+   "next": "Did the person get richer by work, investment or rent?"
+  },
+  "adds-another-kind": {
+   "means": "You may have sorted by who pays.",
+   "next": "Name the kind of each line first."
+  },
+  "leaves-one-out": {
+   "means": "You may have stopped at the first.",
+   "next": "Go through every line."
+  },
+  "all-together": {
+   "means": "You may have passed over the kind.",
+   "next": "Only the kind that is asked for."
+  },
+  "sale-price-as-gain": {
+   "means": "You may have missed what it cost.",
+   "next": "Sale less cost."
+  },
+  "one-half-only": {
+   "means": "You may have forgotten the other half.",
+   "next": "Worker and employer each pay 7.65%."
+  },
+  "tax-on-all": {
+   "means": "You may have missed that the tax falls on wages.",
+   "next": "Only the earned part."
+  },
+  "goes-by-the-word": {
+   "means": "The word may mislead you.",
+   "next": "It is a word of the tax rules."
+  },
+  "one-is-better": {
+   "means": "Much advice on the web may suggest this.",
+   "next": "The kind says how it is taxed, not what it is worth."
+  },
+  "goes-by-the-payer": {
+   "means": "You may look at the sender.",
+   "next": "What is it paid for?"
+  },
+  "all-taxed-alike": {
+   "means": "You may have heard of one rate.",
+   "next": "The kind decides which rules hold."
+  }
+ },
+ "tasks": {
+  "which-kind-of-income": {
+   "title": "Which kind of income?",
+   "about": "This checks that you can tell earned, portfolio and passive income apart."
+  },
+  "add-up-one-kind": {
+   "title": "Add up one kind",
+   "about": "This checks that you can add up each kind and work out gains and payroll tax."
+  },
+  "find-the-slip-about-income": {
+   "title": "Find the slip",
+   "about": "This checks that you can find the slip in a claim about income."
+  },
+  "one-year-three-columns": {
+   "title": "One year, three columns",
+   "materials": "Paper and pencil.",
+   "setup": "A year of an invented person:\n{w}",
+   "say": "1. Draw three columns, and a place for what fits nowhere.\n2. Sort each line and add up.\n3. Compare:\n{k}\n4. Beside each column, write what it hangs on: work, money, or a thing that is let.\n5. Now this happens:\n{e}\nWhat changes, and what stays?\n6. Tell a friend what “passive” means here, and what it does not.",
+   "watch": [
+    {
+     "see": "If interest stands under passive:",
+     "means": "Many people talk that way.",
+     "next": "In the US tax rules it is portfolio income."
+    },
+    {
+     "see": "If the sale stands there in full:",
+     "means": "Only the gain counts.",
+     "next": "Take off what it had cost."
+    },
+    {
+     "see": "If the loan or the gift is in a column:",
+     "means": "Money came in, but not by work, investment or rent.",
+     "next": "Move it out."
+    },
+    {
+     "see": "If you wrote that one person has done better:",
+     "means": "The table does not say that.",
+     "next": "Write what each income hangs on."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Noor: wages 24,000; interest 60; lets a garage for 900 after costs; a gift of 100": "Noor: wages 24,000.\nInterest 60.\nLets a garage for 900 after costs.\nA gift of 100.",
+    "earned 24,000; portfolio 60; passive 900; the gift belongs nowhere": "Earned 24,000.\nPortfolio 60.\nPassive 900.\nThe gift belongs nowhere.",
+    "Noor falls ill and cannot work for half a year": "Noor falls ill and cannot work for half a year.",
+    "Gus: works as a painter with his own firm, profit 31,000; dividends 400; a bank loan of 5,000": "Gus: works as a painter with his own firm, profit 31,000.\nDividends 400.\nA bank loan of 5,000.",
+    "earned 31,000; portfolio 400; passive 0; the loan belongs nowhere": "Earned 31,000.\nPortfolio 400.\nPassive 0.\nThe loan belongs nowhere.",
+    "the company behind the shares pays no dividend": "The company behind the shares pays no dividend.",
+    "Etta, 71: rent from an apartment 7,200 after costs; interest 350; sold shares for 1,500 that had cost 1,100; tutoring 600": "Etta, 71: rent from an apartment 7,200 after costs.\nInterest 350.\nSold shares for 1,500 that had cost 1,100.\nTutoring 600.",
+    "earned 600; portfolio 350 and 400, so 750; passive 7,200": "Earned 600.\nPortfolio 350 and 400, so 750.\nPassive 7,200.",
+    "the apartment stands empty for four months": "The apartment stands empty for four months."
+   }
+  }
+ },
+ "lines": {
+  "whichkindofinc": "Which kind of income is this under US tax rules? Tap one. Then tap the check mark.",
+  "whichkindofinc.e": "It is pay for work the person did.",
+  "whichkindofinc.o": "It comes from money that is lent or invested: interest, dividends, a gain on a sale.",
+  "whichkindofinc.p": "It is rent, or profit from a business in which the person does not really take part.",
+  "whichkindofinc.n": "It is a gift, borrowed or moved money, or money given back.",
+  "adduponekind.i1": "How many dollars are earned income? Tap one. Then tap the check mark.",
+  "adduponekind.i1.why": "Wages and tips: 11,800 and 1,500 are 13,300.",
+  "adduponekind.i2": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i2.why": "660 less 620 is 40.\n40 plus 20 is 60.",
+  "adduponekind.i3": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i3.why": "7.65% of 20,000 is 1,530.\nThe interest is not part of it.",
+  "adduponekind.i4": "How many dollars are earned income? Tap one. Then tap the check mark.",
+  "adduponekind.i4.why": "Wages and tips: 21,800 and 600 are 22,400.",
+  "adduponekind.i5": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i5.why": "910 less 720 is 190.\n190 plus 35 is 225.",
+  "adduponekind.i6": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i6.why": "7.65% of 10,000 is 765.\nThe interest is not part of it.",
+  "adduponekind.i7": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i7.why": "Interest and dividends: 70 and 240 are 310.",
+  "adduponekind.i8": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i8.why": "920 less 720 is 200.\n200 plus 40 is 240.",
+  "adduponekind.i9": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i9.why": "7.65% of 30,000 is 2,295.\nThe interest is not part of it.",
+  "adduponekind.i10": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i10.why": "Interest and dividends: 170 and 60 are 230.",
+  "adduponekind.i11": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i11.why": "800 less 660 is 140.\n140 plus 45 is 185.",
+  "adduponekind.i12": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i12.why": "7.65% of 8,000 is 612.\nThe interest is not part of it.",
+  "adduponekind.i13": "How many dollars are earned income? Tap one. Then tap the check mark.",
+  "adduponekind.i13.why": "Wages and tips: 20,400 and 800 are 21,200.",
+  "adduponekind.i14": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i14.why": "870 less 680 is 190.\n190 plus 35 is 225.",
+  "adduponekind.i15": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i15.why": "7.65% of 8,000 is 612.\nThe interest is not part of it.",
+  "adduponekind.i16": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i16.why": "Interest and dividends: 290 and 340 are 630.",
+  "adduponekind.i17": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i17.why": "770 less 700 is 70.\n70 plus 45 is 115.",
+  "adduponekind.i18": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i18.why": "7.65% of 4,000 is 306.\nThe interest is not part of it.",
+  "adduponekind.i19": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i19.why": "Interest and dividends: 70 and 250 are 320.",
+  "adduponekind.i20": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i20.why": "560 less 540 is 20.\n20 plus 5 is 25.",
+  "adduponekind.i21": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i21.why": "7.65% of 12,000 is 918.\nThe interest is not part of it.",
+  "adduponekind.i22": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i22.why": "Interest and dividends: 210 and 30 are 240.",
+  "adduponekind.i23": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i23.why": "560 less 520 is 40.\n40 plus 35 is 75.",
+  "adduponekind.i24": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i24.why": "7.65% of 30,000 is 2,295.\nThe interest is not part of it.",
+  "adduponekind.i25": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i25.why": "Interest and dividends: 50 and 280 are 330.",
+  "adduponekind.i26": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i26.why": "300 less 240 is 60.\n60 plus 30 is 90.",
+  "adduponekind.i27": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i27.why": "7.65% of 4,000 is 306.\nThe interest is not part of it.",
+  "adduponekind.i28": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i28.why": "Interest and dividends: 70 and 300 are 370.",
+  "adduponekind.i29": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i29.why": "840 less 680 is 160.\n160 plus 5 is 165.",
+  "adduponekind.i30": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i30.why": "7.65% of 10,000 is 765.\nThe interest is not part of it.",
+  "adduponekind.i31": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i31.why": "Interest and dividends: 140 and 120 are 260.",
+  "adduponekind.i32": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i32.why": "160 less 120 is 40.\n40 plus 25 is 65.",
+  "adduponekind.i33": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i33.why": "7.65% of 6,000 is 459.\nThe interest is not part of it.",
+  "adduponekind.i34": "How many dollars are portfolio income? Tap one. Then tap the check mark.",
+  "adduponekind.i34.why": "Interest and dividends: 190 and 150 are 340.",
+  "adduponekind.i35": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i35.why": "850 less 740 is 110.\n110 plus 20 is 130.",
+  "adduponekind.i36": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i36.why": "7.65% of 20,000 is 1,530.\nThe interest is not part of it.",
+  "adduponekind.i37": "How many dollars are earned income? Tap one. Then tap the check mark.",
+  "adduponekind.i37.why": "Wages and tips: 19,700 and 800 are 20,500.",
+  "adduponekind.i38": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i38.why": "490 less 360 is 130.\n130 plus 15 is 145.",
+  "adduponekind.i39": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i39.why": "7.65% of 4,000 is 306.\nThe interest is not part of it.",
+  "adduponekind.i40": "How many dollars are earned income? Tap one. Then tap the check mark.",
+  "adduponekind.i40.why": "Wages and tips: 15,700 and 950 are 16,650.",
+  "adduponekind.i41": "How many dollars of portfolio income is that in all? Tap one. Then tap the check mark.",
+  "adduponekind.i41.why": "800 less 740 is 60.\n60 plus 45 is 105.",
+  "adduponekind.i42": "How many dollars is that? Tap one. Then tap the check mark.",
+  "adduponekind.i42.why": "7.65% of 2,000 is 153.\nThe interest is not part of it.",
+  "findtheslipabo.i1": "Why are they earned income? Tap one. Then tap the check mark.",
+  "findtheslipabo.i1.why": "A guest gives them for service, and in the US they have to be reported.",
+  "findtheslipabo.i2": "How much of it is income? Tap one. Then tap the check mark.",
+  "findtheslipabo.i2.why": "The 1,000 were his before.\nThe 50 are interest.",
+  "findtheslipabo.i3": "What is mixed up? Tap one. Then tap the check mark.",
+  "findtheslipabo.i3.why": "Leaks, repairs and papers are work. The tax rules call it passive all the same.",
+  "findtheslipabo.i4": "Choose its word. Tap one. Then tap the check mark.",
+  "findtheslipabo.i4.why": "In everyday talk it is often called passive. The rules have a group of its own.",
+  "findtheslipabo.i5": "What decides? Tap one. Then tap the check mark.",
+  "findtheslipabo.i5.why": "The way of paying changes nothing.",
+  "findtheslipabo.i6": "What makes this hard to sort? Tap one. Then tap the check mark.",
+  "findtheslipabo.i6.why": "Writing was work. How royalties are taxed depends on the case, so ask.",
+  "findtheslipabo.i7": "What is left out? Tap one. Then tap the check mark.",
+  "findtheslipabo.i7.why": "The 90,000 could have done something else, and the apartment can stand empty.",
+  "findtheslipabo.i8": "Who pays Social Security tax on it? Tap one. Then tap the check mark.",
+  "findtheslipabo.i8.why": "This tax falls on pay for work.",
+  "findtheslipabo.i9": "What is wrong with this? Tap one. Then tap the check mark.",
+  "findtheslipabo.i9.why": "Most people live from pay for work. The words only sort.",
+  "findtheslipabo.i10": "Is her profit passive? Tap one. Then tap the check mark.",
+  "findtheslipabo.i10.why": "Passive is a business in which one does not really take part.",
+  "findtheslipabo.i11": "What is it? Tap one. Then tap the check mark.",
+  "findtheslipabo.i11.why": "The bank uses his money and pays for it.",
+  "findtheslipabo.i12": "Why does the time matter in the US? Tap one. Then tap the check mark.",
+  "findtheslipabo.i12.why": "Up to one year the usual rates hold. After that there are special ones.",
+  "findtheslipabo.i13": "Which question decides? Tap one. Then tap the check mark.",
+  "findtheslipabo.i13.why": "Pay for work is earned. A present is not.",
+  "findtheslipabo.i14": "What happened in truth? Tap one. Then tap the check mark.",
+  "findtheslipabo.i14.why": "The money only changed its place.",
+  "findtheslipabo.i15": "Which question is best? Tap one. Then tap the check mark.",
+  "findtheslipabo.i15.why": "Such promises often sell a course. Income from investment needs money first, and can fall.",
+  "findtheslipabo.i16": "How many kinds are that? Tap one. Then tap the check mark.",
+  "findtheslipabo.i16.why": "What counts is what it is paid for.",
+  "findtheslipabo.i17": "What does this show? Tap one. Then tap the check mark.",
+  "findtheslipabo.i17.why": "The costs come off, and what is left can be a loss.",
+  "findtheslipabo.i18": "What is true? Tap one. Then tap the check mark.",
+  "findtheslipabo.i18.why": "A company can cut its dividend. A job can end.",
+  "findtheslipabo.i19": "For which kind is that least true? Tap one. Then tap the check mark.",
+  "findtheslipabo.i19.why": "For work one needs time and skill. For interest one needs savings.",
+  "findtheslipabo.i20": "What stops and what goes on? Tap one. Then tap the check mark.",
+  "findtheslipabo.i20.why": "This is the real difference in life: one hangs on working, the other on having saved.",
+  "findtheslipabo.i21": "What is right in the US? Tap one. Then tap the check mark.",
+  "findtheslipabo.i21.why": "Social Security tax on wages, special rates for long gains, own rules for rent.",
+  "findtheslipabo.i22": "What is right? Tap one. Then tap the check mark.",
+  "findtheslipabo.i22.why": "30,000 of 30,200 come from work.",
+  "findtheslipabo.i23": "Why should they ask a tax adviser? Tap one. Then tap the check mark.",
+  "findtheslipabo.i23.why": "Rent usually counts as passive, but there are exceptions for people in that trade.",
+  "findtheslipabo.i24": "What was it? Tap one. Then tap the check mark.",
+  "findtheslipabo.i24.why": "A gain is the sale less what it cost."
+ }
+}

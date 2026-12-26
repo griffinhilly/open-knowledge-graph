@@ -21,61 +21,75 @@ status: validated
 # Voice Spacing Rules and Register Management
 
 ## Core Idea
-Voice spacing determines the distance between adjacent voices in four-part writing: maximum of an octave between soprano-alto and alto-tenor, and any distance between tenor-bass. Proper spacing prevents gaps, maintains voice independence, and creates balanced harmony. Register placement affects both the sound quality and the voice leading possibilities of harmonic progressions.
+These are rules of one style: European four-part choral writing, above all of the time of J. S. Bach, who died in 1750. Other music does other things on purpose. Its four voices, from the top, are soprano, alto, tenor and bass. Soprano and alto, and alto and tenor, stay at most an octave apart, while tenor and bass may be wider. In close position the upper three lie within an octave; in open position they are spread wider. The aim is that the upper voices sound as one group and low notes do not get thick.
 
 ## How It's Best Learned
-Study existing four-part chorales and identify spacing between consecutive voices. Practice voicing the same chord in different spacings to hear the difference in texture and balance. Start with root position triads, then apply to inversions.
+You can do this alone or with any partner.
+
+1. Write the numbers with the letters. C4 is middle C, and C5 is an octave higher.
+2. Take C major: bass C3, tenor G3, alto E4, soprano C5.
+3. Count the upper gaps in half steps: soprano to alto 8, alto to tenor 9. Both are up to 12, so they are fine.
+4. Move the soprano to G5. Now the gap is 15, too wide for this style.
+5. Move the alto up to C5. The gaps are 7 and 17, so the other one is too wide. Move the tenor to G4 too: 7 and 5.
+6. The gap above the bass may be wide.
+
+Paper strips on a ladder of notes do all this without sound.
+
+If you are stuck, count half steps, or compare letter and number.
 
 ## Common Misconceptions
-- Believing that outer voices can be any distance apart (tenor-bass separation follows different rules than inner voices). 
-- Thinking that exceeding the spacing limits always creates poor voice leading (texture and style can justify exceptions). 
-- Assuming soprano-alto spacing is the same as other adjacent voice pairs.
+- “All neighbors must stay within an octave.” Tenor and bass may be wider.
+- “Open or close: one is correct.” Both are used.
+- “A wide gap is an error in all music.” It is outside this style. Elsewhere it can be the wanted sound.
+- To judge close position, cover the bass. Only the upper three voices count.
 
 ## Questions
 
 ```yaml
-- question: "In a four-part chord, the alto voice is placed on middle C (C4). According to spacing rules, what is the highest note the soprano can be placed on?"
+- question: "Bach-chorale style: the alto sings C4. What is the highest note the soprano may sing?"
   type: multiple-choice
-  options:
-    - "G4 — soprano must stay within a fifth of alto"
-    - "C5 — soprano can be at most an octave above alto"
-    - "E5 — soprano can go up to a tenth above alto for an open texture"
-    - "Any note — spacing rules only apply to the tenor-bass pair"
+  options: ["G4", "C5", "E5", "G5"]
   answer: 1
-  explanation: "The rule for adjacent upper voices — soprano-alto and alto-tenor — is a maximum of one octave. If alto is on C4, soprano cannot exceed C5 without violating the spacing rule. Option C (E5) would place soprano a tenth above alto — an octave plus a third — exceeding the limit. Option D inverts the actual rule: it is the tenor-bass pair that is exempt from the one-octave limit, not the upper voices."
+  explanation: "Soprano and alto stay within an octave in this style. C4 to C5 is just that. E5 and G5 lie beyond it."
 
-- question: "Why is the tenor-bass interval allowed to exceed an octave while the soprano-alto and alto-tenor intervals must stay within an octave?"
+- question: "In this style, which two neighbors may be more than an octave apart?"
   type: multiple-choice
-  options:
-    - "Because tenors and basses are stronger singers who can project across larger intervals"
-    - "Because the bass functions as a harmonic root and benefits from distance to provide a stable foundation"
-    - "Because low pitches have densely overlapping overtones, so close intervals in the bass sound muddy — wider spacing is acoustically cleaner"
-    - "Because the soprano-alto register carries the melody and requires tighter coordination between those voices"
-  answer: 2
-  explanation: "The acoustic reason is overtone density. In low registers, the overtone series of adjacent pitches overlap heavily, making close intervals sound thick and indistinct — what musicians call 'muddy.' Wider spacing in the bass avoids this. In higher registers, partials are farther apart relative to pitch height, so tighter intervals can be used without the same problem. This is why tenor-bass can span any distance while upper voice pairs must stay within an octave."
+  options: ["Soprano and alto", "Alto and tenor", "None of them", "Tenor and bass"]
+  answer: 3
+  explanation: "The gap above the bass is free. One reason: notes that lie close together sound thick when they are low."
 
-- question: "In four-part writing, all adjacent voice pairs — including tenor and bass — must stay within an octave of each other."
-  type: true-false
-  answer: false
-  explanation: "The one-octave limit applies only to adjacent upper voice pairs: soprano-alto and alto-tenor. The tenor-bass interval can be any distance. This asymmetric rule exists because of the acoustic behavior of low registers: close intervals there sound muddy due to overlapping overtones, so wider tenor-bass spacing is acoustically preferable and not constrained by the upper-voice rule."
-
-- question: "Close position and open position are both valid ways to voice four-part chords; the choice depends on texture, register, and voice-leading needs rather than one being inherently correct."
+- question: "Bass C3, tenor G4, alto C5, soprano E5 keeps the spacing rules of this style."
   type: true-false
   answer: true
-  explanation: "Close position (upper three voices within an octave) and open position (soprano and tenor more than an octave apart) are both legitimate. Bach chorales use both freely, choosing based on the melodic demands of individual voices, the register available, and the desired texture. Neither is required nor forbidden. The spacing rule (max one octave between adjacent upper voices) constrains certain voicings but still allows wide variation in texture within that constraint."
+  explanation: "Soprano to alto is 4 half steps, alto to tenor 5. Tenor to bass is 19, and that gap is free."
 
-- question: "Why do close intervals sound muddy when played in low registers but clear when played in high registers? What acoustic phenomenon explains this?"
+- question: "Both close and open position are allowed in this style."
+  type: true-false
+  answer: true
+  explanation: "In close position the upper three voices lie within an octave. In open position they are spread wider. Bach used both."
+
+- question: "Tenor G3, alto E4, soprano G5, bass C3: which gap breaks the rule of this style? Mend it with one move."
   type: short-answer
-  answer: "Low pitches have overtone series whose partials are closely spaced in absolute frequency, so the overtones of adjacent pitches overlap densely and interfere with each other, producing a thick, indistinct sound. High pitches have partials that are farther apart in absolute frequency, so adjacent pitches' overtone series do not overlap as much, allowing each pitch to be heard distinctly even when the written interval is small."
-  explanation: "This is why the spacing rules are grounded in acoustics, not arbitrary convention. You can verify this at a piano: play a major third in the lowest octave (muddy and unclear) versus the same interval in a high octave (bright and distinct). The rule that upper adjacent voices stay within an octave while tenor-bass can spread widely is a practical encoding of this acoustic principle into compositional practice."
+  answer: "Soprano to alto: E4 to G5 is 15 half steps. Move the soprano down to C5: then it is 8. Alto to tenor is 9."
+  explanation: "Another good move is soprano to G4, with 3 half steps."
 ```
 
 ## Explainer
 
-Four-part writing — soprano, alto, tenor, and bass — is the foundational texture of Western choral and harmonic music. When you write a chord for four voices, each note must be assigned to a voice, and the distribution of those notes across the register is called **spacing**. The rules of spacing aren't arbitrary conventions; they reflect the acoustic behavior of sound and the physical realities of human voices.
+These are rules of one style: European four-part choral writing, above all of the time of J. S. Bach, who died in 1750. Other music does other things on purpose.
 
-The core rule is this: adjacent upper voices — soprano to alto, and alto to tenor — should span no more than an octave. The lower pair, tenor to bass, can span any interval. The acoustic reason: in low registers, intervals that are close together sound muddy and indistinct because the overtone series of low pitches overlap densely. Upper voices in higher registers can be more tightly packed without muddiness because their partials are farther apart relative to their pitch height. You can hear this directly at a piano: play a major third clustered in the bottom octave, then play the same interval in the top octave. The low version sounds thick and unclear; the high version sounds bright and distinct.
+The four voices, from the top, are soprano, alto, tenor and bass. The ranges used here are these. Soprano goes from C4 to G5, and alto from G3 to D5. Tenor goes from C3 to G4, and bass from E2 to C4. C4 is middle C. Books differ by a note or two.
 
-**Close position** arranges the upper three voices (soprano, alto, tenor) within a single octave. **Open position** spreads them so that soprano and tenor are more than an octave apart, with gaps between adjacent voices. Neither is inherently preferable — each produces a different texture. Close position sounds compact and focused; open position sounds spacious and resonant. Bach chorales mix both freely, choosing based on melodic motion, voice-leading smoothness, and the register available to each voice. There is no rule requiring one type throughout a composition.
+There are two rules of spacing. Soprano and alto are at most an octave apart, which is 12 half steps. Alto and tenor are too. Between tenor and bass, more is allowed.
 
-**Register** is a separate dimension from spacing. Register refers to the overall pitch level of the chord: the same close-position voicing can be placed low, middle, or high on the staff, and the acoustic character changes significantly with each placement. A chord voiced entirely in the low register (all four parts below middle C) will sound dark and potentially congested even with correct spacing. The same chord in the middle register will sound balanced and clear. In the upper register it will sound bright and somewhat thin. The most acoustically balanced placement centers the harmony around middle C, with the soprano above and bass below — which is why that region dominates the majority of hymns, chorales, and instructional four-part writing.
+Here is one worked example in F major. You try bass F2, tenor C4, alto F4 and soprano A5. But A5 is above the soprano’s range. So take A4 instead. The gap from tenor to alto is 5 half steps, and from alto to soprano 4. Above the bass it is 19, which is fine. The upper three lie within an octave, so this is close position.
+
+Now open it. Take tenor A3, alto F4 and soprano C5. The upper gaps are 8 and 7. From tenor to soprano there are 15 half steps. That is open position.
+
+Why have such rules? The upper voices should sound as one group. Low notes that lie close together sound thick, partly because their overtones crowd together in the ear.
+
+Piano music, film music and rock often break these rules. They want another sound.
+
+When you check a chord, go in order. First see that each voice is inside its range. Then count from soprano to alto, and from alto to tenor. Last, decide whether the upper three are close or open.
+
+A rule is a tool. It tells you how to get one certain sound.

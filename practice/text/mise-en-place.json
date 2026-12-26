@@ -1,0 +1,184 @@
+{
+ "title": "Mise en place: all ready before the heat",
+ "intro": "You are learning to have everything read, measured and at hand before the heat goes on. That plan has a name: mise en place.",
+ "errors": {
+  "starts-the-heat-early": {
+   "means": "You may think that turning the heat on early saves time.",
+   "next": "Ask what is not cut yet."
+  },
+  "takes-cold-food-out-early": {
+   "means": "“All at hand” may sound like “all on the table.”",
+   "next": "Ask how long this food will stand out."
+  },
+  "thinks-it-is-only-speed": {
+   "means": "Cooks on TV are fast, so you may take this for a way to be faster.",
+   "next": "Ask when you can be interrupted, and when you cannot."
+  },
+  "wrong-order": {
+   "means": "Bowls look tidy in any order, so you may have lined them up without the recipe.",
+   "next": "Read the steps and number the bowls."
+  },
+  "waits-for-everything": {
+   "means": "The rule may sound stricter than it is.",
+   "next": "Ask whether this minute is calm or hot."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped from the last step to the first.",
+   "next": "Ask what must be there before anything else can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not what each one needs.",
+   "next": "Ask what the second step needs."
+  },
+  "wrong-hour": {
+   "means": "Your minutes may be right and the hour wrong, since a full hour lies in between.",
+   "next": "Go back to the full hour first."
+  },
+  "takes-the-smaller-from-the-larger": {
+   "means": "You may have taken the smaller minutes from the larger ones, as with plain numbers.",
+   "next": "An hour has 60 minutes, so go back in two steps."
+  },
+  "goes-the-wrong-way": {
+   "means": "Most time questions go forward, so you may have added.",
+   "next": "Go back: the start is earlier than the end."
+  }
+ },
+ "tasks": {
+  "before-during-after": {
+   "title": "Before, during or after?",
+   "about": "This checks that you can say when a job belongs: before, during or after the heat."
+  },
+  "line-them-up": {
+   "title": "Line them up",
+   "about": "This checks that you can put kitchen jobs in order."
+  },
+  "what-was-missed": {
+   "title": "What was missed?",
+   "about": "This checks that you can find what a plan has missed."
+  },
+  "when-do-we-start": {
+   "title": "When do we start?",
+   "about": "This checks that you can work out the time to start."
+  },
+  "set-the-stage": {
+   "title": "Set the stage",
+   "materials": "paper, scissors and a pencil",
+   "setup": "The job: {job}.",
+   "say": "Cut out paper circles as bowls and write one thing on each. Lay them in the order of use.\nThings that go in together share one circle.\nDraw a line. Left of it is what you can stop at any time. Right of it is what you cannot.\nLook for the trap: {trap}.\nThen close your eyes and play it through. Does your hand ever find nothing?",
+   "watch": [
+    {
+     "see": "If the line is far to the left:",
+     "means": "Much has to be done in a hurry.",
+     "next": "Think what you could move over."
+    },
+    {
+     "see": "If a circle has no place:",
+     "means": "Something is missing in the steps.",
+     "next": "Read them once more."
+    },
+    {
+     "see": "If the raw food lies next to the ready food:",
+     "means": "One drip is enough.",
+     "next": "Give the raw food a corner of its own."
+    },
+    {
+     "see": "If it runs through without a stop:",
+     "means": "The stage is set.",
+     "next": "Try it on a job of this week."
+    }
+   ],
+   "safety": "Use paper only.\nCooking is something to do with a grown-up in the kitchen. The grown-up does the work at the stove and with sharp knives."
+  }
+ },
+ "lines": {
+  "when": "A grown-up cooks a quick stir-fry. When is this job best done? Tap one. Then tap the check mark.",
+  "when.b": "it can be done in peace, and later there is no time",
+  "when.d": "it belongs to the food in the pan",
+  "when.a": "the food is done, and the heat is off",
+  "when.r1": "Surprises should come now.",
+  "when.r2": "Later it goes in with one move.",
+  "when.r3": "They need minutes, and the pan gives seconds.",
+  "when.r4": "Wet food makes hot oil spit.",
+  "when.r5": "The shop is far when the pan is hot.",
+  "when.r6": "It has to be there before it is needed.",
+  "when.r7": "Then the dish can still change.",
+  "when.r8": "It must not be the raw one.",
+  "when.r9": "Its parts go in together.",
+  "when.r10": "The bowls need room.",
+  "when.r11": "Nobody knocks it later.",
+  "when.r12": "Only the pan can tell when.",
+  "when.r13": "It tells how much water is left.",
+  "when.r14": "It burns if it goes in early.",
+  "when.r15": "It belongs in the hot pan.",
+  "when.r16": "An answer to what you see.",
+  "when.r17": "A pan that is on is never left alone.",
+  "when.r18": "It shows whether it is done.",
+  "when.r19": "There must be pieces in the pan first.",
+  "when.r20": "The others must know it now.",
+  "when.r21": "They lose their smell in the heat.",
+  "when.r22": "Burner off first, then serving.",
+  "when.r23": "Cold water in a hot pan spits.",
+  "when.r24": "Into the cold within 2 hours.",
+  "when.r25": "Now you have tasted it.",
+  "when.r26": "The fresh smell stays.",
+  "when.r27": "Nobody stands in the way of the pan.",
+  "when.r28": "A hot stove burns.",
+  "when.r29": "It is done and no longer too hot.",
+  "plan-day": "A home cook plans a new dish. What is the order? Tap them in order. Then tap the check mark.",
+  "plan-day.why": "Each step uses what the one before has found out.",
+  "raw-chicken": "A grown-up makes chicken and salad with one board. What is the order? Tap them in order. Then tap the check mark.",
+  "raw-chicken.why": "The raw meat comes last, and then everything is washed.",
+  "oven-day": "The job is a tray of vegetables. What is the order? Tap them in order. Then tap the check mark.",
+  "oven-day.why": "The oven is hot when the tray is ready, and off before the plates are filled.",
+  "miss.i1": "What is the slip? Tap one. Then tap the check mark.",
+  "miss.i1.why": "Hot oil does not wait. It can smoke before the garlic is cut.",
+  "miss.i2": "What did reading ahead save? Tap one. Then tap the check mark.",
+  "miss.i2.why": "Hidden waiting time is the most common surprise.",
+  "miss.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "miss.i3.why": "Raw meat: at most 2 hours out, 1 hour when it is hotter than 90°F.",
+  "miss.i4": "When can the salad be cut? Tap one. Then tap the check mark.",
+  "miss.i4.why": "Somebody stays in the kitchen. A slow dish gives calm minutes.",
+  "miss.i5": "What could go wrong? Tap one. Then tap the check mark.",
+  "miss.i5.why": "A slip of paper under each bowl helps.",
+  "miss.i6": "In which order do the bowls stand? Tap one. Then tap the check mark.",
+  "miss.i6.why": "What needs longest goes in first. The chicken is done at 165°F inside.",
+  "miss.i7": "What did Omar win? Tap one. Then tap the check mark.",
+  "miss.i7.why": "Both took 30 minutes.",
+  "miss.i8": "Which case shows that it helps at home? Tap one. Then tap the check mark.",
+  "miss.i8.why": "The quiet part can be stopped at any time.",
+  "miss.i9": "What is the risk? Tap one. Then tap the check mark.",
+  "miss.i9.why": "Raw things stand apart, and low.",
+  "miss.i10": "How many bowls do they need? Tap one. Then tap the check mark.",
+  "miss.i10.why": "What goes in together lies together: less to wash.",
+  "miss.i11": "What would you say? Tap one. Then tap the check mark.",
+  "miss.i11.why": "The tool should fit the job.",
+  "miss.i12": "What belongs to the preparation? Tap one. Then tap the check mark.",
+  "miss.i12.why": "Five words on paper are enough.",
+  "miss.i13": "Which line of the recipe was missed? Tap one. Then tap the check mark.",
+  "miss.i13.why": "The oven takes its own time. It is an exception to heat last, and a grown-up turns it on.",
+  "miss.i14": "What helps most? Tap one. Then tap the check mark.",
+  "miss.i14.why": "Frozen cut vegetables are a good way as well.",
+  "miss.i15": "Which kitchen rule fits? Tap one. Then tap the check mark.",
+  "miss.i15.why": "The same idea in another place.",
+  "miss.i16": "What was missing? Tap one. Then tap the check mark.",
+  "miss.i16.why": "Mise en place without a kitchen.",
+  "miss.i17": "When should somebody have asked? Tap one. Then tap the check mark.",
+  "miss.i17.why": "A separate sauce, clean bowl and clean spoon are needed now.",
+  "miss.i18": "What do they settle first? Tap one. Then tap the check mark.",
+  "miss.i18.why": "Space is part of the plan.",
+  "miss.i19": "What will happen? Tap one. Then tap the check mark.",
+  "miss.i19.why": "The job that can wait comes first.",
+  "miss.i20": "What does meanwhile tell you? Tap one. Then tap the check mark.",
+  "miss.i20.why": "Ask what else is running, and whether it can be left. If not, whisk before.",
+  "miss.i21": "What comes now? Tap one. Then tap the check mark.",
+  "miss.i21.why": "A clear board is safer. And the meat comes last, on a board that is then washed.",
+  "miss.i22": "What is good about that? Tap one. Then tap the check mark.",
+  "miss.i22.why": "Gaps show up while they are still cheap.",
+  "miss.i23": "When is the best time for the sums? Tap one. Then tap the check mark.",
+  "miss.i23.why": "Write the new amounts beside the old ones.",
+  "miss.i24": "Which order is better? Tap one. Then tap the check mark.",
+  "miss.i24.why": "Then the hand always takes the next bowl.",
+  "when.nstir": "Only food in a hot pan needs it.",
+  "when.nask": "They have eaten it now."
+ }
+}

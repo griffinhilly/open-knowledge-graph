@@ -1,0 +1,173 @@
+{
+ "title": "Planning a day of meals",
+ "intro": "You are learning to plan a day of meals that covers the food groups and fits real people. The plans are for made-up people.",
+ "errors": {
+  "overlooks-a-group": {
+   "means": "It is easy to look at single foods and add more of a group that is there.",
+   "next": "Write the group beside each food."
+  },
+  "plate-only": {
+   "means": "The groups are easy to tick, so you may be thinking only of them.",
+   "next": "Ask who eats, where, and who cooks."
+  },
+  "makes-it-a-duty": {
+   "means": "Balance can sound like a test, and the plan may have turned into a rule.",
+   "next": "Think of many days together, with no perfect day."
+  },
+  "plans-for-nobody": {
+   "means": "On paper it is easy to forget time, money, kitchen or liking.",
+   "next": "Walk through the day by the clock."
+  },
+  "swaps-at-random": {
+   "means": "Any swap may seem fine.",
+   "next": "Ask what the first food was there for."
+  }
+ },
+ "tasks": {
+  "what-would-be-new": {
+   "title": "What would be new?",
+   "about": "This checks that you can find the food group that is not on a plan."
+  },
+  "what-is-the-change-for": {
+   "title": "What is the change for?",
+   "about": "This checks that you can say what a change to a plan is good for."
+  },
+  "a-day-for-somebody": {
+   "title": "A day for somebody",
+   "materials": "paper and pencil",
+   "setup": "Plan one day for {who}.\nWhat to think of: {limits}.",
+   "say": "Draw a line for the day and mark when this person or family can eat. Put a dish at each mark. Beside each food, write its group.\nWhich group is not there yet? Is there an easy place for it?\nCheck it by the clock: who cooks, where, and how long?\nWrite the shopping list.\nLast, read the plan as that person would. What would they change?",
+   "watch": [
+    {
+     "see": "If every meal has five groups:",
+     "means": "That is more work than needed.",
+     "next": "Look at the day as a whole."
+    },
+    {
+     "see": "If the plan forgets one of the limits:",
+     "means": "Then somebody stays hungry or gets ill.",
+     "next": "Read the limits aloud once more."
+    },
+    {
+     "see": "If you want to give amounts or numbers:",
+     "means": "Nobody asked for them.",
+     "next": "Write “enough,” and leave the rest to the person."
+    },
+    {
+     "see": "If your person would smile at the plan:",
+     "means": "Then it is a good one.",
+     "next": "Add a dish that is just for fun."
+    }
+   ],
+   "safety": "Plan for made-up people only. Nobody has to tell what is eaten at home.\nWrite no weights and do no counting.\nFood that has to stay cold needs a cool bag. It stays out at most 2 hours, or 1 hour when it is hotter than 90°F.\nCooking is something to do with a grown-up in the kitchen."
+  },
+  "plan-b": {
+   "title": "Plan B",
+   "materials": "paper and pencil",
+   "setup": "The plan was this {plan}.\nThen {trouble}.",
+   "say": "What was each part of the plan there for?\nFind two ways out that keep the job, if you can. One idea: {idea}.\nWhich of your ways costs less time, and which less money?\nWrite the message that you send to the others. Say what changes and what they should bring.",
+   "watch": [
+    {
+     "see": "If your swap changes the group:",
+     "means": "That is fine, if another meal has it.",
+     "next": "Say where."
+    },
+    {
+     "see": "If the food is not safe any more:",
+     "means": "Then the plan has to give way.",
+     "next": "Throw it out and never taste it."
+    },
+    {
+     "see": "If you feel the day is spoiled:",
+     "means": "Plans are there to be changed.",
+     "next": "Write the shortest message you can, such as “pizza tonight.”"
+    }
+   ],
+   "safety": "This is a plan on paper. Mind allergies when you swap."
+  }
+ },
+ "lines": {
+  "gap.i1": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i1.why": "Nothing from the group vegetables is there. The other two belong to groups that are.",
+  "gap.i2": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i2.why": "Nothing from the group fruits is there. The other two belong to groups that are.",
+  "gap.i3": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i3.why": "Nothing from the group grains is there. The other two belong to groups that are.",
+  "gap.i4": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i4.why": "Nothing from the group protein foods is there. The other two belong to groups that are.",
+  "gap.i5": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i5.why": "Nothing from the group dairy and foods in its place is there. The other two belong to groups that are.",
+  "gap.i6": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i6.why": "Nothing from the group fruits is there. The other two belong to groups that are.",
+  "gap.i7": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i7.why": "Nothing from the group vegetables is there. The other two belong to groups that are.",
+  "gap.i8": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i8.why": "Nothing from the group protein foods is there. The other two belong to groups that are.",
+  "gap.i9": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i9.why": "Nothing from the group grains is there. The other two belong to groups that are.",
+  "gap.i10": "Which of these brings a food group that is not on the plan yet? Tap one. Then tap the check mark.",
+  "gap.i10.why": "Nothing from the group dairy and foods in its place is there. The other two belong to groups that are.",
+  "gap.i11": "How many food groups can you find at least? Tap one. Then tap the check mark.",
+  "gap.i11.why": "Tortilla: grain. Beans: protein. Cheese: dairy. Salsa and lettuce: vegetables.",
+  "gap.i12": "Which group is not on it? Tap one. Then tap the check mark.",
+  "gap.i12.why": "Crust, cheese and peppers cover three groups. The sauce is counted as a vegetable.",
+  "gap.i13": "Which of these brings a new group? Tap one. Then tap the check mark.",
+  "gap.i13.why": "Protein, vegetable and grain are there.",
+  "gap.i14": "Which of these brings a new group? Tap one. Then tap the check mark.",
+  "gap.i14.why": "Grain, protein and vegetable are there.",
+  "gap.i15": "Which of these does the job of bringing calcium? Tap one. Then tap the check mark.",
+  "gap.i15.why": "The drink has it added. The other two bring very little.",
+  "gap.i16": "Which swap keeps the group? Tap one. Then tap the check mark.",
+  "gap.i16.why": "Chickpeas are a protein food. Keep fish well away from the guest’s plate.",
+  "gap.i17": "Which swap keeps the group? Tap one. Then tap the check mark.",
+  "gap.i17.why": "Couscous is wheat, and rye has gluten too.",
+  "gap.i18": "What does the planner do about Monday? Tap one. Then tap the check mark.",
+  "gap.i18.why": "Groups are spread over days. Nothing has to be made up for.",
+  "gap.i19": "Which statement is right? Tap one. Then tap the check mark.",
+  "gap.i19.why": "Nuts and nut butter count as protein foods.",
+  "gap.i20": "Which of these brings a new group? Tap one. Then tap the check mark.",
+  "gap.i20.why": "Fruit, dairy, vegetable and grain are there. The protein food is not.",
+  "gap.i21": "Which group does tofu belong to? Tap one. Then tap the check mark.",
+  "gap.i21.why": "It is made from soybeans.",
+  "gap.i22": "What is wrong with that? Tap one. Then tap the check mark.",
+  "gap.i22.why": "An apple alone is a fine snack.",
+  "gap.i23": "Which is the fairest view? Tap one. Then tap the check mark.",
+  "gap.i23.why": "A plan works with what there is.",
+  "gap.i24": "What do they bring? Tap one. Then tap the check mark.",
+  "gap.i24.why": "Fat helps the body take up some vitamins.",
+  "change": "A planner changes the menu. What is the change for, most of all? Tap one. Then tap the check mark.",
+  "change.g": "something from a new group is on the plan",
+  "change.d": "the plan now fits the clock, the purse or the kitchen",
+  "change.p": "somebody can now eat it with ease",
+  "change.r1": "Vegetables are new on the plate.",
+  "change.r2": "Fruit is new.",
+  "change.r3": "A protein food is new.",
+  "change.r4": "A grain food is new.",
+  "change.r5": "Dairy is new.",
+  "change.r6": "A vegetable is new.",
+  "change.r7": "A protein food is new.",
+  "change.r8": "Protein food and vegetable are new.",
+  "change.r9": "Fruit is new.",
+  "change.r10": "A grain food is new.",
+  "change.r11": "On Monday there is no time to cook.",
+  "change.r12": "They cost less then.",
+  "change.r13": "A wrap needs no kitchen.",
+  "change.r14": "The clock decides.",
+  "change.r15": "Spinach wilts first.",
+  "change.r16": "The kitchen decides.",
+  "change.r17": "It does not keep for long.",
+  "change.r18": "Nothing is thrown away.",
+  "change.r19": "It travels well.",
+  "change.r20": "Beans cost less.",
+  "change.r21": "Her faith asks for it.",
+  "change.r22": "Peanuts could make him very ill.",
+  "change.r23": "The home does not mix meat and milk.",
+  "change.r24": "Liking counts too.",
+  "change.r25": "The plan follows his fast.",
+  "change.r26": "The guest does not eat beef.",
+  "change.r27": "He can chew them now.",
+  "change.r28": "Ordinary milk gives Jo a bellyache.",
+  "change.r29": "Some like it hot, some do not.",
+  "change.r30": "Gluten makes the guest ill."
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "title": "Thermostats: switch, loss and schedule",
+ "intro": "You are learning how a thermostat works and what saves energy. You read, count and suggest a schedule; wires are for trained people.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": {
+  "saves-or-not": {
+   "title": "Does it save?",
+   "about": "This checks that you can predict what a change does to the energy used."
+  },
+  "thermostat-reasons": {
+   "title": "Thermostat reasons",
+   "about": "This checks that you can reason about speed, heat loss and limits with numbers."
+  },
+  "schedule-for-a-week": {
+   "title": "A schedule for a week",
+   "materials": "paper, a ruler, a pencil",
+   "setup": "It is winter.\nThe home: {home}.\nThe limit: {limit}.",
+   "say": "Draw a line of 24 hours. Mark who is home, awake or asleep. Write a temperature for each part.\nFor the night, work out inside minus outside before and now. By which share does the loss fall?\nCheck your plan against the limit and change it. Write it on one card that everybody can read.\nLast, who would complain first, and what would you offer?",
+   "watch": [
+    {
+     "see": "If your plan has one number for the whole day:",
+     "means": "Then nothing is saved.",
+     "next": "Look for the hours when nobody needs the heat."
+    },
+    {
+     "see": "If you work out the share from the inside number alone:",
+     "means": "8 out of 70 is not the point.",
+     "next": "Take the difference to the outside."
+    },
+    {
+     "see": "If you forget the limit:",
+     "means": "The saving then costs somebody’s health or a pipe.",
+     "next": "Write the limit at the top."
+    },
+    {
+     "see": "If you want to set the real thermostat now:",
+     "means": "The family lives with it.",
+     "next": "Show them your card first."
+    }
+   ],
+   "safety": "This is paper only. Nobody opens a thermostat or touches its wires.",
+   "values": {
+    "two parents, two children, out from 8 to 4, asleep from 10 to 6; furnace; outside 30 degrees": "two parents and two children, out from 8 to 4 and asleep from 10 to 6, with a furnace, and 30 degrees outside",
+    "a grandfather at home all day, one teenager at school; furnace; outside 40 degrees": "a grandfather at home all day and one teenager at school, with a furnace, and 40 degrees outside",
+    "one parent on night shift, sleeps from 9 to 4; one child at school; furnace; outside 20 degrees": "one parent on night shift who sleeps from 9 to 4 and one child at school, with a furnace, and 20 degrees outside",
+    "a family with a heat pump and an electric extra heater; out from 8 to 3; outside 35 degrees": "a family with a heat pump and an electric extra heater, out from 8 to 3, and 35 degrees outside"
+   }
+  },
+  "pedal-or-switch": {
+   "title": "Pedal or switch?",
+   "materials": "paper and pencil",
+   "setup": "The case:\n{thing}.",
+   "say": "Say what people hope for.\nDraw a graph with time along the bottom and temperature or place up the side. Draw one line for the normal setting and one for the high one.\nWhere do the lines run together, and where do they part?\nThen compare: {truth}.\nWrite one sentence that would convince somebody who turns the thermostat up to 85.\nLast, find one more thing at home of each kind.",
+   "watch": [
+    {
+     "see": "If your high line is steeper from the start:",
+     "means": "That is the pedal idea.",
+     "next": "Ask whether the machine knows a middle strength."
+    },
+    {
+     "see": "If your lines never part:",
+     "means": "Then the high setting would do no harm.",
+     "next": "Let time run on beyond the target."
+    },
+    {
+     "see": "If you say it is always a switch:",
+     "means": "Some machines can run at half strength.",
+     "next": "Write “most” instead of “all.”"
+    }
+   ],
+   "safety": "This is thinking and drawing only. The real oven, refrigerator and heating stay as they are.",
+   "values": {
+    "in most ovens the heat runs at full strength until the target; 350 comes no sooner, and the cake burns": "in most ovens the heat runs at full strength until the target, so 350 comes no sooner and the cake burns",
+    "the motor runs longer, not harder; later the lettuce freezes": "the motor runs longer, not harder, and later the lettuce freezes",
+    "the call is already stored; more presses add nothing": "the call is already stored, so more presses add nothing",
+    "here more does give more: it is no switch with a target; some modern heat pumps and burners also work like this in part": "here more does give more, since it is no switch with a target, and some modern heat pumps and burners work partly like this"
+   }
+  }
+ },
+ "lines": {
+  "save": "What does this do to the energy for heating or cooling, if all else stays equal? Tap one. Then tap the check mark.",
+  "save.d": "The difference between inside and outside gets smaller, or less heat gets lost.",
+  "save.u": "The difference gets larger, or heat or cold is let out.",
+  "save.n": "It changes neither the temperature difference nor the loss of heat.",
+  "save.w1": "The fan cools the people, so the air may be warmer; turn it off when nobody is there.",
+  "save.w2": "It feels warm and lets the cooling run on.",
+  "save.w3": "A fan cools skin, not air, and its motor uses power.",
+  "save.w4": "The furnace runs at the same strength; only forgetting costs.",
+  "heat.q1": "Who gets to 70 first? Tap one. Then tap the check mark.",
+  "heat.q1.why": "The furnace is on or off. At 85 it just does not stop at 70.",
+  "heat.q2": "Which works like most thermostats? Tap one. Then tap the check mark.",
+  "heat.q2.why": "The oven heats at full strength until it is hot enough. A higher number means later, not faster.",
+  "heat.q3": "By how much does the loss fall? Tap one. Then tap the check mark.",
+  "heat.q3.why": "The difference goes from 40 to 32. 8 out of 40 is one fifth, 20 percent.",
+  "heat.q4": "By how much does the loss fall? Tap one. Then tap the check mark.",
+  "heat.q4.why": "From 20 to 12: 8 out of 20. On mild nights the same step saves a larger share.",
+  "heat.q5": "What is wrong? Tap one. Then tap the check mark.",
+  "heat.q5.why": "Reheating puts back what is missing. That is less than what would have been lost at the high setting.",
+  "heat.q6": "Who loses less heat? Tap one. Then tap the check mark.",
+  "heat.q6.why": "The lower, the less is lost. Off is not wrong because of energy, but it can freeze pipes and people.",
+  "heat.q7": "Is a setback for that hour worth much? Tap one. Then tap the check mark.",
+  "heat.q7.why": "The saving comes from the hours at the lower temperature. Long and low saves the most.",
+  "heat.q8": "Why? Tap one. Then tap the check mark.",
+  "heat.q8.why": "The extra heater uses much more power. A suitable thermostat or a steady setting avoids it.",
+  "heat.q9": "When is that wrong? Tap one. Then tap the check mark.",
+  "heat.q9.why": "The saving comes from fewer hours at a high temperature, whoever sets it.",
+  "heat.q10": "Why? Tap one. Then tap the check mark.",
+  "heat.q10.why": "It only knows the air around itself. Sun, stove and lamps fool it.",
+  "heat.q11": "What can you say? Tap one. Then tap the check mark.",
+  "heat.q11.why": "Compare months with similar weather, or look at the degree days on the bill.",
+  "heat.q12": "What is the most you would expect? Tap one. Then tap the check mark.",
+  "heat.q12.why": "“Up to” means: many save less.",
+  "heat.q13": "When is it paid back? Tap one. Then tap the check mark.",
+  "heat.q13.why": "120 divided by 40.",
+  "heat.q14": "What does a good schedule do? Tap one. Then tap the check mark.",
+  "heat.q14.why": "Old people and babies cool down without noticing it. Money comes after health.",
+  "heat.q15": "What is the main danger? Tap one. Then tap the check mark.",
+  "heat.q15.why": "At 55 degrees Fahrenheit or more it saves much and stays safe.",
+  "heat.q16": "What is wrong? Tap one. Then tap the check mark.",
+  "heat.q16.why": "Set it higher, not off, with water and shade. Ask a vet what the animal can stand.",
+  "heat.q17": "What is right? Tap one. Then tap the check mark.",
+  "heat.q17.why": "It is mercury, a poison. A heating firm or collection point takes it. If it breaks, everybody leaves the room, and a grown-up calls Poison Help, 1-800-222-1222.",
+  "heat.q18": "What do you say? Tap one. Then tap the check mark.",
+  "heat.q18.why": "Some thermostats carry the full voltage of the house. Touching it can kill.",
+  "heat.q19": "Why? Tap one. Then tap the check mark.",
+  "heat.q19.why": "Warm air rises, and the thermostat stops when its own place is warm enough.",
+  "heat.q20": "What helps? Tap one. Then tap the check mark.",
+  "heat.q20.why": "A plan by time and room beats a war of buttons. Warm clothes and a fan add some room.",
+  "heat.q21": "What is a good step? Tap one. Then tap the check mark.",
+  "heat.q21.why": "The expensive extra heater should seldom run in mild weather.",
+  "heat.q22": "What is wrong now? Tap one. Then tap the check mark.",
+  "heat.q22.why": "A schedule is good as long as it fits the people. Look at it again when life changes.",
+  "heat.q23": "Which saves more in energy? Tap one. Then tap the check mark.",
+  "heat.q23.why": "The leaky home loses more each hour. It still needs more energy in all.",
+  "heat.q24": "What can you still do? Tap one. Then tap the check mark.",
+  "heat.q24.why": "Tell the owner with times and temperatures. In many places there is a rule for the lowest temperature."
+ }
+}

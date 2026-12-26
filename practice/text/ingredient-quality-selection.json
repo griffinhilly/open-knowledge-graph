@@ -1,0 +1,178 @@
+{
+ "title": "Choosing good ingredients",
+ "intro": "You are learning to choose food that is right for what you want to cook. Price, looks and words on a pack can mislead you.",
+ "errors": {
+  "price-means-quality": {
+   "means": "You may be taking the more expensive food for the better one.",
+   "next": "Ask what else the price pays for."
+  },
+  "fresh-is-always-best": {
+   "means": "“Fresh” sounds good, so you may be taking it for better in every case.",
+   "next": "Ask how far it traveled, and what you will cook."
+  },
+  "looks-first": {
+   "means": "Even shape and shine may have decided it for you, as shops sort by looks.",
+   "next": "Ask which sign your tongue would notice."
+  },
+  "reads-too-much-into-a-word": {
+   "means": "A word on the pack may seem to promise taste or health.",
+   "next": "Ask what exactly it says."
+  },
+  "one-best-for-all": {
+   "means": "You may be looking for one best kind without asking what it is for.",
+   "next": "Name the dish first."
+  },
+  "unfair-test": {
+   "means": "A second difference is easy to miss when you compare two things.",
+   "next": "List what is the same and what is not."
+  }
+ },
+ "tasks": {
+  "what-is-it-about": {
+   "title": "What is it about?",
+   "about": "This checks that you can say what a sign, price or word really tells you."
+  },
+  "right-for-the-dish": {
+   "title": "Right for the dish",
+   "about": "This checks that you can choose the form of food that fits the dish."
+  },
+  "the-blind-test": {
+   "title": "The blind test",
+   "materials": "paper and pencil; if you carry it out: {two}, small plates and numbers on paper",
+   "setup": "The question: does anybody notice a difference between {two}?",
+   "say": "Write the plan first. Only one thing differs. What stays the same? For example: {same}.\nWho mixes the plates, so that the tasters do not know which is which?\nEach taster has three pieces, two of them alike. Which is the odd one? A guess hits one time in three.\nHow many tries would convince you? Write one sentence that your result would allow, and one that it would not.",
+   "watch": [
+    {
+     "see": "If the tasters talk while they taste:",
+     "means": "The first voice pulls the others.",
+     "next": "Write first and talk later."
+    },
+    {
+     "see": "If the one who hands out the plates smiles:",
+     "means": "That person knows the answer.",
+     "next": "Let somebody hand them out who does not know."
+    },
+    {
+     "see": "If nobody finds the odd one:",
+     "means": "That is a result, and you can buy by price.",
+     "next": "Write it down as it is."
+    },
+    {
+     "see": "If the plan has two differences:",
+     "means": "Then the test answers nothing.",
+     "next": "Cross one out."
+    }
+   ],
+   "safety": "Use only food that is ready to eat. Ask about allergies first. A grown-up does the cutting.\nA plan alone on paper is complete too."
+  },
+  "answer-the-ad": {
+   "title": "Answer the ad",
+   "materials": "paper and pencil",
+   "setup": "An ad says: “{ad}”",
+   "say": "Ask it one question, for example: “{ask2}”\nWrite what is certainly true in it. Then write what it wants you to believe, and what it leaves out.\nNow write an ad for crooked carrots. Make it true in every word, and still tempting.",
+   "watch": [
+    {
+     "see": "If you call the ad a lie:",
+     "means": "Most ads avoid lies and leave things out.",
+     "next": "Show the gap instead."
+    },
+    {
+     "see": "If your own ad uses “perfect” or “best”:",
+     "means": "These words are hard to prove.",
+     "next": "Put a fact there."
+    },
+    {
+     "see": "If somebody wants to buy the carrots:",
+     "means": "Then your ad works.",
+     "next": "Read it again and check that it is all true."
+    }
+   ],
+   "safety": ""
+  }
+ },
+ "lines": {
+  "about": "What does this tell you about the food? Tap one. Then tap the check mark.",
+  "about.t": "your tongue or teeth would notice it",
+  "about.m": "a fact about its way to you; taste is another question",
+  "about.l": "it is about show or selling",
+  "about.r1": "Smell is a large part of flavor.",
+  "about.r2": "Firm means crisp.",
+  "about.r3": "Heavy means juicy.",
+  "about.r4": "The note names feel and taste.",
+  "about.r5": "You will hear and feel it.",
+  "about.r6": "Riper means sweeter and softer.",
+  "about.r7": "They will taste bitter and stale.",
+  "about.r8": "It will not crunch.",
+  "about.r9": "They are not ripe yet: no juice, little taste.",
+  "about.r10": "Chewy is a feel.",
+  "about.r11": "It is about rules for growing, not a promise of taste.",
+  "about.r12": "It tells what was done after the harvest.",
+  "about.r13": "A place of growing. The taste can be good or dull.",
+  "about.r14": "It tells where it lived.",
+  "about.r15": "A short way, but the taste still has to be checked.",
+  "about.r16": "It was heated to kill germs.",
+  "about.r17": "It tells how the can was filled.",
+  "about.r18": "A fact about the farm.",
+  "about.r19": "It was made by the rules of kashrut and checked.",
+  "about.r20": "It was made by Islamic rules and checked.",
+  "about.r21": "They were sorted for looks.",
+  "about.r22": "The shine comes from a cloth or wax.",
+  "about.r23": "No rule says what premium means here.",
+  "about.r24": "They were asked to be on it.",
+  "about.r25": "The cloth does not touch the jam.",
+  "about.r26": "Somebody took trouble with the shelf.",
+  "about.r27": "The pack changed.",
+  "about.r28": "The crate is part of the show.",
+  "about.r29": "Nobody can check it.",
+  "about.r30": "It is a way to make a price look lower.",
+  "about.r31": "The shop chose the place.",
+  "fit.i1": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i1.why": "They were packed ripe, and a sauce needs taste, not shape.",
+  "fit.i2": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i2.why": "Raw in a salad, taste and bite count. Shape does not.",
+  "fit.i3": "Which is a good, cheap choice? Tap one. Then tap the check mark.",
+  "fit.i3.why": "They are crushed anyway.",
+  "fit.i4": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i4.why": "Thawed berries go soft and leak. Here looks do count.",
+  "fit.i5": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i5.why": "Soft and sweet is what the batter needs.",
+  "fit.i6": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i6.why": "They ripen on the way to Friday.",
+  "fit.i7": "What does the pie lose with the frozen kind? Tap one. Then tap the check mark.",
+  "fit.i7.why": "It is cooked soft either way. Frozen vegetables hold up well against ones that lay in the refrigerator for days.",
+  "fit.i8": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i8.why": "Chopped, nobody sees the shape.",
+  "fit.i9": "What is the weak point? Tap one. Then tap the check mark.",
+  "fit.i9.why": "Pay for the taste where it can be noticed.",
+  "fit.i10": "What does the word really say? Tap one. Then tap the check mark.",
+  "fit.i10.why": "Taste has to be tried.",
+  "fit.i11": "What is unfair? Tap one. Then tap the check mark.",
+  "fit.i11.why": "Nobody can say whether the shop, the kind or the week made the difference.",
+  "fit.i12": "What should change? Tap one. Then tap the check mark.",
+  "fit.i12.why": "People like a thing more when they know that it was expensive.",
+  "fit.i13": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i13.why": "Floury ones fall apart, which is what mash wants.",
+  "fit.i14": "Which fits best? Tap one. Then tap the check mark.",
+  "fit.i14.why": "The best kind changes with the dish.",
+  "fit.i15": "Which was packed sooner after picking? Tap one. Then tap the check mark.",
+  "fit.i15.why": "Peas for freezing are usually frozen within hours.",
+  "fit.i16": "What do you know for sure? Tap one. Then tap the check mark.",
+  "fit.i16.why": "The list of ingredients tells more: it goes from most to least by weight.",
+  "fit.i17": "Is that only looks? Tap one. Then tap the check mark.",
+  "fit.i17.why": "Odd shapes are fine. Food that is broken open is not.",
+  "fit.i18": "What does its quality say about germs? Tap one. Then tap the check mark.",
+  "fit.i18.why": "Any raw poultry can carry germs. 165°F on a thermometer makes it safe.",
+  "fit.i19": "Which plan fits? Tap one. Then tap the check mark.",
+  "fit.i19.why": "What suits the home is part of quality.",
+  "fit.i20": "What would many cooks say? Tap one. Then tap the check mark.",
+  "fit.i20.why": "Long, slow cooking softens tough cuts and gives a rich sauce.",
+  "fit.i21": "What do you pay for? Tap one. Then tap the check mark.",
+  "fit.i21.why": "The color comes from the kind of hen.",
+  "fit.i22": "Which will do well? Tap one. Then tap the check mark.",
+  "fit.i22.why": "Dried thyme holds up in long cooking. Fresh basil loses its smell.",
+  "fit.i23": "What is the most likely reason? Tap one. Then tap the check mark.",
+  "fit.i23.why": "They come from far away or from a heated greenhouse.",
+  "fit.i24": "Which question is missing? Tap one. Then tap the check mark.",
+  "fit.i24.why": "Sticky rice suits sushi. Loose grains suit pilaf."
+ }
+}

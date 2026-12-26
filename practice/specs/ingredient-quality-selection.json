@@ -1,0 +1,800 @@
+{
+ "topic": "ingredient-quality-selection",
+ "learner": "self",
+ "understand": {
+  "fit": "good quality means: right for what you want to cook, not simply the best looking",
+  "price": "a price pays for transport, brand, looks and season too; it does not measure taste",
+  "season": "food in season nearby is often ripe, tasty and cheaper",
+  "frozen": "frozen and canned food was often packed soon after harvest; for sauce, soup and smoothies it is often the better buy",
+  "words": "words on a pack: some say how it was made, some mean nothing; none tells how it tastes",
+  "test": "compare fairly: same food, same way, names hidden, one difference",
+  "not-safety": "good quality is not the same as safe: cold, date, clean hands and heat decide that"
+ },
+ "can": {
+  "claim": {
+   "claim": "explain",
+   "does": "says what a sign, price or word is really about"
+  },
+  "fit": {
+   "claim": "transfer",
+   "does": "chooses the form that fits the dish"
+  },
+  "blind": {
+   "claim": "produce",
+   "does": "plans a fair comparison"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "answers a claim with a reason"
+  }
+ },
+ "errors": {
+  "price-means-quality": {
+   "looks": "takes the more expensive food for the better one",
+   "suggests": "often one pays more for good things",
+   "next": "ask what else the price pays for"
+  },
+  "fresh-is-always-best": {
+   "looks": "takes fresh for better in every case",
+   "suggests": "fresh is a word that sounds good",
+   "next": "ask: how far did it travel, and what will you cook?"
+  },
+  "looks-first": {
+   "looks": "chooses by even shape and shine",
+   "suggests": "shops sort by looks",
+   "next": "ask which sign the tongue would notice"
+  },
+  "reads-too-much-into-a-word": {
+   "looks": "lets a word on the pack promise taste or health",
+   "suggests": "words on a pack are chosen to please",
+   "next": "ask: what exactly does it say?"
+  },
+  "one-best-for-all": {
+   "looks": "looks for one best kind without asking what it is for",
+   "suggests": "best sounds like one place",
+   "next": "name the dish first"
+  },
+  "unfair-test": {
+   "looks": "compares things that differ in more than one way",
+   "suggests": "the second difference is easy to miss",
+   "next": "list what is the same and what is not"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-about",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "about",
+    "groups": {
+     "t": "how it will taste or feel",
+     "m": "how it was grown, made or moved",
+     "l": "only how it looks or is sold"
+    },
+    "items": [
+     {
+      "t": "The strawberries smell sweet from an arm away.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The cucumber is firm from end to end.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The melon is heavy for its size.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The cheese was aged for a year; it is crumbly and strong.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The bread crust cracks when you press it.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The banana has brown dots on yellow skin.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The nuts smell of old oil.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The celery is limp.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The pears are hard as stones.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The label on the brown rice says: chewy, needs 40 minutes.",
+      "g": "t",
+      "e": {
+       "m": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The label says organic.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Frozen within hours of picking.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Grown in a greenhouse.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The fish was caught wild.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Picked in this county.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The milk is pasteurized.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Packed in water, not in oil.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "From a farm with 200 hens.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Kosher certified.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Halal certified.",
+      "g": "m",
+      "e": {
+       "t": "reads-too-much-into-a-word",
+       "l": "looks-first"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "All the peppers have the same shape.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The apples were polished.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The box says premium.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A famous cook smiles from the pack.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The jar has a cloth over its lid.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The carrots are arranged like a sunset.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It says: new design!",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The tomatoes lie in a wooden crate.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The label says: Grandma’s style.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The price ends in 99 cents.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The shelf at eye height holds it.",
+      "g": "l",
+      "e": {
+       "t": "looks-first",
+       "m": "reads-too-much-into-a-word"
+      },
+      "w": "r31"
+     }
+    ]
+   }
+  },
+  {
+   "id": "right-for-the-dish",
+   "can": "fit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fit",
+    "items": [
+     {
+      "id": "i1",
+      "show": "January, a cold country, a pasta sauce for six. Fresh tomatoes are pale and expensive. Canned ones cost little.",
+      "a": "the canned ones",
+      "no": {
+       "the fresh ones": "fresh-is-always-best",
+       "the most expensive ones": "price-means-quality"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "August, a tomato salad. A farm stand sells ripe, odd-shaped tomatoes.",
+      "a": "the odd-shaped ripe ones",
+      "no": {
+       "canned ones, they are packed ripe": "one-best-for-all",
+       "round, hard ones from the shop": "looks-first"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Berries for a smoothie.",
+      "a": "frozen berries",
+      "no": {
+       "the prettiest fresh ones": "looks-first",
+       "the ones in the smallest box": "price-means-quality"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Berries to lie on top of a cake for guests.",
+      "a": "firm fresh ones",
+      "no": {
+       "frozen ones, thawed": "one-best-for-all",
+       "very soft, very ripe ones": "one-best-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Bananas for banana bread, today.",
+      "a": "soft ones that have many brown dots",
+      "no": {
+       "green, firm ones": "one-best-for-all",
+       "perfectly yellow ones": "looks-first"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Bananas for lunch on Friday. Today is Monday.",
+      "a": "greenish ones",
+      "no": {
+       "the ones with the most dots": "one-best-for-all",
+       "any, if they are organic": "reads-too-much-into-a-word"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Spinach for a pie. Fresh for 4 dollars, frozen for 2.",
+      "a": "next to nothing",
+      "no": {
+       "most of its vitamins": "fresh-is-always-best",
+       "its safety": "fresh-is-always-best"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Soup for ten. A shop sells crooked carrots at half price. They are firm.",
+      "a": "the crooked ones at half price",
+      "no": {
+       "the straight ones": "looks-first",
+       "the ones with a brand": "price-means-quality"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cook buys the most expensive oil for a cake that tastes of chocolate.",
+      "a": "nobody will taste the oil",
+      "no": {
+       "expensive oil does not mix": "price-means-quality",
+       "none, expensive is better": "price-means-quality"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“These beans are organic, so they taste better.”",
+      "a": "how they were grown",
+      "no": {
+       "how they will taste": "reads-too-much-into-a-word",
+       "how old they are": "reads-too-much-into-a-word"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Jo tries shop A’s apples on Monday, and shop B’s on Friday, another kind. B wins.",
+      "a": "kind and day differ as well",
+      "no": {
+       "nothing, B simply won": "unfair-test",
+       "Jo should have asked the price": "price-means-quality"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Three breads are tasted with the price tags showing. The most expensive wins.",
+      "a": "hide the prices",
+      "no": {
+       "ask only people who like bread": "unfair-test",
+       "taste the most expensive one first": "unfair-test"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Potatoes for mash. One kind says floury, the other says waxy and firm.",
+      "a": "the floury kind",
+      "no": {
+       "the waxy kind": "one-best-for-all",
+       "the kind with the best shape": "looks-first"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Potatoes for a potato salad that should keep its cubes.",
+      "a": "the waxy kind",
+      "no": {
+       "the floury kind": "one-best-for-all",
+       "the largest ones": "looks-first"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The peas in the shop came from another continent. The frozen peas are from the next state.",
+      "a": "most likely the frozen ones",
+      "no": {
+       "surely the fresh ones": "fresh-is-always-best",
+       "the ones with the nicer picture": "looks-first"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A pack of soup says: made with real vegetables.",
+      "a": "there is some vegetable in it",
+      "no": {
+       "it is mostly vegetable": "reads-too-much-into-a-word",
+       "it was made today": "reads-too-much-into-a-word"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A cracked bell pepper costs half. The crack is open and wet.",
+      "a": "no, germs can get in through an open crack",
+      "no": {
+       "yes, a crack is like a scar": "looks-first",
+       "yes, and half price is a sign of luck": "price-means-quality"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Beautiful fresh chicken, expensive, from a good shop.",
+      "a": "nothing",
+      "no": {
+       "there are fewer": "price-means-quality",
+       "there are none": "price-means-quality"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A home has a small freezer, a long way to the shop, and little time.",
+      "a": "frozen vegetables",
+      "no": {
+       "only fresh ones, every day": "fresh-is-always-best",
+       "no vegetables at all": "one-best-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A recipe for stew asks for the tenderest, most expensive cut.",
+      "a": "a tough, cheap cut does well",
+      "no": {
+       "expensive meat always stews best": "price-means-quality",
+       "stew needs no meat of any quality": "one-best-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Eggs: brown ones cost more than white ones of the same size and farm.",
+      "a": "the color of the shell",
+      "no": {
+       "a better taste": "price-means-quality",
+       "a fresher egg": "price-means-quality"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Herbs for a soup that cooks for an hour.",
+      "a": "dried thyme",
+      "no": {
+       "only fresh basil": "fresh-is-always-best",
+       "the prettiest bunch": "looks-first"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In May strawberries cost 2 dollars. In December they cost 6.",
+      "a": "they are out of season nearby",
+      "no": {
+       "they taste three times as good": "price-means-quality",
+       "they are safer in winter": "price-means-quality"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Kim says: “I looked for the best rice in the world.”",
+      "a": "best for what?",
+      "no": {
+       "how expensive is it?": "price-means-quality",
+       "which pack is the nicest?": "looks-first"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-blind-test",
+   "can": "blind",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "two": "two kinds of apple",
+      "same": "same size of slice, same day, both cool"
+     },
+     {
+      "two": "two brands of crackers",
+      "same": "both packs just opened, no toppings"
+     },
+     {
+      "two": "canned corn and frozen corn, already cooked and cold",
+      "same": "same amount, no salt added"
+     },
+     {
+      "two": "an expensive bread and a cheap one",
+      "same": "same kind of flour, same day, cut alike"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you carry it out: {two}, small plates, numbers on paper",
+   "setup": "the question: does anybody notice a difference between {two}?",
+   "ask": "write the plan first | what differs: only one thing | what stays the same, for example: {same} | who mixes the plates, so that the tasters do not know which is which? | each taster has three pieces, two of them alike: which is the odd one? | how often would pure guessing hit? (one time in three) | how many tries would convince you? | write one sentence that your result would allow, and one that it would not",
+   "watch": [
+    {
+     "see": "when the tasters talk while they taste",
+     "means": "the first voice pulls the others",
+     "next": "write first, talk later"
+    },
+    {
+     "see": "when the one who hands out the plates smiles",
+     "means": "they know the answer",
+     "next": "let somebody hand them out who does not know"
+    },
+    {
+     "see": "when nobody finds the odd one",
+     "means": "that is a result: buy by price",
+     "next": "write it down as it is"
+    },
+    {
+     "see": "when the plan has two differences",
+     "means": "then the test answers nothing",
+     "next": "cross one out"
+    }
+   ],
+   "safety": "only food that is ready to eat; ask about allergies first; a grown-up does the cutting | a plan alone on paper is complete too"
+  },
+  {
+   "id": "answer-the-ad",
+   "can": "argue",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "ad": "Only the best: more expensive for a reason!",
+      "ask2": "which reason?"
+     },
+     {
+      "ad": "Fresh is best. Say no to frozen!",
+      "ask2": "best for which dish, in which month?"
+     },
+     {
+      "ad": "Naturally perfect fruit, every single one",
+      "ask2": "what happened to the others?"
+     },
+     {
+      "ad": "Farm style soup",
+      "ask2": "what does style mean here?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an ad says: {ad}",
+   "ask": "ask it one question, for example: {ask2} | write what is certainly true in it, what it wants you to believe, and what it leaves out | now write an ad for the crooked carrots: true in every word, and still tempting",
+   "watch": [
+    {
+     "see": "when you call the ad a lie",
+     "means": "most ads avoid lies and leave things out",
+     "next": "show the gap instead"
+    },
+    {
+     "see": "when your own ad uses perfect or best",
+     "means": "hard words to prove",
+     "next": "put a fact there"
+    },
+    {
+     "see": "when somebody wants to buy the carrots",
+     "means": "then it works",
+     "next": "read it again: is it all true?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "signs on a single piece": "ingredient-selection-freshness",
+  "budget sums": "cooking-on-a-budget",
+  "which farming is better": "a question on which people differ; only what the word means is asked"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://cfaes.osu.edu/news/articles/chow-line-frozen-vegetables-are-healthy-options (summary only)",
+  "https://fieldreport.caes.uga.edu/news/4966/",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling"
+ ],
+ "lines": {
+  "about": "what does this tell you about the food?",
+  "about.t": "your tongue or teeth would notice it",
+  "about.m": "a fact about its way to you; taste is another question",
+  "about.l": "it is about show or selling",
+  "about.r1": "smell is a large part of flavor",
+  "about.r2": "firm means crisp",
+  "about.r3": "heavy means juicy",
+  "about.r4": "the note names feel and taste",
+  "about.r5": "you will hear and feel it",
+  "about.r6": "riper means sweeter and softer",
+  "about.r7": "they will taste bitter and stale",
+  "about.r8": "it will not crunch",
+  "about.r9": "they are not ripe yet: no juice, little taste",
+  "about.r10": "chewy is a feel",
+  "about.r11": "it is about rules for growing, not a promise of taste",
+  "about.r12": "it tells what was done after the harvest",
+  "about.r13": "a place of growing; the taste can be good or dull",
+  "about.r14": "it tells where it lived",
+  "about.r15": "a short way, but the taste still has to be checked",
+  "about.r16": "it was heated to kill germs",
+  "about.r17": "it tells how the can was filled",
+  "about.r18": "a fact about the farm",
+  "about.r19": "it was made by the rules of kashrut and checked",
+  "about.r20": "it was made by Islamic rules and checked",
+  "about.r21": "they were sorted for looks",
+  "about.r22": "the shine comes from a cloth or wax",
+  "about.r23": "no rule says what premium means here",
+  "about.r24": "they were asked to be on it",
+  "about.r25": "the cloth does not touch the jam",
+  "about.r26": "somebody took trouble with the shelf",
+  "about.r27": "the pack changed",
+  "about.r28": "the crate is part of the show",
+  "about.r29": "nobody can check it",
+  "about.r30": "it is a way to make a price look lower",
+  "about.r31": "the shop chose the place",
+  "fit.i1": "which fits best?",
+  "fit.i1.why": "they were packed ripe, and a sauce needs taste, not shape",
+  "fit.i2": "which fits best?",
+  "fit.i2.why": "raw in a salad, taste and bite count; shape does not",
+  "fit.i3": "which is a good, cheap choice?",
+  "fit.i3.why": "they are crushed anyway",
+  "fit.i4": "which fits best?",
+  "fit.i4.why": "thawed berries go soft and leak; here looks do count",
+  "fit.i5": "which fits best?",
+  "fit.i5.why": "soft and sweet is what the batter needs",
+  "fit.i6": "which fits best?",
+  "fit.i6.why": "they ripen on the way to Friday",
+  "fit.i7": "what does the pie lose with the frozen kind?",
+  "fit.i7.why": "it is cooked soft either way; frozen vegetables hold up well against ones that lay in the refrigerator for days",
+  "fit.i8": "which fits best?",
+  "fit.i8.why": "chopped, nobody sees the shape",
+  "fit.i9": "what is the weak point?",
+  "fit.i9.why": "pay for the taste where it can be noticed",
+  "fit.i10": "what does the word really say?",
+  "fit.i10.why": "taste has to be tried",
+  "fit.i11": "what is unfair?",
+  "fit.i11.why": "nobody can say whether the shop, the kind or the week made the difference",
+  "fit.i12": "what should change?",
+  "fit.i12.why": "people like a thing more when they know that it was expensive",
+  "fit.i13": "which fits best?",
+  "fit.i13.why": "floury ones fall apart, which is what mash wants",
+  "fit.i14": "which fits best?",
+  "fit.i14.why": "the best kind changes with the dish",
+  "fit.i15": "which was packed sooner after picking?",
+  "fit.i15.why": "peas for freezing are usually frozen within hours",
+  "fit.i16": "what do you know for sure?",
+  "fit.i16.why": "the list of ingredients tells more: it goes from most to least by weight",
+  "fit.i17": "is that only looks?",
+  "fit.i17.why": "odd shapes are fine; food that is broken open is not",
+  "fit.i18": "what does its quality say about germs?",
+  "fit.i18.why": "any raw poultry can carry germs; 165°F on a thermometer makes it safe",
+  "fit.i19": "which plan fits?",
+  "fit.i19.why": "what suits the home is part of quality",
+  "fit.i20": "what would many cooks say?",
+  "fit.i20.why": "long, slow cooking softens tough cuts and gives a rich sauce",
+  "fit.i21": "what do you pay for?",
+  "fit.i21.why": "the color comes from the kind of hen",
+  "fit.i22": "which will do well?",
+  "fit.i22.why": "dried thyme holds up in long cooking; fresh basil loses its smell",
+  "fit.i23": "what is the most likely reason?",
+  "fit.i23.why": "they come from far away or from a heated greenhouse",
+  "fit.i24": "which question is missing?",
+  "fit.i24.why": "sticky rice suits sushi; loose grains suit pilaf"
+ }
+}

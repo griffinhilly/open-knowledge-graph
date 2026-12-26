@@ -1,0 +1,177 @@
+{
+ "title": "Cooking in a pan with hot oil",
+ "intro": "You are learning to read the signs of a hot pan and to choose a fat. A grown-up does the cooking with hot oil.",
+ "errors": {
+  "smoke-is-ready": {
+   "means": "Some videos and old recipes treat smoke as the sign to start.",
+   "next": "Say it: shimmer means go, smoke means off."
+  },
+  "carries-on": {
+   "means": "The food is nearly done, so you may want to go on where the burner should be off.",
+   "next": "Ask what could happen in the next minute."
+  },
+  "overreacts": {
+   "means": "Hissing sounds dangerous, so you may have turned off where all was well.",
+   "next": "Ask: does it smoke, and is somebody there?"
+  },
+  "water-on-oil": {
+   "means": "Water puts out paper and wood, so you may want it for oil too.",
+   "next": "Water sinks, turns to steam and throws the oil out. Keep it away."
+  },
+  "one-oil-for-all": {
+   "means": "One good oil may seem enough for everything.",
+   "next": "Ask how hot the pan will be, and what it should taste of."
+  },
+  "plays-the-hero": {
+   "means": "You may want to help by fighting the fire or moving the pan.",
+   "next": "The first job is to get out and shout."
+  }
+ },
+ "tasks": {
+  "go-on-less-or-off": {
+   "title": "Go on, less heat or off?",
+   "about": "This checks that you can read a sign at the stove and say what is right."
+  },
+  "fat-fire-and-fact": {
+   "title": "Fat, fire and fact",
+   "about": "This checks that you can choose a fat and give the reason."
+  },
+  "find-the-holes": {
+   "title": "Find the holes",
+   "materials": "paper and pencil",
+   "setup": "A cook sends you this plan:\n“{plan}”",
+   "say": "There are three holes in it. Find them. For each, write in one short sentence what could happen.\nAnswer: {holes}.\nWrite the plan again so that it is safe. One way: {mend}.\nThen add the line that every plan needs: who is at the stove the whole time?",
+   "watch": [
+    {
+     "see": "If you find a fourth hole:",
+     "means": "Plans often have more.",
+     "next": "Write it down too."
+    },
+    {
+     "see": "If you only cross things out:",
+     "means": "The cook still wants to eat.",
+     "next": "Put something better there."
+    },
+    {
+     "see": "If your plan has a young person at the hot oil:",
+     "means": "That is a grown-up’s place.",
+     "next": "Give the young person the list, the clock or the table."
+    },
+    {
+     "see": "If each hole has a “what if”:",
+     "means": "You think like a safety inspector.",
+     "next": "Try it on a recipe from a video."
+    }
+   ],
+   "safety": "Use paper only, with no stove.\nCooking is something to do with a grown-up in the kitchen. The grown-up does the work at the stove and with hot oil."
+  },
+  "the-sign-by-the-stove": {
+   "title": "The sign by the stove",
+   "materials": "paper and thick pens",
+   "setup": "The message: {msg}.\nIt is for {who}.",
+   "say": "Make a sign with one picture and at most four words.\nHold it 10 feet away. Can it still be read?\nShow it to somebody for two seconds and ask what it says. Change what they got wrong.\nWrite on the back why the rule is there.",
+   "watch": [
+    {
+     "see": "If the picture shows the wrong thing with no cross:",
+     "means": "Some will read it as an order.",
+     "next": "Show what to do."
+    },
+    {
+     "see": "If there are more than four words:",
+     "means": "Nobody reads them in a hurry.",
+     "next": "Keep the verb."
+    },
+    {
+     "see": "If they got it in two seconds:",
+     "means": "The sign works.",
+     "next": "Ask the grown-up where it may hang, which is never above the burner."
+    }
+   ],
+   "safety": "Make it at a table. A grown-up hangs it up, away from the heat."
+  }
+ },
+ "lines": {
+  "signal": "A grown-up is cooking. What is right at this moment? Tap one. Then tap the check mark.",
+  "signal.g": "the signs are normal, and somebody is there",
+  "signal.l": "it is getting too hot, but nothing smokes yet",
+  "signal.o": "smoke, fire or nobody at the stove: the heat has to stop",
+  "signal.r1": "That is the sign that it is hot enough.",
+  "signal.r2": "That is water leaving the food.",
+  "signal.r3": "Golden is on the way to done.",
+  "signal.r4": "Its crust has formed.",
+  "signal.r5": "Steam from food is normal. It smells of onion, not of burning.",
+  "signal.r6": "Gentle heat does that.",
+  "signal.r7": "Nobody can knock it.",
+  "signal.r8": "Water is leaving the potato.",
+  "signal.r9": "Its water boils off. The cook stays and watches.",
+  "signal.r10": "Their water is gone.",
+  "signal.r11": "Soon it will be black.",
+  "signal.r12": "The middle needs time.",
+  "signal.r13": "Too hot for this food.",
+  "signal.r14": "The next step is burnt.",
+  "signal.r15": "The outside is far ahead.",
+  "signal.r16": "The heat has no time to get inside.",
+  "signal.r17": "Eggs need gentle heat.",
+  "signal.r18": "A gentle bubble is enough.",
+  "signal.r19": "They are close to burning.",
+  "signal.r20": "The outside cooks too fast.",
+  "signal.r21": "Smoking oil is near to catching fire.",
+  "signal.r22": "Nobody leaves a pan that is on.",
+  "signal.r23": "Far too hot.",
+  "signal.r24": "Nobody is able to watch the pan.",
+  "signal.r25": "Cloth can catch fire.",
+  "signal.r26": "Off first, then serving.",
+  "signal.r27": "Where there is smoke, the heat has to stop.",
+  "signal.r28": "Leaving means off.",
+  "signal.r29": "It is breaking down and about to smoke.",
+  "signal.r30": "It gets too hot within minutes and can give off harmful fumes.",
+  "fat.i1": "What is right? Tap one. Then tap the check mark.",
+  "fat.i1.why": "Smoke means too hot: burner off.",
+  "fat.i2": "Which stands the heat best? Tap one. Then tap the check mark.",
+  "fat.i2.why": "Refined oils begin to smoke later.",
+  "fat.i3": "Which fat works? Tap one. Then tap the check mark.",
+  "fat.i3.why": "Low heat stays below the point where butter burns.",
+  "fat.i4": "Does the smoke point matter? Tap one. Then tap the check mark.",
+  "fat.i4.why": "Nothing is heated.",
+  "fat.i5": "What would the water do? Tap one. Then tap the check mark.",
+  "fat.i5.why": "It sinks, turns to steam at once and blows the oil out.",
+  "fat.i6": "What do you do? Tap one. Then tap the check mark.",
+  "fat.i6.why": "If nobody comes at once, or the fire does not go out, everyone leaves and calls 911 from outside.",
+  "fat.i7": "What is better? Tap one. Then tap the check mark.",
+  "fat.i7.why": "Hot oil slops over while it is carried.",
+  "fat.i8": "What happens? Tap one. Then tap the check mark.",
+  "fat.i8.why": "Each drop turns to steam in the oil.",
+  "fat.i9": "Is it done? Tap one. Then tap the check mark.",
+  "fat.i9.why": "The crust shows the outside only.",
+  "fat.i10": "How should a cook use that number? Tap one. Then tap the check mark.",
+  "fat.i10.why": "Below it there is plenty of heat for browning.",
+  "fat.i11": "What can it be used for? Tap one. Then tap the check mark.",
+  "fat.i11.why": "A plain refined oil is a good all-round choice, and cheap.",
+  "fat.i12": "What is a common way? Tap one. Then tap the check mark.",
+  "fat.i12.why": "The butter has no time to burn.",
+  "fat.i13": "What is the rule? Tap one. Then tap the check mark.",
+  "fat.i13.why": "Most of all, fires start in pans that nobody watches.",
+  "fat.i14": "Why? Tap one. Then tap the check mark.",
+  "fat.i14.why": "Without air the fire goes out. The lid stays on until the pan is cold.",
+  "fat.i15": "What is true? Tap one. Then tap the check mark.",
+  "fat.i15.why": "Oil stays hot for long. When it is cold, a grown-up puts it into a jar or can with a lid. Then it goes into the trash.",
+  "fat.i16": "What is the risk? Tap one. Then tap the check mark.",
+  "fat.i16.why": "A clean tool for cooked food.",
+  "fat.i17": "What is the hiss? Tap one. Then tap the check mark.",
+  "fat.i17.why": "Normal cooking hisses. Smoke is the warning.",
+  "fat.i18": "What is right? Tap one. Then tap the check mark.",
+  "fat.i18.why": "It stands medium heat. For very high heat cooks take a refined oil.",
+  "fat.i19": "What is a safer sign? Tap one. Then tap the check mark.",
+  "fat.i19.why": "Water in hot oil spits. No test needs it.",
+  "fat.i20": "What does the cook do? Tap one. Then tap the check mark.",
+  "fat.i20.why": "Heat does not take an allergy away.",
+  "fat.i21": "Which fat fits? Tap one. Then tap the check mark.",
+  "fat.i21.why": "The home keeps meat and milk apart. Butter and cream are milk foods.",
+  "fat.i22": "What comes first? Tap one. Then tap the check mark.",
+  "fat.i22.why": "Get away from the heat, shout for a grown-up and cool it at once.",
+  "fat.i23": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "fat.i23.why": "With fresh air the fire can start again.",
+  "fat.i24": "What is the plan? Tap one. Then tap the check mark.",
+  "fat.i24.why": "Hot oil is a job for a grown-up."
+ }
+}

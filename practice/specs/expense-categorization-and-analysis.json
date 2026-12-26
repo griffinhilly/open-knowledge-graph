@@ -1,0 +1,1349 @@
+{
+ "topic": "expense-categorization-and-analysis",
+ "learner": "self",
+ "understand": {
+  "two": "two separate questions: does the amount stay the same (fixed or variable), and what happens without it (needed or wanted)",
+  "cross": "the two cross: rent is fixed and needed, a streaming service fixed and wanted, food variable and needed, a concert variable and wanted",
+  "year": "a small sum that comes back weighs by how often it comes: per month times 12",
+  "share": "a share of the whole lets you compare months or people with different totals",
+  "pattern": "one month shows what happened; several months show what tends to happen; look for the reason before you call it a habit",
+  "use": "which sorting helps depends on the question"
+ },
+ "can": {
+  "cross": {
+   "claim": "recognize",
+   "does": "puts a cost on both lines at once"
+  },
+  "year": {
+   "claim": "produce",
+   "does": "works out what a change saves in a year"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "works out a share of the whole"
+  },
+  "reads": {
+   "claim": "explain",
+   "does": "says what a table of months does and does not show"
+  },
+  "sort": {
+   "claim": "transfer",
+   "does": "sorts one list in two ways and says what each shows"
+  }
+ },
+ "errors": {
+  "twoquestionsat-as-fn": {
+   "looks": "puts something else under \"a fixed expense, and a need\"",
+   "suggests": "may have looked at one question only",
+   "next": "ask both: does the amount change? what happens without it?"
+  },
+  "twoquestionsat-as-fw": {
+   "looks": "puts something else under \"a fixed expense, and a want\"",
+   "suggests": "may have looked at one question only",
+   "next": "ask both: is the amount set? What happens without it?"
+  },
+  "twoquestionsat-as-vn": {
+   "looks": "puts something else under \"a variable expense, and a need\"",
+   "suggests": "may take something useful for something needed",
+   "next": "the amount moves; can the thing itself be left out?"
+  },
+  "twoquestionsat-as-vw": {
+   "looks": "puts something else under \"a variable expense, and a want\"",
+   "suggests": "may have weighed only how nice it is",
+   "next": "ask what happens to this person without it"
+  },
+  "one-month-only": {
+   "looks": "gives one month",
+   "suggests": "may have missed that the year is asked for",
+   "next": "times 12"
+  },
+  "forgets-the-fee": {
+   "looks": "leaves out the fee for ending it",
+   "suggests": "may have read only the monthly price",
+   "next": "take the one-time fee away once"
+  },
+  "fee-every-month": {
+   "looks": "takes the fee away every month",
+   "suggests": "may have read one time as each time",
+   "next": "a one-time fee counts once"
+  },
+  "adds-the-fee": {
+   "looks": "adds the fee to what is saved",
+   "suggests": "may have mixed up saving and paying",
+   "next": "a fee makes the saving smaller"
+  },
+  "old-price": {
+   "looks": "uses the old price instead of the difference",
+   "suggests": "may have looked at the first number only",
+   "next": "only the difference is saved"
+  },
+  "uses-the-new-price": {
+   "looks": "uses the new price instead of the difference",
+   "suggests": "may have looked at the last number only",
+   "next": "only the difference is saved"
+  },
+  "mixes-week-and-month": {
+   "looks": "counts weeks as months or months as weeks",
+   "suggests": "may have read past how often it comes",
+   "next": "a year has 12 months or about 52 weeks"
+  },
+  "leaves-it-as-a-decimal": {
+   "looks": "types 0.35 for 35%",
+   "suggests": "may have stopped before times 100",
+   "next": "percent means out of 100: move on one step"
+  },
+  "gives-the-rest": {
+   "looks": "gives what is left over",
+   "suggests": "may have taken the other part",
+   "next": "read again which part is asked for"
+  },
+  "takes-the-amount-as-the-percent": {
+   "looks": "types the amount itself",
+   "suggests": "may read an amount as a percent",
+   "next": "divide the part by the whole first"
+  },
+  "divides-the-wrong-way-around": {
+   "looks": "divides the whole by the part",
+   "suggests": "may take the larger number first",
+   "next": "the part goes on top"
+  },
+  "one-month-is-a-habit": {
+   "looks": "reads a habit into one month",
+   "suggests": "may take one case for the rule",
+   "next": "how many months show it?"
+  },
+  "goes-beyond-the-table": {
+   "looks": "says more than the table shows",
+   "suggests": "may have filled the gap with a guess",
+   "next": "point to the number that shows it"
+  },
+  "misreads-the-numbers": {
+   "looks": "the numbers say something else",
+   "suggests": "may have read one line wrongly",
+   "next": "read the row again, month by month"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-questions-at-once",
+   "can": "cross",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "twoquestionsat",
+    "groups": {
+     "fn": "a fixed expense, and a need",
+     "fw": "a fixed expense, and a want",
+     "vn": "a variable expense, and a need",
+     "vw": "a variable expense, and a want"
+    },
+    "items": [
+     {
+      "t": "Rent for the apartment where Ana lives: 800 dollars every month",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "The bus pass Theo needs to get to work, 60 dollars a month",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "The fixed monthly payment on the home loan of the Silva family",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Health insurance for Mr. Berg, who is ill often, 210 a month",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "The same monthly fee for the daycare without which Iris could not work",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "The monthly payment for the van a plumber needs for every job",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Internet at a set price for Noor, who works from home",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Rent for the workshop in which a tailor earns her living",
+      "g": "fn",
+      "e": {
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "A streaming service, 12 dollars a month",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "A monthly box with new teas, always 18 dollars",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "A game pass that takes 9 dollars every month",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "A second music service beside the one already paid for",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "A set monthly fee for a golf club, just for fun",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "A magazine about old trains, 6 dollars each month",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Extra storage for vacation pictures, 3 dollars a month",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "A monthly fee for a better place in an online game",
+      "g": "fw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "vn": "twoquestionsat-as-vn",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Food for the week at the store",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Heating, high in January and low in June",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Medicine for Omar, whose doctor changes the amount",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Fuel for the daily drive to the hospital where Jo works",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Water for the household, by the meter",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Diapers for a baby, more in some weeks than in others",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Winter boots for a child whose old ones are too small",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Electric light and cooking, charged by use",
+      "g": "vn",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vw": "twoquestionsat-as-vw"
+      }
+     },
+     {
+      "t": "Concert tickets, some months none, some months three",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     },
+     {
+      "t": "Pizza with friends after the match",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     },
+     {
+      "t": "A new phone case because the color is nice",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     },
+     {
+      "t": "Snacks from the machine at the station",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     },
+     {
+      "t": "Presents for oneself in the sale",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     },
+     {
+      "t": "Extra lives in a phone game, bought now and then",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     },
+     {
+      "t": "A day at the fun park in summer",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     },
+     {
+      "t": "Posters for the wall",
+      "g": "vw",
+      "e": {
+       "fn": "twoquestionsat-as-fn",
+       "fw": "twoquestionsat-as-fw",
+       "vn": "twoquestionsat-as-vn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-a-change-saves",
+   "can": "year",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatachangesav",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Viktor no longer uses a magazine. It takes $12 every month. Ending it costs $15 once.",
+      "a": "$129",
+      "no": {
+       "$144": "forgets-the-fee",
+       "$159": "adds-the-fee"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lena changes the phone plan: $60 a month and no longer $82.",
+      "a": "$264",
+      "no": {
+       "$22": "one-month-only",
+       "$1,144": "mixes-week-and-month"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Chloe buys a drink for $5 on 5 days of each week.",
+      "a": "$1,300",
+      "no": {
+       "$300": "mixes-week-and-month",
+       "$25": "one-month-only"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Tariq no longer uses a coffee club. It takes $9 every month. Ending it costs $40 once.",
+      "a": "$68",
+      "no": {
+       "$148": "adds-the-fee",
+       "$9": "one-month-only"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Priya changes the music school: $17 a month and no longer $37.",
+      "a": "$240",
+      "no": {
+       "$20": "one-month-only",
+       "$204": "uses-the-new-price"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Oren buys a drink for $2 on 3 days of each week.",
+      "a": "$312",
+      "no": {
+       "$72": "mixes-week-and-month",
+       "$6": "one-month-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Kiri no longer uses a coffee club. It takes $35 every month. Ending it costs $20 once.",
+      "a": "$400",
+      "no": {
+       "$35": "one-month-only",
+       "$180": "fee-every-month"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wen changes the internet plan: $80 a month and no longer $87.",
+      "a": "$84",
+      "no": {
+       "$1,044": "old-price",
+       "$960": "uses-the-new-price"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Emre buys a drink for $3 on 2 days of each week.",
+      "a": "$312",
+      "no": {
+       "$6": "one-month-only",
+       "$72": "mixes-week-and-month"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tariq no longer uses a storage service. It takes $25 every month. Ending it costs $10 once.",
+      "a": "$290",
+      "no": {
+       "$300": "forgets-the-fee",
+       "$310": "adds-the-fee"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Lena changes the bus pass: $38 a month and no longer $47.",
+      "a": "$108",
+      "no": {
+       "$9": "one-month-only",
+       "$564": "old-price"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Farah buys a drink for $4 on 4 days of each week.",
+      "a": "$832",
+      "no": {
+       "$192": "mixes-week-and-month",
+       "$16": "one-month-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Hana no longer uses a gym. It takes $35 every month. Ending it costs $25 once.",
+      "a": "$395",
+      "no": {
+       "$420": "forgets-the-fee",
+       "$120": "fee-every-month"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Jamal changes the phone plan: $15 a month and no longer $34.",
+      "a": "$228",
+      "no": {
+       "$19": "one-month-only",
+       "$180": "uses-the-new-price"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Emre buys a drink for $6 on 3 days of each week.",
+      "a": "$936",
+      "no": {
+       "$18": "one-month-only",
+       "$216": "mixes-week-and-month"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ben no longer uses a coffee club. It takes $18 every month. Ending it costs $10 once.",
+      "a": "$206",
+      "no": {
+       "$18": "one-month-only",
+       "$96": "fee-every-month"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Zoe changes the bus pass: $35 a month and no longer $44.",
+      "a": "$108",
+      "no": {
+       "$420": "uses-the-new-price",
+       "$468": "mixes-week-and-month"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Chloe buys a drink for $3 on 5 days of each week.",
+      "a": "$780",
+      "no": {
+       "$180": "mixes-week-and-month",
+       "$15": "one-month-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Zoe no longer uses a game pass. It takes $25 every month. Ending it costs $15 once.",
+      "a": "$285",
+      "no": {
+       "$300": "forgets-the-fee",
+       "$315": "adds-the-fee"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Rosa changes the music school: $47 a month and no longer $69.",
+      "a": "$264",
+      "no": {
+       "$22": "one-month-only",
+       "$828": "old-price"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Farah buys a drink for $4 on 2 days of each week.",
+      "a": "$416",
+      "no": {
+       "$96": "mixes-week-and-month",
+       "$8": "one-month-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Wen no longer uses a game pass. It takes $35 every month. Ending it costs $40 once.",
+      "a": "$380",
+      "no": {
+       "$420": "forgets-the-fee",
+       "$35": "one-month-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Jamal changes the bus pass: $9 a month and no longer $31.",
+      "a": "$264",
+      "no": {
+       "$22": "one-month-only",
+       "$108": "uses-the-new-price"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Farah buys a drink for $4 on 5 days of each week.",
+      "a": "$1,040",
+      "no": {
+       "$240": "mixes-week-and-month",
+       "$20": "one-month-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Uma no longer uses a magazine. It takes $25 every month. Ending it costs $10 once.",
+      "a": "$290",
+      "no": {
+       "$25": "one-month-only",
+       "$180": "fee-every-month"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Viktor changes the phone plan: $75 a month and no longer $86.",
+      "a": "$132",
+      "no": {
+       "$1,032": "old-price",
+       "$900": "uses-the-new-price"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Viktor buys a drink for $2 on 4 days of each week.",
+      "a": "$416",
+      "no": {
+       "$8": "one-month-only",
+       "$96": "mixes-week-and-month"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Rosa no longer uses a gym. It takes $25 every month. Ending it costs $20 once.",
+      "a": "$280",
+      "no": {
+       "$300": "forgets-the-fee",
+       "$320": "adds-the-fee"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Sami changes the bus pass: $39 a month and no longer $59.",
+      "a": "$240",
+      "no": {
+       "$20": "one-month-only",
+       "$1,040": "mixes-week-and-month"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Hana buys a drink for $3 on 3 days of each week.",
+      "a": "$468",
+      "no": {
+       "$108": "mixes-week-and-month",
+       "$9": "one-month-only"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Ivo no longer uses a game pass. It takes $12 every month. Ending it costs $15 once.",
+      "a": "$129",
+      "no": {
+       "$144": "forgets-the-fee",
+       "$12": "one-month-only"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Wen changes the internet plan: $16 a month and no longer $34.",
+      "a": "$216",
+      "no": {
+       "$18": "one-month-only",
+       "$192": "uses-the-new-price"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Kiri buys a drink for $4 on 6 days of each week.",
+      "a": "$1,248",
+      "no": {
+       "$288": "mixes-week-and-month",
+       "$24": "one-month-only"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Priya no longer uses a game pass. It takes $30 every month. Ending it costs $10 once.",
+      "a": "$350",
+      "no": {
+       "$30": "one-month-only",
+       "$240": "fee-every-month"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Wen changes the music school: $36 a month and no longer $46.",
+      "a": "$120",
+      "no": {
+       "$552": "old-price",
+       "$520": "mixes-week-and-month"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Nia buys a drink for $4 on 4 days of each week.",
+      "a": "$832",
+      "no": {
+       "$192": "mixes-week-and-month",
+       "$16": "one-month-only"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Chloe no longer uses a storage service. It takes $14 every month. Ending it costs $15 once.",
+      "a": "$153",
+      "no": {
+       "$168": "forgets-the-fee",
+       "$183": "adds-the-fee"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Ben changes the music school: $48 a month and no longer $65.",
+      "a": "$204",
+      "no": {
+       "$17": "one-month-only",
+       "$780": "old-price"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Hana buys a drink for $5 on 3 days of each week.",
+      "a": "$780",
+      "no": {
+       "$180": "mixes-week-and-month",
+       "$15": "one-month-only"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Ivo no longer uses a gym. It takes $6 every month. Ending it costs $15 once.",
+      "a": "$57",
+      "no": {
+       "$72": "forgets-the-fee",
+       "$6": "one-month-only"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Ben changes the internet plan: $11 a month and no longer $31.",
+      "a": "$240",
+      "no": {
+       "$20": "one-month-only",
+       "$132": "uses-the-new-price"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Sami buys a drink for $3 on 6 days of each week.",
+      "a": "$936",
+      "no": {
+       "$18": "one-month-only",
+       "$216": "mixes-week-and-month"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "share-of-the-whole",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "what-the-months-show",
+   "can": "reads",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatthemonthss",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Eating out: January 75, February 210, March 80. February had three birthdays.",
+      "a": "The birthdays explain the high month.",
+      "no": {
+       "The spending rises every single month.": "misreads-the-numbers",
+       "They always spend 210.": "one-month-is-a-habit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Heating: January 120, April 60, July 10.",
+      "a": "It costs less in the warm months.",
+      "no": {
+       "The heater was repaired in April.": "goes-beyond-the-table",
+       "It costs the same all year.": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Phone: 35, 35, 35, 52.",
+      "a": "The last month was 17 higher.",
+      "no": {
+       "The company raised its price for good.": "goes-beyond-the-table",
+       "The bill rises a little each month.": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Food: 310, 300, 320, 305.",
+      "a": "about 310",
+      "no": {
+       "about 1,235": "misreads-the-numbers",
+       "about 100": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Snacks: one month only, 48.",
+      "a": "Nothing yet; there is one month.",
+      "no": {
+       "They spend 48 every month.": "one-month-is-a-habit",
+       "They spend too much on this.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Family A: food 400 of 1,600. Family B: food 500 of 2,500.",
+      "a": "Family A, with a quarter",
+      "no": {
+       "Family B, with 500 dollars": "misreads-the-numbers",
+       "both the same": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Small services: 5, 8, 9, 12 a month.",
+      "a": "34 dollars",
+      "no": {
+       "12 dollars, the largest one": "misreads-the-numbers",
+       "so little that it does not count": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Shoes: 0, 0, 90, 0, 0, 85.",
+      "a": "put about 30 aside each month",
+      "no": {
+       "plan 0, as most months are 0": "misreads-the-numbers",
+       "plan 90 for every month of the year": "one-month-is-a-habit"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Bus: 60 every month. Taxi: 0, 45, 0, 60.",
+      "a": "the taxi",
+      "no": {
+       "the bus": "misreads-the-numbers",
+       "neither of them": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Gifts: December 240, all other months under 20.",
+      "a": "save a little all year for December",
+      "no": {
+       "plan 240 for each month": "one-month-is-a-habit",
+       "leave gifts out, for they are rare": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Electricity went from 70 to 95 in the month when an aunt moved in.",
+      "a": "It rose when the aunt came; that may be why.",
+      "no": {
+       "The aunt wastes power.": "goes-beyond-the-table",
+       "It rose because power is expensive in each house.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Books: March 30, April 0, May 30, June 0.",
+      "a": "15 dollars",
+      "no": {
+       "30 dollars": "misreads-the-numbers",
+       "60 dollars": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A budget line: other things, 410 of 1,900.",
+      "a": "split the line into smaller ones",
+      "no": {
+       "cancel other things altogether": "goes-beyond-the-table",
+       "ignore the line, since it has no name": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rent is 45% of the money that comes in for Dana. In the next town it would be 30%, but the way to work costs more.",
+      "a": "the cost of the longer way",
+      "no": {
+       "nothing, 30 is less than 45": "goes-beyond-the-table",
+       "the rent of all the neighbors": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Income 2,000 in May and 1,500 in June. Food was 400 both times.",
+      "a": "It rose, though the dollars did not.",
+      "no": {
+       "It stayed the same.": "misreads-the-numbers",
+       "It fell, because the income fell too.": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Water: 28, 29, 27, 71. The meter was read by a new person.",
+      "a": "have the reading checked",
+      "no": {
+       "use less water from now on": "goes-beyond-the-table",
+       "accept it, a meter is never wrong": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Fun: 50, 55, 45 while the plan says 50.",
+      "a": "well, it was 150 in three months",
+      "no": {
+       "badly, for it was 50 only a single time": "goes-beyond-the-table",
+       "it was broken every month": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Insurance: 600 once a year, in March.",
+      "a": "50 dollars",
+      "no": {
+       "600 dollars": "misreads-the-numbers",
+       "nothing, except in March": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Coffee out: 40 a month. Unused club: 40 a month.",
+      "a": "the club",
+      "no": {
+       "the coffee": "goes-beyond-the-table",
+       "neither, both are fixed": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two people sort the same gym. One needs it for a bad back, by order of a doctor.",
+      "a": "It can differ between the two.",
+      "no": {
+       "It is wanted, always.": "goes-beyond-the-table",
+       "It is needed, always.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Costs grew from 1,200 to 1,260. Income stayed at 1,500.",
+      "a": "It shrank by 60.",
+      "no": {
+       "It grew by 60.": "misreads-the-numbers",
+       "It stayed the same.": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Clothes: a very high month in August, before school. It was the same last year.",
+      "a": "It comes back each August.",
+      "no": {
+       "It was an accident both times.": "goes-beyond-the-table",
+       "It will be high in September too.": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Total spent: 1,900 in April. No list of what for.",
+      "a": "only how much, not what for",
+      "no": {
+       "that too much went on food": "goes-beyond-the-table",
+       "that most of the money was rent": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Parking: 0 on 20 days, a fine of 60 on one day.",
+      "a": "one-time costs",
+      "no": {
+       "fixed costs": "misreads-the-numbers",
+       "monthly fees": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Fuel: 80, 82, 79, 81, while the price of fuel rose by a tenth.",
+      "a": "They bought a little less fuel.",
+      "no": {
+       "They bought a little more fuel.": "misreads-the-numbers",
+       "They bought just as much.": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A chart shows food as 50%. The month was spent at a sister's house, with no rent.",
+      "a": "not well, rent was missing",
+      "no": {
+       "yes, a percent is a percent": "goes-beyond-the-table",
+       "yes, food always takes half": "one-month-is-a-habit"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Three months: 1,480, 1,510, 1,495.",
+      "a": "no, it goes up and down",
+      "no": {
+       "yes, by 30 each month": "misreads-the-numbers",
+       "yes, May was the highest ever": "goes-beyond-the-table"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Savings line: 100, 100, 0, 100. In the third month the fridge broke.",
+      "a": "a month with a large repair",
+      "no": {
+       "that the person gave up saving": "goes-beyond-the-table",
+       "that 100 is always too much": "one-month-is-a-habit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Pet food 30, vet 0, vet 0, vet 260.",
+      "a": "the vet comes seldom but costs much",
+      "no": {
+       "pet food changes every week": "goes-beyond-the-table",
+       "the vet is not a cost of having a pet": "misreads-the-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Line A costs 8 a week. Line B costs 25 a month.",
+      "a": "line A",
+      "no": {
+       "line B": "misreads-the-numbers",
+       "both the same": "misreads-the-numbers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-list-two-sortings",
+   "can": "sort",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "rent 700, bus pass 55, food 290, streaming service 12, shoes 60, pizza out 48, phone 30, birthday gift 25",
+      "who": "Mina, who works in a hotel",
+      "f": "fixed: rent, bus pass, streaming service, phone; together 797 of 1,220; needed: rent, bus pass, food, phone, probably shoes; together 1,135"
+     },
+     {
+      "l": "room 450, guitar strings 20, food 260, music lessons 80, train 90, movies 24, medicine 35, game pass 9",
+      "who": "Paulo, who is training to be a nurse",
+      "f": "fixed: room, music lessons, game pass, perhaps the train; needed: room, food, train, medicine; together 835 of 968"
+     },
+     {
+      "l": "rent 820, daycare 300, food 420, toys 30, electric power 75, coffee out 36, car payment 190, fuel 95",
+      "who": "the Haddad family, who drive to work",
+      "f": "fixed: rent, daycare, car payment; together 1,310 of 1,966; needed: all but toys and coffee; together 1,900"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "invented: {who} | the month: {l}",
+   "ask": "write each cost on a slip | sort once by: same each time, or changing | sort the same slips again by: needed, or wanted | add up each pile | write one question that the first sorting answers and one that the second answers | compare: {f} | a second person may sort one or two slips differently; say what each of you thought",
+   "watch": [
+    {
+     "see": "a slip fits in two piles",
+     "means": "the line is not sharp",
+     "next": "write down what you would have to know about the person"
+    },
+    {
+     "see": "you put everything fixed under needed",
+     "means": "a set amount feels like a must",
+     "next": "ask what happens if it ends next month"
+    },
+    {
+     "see": "your sums differ from those above",
+     "means": "you may have sorted a slip in another way, or added wrongly",
+     "next": "all piles together must give the whole month"
+    },
+    {
+     "see": "you find that something should go",
+     "means": "sorting only shows; what goes is for that person to say",
+     "next": "write it as a question"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "writing costs down, gaps in the record": "expense-tracking-and-categorization",
+  "making the plan": "personal-budget-fundamentals",
+  "set shares such as half for needs": "left out: they do not fit every income",
+  "whether a want is worth it": "never scored"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+  "https://www.stern.nyu.edu/experience-stern/faculty-research/adam-alter-exceptional-expense"
+ ],
+ "lines": {
+  "twoquestionsat": "the person is described; where does this cost belong?",
+  "twoquestionsat.fn": "the amount is set, and going without would do real harm",
+  "twoquestionsat.fw": "the amount is set, but life goes on well without it",
+  "twoquestionsat.vn": "the amount moves up and down, but doing without does real harm",
+  "twoquestionsat.vw": "the amount moves, and life goes on well without it",
+  "whatachangesav.i1": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i1.why": "12 times 12 is 144; less the one fee of 15 is 129",
+  "whatachangesav.i2": "How many dollars does this save in a year?",
+  "whatachangesav.i2.why": "82 less 60 is 22 a month; times 12 is 264",
+  "whatachangesav.i3": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i3.why": "5 times 5 is 25 a week; times 52 is 1,300",
+  "whatachangesav.i4": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i4.why": "12 times 9 is 108; less the one fee of 40 is 68",
+  "whatachangesav.i5": "How many dollars does this save in a year?",
+  "whatachangesav.i5.why": "37 less 17 is 20 a month; times 12 is 240",
+  "whatachangesav.i6": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i6.why": "2 times 3 is 6 a week; times 52 is 312",
+  "whatachangesav.i7": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i7.why": "12 times 35 is 420; less the one fee of 20 is 400",
+  "whatachangesav.i8": "How many dollars does this save in a year?",
+  "whatachangesav.i8.why": "87 less 80 is 7 a month; times 12 is 84",
+  "whatachangesav.i9": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i9.why": "3 times 2 is 6 a week; times 52 is 312",
+  "whatachangesav.i10": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i10.why": "12 times 25 is 300; less the one fee of 10 is 290",
+  "whatachangesav.i11": "How many dollars does this save in a year?",
+  "whatachangesav.i11.why": "47 less 38 is 9 a month; times 12 is 108",
+  "whatachangesav.i12": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i12.why": "4 times 4 is 16 a week; times 52 is 832",
+  "whatachangesav.i13": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i13.why": "12 times 35 is 420; less the one fee of 25 is 395",
+  "whatachangesav.i14": "How many dollars does this save in a year?",
+  "whatachangesav.i14.why": "34 less 15 is 19 a month; times 12 is 228",
+  "whatachangesav.i15": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i15.why": "6 times 3 is 18 a week; times 52 is 936",
+  "whatachangesav.i16": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i16.why": "12 times 18 is 216; less the one fee of 10 is 206",
+  "whatachangesav.i17": "How many dollars does this save in a year?",
+  "whatachangesav.i17.why": "44 less 35 is 9 a month; times 12 is 108",
+  "whatachangesav.i18": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i18.why": "3 times 5 is 15 a week; times 52 is 780",
+  "whatachangesav.i19": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i19.why": "12 times 25 is 300; less the one fee of 15 is 285",
+  "whatachangesav.i20": "How many dollars does this save in a year?",
+  "whatachangesav.i20.why": "69 less 47 is 22 a month; times 12 is 264",
+  "whatachangesav.i21": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i21.why": "4 times 2 is 8 a week; times 52 is 416",
+  "whatachangesav.i22": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i22.why": "12 times 35 is 420; less the one fee of 40 is 380",
+  "whatachangesav.i23": "How many dollars does this save in a year?",
+  "whatachangesav.i23.why": "31 less 9 is 22 a month; times 12 is 264",
+  "whatachangesav.i24": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i24.why": "4 times 5 is 20 a week; times 52 is 1,040",
+  "whatachangesav.i25": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i25.why": "12 times 25 is 300; less the one fee of 10 is 290",
+  "whatachangesav.i26": "How many dollars does this save in a year?",
+  "whatachangesav.i26.why": "86 less 75 is 11 a month; times 12 is 132",
+  "whatachangesav.i27": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i27.why": "2 times 4 is 8 a week; times 52 is 416",
+  "whatachangesav.i28": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i28.why": "12 times 25 is 300; less the one fee of 20 is 280",
+  "whatachangesav.i29": "How many dollars does this save in a year?",
+  "whatachangesav.i29.why": "59 less 39 is 20 a month; times 12 is 240",
+  "whatachangesav.i30": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i30.why": "3 times 3 is 9 a week; times 52 is 468",
+  "whatachangesav.i31": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i31.why": "12 times 12 is 144; less the one fee of 15 is 129",
+  "whatachangesav.i32": "How many dollars does this save in a year?",
+  "whatachangesav.i32.why": "34 less 16 is 18 a month; times 12 is 216",
+  "whatachangesav.i33": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i33.why": "4 times 6 is 24 a week; times 52 is 1,248",
+  "whatachangesav.i34": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i34.why": "12 times 30 is 360; less the one fee of 10 is 350",
+  "whatachangesav.i35": "How many dollars does this save in a year?",
+  "whatachangesav.i35.why": "46 less 36 is 10 a month; times 12 is 120",
+  "whatachangesav.i36": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i36.why": "4 times 4 is 16 a week; times 52 is 832",
+  "whatachangesav.i37": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i37.why": "12 times 14 is 168; less the one fee of 15 is 153",
+  "whatachangesav.i38": "How many dollars does this save in a year?",
+  "whatachangesav.i38.why": "65 less 48 is 17 a month; times 12 is 204",
+  "whatachangesav.i39": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i39.why": "5 times 3 is 15 a week; times 52 is 780",
+  "whatachangesav.i40": "How many dollars does ending it save in the first 12 months?",
+  "whatachangesav.i40.why": "12 times 6 is 72; less the one fee of 15 is 57",
+  "whatachangesav.i41": "How many dollars does this save in a year?",
+  "whatachangesav.i41.why": "31 less 11 is 20 a month; times 12 is 240",
+  "whatachangesav.i42": "How many dollars is that in 52 weeks?",
+  "whatachangesav.i42.why": "3 times 6 is 18 a week; times 52 is 936",
+  "whatthemonthss.i1": "What fits best?",
+  "whatthemonthss.i1.why": "75 and 80 are close; only the month with the birthdays stands out",
+  "whatthemonthss.i2": "What fits best?",
+  "whatthemonthss.i2.why": "the numbers fall toward summer; about a repair the table says nothing",
+  "whatthemonthss.i3": "What can you say for sure?",
+  "whatthemonthss.i3.why": "52 less 35 is 17; one high month can also come from extra use",
+  "whatthemonthss.i4": "Next month they plan food. Which number fits?",
+  "whatthemonthss.i4.why": "all four lie near 310; 1,235 is the four months added up",
+  "whatthemonthss.i5": "What can you say about a habit?",
+  "whatthemonthss.i5.why": "one month shows what happened, not what tends to happen",
+  "whatthemonthss.i6": "Who spends the larger share on food?",
+  "whatthemonthss.i6.why": "400 of 1,600 is 25%; 500 of 2,500 is 20%",
+  "whatthemonthss.i7": "What do they cost in one month together?",
+  "whatthemonthss.i7.why": "5 and 8 and 9 and 12 make 34, and that is 408 in a year",
+  "whatthemonthss.i8": "Which plan fits?",
+  "whatthemonthss.i8.why": "175 in six months is about 29 a month",
+  "whatthemonthss.i9": "Which one moves up and down?",
+  "whatthemonthss.i9.why": "the bus is 60 each time; the taxi goes from 0 to 60",
+  "whatthemonthss.i10": "What follows for the plan?",
+  "whatthemonthss.i10.why": "240 comes once a year, but it does come",
+  "whatthemonthss.i11": "What is the fairest sentence?",
+  "whatthemonthss.i11.why": "the two came together; the weather could also play a part",
+  "whatthemonthss.i12": "What is the average for one month?",
+  "whatthemonthss.i12.why": "60 in four months is 15 a month",
+  "whatthemonthss.i13": "What is the best next step?",
+  "whatthemonthss.i13.why": "nobody can tell yet what is in it",
+  "whatthemonthss.i14": "What is missing for a decision?",
+  "whatthemonthss.i14.why": "the lower rent helps only if the way to work does not eat it up",
+  "whatthemonthss.i15": "What happened to the share for food?",
+  "whatthemonthss.i15.why": "400 of 2,000 is 20%; 400 of 1,500 is almost 27%",
+  "whatthemonthss.i16": "What is the first step?",
+  "whatthemonthss.i16.why": "a jump like this can be a mistake or a leak; that is checked before anybody changes a habit",
+  "whatthemonthss.i17": "How well did the plan hold?",
+  "whatthemonthss.i17.why": "50 and 55 and 45 make 150, just as planned",
+  "whatthemonthss.i18": "What does it cost for each month?",
+  "whatthemonthss.i18.why": "600 shared by 12 is 50",
+  "whatthemonthss.i19": "Which one can be ended with one decision?",
+  "whatthemonthss.i19.why": "the club ends with one notice; coffee is decided anew each day",
+  "whatthemonthss.i20": "Who is right about needed or wanted?",
+  "whatthemonthss.i20.why": "needed asks what happens to this person without it",
+  "whatthemonthss.i21": "What happened to the part left over?",
+  "whatthemonthss.i21.why": "300 was left before, and now 240",
+  "whatthemonthss.i22": "What fits best?",
+  "whatthemonthss.i22.why": "two years show the same month",
+  "whatthemonthss.i23": "What can you find out from this?",
+  "whatthemonthss.i23.why": "one total has no parts to look at",
+  "whatthemonthss.i24": "Which line name fits the fine?",
+  "whatthemonthss.i24.why": "it came once and has no set date",
+  "whatthemonthss.i25": "What must have happened?",
+  "whatthemonthss.i25.why": "the same money buys less when the price is higher",
+  "whatthemonthss.i26": "Can you compare it with other months?",
+  "whatthemonthss.i26.why": "without rent the whole is smaller, so every other share grows",
+  "whatthemonthss.i27": "Is there a clear rise?",
+  "whatthemonthss.i27.why": "up 30, then down 15: that is a small wave",
+  "whatthemonthss.i28": "What does the zero show?",
+  "whatthemonthss.i28.why": "the next month it was 100 again",
+  "whatthemonthss.i29": "What makes the true cost of the pet hard to see?",
+  "whatthemonthss.i29.why": "30 a month is not the whole; the vet belongs to it too",
+  "whatthemonthss.i30": "Which one costs more in a year?",
+  "whatthemonthss.i30.why": "8 times 52 is 416; 25 times 12 is 300"
+ }
+}

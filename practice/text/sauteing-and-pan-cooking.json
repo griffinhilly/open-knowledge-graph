@@ -1,0 +1,177 @@
+{
+ "title": "Sautéing: what the pan does",
+ "intro": "You are learning why food in a pan turns brown, pale or black. A grown-up does the cooking with hot fat.",
+ "errors": {
+  "forgets-the-water": {
+   "means": "You see oil but not the water in the food, so it may have been left out.",
+   "next": "Ask what makes the hiss."
+  },
+  "stirs-all-the-time": {
+   "means": "Busy hands feel useful, so more stirring may seem to give more brown.",
+   "next": "Ask how long one side touches the pan."
+  },
+  "more-heat-cures-all": {
+   "means": "Heat browns, so turning it up may seem to be the only cure.",
+   "next": "Ask: is the food dry, and is there space?"
+  },
+  "more-oil-cures-all": {
+   "means": "Oil makes things slide, so you may add it for sticking or pale food.",
+   "next": "Remember that oil does not take the water away."
+  },
+  "brown-is-always-the-goal": {
+   "means": "Pictures show brown food, so pale and soft may look like a failure.",
+   "next": "Ask what the dish needs."
+  },
+  "brown-means-safe": {
+   "means": "A brown outside looks done.",
+   "next": "A thermometer in the thickest part tells."
+  }
+ },
+ "tasks": {
+  "brown-or-soft": {
+   "title": "Brown or soft?",
+   "about": "This checks that you can match pan work with the result it gives."
+  },
+  "read-the-plate": {
+   "title": "Read the plate",
+   "about": "This checks that you can look at a result and find the cause."
+  },
+  "plan-the-batches": {
+   "title": "Plan the batches",
+   "materials": "paper, a pencil and a coin to draw round",
+   "setup": "A grown-up will cook this one day.\nThe job: {job}.\nAlso in the dish: {extra}.",
+   "say": "Draw the pan as a large circle and the pieces of one batch as coins, with gaps.\nHow many batches are there, and how many minutes? Answer: {sum}.\nWhere does the extra thing go, and why there?\nThe cooked food waits on a warm plate. What happens to it if you pile it up?\nWrite the orders for the cook on one card, in five lines at most.",
+   "watch": [
+    {
+     "see": "If the drawing has no gaps:",
+     "means": "The steam is caught.",
+     "next": "Take three coins out."
+    },
+    {
+     "see": "If the extra thing goes in first:",
+     "means": "It will burn or lose its smell.",
+     "next": "Think how small it is."
+    },
+    {
+     "see": "If you want to save a batch:",
+     "means": "Then you trade brown for time.",
+     "next": "Say what the eaters would notice."
+    },
+    {
+     "see": "If all the orders have a reason:",
+     "means": "The cook can think along.",
+     "next": "Let a partner find a hole in the plan."
+    }
+   ],
+   "safety": "Use paper only, with no stove.\nCooking is something to do with a grown-up in the kitchen. The grown-up does the work at the stove and with hot oil."
+  },
+  "the-paper-pan": {
+   "title": "The paper pan",
+   "materials": "paper, scissors and about 30 small bits of blue paper as water",
+   "setup": "The sheet is the pan.\nLay out {n}.\nPut blue bits under each slice.",
+   "say": "On each turn, every slice lets one bit of water go up and to the side. Move it a hand’s width and see where it lands.\nNow find out: {q}\nAfter three turns, count which slices are dry and may brown.\nThen change the number of slices and compare.\nWrite one sentence that begins: “A full pan stays pale because …”",
+   "watch": [
+    {
+     "see": "If a drop lands on a neighbor:",
+     "means": "That slice gets wet again.",
+     "next": "Count those drops."
+    },
+    {
+     "see": "If you say that the pan is too cold:",
+     "means": "That is true as well, because the water cools it.",
+     "next": "Tell both in one sentence."
+    },
+    {
+     "see": "If somebody asks what the model leaves out:",
+     "means": "That is a good question.",
+     "next": "Name one: the heat, the time or the turning."
+    }
+   ],
+   "safety": "Use paper only. Sit down to cut."
+  }
+ },
+ "lines": {
+  "goal": "A grown-up works at the stove. What does this do to the food? Tap one. Then tap the check mark.",
+  "goal.b": "the surface gets dry and hot, and has time",
+  "goal.s": "water stays around the food and keeps it near 212°F",
+  "goal.x": "the outside gets too hot for too long",
+  "goal.r1": "No water has to boil off first.",
+  "goal.r2": "Steam gets away between them.",
+  "goal.r3": "Less water in the pan at one time.",
+  "goal.r4": "One side stays in touch with the heat.",
+  "goal.r5": "More room for steam to leave.",
+  "goal.r6": "The surface is hot from the start.",
+  "goal.r7": "The steam goes into the air.",
+  "goal.r8": "Less water on the outside.",
+  "goal.r9": "Cold food cools the pan.",
+  "goal.r10": "After the water has left, browning starts.",
+  "goal.r11": "The steam is caught between them.",
+  "goal.r12": "The steam drops back onto them.",
+  "goal.r13": "The water has to boil first.",
+  "goal.r14": "It lets its water out before the pan is hot.",
+  "goal.r15": "The ice melts and boils.",
+  "goal.r16": "Now they cook in liquid and steam.",
+  "goal.r17": "The upper ones sit in the steam of the lower ones.",
+  "goal.r18": "The salt has pulled water out.",
+  "goal.r19": "The pan cools and the water stays.",
+  "goal.r20": "Here soft and pale is the goal.",
+  "goal.r21": "Tiny pieces burn within a minute or two.",
+  "goal.r22": "Nobody turns them. And a pan is never left alone.",
+  "goal.r23": "They are brown already and go black.",
+  "goal.r24": "Sugar burns quickly.",
+  "goal.r25": "Far too hot: burner off.",
+  "goal.r26": "Sharp smell means too far.",
+  "goal.r27": "They are fine as dust and burn in seconds.",
+  "goal.r28": "The milk part of butter burns early.",
+  "goal.r29": "Thin food is through long before.",
+  "goal.r30": "Brown goes on to black.",
+  "plate.i1": "What happened in the pan? Tap one. Then tap the check mark.",
+  "plate.i1.why": "Their water could not get away.",
+  "plate.i2": "What did the cook skip? Tap one. Then tap the check mark.",
+  "plate.i2.why": "Only the side on the pan browns.",
+  "plate.i3": "What was the cause? Tap one. Then tap the check mark.",
+  "plate.i3.why": "Each side touched the pan for a second only.",
+  "plate.i4": "What was the cause? Tap one. Then tap the check mark.",
+  "plate.i4.why": "Lower heat lets the middle catch up.",
+  "plate.i5": "What now? Tap one. Then tap the check mark.",
+  "plate.i5.why": "Color does not show that poultry is safe.",
+  "plate.i6": "What is wrong with them? Tap one. Then tap the check mark.",
+  "plate.i6.why": "For soup, soft and sweet is what the cook wants.",
+  "plate.i7": "What was forgotten? Tap one. Then tap the check mark.",
+  "plate.i7.why": "Crumbs left behind burn. A grown-up clears them once the pan has cooled a little.",
+  "plate.i8": "What is the better order? Tap one. Then tap the check mark.",
+  "plate.i8.why": "Small pieces need less time.",
+  "plate.i9": "What helps? Tap one. Then tap the check mark.",
+  "plate.i9.why": "The middle needs time to get hot.",
+  "plate.i10": "What was the cause? Tap one. Then tap the check mark.",
+  "plate.i10.why": "Once a crust has formed, it lets go more easily.",
+  "plate.i11": "What may it mean? Tap one. Then tap the check mark.",
+  "plate.i11.why": "The hiss is water turning to steam. Now browning, and then burning, goes fast.",
+  "plate.i12": "What spits? Tap one. Then tap the check mark.",
+  "plate.i12.why": "That is why food is dried first, and why nobody stands near.",
+  "plate.i13": "What counts? Tap one. Then tap the check mark.",
+  "plate.i13.why": "Pans and burners differ. A grown-up cooks on and watches.",
+  "plate.i14": "What would have helped? Tap one. Then tap the check mark.",
+  "plate.i14.why": "The cold, wet meat cooled the pan.",
+  "plate.i15": "What helps more? Tap one. Then tap the check mark.",
+  "plate.i15.why": "In a plain metal pan, food holds on until its outside has set.",
+  "plate.i16": "Why? Tap one. Then tap the check mark.",
+  "plate.i16.why": "Less water, more browning. Rice for this is cooled fast and kept cold.",
+  "plate.i17": "Which is soft first? Tap one. Then tap the check mark.",
+  "plate.i17.why": "The heat has a shorter way.",
+  "plate.i18": "Where does the brown come from? Tap one. Then tap the check mark.",
+  "plate.i18.why": "Heat turns them into new brown stuff.",
+  "plate.i19": "Why do they taste different? Tap one. Then tap the check mark.",
+  "plate.i19.why": "Boiling water stays near 212°F, too cool for browning.",
+  "plate.i20": "What fits the goal better? Tap one. Then tap the check mark.",
+  "plate.i20.why": "Steam and gentle heat keep them pale.",
+  "plate.i21": "What is it good for? Tap one. Then tap the check mark.",
+  "plate.i21.why": "Liquid loosens it. The grown-up lets the pan cool a little first, since liquid in hot fat spits.",
+  "plate.i22": "What do two batches cost in all? Tap one. Then tap the check mark.",
+  "plate.i22.why": "6 + 6 = 12, and the food is brown.",
+  "plate.i23": "What does “now and then” give? Tap one. Then tap the check mark.",
+  "plate.i23.why": "Never turning burns one side. Always turning browns none.",
+  "plate.i24": "Which cure alone would be enough? Tap one. Then tap the check mark.",
+  "plate.i24.why": "Dry, spread out, left alone for a moment."
+ }
+}

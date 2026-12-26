@@ -1,0 +1,252 @@
+{
+ "title": "Protect your name and accounts",
+ "intro": "You are learning to spot signs of identity theft. You also learn which protection works against which harm.",
+ "errors": {
+  "signorordinary-as-y": {
+   "means": "You may be careful about everything.",
+   "next": "Is there an everyday reason that fits all of it?"
+  },
+  "signorordinary-as-o": {
+   "means": "You may think that thieves always leave loud signs.",
+   "next": "What did the person do that explains it?"
+  },
+  "whichlockforwh-as-n": {
+   "means": "You may expect one lock to guard every door.",
+   "next": "Is this about an account that does not exist yet?"
+  },
+  "whichlockforwh-as-e": {
+   "means": "You may mix up signing in and opening an account.",
+   "next": "Does the account exist already?"
+  },
+  "whichlockforwh-as-d": {
+   "means": "You may have looked at the result only.",
+   "next": "Is it about paper, numbers and talk before anything has happened?"
+  },
+  "one-lock-for-all": {
+   "means": "You may mix up new accounts and accounts you have.",
+   "next": "Which door does it lock?"
+  },
+  "waits": {
+   "means": "You may think that it will do no harm.",
+   "next": "What could a thief do with it? The first hours count most."
+  },
+  "uses-the-strangers-way": {
+   "means": "You may take the message for the bank.",
+   "next": "Use the number on the card or on an old bill."
+  },
+  "blames-the-victim": {
+   "means": "You may think it only hits careless people.",
+   "next": "Most data are stolen from companies."
+  },
+  "makes-it-worse": {
+   "means": "You may act in fright.",
+   "next": "Keep letters, take notes, then act in order."
+  },
+  "takes-a-real-one": {
+   "means": "You may have skipped a receipt.",
+   "next": "Tick off each receipt, one at a time."
+  },
+  "goes-by-size": {
+   "means": "You may have gone by the size of the sum.",
+   "next": "A theft can be small or large. Look for the receipt."
+  }
+ },
+ "tasks": {
+  "sign-or-ordinary": {
+   "title": "Sign or ordinary?",
+   "about": "This checks that you can tell a warning sign from an ordinary event."
+  },
+  "which-lock-for-which-door": {
+   "title": "Which lock for which door?",
+   "about": "This checks that you can say which protection works against which harm."
+  },
+  "what-helps-most-now": {
+   "title": "What helps most now?",
+   "about": "This checks that you can choose the next step after something has gone wrong."
+  },
+  "statement-against-receipts": {
+   "title": "Statement against receipts",
+   "about": "This checks that you can find the payment that nobody made."
+  },
+  "a-plan-for-the-first-day": {
+   "title": "A plan for the first day",
+   "materials": "Paper and pencil.",
+   "setup": "An invented case:\n{c}",
+   "say": "1. Write in one sentence what a thief can do with this.\n2. Write the steps in order. Mark those for today.\n3. Write who does each: the person, a parent, the bank.\n4. Write one thing that must not be done.\n5. Compare:\n{p}\n6. Tell a partner why blocking comes before searching for the thief.",
+   "watch": [
+    {
+     "see": "If your first step is to find the thief:",
+     "means": "That is work for the police. Meanwhile money flows.",
+     "next": "First close the door."
+    },
+    {
+     "see": "If you wrote only “change the password”:",
+     "means": "That does not stop a new loan.",
+     "next": "Ask: is it an account the person has, or a new one?"
+    },
+    {
+     "see": "If no step has a name beside it:",
+     "means": "Then everybody waits for somebody else.",
+     "next": "Write one name for each step."
+    },
+    {
+     "see": "If something like this has happened to you or at home:",
+     "means": "It is not your fault, and help is there.",
+     "next": "Put the card away. Tell a parent or another adult you trust today. In the United States: IdentityTheft.gov or 1-877-438-4338."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Dana finds two payments she never made on her card": "Dana finds two payments she never made on her card.",
+    "call the bank with the number on the card\nhave the card blocked\nnew password, second step\nreport at IdentityTheft.gov\nnote day, time and name for each call\nread the next statements line by line": "Call the bank with the number on the card.\nHave the card blocked.\nNew password, second step.\nReport at IdentityTheft.gov.\nNote day, time and name for each call.\nRead the next statements line by line.",
+    "Mr. Sato gets a bill for a loan he never took": "Mr. Sato gets a bill for a loan he never took.",
+    "write to the lender that it was not him\nfreeze at all three bureaus\nreport at IdentityTheft.gov, keep the report\nask the bureaus to remove the loan\nkeep all letters": "Write to the lender that it was not him.\nFreeze at all three bureaus.\nReport at IdentityTheft.gov, keep the report.\nAsk the bureaus to remove the loan.\nKeep all letters.",
+    "a company lost the data of Yusuf, 13, with his identity number": "A company lost the data of Yusuf, 13, with his identity number.",
+    "tell a parent\nthe parent asks all three bureaus for a freeze for a person under 16\nbe wary of calls that mention the break-in\nnothing is given to callers": "Tell a parent.\nThe parent asks all three bureaus for a freeze for a person under 16.\nBe wary of calls that mention the break-in.\nNothing is given to callers.",
+    "somebody has got into the mail account of Ella": "Somebody has got into the mail account of Ella.",
+    "get back in by the official way\nnew password, second step\nsign out all devices\nchange other passwords that could be reset by mail\ntell friends that false mails may come": "Get back in by the official way.\nNew password, second step.\nSign out all devices.\nChange other passwords that could be reset by mail.\nTell friends that false mails may come."
+   }
+  }
+ },
+ "lines": {
+  "signorordinary": "Is this a warning sign, or an ordinary event? Tap one. Then tap the check mark.",
+  "signorordinary.y": "It does not fit with what the person did. Somebody else may be behind it.",
+  "signorordinary.o": "It fits with something the person did or knows.",
+  "whichlockforwh": "What does this do? Tap one. Then tap the check mark.",
+  "whichlockforwh.n": "It works at the place where lenders look before they open an account.",
+  "whichlockforwh.e": "It works at the sign-in, or shows quickly that somebody got in.",
+  "whichlockforwh.d": "It leaves less to find or to copy.",
+  "whathelpsmostn.i1": "Which step hinders new loans in her name? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i1.why": "A new password guards an account she has. A loan would be a new one.",
+  "whathelpsmostn.i2": "Did the freeze stop that? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i2.why": "For the account she has, the password and a second step count.",
+  "whathelpsmostn.i3": "What does he do first? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i3.why": "The number on the card leads to the real bank, and time counts.",
+  "whathelpsmostn.i4": "How does Emma find out whether it is true? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i4.why": "A false page can look perfect. Her own way cannot be faked by the text.",
+  "whathelpsmostn.i5": "What is in danger? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i5.why": "Thieves try the same password elsewhere.",
+  "whathelpsmostn.i6": "Where can she report it in the US and get a plan? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i6.why": "The site of the Federal Trade Commission gives steps and ready letters.",
+  "whathelpsmostn.i7": "What should happen to the letter? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i7.why": "Letters and dates are proof when the loan is disputed.",
+  "whathelpsmostn.i8": "What is true? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i8.why": "The Federal Trade Commission says so plainly.",
+  "whathelpsmostn.i9": "What does she do? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i9.why": "Lifting is free, and afterward the freeze can go back on.",
+  "whathelpsmostn.i10": "What does he do? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i10.why": "A person under 16 can be a victim too. A parent can ask the bureaus for a freeze.",
+  "whathelpsmostn.i11": "What is the code for? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i11.why": "Whoever has password and code is inside.",
+  "whathelpsmostn.i12": "What comes first? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i12.why": "The sooner it is reported, the less can be lost, also by law.",
+  "whathelpsmostn.i13": "What is a good answer? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i13.why": "A contest has no good reason to ask. And somebody else's number is not yours to give.",
+  "whathelpsmostn.i14": "What does he overlook? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i14.why": "His data are also stored where he has no say.",
+  "whathelpsmostn.i15": "Why does that matter? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i15.why": "The debt goes on. A thief may have sent the mail elsewhere.",
+  "whathelpsmostn.i16": "What is true? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i16.why": "The second step stops a thief who has only the password. The password should still be strong.",
+  "whathelpsmostn.i17": "What would help her most? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i17.why": "Shame costs time, and time helps the thief.",
+  "whathelpsmostn.i18": "What about the other two? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i18.why": "For a freeze you ask all three. Only with a fraud alert does one tell the others.",
+  "whathelpsmostn.i19": "What about the other two? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i19.why": "That is how alerts differ from a freeze.",
+  "whathelpsmostn.i20": "Why is mail so important? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i20.why": "Whoever reads the mail can set new passwords elsewhere.",
+  "whathelpsmostn.i21": "What is the matter? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i21.why": "The place is the problem. A password manager or a locked drawer at home is better.",
+  "whathelpsmostn.i22": "Does this prove that he is from the bank? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i22.why": "Data from a break-in are sold. Knowing them proves nothing.",
+  "whathelpsmostn.i23": "What is the safest way? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i23.why": "A shredded paper gives nobody a full number.",
+  "whathelpsmostn.i24": "Why can that be useful? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i24.why": "A way back in helps when a thief has changed the password.",
+  "whathelpsmostn.i25": "Is everything done? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i25.why": "As long as the thief has the password, it can happen again.",
+  "whathelpsmostn.i26": "What can she do for free? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i26.why": "Everybody may dispute errors, and it costs nothing.",
+  "whathelpsmostn.i27": "Which idea is best? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i27.why": "Length and surprise count. A name is the first thing a thief tries. Never use an example you have seen.",
+  "whathelpsmostn.i28": "Can the dead be victims? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i28.why": "A name can still be used. The family reports it.",
+  "whathelpsmostn.i29": "What is the best question? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i29.why": "Codes and private things stand in messages.",
+  "whathelpsmostn.i30": "Has it run out? Tap one. Then tap the check mark.",
+  "whathelpsmostn.i30.why": "The one year belongs to a first fraud alert.",
+  "statementagain.i1": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i1.why": "The post office, the pharmacy and the bike shop have receipts.\nThe market for 5 dollars has none. Somebody should ask the bank.",
+  "statementagain.i2": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i2.why": "The bus, the bike shop and the bakery have receipts.\nThe kiosk for 37 dollars has none. Somebody should ask the bank.",
+  "statementagain.i3": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i3.why": "At the bike shop the receipt says 16 and the statement 61.",
+  "statementagain.i4": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i4.why": "The bus, the music shop and the pharmacy have receipts.\nThe pool for 37 dollars has none. Somebody should ask the bank.",
+  "statementagain.i5": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i5.why": "The pool, the bus and the kiosk have receipts.\nThe music shop for 33 dollars has none. Somebody should ask the bank.",
+  "statementagain.i6": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i6.why": "At the movie theater the receipt says 21 and the statement 12.",
+  "statementagain.i7": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i7.why": "The music shop, the kiosk and the bookshop have receipts.\nThe paint shop for 9 dollars has none. Somebody should ask the bank.",
+  "statementagain.i8": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i8.why": "The bakery, the pool and the post office have receipts.\nThe bus for 58 dollars has none. Somebody should ask the bank.",
+  "statementagain.i9": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i9.why": "At the bus the receipt says 84 and the statement 48.",
+  "statementagain.i10": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i10.why": "The market, the bakery and the post office have receipts.\nThe paint shop for 9 dollars has none. Somebody should ask the bank.",
+  "statementagain.i11": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i11.why": "The kiosk, the bike shop and the movie theater have receipts.\nThe toy shop for 12 dollars has none. Somebody should ask the bank.",
+  "statementagain.i12": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i12.why": "At the toy shop the receipt says 64 and the statement 46.",
+  "statementagain.i13": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i13.why": "The pharmacy, the garden shop and the post office have receipts.\nThe movie theater for 33 dollars has none. Somebody should ask the bank.",
+  "statementagain.i14": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i14.why": "The pool, the music shop and the market have receipts.\nThe bike shop for 38 dollars has none. Somebody should ask the bank.",
+  "statementagain.i15": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i15.why": "At the bike shop the receipt says 62 and the statement 26.",
+  "statementagain.i16": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i16.why": "The bakery, the market and the music shop have receipts.\nThe bus for 8 dollars has none. Somebody should ask the bank.",
+  "statementagain.i17": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i17.why": "The bike shop, the pharmacy and the music shop have receipts.\nThe post office for 25 dollars has none. Somebody should ask the bank.",
+  "statementagain.i18": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i18.why": "At the bookshop the receipt says 24 and the statement 42.",
+  "statementagain.i19": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i19.why": "The pharmacy, the toy shop and the pool have receipts.\nThe kiosk for 15 dollars has none. Somebody should ask the bank.",
+  "statementagain.i20": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i20.why": "The post office, the kiosk and the bookshop have receipts.\nThe bus for 25 dollars has none. Somebody should ask the bank.",
+  "statementagain.i21": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i21.why": "At the music shop the receipt says 41 and the statement 14.",
+  "statementagain.i22": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i22.why": "The kiosk, the bookshop and the bakery have receipts.\nThe garden shop for 14 dollars has none. Somebody should ask the bank.",
+  "statementagain.i23": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i23.why": "The bus, the paint shop and the toy shop have receipts.\nThe movie theater for 14 dollars has none. Somebody should ask the bank.",
+  "statementagain.i24": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i24.why": "At the bike shop the receipt says 31 and the statement 13.",
+  "statementagain.i25": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i25.why": "The paint shop, the post office and the toy shop have receipts.\nThe music shop for 24 dollars has none. Somebody should ask the bank.",
+  "statementagain.i26": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i26.why": "The bike shop, the garden shop and the bakery have receipts.\nThe movie theater for 15 dollars has none. Somebody should ask the bank.",
+  "statementagain.i27": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i27.why": "At the bakery the receipt says 85 and the statement 58.",
+  "statementagain.i28": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i28.why": "The bakery, the paint shop and the pool have receipts.\nThe toy shop for 13 dollars has none. Somebody should ask the bank.",
+  "statementagain.i29": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i29.why": "The market, the bakery and the post office have receipts.\nThe pool for 35 dollars has none. Somebody should ask the bank.",
+  "statementagain.i30": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i30.why": "At the bookshop the receipt says 75 and the statement 57.",
+  "statementagain.i31": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i31.why": "The pool, the music shop and the toy shop have receipts.\nThe garden shop for 30 dollars has none. Somebody should ask the bank.",
+  "statementagain.i32": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i32.why": "The movie theater, the pharmacy and the pool have receipts.\nThe paint shop for 27 dollars has none. Somebody should ask the bank.",
+  "statementagain.i33": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i33.why": "At the movie theater the receipt says 26 and the statement 62.",
+  "statementagain.i34": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i34.why": "The bike shop, the bus and the movie theater have receipts.\nThe kiosk for 33 dollars has none. Somebody should ask the bank.",
+  "statementagain.i35": "Which payment has no receipt? Tap one. Then tap the check mark.",
+  "statementagain.i35.why": "The bike shop, the toy shop and the movie theater have receipts.\nThe market for 22 dollars has none. Somebody should ask the bank.",
+  "statementagain.i36": "Where do statement and receipt differ? Tap one. Then tap the check mark.",
+  "statementagain.i36.why": "At the bike shop the receipt says 48 and the statement 84."
+ }
+}

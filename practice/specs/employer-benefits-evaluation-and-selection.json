@@ -1,0 +1,1229 @@
+{
+ "topic": "employer-benefits-evaluation-and-selection",
+ "learner": "self",
+ "understand": {
+  "whole": "pay is more than the wage: insurance, money for later, paid days off, training",
+  "share": "in US private companies benefits were 30.0% of what an hour of work cost the employer (September 2026); it is an average, many jobs offer far less",
+  "match": "a match: the employer adds money when the worker puts some into the retirement plan, up to a limit",
+  "vest": "vesting: some of the employer's part becomes yours only after some years; your own part is always yours",
+  "fit": "the best choice depends on health, family and money at hand",
+  "time": "choices can usually be made once a year, or within a short time after a life event"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names what a benefit gives"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out match, package and what is lost by leaving"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "finds the hole in an offer or an argument"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "compares two offers for an invented person"
+  }
+ },
+ "errors": {
+  "whatdoesitgive-as-n": {
+   "looks": "puts something else under \"money now\"",
+   "suggests": "may call every benefit money",
+   "next": "can it be spent this month?"
+  },
+  "whatdoesitgive-as-l": {
+   "looks": "puts something else under \"money for later\"",
+   "suggests": "may think that every benefit is for later",
+   "next": "when can it be used?"
+  },
+  "whatdoesitgive-as-p": {
+   "looks": "puts something else under \"protection against large costs\"",
+   "suggests": "may take every benefit for insurance",
+   "next": "when does it pay?"
+  },
+  "whatdoesitgive-as-t": {
+   "looks": "puts something else under \"time or learning\"",
+   "suggests": "may have thought of free time or a course",
+   "next": "is it measured in days or in skills?"
+  },
+  "match-on-everything": {
+   "looks": "matches all that is put in",
+   "suggests": "may have missed the limit, or used it without need",
+   "next": "the match counts what was put in, but no more than the limit"
+  },
+  "gives-own-part": {
+   "looks": "gives what the worker puts in",
+   "suggests": "may have mixed up whose money it is",
+   "next": "what does the employer add?"
+  },
+  "full-instead-of-half": {
+   "looks": "counts a full dollar for each dollar",
+   "suggests": "may have misread how much is added for one dollar",
+   "next": "is it 50 cents or a whole dollar?"
+  },
+  "wage-only": {
+   "looks": "looks at the wage and stops",
+   "suggests": "the wage is the large number",
+   "next": "add the other parts"
+  },
+  "forgets-own-premium": {
+   "looks": "leaves out what is taken off for insurance",
+   "suggests": "may read only what is given",
+   "next": "take away what the worker pays"
+  },
+  "leaves-with-all": {
+   "looks": "thinks all the money goes along",
+   "suggests": "may not know vesting",
+   "next": "the own part always, the employer's part by the table"
+  },
+  "leaves-with-nothing": {
+   "looks": "thinks that only the own part, or nothing, goes along",
+   "suggests": "may not know vesting",
+   "next": "the own part always, the employer's part by the table"
+  },
+  "takes-average-as-promise": {
+   "looks": "takes an average for this one offer",
+   "suggests": "may forget that jobs differ",
+   "next": "what does this letter say?"
+  },
+  "one-size-for-all": {
+   "looks": "thinks one plan is best for everybody",
+   "suggests": "may forget how lives differ",
+   "next": "whose health, family and savings are meant?"
+  },
+  "misses-the-time": {
+   "looks": "passes over a date or a waiting time",
+   "suggests": "dates stand in small print",
+   "next": "from when, until when, and what if you leave?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-give",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesitgive",
+    "groups": {
+     "n": "money now",
+     "l": "money for later",
+     "p": "protection against large costs",
+     "t": "time or learning"
+    },
+    "items": [
+     {
+      "t": "18 dollars for each hour",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "a bonus of 300 dollars in December",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "50 dollars a month toward the bus ticket",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "time and a half for hours on Sunday",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "a meal in the canteen that costs 4 dollars less than outside",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "250 dollars for work boots in the first week",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "the tips of the evening, paid out the same night",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "400 dollars for signing the contract, paid in the first month",
+      "g": "n",
+      "e": {
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "The employer adds 50 cents for each dollar put into the retirement plan.",
+      "g": "l",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "a pension after thirty years of service",
+      "g": "l",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "a retirement plan that takes 3% of the pay each month",
+      "g": "l",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "money in a plan that becomes yours after three years",
+      "g": "l",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "a yearly payment by the company into each worker's 401(k)",
+      "g": "l",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "shares of the company that may be sold in five years",
+      "g": "l",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "a savings plan you may draw from once you are in your sixties",
+      "g": "l",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "p": "whatdoesitgive-as-p",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "health insurance; the company pays most of the premium",
+      "g": "p",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "insurance that pays a part of the wage after an accident",
+      "g": "p",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "life insurance worth one year of pay",
+      "g": "p",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "a dental plan",
+      "g": "p",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "an account for doctor bills, filled before taxes",
+      "g": "p",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "cover for medicine after a small part of your own",
+      "g": "p",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "insurance for eyeglasses and eye tests",
+      "g": "p",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "t": "whatdoesitgive-as-t"
+      }
+     },
+     {
+      "t": "fifteen paid days off each year",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     },
+     {
+      "t": "a paid course for the driver's license for trucks",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     },
+     {
+      "t": "six weeks with pay after a birth",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     },
+     {
+      "t": "Fridays off in summer",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     },
+     {
+      "t": "the right to work from home on two days",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     },
+     {
+      "t": "an hour a week with somebody who teaches you the trade",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     },
+     {
+      "t": "paid sick days",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     },
+     {
+      "t": "two half days a year for volunteer work, with pay",
+      "g": "t",
+      "e": {
+       "n": "whatdoesitgive-as-n",
+       "l": "whatdoesitgive-as-l",
+       "p": "whatdoesitgive-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "work-out-the-offer",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "workouttheoffe",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The employer adds 50 cents for each dollar that Ben puts in, but only for the first $1,000 a year. This year $800 is put in.",
+      "a": "$400",
+      "no": {
+       "$800": "gives-own-part",
+       "$500": "match-on-everything"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Wage: $41,000 a year. The employer adds $1,200 for later and pays $200 toward the bus. For insurance $120 a month is taken off.",
+      "a": "$40,960",
+      "no": {
+       "$41,000": "wage-only",
+       "$39,560": "wage-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In the plan: $1,300 of your own, $3,000 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 5 years.",
+      "a": "$3,700",
+      "no": {
+       "$1,300": "leaves-with-nothing",
+       "$4,300": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The employer adds 50 cents for each dollar that Emre puts in, but only for the first $600 a year. This year $400 is put in.",
+      "a": "$200",
+      "no": {
+       "$400": "gives-own-part",
+       "$100": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Wage: $47,000 a year. The employer adds $1,400 for later and pays $300 toward the bus. For insurance $130 a month is taken off.",
+      "a": "$47,140",
+      "no": {
+       "$47,000": "wage-only",
+       "$45,440": "wage-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the plan: $3,300 of your own, $1,300 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 2 years.",
+      "a": "$3,560",
+      "no": {
+       "$4,600": "leaves-with-all",
+       "$3,300": "leaves-with-nothing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The employer adds 1 dollar for each dollar that Amara puts in, but only for the first $1,000 a year. This year $800 is put in.",
+      "a": "$800",
+      "no": {
+       "$1,000": "match-on-everything",
+       "$400": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wage: $45,000 a year. The employer adds $400 for later and pays $500 toward the bus. For insurance $130 a month is taken off.",
+      "a": "$44,340",
+      "no": {
+       "$45,900": "forgets-own-premium",
+       "$45,000": "wage-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In the plan: $4,700 of your own, $800 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 4 years.",
+      "a": "$5,180",
+      "no": {
+       "$4,700": "leaves-with-nothing",
+       "$5,500": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The employer adds 50 cents for each dollar that Mateo puts in, but only for the first $1,500 a year. This year $1,400 is put in.",
+      "a": "$700",
+      "no": {
+       "$1,400": "gives-own-part",
+       "$750": "match-on-everything"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Wage: $47,000 a year. The employer adds $900 for later and pays $1,000 toward the bus. For insurance $100 a month is taken off.",
+      "a": "$47,700",
+      "no": {
+       "$48,900": "forgets-own-premium",
+       "$45,800": "wage-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In the plan: $1,800 of your own, $500 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 2 years.",
+      "a": "$1,900",
+      "no": {
+       "$1,800": "leaves-with-nothing",
+       "$2,300": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The employer adds 1 dollar for each dollar that Sami puts in, but only for the first $800 a year. This year $1,000 is put in.",
+      "a": "$800",
+      "no": {
+       "$1,000": "match-on-everything",
+       "$400": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Wage: $40,000 a year. The employer adds $300 for later and pays $1,000 toward the bus. For insurance $50 a month is taken off.",
+      "a": "$40,700",
+      "no": {
+       "$40,000": "wage-only",
+       "$39,400": "wage-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the plan: $4,700 of your own, $2,300 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 4 years.",
+      "a": "$6,080",
+      "no": {
+       "$7,000": "leaves-with-all",
+       "$4,700": "leaves-with-nothing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The employer adds 50 cents for each dollar that Viktor puts in, but only for the first $1,200 a year. This year $1,000 is put in.",
+      "a": "$500",
+      "no": {
+       "$1,000": "gives-own-part",
+       "$250": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Wage: $37,000 a year. The employer adds $800 for later and pays $500 toward the bus. For insurance $90 a month is taken off.",
+      "a": "$37,220",
+      "no": {
+       "$38,300": "forgets-own-premium",
+       "$37,000": "wage-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In the plan: $1,800 of your own, $1,000 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 3 years.",
+      "a": "$2,200",
+      "no": {
+       "$2,800": "leaves-with-all",
+       "$1,800": "leaves-with-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The employer adds 50 cents for each dollar that Lena puts in, but only for the first $1,500 a year. This year $1,700 is put in.",
+      "a": "$750",
+      "no": {
+       "$1,700": "gives-own-part",
+       "$1,500": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Wage: $49,000 a year. The employer adds $1,500 for later and pays $600 toward the bus. For insurance $120 a month is taken off.",
+      "a": "$49,660",
+      "no": {
+       "$49,000": "wage-only",
+       "$51,100": "forgets-own-premium"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In the plan: $2,500 of your own, $1,100 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 2 years.",
+      "a": "$2,720",
+      "no": {
+       "$2,500": "leaves-with-nothing",
+       "$3,600": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The employer adds 50 cents for each dollar that Viktor puts in, but only for the first $2,000 a year. This year $1,600 is put in.",
+      "a": "$800",
+      "no": {
+       "$1,600": "gives-own-part",
+       "$400": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Wage: $46,000 a year. The employer adds $1,000 for later and pays $500 toward the bus. For insurance $40 a month is taken off.",
+      "a": "$47,020",
+      "no": {
+       "$46,000": "wage-only",
+       "$45,520": "wage-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In the plan: $6,000 of your own, $2,400 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 1 year.",
+      "a": "$6,000",
+      "no": {
+       "$8,400": "leaves-with-all",
+       "$6,480": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The employer adds 50 cents for each dollar that Priya puts in, but only for the first $1,200 a year. This year $800 is put in.",
+      "a": "$400",
+      "no": {
+       "$800": "gives-own-part",
+       "$200": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Wage: $36,000 a year. The employer adds $900 for later and pays $500 toward the bus. For insurance $150 a month is taken off.",
+      "a": "$35,600",
+      "no": {
+       "$36,000": "wage-only",
+       "$37,400": "forgets-own-premium"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In the plan: $5,600 of your own, $2,200 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 2 years.",
+      "a": "$6,040",
+      "no": {
+       "$7,800": "leaves-with-all",
+       "$5,600": "leaves-with-nothing"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The employer adds 50 cents for each dollar that Priya puts in, but only for the first $1,200 a year. This year $1,800 is put in.",
+      "a": "$600",
+      "no": {
+       "$900": "match-on-everything",
+       "$1,800": "gives-own-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Wage: $45,000 a year. The employer adds $900 for later and pays $800 toward the bus. For insurance $140 a month is taken off.",
+      "a": "$45,020",
+      "no": {
+       "$45,000": "wage-only",
+       "$46,700": "forgets-own-premium"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In the plan: $5,700 of your own, $1,600 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 4 years.",
+      "a": "$6,660",
+      "no": {
+       "$5,700": "leaves-with-nothing",
+       "$7,300": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The employer adds 50 cents for each dollar that Ivo puts in, but only for the first $800 a year. This year $600 is put in.",
+      "a": "$300",
+      "no": {
+       "$600": "gives-own-part",
+       "$150": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Wage: $44,000 a year. The employer adds $700 for later and pays $900 toward the bus. For insurance $60 a month is taken off.",
+      "a": "$44,880",
+      "no": {
+       "$44,000": "wage-only",
+       "$43,280": "wage-only"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "In the plan: $3,300 of your own, $2,700 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 4 years.",
+      "a": "$4,920",
+      "no": {
+       "$6,000": "leaves-with-all",
+       "$3,300": "leaves-with-nothing"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The employer adds 50 cents for each dollar that Ivo puts in, but only for the first $1,500 a year. This year $2,500 is put in.",
+      "a": "$750",
+      "no": {
+       "$1,250": "match-on-everything",
+       "$1,500": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Wage: $50,000 a year. The employer adds $500 for later and pays $600 toward the bus. For insurance $110 a month is taken off.",
+      "a": "$49,780",
+      "no": {
+       "$50,000": "wage-only",
+       "$51,100": "forgets-own-premium"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "In the plan: $3,900 of your own, $800 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 2 years.",
+      "a": "$4,060",
+      "no": {
+       "$3,900": "leaves-with-nothing",
+       "$4,700": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "The employer adds 1 dollar for each dollar that Lena puts in, but only for the first $1,500 a year. This year $2,100 is put in.",
+      "a": "$1,500",
+      "no": {
+       "$2,100": "match-on-everything",
+       "$3,000": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Wage: $34,000 a year. The employer adds $1,500 for later and pays $300 toward the bus. For insurance $50 a month is taken off.",
+      "a": "$35,200",
+      "no": {
+       "$35,800": "forgets-own-premium",
+       "$33,400": "wage-only"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "In the plan: $4,600 of your own, $2,600 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 3 years.",
+      "a": "$5,640",
+      "no": {
+       "$4,600": "leaves-with-nothing",
+       "$7,200": "leaves-with-all"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "The employer adds 1 dollar for each dollar that Farah puts in, but only for the first $800 a year. This year $1,000 is put in.",
+      "a": "$800",
+      "no": {
+       "$1,600": "full-instead-of-half",
+       "$400": "full-instead-of-half"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Wage: $47,000 a year. The employer adds $1,100 for later and pays $500 toward the bus. For insurance $70 a month is taken off.",
+      "a": "$47,760",
+      "no": {
+       "$47,000": "wage-only",
+       "$46,160": "wage-only"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "In the plan: $4,300 of your own, $2,600 from the employer. The table: 2 years 20%, 3 years 40%, 4 years 60%, 5 years 80%, 6 years 100%. You leave after 2 years.",
+      "a": "$4,820",
+      "no": {
+       "$6,900": "leaves-with-all",
+       "$4,300": "leaves-with-nothing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-offer",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "readtheoffer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Offer A: 42,000. Offer B: 40,000 and full health insurance; under A the same insurance costs 3,000 a year.",
+      "a": "B, by 1,000",
+      "no": {
+       "A, by 2,000": "wage-only",
+       "both are the same": "wage-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“On average benefits are 30% of the cost of work. So this job gives 30% too.”",
+      "a": "An average says nothing about one job.",
+      "no": {
+       "The average is always lower than each job.": "takes-average-as-promise",
+       "Benefits are never counted at all.": "wage-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“I will put money into the plan next year. The match will wait for me.”",
+      "a": "It is gone.",
+      "no": {
+       "It is paid twice next year.": "misses-the-time",
+       "It goes to the coworkers at once.": "misses-the-time"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I leave in May. The employer's part is mine, it is in my plan.”",
+      "a": "the vesting table",
+      "no": {
+       "the weather in May": "misses-the-time",
+       "the wage of the boss": "takes-average-as-promise"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Plan 1: premium 60, deductible 3,000. Plan 2: premium 160, deductible 500. Rosa needs treatment each month.",
+      "a": "What will each plan cost her in a year?",
+      "no": {
+       "Which premium is the smaller one of the two?": "one-size-for-all",
+       "Which plan do most coworkers take?": "one-size-for-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The same two plans. Finn is healthy but has 200 dollars saved.",
+      "a": "He could not pay 3,000 at once.",
+      "no": {
+       "None, healthy people never need a doctor.": "one-size-for-all",
+       "That his premium is too high for him.": "wage-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Letter: “Insurance begins after 90 days.” Mina starts on June 1.",
+      "a": "cover for the first three months",
+      "no": {
+       "nothing, she is new": "misses-the-time",
+       "a lower wage for ninety days": "wage-only"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An account for doctor bills loses what is left at the end of the year, by the plan's rules.",
+      "a": "what will surely be spent",
+      "no": {
+       "as much as is allowed": "misses-the-time",
+       "half of the wage, to be safe": "one-size-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Unlimited days off!” In this team nobody has taken more than six.",
+      "a": "How many days do people really take?",
+      "no": {
+       "How many days has a year in all?": "takes-average-as-promise",
+       "Why does the team work so little?": "takes-average-as-promise"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“We offer a match.”",
+      "a": "how much, and up to what limit",
+      "no": {
+       "the name of the bank": "wage-only",
+       "the color of the form": "wage-only"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Offer A pays 18 an hour for 40 hours. Offer B pays 20 an hour for 30 hours.",
+      "a": "A, by 120",
+      "no": {
+       "B, by 2": "wage-only",
+       "B, by 120": "wage-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A form asks who should get the life insurance. Ravi leaves it empty.",
+      "a": "Rules decide, and not Ravi.",
+      "no": {
+       "The money is then paid out to Ravi himself.": "misses-the-time",
+       "The insurance costs twice as much.": "wage-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Our plan was right for you last year, so it renews.” Since then twins were born.",
+      "a": "look at the choice again",
+      "no": {
+       "nothing, a plan is a plan": "one-size-for-all",
+       "stop working there": "one-size-for-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two offers with the same pay. One is ten minutes away, the other 70.",
+      "a": "two more hours each day",
+      "no": {
+       "nothing, the pay is the same": "wage-only",
+       "one hour each week": "wage-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Offer: “up to 5,000 dollars bonus.”",
+      "a": "nothing in dollars",
+      "no": {
+       "5,000 dollars": "takes-average-as-promise",
+       "half of it, 2,500 dollars": "takes-average-as-promise"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I am young, retirement is far away, so the match is of no use to me.”",
+      "a": "The employer's part is lost if they wait.",
+      "no": {
+       "Young people get no match by law in any state.": "one-size-for-all",
+       "Retirement comes sooner for the young.": "misses-the-time"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“They match the first 4%. I put in 2% and get the full match.”",
+      "a": "They get a match on 2%.",
+      "no": {
+       "They get a match on 4%.": "match-on-everything",
+       "They get no match.": "misses-the-time"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A plan covers only doctors on a list. Ana's doctor is not on it.",
+      "a": "The visits may cost her more.",
+      "no": {
+       "The doctor has to join the list.": "one-size-for-all",
+       "Nothing, all doctors are equal.": "one-size-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The company pays for a course, but whoever leaves within a year pays it back.",
+      "a": "the cost of the course",
+      "no": {
+       "nothing, it is a gift": "misses-the-time",
+       "one year of wages": "wage-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The insurance is free!” The letter says: free for the worker; a partner costs 300 a month.",
+      "a": "for the worker alone",
+      "no": {
+       "for the whole family": "one-size-for-all",
+       "for nobody at all, it is a trick": "one-size-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Sign today, or the offer is gone.”",
+      "a": "May I have it in writing until Friday?",
+      "no": {
+       "Then I must sign right now, or lose it.": "misses-the-time",
+       "Then I will never work anywhere.": "one-size-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Six paid sick days, but the boss is angry when they are used.",
+      "a": "how things are done there",
+      "no": {
+       "the number of days": "takes-average-as-promise",
+       "whether they are paid": "wage-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Wage 36,000 and a match worth 1,000, or wage 37,500 and none. Theo cannot put anything aside now.",
+      "a": "the second, by 1,500",
+      "no": {
+       "the first, by 1,000": "match-on-everything",
+       "the first, matches always win": "one-size-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A worker is paid as self-employed: more per hour, no insurance, no days off.",
+      "a": "the extra pay with what is missing",
+      "no": {
+       "only the two hourly rates": "wage-only",
+       "only the number of days off": "wage-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-letters",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Kofi, 24, healthy, 6,000 dollars saved, wants to learn",
+      "k": "training weighs much; a higher deductible may be bearable; the match counts only if he can put money in"
+     },
+     {
+      "w": "Marta has two children and needs medicine each month",
+      "k": "insurance for the family and its deductible weigh most; sick days too"
+     },
+     {
+      "w": "Sol, 60, wants to stop working in five years",
+      "k": "the match and the vesting table: will five years be enough?"
+     },
+     {
+      "w": "Bao looks after his ill father two afternoons a week",
+      "k": "hours and free days may weigh more than the wage"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "letter A: 41,000 dollars, 10 free days, insurance 150 a month with a deductible of 2,500, match 50 cents per dollar up to 2,000\nletter B: 38,500 dollars, 20 free days, insurance 60 a month with a deductible of 750, a paid course, no match\ninvented person: {w}",
+   "ask": "work out both letters for one year: wage, less the premiums, plus the match if 2,000 is put in | A: 41,000 − 1,800 + 1,000 = 40,200; B: 38,500 − 720 = 37,780 | list what has no price: days, the course | choose for this person and write two reasons | write what would have to change for the other letter to win | compare: {k}",
+   "watch": [
+    {
+     "see": "you chose the larger sum at once",
+     "means": "the sum leaves out days, health and the course",
+     "next": "which line of the letter matters most to this person?"
+    },
+    {
+     "see": "you counted the match for somebody who can put nothing in",
+     "means": "then the employer adds nothing",
+     "next": "work it out once more without it"
+    },
+    {
+     "see": "you and a partner chose differently",
+     "means": "both can be sensible",
+     "next": "find the one fact on which it turns"
+    },
+    {
+     "see": "you left out the deductible",
+     "means": "it hurts only in a year of illness",
+     "next": "work out one healthy and one hard year"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "tax rules and yearly limits for accounts": "they change each year; only named",
+  "which plan or fund to take": "no advice",
+  "other countries": "the lesson names the United States"
+ },
+ "sources": [
+  "https://www.bls.gov/news.release/ecec.nr0.htm",
+  "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan",
+  "https://www.irs.gov/publications/p969",
+  "https://www.healthcare.gov/glossary/special-enrollment-period/",
+  "https://www.healthcare.gov/glossary/deductible/"
+ ],
+ "lines": {
+  "whatdoesitgive": "what does this part of the offer give?",
+  "whatdoesitgive.n": "it arrives with the pay or soon after",
+  "whatdoesitgive.l": "it is put aside for old age or grows in a plan",
+  "whatdoesitgive.p": "it pays when somebody is ill, hurt or dies",
+  "whatdoesitgive.t": "it gives days, hours or skills",
+  "workouttheoffe.i1": "How many dollars does the employer add?",
+  "workouttheoffe.i1.why": "the part up to the limit is 800; half of it is 400",
+  "workouttheoffe.i2": "What is all that worth in one year?",
+  "workouttheoffe.i2.why": "41,000 and 1,200 and 200 are 42,400; less 12 times 120, which is 1,440, is 40,960",
+  "workouttheoffe.i3": "How many dollars are yours?",
+  "workouttheoffe.i3.why": "your own 1,300 always; of the 3,000 you keep 80%, which is 2,400; together 3,700",
+  "workouttheoffe.i4": "How many dollars does the employer add?",
+  "workouttheoffe.i4.why": "the part up to the limit is 400; half of it is 200",
+  "workouttheoffe.i5": "What is all that worth in one year?",
+  "workouttheoffe.i5.why": "47,000 and 1,400 and 300 are 48,700; less 12 times 130, which is 1,560, is 47,140",
+  "workouttheoffe.i6": "How many dollars are yours?",
+  "workouttheoffe.i6.why": "your own 3,300 always; of the 1,300 you keep 20%, which is 260; together 3,560",
+  "workouttheoffe.i7": "How many dollars does the employer add?",
+  "workouttheoffe.i7.why": "the part up to the limit is 800; one dollar for each",
+  "workouttheoffe.i8": "What is all that worth in one year?",
+  "workouttheoffe.i8.why": "45,000 and 400 and 500 are 45,900; less 12 times 130, which is 1,560, is 44,340",
+  "workouttheoffe.i9": "How many dollars are yours?",
+  "workouttheoffe.i9.why": "your own 4,700 always; of the 800 you keep 60%, which is 480; together 5,180",
+  "workouttheoffe.i10": "How many dollars does the employer add?",
+  "workouttheoffe.i10.why": "the part up to the limit is 1,400; half of it is 700",
+  "workouttheoffe.i11": "What is all that worth in one year?",
+  "workouttheoffe.i11.why": "47,000 and 900 and 1,000 are 48,900; less 12 times 100, which is 1,200, is 47,700",
+  "workouttheoffe.i12": "How many dollars are yours?",
+  "workouttheoffe.i12.why": "your own 1,800 always; of the 500 you keep 20%, which is 100; together 1,900",
+  "workouttheoffe.i13": "How many dollars does the employer add?",
+  "workouttheoffe.i13.why": "the part up to the limit is 800; one dollar for each",
+  "workouttheoffe.i14": "What is all that worth in one year?",
+  "workouttheoffe.i14.why": "40,000 and 300 and 1,000 are 41,300; less 12 times 50, which is 600, is 40,700",
+  "workouttheoffe.i15": "How many dollars are yours?",
+  "workouttheoffe.i15.why": "your own 4,700 always; of the 2,300 you keep 60%, which is 1,380; together 6,080",
+  "workouttheoffe.i16": "How many dollars does the employer add?",
+  "workouttheoffe.i16.why": "the part up to the limit is 1,000; half of it is 500",
+  "workouttheoffe.i17": "What is all that worth in one year?",
+  "workouttheoffe.i17.why": "37,000 and 800 and 500 are 38,300; less 12 times 90, which is 1,080, is 37,220",
+  "workouttheoffe.i18": "How many dollars are yours?",
+  "workouttheoffe.i18.why": "your own 1,800 always; of the 1,000 you keep 40%, which is 400; together 2,200",
+  "workouttheoffe.i19": "How many dollars does the employer add?",
+  "workouttheoffe.i19.why": "the part up to the limit is 1,500; half of it is 750",
+  "workouttheoffe.i20": "What is all that worth in one year?",
+  "workouttheoffe.i20.why": "49,000 and 1,500 and 600 are 51,100; less 12 times 120, which is 1,440, is 49,660",
+  "workouttheoffe.i21": "How many dollars are yours?",
+  "workouttheoffe.i21.why": "your own 2,500 always; of the 1,100 you keep 20%, which is 220; together 2,720",
+  "workouttheoffe.i22": "How many dollars does the employer add?",
+  "workouttheoffe.i22.why": "the part up to the limit is 1,600; half of it is 800",
+  "workouttheoffe.i23": "What is all that worth in one year?",
+  "workouttheoffe.i23.why": "46,000 and 1,000 and 500 are 47,500; less 12 times 40, which is 480, is 47,020",
+  "workouttheoffe.i24": "How many dollars are yours?",
+  "workouttheoffe.i24.why": "your own 6,000 always; of the 2,400 you keep 0%, which is 0; together 6,000",
+  "workouttheoffe.i25": "How many dollars does the employer add?",
+  "workouttheoffe.i25.why": "the part up to the limit is 800; half of it is 400",
+  "workouttheoffe.i26": "What is all that worth in one year?",
+  "workouttheoffe.i26.why": "36,000 and 900 and 500 are 37,400; less 12 times 150, which is 1,800, is 35,600",
+  "workouttheoffe.i27": "How many dollars are yours?",
+  "workouttheoffe.i27.why": "your own 5,600 always; of the 2,200 you keep 20%, which is 440; together 6,040",
+  "workouttheoffe.i28": "How many dollars does the employer add?",
+  "workouttheoffe.i28.why": "the part up to the limit is 1,200; half of it is 600",
+  "workouttheoffe.i29": "What is all that worth in one year?",
+  "workouttheoffe.i29.why": "45,000 and 900 and 800 are 46,700; less 12 times 140, which is 1,680, is 45,020",
+  "workouttheoffe.i30": "How many dollars are yours?",
+  "workouttheoffe.i30.why": "your own 5,700 always; of the 1,600 you keep 60%, which is 960; together 6,660",
+  "workouttheoffe.i31": "How many dollars does the employer add?",
+  "workouttheoffe.i31.why": "the part up to the limit is 600; half of it is 300",
+  "workouttheoffe.i32": "What is all that worth in one year?",
+  "workouttheoffe.i32.why": "44,000 and 700 and 900 are 45,600; less 12 times 60, which is 720, is 44,880",
+  "workouttheoffe.i33": "How many dollars are yours?",
+  "workouttheoffe.i33.why": "your own 3,300 always; of the 2,700 you keep 60%, which is 1,620; together 4,920",
+  "workouttheoffe.i34": "How many dollars does the employer add?",
+  "workouttheoffe.i34.why": "the part up to the limit is 1,500; half of it is 750",
+  "workouttheoffe.i35": "What is all that worth in one year?",
+  "workouttheoffe.i35.why": "50,000 and 500 and 600 are 51,100; less 12 times 110, which is 1,320, is 49,780",
+  "workouttheoffe.i36": "How many dollars are yours?",
+  "workouttheoffe.i36.why": "your own 3,900 always; of the 800 you keep 20%, which is 160; together 4,060",
+  "workouttheoffe.i37": "How many dollars does the employer add?",
+  "workouttheoffe.i37.why": "the part up to the limit is 1,500; one dollar for each",
+  "workouttheoffe.i38": "What is all that worth in one year?",
+  "workouttheoffe.i38.why": "34,000 and 1,500 and 300 are 35,800; less 12 times 50, which is 600, is 35,200",
+  "workouttheoffe.i39": "How many dollars are yours?",
+  "workouttheoffe.i39.why": "your own 4,600 always; of the 2,600 you keep 40%, which is 1,040; together 5,640",
+  "workouttheoffe.i40": "How many dollars does the employer add?",
+  "workouttheoffe.i40.why": "the part up to the limit is 800; one dollar for each",
+  "workouttheoffe.i41": "What is all that worth in one year?",
+  "workouttheoffe.i41.why": "47,000 and 1,100 and 500 are 48,600; less 12 times 70, which is 840, is 47,760",
+  "workouttheoffe.i42": "How many dollars are yours?",
+  "workouttheoffe.i42.why": "your own 4,300 always; of the 2,600 you keep 20%, which is 520; together 4,820",
+  "readtheoffer.i1": "Which one is worth more here?",
+  "readtheoffer.i1.why": "A less 3,000 is 39,000; B is 40,000",
+  "readtheoffer.i2": "What is wrong?",
+  "readtheoffer.i2.why": "some jobs give much more, many give almost none",
+  "readtheoffer.i3": "What happens to this year's match?",
+  "readtheoffer.i3.why": "the employer adds only when the worker puts in",
+  "readtheoffer.i4": "What must be looked up?",
+  "readtheoffer.i4.why": "some of that part may become yours only after years",
+  "readtheoffer.i5": "Which question comes first?",
+  "readtheoffer.i5.why": "with much treatment, the plan with the higher premium can cost less in all",
+  "readtheoffer.i6": "What is his risk with plan 1?",
+  "readtheoffer.i6.why": "low premiums help only if the deductible could be paid",
+  "readtheoffer.i7": "What does she need to think about?",
+  "readtheoffer.i7.why": "until then she is not covered by this job",
+  "readtheoffer.i8": "How much should go in?",
+  "readtheoffer.i8.why": "what is not used can be lost",
+  "readtheoffer.i9": "What should be asked?",
+  "readtheoffer.i9.why": "what is allowed and what is done can differ",
+  "readtheoffer.i10": "What is missing for a sum?",
+  "readtheoffer.i10.why": "without rate and limit nobody can work it out",
+  "readtheoffer.i11": "Which one pays more a week?",
+  "readtheoffer.i11.why": "18 times 40 is 720; 20 times 30 is 600",
+  "readtheoffer.i12": "What may happen?",
+  "readtheoffer.i12.why": "a named person gets it; an empty line leaves it to the rules of the plan",
+  "readtheoffer.i13": "What should happen?",
+  "readtheoffer.i13.why": "a birth changes the needs, and it opens a time to choose",
+  "readtheoffer.i14": "What does the second one cost besides money?",
+  "readtheoffer.i14.why": "60 minutes more each way, twice a day",
+  "readtheoffer.i15": "What is promised for sure?",
+  "readtheoffer.i15.why": "up to names the most; the least can be zero",
+  "readtheoffer.i16": "What does this leave out?",
+  "readtheoffer.i16.why": "it may still be right to need the money today; but useless it is not",
+  "readtheoffer.i17": "What is true?",
+  "readtheoffer.i17.why": "the employer adds only to what is put in",
+  "readtheoffer.i18": "What does that mean?",
+  "readtheoffer.i18.why": "the list is called the network; outside it, much less may be paid",
+  "readtheoffer.i19": "What is the real price for Joel, who moves away in six months?",
+  "readtheoffer.i19.why": "he would leave too early and have to pay it back",
+  "readtheoffer.i20": "For whom is it free?",
+  "readtheoffer.i20.why": "read who is covered",
+  "readtheoffer.i21": "What is a fair answer?",
+  "readtheoffer.i21.why": "an honest employer can give a day to read",
+  "readtheoffer.i22": "What does the letter not show?",
+  "readtheoffer.i22.why": "people who work there can tell",
+  "readtheoffer.i23": "Which is worth more to him this year?",
+  "readtheoffer.i23.why": "without putting money in he gets no match",
+  "readtheoffer.i24": "What has to be compared?",
+  "readtheoffer.i24.why": "taxes, insurance and free days are then paid by the worker"
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "title": "Sealing concrete",
+ "intro": "You are learning what a sealer can do and what it cannot. You test with drops and work out amounts.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-around-instead": {
+   "means": "You added the sides all around. The edge and the surface may be mixed up.",
+   "next": "Ask whether you need a line around it or want to cover it."
+  },
+  "adds-two-sides": {
+   "means": "You added length and width. Plus may have stood in for times.",
+   "next": "Draw one row of squares and count the rows."
+  },
+  "one-row-off": {
+   "means": "The answer is one row too high or too low. It may be a slip in the times table.",
+   "next": "Work it out again in two parts."
+  }
+ },
+ "tasks": {
+  "which-protection": {
+   "title": "Which protection?",
+   "about": "This checks that you can match a wish or a problem with a kind of protection."
+  },
+  "before-the-coat": {
+   "title": "Before the coat",
+   "about": "This checks that you can find what went wrong before a sealer was laid."
+  },
+  "how-many-square-feet": {
+   "title": "How many square feet?",
+   "about": "This checks that you can work out an area for the sealer."
+  },
+  "the-drop-test": {
+   "title": "Do a drop test",
+   "materials": "A cup with a little clean water, a spoon or a straw, a clock, paper and a pencil.",
+   "setup": "Pick a dry concrete or stone surface outside, such as a step, a patio or a wall. No road or driveway in use. No rain for two days.\nToday’s question:\n{question}",
+   "say": "Write your guess. Put drops of the same size on {spots}. Look after 1 minute and after 5 minutes: round bead, flat and dark, or gone. Write a result that says only what the drops show.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If all drops had the same size:",
+     "means": "The test is fair in that point.",
+     "next": "Name one more thing that you kept the same."
+    },
+    {
+     "see": "If you wrote “the patio is sealed” after one drop:",
+     "means": "One drop speaks for one spot.",
+     "next": "Test two more places."
+    },
+    {
+     "see": "If the drop spread but left no dark spot:",
+     "means": "It may lie flat on a dirty or dusty surface.",
+     "next": "Wipe the place, let it dry, try again."
+    },
+    {
+     "see": "If the result surprised you:",
+     "means": "That is what a test is for.",
+     "next": "Write a reason and a way to check it."
+    }
+   ],
+   "safety": "Away from cars; wipe up what makes a path slippery. Water only: no cleaner, acid or sealer.",
+   "values": {
+    "is the whole surface the same?": "Is the whole surface the same?",
+    "where people walk, sealer wears off first. If one place drinks and one does not, the answer is no": "Where people walk, sealer wears off first. If one place drinks and one does not, the answer is no.",
+    "does shade change the result?": "Does shade change the result?",
+    "in the sun a thin drop may dry up instead of soaking in. A dark spot means it went in, no spot means it dried": "In the sun a thin drop may dry up instead of soaking in. A dark spot means it went in, no spot means it dried.",
+    "does it matter if the surface was wet before?": "Does it matter if the surface was wet before?",
+    "wet pores are full, so the drop may stay longer there. A test counts only on dry concrete": "Wet pores are full, so the drop may stay longer there. A test counts only on dry concrete.",
+    "do two materials behave alike?": "Do two materials behave alike?",
+    "glaze has no open pores, so the drop stays. That does not mean that somebody sealed it": "Glaze has no open pores, so the drop stays. That does not mean that somebody sealed it."
+   }
+  }
+ },
+ "lines": {
+  "seal": "Somebody wants to protect concrete. What fits best? Tap one. Then tap the check mark.",
+  "seal.p": "It works inside the pores. It keeps water out and leaves look and grip as they are.",
+  "seal.f": "A coat on the surface gives shine or color, or keeps spills off. It wears and can get slippery.",
+  "seal.w": "Water comes in from outside or below, and no coat takes that away.",
+  "seal.w1": "Frost protection with no change in looks.",
+  "seal.w2": "No film, so the rough surface stays.",
+  "seal.w3": "It does its work out of sight.",
+  "seal.w4": "Salt water stays out, and the look stays.",
+  "seal.w5": "Nothing smooth lies on top.",
+  "seal.w6": "There is no coat to wear off.",
+  "seal.w7": "Damp can still leave through the pores.",
+  "seal.w8": "Sealers inside the pores often last longest.",
+  "seal.w9": "No film means no shine.",
+  "seal.w10": "The grip decides.",
+  "seal.w11": "Color, shine and oil that wipes off: that is a film.",
+  "seal.w12": "Color comes with a coat.",
+  "seal.w13": "A film makes the color look deeper.",
+  "seal.w14": "The coat keeps spills out of the pores.",
+  "seal.w15": "Only a film gives a mirror.",
+  "seal.w16": "Color plus grit in a film.",
+  "seal.w17": "Shine and a closed surface, from a product made for tables.",
+  "seal.w18": "A closed film gives no more dust.",
+  "seal.w19": "The film shields the color from shoes.",
+  "seal.w20": "A clear coat over the lines takes the wear.",
+  "seal.w21": "Water comes in from the soil.",
+  "seal.w22": "A longer pipe helps more than any paint.",
+  "seal.w23": "Water moves through the wall and pushes the coat off.",
+  "seal.w24": "The ground leads the rain to the wall.",
+  "seal.w25": "Water pushes from below.",
+  "seal.w26": "That is pressure from outside; a waterproofing company looks.",
+  "seal.w27": "Clean the gutter first; that is a grown-up's job.",
+  "seal.w28": "That is a drain, not a wall. A plumber comes, and nobody steps in the water.",
+  "seal.w29": "It needs a drain or a cover.",
+  "seal.w30": "Seal it as you like, the water still runs to the wall.",
+  "coat.i1": "What was forgotten? Tap one. Then tap the check mark.",
+  "coat.i1.why": "The top dries first. Damp inside pushes the film off, so follow the wait on the label.",
+  "coat.i2": "What does it show? Tap one. Then tap the check mark.",
+  "coat.i2.why": "Sealed pores do not drink.",
+  "coat.i3": "What do you write? Tap one. Then tap the check mark.",
+  "coat.i3.why": "Tires turn near the garage; the test says something about its own spot only.",
+  "coat.i4": "What is the earliest date? Tap one. Then tap the check mark.",
+  "coat.i4.why": "1 + 28 = 29.",
+  "coat.i5": "How many gallons for one coat? Tap one. Then tap the check mark.",
+  "coat.i5.why": "40 × 18 = 720, and 720 / 200 = 3.6, so 4 cans.",
+  "coat.i6": "Which number do you plan with? Tap one. Then tap the check mark.",
+  "coat.i6.why": "Rough concrete takes more, so each gallon covers less.",
+  "coat.i7": "What is right? Tap one. Then tap the check mark.",
+  "coat.i7.why": "Fumes can catch fire at the flame and make people ill; a professional knows other ways.",
+  "coat.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "coat.i8.why": "Acid is for trained people; many stains go with soap and a brush.",
+  "coat.i9": "What is the answer? Tap one. Then tap the check mark.",
+  "coat.i9.why": "CDC: children never use it; even a small wound from the jet needs a doctor at once.",
+  "coat.i10": "What do you ask first? Tap one. Then tap the check mark.",
+  "coat.i10.why": "A coat may hide it; pressure to sign today is a warning sign.",
+  "coat.i11": "What will hold the new coat? Tap one. Then tap the check mark.",
+  "coat.i11.why": "A coat is as firm as what lies under it.",
+  "coat.i12": "What new problem may there be? Tap one. Then tap the check mark.",
+  "coat.i12.why": "Grit in the coat or a mat gives grip.",
+  "coat.i13": "What comes first? Tap one. Then tap the check mark.",
+  "coat.i13.why": "Sealer is thin; water would run in at the crack and under the coat.",
+  "coat.i14": "What do you plan? Tap one. Then tap the check mark.",
+  "coat.i14.why": "Below its limit a sealer does not set well.",
+  "coat.i15": "Where does this fall short? Tap one. Then tap the check mark.",
+  "coat.i15.why": "A sealer sheds rain; pressure from wet soil is another matter.",
+  "coat.i16": "How much area gets sealer? Tap one. Then tap the check mark.",
+  "coat.i16.why": "15 × 12 = 180; the wall does not change the floor.",
+  "coat.i17": "Why is this no fair test? Tap one. Then tap the check mark.",
+  "coat.i17.why": "Full pores take up less, so the drop stays, sealer or not.",
+  "coat.i18": "What is the cheapest thing to try first? Tap one. Then tap the check mark.",
+  "coat.i18.why": "The pattern shows where the water starts; a grown-up or a gutter service does it.",
+  "coat.i19": "Which costs less for each year? Tap one. Then tap the check mark.",
+  "coat.i19.why": "60 / 3 = 20 dollars a year, 135 / 9 = 15.",
+  "coat.i20": "What does it tell you? Tap one. Then tap the check mark.",
+  "coat.i20.why": "Water carries salts to the surface and dries there.",
+  "coat.i21": "What is your advice? Tap one. Then tap the check mark.",
+  "coat.i21.why": "Layer on layer can peel, and money is wasted.",
+  "coat.i22": "What can you compare? Tap one. Then tap the check mark.",
+  "coat.i22.why": "Ask the second for the steps in writing.",
+  "coat.i23": "Does it fit? Tap one. Then tap the check mark.",
+  "coat.i23.why": "30 − 24 = 6.",
+  "coat.i24": "What do you write down for the landlord? Tap one. Then tap the check mark.",
+  "coat.i24.why": "The match between rain and damp shows that water comes from outside."
+ }
+}

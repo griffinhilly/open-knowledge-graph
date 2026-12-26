@@ -1,0 +1,273 @@
+{
+ "title": "Side work: what is really earned",
+ "intro": "You are learning to work out what a small job really brings. Costs, hours and taxes all count.",
+ "errors": {
+  "workorprivate-as-w": {
+   "means": "You may count everything that was paid on a working day.",
+   "next": "Would the person have paid this without the job?"
+  },
+  "workorprivate-as-p": {
+   "means": "You may think that every cost is shared.",
+   "next": "Is it used at home as well?"
+  },
+  "workorprivate-as-n": {
+   "means": "You may have missed that the work needs it.",
+   "next": "Would it have been paid anyway?"
+  },
+  "takes-revenue-for-profit": {
+   "means": "You may think that all of it is earned.",
+   "next": "Take off the expenses."
+  },
+  "adds-the-costs": {
+   "means": "You may have lost the direction.",
+   "next": "Expenses make the profit smaller."
+  },
+  "paid-hours-only": {
+   "means": "You may forget driving and waiting.",
+   "next": "Count every hour that the job took."
+  },
+  "forgets-expenses-by-hour": {
+   "means": "You may have skipped a step.",
+   "next": "First the expenses, then the hours."
+  },
+  "one-cost-forgotten": {
+   "means": "You may have lost a line.",
+   "next": "Write all lines down."
+  },
+  "tax-on-revenue": {
+   "means": "You may have missed that profit counts.",
+   "next": "Expenses first, then the share."
+  },
+  "gives-the-share": {
+   "means": "You may have answered the other question.",
+   "next": "Which part of the profit is set aside?"
+  },
+  "divides-by-the-percent": {
+   "means": "You may be unsure what percent does.",
+   "next": "Find 10% first, then build the rest."
+  },
+  "gives-the-rest": {
+   "means": "You may have taken the other part.",
+   "next": "Read again which part is asked for."
+  },
+  "gives-the-percent-itself": {
+   "means": "You may have mixed up percent and amount.",
+   "next": "Ask: percent of what?"
+  },
+  "decimal-point-off": {
+   "means": "You may have moved the point one place too far.",
+   "next": "Estimate first: is it more or less than half?"
+  },
+  "forgets-the-tax": {
+   "means": "Nobody took anything off.",
+   "next": "Part of it may belong to the tax office."
+  },
+  "best-month-for-all": {
+   "means": "A good month may feel normal.",
+   "next": "Plan with a thin month."
+  },
+  "no-record": {
+   "means": "Writing may seem slow.",
+   "next": "Write one line on the day of the job."
+  },
+  "trusts-the-app": {
+   "means": "A nice word or a large number may draw your eye.",
+   "next": "What is agreed, and what is left over for each hour?"
+  }
+ },
+ "tasks": {
+  "work-or-private": {
+   "title": "Work or private?",
+   "about": "This checks that you can tell an expense of the work from a private one."
+  },
+  "what-is-really-earned": {
+   "title": "What is really earned?",
+   "about": "This checks that you can work out profit and true hourly pay."
+  },
+  "the-share-for-taxes": {
+   "title": "The share for taxes",
+   "about": "This checks that you can work out a share of a profit to set aside."
+  },
+  "what-does-the-plan-overlook": {
+   "title": "What does the plan overlook?",
+   "about": "This checks that you can find the slip in a plan for side work."
+  },
+  "price-and-log": {
+   "title": "Price and log",
+   "materials": "Paper and pencil.",
+   "setup": "An invented job:\n{j}",
+   "say": "1. Choose an hourly pay you find fair.\n2. Price: all hours times this pay, plus the costs.\n3. Write a log: date, customer, money in, costs, hours.\n4. Fill in three invented jobs. Work out the profit.\n5. Write an offer in three lines: what, when, price.\n6. Now this happens:\n{e}\nWrite a friendly answer, and a line for the next offer that prevents it.",
+   "watch": [
+    {
+     "see": "If your price leaves out the way:",
+     "means": "That happens to most beginners.",
+     "next": "Count from door to door."
+    },
+    {
+     "see": "If your price is far above or below a partner's:",
+     "means": "Skills, places and needs differ.",
+     "next": "Look at what others charge near this invented place."
+    },
+    {
+     "see": "If the log has no column for costs:",
+     "means": "Then it shows revenue, not profit.",
+     "next": "Add it."
+    },
+    {
+     "see": "If your answer to the customer is angry:",
+     "means": "It feels unfair.",
+     "next": "Write what was agreed and what you can offer."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home. No real offer is put online. If you are under 18, talk with a parent before any real job.",
+   "values": {
+    "Dara mends bikes: 45 minutes each, parts about 6 dollars, 20 minutes of way": "Dara mends bikes: 45 minutes each, parts about 6 dollars, 20 minutes of way.",
+    "the customer wants it for half the price": "The customer wants it for half the price.",
+    "Milo bakes a cake: 2 hours, 9 dollars for flour and fruit, 30 minutes to deliver": "Milo bakes a cake: 2 hours, 9 dollars for flour and fruit, 30 minutes to deliver.",
+    "the customer cancels when the cake is in the oven": "The customer cancels when the cake is in the oven.",
+    "Asha gives a piano lesson: 1 hour, 30 minutes of way, 4 dollars for the bus": "Asha gives a piano lesson: 1 hour, 30 minutes of way, 4 dollars for the bus.",
+    "the student forgets the lesson twice": "The student forgets the lesson twice.",
+    "Ed takes pictures at a party: 3 hours there, 4 hours at the computer, 10 dollars for travel": "Ed takes pictures at a party: 3 hours there, 4 hours at the computer, 10 dollars for travel.",
+    "the customer wants fifty more pictures for nothing": "The customer wants fifty more pictures for nothing."
+   }
+  }
+ },
+ "lines": {
+  "workorprivate": "An invented person works for themselves; is this an expense of the work? Tap one. Then tap the check mark.",
+  "workorprivate.w": "It was bought only for the work.",
+  "workorprivate.p": "It serves the work and private life, so only the share for work counts.",
+  "workorprivate.n": "The work did not cause it.",
+  "whatisreallyea.i1": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i1.why": "9 times 21 is 189.\n189 less 33 and 49 is 107.",
+  "whatisreallyea.i2": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i2.why": "65 less 23 is 42.\n42 shared by 7 hours is 6.",
+  "whatisreallyea.i3": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i3.why": "900 less 100 is 800.\n30% of it is 240.",
+  "whatisreallyea.i4": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i4.why": "11 times 39 is 429.\n429 less 57 and 28 is 344.",
+  "whatisreallyea.i5": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i5.why": "86 less 26 is 60.\n60 shared by 10 hours is 6.",
+  "whatisreallyea.i6": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i6.why": "700 less 100 is 600.\n20% of it is 120.",
+  "whatisreallyea.i7": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i7.why": "6 times 19 is 114.\n114 less 39 and 11 is 64.",
+  "whatisreallyea.i8": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i8.why": "188 less 18 is 170.\n170 shared by 10 hours is 17.",
+  "whatisreallyea.i9": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i9.why": "900 less 100 is 800.\n25% of it is 200.",
+  "whatisreallyea.i10": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i10.why": "5 times 25 is 125.\n125 less 36 and 18 is 71.",
+  "whatisreallyea.i11": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i11.why": "56 less 8 is 48.\n48 shared by 6 hours is 8.",
+  "whatisreallyea.i12": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i12.why": "2,900 less 300 is 2,600.\n10% of it is 260.",
+  "whatisreallyea.i13": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i13.why": "13 times 24 is 312.\n312 less 59 and 23 is 230.",
+  "whatisreallyea.i14": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i14.why": "83 less 20 is 63.\n63 shared by 7 hours is 9.",
+  "whatisreallyea.i15": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i15.why": "2,000 less 200 is 1,800.\n25% of it is 450.",
+  "whatisreallyea.i16": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i16.why": "13 times 41 is 533.\n533 less 59 and 49 is 425.",
+  "whatisreallyea.i17": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i17.why": "101 less 16 is 85.\n85 shared by 5 hours is 17.",
+  "whatisreallyea.i18": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i18.why": "1,900 less 200 is 1,700.\n30% of it is 510.",
+  "whatisreallyea.i19": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i19.why": "7 times 24 is 168.\n168 less 25 and 10 is 133.",
+  "whatisreallyea.i20": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i20.why": "165 less 11 is 154.\n154 shared by 11 hours is 14.",
+  "whatisreallyea.i21": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i21.why": "1,100 less 300 is 800.\n10% of it is 80.",
+  "whatisreallyea.i22": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i22.why": "6 times 26 is 156.\n156 less 18 and 53 is 85.",
+  "whatisreallyea.i23": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i23.why": "150 less 24 is 126.\n126 shared by 9 hours is 14.",
+  "whatisreallyea.i24": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i24.why": "600 less 200 is 400.\n20% of it is 80.",
+  "whatisreallyea.i25": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i25.why": "5 times 29 is 145.\n145 less 11 and 59 is 75.",
+  "whatisreallyea.i26": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i26.why": "102 less 18 is 84.\n84 shared by 6 hours is 14.",
+  "whatisreallyea.i27": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i27.why": "600 less 200 is 400.\n15% of it is 60.",
+  "whatisreallyea.i28": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i28.why": "4 times 28 is 112.\n112 less 10 and 8 is 94.",
+  "whatisreallyea.i29": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i29.why": "136 less 16 is 120.\n120 shared by 10 hours is 12.",
+  "whatisreallyea.i30": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i30.why": "700 less 300 is 400.\n10% of it is 40.",
+  "whatisreallyea.i31": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i31.why": "9 times 43 is 387.\n387 less 17 and 26 is 344.",
+  "whatisreallyea.i32": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i32.why": "33 less 9 is 24.\n24 shared by 4 hours is 6.",
+  "whatisreallyea.i33": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i33.why": "2,500 less 200 is 2,300.\n25% of it is 575.",
+  "whatisreallyea.i34": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i34.why": "7 times 25 is 175.\n175 less 22 and 55 is 98.",
+  "whatisreallyea.i35": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i35.why": "113 less 11 is 102.\n102 shared by 6 hours is 17.",
+  "whatisreallyea.i36": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i36.why": "2,000 less 100 is 1,900.\n20% of it is 380.",
+  "whatisreallyea.i37": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i37.why": "9 times 20 is 180.\n180 less 46 and 60 is 74.",
+  "whatisreallyea.i38": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i38.why": "74 less 11 is 63.\n63 shared by 9 hours is 7.",
+  "whatisreallyea.i39": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i39.why": "1,300 less 100 is 1,200.\n10% of it is 120.",
+  "whatisreallyea.i40": "How many dollars of profit is that? Tap one. Then tap the check mark.",
+  "whatisreallyea.i40.why": "14 times 37 is 518.\n518 less 43 and 43 is 432.",
+  "whatisreallyea.i41": "What did an hour really bring, all hours counted? Tap one. Then tap the check mark.",
+  "whatisreallyea.i41.why": "93 less 13 is 80.\n80 shared by 8 hours is 10.",
+  "whatisreallyea.i42": "How many dollars are set aside? Tap one. Then tap the check mark.",
+  "whatisreallyea.i42.why": "2,500 less 200 is 2,300.\n10% of it is 230.",
+  "whatdoesthepla.i1": "What should be settled first? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i1.why": "A short message with work, day and price is enough.",
+  "whatdoesthepla.i2": "What is wrong? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i2.why": "What serves private life is no expense of the work.",
+  "whatdoesthepla.i3": "What was the risk? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i3.why": "Customers of her own, or a second way to find them, would have helped.",
+  "whatdoesthepla.i4": "What is a fair step? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i4.why": "More work and flour cost more, and both sides should know it beforehand.",
+  "whatdoesthepla.i5": "What is overlooked first? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i5.why": "650 is the profit, and a part of it may be due as tax.",
+  "whatdoesthepla.i6": "Which question is best? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i6.why": "Up to names the best case, before fuel and waiting.",
+  "whatdoesthepla.i7": "What did he plan with? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i7.why": "In April 300 came in. A reserve would have to carry the rest.",
+  "whatdoesthepla.i8": "What does the tax office say? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i8.why": "The IRS says that gig income is reported in either case.",
+  "whatdoesthepla.i9": "What goes wrong most easily? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i9.why": "Each forgotten cost makes the profit look larger, and the tax with it.",
+  "whatdoesthepla.i10": "What has to be compared? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i10.why": "Time and fuel can eat up the 20 dollars.",
+  "whatdoesthepla.i11": "What is true? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i11.why": "40 less 40 is 0, and the hours are gone.",
+  "whatdoesthepla.i12": "What becomes hard? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i12.why": "A second account or a simple list keeps them apart.",
+  "whatdoesthepla.i13": "What is right in the US? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i13.why": "How it is paid changes nothing.",
+  "whatdoesthepla.i14": "What would have helped? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i14.why": "In a job the employer does that. Here nobody does it for her.",
+  "whatdoesthepla.i15": "What reaches Lee? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i15.why": "20% of 50 is 10.",
+  "whatdoesthepla.i16": "What is true? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i16.why": "Paid sick days come with many jobs, not with self-employment.",
+  "whatdoesthepla.i17": "What comes first? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i17.why": "Contracts and accounts need a grown-up, and a false age breaks the rules.",
+  "whatdoesthepla.i18": "What can he do? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i18.why": "What counts is how the work is done, not only the word in the contract.",
+  "whatdoesthepla.i19": "What is not in that wage? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i19.why": "The employer pays a part of the taxes and insurance on top of the wage.",
+  "whatdoesthepla.i20": "What is a careful use of the extra 1,300? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i20.why": "One good month does not make the next one.",
+  "whatdoesthepla.i21": "What may be missing? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i21.why": "The 15.3% are for Social Security and Medicare. Income tax is worked out separately.",
+  "whatdoesthepla.i22": "What did he lose? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i22.why": "A line with date, place and miles would be enough.",
+  "whatdoesthepla.i23": "What should ring a bell? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i23.why": "Do not take part. Tell an adult. US: ReportFraud.ftc.gov.",
+  "whatdoesthepla.i24": "What does an hour bring? Tap one. Then tap the check mark.",
+  "whatdoesthepla.i24.why": "195 shared by 13 hours is 15."
+ }
+}

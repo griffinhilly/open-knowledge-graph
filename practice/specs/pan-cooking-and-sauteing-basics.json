@@ -1,0 +1,791 @@
+{
+ "topic": "pan-cooking-and-sauteing-basics",
+ "learner": "self",
+ "understand": {
+  "signs": "oil that shimmers is ready; oil that smokes is too hot and can catch fire: burner off",
+  "fat": "fats differ in the heat they stand: butter and unrefined oils smoke early, refined oils later",
+  "smoke": "the smoke point is the heat at which a fat begins to smoke; it is a limit, never a goal",
+  "watch": "a pan that is on is never left alone; leaving means burner off",
+  "water": "water in hot oil turns to steam at once and throws oil about",
+  "fire": "nobody puts water on burning oil; a young person gets out, shouts and calls",
+  "done": "meat is done by the thermometer, not by the crust",
+  "who": "a grown-up cooks with hot fat; you plan and learn the signs on paper, away from the stove"
+ },
+ "can": {
+  "signal": {
+   "claim": "recognize",
+   "does": "reads a sign and says go on, less heat or burner off"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses a fat and gives the reason"
+  },
+  "brief": {
+   "claim": "transfer",
+   "does": "finds the risks in a cook’s plan"
+  },
+  "poster": {
+   "claim": "produce",
+   "does": "makes a sign that others understand at a glance"
+  }
+ },
+ "errors": {
+  "smoke-is-ready": {
+   "looks": "takes smoke as the sign to start",
+   "suggests": "some videos and old recipes say so",
+   "next": "say: shimmer means go, smoke means off"
+  },
+  "carries-on": {
+   "looks": "goes on cooking where the burner should be off",
+   "suggests": "the food is nearly done",
+   "next": "ask: what could happen in the next minute?"
+  },
+  "overreacts": {
+   "looks": "turns off where all is well",
+   "suggests": "hissing sounds dangerous",
+   "next": "ask: does it smoke? is somebody there?"
+  },
+  "water-on-oil": {
+   "looks": "wants to use water on hot or burning oil",
+   "suggests": "water puts out paper and wood",
+   "next": "say: water sinks, turns to steam and throws the oil out"
+  },
+  "one-oil-for-all": {
+   "looks": "chooses a fat by its price or fame",
+   "suggests": "one good oil seems enough",
+   "next": "ask how hot the pan will be, and what it should taste of"
+  },
+  "plays-the-hero": {
+   "looks": "lets a young person fight the fire or move the pan",
+   "suggests": "one wants to help",
+   "next": "the first job is to get out and shout"
+  }
+ },
+ "tasks": [
+  {
+   "id": "go-on-less-or-off",
+   "can": "signal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "signal",
+    "groups": {
+     "g": "fine: go on and watch",
+     "l": "turn the heat down",
+     "o": "burner off"
+    },
+    "items": [
+     {
+      "t": "The oil shimmers and runs easily.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The zucchini hisses steadily.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The underside of the bread is golden.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The fish begins to let go of the pan.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A little steam rises from the onions.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The eggs set slowly from the edge.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The handle points inward and the cook stands there.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Small bubbles sit round each piece of potato.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The butter foams and smells of nuts.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The mushrooms have shrunk and start to brown.",
+      "g": "g",
+      "e": {
+       "l": "overreacts",
+       "o": "overreacts"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The garlic turns brown after ten seconds.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The pancake is dark outside and wet inside.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The hiss turns into loud spitting; no smoke.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The butter turns from golden to brown very fast; no smoke yet.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The onion tips go black while the rest is white.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The cheese sandwich browns, and the cheese is still hard.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The eggs turn brown and rubbery at the edge.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The sauce in the pan jumps out in thick drops.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The spices darken quickly, but do not smoke.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The edges of the fish curl and get hard in seconds.",
+      "g": "l",
+      "e": {
+       "g": "carries-on",
+       "o": "overreacts"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A thin line of blue smoke rises from the oil.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The doorbell rings and the cook wants to look who it is.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The empty pan with oil in it smokes.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The cook feels dizzy and has to sit down.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A kitchen towel has slid onto the burner.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The food is done and goes on the plates.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The smoke alarm sounds because of the pan.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The baby is crying in the next room and the cook goes there.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The oil smells sharp and stings the eyes.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A nonstick pan stands empty on high heat.",
+      "g": "o",
+      "e": {
+       "g": "carries-on",
+       "l": "carries-on"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fat-fire-and-fact",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A video says: “Wait until the oil smokes, then put the steak in.”",
+      "a": "put it in when the oil shimmers",
+      "no": {
+       "wait for thicker smoke": "smoke-is-ready",
+       "the video is right when it is a steak": "smoke-is-ready"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "High heat for a stir-fry. On the shelf: butter, unrefined flax oil, refined peanut oil. No allergy in the house.",
+      "a": "the refined peanut oil",
+      "no": {
+       "the flax oil, it costs the most": "one-oil-for-all",
+       "the butter, it tastes best": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Eggs over low heat.",
+      "a": "butter is fine here",
+      "no": {
+       "only refined oil": "one-oil-for-all",
+       "none works on low heat": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A salad dressing, no heat at all.",
+      "a": "no, taste does",
+      "no": {
+       "yes, always": "one-oil-for-all",
+       "yes, acid makes oil smoke": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Oil burns in a pan. A brother runs for a glass of water.",
+      "a": "throw burning oil about",
+      "no": {
+       "cool the oil slowly": "water-on-oil",
+       "lie on top and choke the fire": "water-on-oil"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You are 13. A pan is on fire. No grown-up is in the room.",
+      "a": "get out and shout for a grown-up",
+      "no": {
+       "stay and wait until it burns out": "plays-the-hero",
+       "carry the pan outside": "water-on-oil"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The oil smokes. The cook wants to pull the pan off and carry it to the sink.",
+      "a": "burner off, pan stays there",
+      "no": {
+       "run to the sink with it, quickly": "plays-the-hero",
+       "put it under the tap": "water-on-oil"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wet shrimp go into hot oil.",
+      "a": "the oil spits",
+      "no": {
+       "the oil cools gently": "water-on-oil",
+       "nothing, both are wet": "water-on-oil"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The chicken cutlet is golden all over. Inside it reads 152°F.",
+      "a": "no, it needs 165°F",
+      "no": {
+       "yes, golden is the sign": "carries-on",
+       "yes, the pan was hot": "carries-on"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A label says: smoke point 450°F.",
+      "a": "as a line to stay below",
+      "no": {
+       "as the heat that one should aim for": "smoke-is-ready",
+       "as the time to cook": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A home has only one oil, a refined one.",
+      "a": "nearly all pan cooking",
+      "no": {
+       "nothing that needs high heat": "one-oil-for-all",
+       "only for salad": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The cook wants butter flavor and a hot pan.",
+      "a": "oil first, butter near the end",
+      "no": {
+       "butter first, on high": "one-oil-for-all",
+       "twice as much butter from the start": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The cook goes to the bathroom “for one minute”.",
+      "a": "burner off first",
+      "no": {
+       "heat on low is enough": "carries-on",
+       "a lid is enough": "carries-on"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Grandpa keeps a lid beside the stove when he fries.",
+      "a": "a grown-up can slide it over a fire",
+      "no": {
+       "to keep the oil warm": "overreacts",
+       "to add water safely": "water-on-oil"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ten minutes after frying, the oil in the pan looks calm.",
+      "a": "it can still burn skin",
+      "no": {
+       "it is cool, it does not move": "carries-on",
+       "it can go down the sink now": "water-on-oil"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Meat is raw in the pan. The same fork is used at the start and to serve.",
+      "a": "raw juice on cooked food",
+      "no": {
+       "the fork gets too hot to hold": "overreacts",
+       "the crust breaks": "overreacts"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Ina hears steady hissing and calls: “Turn it off, it is dangerous!” Nothing smokes, and Dad stands there.",
+      "a": "water leaving the food",
+      "no": {
+       "oil that is about to burn": "overreacts",
+       "the pan breaking": "overreacts"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Olive oil, extra virgin, on medium heat for onions.",
+      "a": "fine, as long as nothing smokes",
+      "no": {
+       "never heat olive oil": "one-oil-for-all",
+       "fine, but only when it smokes a little": "smoke-is-ready"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cook drops one bit of water into the oil “to test it”.",
+      "a": "the shimmer of the oil",
+      "no": {
+       "a larger drop of water": "water-on-oil",
+       "the first smoke": "smoke-is-ready"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A guest is allergic to peanuts. The label says peanut oil.",
+      "a": "use another oil and a clean pan",
+      "no": {
+       "heat it well, that takes care of it": "one-oil-for-all",
+       "use only a little of it": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Kosher home: meat in the pan. Butter is at hand.",
+      "a": "a plant oil",
+      "no": {
+       "the butter, it is only a little": "one-oil-for-all",
+       "cream in place of butter": "one-oil-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A burn: hot oil has splashed on a hand.",
+      "a": "cool running water, 20 minutes",
+      "no": {
+       "butter on the skin": "water-on-oil",
+       "ice from the freezer": "water-on-oil"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The lid is on a pan that burned. It looks quiet after one minute.",
+      "a": "leave the lid until the pan is cold",
+      "no": {
+       "lift it to check": "carries-on",
+       "pour water round it": "water-on-oil"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The recipe is for frying in deep oil. Reader: 12 years old, home alone.",
+      "a": "wait until a grown-up cooks it",
+      "no": {
+       "use less oil": "plays-the-hero",
+       "keep a glass of water near": "water-on-oil"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-holes",
+   "can": "brief",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "plan": "Heat the oil until it smokes. Drop the washed fish in. While it fries, set the table in the other room.",
+      "holes": "smoke; wet fish; nobody at the pan",
+      "mend": "shimmer; dry fish; set the table first"
+     },
+     {
+      "plan": "Put the empty nonstick pan on high. Chop the onions meanwhile. Add butter and stir.",
+      "holes": "empty nonstick pan on high; chopping while it heats; butter on high",
+      "mend": "chop first; low to medium heat with the fat in the pan"
+     },
+     {
+      "plan": "Fry the chicken until it is golden. Put it back on its plate. If the oil burns, use water.",
+      "holes": "golden is no test; raw plate; water on oil",
+      "mend": "165°F on a thermometer; clean plate; never water: burner off if it can be reached, the grown-up slides a lid on, the others get out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a cook sends you this plan: {plan}",
+   "ask": "there are three holes in it: find them | for each, write what could happen, in one short sentence | answer: {holes} | write the plan again so that it is safe | one way: {mend} | then add the line that every plan needs: who is at the stove the whole time?",
+   "watch": [
+    {
+     "see": "when you find a fourth one",
+     "means": "plans often have more",
+     "next": "write it down too"
+    },
+    {
+     "see": "when you only cross things out",
+     "means": "the cook still wants to eat",
+     "next": "put something better there"
+    },
+    {
+     "see": "when your plan has a young person at the hot oil",
+     "means": "that is a grown-up’s place",
+     "next": "give the young person the list, the clock or the table"
+    },
+    {
+     "see": "when each hole has a what if",
+     "means": "you think like a safety inspector",
+     "next": "try it on a recipe from a video"
+    }
+   ],
+   "safety": "paper only, no stove | cooking is something to do with a grown-up in the kitchen, who does the work at the stove and with hot oil"
+  },
+  {
+   "id": "the-sign-by-the-stove",
+   "can": "poster",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "msg": "shimmer means go, smoke means off",
+      "who": "somebody who reads another language"
+     },
+     {
+      "msg": "never water on hot oil",
+      "who": "a person who is in a hurry"
+     },
+     {
+      "msg": "leaving? burner off",
+      "who": "a family with small children"
+     },
+     {
+      "msg": "3 feet of free floor in front of the stove",
+      "who": "visitors who like to stand in the kitchen"
+     }
+    ]
+   },
+   "materials": "paper and thick pens",
+   "setup": "the message: {msg} | for {who}",
+   "ask": "make a sign with one picture and at most four words | hold it 10 feet away: can it still be read? | show it to somebody for two seconds and ask what it says | change what they got wrong | write on the back why the rule is there",
+   "watch": [
+    {
+     "see": "when the picture shows the wrong thing with no cross",
+     "means": "some will read it as an order",
+     "next": "show what to do"
+    },
+    {
+     "see": "when there are more than four words",
+     "means": "nobody reads them in a hurry",
+     "next": "keep the verb"
+    },
+    {
+     "see": "when they got it in two seconds",
+     "means": "the sign works",
+     "next": "ask the grown-up where it may hang: never above the burner"
+    }
+   ],
+   "safety": "made at a table; a grown-up hangs it up, away from the heat"
+  }
+ ],
+ "left_out": {
+  "why food browns": "sauteing-and-pan-cooking",
+  "heating the pan before": "pan-preheating-and-readiness",
+  "exact smoke points": "sources and bottles differ; only the order is asked"
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://www.cpsc.gov/safety-education/safety-guides/home-fire/recipe-safer-cooking",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.poison.org/articles/teflon-flu",
+  "https://en.wikipedia.org/wiki/Maillard_reaction"
+ ],
+ "lines": {
+  "signal": "a grown-up is cooking; what is right at this moment?",
+  "signal.g": "the signs are normal, and somebody is there",
+  "signal.l": "it is getting too hot, but nothing smokes yet",
+  "signal.o": "smoke, fire or nobody at the stove: the heat has to stop",
+  "signal.r1": "that is the sign that it is hot enough",
+  "signal.r2": "that is water leaving the food",
+  "signal.r3": "golden is on the way to done",
+  "signal.r4": "its crust has formed",
+  "signal.r5": "steam from food is normal; it smells of onion, not of burning",
+  "signal.r6": "gentle heat does that",
+  "signal.r7": "nobody can knock it",
+  "signal.r8": "water is leaving the potato",
+  "signal.r9": "its water boils off; the cook stays and watches",
+  "signal.r10": "their water is gone",
+  "signal.r11": "soon it will be black",
+  "signal.r12": "the middle needs time",
+  "signal.r13": "too hot for this food",
+  "signal.r14": "the next step is burnt",
+  "signal.r15": "the outside is far ahead",
+  "signal.r16": "the heat has no time to get inside",
+  "signal.r17": "eggs need gentle heat",
+  "signal.r18": "a gentle bubble is enough",
+  "signal.r19": "they are close to burning",
+  "signal.r20": "the outside cooks too fast",
+  "signal.r21": "smoking oil is near to catching fire",
+  "signal.r22": "nobody leaves a pan that is on",
+  "signal.r23": "far too hot",
+  "signal.r24": "nobody is able to watch the pan",
+  "signal.r25": "cloth can catch fire",
+  "signal.r26": "off first, then serving",
+  "signal.r27": "where there is smoke, the heat has to stop",
+  "signal.r28": "leaving means off",
+  "signal.r29": "it is breaking down and about to smoke",
+  "signal.r30": "it gets too hot within minutes and can give off harmful fumes",
+  "fat.i1": "what is right?",
+  "fat.i1.why": "smoke means too hot: burner off",
+  "fat.i2": "which stands the heat best?",
+  "fat.i2.why": "refined oils begin to smoke later",
+  "fat.i3": "which fat works?",
+  "fat.i3.why": "low heat stays below the point where butter burns",
+  "fat.i4": "does the smoke point matter?",
+  "fat.i4.why": "nothing is heated",
+  "fat.i5": "what would the water do?",
+  "fat.i5.why": "it sinks, turns to steam at once and blows the oil out",
+  "fat.i6": "what do you do?",
+  "fat.i6.why": "if nobody comes at once, or the fire does not go out, everyone leaves and calls 911 from outside",
+  "fat.i7": "what is better?",
+  "fat.i7.why": "hot oil slops over while it is carried",
+  "fat.i8": "what happens?",
+  "fat.i8.why": "each drop turns to steam in the oil",
+  "fat.i9": "is it done?",
+  "fat.i9.why": "the crust shows the outside only",
+  "fat.i10": "how should a cook use that number?",
+  "fat.i10.why": "below it there is plenty of heat for browning",
+  "fat.i11": "what can it be used for?",
+  "fat.i11.why": "a plain refined oil is a good all-round choice, and cheap",
+  "fat.i12": "what is a common way?",
+  "fat.i12.why": "the butter has no time to burn",
+  "fat.i13": "what is the rule?",
+  "fat.i13.why": "most of all, fires start in pans that nobody watches",
+  "fat.i14": "why?",
+  "fat.i14.why": "without air the fire goes out; the lid stays on until the pan is cold",
+  "fat.i15": "what is true?",
+  "fat.i15.why": "oil stays hot for long; when it is cold, a grown-up puts it into a jar or can with a lid, and then into the trash",
+  "fat.i16": "what is the risk?",
+  "fat.i16.why": "a clean tool for cooked food",
+  "fat.i17": "what is the hiss?",
+  "fat.i17.why": "normal cooking hisses; smoke is the warning",
+  "fat.i18": "what is right?",
+  "fat.i18.why": "it stands medium heat; for very high heat cooks take a refined oil",
+  "fat.i19": "what is a safer sign?",
+  "fat.i19.why": "water in hot oil spits; no test needs it",
+  "fat.i20": "what does the cook do?",
+  "fat.i20.why": "heat does not take an allergy away",
+  "fat.i21": "which fat fits?",
+  "fat.i21.why": "the home keeps meat and milk apart; butter and cream are milk foods",
+  "fat.i22": "what comes first?",
+  "fat.i22.why": "get away from the heat, shout for a grown-up and cool it at once",
+  "fat.i23": "what does the grown-up do?",
+  "fat.i23.why": "with fresh air the fire can start again",
+  "fat.i24": "what is the plan?",
+  "fat.i24.why": "hot oil is a job for a grown-up"
+ }
+}

@@ -1,0 +1,1539 @@
+{
+ "topic": "tempo-and-time-signatures",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: tempo (speed of the beat), meter (how beats are grouped), time signature, bar or measure, simple and compound meter",
+  "two": "tempo and meter are two things: a waltz can be fast or slow",
+  "top": "simple meter: the top number counts the beats: 2/4, 3/4, 4/4",
+  "compound": "compound meter: 6/8, 9/8, 12/8 have 2, 3, 4 main beats, each split in three",
+  "bpm": "tempo is counted in beats per minute; 60 means one beat a second",
+  "feel": "you can see, tap or feel a meter; you need not hear it",
+  "other": "5 and 7 beats are at home in many places, for example in dances of the Balkans"
+ },
+ "can": {
+  "group": {
+   "claim": "recognize",
+   "does": "finds the size of the group from strong and weak beats"
+  },
+  "fill": {
+   "claim": "produce",
+   "does": "fills a bar and reads a time signature"
+  },
+  "count": {
+   "claim": "transfer",
+   "does": "works out bars, beats and seconds"
+  },
+  "tell": {
+   "claim": "explain",
+   "does": "tells a change of tempo from a change of meter (find-the-error job)"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which beat is faster"
+  },
+  "move": {
+   "claim": "transfer",
+   "does": "shows one line of words in two meters"
+  }
+ },
+ "errors": {
+  "loses-the-strong-beat": {
+   "looks": "chooses another group size",
+   "suggests": "may count from the first sound instead of from the strong one",
+   "next": "start counting at a strong beat and stop before the next"
+  },
+  "fills-too-little": {
+   "looks": "the bar is still short",
+   "suggests": "may have forgotten one of the notes",
+   "next": "add the lengths up to the end"
+  },
+  "fills-too-much": {
+   "looks": "the bar gets too long",
+   "suggests": "may have forgotten what is already there",
+   "next": "add the lengths up to the end"
+  },
+  "reads-the-top-number-as-beats": {
+   "looks": "takes 6, 9 or 12 for the number of main beats",
+   "suggests": "may read every signature as a simple one",
+   "next": "divide 6, 9 and 12 by three"
+  },
+  "one-off": {
+   "looks": "is off by a small number",
+   "suggests": "may have lost count",
+   "next": "write the row of bars or beats and point at each one"
+  },
+  "half-or-double": {
+   "looks": "is off by a factor of two",
+   "suggests": "may have mixed up beats and seconds",
+   "next": "check with something small first: one bar, or ten seconds"
+  },
+  "forgets-to-divide": {
+   "looks": "gives the number of beats",
+   "suggests": "may have stopped one step early",
+   "next": "read what is asked: bars or beats?"
+  },
+  "mixes-up-speed-and-meter": {
+   "looks": "mixes up how fast and how grouped",
+   "suggests": "both are told in numbers of beats",
+   "next": "ask: did the time between beats change, or the number of beats in a group?"
+  },
+  "multiplies-instead": {
+   "looks": "multiplies where dividing is needed",
+   "suggests": "may have grabbed the two numbers",
+   "next": "ask first: should the answer be larger or smaller?"
+  },
+  "sees-a-change-where-none-is": {
+   "looks": "sees a change of beat where only something else changed",
+   "suggests": "may take every change for a change of time",
+   "next": "tap the beat before and after"
+  },
+  "mixed-up": {
+   "looks": "taps the other sound",
+   "suggests": "may have mixed up the words, or not heard the difference",
+   "next": "use the game with numbers instead; it teaches the same thing without sound"
+  },
+  "picks-slower-always": {
+   "looks": "always taps the slower sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again: higher or lower, faster or slower?"
+  },
+  "follows-the-loudness": {
+   "looks": "taps by loudness",
+   "suggests": "the two sounds are not equally loud, and that is a trap",
+   "next": "ask only: how fast do the beats follow each other?"
+  },
+  "picks-faster-always": {
+   "looks": "always taps the faster sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again: higher or lower, faster or slower?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-big-is-the-group",
+   "can": "group",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "group",
+    "groups": {
+     "two": "two",
+     "three": "three",
+     "four": "four"
+    },
+    "items": [
+     {
+      "t": "“DUM da DUM da DUM da DUM da DUM”",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "“da DUM da DUM da DUM da DUM da”",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "“BOOM tss BOOM tss BOOM tss BOOM tss BOOM”",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "“tss BOOM tss BOOM tss BOOM tss BOOM tss”",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "“STAMP clap STAMP clap STAMP clap STAMP clap STAMP”",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Strong beats fall on counts 1, 3, 5 and 7.",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "Left foot loud, right foot soft, left foot loud, right foot soft.",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "A light flashes bright, dim, bright, dim.",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "After each strong beat there is just one weak beat.",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "A conductor’s hand goes down, up, down, up.",
+      "g": "two",
+      "e": {
+       "three": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "“DUM da da DUM da da DUM da da”",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "“da da DUM da da DUM da da DUM”",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "“BOOM tss tss BOOM tss tss BOOM tss tss”",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "“tss BOOM tss tss BOOM tss tss BOOM tss”",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "“STAMP clap clap STAMP clap clap STAMP clap clap”",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Strong beats fall on counts 1, 4, 7 and 10.",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "Strong beats fall on counts 3, 6, 9 and 12.",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A light flashes bright, dim, dim, bright, dim, dim.",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "Between two strong beats there are two weak ones.",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "A conductor’s hand goes down, out, up, and again.",
+      "g": "three",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "four": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "“DUM da da da DUM da da da DUM da da da”",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "“da da da DUM da da da DUM da da da DUM”",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "“BOOM tss tss tss BOOM tss tss tss BOOM tss tss tss”",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "“tss BOOM tss tss tss BOOM tss tss tss BOOM tss tss”",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "“STAMP clap clap clap STAMP clap clap clap STAMP clap clap clap”",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Strong beats fall on counts 1, 5, 9 and 13.",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "A light flashes bright, then dim three times, and so on.",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "Stamp, clap, clap, clap, stamp, clap, clap, clap.",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "Three weak beats follow each strong one.",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      }
+     },
+     {
+      "t": "A conductor’s hand goes down, left, right, up, and again.",
+      "g": "four",
+      "e": {
+       "two": "loses-the-strong-beat",
+       "three": "loses-the-strong-beat"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fill-the-bar",
+   "can": "fill",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fill",
+    "items": [
+     {
+      "id": "i1",
+      "a": "a dotted quarter note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "a quarter note": "fills-too-little"
+      },
+      "show": "Time signature 4/4. So far the bar holds a quarter note and a dotted quarter note."
+     },
+     {
+      "id": "i2",
+      "a": "a half note",
+      "no": {
+       "a quarter note": "fills-too-little",
+       "an eighth note": "fills-too-little"
+      },
+      "show": "Time signature 4/4. You have written a half note."
+     },
+     {
+      "id": "i3",
+      "a": "a half note",
+      "no": {
+       "a quarter note": "fills-too-little",
+       "a dotted quarter note": "fills-too-little"
+      },
+      "show": "Time signature 3/4. The drummer has played a quarter note."
+     },
+     {
+      "id": "i4",
+      "a": "a dotted quarter note",
+      "no": {
+       "an eighth note": "fills-too-little",
+       "a dotted half note": "fills-too-much"
+      },
+      "show": "Time signature 6/8. One bar begins with a quarter note and an eighth note."
+     },
+     {
+      "id": "i5",
+      "a": "an eighth note",
+      "no": {
+       "a quarter note": "fills-too-much",
+       "a dotted quarter note": "fills-too-much"
+      },
+      "show": "Time signature 2/4. On the page you see a quarter note and an eighth note."
+     },
+     {
+      "id": "i6",
+      "a": "a quarter note",
+      "no": {
+       "an eighth note": "fills-too-little",
+       "a dotted half note": "fills-too-much"
+      },
+      "show": "Time signature 2/4. So far the bar holds a quarter note."
+     },
+     {
+      "id": "i7",
+      "a": "a dotted quarter note",
+      "no": {
+       "an eighth note": "fills-too-little",
+       "a half note": "fills-too-much"
+      },
+      "show": "Time signature 6/8. You have written a dotted quarter note."
+     },
+     {
+      "id": "i8",
+      "a": "a dotted quarter note",
+      "no": {
+       "a quarter note": "fills-too-little",
+       "a half note": "fills-too-much"
+      },
+      "show": "Time signature 2/4. The drummer has played an eighth note."
+     },
+     {
+      "id": "i9",
+      "a": "an eighth note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "a half note": "fills-too-much"
+      },
+      "show": "Time signature 6/8. One bar begins with a dotted quarter note and a quarter note."
+     },
+     {
+      "id": "i10",
+      "a": "a half note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "a dotted quarter note": "fills-too-little"
+      },
+      "show": "Time signature 3/4. On the page you see two eighth notes."
+     },
+     {
+      "id": "i11",
+      "a": "an eighth note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "a dotted quarter note": "fills-too-much"
+      },
+      "show": "Time signature 4/4. So far the bar holds a dotted quarter note and a half note."
+     },
+     {
+      "id": "i12",
+      "a": "an eighth note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "a half note": "fills-too-much"
+      },
+      "show": "Time signature 2/4. You have written a dotted quarter note."
+     },
+     {
+      "id": "i13",
+      "a": "a dotted quarter note",
+      "no": {
+       "an eighth note": "fills-too-little",
+       "a half note": "fills-too-much"
+      },
+      "show": "Time signature 4/4. The drummer has played a half note and an eighth note."
+     },
+     {
+      "id": "i14",
+      "a": "a quarter note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "an eighth note": "fills-too-little"
+      },
+      "show": "Time signature 3/4. One bar begins with a half note."
+     },
+     {
+      "id": "i15",
+      "a": "a dotted quarter note",
+      "no": {
+       "a half note": "fills-too-much",
+       "an eighth note": "fills-too-little"
+      },
+      "show": "Time signature 3/4. On the page you see a quarter note and an eighth note."
+     },
+     {
+      "id": "i16",
+      "a": "a quarter note",
+      "no": {
+       "a half note": "fills-too-much",
+       "a dotted half note": "fills-too-much"
+      },
+      "show": "Time signature 3/4. So far the bar holds two quarter notes."
+     },
+     {
+      "id": "i17",
+      "a": "a half note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "a quarter note": "fills-too-little"
+      },
+      "show": "Time signature 4/4. You have written an eighth note and a dotted quarter note."
+     },
+     {
+      "id": "i18",
+      "a": "a dotted half note",
+      "no": {
+       "a half note": "fills-too-little",
+       "a quarter note": "fills-too-little"
+      },
+      "show": "Time signature 4/4. The drummer has played a quarter note."
+     },
+     {
+      "id": "i19",
+      "a": "an eighth note",
+      "no": {
+       "a half note": "fills-too-much",
+       "a quarter note": "fills-too-much"
+      },
+      "show": "Time signature 3/4. One bar begins with a half note and an eighth note."
+     },
+     {
+      "id": "i20",
+      "a": "a quarter note",
+      "no": {
+       "a dotted quarter note": "fills-too-much",
+       "an eighth note": "fills-too-little"
+      },
+      "show": "Time signature 2/4. On the page you see two eighth notes."
+     },
+     {
+      "id": "i21",
+      "a": "a dotted quarter note",
+      "no": {
+       "a quarter note": "fills-too-little",
+       "a dotted half note": "fills-too-much"
+      },
+      "show": "Time signature 3/4. So far the bar holds a dotted quarter note."
+     },
+     {
+      "id": "i22",
+      "a": "a quarter note",
+      "no": {
+       "an eighth note": "fills-too-little",
+       "a dotted half note": "fills-too-much"
+      },
+      "show": "Time signature 6/8. You have written a dotted quarter note and an eighth note."
+     },
+     {
+      "id": "i23",
+      "a": "a quarter note",
+      "no": {
+       "a half note": "fills-too-much",
+       "an eighth note": "fills-too-little"
+      },
+      "show": "Time signature 3/4. The drummer has played a dotted quarter note and an eighth note."
+     },
+     {
+      "id": "i24",
+      "a": "a dotted half note",
+      "no": {
+       "a dotted quarter note": "fills-too-little",
+       "a quarter note": "fills-too-little"
+      },
+      "show": "Time signature 4/4. One bar begins with two eighth notes."
+     },
+     {
+      "id": "i25",
+      "a": "a quarter note",
+      "no": {
+       "a dotted half note": "fills-too-much",
+       "a half note": "fills-too-much"
+      },
+      "show": "Time signature 4/4. On the page you see a quarter note and a half note."
+     },
+     {
+      "id": "i26",
+      "a": "an eighth note",
+      "no": {
+       "a dotted quarter note": "fills-too-much",
+       "a quarter note": "fills-too-much"
+      },
+      "show": "Time signature 6/8. So far the bar holds a dotted quarter note and two eighth notes."
+     },
+     {
+      "id": "i27",
+      "a": "an eighth note",
+      "no": {
+       "a quarter note": "fills-too-much",
+       "a dotted quarter note": "fills-too-much"
+      },
+      "show": "Time signature 3/4. You have written a dotted quarter note and a quarter note."
+     },
+     {
+      "id": "i28",
+      "a": "a dotted quarter note",
+      "no": {
+       "a quarter note": "fills-too-little",
+       "a dotted half note": "fills-too-much"
+      },
+      "show": "Time signature 6/8. The drummer has played three eighth notes."
+     },
+     {
+      "id": "i29",
+      "a": "an eighth note",
+      "no": {
+       "a quarter note": "fills-too-much",
+       "a dotted quarter note": "fills-too-much"
+      },
+      "show": "Time signature 2/4. One bar begins with three eighth notes."
+     },
+     {
+      "id": "i30",
+      "a": "a half note",
+      "no": {
+       "an eighth note": "fills-too-little",
+       "a quarter note": "fills-too-little"
+      },
+      "show": "Time signature 4/4. On the page you see two quarter notes."
+     },
+     {
+      "id": "i31",
+      "a": "2",
+      "no": {
+       "3": "loses-the-strong-beat",
+       "6": "reads-the-top-number-as-beats"
+      },
+      "show": "A jig rolls along in 6/8. Tap only the main beats."
+     },
+     {
+      "id": "i32",
+      "a": "3",
+      "no": {
+       "2": "loses-the-strong-beat",
+       "9": "reads-the-top-number-as-beats"
+      },
+      "show": "A slip jig turns in 9/8. Tap only the main beats."
+     },
+     {
+      "id": "i33",
+      "a": "4",
+      "no": {
+       "2": "loses-the-strong-beat",
+       "3": "loses-the-strong-beat"
+      },
+      "show": "A slow blues rocks in 12/8. Tap only the main beats."
+     },
+     {
+      "id": "i34",
+      "a": "3",
+      "no": {
+       "4": "loses-the-strong-beat",
+       "5": "loses-the-strong-beat"
+      },
+      "show": "A waltz turns in 3/4. Tap every beat."
+     },
+     {
+      "id": "i35",
+      "a": "2",
+      "no": {
+       "1": "loses-the-strong-beat",
+       "3": "loses-the-strong-beat"
+      },
+      "show": "A polka hops in 2/4. Tap every beat."
+     },
+     {
+      "id": "i36",
+      "a": "4",
+      "no": {
+       "2": "loses-the-strong-beat",
+       "3": "loses-the-strong-beat"
+      },
+      "show": "A pop song drives in 4/4. Tap every beat."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bars-beats-and-seconds",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "bpm",
+    "items": [
+     {
+      "id": "i1",
+      "a": "20",
+      "no": {
+       "60": "forgets-to-divide",
+       "180": "multiplies-instead"
+      },
+      "show": "60 beats a minute, 3 beats in every bar."
+     },
+     {
+      "id": "i2",
+      "a": "40",
+      "no": {
+       "20": "half-or-double",
+       "120": "forgets-to-divide"
+      },
+      "show": "A dancer turns once in each bar of 3 beats, at 120 beats a minute."
+     },
+     {
+      "id": "i3",
+      "a": "24",
+      "no": {
+       "12": "half-or-double",
+       "20": "one-off"
+      },
+      "show": "96 beats a minute, 4 beats in every bar."
+     },
+     {
+      "id": "i4",
+      "a": "42",
+      "no": {
+       "84": "forgets-to-divide",
+       "168": "multiplies-instead"
+      },
+      "show": "A dancer turns once in each bar of 2 beats, at 84 beats a minute."
+     },
+     {
+      "id": "i5",
+      "a": "30",
+      "no": {
+       "15": "half-or-double",
+       "90": "forgets-to-divide"
+      },
+      "show": "90 beats a minute, 3 beats in every bar."
+     },
+     {
+      "id": "i6",
+      "a": "40",
+      "no": {
+       "20": "half-or-double",
+       "36": "one-off"
+      },
+      "show": "A dancer turns once in each bar of 4 beats, at 160 beats a minute."
+     },
+     {
+      "id": "i7",
+      "a": "48",
+      "no": {
+       "144": "forgets-to-divide",
+       "432": "multiplies-instead"
+      },
+      "show": "144 beats a minute, 3 beats in every bar."
+     },
+     {
+      "id": "i8",
+      "a": "33",
+      "no": {
+       "29": "one-off",
+       "132": "forgets-to-divide"
+      },
+      "show": "A dancer turns once in each bar of 4 beats, at 132 beats a minute."
+     },
+     {
+      "id": "i9",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "11": "one-off"
+      },
+      "show": "A piece has 3 bars of 4 beats and runs at 60 beats a minute."
+     },
+     {
+      "id": "i10",
+      "a": "16",
+      "no": {
+       "20": "one-off",
+       "32": "forgets-to-divide"
+      },
+      "show": "At 120 beats a minute you need music for a film scene: 8 bars, each of 4 beats."
+     },
+     {
+      "id": "i11",
+      "a": "15",
+      "no": {
+       "14": "one-off",
+       "30": "half-or-double"
+      },
+      "show": "A piece has 5 bars of 3 beats and runs at 60 beats a minute."
+     },
+     {
+      "id": "i12",
+      "a": "6",
+      "no": {
+       "3": "half-or-double",
+       "5": "one-off"
+      },
+      "show": "At 120 beats a minute you need music for a film scene: 4 bars, each of 3 beats."
+     },
+     {
+      "id": "i13",
+      "a": "6",
+      "no": {
+       "12": "half-or-double",
+       "24": "forgets-to-divide"
+      },
+      "show": "A piece has 6 bars of 4 beats and runs at 240 beats a minute."
+     },
+     {
+      "id": "i14",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "36": "forgets-to-divide"
+      },
+      "show": "At 180 beats a minute you need music for a film scene: 12 bars, each of 3 beats."
+     },
+     {
+      "id": "i15",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "11": "one-off"
+      },
+      "show": "A piece has 6 bars of 3 beats and runs at 90 beats a minute."
+     },
+     {
+      "id": "i16",
+      "a": "30",
+      "no": {
+       "40": "forgets-to-divide",
+       "60": "half-or-double"
+      },
+      "show": "At 80 beats a minute you need music for a film scene: 10 bars, each of 4 beats."
+     },
+     {
+      "id": "i17",
+      "a": "4",
+      "no": {
+       "3": "mixes-up-speed-and-meter",
+       "8": "mixes-up-speed-and-meter"
+      },
+      "show": "A dance has 4 beats in a bar. The band changes from 80 to 120 beats a minute."
+     },
+     {
+      "id": "i18",
+      "a": "3",
+      "no": {
+       "1": "mixes-up-speed-and-meter",
+       "2": "mixes-up-speed-and-meter"
+      },
+      "show": "You practice at 140 beats a minute, 3 to a bar. Tomorrow you set the metronome to 70."
+     },
+     {
+      "id": "i19",
+      "a": "2",
+      "no": {
+       "3": "mixes-up-speed-and-meter",
+       "4": "mixes-up-speed-and-meter"
+      },
+      "show": "A dance has 2 beats in a bar. The band changes from 60 to 90 beats a minute."
+     },
+     {
+      "id": "i20",
+      "a": "3",
+      "no": {
+       "2": "mixes-up-speed-and-meter",
+       "6": "mixes-up-speed-and-meter"
+      },
+      "show": "You practice at 100 beats a minute, 3 to a bar. Tomorrow you set the metronome to 180."
+     },
+     {
+      "id": "i21",
+      "a": "4",
+      "no": {
+       "2": "mixes-up-speed-and-meter",
+       "3": "mixes-up-speed-and-meter"
+      },
+      "show": "A dance has 4 beats in a bar. The band changes from 120 to 60 beats a minute."
+     },
+     {
+      "id": "i22",
+      "a": "3",
+      "no": {
+       "4": "mixes-up-speed-and-meter",
+       "6": "mixes-up-speed-and-meter"
+      },
+      "show": "You practice at 90 beats a minute, 3 to a bar. Tomorrow you set the metronome to 150."
+     },
+     {
+      "id": "i23",
+      "a": "2",
+      "no": {
+       "1": "mixes-up-speed-and-meter",
+       "4": "mixes-up-speed-and-meter"
+      },
+      "show": "A dance has 2 beats in a bar. The band changes from 168 to 84 beats a minute."
+     },
+     {
+      "id": "i24",
+      "a": "4",
+      "no": {
+       "2": "mixes-up-speed-and-meter",
+       "3": "mixes-up-speed-and-meter"
+      },
+      "show": "You practice at 72 beats a minute, 4 to a bar. Tomorrow you set the metronome to 144."
+     },
+     {
+      "id": "i25",
+      "a": "15",
+      "no": {
+       "30": "half-or-double",
+       "60": "forgets-to-divide"
+      },
+      "show": "You tap along for 15 seconds at 60 beats a minute."
+     },
+     {
+      "id": "i26",
+      "a": "60",
+      "no": {
+       "30": "half-or-double",
+       "120": "forgets-to-divide"
+      },
+      "show": "A metronome blinks 120 times a minute. You watch it for 30 seconds."
+     },
+     {
+      "id": "i27",
+      "a": "30",
+      "no": {
+       "15": "half-or-double",
+       "29": "one-off"
+      },
+      "show": "You tap along for 20 seconds at 90 beats a minute."
+     },
+     {
+      "id": "i28",
+      "a": "20",
+      "no": {
+       "40": "half-or-double",
+       "80": "forgets-to-divide"
+      },
+      "show": "A metronome blinks 80 times a minute. You watch it for 15 seconds."
+     },
+     {
+      "id": "i29",
+      "a": "50",
+      "no": {
+       "25": "half-or-double",
+       "100": "forgets-to-divide"
+      },
+      "show": "You tap along for 30 seconds at 100 beats a minute."
+     },
+     {
+      "id": "i30",
+      "a": "30",
+      "no": {
+       "15": "half-or-double",
+       "29": "one-off"
+      },
+      "show": "A metronome blinks 180 times a minute. You watch it for 10 seconds."
+     },
+     {
+      "id": "i31",
+      "a": "50",
+      "no": {
+       "100": "half-or-double",
+       "150": "forgets-to-divide"
+      },
+      "show": "You tap along for 20 seconds at 150 beats a minute."
+     },
+     {
+      "id": "i32",
+      "a": "48",
+      "no": {
+       "24": "half-or-double",
+       "96": "forgets-to-divide"
+      },
+      "show": "A metronome blinks 96 times a minute. You watch it for 30 seconds."
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-changed",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "groups": {
+     "t": "the tempo",
+     "m": "the meter",
+     "n": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "The metronome goes from 80 to 120.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The dancers must hurry, but still count to three.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The last page gets slower and slower.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The same waltz is now played at half speed.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The march is still in two, but each step takes longer.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The band rushes in the chorus; the count of four stays.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "You practice the jig slowly, then up to speed.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "A film scene needs the song in 40 seconds, not in 50, with no note left out.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The word “accelerando” stands over bar 9, and the band obeys.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "One beat lasted a second; now it lasts half a second.",
+      "g": "t",
+      "e": {
+       "m": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The count goes from “1 2 3” to “1 2 3 4”, at the same speed.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The signature 3/4 is followed by 2/4, and the quarter note stays as fast.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "One extra weak beat is added to every group.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The strong beat used to come every second time; now it comes every third time.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The marchers’ tune is turned into a waltz, with beats as fast as before.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The conductor drops the sideways move: down, up instead of down, out, up.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "From bar 5 on, bars have five beats, not four; the beat goes on evenly.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "Two threes in a row are regrouped as three twos, each beat as long as before.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "A verse in four leads to a chorus in three; the metronome is left alone.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The dance now has seven beats in a group and the same pulse.",
+      "g": "m",
+      "e": {
+       "t": "mixes-up-speed-and-meter",
+       "n": "mixes-up-speed-and-meter"
+      }
+     },
+     {
+      "t": "The drummer plays two notes to each beat instead of one.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The band gets louder.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "t": "The singer holds one note for three beats.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "t": "The tune moves to a higher key.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "t": "A flute takes over from the violin.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "t": "The melody rests for a whole bar, while the beat goes on.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "t": "Clapping falls between the beats for a while.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "t": "The bass plays only the first beat of each bar.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "New words are sung to the same tune.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     },
+     {
+      "t": "The guitarist plays short notes instead of long ones.",
+      "g": "n",
+      "e": {
+       "t": "sees-a-change-where-none-is",
+       "m": "sees-a-change-where-none-is"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-beat-is-faster",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "speed",
+    "ratio": 1.5
+   }
+  },
+  {
+   "id": "one-line-two-meters",
+   "can": "move",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "Rain on the river and wind in the reeds",
+      "a": "RAIN on the / RIV-er and / WIND in the / REEDS",
+      "b": "RAIN . on the / RIV-er . and / WIND . in the / REEDS"
+     },
+     {
+      "l": "Bread on the table and tea in the pot",
+      "a": "BREAD on the / TA-ble and / TEA in the / POT",
+      "b": "BREAD . on the / TA-ble . and / TEA . in the / POT"
+     },
+     {
+      "l": "Down by the harbor the boats are asleep",
+      "a": "DOWN by the / HAR-bor the / BOATS are a- / SLEEP",
+      "b": "DOWN . by the / HAR-bor . the / BOATS . are a- / SLEEP"
+     }
+    ]
+   },
+   "materials": "nothing, or paper",
+   "setup": "line: {l}",
+   "ask": "in three: {a}; one beat for each syllable | in four: {b}; a dot is a silent beat | show each with your hands: pat the table on the strong beat, move a finger on the weak ones | keep the pulse the same in both: that changes the meter only | now go back to three and double the speed: that changes the tempo only | let a partner watch with the sound off, or film your hands: can they count the group? | say in one sentence what tempo is and what meter is",
+   "watch": [
+    {
+     "see": "you speed up when you go to four",
+     "means": "you may be squeezing four beats into the time of three",
+     "next": "tap the weak beats aloud too, evenly"
+    },
+    {
+     "see": "your partner counts another group",
+     "means": "your strong beat may be too weak",
+     "next": "make it bigger, not faster"
+    },
+    {
+     "see": "you say that three is slower",
+     "means": "that mixes up tempo and meter",
+     "next": "do three very fast and four very slowly"
+    },
+    {
+     "see": "you find a version in two",
+     "means": "right as well: many lines fit several meters",
+     "next": "write it down with strokes"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "fixed numbers for allegro or adagio": "they differ from period to period",
+  "writing 5/8 and 7/8": "named only"
+ },
+ "sources": [
+  "https://openmusictheory.github.io/meter.html"
+ ],
+ "lines": {
+  "group": "capital letters are strong beats: how many beats are in one group?",
+  "group.two": "every second beat is strong",
+  "group.three": "every third beat is strong",
+  "group.four": "every fourth beat is strong",
+  "group.w1": "from one strong beat to the next you count 2",
+  "group.w2": "from one strong beat to the next you count 2",
+  "group.w3": "from one strong beat to the next you count 2",
+  "group.w4": "from one strong beat to the next you count 2",
+  "group.w5": "from one strong beat to the next you count 2",
+  "group.w6": "from one strong beat to the next you count 3",
+  "group.w7": "from one strong beat to the next you count 3",
+  "group.w8": "from one strong beat to the next you count 3",
+  "group.w9": "from one strong beat to the next you count 3",
+  "group.w10": "from one strong beat to the next you count 3",
+  "group.w11": "the group may begin after a few light beats",
+  "group.w12": "from one strong beat to the next you count 4",
+  "group.w13": "from one strong beat to the next you count 4",
+  "group.w14": "from one strong beat to the next you count 4",
+  "group.w15": "from one strong beat to the next you count 4",
+  "group.w16": "from one strong beat to the next you count 4",
+  "fill.i1": "which one note fills the bar exactly?",
+  "fill.i1.why": "count in eighths: the bar holds 8, 5 are there, 3 are missing",
+  "fill.i2": "which one note fills the bar exactly?",
+  "fill.i2.why": "count in eighths: the bar holds 8, 4 are there, 4 are missing",
+  "fill.i3": "which one note fills the bar exactly?",
+  "fill.i3.why": "count in eighths: the bar holds 6, 2 are there, 4 are missing",
+  "fill.i4": "which one note fills the bar exactly?",
+  "fill.i4.why": "count in eighths: the bar holds 6, 3 are there, 3 are missing",
+  "fill.i5": "which one note fills the bar exactly?",
+  "fill.i5.why": "count in eighths: the bar holds 4, 3 are there, 1 is missing",
+  "fill.i6": "which one note fills the bar exactly?",
+  "fill.i6.why": "count in eighths: the bar holds 4, 2 are there, 2 are missing",
+  "fill.i7": "which one note fills the bar exactly?",
+  "fill.i7.why": "count in eighths: the bar holds 6, 3 are there, 3 are missing",
+  "fill.i8": "which one note fills the bar exactly?",
+  "fill.i8.why": "count in eighths: the bar holds 4, 1 is there, 3 are missing",
+  "fill.i9": "which one note fills the bar exactly?",
+  "fill.i9.why": "count in eighths: the bar holds 6, 5 are there, 1 is missing",
+  "fill.i10": "which one note fills the bar exactly?",
+  "fill.i10.why": "count in eighths: the bar holds 6, 2 are there, 4 are missing",
+  "fill.i11": "which one note fills the bar exactly?",
+  "fill.i11.why": "count in eighths: the bar holds 8, 7 are there, 1 is missing",
+  "fill.i12": "which one note fills the bar exactly?",
+  "fill.i12.why": "count in eighths: the bar holds 4, 3 are there, 1 is missing",
+  "fill.i13": "which one note fills the bar exactly?",
+  "fill.i13.why": "count in eighths: the bar holds 8, 5 are there, 3 are missing",
+  "fill.i14": "which one note fills the bar exactly?",
+  "fill.i14.why": "count in eighths: the bar holds 6, 4 are there, 2 are missing",
+  "fill.i15": "which one note fills the bar exactly?",
+  "fill.i15.why": "count in eighths: the bar holds 6, 3 are there, 3 are missing",
+  "fill.i16": "which one note fills the bar exactly?",
+  "fill.i16.why": "count in eighths: the bar holds 6, 4 are there, 2 are missing",
+  "fill.i17": "which one note fills the bar exactly?",
+  "fill.i17.why": "count in eighths: the bar holds 8, 4 are there, 4 are missing",
+  "fill.i18": "which one note fills the bar exactly?",
+  "fill.i18.why": "count in eighths: the bar holds 8, 2 are there, 6 are missing",
+  "fill.i19": "which one note fills the bar exactly?",
+  "fill.i19.why": "count in eighths: the bar holds 6, 5 are there, 1 is missing",
+  "fill.i20": "which one note fills the bar exactly?",
+  "fill.i20.why": "count in eighths: the bar holds 4, 2 are there, 2 are missing",
+  "fill.i21": "which one note fills the bar exactly?",
+  "fill.i21.why": "count in eighths: the bar holds 6, 3 are there, 3 are missing",
+  "fill.i22": "which one note fills the bar exactly?",
+  "fill.i22.why": "count in eighths: the bar holds 6, 4 are there, 2 are missing",
+  "fill.i23": "which one note fills the bar exactly?",
+  "fill.i23.why": "count in eighths: the bar holds 6, 4 are there, 2 are missing",
+  "fill.i24": "which one note fills the bar exactly?",
+  "fill.i24.why": "count in eighths: the bar holds 8, 2 are there, 6 are missing",
+  "fill.i25": "which one note fills the bar exactly?",
+  "fill.i25.why": "count in eighths: the bar holds 8, 6 are there, 2 are missing",
+  "fill.i26": "which one note fills the bar exactly?",
+  "fill.i26.why": "count in eighths: the bar holds 6, 5 are there, 1 is missing",
+  "fill.i27": "which one note fills the bar exactly?",
+  "fill.i27.why": "count in eighths: the bar holds 6, 5 are there, 1 is missing",
+  "fill.i28": "which one note fills the bar exactly?",
+  "fill.i28.why": "count in eighths: the bar holds 6, 3 are there, 3 are missing",
+  "fill.i29": "which one note fills the bar exactly?",
+  "fill.i29.why": "count in eighths: the bar holds 4, 3 are there, 1 is missing",
+  "fill.i30": "which one note fills the bar exactly?",
+  "fill.i30.why": "count in eighths: the bar holds 8, 4 are there, 4 are missing",
+  "fill.i31": "how many main beats does one bar have?",
+  "fill.i31.why": "6 eighths go in groups of three: 6 ÷ 3 = 2",
+  "fill.i32": "how many main beats does one bar have?",
+  "fill.i32.why": "9 eighths go in groups of three: 9 ÷ 3 = 3",
+  "fill.i33": "how many main beats does one bar have?",
+  "fill.i33.why": "12 eighths go in groups of three: 12 ÷ 3 = 4",
+  "fill.i34": "how many beats does one bar have?",
+  "fill.i34.why": "in 3/4 the top number counts the beats",
+  "fill.i35": "how many beats does one bar have?",
+  "fill.i35.why": "in 2/4 the top number counts the beats",
+  "fill.i36": "how many beats does one bar have?",
+  "fill.i36.why": "in 4/4 the top number counts the beats",
+  "bpm.i1": "how many bars go by in one minute?",
+  "bpm.i1.why": "60 ÷ 3 = 20",
+  "bpm.i2": "how many turns are that in a minute?",
+  "bpm.i2.why": "120 ÷ 3 = 40",
+  "bpm.i3": "how many bars go by in one minute?",
+  "bpm.i3.why": "96 ÷ 4 = 24",
+  "bpm.i4": "how many turns are that in a minute?",
+  "bpm.i4.why": "84 ÷ 2 = 42",
+  "bpm.i5": "how many bars go by in one minute?",
+  "bpm.i5.why": "90 ÷ 3 = 30",
+  "bpm.i6": "how many turns are that in a minute?",
+  "bpm.i6.why": "160 ÷ 4 = 40",
+  "bpm.i7": "how many bars go by in one minute?",
+  "bpm.i7.why": "144 ÷ 3 = 48",
+  "bpm.i8": "how many turns are that in a minute?",
+  "bpm.i8.why": "132 ÷ 4 = 33",
+  "bpm.i9": "how many seconds does it last?",
+  "bpm.i9.why": "3 × 4 = 12 beats; 12 × 60 ÷ 60 = 12 seconds",
+  "bpm.i10": "how long is the scene in seconds?",
+  "bpm.i10.why": "8 × 4 = 32 beats; 32 × 60 ÷ 120 = 16 seconds",
+  "bpm.i11": "how many seconds does it last?",
+  "bpm.i11.why": "5 × 3 = 15 beats; 15 × 60 ÷ 60 = 15 seconds",
+  "bpm.i12": "how long is the scene in seconds?",
+  "bpm.i12.why": "4 × 3 = 12 beats; 12 × 60 ÷ 120 = 6 seconds",
+  "bpm.i13": "how many seconds does it last?",
+  "bpm.i13.why": "6 × 4 = 24 beats; 24 × 60 ÷ 240 = 6 seconds",
+  "bpm.i14": "how long is the scene in seconds?",
+  "bpm.i14.why": "12 × 3 = 36 beats; 36 × 60 ÷ 180 = 12 seconds",
+  "bpm.i15": "how many seconds does it last?",
+  "bpm.i15.why": "6 × 3 = 18 beats; 18 × 60 ÷ 90 = 12 seconds",
+  "bpm.i16": "how long is the scene in seconds?",
+  "bpm.i16.why": "10 × 4 = 40 beats; 40 × 60 ÷ 80 = 30 seconds",
+  "bpm.i17": "how many beats does a bar have now?",
+  "bpm.i17.why": "only the speed changed; the group is as large as before",
+  "bpm.i18": "what is the number of beats in a bar tomorrow?",
+  "bpm.i18.why": "only the speed changed; the group is as large as before",
+  "bpm.i19": "how many beats does a bar have now?",
+  "bpm.i19.why": "only the speed changed; the group is as large as before",
+  "bpm.i20": "what is the number of beats in a bar tomorrow?",
+  "bpm.i20.why": "only the speed changed; the group is as large as before",
+  "bpm.i21": "how many beats does a bar have now?",
+  "bpm.i21.why": "only the speed changed; the group is as large as before",
+  "bpm.i22": "what is the number of beats in a bar tomorrow?",
+  "bpm.i22.why": "only the speed changed; the group is as large as before",
+  "bpm.i23": "how many beats does a bar have now?",
+  "bpm.i23.why": "only the speed changed; the group is as large as before",
+  "bpm.i24": "what is the number of beats in a bar tomorrow?",
+  "bpm.i24.why": "only the speed changed; the group is as large as before",
+  "bpm.i25": "how many taps do you make?",
+  "bpm.i25.why": "60 in 60 seconds; 15 seconds are 15/60 of that: 15",
+  "bpm.i26": "how many blinks do you see?",
+  "bpm.i26.why": "120 in 60 seconds; 30 seconds are 30/60 of that: 60",
+  "bpm.i27": "how many taps do you make?",
+  "bpm.i27.why": "90 in 60 seconds; 20 seconds are 20/60 of that: 30",
+  "bpm.i28": "how many blinks do you see?",
+  "bpm.i28.why": "80 in 60 seconds; 15 seconds are 15/60 of that: 20",
+  "bpm.i29": "how many taps do you make?",
+  "bpm.i29.why": "100 in 60 seconds; 30 seconds are 30/60 of that: 50",
+  "bpm.i30": "how many blinks do you see?",
+  "bpm.i30.why": "180 in 60 seconds; 10 seconds are 10/60 of that: 30",
+  "bpm.i31": "how many taps do you make?",
+  "bpm.i31.why": "150 in 60 seconds; 20 seconds are 20/60 of that: 50",
+  "bpm.i32": "how many blinks do you see?",
+  "bpm.i32.why": "96 in 60 seconds; 30 seconds are 30/60 of that: 48",
+  "change": "something happens in the music: what has changed for sure?",
+  "change.t": "the time between two beats changed",
+  "change.m": "the number of beats in a group changed",
+  "change.n": "speed and grouping stay as they were",
+  "change.w1": "accelerando: getting faster",
+  "change.w2": "more notes, the same beats",
+  "change.w3": "the other beats are still counted"
+ }
+}

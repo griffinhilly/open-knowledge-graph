@@ -1,0 +1,780 @@
+{
+ "topic": "pan-preheating-and-readiness",
+ "learner": "self",
+ "understand": {
+  "spread": "a pan heats first above the flame or coil; it takes time until the heat has spread",
+  "metal": "thick, heavy pans warm slowly and stay hot; thin ones warm and cool fast",
+  "nonstick": "a nonstick pan is never heated empty and never on high: it can get far too hot within minutes and give off harmful fumes",
+  "signs": "signs, not minutes: oil shimmers; food hisses softly or loudly",
+  "water": "the water test is for a grown-up, in a dry, empty metal pan with no nonstick coat and no oil",
+  "dance": "above about 380°F (193°C) drops float on their own steam and roll about: the Leidenfrost effect",
+  "cold": "not everything wants a hot pan: some foods start in a cold one, such as bacon or garlic in oil",
+  "who": "a grown-up does all of it; empty pans are never left alone"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads the signs and says how hot the pan is"
+  },
+  "pan": {
+   "claim": "explain",
+   "does": "says what suits which pan and why"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "finds the unfair part of a pan test"
+  },
+  "explain": {
+   "claim": "produce",
+   "does": "explains the dancing drops"
+  }
+ },
+ "errors": {
+  "any-pan-empty": {
+   "looks": "heats every pan empty, also a nonstick one",
+   "suggests": "recipes say preheat without naming the pan",
+   "next": "ask first: which pan is it?"
+  },
+  "minutes-not-signs": {
+   "looks": "goes by a fixed time",
+   "suggests": "a number feels safe",
+   "next": "pans and burners differ: which sign do you see?"
+  },
+  "reads-drops-backward": {
+   "looks": "thinks drops that last long mean a cool pan",
+   "suggests": "on a hot pan one expects them to vanish",
+   "next": "ask: do they lie flat, or do they roll?"
+  },
+  "water-into-oil": {
+   "looks": "tests with water when oil is in the pan",
+   "suggests": "may mix up the two tests",
+   "next": "the water test is for a dry, empty metal pan only; with oil in the pan, watch for the shimmer"
+  },
+  "smoke-is-ready": {
+   "looks": "waits for smoke",
+   "suggests": "hot seems good",
+   "next": "smoke means burner off"
+  },
+  "hot-is-for-all": {
+   "looks": "wants a hot pan for every food",
+   "suggests": "the rule is told without exceptions",
+   "next": "ask: should it brown, or melt slowly?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-hot-is-it",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hot",
+    "groups": {
+     "c": "not hot yet",
+     "r": "ready for browning",
+     "t": "too hot: burner off"
+    },
+    "items": [
+     {
+      "t": "Metal pan, no oil: a drop of water lies flat and just steams.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The oil lies thick and slow.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The first onion makes no sound.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The butter lies there and melts at one corner.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The egg white spreads clear and stays clear.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The middle hisses, and the edge is silent.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The heavy iron pan has been on for 30 seconds.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The pancake batter runs to the edge and shows no bubbles.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The fish lies in quiet oil and begins to stick.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The oil makes no waves when the pan is tilted.",
+      "g": "c",
+      "e": {
+       "r": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The oil shimmers and runs in thin waves.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The first mushroom hisses at once.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A corner of bread dipped in the oil bubbles gently.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The edges of the zucchini turn golden within a minute.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The hiss goes on when the second slice goes in.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The pancake shows small bubbles, and its underside is golden.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The oil covers the pan by itself when it is tilted.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The tofu lets go of the metal by itself.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Every part of the pan hisses alike.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The chicken lands with a clear, steady hiss; no smoke.",
+      "g": "r",
+      "e": {
+       "c": "minutes-not-signs",
+       "t": "minutes-not-signs"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A thin thread of smoke rises from the oil.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The oil smells sharp and stings the nose.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The butter turns black as it lands.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The garlic is black in five seconds.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The empty nonstick pan gives off a strange smell.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The oil has turned dark and smokes.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The flour in the pan goes black at once.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The smoke alarm starts while the pan is empty.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A drop of old fat in the pan bursts into a small flame.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The pan was forgotten; its bottom has changed color.",
+      "g": "t",
+      "e": {
+       "c": "minutes-not-signs",
+       "r": "smoke-is-ready"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-pan-which-way",
+   "can": "pan",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A recipe says: “Heat the empty pan on high for 4 minutes.” The pan is nonstick.",
+      "a": "not do that: low to medium, fat in the pan",
+      "no": {
+       "do it, preheating is always good": "any-pan-empty",
+       "do it, but for 8 minutes": "any-pan-empty"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A family has a parrot in the kitchen. A nonstick pan is in use.",
+      "a": "the bird lives in another room",
+      "no": {
+       "the bird gets a bowl of cold water": "any-pan-empty",
+       "the pan gets hotter, faster": "any-pan-empty"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Drops of water roll about like beads on a dry steel pan and last for half a minute.",
+      "a": "very hot, above 380°F or so",
+      "no": {
+       "quite cool, or they would vanish at once": "reads-drops-backward",
+       "just at the boiling point": "reads-drops-backward"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Drops hiss and are gone in a second.",
+      "a": "between boiling and dancing",
+      "no": {
+       "colder than boiling water": "reads-drops-backward",
+       "hotter than the pan where they dance": "reads-drops-backward"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "There is oil in the pan already. The cook wants to know if it is ready.",
+      "a": "the oil shimmers",
+      "no": {
+       "a drop of water dances in it": "water-into-oil",
+       "the first smoke": "smoke-is-ready"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Thin pan: hot after 1 minute. Iron pan: hot after 5. Cold potatoes go into each.",
+      "a": "the thin pan",
+      "no": {
+       "the iron pan": "minutes-not-signs",
+       "both the same": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The recipe says 2 minutes. The oil does not shimmer after 2 minutes.",
+      "a": "wait and watch",
+      "no": {
+       "start, 2 minutes are 2 minutes": "minutes-not-signs",
+       "put it on the highest heat and leave": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An egg goes into a cold steel pan. It sticks.",
+      "a": "it held on before its outside had set",
+      "no": {
+       "hot pans make eggs stick, cold ones never": "hot-is-for-all",
+       "eggs stick only to hot pans": "hot-is-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A cook starts sliced garlic in cold oil on low heat.",
+      "a": "no, so it warms slowly and does not burn",
+      "no": {
+       "yes, all food needs a hot pan": "hot-is-for-all",
+       "yes, oil must smoke first": "smoke-is-ready"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bacon goes into a cold pan. Then the heat goes on.",
+      "a": "the fat melts out slowly",
+      "no": {
+       "the pan gets hotter in the end": "hot-is-for-all",
+       "it needs more oil that way": "hot-is-for-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The pan warms up. The cook goes to chop onions in the pantry.",
+      "a": "nobody watches the pan",
+      "no": {
+       "the onions get cold in the pantry": "minutes-not-signs",
+       "the pan needs a lid": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The oil begins to smoke while the cook looks for the salt.",
+      "a": "burner off",
+      "no": {
+       "food in, to cool it": "smoke-is-ready",
+       "a spoon of water in, to cool it": "water-into-oil"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A small burner stands under a wide pan. The middle is brown, the edge raw.",
+      "a": "a burner as wide as the pan",
+      "no": {
+       "a hotter small burner": "minutes-not-signs",
+       "an even wider pan": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A friend says: “A pan has no feelings. High heat from the start saves time.”",
+      "a": "the middle burns while the edge is cool",
+      "no": {
+       "the heat gets lost in the handle": "minutes-not-signs",
+       "none, all pans like high heat": "any-pan-empty"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Cook A tests with water in an empty steel pan, then wipes it dry before the oil.",
+      "a": "water under the oil would spit",
+      "no": {
+       "water makes the oil smoke too early": "water-into-oil",
+       "to cool the pan to zero": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A young reader sees the drop test in a video and wants to try it.",
+      "a": "leave it to a grown-up",
+      "no": {
+       "do it with one drop only": "water-into-oil",
+       "do it in oil, that is louder": "water-into-oil"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Scrambled eggs, soft and yellow.",
+      "a": "warm, on medium-low",
+      "no": {
+       "as hot as it can be": "hot-is-for-all",
+       "smoking a little": "smoke-is-ready"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The label on a pan says: low to medium heat only.",
+      "a": "nonstick",
+      "no": {
+       "cast iron": "any-pan-empty",
+       "plain steel": "any-pan-empty"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A cook wants a dark crust on a steak.",
+      "a": "iron or plain steel",
+      "no": {
+       "nonstick": "any-pan-empty",
+       "a thin camping pot of tin": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "On an induction stove the thin pan is hot in 40 seconds.",
+      "a": "have the food ready first",
+      "no": {
+       "heat it for 4 minutes anyway": "minutes-not-signs",
+       "walk away for 3 minutes": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Five pieces of cold meat go in at once. The hiss dies.",
+      "a": "it lost heat to the meat",
+      "no": {
+       "it broke": "minutes-not-signs",
+       "it got too hot to make any sound": "reads-drops-backward"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The gas is off. The iron pan looks as before.",
+      "a": "it can still burn a hand",
+      "no": {
+       "it is cold, there is no flame": "minutes-not-signs",
+       "it is cold, it does not glow": "minutes-not-signs"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A blogger tests two pans: pan A with oil, pan B without. A browned better. “Buy A!”",
+      "a": "the oil differed too",
+      "no": {
+       "the pans should have been empty": "any-pan-empty",
+       "A should have had water": "water-into-oil"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Pan A was on for 5 minutes, pan B for 1 minute. B stuck. “B is a bad pan.”",
+      "a": "B was not hot yet",
+      "no": {
+       "B was too heavy": "hot-is-for-all",
+       "B was too hot after 1 minute": "reads-drops-backward"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-pan-report",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "notes": "Pan 1, thin steel: medium heat, oil shimmered after 2 minutes. Pan 2, iron: medium heat on the same burner, still warm from pan 1; shimmered after 4 minutes.",
+      "flaw": "the burner was warm for pan 2; let it cool, or change the order the next day"
+     },
+     {
+      "notes": "One pan, used twice on medium, with pan and burner cooled down in between. Test 1: one spoon of oil. Test 2: three spoons. Test 2 shimmered later.",
+      "flaw": "fair for the question: does more oil take longer? only the oil differs"
+     },
+     {
+      "notes": "Potatoes in pan 1 were dry, in pan 2 wet. Pan 1 was nonstick, pan 2 was iron. Pan 1 browned better.",
+      "flaw": "two things differ, so nobody can tell why"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a cook wrote these notes: {notes}",
+   "ask": "which question could the notes answer? | write two columns: what was the same, what was different | is the test fair for that question? | answer: {flaw} | plan a better one in four lines, for a grown-up to carry out | which sign ends the clock? one that two people would see at the same moment",
+   "watch": [
+    {
+     "see": "when you look only at who won",
+     "means": "the numbers jump out",
+     "next": "cover them and read the plan first"
+    },
+    {
+     "see": "when the fair one seems unfair",
+     "means": "you may expect a trap",
+     "next": "count the differences: one is right"
+    },
+    {
+     "see": "when your sign is: when it is hot",
+     "means": "two people would stop at two times",
+     "next": "take the shimmer of the oil"
+    }
+   ],
+   "safety": "paper only, no stove | cooking is something to do with a grown-up in the kitchen, who does the work at the stove and with hot oil | never plan an empty nonstick pan"
+  },
+  {
+   "id": "why-the-drops-dance",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "aid": "a puck on an air table",
+      "like": "a cushion holds it up",
+      "unlike": "there the air is blown in from below"
+     },
+     {
+      "aid": "a drop with a coat of steam",
+      "like": "the coat keeps the heat away",
+      "unlike": "a coat is put on, and this one makes itself again and again"
+     },
+     {
+      "aid": "a hot stone and a snowball",
+      "like": "the outside turns to gas or water first",
+      "unlike": "the snowball melts and lies wet; the drop hovers"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a video of the Leidenfrost effect if you like",
+   "setup": "the riddle: on a hot pan a drop is gone in a second; on an even hotter pan it dances for half a minute",
+   "ask": "draw both drops from the side, very large | show where the steam is | explain it with this picture: {aid} | what fits: {like} | where does the picture fail: {unlike} | write the explanation in three sentences for somebody of ten | last: why can the dance not tell you that the pan is right for eggs?",
+   "watch": [
+    {
+     "see": "when your steam rises on all sides",
+     "means": "most of it matters below",
+     "next": "draw a thin layer under the drop"
+    },
+    {
+     "see": "when you say that the hot pan is really cooler",
+     "means": "the riddle tempts one to think so",
+     "next": "the heat is there; the steam slows it down"
+    },
+    {
+     "see": "when you can say where the picture fails",
+     "means": "then you use it and are not used by it",
+     "next": "find a picture of your own"
+    }
+   ],
+   "safety": "drawing only | the real test is for a grown-up: dry, empty metal pan, no nonstick coat, no oil"
+  }
+ ],
+ "left_out": {
+  "why food browns": "sauteing-and-pan-cooking",
+  "oil and fire": "pan-cooking-and-sauteing-basics",
+  "the dial": "burner-heat-level-control"
+ },
+ "sources": [
+  "https://www.poison.org/articles/teflon-flu",
+  "https://en.wikipedia.org/wiki/Leidenfrost_effect",
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/"
+ ],
+ "lines": {
+  "hot": "a grown-up is at the stove; what does the sign say about the pan?",
+  "hot.c": "the heat has not reached the whole pan",
+  "hot.r": "hot enough for a hiss and a crust, and nothing smokes",
+  "hot.t": "smoke, a sharp smell or black spots mean that the limit is passed",
+  "hot.r1": "below the boiling point it only dries up",
+  "hot.r2": "warm oil runs like water",
+  "hot.r3": "its water does not turn to steam",
+  "hot.r4": "only that corner is warm",
+  "hot.r5": "the heat is too low to set it",
+  "hot.r6": "the heat has not spread yet",
+  "hot.r7": "thick metal takes minutes",
+  "hot.r8": "nothing is cooking yet",
+  "hot.r9": "its outside does not set",
+  "hot.r10": "it is still thick",
+  "hot.r11": "this is the sign to start",
+  "hot.r12": "its water turns to steam at once",
+  "hot.r13": "steady small bubbles, no smoke",
+  "hot.r14": "browning has begun",
+  "hot.r15": "the pan holds its heat",
+  "hot.r16": "the heat is right for batter",
+  "hot.r17": "hot oil is thin",
+  "hot.r18": "a crust has formed",
+  "hot.r19": "the heat has spread",
+  "hot.r20": "the outside starts to set at once",
+  "hot.r21": "the smoke point is reached",
+  "hot.r22": "it is breaking down",
+  "hot.r23": "far too hot",
+  "hot.r24": "far too hot",
+  "hot.r25": "harmful fumes: everybody out of the kitchen, birds too",
+  "hot.r26": "it can catch fire",
+  "hot.r27": "burnt, not toasted",
+  "hot.r28": "something in it is burning",
+  "hot.r29": "fire: a young person gets out and shouts",
+  "hot.r30": "it was much too hot for a long time",
+  "pan.i1": "what does the grown-up do?",
+  "pan.i1.why": "empty nonstick pans can overheat within minutes and give off harmful fumes",
+  "pan.i2": "what is the careful choice?",
+  "pan.i2.why": "fumes from an overheated coat can kill a bird before people notice anything",
+  "pan.i3": "how hot is it?",
+  "pan.i3.why": "steam under each drop holds it up and keeps the heat off",
+  "pan.i4": "where is this pan?",
+  "pan.i4.why": "above 212°F, below about 380°F",
+  "pan.i5": "which sign is right?",
+  "pan.i5.why": "water in hot oil spits and burns people",
+  "pan.i6": "which cools down more?",
+  "pan.i6.why": "heavy metal has more heat in store",
+  "pan.i7": "what does the cook do?",
+  "pan.i7.why": "burners differ; the sign counts",
+  "pan.i8": "why?",
+  "pan.i8.why": "in a hot pan with fat the outside sets quickly",
+  "pan.i9": "is that a mistake?",
+  "pan.i9.why": "the rule has exceptions",
+  "pan.i10": "what is the good of it?",
+  "pan.i10.why": "slow warming lets the fat run before the meat is hard",
+  "pan.i11": "what is the mistake?",
+  "pan.i11.why": "chop first, heat later",
+  "pan.i12": "what is first?",
+  "pan.i12.why": "then the pan stays there and cools",
+  "pan.i13": "what helps?",
+  "pan.i13.why": "heat starts above the burner and spreads slowly",
+  "pan.i14": "what is the trouble?",
+  "pan.i14.why": "medium heat and some patience give an even pan",
+  "pan.i15": "why wipe it?",
+  "pan.i15.why": "the grown-up uses a dry folded cloth and tongs, or waits until all drops are gone",
+  "pan.i16": "what is right?",
+  "pan.i16.why": "hot metal and hot drops burn; the video shows the same thing",
+  "pan.i17": "which pan fits?",
+  "pan.i17.why": "gentle heat sets eggs softly; they are cooked until nothing is runny",
+  "pan.i18": "what kind is it most likely?",
+  "pan.i18.why": "the coat does not stand high heat",
+  "pan.i19": "which pan is made for it?",
+  "pan.i19.why": "they stand more heat and hold it well",
+  "pan.i20": "what follows for the cook?",
+  "pan.i20.why": "fast stoves leave no time to look for things",
+  "pan.i21": "what happened to the pan?",
+  "pan.i21.why": "cold food takes heat away; fewer pieces, or a heavier pan",
+  "pan.i22": "what is true after five minutes?",
+  "pan.i22.why": "heavy metal keeps heat for a long time",
+  "pan.i23": "what is wrong with the test?",
+  "pan.i23.why": "a fair test changes only the pan",
+  "pan.i24": "what else could explain it?",
+  "pan.i24.why": "time and pan both differed"
+ }
+}

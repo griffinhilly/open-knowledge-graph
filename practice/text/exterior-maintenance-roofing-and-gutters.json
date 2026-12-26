@@ -1,0 +1,158 @@
+{
+ "title": "Roofs, gutters and the way of water",
+ "intro": "You are learning to follow rain from the roof to the ground and find the first broken link. You look, record and remind.",
+ "errors": {
+  "sees-the-sign-not-the-cause": {
+   "means": "You may have stopped at the first thing that can be seen.",
+   "next": "Ask: and what caused that?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "bought-once-means-for-ever": {
+   "means": "You may think that one purchase settles the matter for good.",
+   "next": "Ask: what wears out, clogs or runs down here?"
+  }
+ },
+ "tasks": {
+  "find-the-broken-link": {
+   "title": "Find the broken link",
+   "about": "This checks that you can name the first place where the water goes wrong."
+  },
+  "now-or-later": {
+   "title": "Now or later?",
+   "about": "This checks that you can give the reason for a date, an order or a cost."
+  },
+  "follow-one-drop": {
+   "title": "Follow one drop",
+   "materials": "paper and two colored pencils",
+   "setup": "Draw a house from the side: ridge, slope, gutter, pipe, ground and basement.\nThe case: {case}",
+   "say": "In one color, draw the way a drop should take. In the other, draw the way it takes here.\nWhere do the two ways part? Then check: the first broken link is {first}.\nWhere will damage show next? Likely: {next}.\nWrite who mends it: a grown-up from the ground, a gutter service or a roofer.\nThen change one thing so that both ways match again.",
+   "watch": [
+    {
+     "see": "If you start at the wet spot:",
+     "means": "That is only where the water ended.",
+     "next": "Go to the ridge and come down with the drop."
+    },
+    {
+     "see": "If you find two broken links:",
+     "means": "That happens in real homes.",
+     "next": "Mend the upper one first, then look again."
+    },
+    {
+     "see": "If your repair is new paint:",
+     "means": "Paint hides the way of the water.",
+     "next": "Ask where the drop goes now."
+    }
+   ],
+   "safety": "This is a drawing. A real roof and gutter you watch only through a window, or from the ground on a dry, calm day. Never watch outside in thunder."
+  },
+  "two-page-calendar": {
+   "title": "A year of looks",
+   "materials": "paper, a ruler, a pencil",
+   "setup": "Make a plan for one year for {home}.",
+   "say": "Make four columns: when, what is looked at, by whom, what is written down.\nPut in spring, fall and after a storm. Add this: {more}.\nGive each job a name: you, a grown-up, a service or a roofer. Your jobs are only looking, writing and reminding.\nAdd one sign that moves a date forward. Then ask a partner, or yourself: which line gets forgotten first?",
+   "watch": [
+    {
+     "see": "If your name stands on a ladder job:",
+     "means": "The plan has a hole there.",
+     "next": "Give the job to a service, and keep the reminder yourself."
+    },
+    {
+     "see": "If the plan has twenty lines:",
+     "means": "Nobody keeps that up.",
+     "next": "Keep the five that stop water."
+    },
+    {
+     "see": "If nothing comes after a storm:",
+     "means": "Weather does not follow the months.",
+     "next": "Add it, with the words: a grown-up looks for wires first."
+    }
+   ],
+   "safety": "You look from the ground and write. Ladders, roofs and wires are never on your line."
+  }
+ },
+ "lines": {
+  "link": "Where does the chain of the water break first? Tap one. Then tap the check mark.",
+  "link.r": "The water gets in before any gutter can catch it.",
+  "link.g": "The roof has done its job; the water leaves the gutter in the wrong place.",
+  "link.d": "Roof and gutter have done their job; the water is let go too near the house.",
+  "link.w1": "The ice dams the water, and the water goes in under the covering.",
+  "link.w2": "Water that spills over the back edge soaks this board.",
+  "link.w3": "The outlet is part of the gutter: nothing gets into the pipe.",
+  "plan.q1": "Why these two times? Tap one. Then tap the check mark.",
+  "plan.q1.why": "Ice and wind work in winter; leaves come down in fall. Under tall trees some families add a look.",
+  "plan.q2": "What is the best reply? Tap one. Then tap the check mark.",
+  "plan.q2.why": "The date is a habit, the water is a fact. A blocked gutter is cleared when it is blocked.",
+  "plan.q3": "What does this comparison leave out? Tap one. Then tap the check mark.",
+  "plan.q3.why": "A fair comparison needs the chance as well as the price. Water that spills each month makes it likely.",
+  "plan.q4": "Which costs less money? Tap one. Then tap the check mark.",
+  "plan.q4.why": "150 times 10 is 1,500, which is 900 less than 2,400.",
+  "plan.q5": "What is the best answer? Tap one. Then tap the check mark.",
+  "plan.q5.why": "Follow the water. It soaks the board behind the gutter, the wall and the ground.",
+  "plan.q6": "What comes next in the chain? Tap one. Then tap the check mark.",
+  "plan.q6.why": "One link is in order, so go to the next one: pipe, end of the pipe, slope of the ground.",
+  "plan.q7": "What do you learn? Tap one. Then tap the check mark.",
+  "plan.q7.why": "One repair can be right and still not be enough. Next: does the ground slope toward the house?",
+  "plan.q8": "When should somebody ask a roofer? Tap one. Then tap the check mark.",
+  "plan.q8.why": "Bruises hide, and many insurance contracts have a deadline.",
+  "plan.q9": "Who cleans it? Tap one. Then tap the check mark.",
+  "plan.q9.why": "At that height a fall kills. Trained people have the gear, and nobody leans out of a window.",
+  "plan.q10": "What is the first step? Tap one. Then tap the check mark.",
+  "plan.q10.why": "Metal gutters carry electricity along the whole wall. Call 911 and the power company. If you are inside, stay in and touch no metal.",
+  "plan.q11": "What is the right answer? Tap one. Then tap the check mark.",
+  "plan.q11.why": "It is kind of him, but a fall from a low roof can kill too. He could rake leaves instead.",
+  "plan.q12": "What is honest? Tap one. Then tap the check mark.",
+  "plan.q12.why": "Seeds, grit and needles still get in or lie on top. Somebody has to look.",
+  "plan.q13": "Where do you look? Tap one. Then tap the check mark.",
+  "plan.q13.why": "The report has cleared two links. What is left is near that corner.",
+  "plan.q14": "What is the gutter's whole job? Tap one. Then tap the check mark.",
+  "plan.q14.why": "It catches and leads. A gutter full of standing water does not do its job.",
+  "plan.q15": "Which first? Tap one. Then tap the check mark.",
+  "plan.q15.why": "One lets water in now. The other is about looks.",
+  "plan.q16": "What is wrong? Tap one. Then tap the check mark.",
+  "plan.q16.why": "First stop the water, then let the wall dry, then paint. Otherwise the stain comes back.",
+  "plan.q17": "What can the photo do that memory cannot? Tap one. Then tap the check mark.",
+  "plan.q17.why": "Two dated photos turn “I think” into “since last fall”.",
+  "plan.q18": "What is the first step? Tap one. Then tap the check mark.",
+  "plan.q18.why": "Roof and gutters belong to the owner in most contracts. The message should say where and since when.",
+  "plan.q19": "Is that a mistake? Tap one. Then tap the check mark.",
+  "plan.q19.why": "Where it hardly rains or the roof reaches far out, a home can do without. The rule depends on the water.",
+  "plan.q20": "What does the guard not change? Tap one. Then tap the check mark.",
+  "plan.q20.why": "Ice at the edge starts with heat that leaks into the attic. Cold leaves the edge frozen.",
+  "plan.q21": "What is the most useful note? Tap one. Then tap the check mark.",
+  "plan.q21.why": "Place, date and weather let a repairer find the seam on a dry day.",
+  "plan.q22": "What is the total? Tap one. Then tap the check mark.",
+  "plan.q22.why": "120 plus 40 plus 25 is 185.",
+  "plan.q23": "When is the last cleaning best? Tap one. Then tap the check mark.",
+  "plan.q23.why": "A cleaning in between helps too, but the last one should not leave half the leaves to come.",
+  "plan.q24": "Which fact speaks against it? Tap one. Then tap the check mark.",
+  "plan.q24.why": "Age is only one reason for damage. Wind and branches do not ask for the date."
+ },
+ "words": {
+  "The report says: “gutter fine, roof fine, wall wet at one corner”.": "The report says:\n“gutter fine, roof fine, wall wet at one corner”.",
+  "A bill lists: “gutter cleaned 120, downspout pushed clear 40, extension 25”.": "A bill lists:\ngutter cleaned: 120\ndownspout pushed clear: 40\nextension: 25",
+  "The list says: 1 paint the stained wall, 2 fix the leaking gutter.": "The list says:\n1. Paint the stained wall.\n2. Fix the leaking gutter."
+ }
+}

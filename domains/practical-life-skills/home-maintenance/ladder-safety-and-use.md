@@ -22,53 +22,82 @@ status: validated
 # Ladder Safety and Use
 
 ## Core Idea
-Proper ladder selection, setup, and positioning prevents falls, which can kill even from a low height. Understanding load capacity, angle, and weight distribution is essential before using any ladder. Safe ladder use includes securing the base, maintaining three points of contact, and knowing when a ladder is too tall for the job.
+A ladder stands only while your weight stays between its rails and its feet do not move. So each rule is about the ladder, the place it stands, or the way of climbing. A fall can kill, even from a low height. Climbing is for grown-ups, and roofs are for trained people. You can read the label, check a setup in a drawing and say what is wrong with it.
+
+## How It's Best Learned
+
+1. On a table, lean a strip of cardboard against a stack of books. The strip is your ladder. Try it steep and flat, and watch when the foot slides.
+2. Learn the quarter rule. Divide the length from foot to top support by 4. That is the distance from the wall.
+3. Read a duty rating, for example in a picture from a shop. Type III holds 200 pounds, II 225, I 250, IA 300 and IAA 375. It counts person, clothes, tools and materials.
+4. Take any picture of somebody on a ladder. Ask three questions: the ladder? The place? The climber?
+5. The real ladder stays a job for grown-ups. You do not climb it, hold it or stand under it.
+
+If you are stuck, ask where the weight is, and what keeps the feet from moving.
+
+## Common Misconceptions
+
+- “Straight up is safest.” The ladder can tip over backward.
+- A flat ladder is not safest either, since the foot can slide away.
+- “The rating is only for your weight.” Clothes, tools and materials count too.
+- Leaning out a little is not fine. The weight leaves the space between the rails.
+- “A low ladder is harmless.” Low falls can kill too.
+- Holding the ladder for somebody is no job for you. A second grown-up does that.
 
 ## Questions
 
 ```yaml
-- question: "A roofer's extension ladder touches the wall 20 feet above the ground. Following the 4-to-1 rule, how far from the base of the wall should the bottom of the ladder stand?"
+- question: "From its foot to its top support a leaning ladder measures 20 feet. How far from the wall does its foot belong?"
   type: multiple-choice
   options:
-    - "2 feet — close to the wall provides more stability"
-    - "4 feet — one foot per four feet of ladder length"
-    - "5 feet — one foot of base distance per four feet of height"
-    - "10 feet — half the working height ensures a stable angle"
-  answer: 2
-  explanation: "The 4-to-1 rule states that for every 4 feet of height, the base should be 1 foot away from the wall. At 20 feet, that means 20 ÷ 4 = 5 feet from the base of the wall. Option B confuses ladder length with working height. At 2 feet, the ladder is too steep: it can tip over backward with the person on it. At 10 feet, it is too shallow: the base can slide out from the wall. The 5-foot placement achieves approximately 75° from horizontal, which is the mechanically stable angle."
+    - "2 feet, since close is steady"
+    - "5 feet, a quarter of 20"
+    - "10 feet, half of 20"
+    - "4 feet, because of the rule with 4"
+  answer: 1
+  explanation: "The rule is a quarter of the working length, and 20 divided by 4 is 5. At 2 feet the ladder can tip over backward; at 10 feet the foot can slide. The number 4 is what you divide by."
 
-- question: "While painting near the top of a ladder, you realize you need to reach about 18 inches to the right to finish a section. What is the safest response?"
+- question: "A painter on a ladder needs to reach a spot 18 inches to the right. What is the safe way?"
   type: multiple-choice
   options:
-    - "Lean your body to the right until you can just reach the area — the ladder's weight rating has plenty of margin"
-    - "Extend your arm as far as possible while keeping both feet firmly on the rung"
-    - "Climb down and reposition the ladder so you are standing directly in front of the work area"
-    - "Ask someone below to hold the top of the ladder steady while you reach out"
-  answer: 2
-  explanation: "The rule is: if you cannot reach the work comfortably from where you stand, climb down and reposition. Leaning shifts your center of mass outside the ladder's footprint, which can cause the base to slip — this is how most ladder falls happen. Extending your arm without shifting your hips is limited and doesn't solve the reach problem safely. Having someone hold the top is not a substitute for proper positioning — they cannot prevent a base kick-out. Option C is the only response that eliminates the hazard."
+    - "Climb down, move the ladder, climb again"
+    - "Stretch the arm and hold the rail with the other hand"
+    - "Lean over and keep both feet on the rung"
+    - "Let a helper pull the top of the ladder over"
+  answer: 0
+  explanation: "Leaning or stretching takes the weight outside the rails. Nobody moves a ladder while a person is on it."
 
-- question: "An extension ladder is safest when it stands nearly straight up, as close to the wall as possible."
+- question: "A leaning ladder is safest when it stands nearly straight up."
   type: true-false
   answer: false
-  explanation: "This is a dangerous misconception. When a ladder is too steep, the ladder and the climber can tip over backward, away from the wall. When it is too shallow, the base can slide out. The right setup puts the base a quarter of the working length from the wall, about 75 degrees from the ground."
+  explanation: "A nearly upright ladder can tip over backward. The foot belongs a quarter of the working length from the wall, at about 75 degrees."
 
-- question: "When climbing a ladder, maintaining three points of contact means two hands and one foot — or two feet and one hand — must be on the ladder at all times."
+- question: "Two feet and one hand on the ladder count as three points of contact."
   type: true-false
   answer: true
-  explanation: "Three points of contact is the central behavioral safety rule for ladder use. With three points (two feet and one hand, or two hands and one foot), you retain a stable triangle of support even if one point shifts momentarily. The rule breaks down when you carry tools in your hands — which is why tools go in a belt, or are pulled up in a bucket on a rope once you stand securely, never in your hand. Losing three-point contact, even briefly, removes the safety margin that keeps you attached to the ladder if the structure shifts."
+  explanation: "Two hands and one foot count as well. With full hands nobody can keep the rule. So tools go in a belt or come up in a bucket on a rope."
 
-- question: "Explain why the 4-to-1 rule for extension ladder placement exists. What happens if the ladder is placed too steeply or too shallowly?"
+- question: "Why is there a rule for how far a leaning ladder stands from the wall? Say what goes wrong on both sides."
   type: short-answer
-  answer: "The 4-to-1 rule puts the ladder at about 75° from horizontal. Too steep: the ladder and the climber can tip over backward. Too shallow: the base pushes outward harder and can slide out. The rule keeps away from both."
-  explanation: "Every setup rule in ladder safety maps to a physical mechanism. The shallower the ladder, the harder its foot pushes outward, so it slides; the steeper, the easier it tips back. On a slippery, soft or uneven surface the rule alone is not enough: move to firm, level ground or secure the ladder, and if that cannot be done, do not climb."
+  answer: "Too close: ladder and climber can tip over backward. Too far: the foot can slide away. A quarter of the working length keeps clear of both."
+  explanation: "A good answer names both dangers. The rule does not help on ice or soft ground."
 ```
 
 ## Explainer
 
-Falls from ladders cause more home fatalities than almost any other do-it-yourself activity, and the overwhelming majority of those falls involve user error rather than defective equipment. The good news is that ladder safety is entirely rule-based: if you follow the setup and use rules consistently, the risk drops dramatically. These rules are not overcautious bureaucracy — they correspond directly to the physics of balance, load, and leverage.
+Why does a ladder fall? Either its feet move, or the weight leaves the space between the rails.
 
-Start with **ladder selection**. Ladders are rated by **duty rating** (the maximum weight they can safely support, including you, your tools, and materials) and by type: Type III (200 lbs, light household use), Type II (225 lbs, commercial), Type I (250 lbs, heavy industrial), and Type IA (300 lbs, extra-heavy). Never use a ladder rated below your combined weight plus what you are carrying. Ladder height matters too: to reach a gutter at 12 feet, you need a ladder tall enough that your feet stay at least two steps below the top of a stepladder, and never on the three top rungs of an extension ladder — standing higher removes your ability to hold the ladder and shifts weight dangerously.
+**Part 1, the ladder.** It should be whole, clean, dry, long enough and strong enough.
 
-**Setup geometry** is where physics becomes practical. For an extension ladder leaning against a wall, the correct angle is approximately 75 degrees from horizontal — achievable with the "4-to-1 rule": for every 4 feet of height, the base should be 1 foot from the wall. Too steep (more vertical), and it can tip over backward. Too shallow (more horizontal), and the base can slide out. Before the ladder goes up, look for overhead power lines; keep yourself and every ladder at least 10 feet away from them, and never use a metal ladder near them. Do not climb in wind or rain. A ladder used to step onto a roof or landing must reach at least 3 feet above the edge. Never stand on the three top rungs of an extension ladder. Your measurement skills from basic tools apply here: if the ladder reaches 16 feet up the wall, the base should be about 4 feet from the wall. On a stepladder, the spreader braces must be fully locked — a partially opened stepladder can collapse sideways under weight.
+The label gives the duty rating. Type III holds 200 pounds, II 225, I 250, IA 300 and IAA 375. The number counts the person, clothes, tools and materials together. A person of 190 pounds with 45 pounds of things makes 235. That is too much for a 225 ladder. Other countries print kilograms and other class names, so read the label.
 
-**Three points of contact** is the most important behavioral rule: at any given moment, two hands and one foot, or two feet and one hand, must be in contact with the ladder. This means you carry tools in a tool belt, or pull them up in a bucket on a rope, never in your hands. Face the ladder and keep your belt buckle between the side rails — if you cannot reach the work comfortably from where you stand, climb down and reposition the ladder. The temptation to lean and stretch is precisely how most falls happen: the weight shifts outside the ladder's footprint, the base slips, and there is nothing to catch you. **Secure the base**: stand the ladder only on firm, level, dry ground that is not slippery. Leg levelers made for the ladder can make up for a slope, but not for soft ground. Rubber feet help only if they are clean and whole and the floor is dry; they do not make a slippery floor safe. Never put a mat, box or board under the ladder to stop it sliding or to gain height: a mat can slide too. Have a second adult hold the base. If the ladder cannot stand firmly, do not climb.
+**Part 2, the place.** The ground is firm, level and dry. No box or mat goes under the ladder. It does not stand in front of a door. There is no wind and no electric wire nearby. A metal ladder never goes near wires. A stepladder stands fully open and locked.
+
+**One example from start to end.** A leaning ladder measures 16 feet from its foot to its top support. 16 divided by 4 is 4, so the foot belongs 4 feet from the wall. At 1 foot it is too steep and can tip back. At 9 feet it is too flat and the foot can slide. On ice, even 4 feet does not help.
+
+**Part 3, the climber, who is a grown-up.** They face the ladder. Two feet and one hand, or two hands and one foot, stay on it. Their body stays near the middle. Tools go in a belt or a bucket. They do not stand on the top step of a stepladder. They do not stand on the three top rungs of a leaning ladder.
+
+If they cannot reach, they climb down, move the ladder and climb again. To step off onto a landing, the ladder reaches at least 3 feet above the edge. Roofs and high gutters are for trained people.
+
+**Your part.** You do not climb, hold or stand under a ladder. You can read the label, check a drawing and keep small children away. You can say what you see, from a distance.
+
+If a person has fallen, do not move them. Call 911 or your emergency number. Does the ladder or the person touch a wire? Stay at least 35 feet away and call 911.

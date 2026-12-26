@@ -1,0 +1,748 @@
+{
+ "topic": "attic-ventilation-insulation",
+ "learner": "self",
+ "understand": {
+  "three": "three jobs: insulation slows heat, air sealing stops warm air at gaps, ventilation carries damp air out of the attic",
+  "cold": "in winter an attic with insulation on its floor should be nearly as cold as the outdoors",
+  "air": "warm air through gaps is often a larger cause of a warm attic and of ice at the eaves than thin insulation; so gaps come first",
+  "r": "R-value counts how strongly a layer slows heat; layers add up",
+  "who": "you: look from the ground and at the top ceilings, read a photo, a bill, an offer | a grown-up: a look from the hatch at most | a trained contractor: everything in the attic"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "tells apart insulation, air sealing and ventilation"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons from signs to causes, and counts with R-values"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "shows with ice that insulation slows heat and makes none"
+  },
+  "offer": {
+   "claim": "produce",
+   "does": "compares offers for an attic and writes the questions that decide"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "slow-seal-or-air",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "attic",
+    "groups": {
+     "i": "insulation: slows heat",
+     "s": "air sealing: closes gaps",
+     "v": "ventilation: carries damp air out"
+    },
+    "items": [
+     {
+      "t": "a deep, fluffy layer lies across the attic floor",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "batts of fiberglass fill the space between the beams",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "blown paper flakes, a foot deep",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a second layer is laid across the first",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the offer promises to go from R19 to R60",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "stiff foam boards cover the back of a low wall",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the depth is read from a ruler in the photo",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "thick mats of sheep's wool are rolled out",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it works like a sleeping bag for the rooms below",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "two layers, R20 and R30, make R50",
+      "g": "i",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "foam fills the hole where a cable goes up",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a rubber strip lies under the edge of the hatch",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "caulk runs along the top of an inside wall",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "metal and heat-proof sealant close the gap around a chimney",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the slot around the bathroom pipe is shut",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "tape for ducts closes a loose joint in an air pipe",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a box with a tight lid covers the folding stairs",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "dirty streaks in the old insulation show where a gap is, and it is closed",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the opening above a dropped ceiling is covered with a board",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it works like the zipper of a jacket in the wind",
+      "g": "s",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "small slots run along the underside of the eaves",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a long gap under a cap follows the top edge of the roof",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a grille sits high in the end wall of the house",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "channels keep a way free above the insulation at the eaves",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "outside air comes in low and goes out high",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a flat box with slots sits near the top of the roof",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "snow has covered the openings, and the wood gets damp",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the insulation is pulled back a little so that the slots are free",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a screen in the opening keeps wasps out and lets air through",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "on a sunny day it lets hot air out from under the roof",
+      "g": "v",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "s": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cold-attic-reasons",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "roof",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Two houses side by side, the same snow. Roof A is white, roof B is bare in the middle.",
+      "a": "B",
+      "no": {
+       "A": "goes-by-the-look",
+       "Neither, snow falls unevenly": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "In January it is 20 degrees Fahrenheit outside and 50 in the attic.",
+      "a": "Heat gets up from the rooms",
+      "no": {
+       "The heating works very well": "goes-by-the-look",
+       "The attic has too many vents": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "The attic is warm. The insulation is deep.",
+      "a": "Warm air through gaps",
+      "no": {
+       "The color of the roof tiles": "does-not-know-it-yet",
+       "Insulation that is too deep": "more-is-better"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "An offer lists: 1 new insulation, 2 seal the gaps.",
+      "a": "The order: gaps lie under the insulation",
+      "no": {
+       "The number: one job is always enough": "does-not-know-it-yet",
+       "Nothing, the order makes no difference": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Ice hangs thick along the eaves. An uncle wants to hack it off from a ladder.",
+      "a": "Stay away, call a trained crew",
+      "no": {
+       "Hold the ladder for them": "takes-on-a-trained-job",
+       "Throw salt up from the lawn": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "“Heat rises, so walls need no insulation.”",
+      "a": "Heat leaves on every side",
+      "no": {
+       "Heat only leaves through the floor": "does-not-know-it-yet",
+       "Heat stays where it is warm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A layer of R20 lies there. A layer of R30 is laid on it.",
+      "a": "R50",
+      "no": {
+       "R25": "counts-it-wrong",
+       "R600": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Blown flakes, 10 inches deep, R3.5 for each inch.",
+      "a": "R35",
+      "no": {
+       "R13.5": "counts-it-wrong",
+       "R3.5": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "R15 is raised to R30.",
+      "a": "It is cut to half",
+      "no": {
+       "It falls to zero": "counts-it-wrong",
+       "It drops by 15 percent": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "From R10 to R20, or from R50 to R60: each adds 10.",
+      "a": "R10 to R20",
+      "no": {
+       "R50 to R60": "goes-by-the-look",
+       "Both save the same": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Insulation was pushed right into the eaves, over the slots. In spring the roof boards are black.",
+      "a": "Damp air could not leave",
+      "no": {
+       "There was too little insulation": "more-is-better",
+       "The boards got too warm and burned": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "“Vents let warmth out, so let us close them in winter.”",
+      "a": "The warmth should not be there at all",
+      "no": {
+       "Vents only work with electric power": "does-not-know-it-yet",
+       "Closed vents make the attic too cold": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A bathroom fan blows into the attic.",
+      "a": "Wet air under a cold roof",
+      "no": {
+       "A warmer bathroom floor": "does-not-know-it-yet",
+       "Cleaner air in the attic": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "In the photo lies loose, pebbly, gray-gold stuff.",
+      "a": "Hatch shut, keep out, call a professional",
+      "no": {
+       "Take a handful to be tested": "takes-on-a-trained-job",
+       "Vacuum it up while nobody is home": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A friend wants to look for old toys in the attic.",
+      "a": "No: the ceiling can break under you",
+      "no": {
+       "Only if we walk very softly": "stays-in-danger",
+       "Yes, if one of us holds the lamp": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A powerful fan is put into the roof. The heating bill goes up.",
+      "a": "It sucks warm air out of the rooms",
+      "no": {
+       "It warms the attic by its motor": "does-not-know-it-yet",
+       "It lets snow into the attic": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Upper rooms are hot in July.",
+      "a": "It slows heat in both directions",
+      "no": {
+       "It makes cold air by itself": "does-not-know-it-yet",
+       "It only helps in winter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A room under the slope has its insulation between the rafters.",
+      "a": "No, that space is part of the home",
+      "no": {
+       "Yes, each space under a roof is cold": "one-reason-for-all",
+       "Yes, but only at night": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The offer says: “R60 guaranteed, no need to look at your attic first.”",
+      "a": "Please look first: gaps, vents, old material",
+      "no": {
+       "Can we have R120 for a bit more?": "more-is-better",
+       "Please start tomorrow": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Job A costs 1,800 and saves 300 a year.",
+      "a": "6",
+      "no": {
+       "5": "counts-it-wrong",
+       "15": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Two offers. A: seal and insulate, 2,400. B: insulate only, 2,100.",
+      "a": "The gaps that carry warm air",
+      "no": {
+       "The color of the new insulation": "does-not-know-it-yet",
+       "The way up to the attic": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "You live in an apartment on the third floor of eight.",
+      "a": "Hardly: other apartments are above you",
+      "no": {
+       "Yes, heat always goes to the attic": "one-reason-for-all",
+       "Yes, you should insulate it yourself": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "You rent the top apartment. The ceiling is hot in summer.",
+      "a": "A note to the owner with room temperatures",
+      "no": {
+       "A look into the attic by yourself": "takes-on-a-trained-job",
+       "Three more carpets on the floor": "more-is-better"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "The hatch is a bare thin board. Around it R49 lies on the floor.",
+      "a": "Heat takes the weak spot",
+      "no": {
+       "It is too heavy for the ceiling": "does-not-know-it-yet",
+       "It is hard to reach": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sock-and-ice",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "wrap": "a thick wool sock",
+      "say": "the ice in the sock lasts longer, although a sock keeps feet warm",
+      "home": "attic insulation in July: it keeps heat out"
+     },
+     {
+      "wrap": "a crumpled sheet of newspaper, loosely folded",
+      "say": "the loose paper holds still air, and air slows the heat",
+      "home": "blown paper flakes: do not press them flat"
+     },
+     {
+      "wrap": "aluminum foil laid tight around it",
+      "say": "the foil helps little, since it touches the ice and passes heat on",
+      "home": "thin, tight layers without air do little"
+     },
+     {
+      "wrap": "a wool sock with a big hole on top",
+      "say": "the ice melts faster at the hole",
+      "home": "gaps and a bare hatch: seal first"
+     }
+    ]
+   },
+   "materials": "2 ice cubes of the same size, 2 saucers, the wrap, a clock, a cloth",
+   "setup": "one ice cube lies bare on a saucer, one lies in this wrap on the other saucer: {wrap} | both stand side by side, away from sun, heater and anything electric",
+   "ask": "write down first which will last longer, and why | look after 10, 20 and 30 minutes and draw both | compare: {say} | did the wrap make cold or heat? explain it in one sentence | now the house: {home} | last: change one thing for a second try, and leave all else the same",
+   "watch": [
+    {
+     "see": "you expect the sock to melt the ice, since it is warm",
+     "means": "a sock makes no heat; it slows the heat from the room",
+     "next": "ask where the heat comes from"
+    },
+    {
+     "see": "the cubes had different sizes",
+     "means": "then the test says nothing",
+     "next": "start again with equal ones"
+    },
+    {
+     "see": "both look the same after 10 minutes",
+     "means": "the difference takes time",
+     "next": "wait for 30"
+    },
+    {
+     "see": "you peel the wrap off each time for long",
+     "means": "room air gets in",
+     "next": "a quick look is enough"
+    }
+   ],
+   "safety": "cold water on the floor is wiped up at once; keep ice out of small children's mouths; it is not a real attic: nobody goes up there"
+  },
+  {
+   "id": "three-offers",
+   "can": "offer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "offer": "A: “Blown insulation to R60, 2,000, we can start tomorrow.” B: “Seal gaps, channels at the eaves, insulation to R49, 2,600.”",
+      "key": "A does not name gaps or vents; B names both"
+     },
+     {
+      "offer": "A: “Two strong attic fans, 900.” B: “Seal the ceiling gaps and the hatch, 850.”",
+      "key": "fans can suck warm air out of the rooms; B stops the leak itself"
+     },
+     {
+      "offer": "A: “We take out the old gray pebbles this afternoon, 500.” B: “We test the old material first, then we make an offer.”",
+      "key": "pebbly material can hold asbestos: only B is safe"
+     },
+     {
+      "offer": "A: “R30 to R60, saves 90 a year, 1,800.” B: “Hatch and gaps, saves 70 a year, 280.”",
+      "key": "A is paid back after 20 years, B after 4; B first, A later"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two made-up offers | {offer}",
+   "ask": "make a table: insulation, sealing, ventilation, old material, price | put in what each offer says, and a question mark where it says nothing | what stands out: {key} | write three questions to both firms | which would you take, and which answer would change your mind? | last: explain R-value to somebody at home in two sentences",
+   "watch": [
+    {
+     "see": "the lowest price wins at once",
+     "means": "it may leave out half of the work",
+     "next": "fill in the table first"
+    },
+    {
+     "see": "the highest R wins",
+     "means": "R says nothing about gaps",
+     "next": "look at the sealing row"
+    },
+    {
+     "see": "the question mark is left as it is",
+     "means": "the firm can answer it",
+     "next": "make it one of the three questions"
+    }
+   ],
+   "safety": "made-up offers; firms do the work, you read and ask"
+  }
+ ],
+ "left_out": {
+  "going into an attic": "ceilings break, heat, bare wires, nails, vermiculite with asbestos: contractors only",
+  "roofs with insulation between the rafters": "named on the page, not scored: they are built in another way"
+ },
+ "sources": [
+  "https://www.energystar.gov/saveathome/seal_insulate/identify-problems-you-want-fix/diy-checks-inspections/insulation-r-values (opened: uninsulated attic R30 in zone 1, R49 in zones 2 and 3, R60 in zones 4 to 8)",
+  "https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams (opened: air leaks are often the largest cause; seal first, then insulate)",
+  "https://www.epa.gov/asbestos/protect-your-family-asbestos-contaminated-vermiculite-insulation (opened: assume asbestos, do not disturb, keep children out, store nothing there)",
+  "from the page and from memory: about R 3 to 3.5 per inch for blown material",
+  "own sums: heat loss through a layer goes with area times temperature difference divided by R"
+ ],
+ "lines": {
+  "attic": "which job is this? Contractors do the work in the attic.",
+  "attic.i": "it is a thick layer full of still air, and heat gets through it slowly",
+  "attic.s": "it stops warm air that would flow up through a hole",
+  "attic.v": "it lets outdoor air pass through the attic under the roof",
+  "attic.w1": "near a chimney only material that does not burn, put in by a trained person",
+  "attic.w2": "air left its dust there on the way through",
+  "attic.w3": "what is blocked here is the way out for damp air",
+  "roof.q1": "which loses more heat upward?",
+  "roof.q1.why": "Heat from below melts the snow. A white roof is a cold roof.",
+  "roof.q2": "what does that show?",
+  "roof.q2.why": "With insulation on its floor the attic should be nearly as cold as outdoors.",
+  "roof.q3": "what is the next suspect?",
+  "roof.q3.why": "Insulation slows heat, but air flows through gaps in it. Leaks are often the largest cause.",
+  "roof.q4": "what is wrong?",
+  "roof.q4.why": "Seal first, then insulate. Afterward nobody reaches the gaps.",
+  "roof.q5": "what is better?",
+  "roof.q5.why": "Falling ice and falls from ladders kill. In the long run the attic floor is sealed and insulated.",
+  "roof.q6": "what is right?",
+  "roof.q6.why": "Warm air rises. Heat itself goes to wherever it is colder: up, down and sideways.",
+  "roof.q7": "what is the sum?",
+  "roof.q7.why": "Layers of insulation add up.",
+  "roof.q8": "what R is that?",
+  "roof.q8.why": "10 times 3.5. In zones 4 to 8 R60 is advised for an attic with no insulation yet.",
+  "roof.q9": "what happens to the heat that goes through the layer?",
+  "roof.q9.why": "Twice the R, half the flow. It never becomes zero.",
+  "roof.q10": "which saves more?",
+  "roof.q10.why": "The first cuts the flow to half. The second only from one fiftieth to one sixtieth.",
+  "roof.q11": "what went wrong?",
+  "roof.q11.why": "More insulation does not help if it shuts the vents. Channels keep a way free.",
+  "roof.q12": "what is wrong?",
+  "roof.q12.why": "The heat stays below the insulation. Vents carry off the damp.",
+  "roof.q13": "what follows?",
+  "roof.q13.why": "Drops form on the cold wood and mold grows. A contractor leads the pipe outdoors.",
+  "roof.q14": "what do you do?",
+  "roof.q14.why": "It may be vermiculite with asbestos. The EPA says: act as if it is, and do not disturb it.",
+  "roof.q15": "what do you say?",
+  "roof.q15.why": "Between the beams there is often only thin board. Contractors work there.",
+  "roof.q16": "what may be the reason?",
+  "roof.q16.why": "Through each gap in the ceiling the fan pulls air you have paid to heat. Seal the gaps first.",
+  "roof.q17": "how can the same insulation help?",
+  "roof.q17.why": "Heat goes from hot to cold. In July that is from the attic into the rooms.",
+  "roof.q18": "does the rule “the attic must be cold” hold there?",
+  "roof.q18.why": "Ask where the warm part ends: that is where insulation and sealing belong.",
+  "roof.q19": "what is a good reply?",
+  "roof.q19.why": "Without a look nobody knows about gaps, blocked vents or asbestos.",
+  "roof.q20": "after how many years is it paid back?",
+  "roof.q20.why": "1,800 divided by 300.",
+  "roof.q21": "what does B leave out?",
+  "roof.q21.why": "The lower price buys less. After the insulation is in, sealing gets harder.",
+  "roof.q22": "does the attic matter to you?",
+  "roof.q22.why": "Your outside walls and windows count more. For the top apartment it is the other way round.",
+  "roof.q23": "what is useful?",
+  "roof.q23.why": "Numbers with date and time are a good reason to have it checked.",
+  "roof.q24": "why does the small hatch matter?",
+  "roof.q24.why": "Heat goes fastest where the layer is thin, and air slips past the edge."
+ }
+}

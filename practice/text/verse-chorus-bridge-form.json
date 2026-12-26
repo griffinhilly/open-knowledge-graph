@@ -1,0 +1,209 @@
+{
+ "title": "Verse, chorus and bridge",
+ "intro": "You are learning how songs are built from parts, and how to find each part by asking what comes back.",
+ "errors": {
+  "takes-any-late-part-for-a-bridge": {
+   "means": "You may think the bridge is simply the part near the end.",
+   "next": "Remember that a bridge has a tune you have not met before."
+  },
+  "mixes-up-the-sections": {
+   "means": "You may be going by the place in the song only.",
+   "next": "Ask: does the tune come back? Do the words come back?"
+  },
+  "reads-too-much-into-it": {
+   "means": "You may be thinking of one song.",
+   "next": "Find a second section that fits too."
+  },
+  "counts-one-section-wrong": {
+   "means": "You counted a section too many or too few. You may have skipped a repeat.",
+   "next": "Write the letters in a row and cross out each one as you add it."
+  },
+  "half-or-double": {
+   "means": "You are off by a factor of two. You may have counted a part twice, or only half of the song.",
+   "next": "Check with one section first, then with all."
+  },
+  "one-off": {
+   "means": "You are off by a small number. You may have lost count.",
+   "next": "Write the numbers down and work it out again."
+  },
+  "forgets-to-divide": {
+   "means": "You stopped one step early and gave a number from the way there.",
+   "next": "Read again what is asked, then look for the step that is left."
+  }
+ },
+ "tasks": {
+  "read-the-song-map": {
+   "title": "Read the song map",
+   "about": "This checks that you can read a map of tunes and words and name the sections."
+  },
+  "which-section-is-it": {
+   "title": "Which section?",
+   "about": "This checks that you can decide from a clue, or see that it does not decide."
+  },
+  "count-the-song": {
+   "title": "Count the song",
+   "about": "This checks that you can work out parts, bars and seconds."
+  },
+  "build-the-bridge": {
+   "title": "Build the bridge",
+   "materials": "paper; a tune is welcome but not needed",
+   "setup": "Made-up chorus: {c}\nThe verses tell of {v}.",
+   "say": "Write two verses of two lines: same rhythm, new words. Write a bridge of two lines:\n{b}.\nChange at least two things: the length of the lines, the rhythm, who speaks, the time. Write out the whole song in order, with letters V, C and B. Color the map, one color for each rhythm: does the bridge have its own color? Cover the bridge and read it all again: what is lost? Or map a song you know from its lyric sheet.",
+   "watch": [
+    {
+     "see": "If the bridge sounds like a third verse:",
+     "means": "It may keep the rhythm of the verses.",
+     "next": "Make its lines much shorter or longer."
+    },
+    {
+     "see": "If the song works without a bridge:",
+     "means": "Many good songs have none.",
+     "next": "Say what the bridge adds, or leave it out."
+    },
+    {
+     "see": "If the chorus changes one word at the end:",
+     "means": "Songs do that; it is still the chorus.",
+     "next": "Note what the new word does."
+    },
+    {
+     "see": "If somebody labels a part differently:",
+     "means": "Labels can differ.",
+     "next": "Say which sign you go by: tune, words or place."
+    }
+   ],
+   "safety": "Sing, do not shout. Keep anything loud away from your ears. Play music at a volume you can talk over. Keep headphones low, or use none. Quote no more than a line of a song that belongs to someone."
+  }
+ },
+ "lines": {
+  "map.i1": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i1.why": "It comes back with new words.",
+  "map.i2": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i2.why": "It comes back with new words.",
+  "map.i3": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i3.why": "It comes back with the same words.",
+  "map.i4": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i4.why": "It comes back with the same words.",
+  "map.i5": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i5.why": "It comes only once.",
+  "map.i6": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i6.why": "It comes only once.",
+  "map.i7": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i7.why": "It comes back with new words.",
+  "map.i8": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i8.why": "It comes back with new words.",
+  "map.i9": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i9.why": "It comes back with the same words.",
+  "map.i10": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i10.why": "It comes back with the same words.",
+  "map.i11": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i11.why": "It comes only once.",
+  "map.i12": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i12.why": "It comes only once.",
+  "map.i13": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i13.why": "It comes back with new words.",
+  "map.i14": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i14.why": "It comes back with new words.",
+  "map.i15": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i15.why": "It comes back with the same words.",
+  "map.i16": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i16.why": "It comes back with the same words.",
+  "map.i17": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i17.why": "It comes only once.",
+  "map.i18": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i18.why": "It comes only once.",
+  "map.i19": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i19.why": "It comes back with new words.",
+  "map.i20": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i20.why": "It comes back with new words.",
+  "map.i21": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i21.why": "It comes back with the same words.",
+  "map.i22": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i22.why": "It comes back with the same words.",
+  "map.i23": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i23.why": "It comes only once.",
+  "map.i24": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i24.why": "It comes only once.",
+  "map.i25": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i25.why": "It comes back with new words.",
+  "map.i26": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i26.why": "It comes back with new words.",
+  "map.i27": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i27.why": "It comes back with the same words.",
+  "map.i28": "Which tune is the chorus? Tap one. Then tap the check mark.",
+  "map.i28.why": "It comes back with the same words.",
+  "map.i29": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i29.why": "It comes only once.",
+  "map.i30": "Which tune is the bridge? Tap one. Then tap the check mark.",
+  "map.i30.why": "It comes only once.",
+  "map.i31": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i31.why": "It comes back with new words.",
+  "map.i32": "Which tune is the verse? Tap one. Then tap the check mark.",
+  "map.i32.why": "It comes back with new words.",
+  "clue": "One clue about a part of a song: which part is it? Tap one. Then tap the check mark.",
+  "clue.v": "The tune has been there before, the words are new.",
+  "clue.c": "Tune and words both come back.",
+  "clue.b": "The tune is new and stays a visitor.",
+  "clue.q": "The clue fits more than one kind of section.",
+  "clue.w1": "An old name for an eight-bar bridge.",
+  "len.i1": "How often do you hear the chorus? Tap one. Then tap the check mark.",
+  "len.i1.why": "Count the letter C: there are 3.",
+  "len.i2": "How often do you hear the chorus? Tap one. Then tap the check mark.",
+  "len.i2.why": "Count the letter C: there are 3.",
+  "len.i3": "How often do you hear the chorus? Tap one. Then tap the check mark.",
+  "len.i3.why": "Count the letter C: there are 4.",
+  "len.i4": "How often do you hear the chorus? Tap one. Then tap the check mark.",
+  "len.i4.why": "Count the letter C: there are 3.",
+  "len.i5": "How often do you hear the chorus? Tap one. Then tap the check mark.",
+  "len.i5.why": "Count the letter C: there are 3.",
+  "len.i6": "How often do you hear the chorus? Tap one. Then tap the check mark.",
+  "len.i6.why": "Count the letter C: there are 4.",
+  "len.i7": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i7.why": "5 × 8 + 4 = 44.",
+  "len.i8": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i8.why": "4 × 16 = 64.",
+  "len.i9": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i9.why": "5 × 8 + 8 = 48.",
+  "len.i10": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i10.why": "6 × 8 + 6 = 54.",
+  "len.i11": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i11.why": "5 × 12 + 8 = 68.",
+  "len.i12": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i12.why": "6 × 4 + 2 = 26.",
+  "len.i13": "How many seconds does the song last? Tap one. Then tap the check mark.",
+  "len.i13.why": "32 × 4 = 128 beats, and 128 × 60 ÷ 120 = 64 seconds.",
+  "len.i14": "After how many seconds is it over? Tap one. Then tap the check mark.",
+  "len.i14.why": "48 × 4 = 192 beats, and 192 × 60 ÷ 96 = 120 seconds.",
+  "len.i15": "How many seconds does the song last? Tap one. Then tap the check mark.",
+  "len.i15.why": "40 × 4 = 160 beats, and 160 × 60 ÷ 100 = 96 seconds.",
+  "len.i16": "After how many seconds is it over? Tap one. Then tap the check mark.",
+  "len.i16.why": "64 × 4 = 256 beats, and 256 × 60 ÷ 128 = 120 seconds.",
+  "len.i17": "How many seconds does the song last? Tap one. Then tap the check mark.",
+  "len.i17.why": "24 × 4 = 96 beats, and 96 × 60 ÷ 96 = 60 seconds.",
+  "len.i18": "After how many seconds is it over? Tap one. Then tap the check mark.",
+  "len.i18.why": "50 × 4 = 200 beats, and 200 × 60 ÷ 120 = 100 seconds.",
+  "len.i19": "How many bars has each part? Tap one. Then tap the check mark.",
+  "len.i19.why": "32 ÷ 4 = 8.",
+  "len.i20": "How long is one section, in bars? Tap one. Then tap the check mark.",
+  "len.i20.why": "30 ÷ 3 = 10.",
+  "len.i21": "How many bars has each part? Tap one. Then tap the check mark.",
+  "len.i21.why": "48 ÷ 6 = 8.",
+  "len.i22": "How long is one section, in bars? Tap one. Then tap the check mark.",
+  "len.i22.why": "45 ÷ 5 = 9.",
+  "len.i23": "How many bars has each part? Tap one. Then tap the check mark.",
+  "len.i23.why": "28 ÷ 4 = 7.",
+  "len.i24": "How long is one section, in bars? Tap one. Then tap the check mark.",
+  "len.i24.why": "36 ÷ 3 = 12.",
+  "len.i25": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i25.why": "2 × 16 + 3 × 8 = 56.",
+  "len.i26": "How many bars does the band play? Tap one. Then tap the check mark.",
+  "len.i26.why": "4 × 8 = 32. 2 × 32 = 64.",
+  "len.i27": "How many bars has the whole song? Tap one. Then tap the check mark.",
+  "len.i27.why": "2 × 12 + 3 × 8 + 4 = 52.",
+  "len.i28": "How many bars of chorus are there? Tap one. Then tap the check mark.",
+  "len.i28.why": "4 × 6 = 24. 40 − 24 = 16.",
+  "len.i29": "How many bars come after the bridge? Tap one. Then tap the check mark.",
+  "len.i29.why": "20 + 6 = 26. 36 − 26 = 10.",
+  "len.i30": "How many bars of chorus do you hear? Tap one. Then tap the check mark.",
+  "len.i30.why": "4 × 8 = 32, and 32 + 2 = 34."
+ }
+}

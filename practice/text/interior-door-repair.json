@@ -1,0 +1,209 @@
+{
+ "title": "Mending a room door",
+ "intro": "You are learning to read the gap around a shut door. It shows the fault, and a grown-up does the repair.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "read-the-gap": {
+   "title": "Read the gap",
+   "about": "This checks that you can name a fault from what the door does."
+  },
+  "does-the-repair-fit": {
+   "title": "Does the repair fit?",
+   "about": "This checks that you can say why a repair suits a fault or does not."
+  },
+  "hinge-repair-in-order": {
+   "title": "Hinge repair in order",
+   "about": "This checks that you can put a repair, a reading and a chain of causes in order."
+  },
+  "draw-a-gap-map": {
+   "title": "Draw a gap map",
+   "materials": "Paper and a pencil; a real door that opens easily and that you may look at, if you like.",
+   "setup": "A door is 80 inches high. Its gaps were measured in sixteenths of an inch:\n{gaps}",
+   "say": "Draw the frame with the door in it, and draw the gaps larger than they are. Write where it is tight and where it is wide. Name the cause and what a grown-up should look at first. Draw how the map looks after the repair.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If your map shows tight and wide places opposite each other:",
+     "means": "That is how a slanted door looks.",
+     "next": "Turn a sheet of paper in a frame to feel it."
+    },
+    {
+     "see": "If you wrote the cause without the season:",
+     "means": "The season tells swelling from sinking.",
+     "next": "Ask since when and in which months."
+    },
+    {
+     "see": "If your “after” map is even all around:",
+     "means": "You know what the repair is for.",
+     "next": "Say how a grown-up can test it."
+    },
+    {
+     "see": "If a real door does not match any row:",
+     "means": "Two causes can mix.",
+     "next": "Write both and start with the one that can be undone."
+    }
+   ],
+   "safety": "You look, measure and draw; fingers stay away from the hinge side, and somebody knows that you are at the door. No screw comes out: a door is heavy and falls. If a door jams, leave it open and tell a grown-up.",
+   "values": {
+    "hinge side: top 4, bottom 1; latch side: top 0, bottom 3": "Hinge side: top 4, bottom 1.\nLatch side: top 0, bottom 3.",
+    "wide at the top by the hinges, tight at the top by the latch. It has sunk at the top hinge. Look at its screws. After the repair about 2 on all sides": "Wide at the top by the hinges, tight at the top by the latch. It has sunk at the top hinge. Look at its screws. After the repair about 2 on all sides.",
+    "in January 2 on all sides; in July hinge side 2, latch side 0 from top to bottom": "January: 2 on all sides.\nJuly: hinge side 2, latch side 0 from top to bottom.",
+    "a whole edge, only in July: swollen wood. Watch it, seal bare edges in the dry season; nobody planes before a paint test": "A whole edge, only in July: swollen wood. Watch it, seal bare edges in the dry season; nobody planes before a paint test.",
+    "hinge side 2, latch side 2, top 2; floor: 0 since the new carpet": "Hinge side: 2.\nLatch side: 2.\nTop: 2.\nFloor: 0 since the new carpet.",
+    "the sides are fine, the floor came up. A carpenter shortens the door, after a paint test": "The sides are fine, the floor came up. A carpenter shortens the door, after a paint test.",
+    "hinge side: top 1, bottom 4; latch side: top 3, bottom 0": "Hinge side: top 1, bottom 4.\nLatch side: top 3, bottom 0.",
+    "the picture is turned over: wide at the bottom by the hinges. Look at the bottom hinge": "The picture is turned over: wide at the bottom by the hinges. Look at the bottom hinge."
+   }
+  }
+ },
+ "lines": {
+  "gap": "Somebody shuts a room door and looks at it. What is going on? Tap one. Then tap the check mark.",
+  "gap.s": "The gap is uneven from top to bottom, and the top corner leads.",
+  "gap.w": "The weather decides, and a whole edge gets tight.",
+  "gap.h": "The gap is even, and the trouble is a noise, a click or a pin.",
+  "gap.w1": "The top hinge lets go, and the door tips.",
+  "gap.w2": "The hinge no longer holds it upright.",
+  "gap.w3": "It hangs lower than before.",
+  "gap.w4": "The latch side hangs lower, so the door stands at a slant.",
+  "gap.w5": "Lifting takes away the slack in the hinge.",
+  "gap.w6": "The pull has loosened the top hinge.",
+  "gap.w7": "You see the slack itself.",
+  "gap.w8": "More weight pulls on the same screws.",
+  "gap.w9": "The whole door is lower.",
+  "gap.w10": "The holes are worn out, so the door sinks.",
+  "gap.w11": "Damp air makes wood wider.",
+  "gap.w12": "An entire edge, and only when it is damp.",
+  "gap.w13": "The damp comes and goes.",
+  "gap.w14": "The air got damper.",
+  "gap.w15": "They all change at the same time.",
+  "gap.w16": "Bare wood drinks damp.",
+  "gap.w17": "Even, but narrower.",
+  "gap.w18": "Steam on those days.",
+  "gap.w19": "Dry air lets the wood shrink.",
+  "gap.w20": "The same season each year.",
+  "gap.w21": "The pin is dry.",
+  "gap.w22": "Its spring is weak or dirty.",
+  "gap.w23": "The pin itself, not the fit.",
+  "gap.w24": "Its screws have worked loose.",
+  "gap.w25": "Metal rubs on dry metal.",
+  "gap.w26": "The part inside has slipped.",
+  "gap.w27": "The hinge is bent or dry.",
+  "gap.w28": "Nothing holds the latch.",
+  "gap.w29": "The spray has gone, and the pin is dry again.",
+  "gap.w30": "That is inside the knob.",
+  "fits.i1": "What is wrong? Tap one. Then tap the check mark.",
+  "fits.i1.why": "First the screw, which can be undone; cut wood does not grow back.",
+  "fits.i2": "Does it fit? Tap one. Then tap the check mark.",
+  "fits.i2.why": "The gap changes with damp, not with the hinge.",
+  "fits.i3": "What happens? Tap one. Then tap the check mark.",
+  "fits.i3.why": "The hole is the problem; a longer screw reaches the solid wood behind the frame.",
+  "fits.i4": "What has to be known first? Tap one. Then tap the check mark.",
+  "fits.i4.why": "Light switches often sit beside doors, and wires run there. A grown-up checks and stops at anything hard.",
+  "fits.i5": "What can happen? Tap one. Then tap the check mark.",
+  "fits.i5.why": "One screw at a time, with a wedge under the door.",
+  "fits.i6": "What is about true for the top one? Tap one. Then tap the check mark.",
+  "fits.i6.why": "The weight wants to tip the door out at the top.",
+  "fits.i7": "Why? Tap one. Then tap the check mark.",
+  "fits.i7.why": "A thin spray flies off; silicone or white grease stays longer.",
+  "fits.i8": "What now? Tap one. Then tap the check mark.",
+  "fits.i8.why": "The fumes can catch fire; grease on the pin does the job without a spray.",
+  "fits.i9": "What may nobody do yet? Tap one. Then tap the check mark.",
+  "fits.i9.why": "The paint may hold lead; it must be tested first.",
+  "fits.i10": "What does that point to? Tap one. Then tap the check mark.",
+  "fits.i10.why": "The door rolls to its lowest point.",
+  "fits.i11": "What have you found? Tap one. Then tap the check mark.",
+  "fits.i11.why": "Paper shows a tight place better than the eye.",
+  "fits.i12": "What is the cause? Tap one. Then tap the check mark.",
+  "fits.i12.why": "The floor came up; a carpenter can shorten the door after a paint test.",
+  "fits.i13": "How is the door standing? Tap one. Then tap the check mark.",
+  "fits.i13.why": "The top has moved to the latch side, so look at the top hinge.",
+  "fits.i14": "Which check comes before any purchase? Tap one. Then tap the check mark.",
+  "fits.i14.why": "Loose screws are more common than warped doors, and the check costs nothing.",
+  "fits.i15": "What is the danger? Tap one. Then tap the check mark.",
+  "fits.i15.why": "When the door moves, that gap closes with great force.",
+  "fits.i16": "Why is this more than a nuisance? Tap one. Then tap the check mark.",
+  "fits.i16.why": "Tell the landlord in writing now, with a date.",
+  "fits.i17": "What is a small next step? Tap one. Then tap the check mark.",
+  "fits.i17.why": "The hole was perhaps set for the sunken door; a grown-up looks.",
+  "fits.i18": "What has been mended? Tap one. Then tap the check mark.",
+  "fits.i18.why": "Fine as a stopgap while you wait for dry weather.",
+  "fits.i19": "What does it tell the grown-up? Tap one. Then tap the check mark.",
+  "fits.i19.why": "The same step for the third time means that the cause is still there.",
+  "fits.i20": "What do you mend first? Tap one. Then tap the check mark.",
+  "fits.i20.why": "The easy, undoable step first; perhaps the summer gap is then wide enough.",
+  "fits.i21": "How much less is that? Tap one. Then tap the check mark.",
+  "fits.i21.why": "180 + 120 = 300, and 300 − 75 = 225.",
+  "fits.i22": "Why on tape? Tap one. Then tap the check mark.",
+  "fits.i22.why": "You change nothing; on old or loose paint use no tape, only look and draw.",
+  "fits.i23": "What was missing? Tap one. Then tap the check mark.",
+  "fits.i23.why": "A small thing that takes the knock.",
+  "fits.i24": "What does the door need? Tap one. Then tap the check mark.",
+  "fits.i24.why": "Looks are a matter of taste.",
+  "order1": "A grown-up mends a sunken door. Tap them in order. Then tap the check mark.",
+  "order1.why": "Read before and after; the door is held before any screw comes out.",
+  "order2": "You read a door with smooth paint in a newer home. Tap them in order. Then tap the check mark.",
+  "order2.why": "The whole picture comes before the close look.",
+  "order3": "From damp air to a jammed door. Tap them in order. Then tap the check mark.",
+  "order3.why": "In dry air the same chain runs back."
+ }
+}

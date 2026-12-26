@@ -1,0 +1,205 @@
+{
+ "title": "Looking after a yard",
+ "intro": "You are learning when yard jobs need doing and why. You also learn which jobs are for grown-ups and specialists.",
+ "errors": {
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "whose-yard-job": {
+   "title": "Whose job?",
+   "about": "This checks that you can tell your yard jobs from those for adults and specialists."
+  },
+  "why-this-rule": {
+   "title": "Why this rule?",
+   "about": "This checks that you can give the reason for a rule of yard care."
+  },
+  "jobs-in-order": {
+   "title": "Jobs in order",
+   "about": "This checks that you can put the steps of a yard job in order."
+  },
+  "plan-a-week": {
+   "title": "Plan a week",
+   "materials": "Paper and a pencil; a real or an invented yard.",
+   "setup": "On Monday you find these notes about a yard:\n{notes}\nRain of 1/2 inch is expected on Thursday.",
+   "say": "Make a plan from Monday to Sunday: what, on which day and by whom. Give a reason for each day. Cross out one job that need not be done this week.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If each job has a day, a person and a reason:",
+     "means": "That is a plan, not a wish list.",
+     "next": "Ask what you would do if Thursday stays dry."
+    },
+    {
+     "see": "If you mow on Saturday because it is Saturday:",
+     "means": "The grass does not know the day.",
+     "next": "Look at the height and at the rain."
+    },
+    {
+     "see": "If you gave yourself the mower:",
+     "means": "Learning it takes an adult who teaches you and stays, and an age of at least 12.",
+     "next": "Give yourself the raking and the measuring."
+    },
+    {
+     "see": "If you found a job that can wait:",
+     "means": "Good plans leave things out.",
+     "next": "Write the sign that would make it urgent."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. In a real yard: closed shoes, gloves, only plants that a grown-up has named as safe, hands washed after, look for ticks after tall grass.",
+   "values": {
+    "grass 4 1/2 inches, goal 3; sticks everywhere; the can shows no rain for ten days": "Grass 4 1/2 inches, goal 3.\nSticks everywhere.\nThe can shows no rain for ten days.",
+    "you gather sticks before the mowing. A grown-up mows on a dry day before Thursday, down to 3 inches, which is one third. After Thursday 1/2 inch is still missing, so one long watering on the weekend": "You gather sticks before the mowing. A grown-up mows on a dry day before Thursday, down to 3 inches, which is one third. After Thursday 1/2 inch is still missing, so one long watering on the weekend.",
+    "grass 2 1/2 inches, goal 3; weeds in the bed; two bags of mulch in the shed": "Grass 2 1/2 inches, goal 3.\nWeeds in the bed.\nTwo bags of mulch in the shed.",
+    "no mowing this week. Weeds come out after the rain, on Friday, when the soil is soft. Then the mulch goes on": "No mowing this week. Weeds come out after the rain, on Friday, when the soil is soft. Then the mulch goes on.",
+    "a new tree is to be planted; nobody has called 811; the hose leaks": "A new tree is to be planted.\nNobody has called 811.\nThe hose leaks.",
+    "the tree cannot go in this week, since the call comes at least three working days ahead. A grown-up calls on Monday. The hose is repaired meanwhile": "The tree cannot go in this week, since the call comes at least three working days ahead. A grown-up calls on Monday. The hose is repaired meanwhile.",
+    "a branch hangs over the wire; the lawn was sprayed on Sunday; grass 3 1/2 inches, goal 3": "A branch hangs over the wire.\nThe lawn was sprayed on Sunday.\nGrass 3 1/2 inches, goal 3.",
+    "a grown-up calls the power company today, and nobody goes under the branch. Everybody stays off the grass as long as the label says. Mowing can wait": "A grown-up calls the power company today, and nobody goes under the branch. Everybody stays off the grass as long as the label says. Mowing can wait."
+   }
+  }
+ },
+ "lines": {
+  "yard": "You are 12, and this has to be done in a yard. Who does it? Tap one. Then tap the check mark.",
+  "yard.y": "No engine, blade, chemical, ladder or digging, only looking, measuring, planning or light handwork.",
+  "yard.g": "It needs an engine, a sharp tool, a spray or a shovel, and somebody who has learned it.",
+  "yard.t": "Wires, gas pipes, heavy wood, great height or wild stings are in play.",
+  "yard.w1": "A ruler cannot hurt you while no engine is near.",
+  "yard.w2": "You only read a number.",
+  "yard.w3": "Light work with a light rake.",
+  "yard.w4": "Paper, a pencil and a look at the shadows.",
+  "yard.w5": "This keeps the blade from throwing them.",
+  "yard.w6": "Looking is the first half of the work.",
+  "yard.w7": "Length, width and depth are all you need.",
+  "yard.w8": "A small can, no cord and no spray.",
+  "yard.w9": "Next year's plan starts with it.",
+  "yard.w10": "Light and with no edges.",
+  "yard.w11": "A 12-year-old may learn it only from an adult who stays; the job stays a grown-up's until then.",
+  "yard.w12": "Engine off, blade still, spark plug wire or battery off, and a stick, never a hand.",
+  "yard.w13": "Outdoors, with a cool engine and no flame.",
+  "yard.w14": "People and pets stay away until it is dry, and longer if the label says so.",
+  "yard.w15": "Sharp blades, gloves and eye protection.",
+  "yard.w16": "The string throws stones as hard as a mower does.",
+  "yard.w17": "First the marks for pipes and cables, then the shovel.",
+  "yard.w18": "A moving blade and a cord.",
+  "yard.w19": "Gloves, the bottle upright, the label still on.",
+  "yard.w20": "Thick gloves and a hard box.",
+  "yard.w21": "It is heavy, and nobody knows which way it falls.",
+  "yard.w22": "Only the power company goes near a line.",
+  "yard.w23": "Many stings can kill; a pest professional has the clothes for it.",
+  "yard.w24": "Tree workers use ropes and know where it will land.",
+  "yard.w25": "Everybody goes far away and calls 911 from there.",
+  "yard.w26": "Height and a chain saw together.",
+  "yard.w27": "Stay at least 35 feet away and call 911.",
+  "yard.w28": "It can drop at any moment, so nobody walks below.",
+  "yard.w29": "The call to 811 brings the people who know.",
+  "yard.w30": "A big machine with teeth, run by trained people.",
+  "rule.i1": "How far down may the first cut go? Tap one. Then tap the check mark.",
+  "rule.i1.why": "One third of 6 is 2, and 6 − 2 = 4; the rest comes some days later.",
+  "rule.i2": "Which lawn copes better? Tap one. Then tap the check mark.",
+  "rule.i2.why": "Roots grow where the soil is damp; a long soak reaches further down.",
+  "rule.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "rule.i3.why": "EPA: follow the label to the letter; twice as much does not work twice as well.",
+  "rule.i4": "What grows better now? Tap one. Then tap the check mark.",
+  "rule.i4.why": "Tall grass shades the soil, and many weed seeds need light.",
+  "rule.i5": "What happens to the bark? Tap one. Then tap the check mark.",
+  "rule.i5.why": "Extension offices say to keep mulch about 6 inches away from the trunk.",
+  "rule.i6": "How many cubic feet? Tap one. Then tap the check mark.",
+  "rule.i6.why": "3 inches are 1/4 foot; 12 × 4 × 1/4 = 12.",
+  "rule.i7": "How many bags? Tap one. Then tap the check mark.",
+  "rule.i7.why": "12 / 2 = 6.",
+  "rule.i8": "How long for a whole inch? Tap one. Then tap the check mark.",
+  "rule.i8.why": "Four times 1/4 inch is 1 inch, and 4 × 20 = 80.",
+  "rule.i9": "What is left for the sprinkler? Tap one. Then tap the check mark.",
+  "rule.i9.why": "1 − 3/4 = 1/4.",
+  "rule.i10": "What comes first? Tap one. Then tap the check mark.",
+  "rule.i10.why": "Cables can lie shallow; the call is free and comes at least three working days ahead.",
+  "rule.i11": "What do you do? Tap one. Then tap the check mark.",
+  "rule.i11.why": "The label says how long to stay off, and a look does not.",
+  "rule.i12": "What is a better plan? Tap one. Then tap the check mark.",
+  "rule.i12.why": "The soil takes it in slowly; the pause lets it sink.",
+  "rule.i13": "What is likely? Tap one. Then tap the check mark.",
+  "rule.i13.why": "Many grasses rest in dry heat; fertilizer would push them at the wrong time.",
+  "rule.i14": "What fits better there? Tap one. Then tap the check mark.",
+  "rule.i14.why": "Water and food do not take the place of light.",
+  "rule.i15": "Why? Tap one. Then tap the check mark.",
+  "rule.i15.why": "The long root pushes up new leaves; damp soil lets it come out whole.",
+  "rule.i16": "What now? Tap one. Then tap the check mark.",
+  "rule.i16.why": "It may be poison ivy, which gives a bad rash, also when it is dead.",
+  "rule.i17": "What is the first step to plant there? Tap one. Then tap the check mark.",
+  "rule.i17.why": "It belongs to somebody, and pipes may run below.",
+  "rule.i18": "What happens if they stay? Tap one. Then tap the check mark.",
+  "rule.i18.why": "A thick, wet layer shuts out light and air.",
+  "rule.i19": "What is right? Tap one. Then tap the check mark.",
+  "rule.i19.why": "The height decides, not the day.",
+  "rule.i20": "What do you advise? Tap one. Then tap the check mark.",
+  "rule.i20.why": "What the plants do not need washes into streams.",
+  "rule.i21": "What should happen? Tap one. Then tap the check mark.",
+  "rule.i21.why": "The blade throws things far; nobody walks on the grass while it runs.",
+  "rule.i22": "What is the better day? Tap one. Then tap the check mark.",
+  "rule.i22.why": "Many nests are protected by law, and a moved nest is mostly lost.",
+  "rule.i23": "What does the extension office say? Tap one. Then tap the check mark.",
+  "rule.i23.why": "For a bed that is already in use, up to 1 inch a year is enough.",
+  "rule.i24": "What is a fair way to compare? Tap one. Then tap the check mark.",
+  "rule.i24.why": "The two prices are for two different jobs.",
+  "order1": "A grown-up mows; what happens around it? Tap them in order. Then tap the check mark.",
+  "order1.why": "The grass is empty before the engine starts, and stays empty until the blade stands still.",
+  "order2": "A shrub is planted. Tap them in order. Then tap the check mark.",
+  "order2.why": "No shovel before the marks, and mulch last, on damp soil.",
+  "order3": "Weeds under control by hand. Tap them in order. Then tap the check mark.",
+  "order3.why": "Soft soil lets go of the root; mulch only stops what has not come up yet."
+ }
+}

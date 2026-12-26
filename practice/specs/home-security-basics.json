@@ -1,0 +1,790 @@
+{
+ "topic": "home-security-basics",
+ "learner": "self",
+ "understand": {
+  "four": "four layers: a barrier slows, a deterrent puts off, detection notices, response acts",
+  "free": "the cheapest step is a habit: lock doors and windows; many burglars come in without force",
+  "fire": "whatever keeps people out must let the family out at once, without a key or tool",
+  "you": "you never face a burglar and never go into a home that looks broken into; you go away and call",
+  "privacy": "cameras also watch the family, guests and neighbors; accounts need good passwords"
+ },
+ "can": {
+  "layer": {
+   "claim": "recognize",
+   "does": "names the layer to which a measure belongs"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "chooses the safe step and finds the gap in a plan"
+  },
+  "check": {
+   "claim": "produce",
+   "does": "checks a home from inside for locks and ways out, and writes a list for a grown-up"
+  },
+  "act": {
+   "claim": "transfer",
+   "does": "plans what to do and say in a situation at home"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "four-layers",
+   "can": "layer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "home",
+    "groups": {
+     "b": "barrier: slows somebody down",
+     "d": "deterrent: puts somebody off",
+     "t": "detection: notices",
+     "r": "response: somebody acts"
+    },
+    "items": [
+     {
+      "t": "a solid outside door",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a bolt that reaches deep into the frame",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a lock on the basement window",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the shed with the ladder is locked",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "long screws hold the metal plate in the door frame",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a bar in the track of the sliding door, easy to lift out from inside",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the bicycle is locked to a fixed rack",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "strong glass in the pane beside the door",
+      "g": "b",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a lamp with a timer in the living room during a trip",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a sticker says that there is an alarm",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a neighbor empties the mailbox while you are away",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the hedge by the door is cut low",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a bright lamp above the entrance",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a car stands in the driveway during the trip",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the new TV's box is not left at the curb",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "trip photos are posted only after the return",
+      "g": "d",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a contact at the window beeps when it opens",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the camera sends a picture to the phone",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a doorbell with a small screen",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the dog barks when the gate creaks",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a motion sensor in the hall gives a signal",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "gravel crunches under the window",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the app shows that the back door is open",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a neighbor sees that the light is on at an odd hour",
+      "g": "t",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "r": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a neighbor calls the police",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "you go to the neighbors and call from there",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the alarm company rings the parents",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the family changes the lock after a lost key",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "an officer comes and writes a report",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a parent calls the bank after the wallet is gone",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "everybody stays outside until the police say it is safe",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the manager has the broken front door mended the same day",
+      "g": "r",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "safe-choices",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "home",
+    "items": [
+     {
+      "id": "q1",
+      "show": "You come home. The door is ajar, and nobody should be there.",
+      "a": "Go to a neighbor and call from there",
+      "no": {
+       "Call hello and look inside": "stays-in-danger",
+       "Go in quietly and check your own room first": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "You are home alone at night. You hear glass break downstairs.",
+      "a": "Get away or lock yourself in, and call",
+      "no": {
+       "Go and see what it is": "stays-in-danger",
+       "Shout down the stairs that you have a bat": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Somebody grabs your bag and runs.",
+      "a": "Let the bag go, remember looks and direction",
+      "no": {
+       "Shout and throw something": "stays-in-danger",
+       "Run after them and grab the bag at its strap": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "The front door has three locks. The kitchen window stands open all day.",
+      "a": "At the open window",
+      "no": {
+       "At the door: four locks are better": "more-is-better",
+       "Nowhere: three locks are enough": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "In a US study of break-ins without force and with nobody home, 40 percent came through an unlocked and 17 percent through an open door or window.",
+      "a": "57",
+      "no": {
+       "23": "counts-it-wrong",
+       "40": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "The same study counts only burglaries without force.",
+      "a": "No, those with force are not in it",
+      "no": {
+       "Yes, a study is a study": "counts-it-wrong",
+       "Yes, if you round it to 60": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A bolt is to be fitted that needs a key on the inside too.",
+      "a": "In a fire nobody finds the key",
+      "no": {
+       "The key gets worn out twice as fast": "does-not-know-it-yet",
+       "Burglars like keys": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Bars are put on all bedroom windows.",
+      "a": "A release that opens from inside",
+      "no": {
+       "A color that suits the wall": "does-not-know-it-yet",
+       "Twice as many bars": "more-is-better"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A nailed window keeps burglars out for sure.",
+      "a": "It also keeps the family in",
+      "no": {
+       "Nails rust in the rain": "does-not-know-it-yet",
+       "Glass breaks more easily with nails": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A person in a work vest rings: “I must check your water.” You are alone.",
+      "a": "Keep the door shut: “Please call my parents”",
+      "no": {
+       "Let them in, they have a vest": "stays-in-danger",
+       "Open a little and ask them to show you the badge": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Somebody at the door says there is an emergency and wants to phone.",
+      "a": "Call for them, with the door shut",
+      "no": {
+       "Hand out your phone": "stays-in-danger",
+       "Ask them in quickly": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "The spare key lies under the mat.",
+      "a": "A neighbor you trust keeps it",
+      "no": {
+       "On top of the door frame": "goes-by-the-look",
+       "Under the flowerpot beside the steps": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "You lose your key with a tag that shows your address.",
+      "a": "Tell your parents today; the lock is changed",
+      "no": {
+       "Wait, it may turn up": "goes-by-the-look",
+       "Hang up a note with your address at the bus stop": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "You want to post beach photos.",
+      "a": "After you are back",
+      "no": {
+       "At once, only friends see it": "goes-by-the-look",
+       "The day before you leave": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "The camera's password is “password123”.",
+      "a": "Strangers on the internet",
+      "no": {
+       "Nobody, cameras know their owners": "does-not-know-it-yet",
+       "Only the people in the picture": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A camera is to hang in the hallway between bathroom and bedroom.",
+      "a": "Do all who live here agree?",
+      "no": {
+       "Does it have a red lamp?": "does-not-know-it-yet",
+       "Can it film in color?": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "The camera films the neighbor's garden.",
+      "a": "Turn it so that it shows only your entrance",
+      "no": {
+       "Send them the best pictures": "does-not-know-it-yet",
+       "Nothing, a garden is not a house": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The alarm has rung falsely ten times this month. Tonight it rings again.",
+      "a": "Nobody takes it seriously",
+      "no": {
+       "The siren gets quieter each time": "does-not-know-it-yet",
+       "The battery runs down faster": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A camera costs 80. A window lock costs 6, and the window does not shut.",
+      "a": "The window lock",
+      "no": {
+       "The camera, it is modern": "goes-by-the-look",
+       "Two cameras, one for each side": "more-is-better"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "“A sign that says alarm is enough.”",
+      "a": "It puts off some, but stops nobody",
+      "no": {
+       "Signs are forbidden everywhere": "does-not-know-it-yet",
+       "It works only if it is larger than the door": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "An ad says: “Every 20 seconds a home is broken into. Buy now!”",
+      "a": "How likely is it for a home like ours?",
+      "no": {
+       "Is it 20 seconds in summer too?": "does-not-know-it-yet",
+       "Can we buy two?": "more-is-better"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Your street has 200 homes. Last year 2 were broken into.",
+      "a": "1 percent",
+      "no": {
+       "2 percent": "counts-it-wrong",
+       "100 percent": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "You rent. The lock of the front door of the building has been broken for weeks.",
+      "a": "A letter from several tenants, with date and photo",
+      "no": {
+       "Take the lock apart yourself": "takes-on-a-trained-job",
+       "Sit in the hall at night on guard": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "Your friend is afraid at home, not of burglars, but of somebody who lives there.",
+      "a": "Listen, and get help from an adult you trust",
+      "no": {
+       "Give them a better lock": "does-not-know-it-yet",
+       "Say that there are fights in all of the families": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-from-inside",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "the room you sleep in",
+      "q": "which two ways lead out of it?"
+     },
+     {
+      "start": "the front door",
+      "q": "does it open from inside at once, without a key?"
+     },
+     {
+      "start": "the ground floor or the balcony",
+      "q": "which window is often left open?"
+     },
+     {
+      "start": "a plan of a made-up apartment: door, 3 windows, bars at the bedroom window",
+      "q": "who can open the bars in the dark?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "indoors, by day | start with: {start} | your first question: {q}",
+   "ask": "draw a plan of the room or home | mark each door and window: L shuts and locks, X does not, W way out | check each W: does it open at once, by hand, without a key or tool? ask a grown-up before you try a window | where do L and W fight each other? | write a list for a grown-up: three points, the cheapest first | last: which of the three is only a habit?",
+   "watch": [
+    {
+     "see": "you want to see it at night from outside",
+     "means": "nobody walks around in the dark for this",
+     "next": "by day from inside you find more"
+    },
+    {
+     "see": "each window gets a better lock",
+     "means": "people have to get out too",
+     "next": "check W first"
+    },
+    {
+     "see": "you want to open a window high up to test it",
+     "means": "falls",
+     "next": "ask a grown-up; the plan can say ask"
+    },
+    {
+     "see": "you put the plan on the internet",
+     "means": "it shows the weak points",
+     "next": "it stays at home"
+    }
+   ],
+   "safety": "indoors and by day; nobody climbs, leans out or tests a real alarm | in a fire: Smoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in."
+  },
+  {
+   "id": "what-if",
+   "can": "act",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "you come home from school, and the pane beside the door is broken",
+      "go": "do not go in; walk to a neighbor or a shop, call from there"
+     },
+     {
+      "case": "somebody rings and says that your parents have sent them, but does not know the family password",
+      "go": "door shut; call your parents; if they do not go away, call 911"
+     },
+     {
+      "case": "you have lost your key and your bag with your address",
+      "go": "tell your parents at once, stay with a neighbor until somebody comes"
+     },
+     {
+      "case": "you are home alone at night and hear steps downstairs",
+      "go": "out if you can do it unseen, else lock the door, call 911, speak softly, stay on the line"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "think it through or play it with somebody: {case}",
+   "ask": "write your first step in five words | write the call: where I am, what has happened, whether I am safe | compare: {go} | what do you not do, although it is tempting? | with your family: which neighbor, which password, which place to meet? | last: write the numbers on a card for your wallet: 911 or your emergency number, two adults",
+   "watch": [
+    {
+     "see": "the first step is to look inside",
+     "means": "that is the most dangerous one",
+     "next": "distance first, then the call"
+    },
+    {
+     "see": "the call begins with the story",
+     "means": "the place is what helps most",
+     "next": "say the address first"
+    },
+    {
+     "see": "you want to scare the person away",
+     "means": "nobody can know how they react",
+     "next": "get away, make the call"
+    },
+    {
+     "see": "it scares you to think of it",
+     "means": "that is normal; it is rare",
+     "next": "a plan makes most people calmer; talk about it with somebody"
+    }
+   ],
+   "safety": "play it without tools and without real calls | outside the US: your own emergency number"
+  }
+ ],
+ "left_out": {
+  "strike plates and screws": "a grown-up; how a frame is forced is not described",
+  "guns": "not a topic here",
+  "how burglars get in": "only as far as needed to lock up"
+ },
+ "sources": [
+  "https://bjs.ojp.gov/content/pub/ascii/vdhb.txt (opened: burglary in the US, somebody was home in about 28 percent of cases; without force and with nobody home, 40 percent came through an unlocked door or window and 17 percent through an open one)",
+  "https://tustinca.org/418/Prevent-Child-Abduction (opened: do not go in if a door is open or a window broken, go to a neighbor and call)",
+  "a page of the US Fire Administration (opened: bars that open from inside, two ways out, practice)",
+  "practice/SAFETY-FACTS.md: escape from fire"
+ ],
+ "lines": {
+  "home": "which layer is this?",
+  "home.b": "it stands in the way, whether anybody watches or not",
+  "home.d": "it makes the home look watched or lived in, before anybody tries",
+  "home.t": "it tells that something is happening, but it does not stop it",
+  "home.r": "a person does something after the notice",
+  "home.w1": "an overfull box says: nobody is home",
+  "home.q1": "what do you do?",
+  "home.q1.why": "Do not go in and do not shout. 911 or your emergency number, then your parents.",
+  "home.q2": "what comes first?",
+  "home.q2.why": "Leave if you can do it unseen. If not, lock a door, call 911, speak softly, stay on the line.",
+  "home.q3": "what do you do?",
+  "home.q3.why": "Things can be replaced. Go to a safe place and call. Write down what you saw while it is fresh.",
+  "home.q4": "where is the plan weak?",
+  "home.q4.why": "A chain breaks at its weakest link. Shutting a window costs nothing.",
+  "home.q5": "how many of 100 is that together?",
+  "home.q5.why": "40 plus 17. The habit of shutting and locking would have mattered in more than half of these cases.",
+  "home.q6": "may you say “57 percent of all burglaries”?",
+  "home.q6.why": "A share belongs to its group. Always ask: percent of what?",
+  "home.q7": "what is the danger?",
+  "home.q7.why": "Each way out must open from inside at once, without a key or tool.",
+  "home.q8": "what must they have?",
+  "home.q8.why": "Two ways out of each room, and everybody has practiced it, also in the dark.",
+  "home.q9": "why is it still wrong?",
+  "home.q9.why": "Fire is fast. A lock that opens by hand does both jobs.",
+  "home.q10": "what do you do?",
+  "home.q10.why": "A vest can be bought. Parents can call the company at its official number. You need not say that you are alone.",
+  "home.q11": "how can you help?",
+  "home.q11.why": "You can call 911 for them. That helps and keeps the door shut.",
+  "home.q12": "what is better?",
+  "home.q12.why": "Whoever looks for a key looks there first.",
+  "home.q13": "what now?",
+  "home.q13.why": "Whoever finds it knows the door. Tags carry a phone number at most, never an address.",
+  "home.q14": "when is a good time?",
+  "home.q14.why": "“We are away for two weeks” is news for the wrong people too.",
+  "home.q15": "who may be watching?",
+  "home.q15.why": "A long password of its own, a second check at login, updates. Otherwise the guard opens the door.",
+  "home.q16": "what is the first question?",
+  "home.q16.why": "Indoor cameras watch the family. Bathrooms and bedrooms are private.",
+  "home.q17": "what is right?",
+  "home.q17.why": "In many countries this is the law, everywhere it is good manners.",
+  "home.q18": "what is the danger now?",
+  "home.q18.why": "Detection without a response is only noise. The cause of the false alarms has to be found.",
+  "home.q19": "what comes first?",
+  "home.q19.why": "The camera would film how somebody climbs in. First the barrier.",
+  "home.q20": "what is wrong?",
+  "home.q20.why": "One layer alone is thin. Locks, light, notice and neighbors back each other up.",
+  "home.q21": "what is a good question?",
+  "home.q21.why": "A large country has many homes. Numbers without a comparison are made to scare.",
+  "home.q22": "what share is that?",
+  "home.q22.why": "2 out of 200. Careful habits make sense, fear in each night does not.",
+  "home.q23": "what helps?",
+  "home.q23.why": "The owner has to mend it. Together, and in writing, it goes faster.",
+  "home.q24": "what is right?",
+  "home.q24.why": "Security is more than doors. In danger: 911 or your emergency number. In the US the Childhelp line is 1-800-422-4453."
+ }
+}

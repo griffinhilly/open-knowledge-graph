@@ -1,0 +1,287 @@
+{
+ "title": "Sorting what money goes on",
+ "intro": "You are learning to sort costs in two ways. You then see what the sorted list shows, and what it does not.",
+ "errors": {
+  "twoquestionsat-as-fn": {
+   "means": "You may have looked at one question only.",
+   "next": "Ask both: does the amount change? What happens without it?"
+  },
+  "twoquestionsat-as-fw": {
+   "means": "You may have looked at one question only.",
+   "next": "Ask both: is the amount set? What happens without it?"
+  },
+  "twoquestionsat-as-vn": {
+   "means": "You may take something useful for something needed.",
+   "next": "The amount moves; can the thing itself be left out?"
+  },
+  "twoquestionsat-as-vw": {
+   "means": "You may have weighed only how nice it is.",
+   "next": "Ask what happens to this person without it."
+  },
+  "one-month-only": {
+   "means": "You may have missed that the year is asked for.",
+   "next": "Times 12."
+  },
+  "forgets-the-fee": {
+   "means": "You may have read only the monthly price.",
+   "next": "Take the one-time fee away once."
+  },
+  "fee-every-month": {
+   "means": "You may have read one time as each time.",
+   "next": "A one-time fee counts once."
+  },
+  "adds-the-fee": {
+   "means": "You may have mixed up saving and paying.",
+   "next": "A fee makes the saving smaller."
+  },
+  "old-price": {
+   "means": "You may have looked at the first number only.",
+   "next": "Only the difference is saved."
+  },
+  "uses-the-new-price": {
+   "means": "You may have looked at the last number only.",
+   "next": "Only the difference is saved."
+  },
+  "mixes-week-and-month": {
+   "means": "You may have read past how often it comes.",
+   "next": "A year has 12 months or about 52 weeks."
+  },
+  "leaves-it-as-a-decimal": {
+   "means": "You may have stopped before times 100.",
+   "next": "Percent means out of 100: move on one step."
+  },
+  "gives-the-rest": {
+   "means": "You may have taken the other part.",
+   "next": "Read again which part is asked for."
+  },
+  "takes-the-amount-as-the-percent": {
+   "means": "You may read an amount as a percent.",
+   "next": "Divide the part by the whole first."
+  },
+  "divides-the-wrong-way-around": {
+   "means": "You may take the larger number first.",
+   "next": "The part goes on top."
+  },
+  "one-month-is-a-habit": {
+   "means": "You may take one case for the rule.",
+   "next": "How many months show it?"
+  },
+  "goes-beyond-the-table": {
+   "means": "You may have filled the gap with a guess.",
+   "next": "Point to the number that shows it."
+  },
+  "misreads-the-numbers": {
+   "means": "You may have read one line wrongly.",
+   "next": "Read the row again, month by month."
+  }
+ },
+ "tasks": {
+  "two-questions-at-once": {
+   "title": "Two questions at once",
+   "about": "This checks that you can put a cost on both lines at once."
+  },
+  "what-a-change-saves": {
+   "title": "What does a change save?",
+   "about": "This checks that you can work out what a change saves in a year."
+  },
+  "share-of-the-whole": {
+   "title": "Share of the whole",
+   "about": "This checks that you can work out a share of the whole."
+  },
+  "what-the-months-show": {
+   "title": "What do the months show?",
+   "about": "This checks that you can say what a table of months does and does not show."
+  },
+  "one-list-two-sortings": {
+   "title": "One list, two sortings",
+   "materials": "Paper and pencil.",
+   "setup": "Invented:\n{who}\nOne month:\n{l}",
+   "say": "1. Write each cost on a slip.\n2. Sort by: same each time, or changing.\n3. Sort the same slips again by: needed, or wanted.\n4. Add up each pile.\n5. Write one question that each sorting answers.\n6. Compare:\n{f}\nA partner may sort a slip or two differently. Say what you each thought.",
+   "watch": [
+    {
+     "see": "If a slip fits in two piles:",
+     "means": "The line is not sharp.",
+     "next": "Write down what you would have to know about the person."
+    },
+    {
+     "see": "If you put everything fixed under needed:",
+     "means": "A set amount feels like a must.",
+     "next": "Ask what happens if it ends next month."
+    },
+    {
+     "see": "If your sums differ from those above:",
+     "means": "You may have sorted a slip in another way, or added wrongly.",
+     "next": "All piles together must give the whole month."
+    },
+    {
+     "see": "If you find that something should go:",
+     "means": "Sorting only shows. What goes is for that person to say.",
+     "next": "Write it as a question."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "rent 700, bus pass 55, food 290, streaming service 12, shoes 60, pizza out 48, phone 30, birthday gift 25": "Rent 700, bus pass 55, food 290, streaming service 12, shoes 60, pizza out 48, phone 30, birthday gift 25.",
+    "Mina, who works in a hotel": "Mina, who works in a hotel.",
+    "fixed: rent, bus pass, streaming service, phone; together 797 of 1,220; needed: rent, bus pass, food, phone, probably shoes; together 1,135": "Fixed: rent, bus pass, streaming service, phone.\nTogether 797 of 1,220.\nNeeded: rent, bus pass, food, phone, probably shoes.\nTogether 1,135.",
+    "room 450, guitar strings 20, food 260, music lessons 80, train 90, movies 24, medicine 35, game pass 9": "Room 450, guitar strings 20, food 260, music lessons 80, train 90, movie theater 24, medicine 35, game pass 9.",
+    "Paulo, who is training to be a nurse": "Paulo, who is training to be a nurse.",
+    "fixed: room, music lessons, game pass, perhaps the train; needed: room, food, train, medicine; together 835 of 968": "Fixed: room, music lessons, game pass, perhaps the train.\nNeeded: room, food, train, medicine.\nTogether 835 of 968.",
+    "rent 820, daycare 300, food 420, toys 30, electric power 75, coffee out 36, car payment 190, fuel 95": "Rent 820, daycare 300, food 420, toys 30, electric power 75, coffee out 36, car payment 190, fuel 95.",
+    "the Haddad family, who drive to work": "The Haddad family, who drive to work.",
+    "fixed: rent, daycare, car payment; together 1,310 of 1,966; needed: all but toys and coffee; together 1,900": "Fixed: rent, daycare, car payment.\nTogether 1,310 of 1,966.\nNeeded: all but toys and coffee.\nTogether 1,900."
+   }
+  }
+ },
+ "lines": {
+  "twoquestionsat": "The person is described; where does this cost belong? Tap one. Then tap the check mark.",
+  "twoquestionsat.fn": "The amount is set, and going without would do real harm.",
+  "twoquestionsat.fw": "The amount is set, but life goes on well without it.",
+  "twoquestionsat.vn": "The amount moves up and down, but doing without does real harm.",
+  "twoquestionsat.vw": "The amount moves, and life goes on well without it.",
+  "whatachangesav.i1": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i1.why": "12 times 12 is 144.\n144 less the one fee of 15 is 129.",
+  "whatachangesav.i2": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i2.why": "82 less 60 is 22 a month.\n22 times 12 is 264.",
+  "whatachangesav.i3": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i3.why": "5 times 5 is 25 a week.\n25 times 52 is 1,300.",
+  "whatachangesav.i4": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i4.why": "12 times 9 is 108.\n108 less the one fee of 40 is 68.",
+  "whatachangesav.i5": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i5.why": "37 less 17 is 20 a month.\n20 times 12 is 240.",
+  "whatachangesav.i6": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i6.why": "2 times 3 is 6 a week.\n6 times 52 is 312.",
+  "whatachangesav.i7": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i7.why": "12 times 35 is 420.\n420 less the one fee of 20 is 400.",
+  "whatachangesav.i8": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i8.why": "87 less 80 is 7 a month.\n7 times 12 is 84.",
+  "whatachangesav.i9": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i9.why": "3 times 2 is 6 a week.\n6 times 52 is 312.",
+  "whatachangesav.i10": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i10.why": "12 times 25 is 300.\n300 less the one fee of 10 is 290.",
+  "whatachangesav.i11": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i11.why": "47 less 38 is 9 a month.\n9 times 12 is 108.",
+  "whatachangesav.i12": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i12.why": "4 times 4 is 16 a week.\n16 times 52 is 832.",
+  "whatachangesav.i13": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i13.why": "12 times 35 is 420.\n420 less the one fee of 25 is 395.",
+  "whatachangesav.i14": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i14.why": "34 less 15 is 19 a month.\n19 times 12 is 228.",
+  "whatachangesav.i15": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i15.why": "6 times 3 is 18 a week.\n18 times 52 is 936.",
+  "whatachangesav.i16": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i16.why": "12 times 18 is 216.\n216 less the one fee of 10 is 206.",
+  "whatachangesav.i17": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i17.why": "44 less 35 is 9 a month.\n9 times 12 is 108.",
+  "whatachangesav.i18": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i18.why": "3 times 5 is 15 a week.\n15 times 52 is 780.",
+  "whatachangesav.i19": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i19.why": "12 times 25 is 300.\n300 less the one fee of 15 is 285.",
+  "whatachangesav.i20": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i20.why": "69 less 47 is 22 a month.\n22 times 12 is 264.",
+  "whatachangesav.i21": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i21.why": "4 times 2 is 8 a week.\n8 times 52 is 416.",
+  "whatachangesav.i22": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i22.why": "12 times 35 is 420.\n420 less the one fee of 40 is 380.",
+  "whatachangesav.i23": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i23.why": "31 less 9 is 22 a month.\n22 times 12 is 264.",
+  "whatachangesav.i24": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i24.why": "4 times 5 is 20 a week.\n20 times 52 is 1,040.",
+  "whatachangesav.i25": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i25.why": "12 times 25 is 300.\n300 less the one fee of 10 is 290.",
+  "whatachangesav.i26": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i26.why": "86 less 75 is 11 a month.\n11 times 12 is 132.",
+  "whatachangesav.i27": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i27.why": "2 times 4 is 8 a week.\n8 times 52 is 416.",
+  "whatachangesav.i28": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i28.why": "12 times 25 is 300.\n300 less the one fee of 20 is 280.",
+  "whatachangesav.i29": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i29.why": "59 less 39 is 20 a month.\n20 times 12 is 240.",
+  "whatachangesav.i30": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i30.why": "3 times 3 is 9 a week.\n9 times 52 is 468.",
+  "whatachangesav.i31": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i31.why": "12 times 12 is 144.\n144 less the one fee of 15 is 129.",
+  "whatachangesav.i32": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i32.why": "34 less 16 is 18 a month.\n18 times 12 is 216.",
+  "whatachangesav.i33": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i33.why": "4 times 6 is 24 a week.\n24 times 52 is 1,248.",
+  "whatachangesav.i34": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i34.why": "12 times 30 is 360.\n360 less the one fee of 10 is 350.",
+  "whatachangesav.i35": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i35.why": "46 less 36 is 10 a month.\n10 times 12 is 120.",
+  "whatachangesav.i36": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i36.why": "4 times 4 is 16 a week.\n16 times 52 is 832.",
+  "whatachangesav.i37": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i37.why": "12 times 14 is 168.\n168 less the one fee of 15 is 153.",
+  "whatachangesav.i38": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i38.why": "65 less 48 is 17 a month.\n17 times 12 is 204.",
+  "whatachangesav.i39": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i39.why": "5 times 3 is 15 a week.\n15 times 52 is 780.",
+  "whatachangesav.i40": "How many dollars does ending it save in the first 12 months? Tap one. Then tap the check mark.",
+  "whatachangesav.i40.why": "12 times 6 is 72.\n72 less the one fee of 15 is 57.",
+  "whatachangesav.i41": "How many dollars does this save in a year? Tap one. Then tap the check mark.",
+  "whatachangesav.i41.why": "31 less 11 is 20 a month.\n20 times 12 is 240.",
+  "whatachangesav.i42": "How many dollars is that in 52 weeks? Tap one. Then tap the check mark.",
+  "whatachangesav.i42.why": "3 times 6 is 18 a week.\n18 times 52 is 936.",
+  "whatthemonthss.i1": "What fits best? Tap one. Then tap the check mark.",
+  "whatthemonthss.i1.why": "75 and 80 are close.\nOnly the month with the birthdays stands out.",
+  "whatthemonthss.i2": "What fits best? Tap one. Then tap the check mark.",
+  "whatthemonthss.i2.why": "The numbers fall toward summer. About a repair the table says nothing.",
+  "whatthemonthss.i3": "What can you say for sure? Tap one. Then tap the check mark.",
+  "whatthemonthss.i3.why": "52 less 35 is 17.\nOne high month can also come from extra use.",
+  "whatthemonthss.i4": "Next month they plan food. Which number fits? Tap one. Then tap the check mark.",
+  "whatthemonthss.i4.why": "All four lie near 310.\n1,235 is the four months added up.",
+  "whatthemonthss.i5": "What can you say about a habit? Tap one. Then tap the check mark.",
+  "whatthemonthss.i5.why": "One month shows what happened, not what tends to happen.",
+  "whatthemonthss.i6": "Who spends the larger share on food? Tap one. Then tap the check mark.",
+  "whatthemonthss.i6.why": "400 of 1,600 is 25%.\n500 of 2,500 is 20%.",
+  "whatthemonthss.i7": "What do they cost in one month together? Tap one. Then tap the check mark.",
+  "whatthemonthss.i7.why": "5 and 8 and 9 and 12 make 34, and that is 408 in a year.",
+  "whatthemonthss.i8": "Which plan fits? Tap one. Then tap the check mark.",
+  "whatthemonthss.i8.why": "175 in six months is about 29 a month.",
+  "whatthemonthss.i9": "Which one moves up and down? Tap one. Then tap the check mark.",
+  "whatthemonthss.i9.why": "The bus is 60 each time.\nThe taxi goes from 0 to 60.",
+  "whatthemonthss.i10": "What follows for the plan? Tap one. Then tap the check mark.",
+  "whatthemonthss.i10.why": "240 comes once a year, but it does come.",
+  "whatthemonthss.i11": "What is the fairest sentence? Tap one. Then tap the check mark.",
+  "whatthemonthss.i11.why": "The two came together. The weather could also play a part.",
+  "whatthemonthss.i12": "What is the average for one month? Tap one. Then tap the check mark.",
+  "whatthemonthss.i12.why": "60 in four months is 15 a month.",
+  "whatthemonthss.i13": "What is the best next step? Tap one. Then tap the check mark.",
+  "whatthemonthss.i13.why": "Nobody can tell yet what is in it.",
+  "whatthemonthss.i14": "What is missing for a decision? Tap one. Then tap the check mark.",
+  "whatthemonthss.i14.why": "The lower rent helps only if the way to work does not eat it up.",
+  "whatthemonthss.i15": "What happened to the share for food? Tap one. Then tap the check mark.",
+  "whatthemonthss.i15.why": "400 of 2,000 is 20%.\n400 of 1,500 is almost 27%.",
+  "whatthemonthss.i16": "What is the first step? Tap one. Then tap the check mark.",
+  "whatthemonthss.i16.why": "A jump like this can be a mistake or a leak. That is checked before anybody changes a habit.",
+  "whatthemonthss.i17": "How well did the plan hold? Tap one. Then tap the check mark.",
+  "whatthemonthss.i17.why": "50 and 55 and 45 make 150, just as planned.",
+  "whatthemonthss.i18": "What does it cost for each month? Tap one. Then tap the check mark.",
+  "whatthemonthss.i18.why": "600 shared by 12 is 50.",
+  "whatthemonthss.i19": "Which one can be ended with one decision? Tap one. Then tap the check mark.",
+  "whatthemonthss.i19.why": "The club ends with one notice. Coffee is decided anew each day.",
+  "whatthemonthss.i20": "Who is right about needed or wanted? Tap one. Then tap the check mark.",
+  "whatthemonthss.i20.why": "Needed asks what happens to this person without it.",
+  "whatthemonthss.i21": "What happened to the part left over? Tap one. Then tap the check mark.",
+  "whatthemonthss.i21.why": "300 was left before, and now 240.",
+  "whatthemonthss.i22": "What fits best? Tap one. Then tap the check mark.",
+  "whatthemonthss.i22.why": "Two years show the same month.",
+  "whatthemonthss.i23": "What can you find out from this? Tap one. Then tap the check mark.",
+  "whatthemonthss.i23.why": "One total has no parts to look at.",
+  "whatthemonthss.i24": "Which line name fits the fine? Tap one. Then tap the check mark.",
+  "whatthemonthss.i24.why": "It came once and has no set date.",
+  "whatthemonthss.i25": "What must have happened? Tap one. Then tap the check mark.",
+  "whatthemonthss.i25.why": "The same money buys less when the price is higher.",
+  "whatthemonthss.i26": "Can you compare it with other months? Tap one. Then tap the check mark.",
+  "whatthemonthss.i26.why": "Without rent the whole is smaller, so every other share grows.",
+  "whatthemonthss.i27": "Is there a clear rise? Tap one. Then tap the check mark.",
+  "whatthemonthss.i27.why": "Up 30, then down 15: that is a small wave.",
+  "whatthemonthss.i28": "What does the zero show? Tap one. Then tap the check mark.",
+  "whatthemonthss.i28.why": "The next month it was 100 again.",
+  "whatthemonthss.i29": "What makes the true cost of the pet hard to see? Tap one. Then tap the check mark.",
+  "whatthemonthss.i29.why": "30 a month is not the whole. The vet belongs to it too.",
+  "whatthemonthss.i30": "Which one costs more in a year? Tap one. Then tap the check mark.",
+  "whatthemonthss.i30.why": "8 times 52 is 416.\n25 times 12 is 300."
+ }
+}

@@ -20,61 +20,75 @@ status: validated
 # Commedia dell'arte: Italian Comedy Tradition
 
 ## Core Idea
-Commedia dell'arte was an improvisational theatrical tradition originating in Renaissance Italy, featuring stock characters (Pantalone, Arlecchino, the Innamorati), physical comedy, and scenarios rather than full scripts. Commedia established many conventions of theatrical slapstick and ensemble interaction that continue to influence comedy. Its emphasis on rapid-fire action, physical virtuosity, and ensemble collaboration created a distinct performance style affecting both popular and literary drama.
+Commedia dell’arte is Italian theater of the 16th to 18th century, played by professional troupes. The plot was outlined, but most words were found while playing. The audience knew the types: the miser Pantalone, the talker Dottore, the boaster Capitano, the hungry servant Arlecchino and the lovers. Comic turns called lazzi were practiced and put in where they fitted. Women acted in the troupes from the 1560s, when in England only men and boys did.
 
 ## How It's Best Learned
-Study the character types and stock scenarios, then watch how they influence modern comedies, sitcoms, and physical theater.
+You can do this alone or with any partner.
+
+1. Choose two types. Write what each one wants in three words.
+2. Write a plan of five lines, with no dialogue.
+3. Work out one comic turn in three steps, using an object.
+4. Agree on a signal that ends the turn.
+5. Play it twice. The plan stays the same and the words are new. Alone, use two spoons as puppets.
+6. Write what stayed and what changed.
+
+Much of this art is seen: masks, posture and objects. You can play it without speech, or in sign language.
+
+If you are stuck, ask what your person wants now.
+
+No hitting, falling, tripping or pushing. Do not use accents or bodies as jokes.
 
 ## Common Misconceptions
-- Commedia performers made everything up on the spot. (They worked from a canovaccio that fixed the plot's turning points, played stock types with set traits, and drew on rehearsed lazzi.)
-- Every commedia character wore a mask. (Comic types such as Pantalone, Arlecchino and Il Dottore wore half-masks, but the Innamorati usually played unmasked.)
-- Commedia was a low street form with no effect on written drama. (Its stock types and routines fed into later scripted comedy, including Molière's plays, and into the English pantomime tradition.)
+- “All was made up on the spot.” The types, the plan, speeches and comic turns were ready before the show.
+- “Everything was fixed.” The words and the timing changed each evening.
+- Masks were mostly for the old men and the servants. The lovers and most women played without one.
+- “Each clown since then comes from Arlecchino.” Punch comes from Pulcinella. Other cases are likeness, not proof.
 
 ## Questions
 
 ```yaml
-- question: "A theater critic watches a commedia dell'arte performance and concludes it 'had no real structure — just unscripted chaos.' What best explains why this assessment is incorrect?"
+- question: "What did a troupe have in hand before the show began?"
   type: multiple-choice
-  options:
-    - "The lazzi provided a complete script that replaced written dialogue, giving the performance full structure"
-    - "The canovaccio outlined key plot turning points, and the stock character types came with fixed behavioral patterns — together they gave improvisation its shape"
-    - "The performers had memorized complete scripts and only pretended to improvise, so the structure was there throughout"
-    - "The audience's prior familiarity with commedia was the only structural guide the performers relied on"
+  options: ["A full text of all the lines", "An outline of the plot", "A list of jokes sent in by guests", "Nothing at all"]
   answer: 1
-  explanation: "Commedia wasn't unstructured improv. The canovaccio (scenario outline) specified the plot's key turning points, and the stock characters (maschere) came pre-loaded with social types, desires, verbal tics, and physical mannerisms that constrained and shaped the improvisation. Structure came from scenario + character type, not scripts — but it was genuine structure nonetheless."
+  explanation: "The outline, or scenario, told who enters and what happens. The words were found while playing, with the help of practiced turns."
 
-- question: "What made the stock character (maschera) such a powerful theatrical innovation in commedia dell'arte?"
+- question: "An actor comes on in red trousers and a dark cape and clutches his purse. What does the audience expect?"
   type: multiple-choice
-  options:
-    - "It eliminated the need for rehearsal — any performer could step into a stock role without preparation"
-    - "It allowed audiences to follow plots without understanding the dialogue, since costumes conveyed all meaning"
-    - "It created a fixed bundle of audience expectations that any scenario could then activate, satisfy, or subvert — turning the type itself into a comedy-generating machine"
-    - "It ensured each character type appeared exactly once per performance, preventing repetition"
+  options: ["A soldier who boasts of his battles", "A scholar who quotes bad Latin", "A miser who fears for his money", "A servant who dreams of his dinner"]
   answer: 2
-  explanation: "The genius of the maschera was that it pre-loaded the audience with expectations. Once you know Pantalone is miserly and anxious about status, every scenario involving money or prestige automatically generates comic possibility. The type is 'a machine for generating comedy' precisely because the audience brings the expectations and the scenario provides the situation that tests them."
+  explanation: "This is Pantalone, the rich merchant from Venice. The boaster is Capitano, the scholar Dottore, the hungry servant Arlecchino."
 
-- question: "The lazzi in commedia dell'arte were spontaneous physical comedy invented fresh in each performance."
-  type: true-false
-  answer: false
-  explanation: "Lazzi were practiced set pieces — accumulated physical comedy routines (chases, pratfalls, mime sequences) that performers built up over their careers and deployed strategically when the energy flagged. They were prepared in advance and executed with precision at the right dramatic moment, not invented on the spot. Their 'improvisational' feel was an effect of skilled deployment, not of spontaneous invention."
-
-- question: "The Innamorati (the lovers) in commedia dell'arte typically spoke in heightened, eloquent language that distinguished them from the other stock types."
+- question: "A lazzo was a comic turn that the actors had practiced beforehand."
   type: true-false
   answer: true
-  explanation: "Unlike Pantalone (miserly and anxious), Il Dottore (pompous and verbose), or Arlecchino (physically comic and cunning), the Innamorati were idealized young lovers — sensitive, articulate, and emotionally volatile. Their elevated speech contrasted with the earthier verbal styles of the other types and reflected their social class position. They also drove the main romantic plot, whose separation and reunion gave the evening its emotional arc."
+  explanation: "It could be put in where the show needed it. How long it went on could depend on the audience."
 
-- question: "What structural analogy does the commedia dell'arte performance system share with jazz improvisation, and what does each element correspond to in both traditions?"
+- question: "The young lovers in commedia usually spoke in finer words than the servants and the old men."
+  type: true-false
+  answer: true
+  explanation: "The lovers spoke in fine, poetic words. The servants and old men spoke in a plainer, funnier way."
+
+- question: "What was fixed in a commedia show, and what was free? Name something you know that works in a similar way."
   type: short-answer
-  answer: "The canovaccio (scenario outline) corresponds to the 'changes' in jazz — the harmonic and structural framework that gives improvisation its shape and prevents it from becoming formless. The lazzi (set comedy pieces) correspond to opportunities for individual and ensemble virtuosity within that structure. Both traditions have a fixed scaffold that travels, within which performers improvise freely."
-  explanation: "The analogy captures commedia's core structure: neither fully scripted nor fully chaotic. The scenario and character types provided the 'grammar' of the performance; the improvised dialogue and deployed lazzi filled in the 'expression.' This is why commedia was portable across Italy and Europe — the structural elements traveled with the company while the specific content varied nightly."
+  answer: "Fixed were the types, the plan and practiced turns. Free were the words and the timing. A football team is a bit like that: practiced moves, and a game nobody has written."
+  explanation: "Any comparison is good that names both the fixed and the free part."
 ```
 
 ## Explainer
 
-Your understanding of theatrical conventions — the unwritten agreements between performers and audiences about how theater works — provides the foundation for understanding why commedia dell'arte was so influential and durable. Commedia was not just a style of comedy; it was a systematic theatrical technology that codified conventions into repeatable, portable, and infinitely improvable structures.
+Picture a sheet of paper that the players read before the show. It lists scene 1, scene 2, scene 3 and so on. It says who comes on and what happens. It does not give the lines. The players will find those in front of you.
 
-The genius of commedia was the **stock character** (or *maschera* — mask). Where earlier theatrical traditions relied on scripts that fixed a character's every word, commedia gave performers a type: a bundle of class attributes, desires, verbal tics, and physical mannerisms that they inhabited across any scenario. **Pantalone** is the miserly, aged merchant, perpetually anxious about his money and social status. **Arlecchino** (Harlequin) is the crafty, physically virtuosic servant who combines apparent stupidity with genuine cunning. **Il Dottore** is the pompous, verbose pseudo-intellectual who speaks at length and says nothing. The **Innamorati** (the lovers) are the idealized young couple — sensitive, articulate, and emotionally volatile — whose separation and reunion drives the plot. Each type is a social critique in theatrical form: commedia holds up a mirror to the class anxieties of Renaissance Italian society, staging the conflicts between wealth, authority, desire, and labor night after night.
+This is commedia dell’arte, theater from Italy of the 16th to 18th century. Professional troupes played it, which means acting was their paid work. An early contract from Padua is dated 1545. A contract from Rome, dated 10 October 1564, names Lucrezia Di Siena. It is an early trace of an actress.
 
-Because the characters were fixed, the comedy could come from **situational variation**. Performers worked from a *canovaccio* — a scenario outline specifying the plot's key turning points — but filled in the dialogue, physical business, and improvisational interaction in real time. The **lazzi** (singular: *lazzo*) were set pieces: bursts of physical comedy — a chase, a pratfall, a mime routine — that could be inserted whenever the energy flagged. Performers accumulated a repertoire of lazzi over careers, deploying them with precision at the right dramatic moment. This structure is analogous to jazz improvisation: the scenario provides the "changes" that give improvisation its shape, while the lazzi provide opportunities for individual and ensemble virtuosity within that structure.
+The audience knew the types at first sight. There were masters, servants and lovers. Many masters and servants wore half masks of leather. A half mask leaves the mouth free to speak.
 
-The influence of commedia extends across European theater and beyond. Molière's comedies domesticate the stock types for French bourgeois audiences; the English pantomime tradition descends directly from Arlecchino; Punch and Judy puppet shows carry commedia types into street performance. In contemporary culture, the situation comedy is structured around stock types placed in new situations each week — the pompous boss, the wily subordinate, the young couple whose romance keeps being interrupted. The stock character endures because it is a machine for generating comedy: once an audience knows the type, every situation activates a set of expectations that the performance can satisfy, subvert, or complicate. Commedia formalized that mechanism and made it portable.
+Here is one worked example. The plan says: a letter must reach Flavia. Pantalone wants to read it first. The servant Arlecchino has sticky hands. Now comes the comic turn. The letter sticks to Arlecchino’s right hand. He pulls it off, and it sticks to his left. Then it sticks to Pantalone’s back. The signal to end is a cough from Flavia’s lover. Flavia then reads the letter from the back of the cape.
+
+What was fixed here? The types, the plan, the turn and the signal were settled. The words and the timing were free.
+
+The old plays had many beatings. They also had jokes about foreigners, women and bodies. People laugh and think differently today, and you can leave these out.
+
+The art left traces. In Paris, the writer Molière shared a theater with an Italian troupe. Carlo Goldoni wrote “The Servant of Two Masters” in the 1740s and later wrote full texts. The English puppet Punch comes from Pulcinella.
+
+Be careful with other cases. A modern clown may look like an old type. Being like something does not show that it came from it. Ask for proof.

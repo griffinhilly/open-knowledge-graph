@@ -1,0 +1,1233 @@
+{
+ "topic": "gig-economy-and-side-income-management",
+ "learner": "self",
+ "understand": {
+  "profit": "revenue is all that customers pay; profit is what is left after the expenses of the work",
+  "hour": "the true pay for an hour: profit shared by all hours, also those of driving and waiting",
+  "uneven": "income goes up and down; plan with a thin month and keep a reserve",
+  "tax": "US: nobody takes taxes off for you; self-employment tax is 15.3% (12.4 and 2.9), counted on 92.35% of the profit, usually from 400 dollars of profit a year on; income tax may come on top; how much to set aside depends on the person",
+  "when": "US: whoever expects to owe 1,000 dollars or more usually pays in four parts, due around April 15, June 15, September 15 and January 15",
+  "log": "a log on the day of the job: date, customer, money in, costs",
+  "young": "a learner under 18 needs a parent for accounts, contracts and many apps"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells an expense of the work from a private one"
+  },
+  "sum": {
+   "claim": "produce",
+   "does": "works out profit and true hourly pay"
+  },
+  "slip": {
+   "claim": "explain",
+   "does": "finds the slip in a plan for side work"
+  },
+  "log": {
+   "claim": "transfer",
+   "does": "builds a log and a price for an invented job"
+  }
+ },
+ "errors": {
+  "workorprivate-as-w": {
+   "looks": "puts something else under \"yes, all of it\"",
+   "suggests": "may count everything that was paid on a working day",
+   "next": "would the person have paid this without the job?"
+  },
+  "workorprivate-as-p": {
+   "looks": "puts something else under \"only a part of it\"",
+   "suggests": "may think that every cost is shared",
+   "next": "is it used at home as well?"
+  },
+  "workorprivate-as-n": {
+   "looks": "puts something else under \"no, it is private\"",
+   "suggests": "may have missed that the work needs it",
+   "next": "would it have been paid anyway?"
+  },
+  "takes-revenue-for-profit": {
+   "looks": "gives what customers paid",
+   "suggests": "may think that all of it is earned",
+   "next": "take off the expenses"
+  },
+  "adds-the-costs": {
+   "looks": "adds expenses to the revenue",
+   "suggests": "may have lost the direction",
+   "next": "expenses make the profit smaller"
+  },
+  "paid-hours-only": {
+   "looks": "shares by the paid hours only",
+   "suggests": "may forget driving and waiting",
+   "next": "count every hour that the job took"
+  },
+  "forgets-expenses-by-hour": {
+   "looks": "shares the revenue and not the profit",
+   "suggests": "may have skipped a step",
+   "next": "first the expenses, then the hours"
+  },
+  "one-cost-forgotten": {
+   "looks": "leaves out one expense",
+   "suggests": "may have lost a line",
+   "next": "write all lines down"
+  },
+  "tax-on-revenue": {
+   "looks": "takes the share from the revenue",
+   "suggests": "may have missed that profit counts",
+   "next": "expenses first, then the share"
+  },
+  "gives-the-share": {
+   "looks": "gives what is set aside",
+   "suggests": "may have answered the other question",
+   "next": "which part of the profit is set aside?"
+  },
+  "divides-by-the-percent": {
+   "looks": "divides by the percent",
+   "suggests": "may be unsure what percent does",
+   "next": "find 10% first, then build the rest"
+  },
+  "gives-the-rest": {
+   "looks": "gives what is left over",
+   "suggests": "may have taken the other part",
+   "next": "read again which part is asked for"
+  },
+  "gives-the-percent-itself": {
+   "looks": "types the percent",
+   "suggests": "may have mixed up percent and amount",
+   "next": "ask: percent of what?"
+  },
+  "decimal-point-off": {
+   "looks": "the digits fit, the size does not",
+   "suggests": "may have moved the point one place too far",
+   "next": "estimate first: is it more or less than half?"
+  },
+  "forgets-the-tax": {
+   "looks": "takes the whole payment for spending money",
+   "suggests": "nobody took anything off",
+   "next": "part of it may belong to the tax office"
+  },
+  "best-month-for-all": {
+   "looks": "plans with the best month",
+   "suggests": "a good month feels normal",
+   "next": "plan with a thin one"
+  },
+  "no-record": {
+   "looks": "trusts memory",
+   "suggests": "writing seems slow",
+   "next": "one line on the day of the job"
+  },
+  "trusts-the-app": {
+   "looks": "believes what the platform promises",
+   "suggests": "a nice word or a large number may draw your eye",
+   "next": "what is agreed, and what is left over for each hour?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "work-or-private",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "workorprivate",
+    "groups": {
+     "w": "yes, all of it",
+     "p": "only a part of it",
+     "n": "no, it is private"
+    },
+    "items": [
+     {
+      "t": "Seeds for the garden that Tom plants for a customer",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Flour for 60 cakes that Mira sells at the market",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "The fee a website keeps from each sale",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Postage for a drawing that Joon sold",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A stall at the fair for one Saturday",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Leashes that a dog walker uses only for customers' dogs",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Paint for the fence of Mrs. Wu, who pays for the job",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Business cards for a piano tuner",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Glue and wood for a shelf that a customer ordered",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A bus ticket to a customer's garden and back",
+      "g": "w",
+      "e": {
+       "p": "workorprivate-as-p",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "The phone Ana uses for customers and for friends",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "The car Leo drives to jobs on weekdays and to the lake on Sundays",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Internet at home, used for sales and for films",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A laptop for bookkeeping in the morning and games at night",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "The electric bill of an apartment where one room is used for sewing jobs",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A sewing machine for customers' pants and own curtains",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A camera for weddings that pay and for family trips",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A van that carries tools all week and the football team on Saturdays",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A printer for bills to customers and for school papers",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "A cell phone plan that serves the shop and the family",
+      "g": "p",
+      "e": {
+       "w": "workorprivate-as-w",
+       "n": "workorprivate-as-n"
+      }
+     },
+     {
+      "t": "Lunch at home on a day without jobs",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "A birthday gift for a sister",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "Rent for an apartment in which no work is done",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "The haircut a tutor gets every month anyway",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "A ticket for the zoo with the family",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "Sneakers for the gym that a web designer buys",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "A new sofa for the living room",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "Cat food for the gardener's own cat",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "A movie ticket for a free evening",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     },
+     {
+      "t": "New curtains for the bedroom",
+      "g": "n",
+      "e": {
+       "w": "workorprivate-as-w",
+       "p": "workorprivate-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-really-earned",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatisreallyea",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Ben earns money by tuning pianos: 9 jobs at $21 each. Material $33, fees $49.",
+      "a": "$107",
+      "no": {
+       "$189": "takes-revenue-for-profit",
+       "$271": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Diego gets $65 for a job. Work: 3 hours. Way there and back, waiting: 4 hours. Fuel: $23.",
+      "a": "$6",
+      "no": {
+       "$14": "paid-hours-only",
+       "$9.29": "forgets-expenses-by-hour"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In March customers pay $900; expenses are $100. A tax adviser told this person to set aside 30% of the profit.",
+      "a": "$240",
+      "no": {
+       "$270": "tax-on-revenue",
+       "$300": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Oren earns money by giving lessons: 11 jobs at $39 each. Material $57, fees $28.",
+      "a": "$344",
+      "no": {
+       "$372": "one-cost-forgotten",
+       "$514": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Chloe gets $86 for a job. Work: 6 hours. Way there and back, waiting: 4 hours. Fuel: $26.",
+      "a": "$6",
+      "no": {
+       "$11.20": "adds-the-costs",
+       "$10": "paid-hours-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In March customers pay $700; expenses are $100. A tax adviser told this person to set aside 20% of the profit.",
+      "a": "$120",
+      "no": {
+       "$480": "gives-the-share",
+       "$160": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Goran earns money by baking cakes: 6 jobs at $19 each. Material $39, fees $11.",
+      "a": "$64",
+      "no": {
+       "$164": "adds-the-costs",
+       "$75": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wen gets $188 for a job. Work: 7 hours. Way there and back, waiting: 3 hours. Fuel: $18.",
+      "a": "$17",
+      "no": {
+       "$18.80": "forgets-expenses-by-hour",
+       "$20.60": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In March customers pay $900; expenses are $100. A tax adviser told this person to set aside 25% of the profit.",
+      "a": "$200",
+      "no": {
+       "$225": "tax-on-revenue",
+       "$250": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Diego earns money by taking photos: 5 jobs at $25 each. Material $36, fees $18.",
+      "a": "$71",
+      "no": {
+       "$179": "adds-the-costs",
+       "$89": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Zoe gets $56 for a job. Work: 5 hours. Way there and back, waiting: 1 hour. Fuel: $8.",
+      "a": "$8",
+      "no": {
+       "$9.33": "forgets-expenses-by-hour",
+       "$9.60": "paid-hours-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In March customers pay $2,900; expenses are $300. A tax adviser told this person to set aside 10% of the profit.",
+      "a": "$260",
+      "no": {
+       "$290": "tax-on-revenue",
+       "$320": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Mateo earns money by repairing bikes: 13 jobs at $24 each. Material $59, fees $23.",
+      "a": "$230",
+      "no": {
+       "$253": "one-cost-forgotten",
+       "$394": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Uma gets $83 for a job. Work: 4 hours. Way there and back, waiting: 3 hours. Fuel: $20.",
+      "a": "$9",
+      "no": {
+       "$15.75": "paid-hours-only",
+       "$11.86": "forgets-expenses-by-hour"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In March customers pay $2,000; expenses are $200. A tax adviser told this person to set aside 25% of the profit.",
+      "a": "$450",
+      "no": {
+       "$500": "tax-on-revenue",
+       "$1,350": "gives-the-share"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Emre earns money by giving lessons: 13 jobs at $41 each. Material $59, fees $49.",
+      "a": "$425",
+      "no": {
+       "$641": "adds-the-costs",
+       "$474": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Wen gets $101 for a job. Work: 4 hours. Way there and back, waiting: 1 hour. Fuel: $16.",
+      "a": "$17",
+      "no": {
+       "$21.25": "paid-hours-only",
+       "$20.20": "forgets-expenses-by-hour"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In March customers pay $1,900; expenses are $200. A tax adviser told this person to set aside 30% of the profit.",
+      "a": "$510",
+      "no": {
+       "$1,190": "gives-the-share",
+       "$570": "tax-on-revenue"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Diego earns money by giving lessons: 7 jobs at $24 each. Material $25, fees $10.",
+      "a": "$133",
+      "no": {
+       "$203": "adds-the-costs",
+       "$143": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Emre gets $165 for a job. Work: 8 hours. Way there and back, waiting: 3 hours. Fuel: $11.",
+      "a": "$14",
+      "no": {
+       "$15": "forgets-expenses-by-hour",
+       "$16": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In March customers pay $1,100; expenses are $300. A tax adviser told this person to set aside 10% of the profit.",
+      "a": "$80",
+      "no": {
+       "$110": "tax-on-revenue",
+       "$140": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Nia earns money by painting fences: 6 jobs at $26 each. Material $18, fees $53.",
+      "a": "$85",
+      "no": {
+       "$138": "one-cost-forgotten",
+       "$227": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Jamal gets $150 for a job. Work: 6 hours. Way there and back, waiting: 3 hours. Fuel: $24.",
+      "a": "$14",
+      "no": {
+       "$21": "paid-hours-only",
+       "$16.67": "forgets-expenses-by-hour"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In March customers pay $600; expenses are $200. A tax adviser told this person to set aside 20% of the profit.",
+      "a": "$80",
+      "no": {
+       "$120": "tax-on-revenue",
+       "$320": "gives-the-share"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Yara earns money by sewing: 5 jobs at $29 each. Material $11, fees $59.",
+      "a": "$75",
+      "no": {
+       "$134": "one-cost-forgotten",
+       "$86": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ivo gets $102 for a job. Work: 3 hours. Way there and back, waiting: 3 hours. Fuel: $18.",
+      "a": "$14",
+      "no": {
+       "$28": "paid-hours-only",
+       "$17": "forgets-expenses-by-hour"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In March customers pay $600; expenses are $200. A tax adviser told this person to set aside 15% of the profit.",
+      "a": "$60",
+      "no": {
+       "$340": "gives-the-share",
+       "$90": "tax-on-revenue"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Amara earns money by repairing bikes: 4 jobs at $28 each. Material $10, fees $8.",
+      "a": "$94",
+      "no": {
+       "$130": "adds-the-costs",
+       "$102": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Ben gets $136 for a job. Work: 8 hours. Way there and back, waiting: 2 hours. Fuel: $16.",
+      "a": "$12",
+      "no": {
+       "$13.60": "forgets-expenses-by-hour",
+       "$15.20": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "In March customers pay $700; expenses are $300. A tax adviser told this person to set aside 10% of the profit.",
+      "a": "$40",
+      "no": {
+       "$70": "tax-on-revenue",
+       "$100": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Zoe earns money by sewing: 9 jobs at $43 each. Material $17, fees $26.",
+      "a": "$344",
+      "no": {
+       "$387": "takes-revenue-for-profit",
+       "$370": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Viktor gets $33 for a job. Work: 3 hours. Way there and back, waiting: 1 hour. Fuel: $9.",
+      "a": "$6",
+      "no": {
+       "$10.50": "adds-the-costs",
+       "$8": "paid-hours-only"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "In March customers pay $2,500; expenses are $200. A tax adviser told this person to set aside 25% of the profit.",
+      "a": "$575",
+      "no": {
+       "$1,725": "gives-the-share",
+       "$2,300": "gives-the-share"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Viktor earns money by giving lessons: 7 jobs at $25 each. Material $22, fees $55.",
+      "a": "$98",
+      "no": {
+       "$252": "adds-the-costs",
+       "$153": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Jamal gets $113 for a job. Work: 5 hours. Way there and back, waiting: 1 hour. Fuel: $11.",
+      "a": "$17",
+      "no": {
+       "$20.40": "paid-hours-only",
+       "$22.60": "forgets-expenses-by-hour"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "In March customers pay $2,000; expenses are $100. A tax adviser told this person to set aside 20% of the profit.",
+      "a": "$380",
+      "no": {
+       "$400": "tax-on-revenue",
+       "$420": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Viktor earns money by baking cakes: 9 jobs at $20 each. Material $46, fees $60.",
+      "a": "$74",
+      "no": {
+       "$180": "takes-revenue-for-profit",
+       "$286": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Zoe gets $74 for a job. Work: 5 hours. Way there and back, waiting: 4 hours. Fuel: $11.",
+      "a": "$7",
+      "no": {
+       "$12.60": "paid-hours-only",
+       "$8.22": "forgets-expenses-by-hour"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "In March customers pay $1,300; expenses are $100. A tax adviser told this person to set aside 10% of the profit.",
+      "a": "$120",
+      "no": {
+       "$130": "tax-on-revenue",
+       "$140": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Goran earns money by tuning pianos: 14 jobs at $37 each. Material $43, fees $43.",
+      "a": "$432",
+      "no": {
+       "$475": "one-cost-forgotten",
+       "$518": "takes-revenue-for-profit"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Zoe gets $93 for a job. Work: 5 hours. Way there and back, waiting: 3 hours. Fuel: $13.",
+      "a": "$10",
+      "no": {
+       "$13.25": "adds-the-costs",
+       "$16": "paid-hours-only"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "In March customers pay $2,500; expenses are $200. A tax adviser told this person to set aside 10% of the profit.",
+      "a": "$230",
+      "no": {
+       "$250": "tax-on-revenue",
+       "$270": "adds-the-costs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-share-for-taxes",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part"
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-plan-overlook",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthepla",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A customer says on the phone: “Just start, we will talk about money later.”",
+      "a": "the price, in writing",
+      "no": {
+       "the next three jobs": "trusts-the-app",
+       "nothing, he sounds nice": "trusts-the-app"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Lars counts a phone he uses half for work with its full price.",
+      "a": "Only the share for work counts.",
+      "no": {
+       "Phones never count for any work.": "one-cost-forgotten",
+       "It should be counted twice.": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "All of Tia's work comes from one app. One day her account is closed.",
+      "a": "one single source",
+      "no": {
+       "too many customers": "trusts-the-app",
+       "too low a price": "best-month-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A cake was agreed for 40. Then the customer wants three layers instead of one.",
+      "a": "a new price before the work begins",
+      "no": {
+       "the same price, for fear of an argument": "trusts-the-app",
+       "a surprise on the bill at the very end": "no-record"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“I got 800 dollars this month, so I can spend 800.” Paint for the jobs cost 150.",
+      "a": "the expenses and the taxes",
+      "no": {
+       "a second month": "best-month-for-all",
+       "the day on which he was paid": "no-record"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "An app says: “Up to 30 dollars an hour!”",
+      "a": "What is left after costs and waiting?",
+      "no": {
+       "Can I earn 60 an hour with two apps?": "trusts-the-app",
+       "How many hours does a day have?": "trusts-the-app"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Income: March 1,200, April 300, May 900. Ravi signs a lease for 700 a month.",
+      "a": "a good month",
+      "no": {
+       "the thinnest month": "best-month-for-all",
+       "the average of ten years": "best-month-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“No form came from the website, so I need not report the income.” In the US:",
+      "a": "Report it, form or no form.",
+      "no": {
+       "Report it only when a form comes.": "forgets-the-tax",
+       "Side income is always free of tax.": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Nia writes down her costs once a year, from memory.",
+      "a": "Small costs are forgotten.",
+      "no": {
+       "Large costs grow smaller.": "no-record",
+       "Memory is always too high.": "no-record"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two offers: 90 dollars for a job nearby; 110 for one with three hours of driving.",
+      "a": "what is left for each hour",
+      "no": {
+       "only 90 and 110": "takes-revenue-for-profit",
+       "only the customers' names": "trusts-the-app"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Bo pays 40 dollars for tools and charges 40 for the job. “At least I worked for free.”",
+      "a": "He was not paid for his time.",
+      "no": {
+       "He made 40 dollars with this job.": "takes-revenue-for-profit",
+       "He made 80 dollars.": "adds-the-costs"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Everything goes into one account: pay, groceries, customers' money.",
+      "a": "seeing what the work brings",
+      "no": {
+       "buying groceries": "no-record",
+       "finding new customers in town": "trusts-the-app"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A customer pays in cash and says: “Then nobody needs to know.”",
+      "a": "Cash is income like any other.",
+      "no": {
+       "Cash is free of tax up to any sum.": "forgets-the-tax",
+       "It counts only if it was a check.": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Jo had 3,000 dollars of profit. In April she finds that taxes are due, and the money is spent.",
+      "a": "putting a part aside at each payment",
+      "no": {
+       "asking all customers for cash only": "forgets-the-tax",
+       "working less in March": "best-month-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A platform keeps 20% of each sale. Lee sells a print for 50.",
+      "a": "40 dollars, before other costs",
+      "no": {
+       "50 dollars, the full price": "takes-revenue-for-profit",
+       "30 dollars": "one-cost-forgotten"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“I am sick this week; the job pays me anyway.” Mara is self-employed.",
+      "a": "No work, no pay, unless she insured it.",
+      "no": {
+       "Her customers must pay sick days.": "trusts-the-app",
+       "The app has to pay it by law in every state.": "trusts-the-app"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Finn, 14, wants to sell drawings on a website.",
+      "a": "talk with a parent; read the age rule",
+      "no": {
+       "say that he is 18": "trusts-the-app",
+       "use the card of his uncle": "trusts-the-app"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A company calls Sam self-employed but sets his hours, his clothes and his route.",
+      "a": "ask the labor office whether that is right",
+      "no": {
+       "nothing, the word decides": "trusts-the-app",
+       "stop reporting his income to the tax office": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Ines sets her price by looking at what a friend earns in a job.",
+      "a": "insurance and unpaid hours",
+      "no": {
+       "the name of the friend": "trusts-the-app",
+       "nothing, an hour is an hour": "paid-hours-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The good month brought 2,400, the usual one brings 1,100.",
+      "a": "a reserve for thin months",
+      "no": {
+       "a contract for 1,300 a month": "best-month-for-all",
+       "nothing, it will be so every month": "best-month-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Self-employment tax is 15.3%, so my whole tax is 15.3%.”",
+      "a": "income tax",
+      "no": {
+       "the tax on groceries": "forgets-the-tax",
+       "nothing more is ever due": "forgets-the-tax"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Kai drove to a customer 12 times and wrote down none of the trips.",
+      "a": "the proof of an expense",
+      "no": {
+       "the money for the jobs": "no-record",
+       "nothing, he remembers it": "no-record"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A stranger offers a job: “Take in packages at home and send them on, 40 dollars each.”",
+      "a": "The goods may be stolen.",
+      "no": {
+       "40 dollars is not enough.": "trusts-the-app",
+       "Packages are heavy.": "trusts-the-app"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Ola works 10 hours for 200 dollars and needs 3 more hours for mails and bills. Costs: 5 dollars.",
+      "a": "15 dollars",
+      "no": {
+       "20 dollars": "paid-hours-only",
+       "19.50 dollars": "paid-hours-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "price-and-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "Dara mends bikes: 45 minutes each, parts about 6 dollars, 20 minutes of way",
+      "e": "the customer wants it for half the price"
+     },
+     {
+      "j": "Milo bakes a cake: 2 hours, 9 dollars for flour and fruit, 30 minutes to deliver",
+      "e": "the customer cancels when the cake is in the oven"
+     },
+     {
+      "j": "Asha gives a piano lesson: 1 hour, 30 minutes of way, 4 dollars for the bus",
+      "e": "the student forgets the lesson twice"
+     },
+     {
+      "j": "Ed takes pictures at a party: 3 hours there, 4 hours at the computer, 10 dollars for travel",
+      "e": "the customer wants fifty more pictures for nothing"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented job: {j}",
+   "ask": "choose an hourly pay you find fair | work out a price: all hours times this pay, plus the costs | write a log with columns: date, customer, money in, costs, hours | fill in three invented jobs and work out the profit | write an offer in three lines: what, when, price | now this happens: {e} | write a friendly answer, and one line for the next offer that prevents it",
+   "watch": [
+    {
+     "see": "your price leaves out the way",
+     "means": "that happens to most beginners",
+     "next": "count from door to door"
+    },
+    {
+     "see": "your price is far above or below a partner's",
+     "means": "skills, places and needs differ",
+     "next": "look at what others charge near this invented place"
+    },
+    {
+     "see": "the log has no column for costs",
+     "means": "then it shows revenue, not profit",
+     "next": "add it"
+    },
+    {
+     "see": "your answer to the customer is angry",
+     "means": "it feels unfair",
+     "next": "write what was agreed and what you can offer"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | no real offer is put online; whoever is under 18 talks with a parent before any real job"
+  }
+ ],
+ "left_out": {
+  "exact tax sums": "they depend on the person and change each year; only the main US rules are named",
+  "a fixed share to set aside": "left out: no single share fits everybody",
+  "which app to use": "no advice"
+ },
+ "sources": [
+  "https://www.irs.gov/taxtopics/tc554",
+  "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+  "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes",
+  "https://www.irs.gov/faqs/estimated-tax/individuals/individuals-2",
+  "https://www.irs.gov/businesses/gig-economy-tax-center"
+ ],
+ "lines": {
+  "workorprivate": "an invented person works for themselves; is this an expense of the work?",
+  "workorprivate.w": "it was bought only for the work",
+  "workorprivate.p": "it serves the work and private life, so only the share for work counts",
+  "workorprivate.n": "the work did not cause it",
+  "whatisreallyea.i1": "How many dollars of profit is that?",
+  "whatisreallyea.i1.why": "9 times 21 is 189; less 33 and 49 is 107",
+  "whatisreallyea.i2": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i2.why": "65 less 23 is 42; shared by 7 hours is 6",
+  "whatisreallyea.i3": "How many dollars are set aside?",
+  "whatisreallyea.i3.why": "900 less 100 is 800; 30% of it is 240",
+  "whatisreallyea.i4": "How many dollars of profit is that?",
+  "whatisreallyea.i4.why": "11 times 39 is 429; less 57 and 28 is 344",
+  "whatisreallyea.i5": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i5.why": "86 less 26 is 60; shared by 10 hours is 6",
+  "whatisreallyea.i6": "How many dollars are set aside?",
+  "whatisreallyea.i6.why": "700 less 100 is 600; 20% of it is 120",
+  "whatisreallyea.i7": "How many dollars of profit is that?",
+  "whatisreallyea.i7.why": "6 times 19 is 114; less 39 and 11 is 64",
+  "whatisreallyea.i8": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i8.why": "188 less 18 is 170; shared by 10 hours is 17",
+  "whatisreallyea.i9": "How many dollars are set aside?",
+  "whatisreallyea.i9.why": "900 less 100 is 800; 25% of it is 200",
+  "whatisreallyea.i10": "How many dollars of profit is that?",
+  "whatisreallyea.i10.why": "5 times 25 is 125; less 36 and 18 is 71",
+  "whatisreallyea.i11": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i11.why": "56 less 8 is 48; shared by 6 hours is 8",
+  "whatisreallyea.i12": "How many dollars are set aside?",
+  "whatisreallyea.i12.why": "2,900 less 300 is 2,600; 10% of it is 260",
+  "whatisreallyea.i13": "How many dollars of profit is that?",
+  "whatisreallyea.i13.why": "13 times 24 is 312; less 59 and 23 is 230",
+  "whatisreallyea.i14": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i14.why": "83 less 20 is 63; shared by 7 hours is 9",
+  "whatisreallyea.i15": "How many dollars are set aside?",
+  "whatisreallyea.i15.why": "2,000 less 200 is 1,800; 25% of it is 450",
+  "whatisreallyea.i16": "How many dollars of profit is that?",
+  "whatisreallyea.i16.why": "13 times 41 is 533; less 59 and 49 is 425",
+  "whatisreallyea.i17": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i17.why": "101 less 16 is 85; shared by 5 hours is 17",
+  "whatisreallyea.i18": "How many dollars are set aside?",
+  "whatisreallyea.i18.why": "1,900 less 200 is 1,700; 30% of it is 510",
+  "whatisreallyea.i19": "How many dollars of profit is that?",
+  "whatisreallyea.i19.why": "7 times 24 is 168; less 25 and 10 is 133",
+  "whatisreallyea.i20": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i20.why": "165 less 11 is 154; shared by 11 hours is 14",
+  "whatisreallyea.i21": "How many dollars are set aside?",
+  "whatisreallyea.i21.why": "1,100 less 300 is 800; 10% of it is 80",
+  "whatisreallyea.i22": "How many dollars of profit is that?",
+  "whatisreallyea.i22.why": "6 times 26 is 156; less 18 and 53 is 85",
+  "whatisreallyea.i23": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i23.why": "150 less 24 is 126; shared by 9 hours is 14",
+  "whatisreallyea.i24": "How many dollars are set aside?",
+  "whatisreallyea.i24.why": "600 less 200 is 400; 20% of it is 80",
+  "whatisreallyea.i25": "How many dollars of profit is that?",
+  "whatisreallyea.i25.why": "5 times 29 is 145; less 11 and 59 is 75",
+  "whatisreallyea.i26": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i26.why": "102 less 18 is 84; shared by 6 hours is 14",
+  "whatisreallyea.i27": "How many dollars are set aside?",
+  "whatisreallyea.i27.why": "600 less 200 is 400; 15% of it is 60",
+  "whatisreallyea.i28": "How many dollars of profit is that?",
+  "whatisreallyea.i28.why": "4 times 28 is 112; less 10 and 8 is 94",
+  "whatisreallyea.i29": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i29.why": "136 less 16 is 120; shared by 10 hours is 12",
+  "whatisreallyea.i30": "How many dollars are set aside?",
+  "whatisreallyea.i30.why": "700 less 300 is 400; 10% of it is 40",
+  "whatisreallyea.i31": "How many dollars of profit is that?",
+  "whatisreallyea.i31.why": "9 times 43 is 387; less 17 and 26 is 344",
+  "whatisreallyea.i32": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i32.why": "33 less 9 is 24; shared by 4 hours is 6",
+  "whatisreallyea.i33": "How many dollars are set aside?",
+  "whatisreallyea.i33.why": "2,500 less 200 is 2,300; 25% of it is 575",
+  "whatisreallyea.i34": "How many dollars of profit is that?",
+  "whatisreallyea.i34.why": "7 times 25 is 175; less 22 and 55 is 98",
+  "whatisreallyea.i35": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i35.why": "113 less 11 is 102; shared by 6 hours is 17",
+  "whatisreallyea.i36": "How many dollars are set aside?",
+  "whatisreallyea.i36.why": "2,000 less 100 is 1,900; 20% of it is 380",
+  "whatisreallyea.i37": "How many dollars of profit is that?",
+  "whatisreallyea.i37.why": "9 times 20 is 180; less 46 and 60 is 74",
+  "whatisreallyea.i38": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i38.why": "74 less 11 is 63; shared by 9 hours is 7",
+  "whatisreallyea.i39": "How many dollars are set aside?",
+  "whatisreallyea.i39.why": "1,300 less 100 is 1,200; 10% of it is 120",
+  "whatisreallyea.i40": "How many dollars of profit is that?",
+  "whatisreallyea.i40.why": "14 times 37 is 518; less 43 and 43 is 432",
+  "whatisreallyea.i41": "What did an hour really bring, all hours counted?",
+  "whatisreallyea.i41.why": "93 less 13 is 80; shared by 8 hours is 10",
+  "whatisreallyea.i42": "How many dollars are set aside?",
+  "whatisreallyea.i42.why": "2,500 less 200 is 2,300; 10% of it is 230",
+  "whatdoesthepla.i1": "What should be settled first?",
+  "whatdoesthepla.i1.why": "a short message with work, day and price is enough",
+  "whatdoesthepla.i2": "What is wrong?",
+  "whatdoesthepla.i2.why": "what serves private life is no expense of the work",
+  "whatdoesthepla.i3": "What was the risk?",
+  "whatdoesthepla.i3.why": "customers of her own, or a second way to find them, would have helped",
+  "whatdoesthepla.i4": "What is a fair step?",
+  "whatdoesthepla.i4.why": "more work and flour cost more, and both sides should know it beforehand",
+  "whatdoesthepla.i5": "What is overlooked first?",
+  "whatdoesthepla.i5.why": "650 is the profit, and a part of it may be due as tax",
+  "whatdoesthepla.i6": "Which question is best?",
+  "whatdoesthepla.i6.why": "up to names the best case, before fuel and waiting",
+  "whatdoesthepla.i7": "What did he plan with?",
+  "whatdoesthepla.i7.why": "in April 300 came in; a reserve would have to carry the rest",
+  "whatdoesthepla.i8": "What does the tax office say?",
+  "whatdoesthepla.i8.why": "the IRS says that gig income is reported in either case",
+  "whatdoesthepla.i9": "What goes wrong most easily?",
+  "whatdoesthepla.i9.why": "each forgotten cost makes the profit look larger, and the tax with it",
+  "whatdoesthepla.i10": "What has to be compared?",
+  "whatdoesthepla.i10.why": "time and fuel can eat up the 20 dollars",
+  "whatdoesthepla.i11": "What is true?",
+  "whatdoesthepla.i11.why": "40 less 40 is 0, and the hours are gone",
+  "whatdoesthepla.i12": "What becomes hard?",
+  "whatdoesthepla.i12.why": "a second account or a simple list keeps them apart",
+  "whatdoesthepla.i13": "What is right in the US?",
+  "whatdoesthepla.i13.why": "how it is paid changes nothing",
+  "whatdoesthepla.i14": "What would have helped?",
+  "whatdoesthepla.i14.why": "in a job the employer does that; here nobody does it for her",
+  "whatdoesthepla.i15": "What reaches Lee?",
+  "whatdoesthepla.i15.why": "20% of 50 is 10",
+  "whatdoesthepla.i16": "What is true?",
+  "whatdoesthepla.i16.why": "paid sick days come with many jobs, not with self-employment",
+  "whatdoesthepla.i17": "What comes first?",
+  "whatdoesthepla.i17.why": "contracts and accounts need a grown-up, and a false age breaks the rules",
+  "whatdoesthepla.i18": "What can he do?",
+  "whatdoesthepla.i18.why": "what counts is how the work is done, not only the word in the contract",
+  "whatdoesthepla.i19": "What is not in that wage?",
+  "whatdoesthepla.i19.why": "the employer pays a part of the taxes and insurance on top of the wage",
+  "whatdoesthepla.i20": "What is a careful use of the extra 1,300?",
+  "whatdoesthepla.i20.why": "one good month does not make the next one",
+  "whatdoesthepla.i21": "What may be missing?",
+  "whatdoesthepla.i21.why": "the 15.3% are for Social Security and Medicare; income tax is worked out separately",
+  "whatdoesthepla.i22": "What did he lose?",
+  "whatdoesthepla.i22.why": "a line with date, place and miles would be enough",
+  "whatdoesthepla.i23": "What should ring a bell?",
+  "whatdoesthepla.i23.why": "do not take part; tell an adult; US: ReportFraud.ftc.gov",
+  "whatdoesthepla.i24": "What does an hour bring?",
+  "whatdoesthepla.i24.why": "195 shared by 13 hours is 15"
+ }
+}

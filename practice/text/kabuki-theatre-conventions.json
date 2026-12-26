@@ -1,0 +1,166 @@
+{
+ "title": "Kabuki conventions",
+ "intro": "You are learning the signs of kabuki, a Japanese theater played today, and what each sign tells the audience.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose a neighbor of the right one. You may know the family but not the difference.",
+   "next": "Say in one sentence what sets the two apart."
+  },
+  "starts-at-the-end": {
+   "means": "You may have read the question the other way round.",
+   "next": "Say which one comes first, then go on."
+  },
+  "swaps-two-steps": {
+   "means": "You may be sure of the ends but not of the middle.",
+   "next": "Take only two of them and ask which comes before."
+  },
+  "judges-by-another-tradition": {
+   "means": "You may know one kind of theater only.",
+   "next": "Ask: does it hide that this is theater, or show it?"
+  },
+  "takes-a-custom-for-an-order": {
+   "means": "A custom that everybody keeps can feel like a law.",
+   "next": "Ask: who gave the order, and does it still hold?"
+  },
+  "takes-the-story-for-the-rule": {
+   "means": "You may be staying inside the story.",
+   "next": "Ask: does it happen to the characters, or between stage and audience?"
+  },
+  "thinks-all-was-fixed": {
+   "means": "You may take old for finished, as if an old kind of theater could not change.",
+   "next": "Ask: what was new in it, and when?"
+  },
+  "takes-an-order-for-a-custom": {
+   "means": "You took an order as proof that somebody could not act. You may think that every rule has a good reason.",
+   "next": "Ask: who gave the order, and what reason did they give?"
+  }
+ },
+ "tasks": {
+  "what-is-it-called": {
+   "title": "What is it called?",
+   "about": "This checks that you can name a kabuki convention from what happens on stage."
+  },
+  "how-kabuki-grew": {
+   "title": "How kabuki grew",
+   "about": "This checks that you can put the history of kabuki in order."
+  },
+  "which-kind-of-convention": {
+   "title": "Which stage?",
+   "about": "This checks that you can tell a kabuki habit from a realist one and from a shared one."
+  },
+  "what-does-it-tell-you": {
+   "title": "What does it tell you?",
+   "about": "This checks that you can say what a sign means and what it does not."
+  },
+  "hold-the-moment": {
+   "title": "Hold the moment",
+   "materials": "a free piece of floor or a chair, paper, a mirror if you like",
+   "setup": "The moment: {m}.\nPeak: {c}.",
+   "say": "Write what happens in three steps: before, turn, peak. Show the first two steps slowly, standing or sitting, both feet safe. At the peak hold quite still for four counts. Breathe, and pick one spot for your eyes. Choose one sign that tells the audience “now”: a tap on the table, a line of color on paper held beside your face, or a light. Then play the same moment the realist way, small and as if nobody watched. Write what each way tells better, and which parts you took from kabuki.",
+   "watch": [
+    {
+     "see": "If the pose wobbles:",
+     "means": "The feet may be too close or the turn too fast.",
+     "next": "Make it smaller, or sit down."
+    },
+    {
+     "see": "If you pull a funny face:",
+     "means": "The peak has become a joke.",
+     "next": "Think only of what the person has just understood."
+    },
+    {
+     "see": "If the pose comes too early:",
+     "means": "Nothing has led up to it yet.",
+     "next": "Make the second step twice as slow."
+    },
+    {
+     "see": "If the realist version shows nothing:",
+     "means": "Small signs need time as well.",
+     "next": "Use your hands or your breath."
+    }
+   ],
+   "safety": "Move slowly on a clear, dry floor. No jumps, no weapons, nothing tight round the neck. Draw face colors on paper, not on skin. Use no accent or costume that mimics a people."
+  }
+ },
+ "lines": {
+  "kab": "What is this called in kabuki? Tap one. Then tap the check mark.",
+  "kab.flip": "Which description fits this word? Tap one. Then tap the check mark.",
+  "kab.why": "The word names just this.",
+  "kab.p1": "Actors enter, leave and stop on it.",
+  "kab.p2": "The actor freezes, often to the beat of wooden clappers.",
+  "kab.p3": "An art of its own, handed on from teacher to pupil.",
+  "kab.p4": "The lines follow the muscles of the face.",
+  "kab.p5": "Black means that the person is not there.",
+  "kab.p6": "Called at entrances, exits and great poses.",
+  "kab.p7": "It is pulled to the side.",
+  "kab.p8": "One scene turns away while the next turns in.",
+  "kab.p9": "People and whole sets rise on it.",
+  "kab.p10": "Whoever rises here is not an ordinary human.",
+  "kab.p11": "Struck on a board at the side of the stage.",
+  "kab.p12": "Drums and flute tell of snow, river or night.",
+  "kab.p13": "Big steps, big voice, bold lines.",
+  "kab.p14": "Arms and legs swing wide.",
+  "kab.p15": "Threads are pulled and the upper robe falls away.",
+  "kab.p16": "A pattern of moves, voice and dress.",
+  "kab.p17": "Sung with the shamisen, a lute with three strings.",
+  "kab.p18": "Its rattle tells you that somebody is coming.",
+  "women-and-men": "Put the early history in order, earliest first. Tap them in order. Then tap the check mark.",
+  "women-and-men.why": "The dates are about 1603, 1629, 1652 and soon after, and each ban changed who could act.",
+  "from-river-to-world": "Which came first? Put these in order. Tap them in order. Then tap the check mark.",
+  "from-river-to-world.why": "The dates are about 1603, 1629, after 1700, after 1868 and 2008.",
+  "one-entrance": "A hero enters: put the moments in order. Tap them in order. Then tap the check mark.",
+  "one-entrance.why": "The rings warn you, the walkway shows the actor close by, the pose is the peak, the shout answers it.",
+  "kabkind": "On which stage is this an agreed habit? Tap one. Then tap the check mark.",
+  "kabkind.k": "It shows openly that this is theater.",
+  "kabkind.r": "It hides that this is theater.",
+  "kabkind.b": "Both kinds of theater count on it.",
+  "kabread.i1": "Why? Tap one. Then tap the check mark.",
+  "kabread.i1.why": "The color follows the set: white in snow, blue by the sea.",
+  "kabread.i2": "What do you expect? Tap one. Then tap the check mark.",
+  "kabread.i2.why": "This lift is kept for ghosts and spirits.",
+  "kabread.i3": "What does it usually say? Tap one. Then tap the check mark.",
+  "kabread.i3.why": "Red stands for strength and right here.",
+  "kabread.i4": "What is the usual sense? Tap one. Then tap the check mark.",
+  "kabread.i4.why": "Blue is the cold side in this make-up.",
+  "kabread.i5": "What is going on? Tap one. Then tap the check mark.",
+  "kabread.i5.why": "Naritaya is the house name of the Ichikawa Danjuro line.",
+  "kabread.i6": "What is the mie for? Tap one. Then tap the check mark.",
+  "kabread.i6.why": "Time stops for a moment, as in a close-up.",
+  "kabread.i7": "What does the ban tell you about their acting? Tap one. Then tap the check mark.",
+  "kabread.i7.why": "The order spoke of public morals; women’s troupes were very popular.",
+  "kabread.i8": "What is this now? Tap one. Then tap the check mark.",
+  "kabread.i8.why": "The old ban is gone; women do perform kabuki in some other groups and schools.",
+  "kabread.i9": "What does he show instead? Tap one. Then tap the check mark.",
+  "kabread.i9.why": "It is a trained art, not a copy and not a joke.",
+  "kabread.i10": "What does the name carry? Tap one. Then tap the check mark.",
+  "kabread.i10.why": "Names go from one generation to the next.",
+  "kabread.i11": "What do you do? Tap one. Then tap the check mark.",
+  "kabread.i11.why": "The rings belong to the curtain of the walkway.",
+  "kabread.i12": "What does the audience do? Tap one. Then tap the check mark.",
+  "kabread.i12.why": "Black means that the person is not there.",
+  "kabread.i13": "What is wrong with that? Tap one. Then tap the check mark.",
+  "kabread.i13.why": "Looking natural is not what kabuki is after.",
+  "kabread.i14": "Which fact speaks against it? Tap one. Then tap the check mark.",
+  "kabread.i14.why": "Who acts, the stage and the plays all changed.",
+  "kabread.i15": "What can it stand for? Tap one. Then tap the check mark.",
+  "kabread.i15.why": "The music out of sight paints weather and places.",
+  "kabread.i16": "What has happened? Tap one. Then tap the check mark.",
+  "kabread.i16.why": "Hikinuki: the change itself is part of the show.",
+  "kabread.i17": "Why there? Tap one. Then tap the check mark.",
+  "kabread.i17.why": "The walkway is a second stage among the seats.",
+  "kabread.i18": "Can that be kabuki? Tap one. Then tap the check mark.",
+  "kabread.i18.why": "Kabuki makers have staged manga stories in recent years.",
+  "kabread.i19": "What does the audience enjoy? Tap one. Then tap the check mark.",
+  "kabread.i19.why": "The turning stage hides nothing.",
+  "kabread.i20": "What may it be? Tap one. Then tap the check mark.",
+  "kabread.i20.why": "Brown stands for beings that are not human.",
+  "kabread.i21": "When would it disturb? Tap one. Then tap the check mark.",
+  "kabread.i21.why": "The callers know the moments; newcomers watch first.",
+  "kabread.i22": "Who makes that sound? Tap one. Then tap the check mark.",
+  "kabread.i22.why": "Tsuke: two wooden blocks struck on a board.",
+  "kabread.i23": "What does it show you? Tap one. Then tap the check mark.",
+  "kabread.i23.why": "The curtain opens to the side, to the beat of clappers.",
+  "kabread.i24": "What shows its peak without sound? Tap one. Then tap the check mark.",
+  "kabread.i24.why": "The pose is made for the eye."
+ }
+}

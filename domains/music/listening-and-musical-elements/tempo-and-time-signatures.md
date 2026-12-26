@@ -23,58 +23,76 @@ status: draft
 # Identifying Meter
 
 ## Core Idea
-Meter is something you feel in your body before you understand it in your head. When you sway to a waltz, your body is moving in threes. When you march, your body is moving in twos or fours. When you feel a rolling, lilting pulse, you might be hearing groups of six. Identifying meter means learning to feel how beats are grouped and letting your body tell you whether the music moves in twos, threes, fours, or something more unusual.
+Tempo is how fast the beats come, often given in beats per minute (BPM). Meter is how beats are grouped: a strong beat, then weaker ones. A time signature writes the group down, so in 3/4 there are three quarter notes in a bar. In 6/8 the bar has six eighth notes, usually felt as two main beats of three. Tempo and meter are independent, and a waltz still counts 3 whether slow or fast.
 
 ## How It's Best Learned
-Move to music in different meters — sway to a waltz in 3, march to a piece in 4, rock side to side with a 6/8 jig. Conduct along with your hand: down-up for 2, down-out-up for 3, down-left-right-up for 4. Compare the same melody played in different meters and describe how the feel changes. Listen to music from different cultures and try to feel the grouping before counting it.
+You can do this alone or with any partner.
+
+1. Tap an even beat on the table, or watch a blinking metronome light.
+2. Make every third tap bigger: ONE two three. That is meter in 3.
+3. Make every fourth tap bigger. That is meter in 4.
+4. Keep the count and change the speed. The meter stays.
+5. Write 3/4 and draw three quarter notes, then two bars that fill up in other ways.
+6. Write 6/8 and group six eighth notes in two threes.
+
+Each step works by eye and hand alone: the size of the tap, a light, a drawing.
+
+If you are stuck, look for the strongest beat and count until the next one.
+
+Keep the volume so low that you can talk over it. Keep headphones low, or use none. Sing, do not shout.
 
 ## Common Misconceptions
-- Thinking meter is the same as speed — a waltz in 3 can be fast or slow, just as a march in 4 can be fast or slow.
-- Believing you have to count to identify meter — your body responds to meter naturally when you move with the music.
-- Confusing how beats are grouped with how many notes are played — meter is about the recurring pattern of emphasis, not the number of notes between beats.
+- “Faster means another meter.” Only the grouping makes the meter.
+- “4/4 means four bars.” It means four quarter notes in each bar.
+- “6/8 is the same as 3/4, as both hold six eighths.” The grouping differs: 3 + 3 or 2 + 2 + 2.
+- A meter can be felt, seen or tapped without reading a single note.
 
 ## Questions
 
 ```yaml
-- question: "You are swaying to a piece of music and your body naturally rocks in a pattern of ONE-two-three, ONE-two-three. What meter are you feeling?"
+- question: "A dancer steps strong, weak, weak, strong, weak, weak. Which time signature fits?"
   type: multiple-choice
-  options: ["2 — a march feel", "3 — a waltz feel", "4 — a common time feel", "6 — a compound feel"]
+  options: ["2/4", "3/4", "4/4", "5/4"]
   answer: 1
-  explanation: "When your body sways in groups of three with one strong beat followed by two lighter ones, you are feeling meter in 3 — the waltz pattern. The emphasis on every third beat creates the characteristic lilting, circular motion."
+  explanation: "From one strong step to the next you count 3, so three quarter notes fill a bar: 3/4. In 2/4 every second step would be strong, in 4/4 every fourth."
 
-- question: "A fast waltz and a slow march are in the same meter because they are both fast or slow."
+- question: "If a band plays the same waltz twice as fast, its meter is still 3."
+  type: true-false
+  answer: true
+  explanation: "Tempo and meter are two things. The beats come sooner, but there are still three in a group."
+
+- question: "A bar in 3/4 holds a half note. What is missing?"
+  type: multiple-choice
+  options: ["A quarter note", "An eighth note", "A half note", "Nothing at all"]
+  answer: 0
+  explanation: "A half note lasts two quarter beats. The bar has room for three, so one quarter note is missing."
+
+- question: "You must be able to read music to feel how its beats are grouped."
   type: true-false
   answer: false
-  explanation: "Speed (tempo) and meter are independent. A waltz is in 3 regardless of whether it is fast or slow. A march is in 2 or 4 regardless of tempo. Meter is about how beats are grouped, not how fast they go."
+  explanation: "You can tap, sway or watch a conductor, and count from one strong beat to the next."
 
-- question: "You hear a piece of music that makes you want to march — left-right-left-right with a strong emphasis every other step. What meter does this suggest?"
-  type: multiple-choice
-  options: ["Meter in 3", "Meter in 2", "Meter in 5", "No meter at all"]
-  answer: 1
-  explanation: "The marching feel with emphasis on every other step — strong-weak, strong-weak — is characteristic of meter in 2. Your body naturally locks into the alternating pattern of heavy and light steps."
-
-- question: "You have to be able to read music notation to feel what meter a piece is in."
-  type: true-false
-  answer: false
-  explanation: "Meter is a physical experience. Dancers, listeners, and musicians feel meter through their bodies long before they see it written as a time signature on paper. Clapping, swaying, conducting, and marching are all ways to identify meter without notation."
-
-- question: "Listen to (or imagine) a piece of music you know. Describe how your body wants to move and use that to identify the meter. Is it in 2, 3, 4, or something else?"
+- question: "Listen to, watch or imagine a piece of music you know. Describe how your body wants to move and use that to identify the meter. Is it in 2, 3, 4, or something else?"
   type: short-answer
-  answer: "Example: When I listen to a waltz like 'The Blue Danube,' my body wants to sway in circles — ONE-two-three, ONE-two-three. The strong beat comes every three beats, which tells me it is in 3. It feels completely different from a march, where my body wants to step left-right in even groups of 2 or 4."
-  explanation: "A good answer connects the physical experience of moving to music with the identification of meter, describing the pattern of strong and weak beats felt in the body."
+  answer: "Example: In the waltz “The Blue Danube” I want to sway: ONE, two, three, ONE, two, three. The strong beat comes back every three beats, so it is in 3. In a march I step left, right, left, right. That is in 2 or 4."
+  explanation: "Say where the strong beat comes back, and count from there to the next one."
 
 ```
 
 ## Explainer
 
-Before you ever learn what a time signature looks like on paper, you already know what meter feels like. Every time you tap your foot, nod your head, or sway to music, your body is responding to meter — the way beats are grouped into repeating patterns of strong and weak.
+Most music has a beat, a row of even pulses that you can tap. Tempo tells how many beats come in a minute. At 60 beats per minute there is one each second. At 120 there are two each second.
 
-**Meter in 2** feels like marching: LEFT-right, LEFT-right. One strong beat, one weak beat, repeating. Military marches, polkas, and many folk dances use this feel. Your body wants to move in straight lines — forward, back, side to side. The energy is direct and driving.
+Meter is the pattern of strong and weak beats. A march often groups them in 2. A waltz groups them in 3. Many pop songs group them in 4.
 
-**Meter in 3** feels like waltzing: ONE-two-three, ONE-two-three. One strong beat followed by two lighter beats, repeating. Your body wants to move in circles or arcs — the asymmetry of three beats creates a lilting, swooping quality that is impossible to replicate in any even-numbered meter. Waltzes, minuets, and many ballads live here.
+The time signature writes this down with two numbers, one above the other. The top number says how many. The bottom number says which note is counted: 4 means quarter notes, and 8 means eighth notes.
 
-**Meter in 4** is the most common feel in popular music: ONE-two-THREE-four, with beat 1 strongest and beat 3 moderately strong. It feels balanced and spacious — there is room for the music to breathe between the strong beats. Rock, pop, jazz, hip-hop, and most Western music defaults to this grouping. When you hear a standard drum beat with kick on 1 and 3, snare on 2 and 4, you are in 4.
+Here is one worked example. A piece has 8 bars in 3/4 at 90 beats per minute. How long does it last? First count the beats: 8 × 3 = 24 beats. Next find the length of one beat: 60 ÷ 90 is 2/3 of a second. Then multiply: 24 × 2/3 = 16 seconds. Now play it at 120 beats per minute. It lasts 12 seconds, and it is still in 3/4. The tempo changed, and the meter did not.
 
-**Compound meters** like 6/8 add another layer. Instead of six equal beats, you feel two main pulses, each divided into three — ONE-two-three-FOUR-five-six. The result is a rolling, lilting quality different from both straight 2 and straight 3. Irish jigs, many blues songs, and lullabies use this feel. Your body senses the two big pulses but also the triplet subdivision within each one.
+In 6/8 there are six eighth notes in a bar, usually felt as two main beats. In the same way, 9/8 usually has three main beats and 12/8 has four.
 
-The best way to develop your ear for meter is to **move first and think second**. Put on a piece of music, close your eyes, and let your body find the pattern. If you sway in circles, it is probably in 3. If you march, it is in 2 or 4. If it rolls and lilts, it might be compound. Your body is an instrument for feeling meter — trust what it tells you.
+The two ideas are easy to mix up, so ask two questions. Did the beats come sooner or later? Did the number in each group change?
+
+Some music has 5 or 7 beats in a group. Some has no steady beat at all. Neither one is wrong.
+
+You do not need to hear a meter to find it. Watch a conductor or a blinking light. Or lay a hand on a drum while somebody plays. Then count from one strong beat to the next.

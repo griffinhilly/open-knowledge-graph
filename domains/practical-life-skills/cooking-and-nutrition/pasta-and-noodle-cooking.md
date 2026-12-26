@@ -23,61 +23,89 @@ status: validated
 # Pasta and Noodle Cooking
 
 ## Core Idea
-Cooking pasta well depends on understanding starch: boiling hydrates and gelatinizes the starch granules on the pasta's surface, and the starchy cooking water that results is a crucial ingredient for finishing sauces. Al dente ("to the tooth") means the pasta is cooked through but retains a slight firmness at the center, which provides better texture and allows the pasta to absorb sauce during the final tossing step. Finishing pasta in the sauce — rather than draining it and ladling sauce on top — allows the starch on the pasta surface to bind with the sauce, creating a cohesive dish rather than noodles sitting in a puddle.
+Pasta is mostly starch, so in hot water it swells and gets soft. Stir it in the first minutes, so that it does not stick. Some starch goes into the water, and a splash of that cloudy water helps the sauce hold on. “Al dente” means cooked with a little bite left, but many people and dishes want it softer. Pouring off boiling water is a grown-up’s job.
 
 ## How It's Best Learned
-Cook pasta to different stages (two minutes under, at, and two minutes over the package time) and taste each to calibrate al dente. Practice reserving a cup of pasta water before draining, then toss the pasta in its sauce with splashes of that starchy water to build emulsion. Try the same sauce with spaghetti versus penne to understand how shape affects sauce cling.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. You can learn everything on this page at a table with paper.
+
+1. Read two packs, for example spaghetti and rice noodles. What do they ask for?
+2. Plan the times: how long in the water, and how long in the sauce?
+3. When a grown-up cooks pasta, taste a cooled piece two minutes early, on time and a little later. Which do you like?
+4. Look at the cup of pasta water when it is cold. What makes it cloudy?
+5. Write down what to do at the start (stir), before pouring (keep a cup) and after (into the sauce).
+
+The grown-up lifts, dips and pours. You stay away from pot and sink until the water is poured off.
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+If you are stuck, ask: where is the starch now: in the pasta, in the water or in the sauce?
 
 ## Common Misconceptions
-- Adding oil to pasta water prevents sticking — oil floats on water and coats the pasta, actually preventing sauce from adhering; stirring during the first two minutes of cooking is the real solution.
-- You need a huge pot of water — while sufficient water prevents temperature drops when pasta is added, the ratio matters less than people think; less water produces starchier, more sauce-friendly cooking liquid.
-- Rinsing cooked pasta is standard practice — rinsing washes away surface starch needed for sauce adhesion; it is only appropriate for cold pasta salads or certain Asian noodle dishes.
+- “Oil in the water stops sticking.” It floats. Stirring at the start helps.
+- “All pasta must be rinsed.” For hot pasta with sauce the starch stays on. For cold salads and many Asian noodles, rinsing is right.
+- “You need a huge pot.” Less water works too, if somebody stirs.
+- “A wilder boil is hotter.” It only makes more steam.
+- “Al dente is right for all noodles.” The dish and the eaters decide.
 
 ## Questions
 
 ```yaml
-- question: "A cook boils pasta to exactly al dente, drains it, then pours marinara sauce over it in a bowl and serves immediately. Compared to finishing the pasta in the sauce, what is most likely missing from the final dish?"
+- question: "The pack says 10 minutes. The pasta will cook in the sauce for the last 2. When does it leave the water?"
   type: multiple-choice
   options:
-    - "The pasta will be undercooked because al dente requires additional time in the sauce to fully gelatinize"
-    - "The pasta and sauce won't bind — the surface starch won't emulsify into the sauce, leaving noodles sitting in a pool of liquid rather than coated with it"
-    - "The dish will taste fine but look worse because the pasta won't absorb color from the sauce"
-    - "Nothing is missing — draining and plating is the traditional Italian method for all pasta dishes"
-  answer: 1
-  explanation: "The finishing step — tossing pasta in hot sauce in the pan — is what causes the surface starch on the pasta to interact with the sauce and bind them together into a cohesive coating. Without this step, you get noodles and sauce sitting separately in a bowl rather than a unified dish. Pouring sauce over drained pasta does not achieve the same emulsification. This is why the pasta water (with its dissolved starch) is also important: a splash added to the pan helps emulsify the fat and water in the sauce into a glossy, clingy coating."
+    - "after 6 minutes"
+    - "after 10 minutes"
+    - "after 8 minutes"
+    - "after 12 minutes"
+  answer: 2
+  explanation: "10 − 2 = 8. The hot sauce cooks it on. After 10 or 12 minutes in the water it would get too soft in the sauce."
 
-- question: "Why does adding oil to pasta cooking water — a common practice meant to prevent sticking — actually harm the final dish?"
+- question: "Why does oil in the water do so little against sticking?"
   type: multiple-choice
   options:
-    - "Oil raises the water temperature above 100°C, which overcooks the pasta's exterior"
-    - "Oil floats on water and coats the pasta surface as it drains, preventing the sauce from adhering to the starch layer"
-    - "Oil causes the pasta to absorb too much water, making it mushy"
-    - "Oil neutralizes the salinity of the water, reducing flavor absorption"
+    - "It cools the water."
+    - "It floats on top."
+    - "It turns into starch."
+    - "It boils away."
   answer: 1
-  explanation: "Oil and water don't mix — oil floats. As pasta is drained through a colander, the floating oil coats the pasta strands, creating a slick barrier between the pasta surface and any sauce applied later. The starchy surface that would otherwise grip and bind the sauce is sealed off. The actual solution for preventing sticking is stirring the pasta during the first two minutes of cooking, before the surface starch has gelatinized and pieces are most likely to clump. Once that starch firms, sticking stops naturally without oil."
+  explanation: "The pasta lies below it. When the water is poured off, some oil can coat the pasta, and sauce may hold less well. Stirring in the first minutes helps."
 
-- question: "Rinsing pasta with cold water after draining is a standard practice that removes excess starch and improves texture."
-  type: true-false
-  answer: false
-  explanation: "Rinsing removes the surface starch that is essential for sauce adhesion. That starchy coating is what allows pasta and sauce to bind into a cohesive dish when tossed together. Rinsing produces slippery noodles that sauce slides off of, rather than noodles coated in it. Rinsing is only appropriate in specific cases: cold pasta salads (where you want to stop cooking and prevent clumping) or certain Asian noodle dishes with oil-based preparations. For any pasta dish where the goal is sauce adhesion, rinsing is actively counterproductive."
-
-- question: "Pasta water becomes cloudy and slightly thick during cooking because starch leaches from the pasta into the water."
+- question: "Cold noodle salads and many Asian noodle dishes are a good reason to rinse noodles."
   type: true-false
   answer: true
-  explanation: "As pasta boils, starch on its surface dissolves into the cooking water, turning it milky and viscous. This starchy water is a valuable emulsifying agent: when added to the pan during the finishing step, it helps fat (olive oil, butter, rendered guanciale) combine with the water-based sauce into a smooth, glossy emulsion rather than separating into greasy puddles. This is why the instruction to reserve pasta water before draining is so important — once drained, you cannot recover it, but its starch content makes it far more useful for sauce finishing than plain water."
+  explanation: "The rinse takes loose starch away and stops the cooking. Hot pasta with sauce is not rinsed: there the starch helps."
 
-- question: "Explain why pasta should be finished in the sauce rather than drained, plated, and then sauced. What does the finishing step accomplish?"
+- question: "Pasta water gets cloudy because starch comes out of the pasta."
+  type: true-false
+  answer: true
+  explanation: "That starch helps oil, cheese and water to hold together in a sauce. So cooks keep a cup of it."
+
+- question: "Two cooks have the same pasta and the same sauce. One pours the sauce on top. The other lets both cook together for a minute. What is different on the plate?"
   type: short-answer
-  answer: "Finishing pasta in the sauce accomplishes two things. First, the hot sauce continues cooking the pasta slightly — if you've pulled it out al dente (still slightly firm), the finishing step brings it to the right final texture without overcooking it. Second, and more importantly, tossing pasta in the sauce allows the starchy coating on the pasta surface to interact with the sauce's fats and liquids, creating an emulsion that binds pasta and sauce together into a cohesive coating. Splashing in reserved pasta water (which is starchy from the cooking process) during this step accelerates the emulsification. The result is pasta coated with sauce rather than pasta sitting in a pool of it."
-  explanation: "The distinction between 'noodles coated in sauce' and 'noodles sitting in sauce' is entirely about this finishing step. It's also why restaurants can produce pasta that looks fundamentally different from the same dish made at home without this technique — the finishing step is what professionals do that home cooks often skip."
+  answer: "In the second pan the starch mixes with the sauce, and the pasta takes some of it up. So the sauce holds on. In the first, more of it runs down to the plate."
+  explanation: "Both can be eaten with pleasure. It is a trick, not a law."
 ```
 
 ## Explainer
 
-You know from boiling and simmering that water at a rolling boil holds at exactly 100°C regardless of how high you turn the heat — extra energy converts water to steam rather than raising temperature. With pasta, the reason you want a vigorous, rolling boil is mechanical: the churning water keeps individual pieces moving and separated, preventing them from clumping together in the critical first two minutes before surface starch **gelatinizes** (absorbs water and swells into a gel). Once that surface starch cooks and firms, individual pieces stop sticking to each other even as the boil settles.
+What happens to pasta in hot water?
 
-The concept of **al dente** — "to the tooth" in Italian — describes the texture target: fully cooked through with no raw flour taste, but with a slight firmness at the center when you bite through. This is a technical requirement, not just a preference. Pasta continues cooking when tossed in hot sauce. If you've already cooked it to fully soft, it overcooks during the finishing step and turns mushy. If you simply drain and plate without finishing in the sauce, you miss the step that binds pasta and sauce into a cohesive dish — you get noodles sitting next to sauce rather than noodles coated in it.
+Pasta is mostly starch, the stuff that flour and potatoes are full of. In hot water it takes up water, swells and gets sticky outside. So it is stirred in the first two minutes.
 
-**Pasta water** is the secret ingredient most beginners discard. As pasta boils, starch leaches from its surface into the water, turning it milky and slightly thick. This starchy water is an emulsifier: it helps fat (from olive oil, butter, or rendered guanciale) combine with the water in the sauce into a smooth, clingy coating rather than separating into greasy puddles. A splash added to the pan while tossing pasta and sauce creates the glossy, cohesive finish that seems difficult to replicate at home. Always reserve at least a cup before draining — you can add it back, but you can't un-drain it.
+A real boil keeps the pieces moving. Boiling water stays at one heat, however high the burner is. High in the mountains it boils at a lower heat, so pasta takes longer.
 
-Different pasta shapes aren't interchangeable — the physical geometry determines how sauce clings. **Ridged and tubular shapes** like rigatoni and penne trap chunky pieces in their cavities and provide mechanical grip for thick meat sauces. **Long, thin shapes** like spaghetti and linguine work with oil-based, light tomato, or seafood sauces that coat as you twirl. **Broad, flat shapes** like pappardelle or lasagna sheets handle rich, heavy sauces that would overwhelm thin noodles. This is why traditional cooking treats shape-sauce pairing as a rule: the goal is that each bite delivers a balanced ratio of pasta to sauce, and shape determines whether that's achievable.
+When is it done? The pack tells when to test. You bite a cooled piece. A chalky dot in the middle means not yet. “Al dente,” Italian for “to the tooth,” means a little bite. Softer is fine too.
+
+**One example from start to end.** The pack says 11 minutes for penne. A tomato sauce is ready in the pan. The grown-up stirs the pasta at the start. At minute 9 they dip out a cup of cloudy water and take the penne out. It cooks in the sauce for 2 minutes. The sauce gets dry, so a splash from the cup goes in. Now it is glossy and holds on. You called out the minutes.
+
+The cloudy water helps because it carries starch. The starch helps sauce and pasta hold together. That is why the cup is kept before the rest goes down the drain. Oil in the pot would not help. It floats on top, and some of it can coat the drained pasta.
+
+Not all noodles are treated like that. Cold salads are rinsed. Thin rice noodles soak as the pack says. Ramen, a Japanese noodle soup, is eaten soon.
+
+Why not rinse the penne? The rinse would take the starch off the outside, and the sauce needs it there.
+
+Timing is the other half. A sauce can often wait a few minutes on low heat, but pasta goes on swelling. So a good plan starts at the end. Write the minute for the table. Count back to when the pasta goes in, and when the water goes on.
+
+For a guest who eats no gluten, use a clean pot, fresh water and a clean strainer.
+
+Leftovers go into the cold within 2 hours, or 1 hour above 90°F.

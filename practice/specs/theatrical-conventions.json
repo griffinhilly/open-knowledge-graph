@@ -1,0 +1,953 @@
+{
+ "topic": "theatrical-conventions",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: convention, stage direction, aside, soliloquy, monologue, chorus, dramatic irony, suspension of disbelief",
+  "def": "a convention is an unspoken agreement between stage and audience: we do this, and you take it as that",
+  "diff": "a stage direction tells the actors what to do; an event belongs to the story; a convention tells the audience how to take it",
+  "change": "conventions differ by time and place and can be learned, bent or broken",
+  "real": "realist theater has conventions too",
+  "solo": "a soliloquy: alone, thinking aloud; whether it is said to the audience or to oneself is a choice of the production"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells a convention from a stage direction and from an event"
+  },
+  "term": {
+   "claim": "recognize",
+   "does": "names a convention"
+  },
+  "hear": {
+   "claim": "explain",
+   "does": "works out who hears a line"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "invents a convention that an audience can read"
+  }
+ },
+ "errors": {
+  "takes-an-order-for-a-custom": {
+   "looks": "takes a written instruction for a custom",
+   "suggests": "both shape what you see",
+   "next": "ask: does it hold for this play only?"
+  },
+  "takes-the-story-for-the-rule": {
+   "looks": "mixes up the story and the way it is shown",
+   "suggests": "may stay inside the story",
+   "next": "ask: does it happen to the characters, or between stage and audience?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses a neighbor of the right one",
+   "suggests": "may know the family but not the difference",
+   "next": "say in one sentence what sets the two apart"
+  },
+  "mixes-up-who-hears": {
+   "looks": "mixes up who can hear the line",
+   "suggests": "may think of the actors, not of the characters",
+   "next": "ask of each character: do they react to it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-kind-of-thing-is-it",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "thkind",
+    "groups": {
+     "c": "a convention",
+     "d": "a stage direction",
+     "e": "an event in the story"
+    },
+    "items": [
+     {
+      "t": "A character speaks aside, and the others on stage do not hear it.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The light goes out and on again: it is the next day.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "One tree in a pot stands for a forest.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "People in a musical begin to sing, and nobody is surprised.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "Two chairs side by side are a car.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "All speak English, though the play is set in Rome.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "A blue cloth moved up and down is the sea.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "Somebody says “This is the forest”, and the bare stage is one.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The room on stage has only three walls.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "An actor puts on another hat and is somebody else.",
+      "g": "c",
+      "e": {
+       "d": "takes-the-story-for-the-rule",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "(Exit left.)",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "(She puts the letter on the table.)",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "“Lights up slowly on the kitchen.”",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The script tells the actor to limp.",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "Under the title it says: the stage stays dark for ten seconds.",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The page asks the crew for thunder, far away.",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "“A knock at the door, off stage.”",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "(Reads the note twice, then folds it.)",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "A note in the margin tells both to sit down during the song.",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The actor is told to wait before the last word.",
+      "g": "d",
+      "e": {
+       "c": "takes-an-order-for-a-custom",
+       "e": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The nurse finds out who wrote the letter.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "“I wrote the letter!” the nurse cries, and the king hears it.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The king gives away his land.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The ship is lost in the storm.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "“Open the gate!” calls the queen, and the guard obeys.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "Two friends make peace again.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The baker’s shop is sold.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The queen learns that her son is alive.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The town forgets the old promise.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     },
+     {
+      "t": "The twins are taken for each other.",
+      "g": "e",
+      "e": {
+       "c": "takes-the-story-for-the-rule",
+       "d": "takes-the-story-for-the-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "name-the-convention",
+   "can": "term",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "th",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "a short remark that the audience hears and the others on stage do not",
+      "a": "aside",
+      "near": [
+       "soliloquy",
+       "dialogue"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "somebody alone on stage thinks aloud",
+      "a": "soliloquy",
+      "near": [
+       "aside",
+       "dialogue"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "one person speaks for a long time, and others may listen",
+      "a": "monologue",
+      "near": [
+       "soliloquy",
+       "chorus"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "two or more people talk with each other",
+      "a": "dialogue",
+      "near": [
+       "monologue",
+       "aside"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "a group that comments on the action, often as one voice",
+      "a": "chorus",
+      "near": [
+       "narrator",
+       "curtain call"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "one person tells the audience parts of the story",
+      "a": "narrator",
+      "near": [
+       "chorus",
+       "prologue"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "the audience knows more than the person on stage",
+      "a": "dramatic irony",
+      "near": [
+       "foreshadowing",
+       "flashback"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "we go along with the play although we know better",
+      "a": "suspension of disbelief",
+      "near": [
+       "dramatic irony",
+       "disguise"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "all stop moving at once and form a picture",
+      "a": "tableau",
+      "near": [
+       "blackout",
+       "mime"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "all the light goes off at a stroke",
+      "a": "blackout",
+      "near": [
+       "curtain call",
+       "tableau"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "a story told with the body, without words",
+      "a": "mime",
+      "near": [
+       "tableau",
+       "monologue"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "the actors come back at the end and bow",
+      "a": "curtain call",
+      "near": [
+       "blackout",
+       "epilogue"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "one actor plays several people",
+      "a": "doubling of roles",
+      "near": [
+       "disguise",
+       "chorus"
+      ],
+      "w": "p13"
+     },
+     {
+      "q": "the scene jumps back to an earlier time",
+      "a": "flashback",
+      "near": [
+       "foreshadowing",
+       "epilogue"
+      ],
+      "w": "p14"
+     },
+     {
+      "q": "a small sign early on points to what will come",
+      "a": "foreshadowing",
+      "near": [
+       "flashback",
+       "dramatic irony"
+      ],
+      "w": "p15"
+     },
+     {
+      "q": "a speech before the play begins",
+      "a": "prologue",
+      "near": [
+       "epilogue",
+       "monologue"
+      ],
+      "w": "p16"
+     },
+     {
+      "q": "a speech after the play has ended",
+      "a": "epilogue",
+      "near": [
+       "prologue",
+       "curtain call"
+      ],
+      "w": "p17"
+     },
+     {
+      "q": "a person in the play dresses up as someone else",
+      "a": "disguise",
+      "near": [
+       "doubling of roles",
+       "mime"
+      ],
+      "w": "p18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-hears-it",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hear",
+    "items": [
+     {
+      "id": "i1",
+      "a": "the audience",
+      "no": {
+       "Tomas": "mixes-up-who-hears",
+       "nobody at all": "mixes-up-who-hears"
+      },
+      "show": "Mara is alone on the stage and speaks thoughts aloud. Tomas waits off stage."
+     },
+     {
+      "id": "i2",
+      "a": "Tomas, Edda and the audience",
+      "no": {
+       "Edda and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Tomas hides behind the curtain. Mara reads the secret letter aloud to Edda."
+     },
+     {
+      "id": "i3",
+      "a": "Tomas",
+      "no": {
+       "the audience": "mixes-up-who-hears",
+       "Mara": "mixes-up-who-hears"
+      },
+      "show": "The audience has seen Mara swap the letters. Tomas opens the wrong one and thanks Mara."
+     },
+     {
+      "id": "i4",
+      "a": "only the audience",
+      "no": {
+       "Ben": "mixes-up-who-hears",
+       "Ben and the audience": "mixes-up-who-hears"
+      },
+      "show": "Ilya and Ben talk. Ilya, aside: “He must not find the key.”"
+     },
+     {
+      "id": "i5",
+      "a": "Ben and the audience",
+      "no": {
+       "Ben, Nuri and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Ilya, to Ben, quietly: “Meet me at six.” Nuri stands far away at the window."
+     },
+     {
+      "id": "i6",
+      "a": "Ben, Nuri and the audience",
+      "no": {
+       "Nuri and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Ben hides behind the curtain. Ilya reads the secret letter aloud to Nuri."
+     },
+     {
+      "id": "i7",
+      "a": "only the audience",
+      "no": {
+       "Ilya and Ben": "mixes-up-who-hears",
+       "everyone on stage and in the seats": "mixes-up-who-hears"
+      },
+      "show": "A narrator says to the audience: “Ten years went by.” Ilya and Ben sit at the table."
+     },
+     {
+      "id": "i8",
+      "a": "the audience",
+      "no": {
+       "Karl": "mixes-up-who-hears",
+       "nobody at all": "mixes-up-who-hears"
+      },
+      "show": "Rosa is alone on the stage and speaks thoughts aloud. Karl waits off stage."
+     },
+     {
+      "id": "i9",
+      "a": "Karl",
+      "no": {
+       "the audience": "mixes-up-who-hears",
+       "Rosa": "mixes-up-who-hears"
+      },
+      "show": "The audience has seen Rosa swap the letters. Karl opens the wrong one and thanks Rosa."
+     },
+     {
+      "id": "i10",
+      "a": "only the audience",
+      "no": {
+       "Rosa and Karl": "mixes-up-who-hears",
+       "everyone on stage and in the seats": "mixes-up-who-hears"
+      },
+      "show": "A narrator says to the audience: “Ten years went by.” Rosa and Karl sit at the table."
+     },
+     {
+      "id": "i11",
+      "a": "only the audience",
+      "no": {
+       "Jan": "mixes-up-who-hears",
+       "Jan and the audience": "mixes-up-who-hears"
+      },
+      "show": "Odile and Jan talk. Odile, aside: “He must not find the key.”"
+     },
+     {
+      "id": "i12",
+      "a": "the audience",
+      "no": {
+       "Jan": "mixes-up-who-hears",
+       "nobody at all": "mixes-up-who-hears"
+      },
+      "show": "Odile is alone on the stage and speaks thoughts aloud. Jan waits off stage."
+     },
+     {
+      "id": "i13",
+      "a": "Jan",
+      "no": {
+       "the audience": "mixes-up-who-hears",
+       "Odile": "mixes-up-who-hears"
+      },
+      "show": "The audience has seen Odile swap the letters. Jan opens the wrong one and thanks Odile."
+     },
+     {
+      "id": "i14",
+      "a": "only the audience",
+      "no": {
+       "Selma": "mixes-up-who-hears",
+       "Selma and the audience": "mixes-up-who-hears"
+      },
+      "show": "Hugo and Selma talk. Hugo, aside: “She must not find the key.”"
+     },
+     {
+      "id": "i15",
+      "a": "Selma and the audience",
+      "no": {
+       "Selma, Yusuf and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Hugo, to Selma, quietly: “Meet me at six.” Yusuf stands far away at the window."
+     },
+     {
+      "id": "i16",
+      "a": "Selma, Yusuf and the audience",
+      "no": {
+       "Yusuf and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Selma hides behind the curtain. Hugo reads the secret letter aloud to Yusuf."
+     },
+     {
+      "id": "i17",
+      "a": "only the audience",
+      "no": {
+       "Hugo and Selma": "mixes-up-who-hears",
+       "everyone on stage and in the seats": "mixes-up-who-hears"
+      },
+      "show": "A narrator says to the audience: “Ten years went by.” Hugo and Selma sit at the table."
+     },
+     {
+      "id": "i18",
+      "a": "the audience",
+      "no": {
+       "Marco": "mixes-up-who-hears",
+       "nobody at all": "mixes-up-who-hears"
+      },
+      "show": "Lena is alone on the stage and speaks thoughts aloud. Marco waits off stage."
+     },
+     {
+      "id": "i19",
+      "a": "Marco and the audience",
+      "no": {
+       "Marco, Aiko and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Lena, to Marco, quietly: “Meet me at six.” Aiko stands far away at the window."
+     },
+     {
+      "id": "i20",
+      "a": "Marco",
+      "no": {
+       "the audience": "mixes-up-who-hears",
+       "Lena": "mixes-up-who-hears"
+      },
+      "show": "The audience has seen Lena swap the letters. Marco opens the wrong one and thanks Lena."
+     },
+     {
+      "id": "i21",
+      "a": "only Mara",
+      "no": {
+       "Mara and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Mara reads a note without a sound and burns it. We never see the words."
+     },
+     {
+      "id": "i22",
+      "a": "Ilya and Ben",
+      "no": {
+       "Ilya, Ben and the audience": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Ilya whispers to Ben, and we hear no word of it. Ben laughs."
+     },
+     {
+      "id": "i23",
+      "a": "Rosa and Karl",
+      "no": {
+       "only the audience": "mixes-up-who-hears",
+       "everyone on stage and in the seats": "mixes-up-who-hears"
+      },
+      "show": "Rosa is on the phone with Karl, who is not on the stage. We hear only what Rosa says."
+     },
+     {
+      "id": "i24",
+      "a": "only the audience",
+      "no": {
+       "the person who lives there": "mixes-up-who-hears",
+       "nobody at all": "mixes-up-who-hears"
+      },
+      "show": "The room on the stage is empty. A letter slides in under the door."
+     },
+     {
+      "id": "i25",
+      "a": "Selma and the audience",
+      "no": {
+       "only the audience": "mixes-up-who-hears",
+       "Hugo, Selma and the audience": "mixes-up-who-hears"
+      },
+      "show": "Yusuf talks in his sleep and names the thief. Selma sits by the bed. Hugo is out."
+     },
+     {
+      "id": "i26",
+      "a": "only Aiko",
+      "no": {
+       "Aiko and the audience": "mixes-up-who-hears",
+       "nobody at all": "mixes-up-who-hears"
+      },
+      "show": "Aiko looks out of the window and sees who is coming. She tells nobody, and we cannot see out."
+     },
+     {
+      "id": "i27",
+      "a": "only the audience",
+      "no": {
+       "the sailors": "mixes-up-who-hears",
+       "the sailors and the audience": "mixes-up-who-hears"
+      },
+      "show": "A chorus warns the audience of a storm. The sailors sing and pack their bags."
+     },
+     {
+      "id": "i28",
+      "a": "Jan",
+      "no": {
+       "the audience": "mixes-up-who-hears",
+       "Jan and the audience": "mixes-up-who-hears"
+      },
+      "show": "Odile told us her plan and put on a false beard. Jan greets her as a stranger."
+     },
+     {
+      "id": "i29",
+      "a": "only the detective",
+      "no": {
+       "the audience": "mixes-up-who-hears",
+       "everyone on stage and in the seats": "mixes-up-who-hears"
+      },
+      "show": "The detective says: “Now I know who it was”, and names nobody. The scene ends."
+     },
+     {
+      "id": "i30",
+      "a": "the crowd and the audience",
+      "no": {
+       "only the crowd": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "The king speaks from a balcony to a full square."
+     },
+     {
+      "id": "i31",
+      "a": "Lena and the audience",
+      "no": {
+       "only Lena": "mixes-up-who-hears",
+       "nobody at all": "mixes-up-who-hears"
+      },
+      "show": "Two voices quarrel behind a door. Lena on the stairs catches each word, and so do we."
+     },
+     {
+      "id": "i32",
+      "a": "only Marco",
+      "no": {
+       "Marco and Lena": "mixes-up-who-hears",
+       "only the audience": "mixes-up-who-hears"
+      },
+      "show": "Marco writes a letter, seals it and hands it to Lena. Nobody reads it aloud."
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-storm-from-nearly-nothing",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "a storm at sea",
+      "t": "a table and a cloth"
+     },
+     {
+      "e": "ten years go by",
+      "t": "one chair and a hat"
+     },
+     {
+      "e": "a crowded market",
+      "t": "two people, or two paper figures, and a bag"
+     },
+     {
+      "e": "a dream begins",
+      "t": "a lamp and a sheet of paper"
+     }
+    ]
+   },
+   "materials": "{t}; paper; a watcher if you like, or a phone to film yourself",
+   "setup": "show this: {e} | with only this: {t}",
+   "ask": "write the agreement in one sentence: when we do ..., it means ... | show it once without a word of explanation | ask the watcher what they saw, or look at your film after an hour | show it a second time later in a short scene of six lines; now it should be read at once | break your own convention once on purpose: what happens? | write which sign did the most work",
+   "watch": [
+    {
+     "see": "the watcher sees something else",
+     "means": "the sign is not clear yet",
+     "next": "change one thing, such as speed or height"
+    },
+    {
+     "see": "you explain it in words",
+     "means": "then it is a narrator, which is also a convention",
+     "next": "try it once without"
+    },
+    {
+     "see": "the sign means two things",
+     "means": "an agreement needs one meaning",
+     "next": "choose another sign for the second"
+    },
+    {
+     "see": "it looks childish to you",
+     "means": "big theaters use a cloth for the sea too",
+     "next": "do it seriously and slowly"
+    }
+   ],
+   "safety": "stand on the floor, not on the table or chair; cloth away from necks, lamps and flames"
+  }
+ ],
+ "left_out": {
+  "rules of one school as rules of theater": "each named with its time and place"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Soliloquy",
+  "https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece",
+  "https://en.wikipedia.org/wiki/Fourth_wall"
+ ],
+ "lines": {
+  "thkind": "what is this: a convention, a stage direction or an event in the story?",
+  "thkind.c": "an agreement about how the audience takes it",
+  "thkind.d": "the script tells the actors or the crew what to do",
+  "thkind.e": "it happens to the people in the play",
+  "th": "what is this called?",
+  "th.flip": "which description fits this term?",
+  "th.why": "the term names just this",
+  "th.p1": "only we are let in",
+  "th.p2": "alone is the point",
+  "th.p3": "it differs from a soliloquy: others may be there",
+  "th.p4": "lines go back and forth",
+  "th.p5": "known from ancient Greek plays",
+  "th.p6": "stands between story and audience",
+  "th.p7": "we know, they do not",
+  "th.p8": "the audience’s half of the agreement",
+  "th.p9": "a living picture",
+  "th.p10": "often the end of a scene",
+  "th.p11": "the wall is not there, yet we see it",
+  "th.p12": "the parts are laid down",
+  "th.p13": "another hat, another person",
+  "th.p14": "light or music often marks the jump",
+  "th.p15": "you often notice it only later",
+  "th.p16": "pro: before",
+  "th.p17": "epi: added on",
+  "th.p18": "the others are fooled and we are not",
+  "hear.i1": "who learns these thoughts?",
+  "hear.i1.why": "a soliloquy lets us in; nobody else is there",
+  "hear.i2": "who hears Mara read it?",
+  "hear.i2.why": "the listener in hiding hears it, and we know that",
+  "hear.i3": "who does not know about the swap?",
+  "hear.i3.why": "dramatic irony: we know more than the person on stage",
+  "hear.i4": "who hears the sentence about the key?",
+  "hear.i4.why": "an aside is for the audience",
+  "hear.i5": "who hears it?",
+  "hear.i5.why": "a stage whisper reaches the person meant, and us",
+  "hear.i6": "who hears Ilya read it?",
+  "hear.i6.why": "the listener in hiding hears it, and we know that",
+  "hear.i7": "who hears the narrator?",
+  "hear.i7.why": "the narrator stands outside the story here",
+  "hear.i8": "who learns these thoughts?",
+  "hear.i8.why": "a soliloquy lets us in; nobody else is there",
+  "hear.i9": "who does not know about the swap?",
+  "hear.i9.why": "dramatic irony: we know more than the person on stage",
+  "hear.i10": "who hears the narrator?",
+  "hear.i10.why": "the narrator stands outside the story here",
+  "hear.i11": "who hears the sentence about the key?",
+  "hear.i11.why": "an aside is for the audience",
+  "hear.i12": "who learns these thoughts?",
+  "hear.i12.why": "a soliloquy lets us in; nobody else is there",
+  "hear.i13": "who does not know about the swap?",
+  "hear.i13.why": "dramatic irony: we know more than the person on stage",
+  "hear.i14": "who hears the sentence about the key?",
+  "hear.i14.why": "an aside is for the audience",
+  "hear.i15": "who hears it?",
+  "hear.i15.why": "a stage whisper reaches the person meant, and us",
+  "hear.i16": "who hears Hugo read it?",
+  "hear.i16.why": "the listener in hiding hears it, and we know that",
+  "hear.i17": "who hears the narrator?",
+  "hear.i17.why": "the narrator stands outside the story here",
+  "hear.i18": "who learns these thoughts?",
+  "hear.i18.why": "a soliloquy lets us in; nobody else is there",
+  "hear.i19": "who hears it?",
+  "hear.i19.why": "a stage whisper reaches the person meant, and us",
+  "hear.i20": "who does not know about the swap?",
+  "hear.i20.why": "dramatic irony: we know more than the person on stage",
+  "hear.i21": "who knows what it said?",
+  "hear.i21.why": "no one reads it aloud or shows it, so we are left out too",
+  "hear.i22": "who knows what was said?",
+  "hear.i22.why": "the play keeps this secret from us",
+  "hear.i23": "who hears both sides of the talk?",
+  "hear.i23.why": "we hear one side and must guess the other",
+  "hear.i24": "who has seen it arrive?",
+  "hear.i24.why": "no character is there, but we are",
+  "hear.i25": "who has heard the name?",
+  "hear.i25.why": "Selma is awake and near, and we hear it too",
+  "hear.i26": "who knows who is coming?",
+  "hear.i26.why": "we see her look, not what she sees",
+  "hear.i27": "who has been warned?",
+  "hear.i27.why": "the sailors do not react, so they have not heard it",
+  "hear.i28": "who is fooled?",
+  "hear.i28.why": "we know the plan, and Jan does not",
+  "hear.i29": "who knows the name now?",
+  "hear.i29.why": "the name was not spoken, so we must wait",
+  "hear.i30": "who hears him?",
+  "hear.i30.why": "the speech is meant for the crowd, and we hear all of it",
+  "hear.i31": "who listens in?",
+  "hear.i31.why": "she can hear it where she stands, and so can we",
+  "hear.i32": "who knows what is in it?",
+  "hear.i32.why": "the letter is still closed, and we have not seen it"
+ }
+}

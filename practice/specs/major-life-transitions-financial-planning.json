@@ -1,0 +1,1464 @@
+{
+ "topic": "major-life-transitions-financial-planning",
+ "learner": "self",
+ "understand": {
+  "idea": "a large change in life touches several money matters at once",
+  "six": "six places to look: income, costs, insurance, names on forms, taxes, papers",
+  "order": "some things have a date and come first; others can wait",
+  "dates": "US: after a birth, a wedding, a move or lost cover there is a special time to choose health insurance: usually 60 days in the marketplace, at least 30 days with a job plan",
+  "two": "good news costs money too, and a hard change may ask for help first and for plans later"
+ },
+ "can": {
+  "touch": {
+   "claim": "recognize",
+   "does": "names the place that a sentence belongs to"
+  },
+  "first": {
+   "claim": "explain",
+   "does": "tells what has a date from what can wait"
+  },
+  "new": {
+   "claim": "produce",
+   "does": "works out the month before and after a change"
+  },
+  "gap": {
+   "claim": "explain",
+   "does": "finds what was overlooked"
+  },
+  "list": {
+   "claim": "transfer",
+   "does": "makes a checklist for an invented change"
+  }
+ },
+ "errors": {
+  "whichplacechan-as-c": {
+   "looks": "puts something else under \"income and costs\"",
+   "suggests": "may see money in everything",
+   "next": "does the monthly sum change?"
+  },
+  "whichplacechan-as-i": {
+   "looks": "puts something else under \"insurance\"",
+   "suggests": "may think of protection with every change",
+   "next": "who or what is covered?"
+  },
+  "whichplacechan-as-f": {
+   "looks": "puts something else under \"names and papers\"",
+   "suggests": "may think one change changes all papers",
+   "next": "which name or address stands there?"
+  },
+  "nowsoonorlater-as-a": {
+   "looks": "puts something else under \"now: there is a date, or somebody is without cover\"",
+   "suggests": "may feel that all of it is urgent",
+   "next": "what happens if it waits two months?"
+  },
+  "nowsoonorlater-as-b": {
+   "looks": "puts something else under \"soon: this month is fine\"",
+   "suggests": "may take a monthly thing for an emergency",
+   "next": "does it get worse each day, or only a little each month?"
+  },
+  "nowsoonorlater-as-c": {
+   "looks": "puts something else under \"later: it can wait\"",
+   "suggests": "may think that all of it can wait",
+   "next": "would anybody be harmed if it waited half a year?"
+  },
+  "forgets-the-cost-side": {
+   "looks": "looks at the income only",
+   "suggests": "a new wage draws the eye",
+   "next": "which costs change too?"
+  },
+  "forgets-the-income-side": {
+   "looks": "looks at the costs only",
+   "suggests": "may have read half of the change",
+   "next": "what comes in now?"
+  },
+  "gives-the-old-month": {
+   "looks": "gives the month before the change",
+   "suggests": "may have stopped early",
+   "next": "work out the new month"
+  },
+  "wrong-direction": {
+   "looks": "adds where it should take away",
+   "suggests": "may have lost the direction",
+   "next": "which sums add, and which take away?"
+  },
+  "one-time-monthly": {
+   "looks": "counts a one-time cost each month",
+   "suggests": "may have read past the months",
+   "next": "what comes once, and what comes each month?"
+  },
+  "sees-one-thing-only": {
+   "looks": "thinks of one place only",
+   "suggests": "the loudest change hides the others",
+   "next": "go through all six places"
+  },
+  "thinks-it-goes-by-itself": {
+   "looks": "believes papers change by themselves",
+   "suggests": "may think offices know everything",
+   "next": "who would tell them?"
+  },
+  "waits-for-calm": {
+   "looks": "puts off what has a date",
+   "suggests": "a change is tiring",
+   "next": "which line has a date?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-place-changes",
+   "can": "touch",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichplacechan",
+    "groups": {
+     "c": "income and costs",
+     "i": "insurance",
+     "f": "names and papers"
+    },
+    "items": [
+     {
+      "t": "The rent in the new town is 200 dollars higher.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The new job pays every two weeks and no longer once a month.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "Diapers and daycare are new lines on the list.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "From May on two people share one kitchen and one electric bill.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The pension is a third lower than the wage was.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The way to work now costs 90 dollars a month.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "One of two pays stops for half a year.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The last payment for the car was in June; 180 dollars a month are free.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "In the new home the heating bill is 40 dollars higher.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "He now works 30 hours a week and no longer 40.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "A second pay of 600 dollars a month comes in now.",
+      "g": "c",
+      "e": {
+       "i": "whichplacechan-as-i",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The old job covered the doctor; the new one begins to do so in two months.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The house now stands near a river that floods.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "A baby was born and is not yet on anybody's plan.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "Their daughter now drives the family car.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The couple bought a home; the renters policy runs on.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "He gave up the car, but the policy is still paid.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "Two children now live on her pay, and there is no cover if she dies.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "He turns 26, and his place on his parents' health plan usually ends.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "Grandmother moved in, and nobody has asked whether her things are covered.",
+      "g": "i",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "f": "whichplacechan-as-f"
+      }
+     },
+     {
+      "t": "The pension form still names the former wife.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "The bank writes to the apartment they left in March.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "The lease is in the name of the brother who moved out.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "The will was written before the second child was born.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "She has a new last name, but not yet on the card.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "The person who may speak for him to the doctors has died.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "At the new job the line “who gets this in case of death” is empty.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "The emergency number at school belongs to the old house.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "The savings form still names an aunt who died last year.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     },
+     {
+      "t": "The tax office still has the address from before the move.",
+      "g": "f",
+      "e": {
+       "c": "whichplacechan-as-c",
+       "i": "whichplacechan-as-i"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "now-soon-or-later",
+   "can": "first",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "nowsoonorlater",
+    "groups": {
+     "a": "now: there is a date, or somebody is without cover",
+     "b": "soon: this month is fine",
+     "c": "later: it can wait"
+    },
+    "items": [
+     {
+      "t": "adding the newborn to the health plan before the 30 days are over",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "the last day to give notice for the old apartment is Friday",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "food and a bed for tonight after the fire",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "telling the insurer about the storm damage, as the policy asks, within days",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "the old health cover ends on Sunday, and the new one has not begun",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "medicine that runs out tomorrow, with no plan that pays for it",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "a letter from the court that wants an answer by the 10th",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "the first rent for the new apartment, due the day after tomorrow",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "the insurance for the car ends tonight, and it is needed tomorrow",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "a form for help with the rent that must be in by Wednesday",
+      "g": "a",
+      "e": {
+       "b": "nowsoonorlater-as-b",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "working out a new monthly budget with the new wage",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "finding out what child care will cost each month",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "ending the second phone line that nobody uses now",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "looking whether enough tax is taken off the new pay",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "asking the bus company about a cheaper pass from the new street",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "comparing two offers for electric power in the new apartment",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "changing the amount that goes into savings each month",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "dividing the monthly bills between two people who now live together",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "looking which monthly services nobody uses in the new home",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "working out what the new way to work costs each month",
+      "g": "b",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "c": "nowsoonorlater-as-c"
+      }
+     },
+     {
+      "t": "choosing curtains for the spare room",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "thinking about a larger car for the year after next",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "a party to show the new apartment",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "framing the wedding pictures",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "deciding whether to take up painting again",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "a trip to the sea once the baby can walk",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "new garden chairs for next summer",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "sorting ten years of old photos",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "choosing a color for the garden fence",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     },
+     {
+      "t": "planning a visit to old neighbors next year",
+      "g": "c",
+      "e": {
+       "a": "nowsoonorlater-as-a",
+       "b": "nowsoonorlater-as-b"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-month-after",
+   "can": "new",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "themonthafter",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Before: $2,500 came in, $1,500 went out each month. Moving to a new town brings $350 more, and costs rise by $50.",
+      "a": "$1,300",
+      "no": {
+       "$1,350": "forgets-the-cost-side",
+       "$1,400": "wrong-direction"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The pay stops for 2 months. $1,500 go out each month; help brings $500 a month.",
+      "a": "$2,000",
+      "no": {
+       "$1,000": "one-time-monthly",
+       "$3,000": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A move costs $330 once. It is paid out of 3 months in equal parts. The new rent is $80 a month higher too.",
+      "a": "$190",
+      "no": {
+       "$110": "forgets-the-cost-side",
+       "$30": "wrong-direction"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Before: $2,400 came in, $1,700 went out each month. Sharing an apartment with a friend brings $150 more, and costs rise by $100.",
+      "a": "$750",
+      "no": {
+       "$700": "gives-the-old-month",
+       "$850": "forgets-the-cost-side"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The pay stops for 6 months. $1,800 go out each month; help brings $200 a month.",
+      "a": "$9,600",
+      "no": {
+       "$1,600": "one-time-monthly",
+       "$10,800": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A move costs $810 once. It is paid out of 6 months in equal parts. The new rent is $40 a month higher too.",
+      "a": "$175",
+      "no": {
+       "$135": "forgets-the-cost-side",
+       "$95": "wrong-direction"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Before: $2,100 came in, $1,400 went out each month. A new job brings $50 more, and costs rise by $100.",
+      "a": "$650",
+      "no": {
+       "$600": "forgets-the-income-side",
+       "$850": "wrong-direction"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The pay stops for 2 months. $900 go out each month; help brings $800 a month.",
+      "a": "$200",
+      "no": {
+       "$1,800": "forgets-the-income-side",
+       "$100": "one-time-monthly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A move costs $270 once. It is paid out of 6 months in equal parts. The new rent is $90 a month higher too.",
+      "a": "$135",
+      "no": {
+       "$360": "one-time-monthly",
+       "$45": "forgets-the-cost-side"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Before: $2,400 came in, $1,600 went out each month. Sharing an apartment with a friend brings $300 more, and costs rise by $50.",
+      "a": "$1,050",
+      "no": {
+       "$1,100": "forgets-the-cost-side",
+       "$1,150": "wrong-direction"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The pay stops for 6 months. $900 go out each month; help brings $500 a month.",
+      "a": "$2,400",
+      "no": {
+       "$400": "one-time-monthly",
+       "$5,400": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A move costs $870 once. It is paid out of 3 months in equal parts. The new rent is $40 a month higher too.",
+      "a": "$330",
+      "no": {
+       "$290": "forgets-the-cost-side",
+       "$250": "wrong-direction"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Before: $2,500 came in, $1,400 went out each month. A new job brings $100 more, and costs rise by $400.",
+      "a": "$800",
+      "no": {
+       "$700": "forgets-the-income-side",
+       "$1,600": "wrong-direction"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The pay stops for 3 months. $1,900 go out each month; help brings $300 a month.",
+      "a": "$4,800",
+      "no": {
+       "$1,600": "one-time-monthly",
+       "$5,700": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A move costs $660 once. It is paid out of 10 months in equal parts. The new rent is $40 a month higher too.",
+      "a": "$106",
+      "no": {
+       "$700": "one-time-monthly",
+       "$26": "wrong-direction"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Before: $2,200 came in, $1,900 went out each month. Moving to a new town brings $250 more, and costs rise by $100.",
+      "a": "$450",
+      "no": {
+       "$300": "gives-the-old-month",
+       "$200": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The pay stops for 4 months. $2,000 go out each month; help brings $200 a month.",
+      "a": "$7,200",
+      "no": {
+       "$8,000": "forgets-the-income-side",
+       "$1,800": "one-time-monthly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A move costs $390 once. It is paid out of 6 months in equal parts. The new rent is $60 a month higher too.",
+      "a": "$125",
+      "no": {
+       "$450": "one-time-monthly",
+       "$5": "wrong-direction"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Before: $2,500 came in, $1,700 went out each month. Moving to a new town brings $150 more, and costs rise by $350.",
+      "a": "$600",
+      "no": {
+       "$800": "gives-the-old-month",
+       "$950": "forgets-the-cost-side"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The pay stops for 5 months. $1,500 go out each month; help brings $300 a month.",
+      "a": "$6,000",
+      "no": {
+       "$1,200": "one-time-monthly",
+       "$9,000": "wrong-direction"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A move costs $900 once. It is paid out of 6 months in equal parts. The new rent is $20 a month higher too.",
+      "a": "$170",
+      "no": {
+       "$150": "forgets-the-cost-side",
+       "$130": "wrong-direction"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Before: $2,000 came in, $1,400 went out each month. A new job brings $150 more, and costs rise by $400.",
+      "a": "$350",
+      "no": {
+       "$600": "gives-the-old-month",
+       "$1,150": "wrong-direction"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The pay stops for 4 months. $1,700 go out each month; help brings $500 a month.",
+      "a": "$4,800",
+      "no": {
+       "$1,200": "one-time-monthly",
+       "$6,800": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A move costs $870 once. It is paid out of 5 months in equal parts. The new rent is $20 a month higher too.",
+      "a": "$194",
+      "no": {
+       "$174": "forgets-the-cost-side",
+       "$154": "wrong-direction"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Before: $2,100 came in, $1,500 went out each month. Moving to a new town brings $350 more, and costs rise by $250.",
+      "a": "$700",
+      "no": {
+       "$600": "gives-the-old-month",
+       "$350": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The pay stops for 3 months. $900 go out each month; help brings $800 a month.",
+      "a": "$300",
+      "no": {
+       "$2,700": "forgets-the-income-side",
+       "$5,100": "wrong-direction"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A move costs $420 once. It is paid out of 6 months in equal parts. The new rent is $90 a month higher too.",
+      "a": "$160",
+      "no": {
+       "$510": "one-time-monthly",
+       "$70": "forgets-the-cost-side"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Before: $2,300 came in, $1,900 went out each month. Moving back near the parents brings $50 more, and costs rise by $300.",
+      "a": "$150",
+      "no": {
+       "$400": "gives-the-old-month",
+       "$750": "wrong-direction"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The pay stops for 5 months. $1,300 go out each month; help brings $600 a month.",
+      "a": "$3,500",
+      "no": {
+       "$9,500": "wrong-direction",
+       "$6,500": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A move costs $180 once. It is paid out of 5 months in equal parts. The new rent is $50 a month higher too.",
+      "a": "$86",
+      "no": {
+       "$36": "forgets-the-cost-side",
+       "$230": "one-time-monthly"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Before: $2,300 came in, $1,800 went out each month. A new job brings $300 more, and costs rise by $250.",
+      "a": "$550",
+      "no": {
+       "$500": "gives-the-old-month",
+       "$800": "forgets-the-cost-side"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The pay stops for 5 months. $1,500 go out each month; help brings $800 a month.",
+      "a": "$3,500",
+      "no": {
+       "$700": "one-time-monthly",
+       "$7,500": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A move costs $210 once. It is paid out of 5 months in equal parts. The new rent is $80 a month higher too.",
+      "a": "$122",
+      "no": {
+       "$290": "one-time-monthly",
+       "$42": "forgets-the-cost-side"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Before: $3,200 came in, $1,900 went out each month. Moving to a new town brings $150 more, and costs rise by $200.",
+      "a": "$1,250",
+      "no": {
+       "$1,100": "forgets-the-income-side",
+       "$1,650": "wrong-direction"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The pay stops for 3 months. $1,800 go out each month; help brings $400 a month.",
+      "a": "$4,200",
+      "no": {
+       "$5,400": "forgets-the-income-side",
+       "$1,400": "one-time-monthly"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A move costs $510 once. It is paid out of 5 months in equal parts. The new rent is $30 a month higher too.",
+      "a": "$132",
+      "no": {
+       "$540": "one-time-monthly",
+       "$102": "forgets-the-cost-side"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Before: $2,300 came in, $1,700 went out each month. Moving to a new town brings $400 more, and costs rise by $200.",
+      "a": "$800",
+      "no": {
+       "$1,000": "forgets-the-cost-side",
+       "$1,200": "wrong-direction"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "The pay stops for 5 months. $1,700 go out each month; help brings $400 a month.",
+      "a": "$6,500",
+      "no": {
+       "$1,300": "one-time-monthly",
+       "$8,500": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "A move costs $780 once. It is paid out of 5 months in equal parts. The new rent is $60 a month higher too.",
+      "a": "$216",
+      "no": {
+       "$156": "forgets-the-cost-side",
+       "$96": "wrong-direction"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Before: $2,500 came in, $1,400 went out each month. Moving back near the parents brings $50 more, and costs rise by $400.",
+      "a": "$750",
+      "no": {
+       "$700": "forgets-the-income-side",
+       "$1,550": "wrong-direction"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "The pay stops for 3 months. $1,700 go out each month; help brings $700 a month.",
+      "a": "$3,000",
+      "no": {
+       "$1,000": "one-time-monthly",
+       "$5,100": "forgets-the-income-side"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "A move costs $330 once. It is paid out of 6 months in equal parts. The new rent is $50 a month higher too.",
+      "a": "$105",
+      "no": {
+       "$380": "one-time-monthly",
+       "$55": "forgets-the-cost-side"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-was-overlooked",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatwasoverloo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Nadia starts a course and works fewer hours. She has planned the fees.",
+      "a": "her pay",
+      "no": {
+       "her date of birth": "sees-one-thing-only",
+       "her old school report": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two brothers inherit a house together.",
+      "a": "who pays what, and who decides",
+      "no": {
+       "which of them is the older one": "sees-one-thing-only",
+       "nothing, brothers always agree": "thinks-it-goes-by-itself"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The new apartment has no washing machine.",
+      "a": "a machine, or money for each wash",
+      "no": {
+       "nothing, for the apartment itself is cheaper": "sees-one-thing-only",
+       "a lower rent, which comes by itself": "thinks-it-goes-by-itself"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Bruno moves in with his girlfriend. Both have a contract for internet.",
+      "a": "end one, looking at its notice date",
+      "no": {
+       "keep both, since both are paid": "waits-for-calm",
+       "stop paying one without a word": "thinks-it-goes-by-itself"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Ines has a better-paid job in the next town. She planned the wage and the new rent.",
+      "a": "the cost of the way and the move",
+      "no": {
+       "the name of the new office": "sees-one-thing-only",
+       "nothing, more pay is more": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "After the wedding Jon wrote a new will. His pension form still names his father.",
+      "a": "The form needs a look of its own.",
+      "no": {
+       "The will changes the form as well.": "thinks-it-goes-by-itself",
+       "The wedding ends all forms.": "thinks-it-goes-by-itself"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A baby was born on May 3. The parents plan to call the health plan in the fall.",
+      "a": "The time to add the baby may be over.",
+      "no": {
+       "The plan may ask for the name twice.": "waits-for-calm",
+       "The plan adds babies alone.": "thinks-it-goes-by-itself"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Mr. Ruiz retires. He expects the same costs as before.",
+      "a": "Which costs end, and which grow?",
+      "no": {
+       "How old is the pension office by now?": "sees-one-thing-only",
+       "Why should any cost change at all?": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two friends move in together and split all costs in half. One earns twice as much.",
+      "a": "whether half is fair for both",
+      "no": {
+       "nothing, half is always fair": "sees-one-thing-only",
+       "only who has the larger of the rooms": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Kemal lost his job on Friday.",
+      "a": "asking about unemployment pay",
+      "no": {
+       "a new plan for the next ten years": "waits-for-calm",
+       "repainting the kitchen at last": "waits-for-calm"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A new apartment, the old address at the bank. Four months pass.",
+      "a": "Letters and bills lie elsewhere.",
+      "no": {
+       "The bank noticed by itself.": "thinks-it-goes-by-itself",
+       "Nothing can happen in four months.": "waits-for-calm"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "After a divorce each of them has one pay and one apartment.",
+      "a": "Two apartments cost more than one.",
+      "no": {
+       "The pays grow smaller by law.": "sees-one-thing-only",
+       "One of them must be wasteful.": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Lia turns 18 and gets a letter about a card.",
+      "a": "She can sign contracts herself.",
+      "no": {
+       "Her parents must pay her debts forever.": "thinks-it-goes-by-itself",
+       "Cards are free from 18 on.": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The family gets a dog. They planned for food.",
+      "a": "the vet, and care on trips",
+      "no": {
+       "nothing, dogs are cheap": "sees-one-thing-only",
+       "a larger bed for the dog": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A shop owner falls ill for three months. No one else may use the account.",
+      "a": "a person who may act for him",
+      "no": {
+       "a larger sign over the shop door": "sees-one-thing-only",
+       "a second shop": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Sofia's pay rises by 200 a month. She moves into an apartment that costs 250 more.",
+      "a": "She has less left than before.",
+      "no": {
+       "She has 450 more than before.": "sees-one-thing-only",
+       "She has 200 more.": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Grandfather moves in with the family.",
+      "a": "Is he covered under the home policy?",
+      "no": {
+       "Does he like the color of the sofa?": "sees-one-thing-only",
+       "Does he like to eat at the same time?": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A job ends on June 30, the next begins on August 1.",
+      "a": "July: no pay, perhaps no cover",
+      "no": {
+       "nothing, a new job is there": "waits-for-calm",
+       "August, for the pay is new": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A widow gets many letters about money in the first week.",
+      "a": "first what has a date, with somebody to help",
+      "no": {
+       "all of it on the first evening": "waits-for-calm",
+       "none of it for a year, whatever the letters say": "waits-for-calm"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Grandma moves from a house to a small apartment.",
+      "a": "the policy for the empty house, once it is sold",
+      "no": {
+       "her health insurance, since she is moving": "sees-one-thing-only",
+       "the rent for the apartment": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A student moves abroad for a year.",
+      "a": "who pays the doctor there",
+      "no": {
+       "what the airport looks like": "sees-one-thing-only",
+       "which day the year begins": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A couple buys a home. They have worked out the monthly loan.",
+      "a": "taxes, insurance and repairs",
+      "no": {
+       "nothing, the home is theirs": "sees-one-thing-only",
+       "rent for the old apartment forever": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ravi is promoted. More tax is taken off than he thought.",
+      "a": "the pay before what is taken off",
+      "no": {
+       "the pay of two people in the same job": "sees-one-thing-only",
+       "the price of two apartments": "sees-one-thing-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A change is good news: twins!",
+      "a": "Good news costs money too.",
+      "no": {
+       "It does not; only bad news counts.": "sees-one-thing-only",
+       "Because twins are bad luck.": "sees-one-thing-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-change-six-places",
+   "can": "list",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Yusuf and Ada have their first baby",
+      "k": "a date: add the baby to a health plan; then costs, less pay for a time, a will with a guardian, names on forms, taxes"
+     },
+     {
+      "w": "Greta, 58, loses her job of twenty years",
+      "k": "a date: ask for unemployment pay and for health cover; then costs, the retirement plan stays hers"
+     },
+     {
+      "w": "Milo, 19, moves out for his first job",
+      "k": "a date: notice, deposit, first rent; then budget, renters insurance, new address"
+     },
+     {
+      "w": "the Ferreira family moves to another state",
+      "k": "a date: health plan, school, lease; then car papers, taxes of the new state, addresses"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "invented: {w}",
+   "ask": "write six headings: income, costs, insurance, names on forms, taxes, papers | write one question under each | mark what has a date with a star | number the stars | write who could help: a partner, a friend, an office | compare: {k}",
+   "watch": [
+    {
+     "see": "one heading stays empty",
+     "means": "it may not change, or you passed over it",
+     "next": "ask: does somebody or something new stand here now?"
+    },
+    {
+     "see": "everything has a star",
+     "means": "then the list does not help",
+     "next": "ask of each: what happens if it waits two months?"
+    },
+    {
+     "see": "you planned only the money",
+     "means": "the people are tired or sad or happy",
+     "next": "put one line on the list that makes the first week easier"
+    },
+    {
+     "see": "you know such a change from home",
+     "means": "then you know more about it than this card",
+     "next": "work with the invented people; nobody has to tell"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "what the papers say": "estate-planning-basics",
+  "exact dates for each state and plan": "they differ; the plan or the office answers",
+  "whether a change is good": "never judged"
+ },
+ "sources": [
+  "https://www.healthcare.gov/glossary/special-enrollment-period/",
+  "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/what-you-should-know-about-your-retirement-plan",
+  "https://www.healthcare.gov/young-adults/children-under-26/",
+  "https://www.dol.gov/general/topic/unemployment-insurance"
+ ],
+ "lines": {
+  "whichplacechan": "which place in the plan has to be looked at?",
+  "whichplacechan.c": "what comes in or goes out each month is different now",
+  "whichplacechan.i": "what could be lost, or who is covered, is different now",
+  "whichplacechan.f": "a form or a paper still names the old person, place or plan",
+  "nowsoonorlater": "a family makes a list after a change; when is this due?",
+  "nowsoonorlater.a": "waiting costs money or leaves somebody without protection",
+  "nowsoonorlater.b": "it matters each month, but a week more does no harm",
+  "nowsoonorlater.c": "nothing is lost by waiting until things are calm",
+  "themonthafter.i1": "How many dollars are left over each month now?",
+  "themonthafter.i1.why": "2,850 less 1,550 is 1,300",
+  "themonthafter.i2": "How many dollars of savings does this take?",
+  "themonthafter.i2.why": "1,500 less 500 is 1,000; times 2 is 2,000",
+  "themonthafter.i3": "How much more is needed in each of these months?",
+  "themonthafter.i3.why": "330 shared by 3 is 110; plus 80 is 190",
+  "themonthafter.i4": "How many dollars are left over each month now?",
+  "themonthafter.i4.why": "2,550 less 1,800 is 750",
+  "themonthafter.i5": "How many dollars of savings does this take?",
+  "themonthafter.i5.why": "1,800 less 200 is 1,600; times 6 is 9,600",
+  "themonthafter.i6": "How much more is needed in each of these months?",
+  "themonthafter.i6.why": "810 shared by 6 is 135; plus 40 is 175",
+  "themonthafter.i7": "How many dollars are left over each month now?",
+  "themonthafter.i7.why": "2,150 less 1,500 is 650",
+  "themonthafter.i8": "How many dollars of savings does this take?",
+  "themonthafter.i8.why": "900 less 800 is 100; times 2 is 200",
+  "themonthafter.i9": "How much more is needed in each of these months?",
+  "themonthafter.i9.why": "270 shared by 6 is 45; plus 90 is 135",
+  "themonthafter.i10": "How many dollars are left over each month now?",
+  "themonthafter.i10.why": "2,700 less 1,650 is 1,050",
+  "themonthafter.i11": "How many dollars of savings does this take?",
+  "themonthafter.i11.why": "900 less 500 is 400; times 6 is 2,400",
+  "themonthafter.i12": "How much more is needed in each of these months?",
+  "themonthafter.i12.why": "870 shared by 3 is 290; plus 40 is 330",
+  "themonthafter.i13": "How many dollars are left over each month now?",
+  "themonthafter.i13.why": "2,600 less 1,800 is 800",
+  "themonthafter.i14": "How many dollars of savings does this take?",
+  "themonthafter.i14.why": "1,900 less 300 is 1,600; times 3 is 4,800",
+  "themonthafter.i15": "How much more is needed in each of these months?",
+  "themonthafter.i15.why": "660 shared by 10 is 66; plus 40 is 106",
+  "themonthafter.i16": "How many dollars are left over each month now?",
+  "themonthafter.i16.why": "2,450 less 2,000 is 450",
+  "themonthafter.i17": "How many dollars of savings does this take?",
+  "themonthafter.i17.why": "2,000 less 200 is 1,800; times 4 is 7,200",
+  "themonthafter.i18": "How much more is needed in each of these months?",
+  "themonthafter.i18.why": "390 shared by 6 is 65; plus 60 is 125",
+  "themonthafter.i19": "How many dollars are left over each month now?",
+  "themonthafter.i19.why": "2,650 less 2,050 is 600",
+  "themonthafter.i20": "How many dollars of savings does this take?",
+  "themonthafter.i20.why": "1,500 less 300 is 1,200; times 5 is 6,000",
+  "themonthafter.i21": "How much more is needed in each of these months?",
+  "themonthafter.i21.why": "900 shared by 6 is 150; plus 20 is 170",
+  "themonthafter.i22": "How many dollars are left over each month now?",
+  "themonthafter.i22.why": "2,150 less 1,800 is 350",
+  "themonthafter.i23": "How many dollars of savings does this take?",
+  "themonthafter.i23.why": "1,700 less 500 is 1,200; times 4 is 4,800",
+  "themonthafter.i24": "How much more is needed in each of these months?",
+  "themonthafter.i24.why": "870 shared by 5 is 174; plus 20 is 194",
+  "themonthafter.i25": "How many dollars are left over each month now?",
+  "themonthafter.i25.why": "2,450 less 1,750 is 700",
+  "themonthafter.i26": "How many dollars of savings does this take?",
+  "themonthafter.i26.why": "900 less 800 is 100; times 3 is 300",
+  "themonthafter.i27": "How much more is needed in each of these months?",
+  "themonthafter.i27.why": "420 shared by 6 is 70; plus 90 is 160",
+  "themonthafter.i28": "How many dollars are left over each month now?",
+  "themonthafter.i28.why": "2,350 less 2,200 is 150",
+  "themonthafter.i29": "How many dollars of savings does this take?",
+  "themonthafter.i29.why": "1,300 less 600 is 700; times 5 is 3,500",
+  "themonthafter.i30": "How much more is needed in each of these months?",
+  "themonthafter.i30.why": "180 shared by 5 is 36; plus 50 is 86",
+  "themonthafter.i31": "How many dollars are left over each month now?",
+  "themonthafter.i31.why": "2,600 less 2,050 is 550",
+  "themonthafter.i32": "How many dollars of savings does this take?",
+  "themonthafter.i32.why": "1,500 less 800 is 700; times 5 is 3,500",
+  "themonthafter.i33": "How much more is needed in each of these months?",
+  "themonthafter.i33.why": "210 shared by 5 is 42; plus 80 is 122",
+  "themonthafter.i34": "How many dollars are left over each month now?",
+  "themonthafter.i34.why": "3,350 less 2,100 is 1,250",
+  "themonthafter.i35": "How many dollars of savings does this take?",
+  "themonthafter.i35.why": "1,800 less 400 is 1,400; times 3 is 4,200",
+  "themonthafter.i36": "How much more is needed in each of these months?",
+  "themonthafter.i36.why": "510 shared by 5 is 102; plus 30 is 132",
+  "themonthafter.i37": "How many dollars are left over each month now?",
+  "themonthafter.i37.why": "2,700 less 1,900 is 800",
+  "themonthafter.i38": "How many dollars of savings does this take?",
+  "themonthafter.i38.why": "1,700 less 400 is 1,300; times 5 is 6,500",
+  "themonthafter.i39": "How much more is needed in each of these months?",
+  "themonthafter.i39.why": "780 shared by 5 is 156; plus 60 is 216",
+  "themonthafter.i40": "How many dollars are left over each month now?",
+  "themonthafter.i40.why": "2,550 less 1,800 is 750",
+  "themonthafter.i41": "How many dollars of savings does this take?",
+  "themonthafter.i41.why": "1,700 less 700 is 1,000; times 3 is 3,000",
+  "themonthafter.i42": "How much more is needed in each of these months?",
+  "themonthafter.i42.why": "330 shared by 6 is 55; plus 50 is 105",
+  "whatwasoverloo.i1": "What else changes each month?",
+  "whatwasoverloo.i1.why": "fees go out, and less comes in: both belong in the plan",
+  "whatwasoverloo.i2": "What should be settled before the first bill?",
+  "whatwasoverloo.i2.why": "taxes, insurance and repairs come at once",
+  "whatwasoverloo.i3": "What does that add to the plan?",
+  "whatwasoverloo.i3.why": "small regular costs hide in what a place does not have",
+  "whatwasoverloo.i4": "What can be done before the move?",
+  "whatwasoverloo.i4.why": "contracts run on until somebody ends them in time",
+  "whatwasoverloo.i5": "What is most likely missing?",
+  "whatwasoverloo.i5.why": "a new place brings travel, a deposit and moving costs",
+  "whatwasoverloo.i6": "What follows?",
+  "whatwasoverloo.i6.why": "each form has to be changed separately; in many job plans the law puts the husband or wife first, so ask the plan",
+  "whatwasoverloo.i7": "What is the risk?",
+  "whatwasoverloo.i7.why": "job plans must give at least 30 days, not half a year",
+  "whatwasoverloo.i8": "What is a good question?",
+  "whatwasoverloo.i8.why": "no more way to work, but perhaps more for doctors and heating",
+  "whatwasoverloo.i9": "What should they talk about?",
+  "whatwasoverloo.i9.why": "half of the rent can be easy for one and hard for the other",
+  "whatwasoverloo.i10": "What belongs to the first week?",
+  "whatwasoverloo.i10.why": "such help often counts from the day it is asked for",
+  "whatwasoverloo.i11": "What may have happened?",
+  "whatwasoverloo.i11.why": "a missed bill brings fees; a stranger may read the mail",
+  "whatwasoverloo.i12": "Why is less left over than before?",
+  "whatwasoverloo.i12.why": "rent, heating and internet are now paid twice; that is nobody's fault",
+  "whatwasoverloo.i13": "What is new for her?",
+  "whatwasoverloo.i13.why": "what she signs, she owes",
+  "whatwasoverloo.i14": "What do they add?",
+  "whatwasoverloo.i14.why": "rare costs are the ones that are forgotten",
+  "whatwasoverloo.i15": "What is missing?",
+  "whatwasoverloo.i15.why": "wages and bills go on while he is ill",
+  "whatwasoverloo.i16": "What is true now?",
+  "whatwasoverloo.i16.why": "200 more in and 250 more out: 50 less",
+  "whatwasoverloo.i17": "Which question is easy to forget?",
+  "whatwasoverloo.i17.why": "his things and what he might damage may not be covered",
+  "whatwasoverloo.i18": "What needs a plan?",
+  "whatwasoverloo.i18.why": "the month in between has costs and no income",
+  "whatwasoverloo.i19": "What is a kind and wise order?",
+  "whatwasoverloo.i19.why": "large choices that have no date can wait",
+  "whatwasoverloo.i20": "What can she stop paying?",
+  "whatwasoverloo.i20.why": "as long as she owns the house, it needs cover",
+  "whatwasoverloo.i21": "Which place in the plan is the most uncertain?",
+  "whatwasoverloo.i21.why": "a policy from home may not count in another country",
+  "whatwasoverloo.i22": "What do they still need?",
+  "whatwasoverloo.i22.why": "the loan is only one part of what a home costs",
+  "whatwasoverloo.i23": "What did he compare?",
+  "whatwasoverloo.i23.why": "what counts for the month is what arrives",
+  "whatwasoverloo.i24": "Why does the plan need a look all the same?",
+  "whatwasoverloo.i24.why": "costs, cover and papers change with every new person"
+ }
+}

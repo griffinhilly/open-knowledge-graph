@@ -20,59 +20,88 @@ status: validated
 # Sealant Selection and Application Basics
 
 ## Core Idea
-Caulk and sealants close gaps where water and air can enter: around windows, doors, exterior trim, and bathrooms. Different types (silicone, latex, acrylic, polyurethane) have different properties for flexibility, durability, and paintability, affecting performance and cost.
+A sealant keeps water and air out only while it holds on to both sides of a joint. It can fail at an edge or tear in the middle, for different reasons. An edge lets go when the surface was dirty, damp or covered with old caulk. The middle tears when the joint moves more than the bead can stretch. So look at how a joint failed before anybody chooses the next tube.
 
 ## How It's Best Learned
-Inspect gaps around windows and doors in your home. Observe old, failed caulk and compare to fresh applications. Test different caulk types at a hardware store. Apply a practice bead in an inconspicuous location before sealing important gaps.
+1. Look at three sealed joints at home. Keep your hands off and do not scrape.
+2. For each, ask: edge tight? Middle whole? Smooth or cracked?
+3. Take a photo with a coin beside the joint and write the date.
+4. Name the failure, or write “holds”.
+5. Set a date for the next look, in a year or after the next storm.
+6. Show any gap to a grown-up.
+
+In a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. If the test finds either, or nobody tests, a certified contractor does the job, and children and pregnant women stay away.
+
+Stuck? At a tub or sink in a home built after 1978, slide a strip of paper along the edge. Where it goes in, the edge has let go. Elsewhere, look and take a photo.
 
 ## Common Misconceptions
-- All caulk is the same. - Caulk seals air gaps indefinitely. - You can apply caulk over failed caulk without removing it. - Paintable caulk is cheaper because it's lower quality.
+- “A leak proves a bad tube.” Mostly the surface or the movement was to blame.
+- “A new bead on an old one doubles the hold.” Both hang on the old edge.
+- “Yellow or wavy means broken.” The edges and the middle decide.
+- “The cheap tube saves money.” Count the work and the years.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner wants to re-seal a bathtub surround that has cracked, pulling-away caulk around the edges. What should she do first?"
+- question: "The sealant around a tub has pulled away from the tile. Its back is covered with soap film. What has to change next time?"
   type: multiple-choice
   options:
-    - "Apply fresh silicone caulk directly over the old caulk to lock in the existing seal"
-    - "Use latex caulk on top of the old caulk since latex bonds better to aged silicone"
-    - "Remove all old caulk completely, clean the joint with rubbing alcohol, then apply new caulk"
-    - "Score along the old caulk with a utility knife to create tooth for the new layer to grip"
+    - "The color of the tube that is bought"
+    - "The width of the joint around the tub"
+    - "The cleaning before the bead"
+    - "The number of beads laid on top"
   answer: 2
-  explanation: "New caulk bonds to the substrate (the actual tub and wall surfaces), not to old caulk. Applying new caulk over failed caulk means the new bead has no real adhesion — it sits on a failed foundation and will fail again quickly. The old caulk must be completely removed and the joint cleaned of residue and oils before new sealant can bond properly. This extra prep step is the single most common thing homeowners skip, and it's the primary reason caulk jobs fail prematurely."
+  explanation: "The bead held on to soap and not to tile. Old bead out, then clean and dry, then the new one. Two beads would both hang on the soap. In a home built before 1978, or of unknown age, a test comes before anybody cuts or scrapes."
 
-- question: "A painter needs to caulk the gap between wood baseboards and drywall before painting the room. Which sealant is most appropriate?"
+- question: "A bead is torn along its middle. Both edges still hold. What does that point to?"
   type: multiple-choice
   options:
-    - "Pure silicone — it provides the best flexibility for wood movement"
-    - "Latex/acrylic caulk — it's paintable, easy to clean up, and appropriate for interior gaps not exposed to standing water"
-    - "Polyurethane sealant — it bonds permanently to both wood and drywall"
-    - "Any available caulk, since interior joints don't experience moisture"
+    - "Soap that was left behind on the tile"
+    - "A joint that moves more than a bead stretches"
+    - "A surface that was still damp all the way underneath"
+    - "A bead that is far too soft for a bathroom"
   answer: 1
-  explanation: "Latex/acrylic (painter's caulk) is the right choice here because the primary requirement is paintability — you can't paint over silicone. The baseboard gap is interior and not exposed to running or standing water, so silicone's superior waterproofing is unnecessary. Pure silicone (option A) would be disqualified immediately: the paint won't adhere over it. Polyurethane (option C) is overkill for an interior trim gap and typically not paintable or is harder to clean up."
+  explanation: "Dirt and damp loosen an edge. Here the edges hold, so the material itself was stretched too far. A kind that stretches more, in the right thickness, would fit."
 
-- question: "Silicone caulk is the best all-purpose choice for bathroom applications because it is both waterproof and paintable."
+- question: "A sealant that has turned a little yellow has failed and must come out."
   type: true-false
   answer: false
-  explanation: "Silicone cannot be painted — this is its critical limitation. It provides superior waterproofing and flexibility (ideal for tub surrounds, shower bases, around sinks) but paint will not adhere to a silicone surface. Where a painted finish is required, siliconized acrylic (a hybrid) or latex/acrylic caulk must be used instead, accepting a trade-off in moisture resistance. Selecting sealant always requires matching properties to the joint's specific exposure and finish requirements."
+  explanation: "Color is a matter of looks. The seal has failed when an edge lets go or the middle is torn. Note the date and look again."
 
-- question: "Tooling a fresh caulk bead — smoothing it with a wet finger or tool immediately after application — improves adhesion to both surfaces and helps the bead shed water rather than collect it."
+- question: "A tube says “25-year”. The bead can still fail after three years."
   type: true-false
   answer: true
-  explanation: "Tooling serves two functional purposes: it presses the caulk into firm contact with both sides of the joint (ensuring adhesion on both surfaces, not just where the bead touches), and it creates a slightly concave or flush profile that sheds water. An untooled bead sits proud of the surface, creating ledges where water can pool — the opposite of what a sealant should do. The 'wet finger' technique works because the water prevents the caulk from sticking to your finger, allowing a smooth glide."
+  explanation: "The number holds for a clean, dry joint of the right size. Dirt, damp or strong movement end it much sooner."
 
-- question: "Why can't you simply apply new caulk over old, failed caulk? What property of sealants makes the substrate preparation step essential?"
+- question: "Two joints leak. In one, the bead peeled off the metal. In the other, it split down the middle. Why would the same repair not suit both?"
   type: short-answer
-  answer: "New caulk forms its adhesive bond to the substrate — the actual surfaces of the tub, tile, or wall — not to the old caulk. Old, failed caulk is no longer bonded to the substrate itself; if you apply new caulk on top of it, the new bead bonds to a failed layer and will pull away along with the old caulk. Proper adhesion requires the new sealant to make direct contact with clean, oil-free substrate surfaces on both sides of the joint."
-  explanation: "This principle applies to nearly all adhesive and sealant work: the strength of a bond is only as good as the weakest interface in the stack. Old caulk that has failed by pulling away from one surface creates a weak interface — any new caulk applied over it inherits that weakness. Removing all old material and cleaning with a solvent ensures the new bead bonds to a solid, stable surface."
+  answer: "The first lost its hold, so the surface must be cleaned and dried better. The second was stretched too far, so it needs a kind that stretches more, in the right thickness."
+  explanation: "The leak looks the same from inside the house. The way the bead failed shows the cause, and the cause decides the repair."
 ```
 
 ## Explainer
 
-Caulk and sealants exist to solve a fundamental mismatch between how buildings are built and how they behave over time. Structures are assembled from rigid components — wood framing, windows, doors, plumbing fixtures — that are then expected to expand, contract, vibrate, and shift with temperature changes, humidity cycles, and settling. The gaps at every junction between dissimilar materials are gaps where water and air will travel if given the chance. Sealants fill those gaps with a material that can flex with movement rather than crack the way rigid materials like grout or wood filler would.
+A sealant holds on to both sides of a joint and stretches when the joint moves. It keeps water and air out only while it does that. Every sealant ages, and the way it fails tells you why.
 
-The key variable in selecting the right sealant is **flexibility vs. durability vs. paintability**. **Silicone caulk** offers the best flexibility and waterproofing — it remains elastic for decades and forms an excellent watertight seal. This makes it ideal for bathroom surrounds, sinks, tubs, and anywhere exposed to standing or running water. The catch: silicone cannot be painted. If you caulk a tub surround with silicone and then need to paint the wall above it, the paint won't adhere over the silicone bead. **Latex/acrylic caulk** (often sold as "painter's caulk") is paintable, easy to clean up with water, and good for interior gaps like where trim meets wall. However, it's less flexible and less moisture-resistant than silicone and degrades faster in wet conditions. **Siliconized acrylic** hybrids (sometimes labeled "acrylic latex with silicone") offer a middle ground: better flexibility and moisture resistance than plain acrylic, paintable, adequate for most interior and some exterior applications.
+**At an edge.** The bead is whole, but it lets go on one side. The causes are soap, dust, damp, old caulk underneath or no smoothing.
 
-**Application technique** determines whether a caulk bead performs or fails. The most common mistake is applying new caulk over old failed caulk — the adhesion of the new bead depends on contact with the substrate (the actual surface being sealed), and old caulk is not an adequate substrate. Failed caulk must be removed completely: use a caulk removal tool or utility knife, then clean the joint with rubbing alcohol to remove residue and oils. Cut the caulk tube tip at a shallow angle (about 30-45 degrees) to match the joint width — a too-large opening produces a bead that's difficult to tool smoothly. Apply the bead in a single continuous pass, then **tool it** (smooth it) immediately with a wet finger or caulk tool, pressing it into contact with both surfaces. Tooling is not optional — it ensures adhesion on both sides of the joint and produces a professional finish that also sheds water rather than collecting it.
+**In the middle.** Both edges hold, and the bead tears. The causes are too much movement, a stiff kind, a thin bead or age.
 
-Sealants have a finite lifespan that varies by material and exposure: bathroom silicone in a constantly wet environment typically lasts 10-15 years before shrinking, cracking, or developing mold behind the surface. The tell-tale signs of sealant failure are visible gaps, cracking, discoloration, or the sealant pulling away from one of the surfaces it's bonded to. Annual inspection of the critical joints — around your tub, at the base of your toilet, along window frames, and at exterior penetrations — and re-caulking as needed is one of the highest-return preventive maintenance tasks available to a homeowner, preventing water intrusion that costs orders of magnitude more to repair.
+**Only looks.** A bead may be yellow, wavy or dusty. It still works.
+
+You can check a joint with your eyes. Look along both edges and then along the middle. At a tub or sink in a newer home, built after 1978, slide a strip of paper along an edge. If it goes in, that edge has let go. Elsewhere, look and take a photo. Do not pull at the bead, since that lets water in at once.
+
+**A worked example, with the work counted.** Tube A costs 6 dollars and lasts about 5 years. Tube B costs 14 and lasts about 20. The work costs 90 each time.
+A: 90 + 6 = 96, and 96 / 5 = 19.20 dollars a year.
+B: 90 + 14 = 104, and 104 / 20 = 5.20 dollars a year.
+The tube is the small part of the price, so the years count.
+
+The years come only if the surface is ready. The old bead comes out, and the joint is cleaned and dried. Life spans are guesses, from about 5 to 20 years by kind and place.
+
+Keep a log: a photo with a coin, the date, the edge and the middle.
+
+Write down also what you could not see, such as the joint behind a faucet. In an old home, a test for lead and asbestos comes before anybody scrapes the old bead.
+
+Only a grown-up cleans with alcohol or another solvent, with fresh air and no flame, since the fumes burn.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

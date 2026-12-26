@@ -1,0 +1,179 @@
+{
+ "title": "Choosing fresh food",
+ "intro": "You are learning what your eyes, hands and nose can tell you about food. They cannot tell you whether it is safe.",
+ "errors": {
+  "nose-as-safety-test": {
+   "means": "Spoiled food often smells, so you may think that no smell means safe.",
+   "next": "Ask what the thermometer or the clock says."
+  },
+  "color-tells-all": {
+   "means": "Color is what one sees first, and it may have decided it.",
+   "next": "Find a second sign."
+  },
+  "perfect-looks-only": {
+   "means": "Shops show even, shiny food, so a mark or an odd shape may look wrong.",
+   "next": "Ask whether it changes the taste or only the looks."
+  },
+  "date-only": {
+   "means": "A printed number looks exact, and you may have stopped there.",
+   "next": "Ask what kind of food it is, and how it was kept."
+  },
+  "squeezes-it": {
+   "means": "You may be testing by pressing hard.",
+   "next": "Look and smell first. A hard press leaves a bruise for the next person."
+  },
+  "mixes-up-the-sign": {
+   "means": "Signs differ from food to food, and this one may have turned round.",
+   "next": "Say what the plant has lost: water or firmness."
+  }
+ },
+ "tasks": {
+  "what-does-the-sign-tell": {
+   "title": "What does the sign tell?",
+   "about": "This checks that you can say whether a sign is about quality, safety or neither."
+  },
+  "in-the-shop": {
+   "title": "In the shop",
+   "about": "This checks that you can make a choice in a shop and give the reason."
+  },
+  "one-food-two-pieces": {
+   "title": "One food, two pieces",
+   "materials": "{food} from home, whole; paper and pencil",
+   "setup": "Nothing is cut and nothing is tasted.\nWash your hands first and afterward.",
+   "say": "Before you touch them, write down four signs: {look}.\nGo through them one by one. Mark each piece: fresher, older, or cannot tell.\nWhich sign was the clearest? Which one could fool you? What could the older piece still be good for?\nThen write one sentence about quality. Write one about safety that your eyes cannot answer.",
+   "watch": [
+    {
+     "see": "If both look the same:",
+     "means": "That is a result too.",
+     "next": "Compare the weight for the size."
+    },
+    {
+     "see": "If you decide before you look:",
+     "means": "The first glance pulls you.",
+     "next": "Fill in the four signs and then decide."
+    },
+    {
+     "see": "If you want to throw the older one out:",
+     "means": "Limp is not the same as bad.",
+     "next": "Think of soup."
+    },
+    {
+     "see": "If you write that it smells fine, so it is safe:",
+     "means": "That is the most common trap.",
+     "next": "Ask what germs smell of."
+    }
+   ],
+   "safety": "Use whole vegetables and fruit only, with no meat, fish, eggs or milk. Use no knife. Wash them before anybody eats them."
+  },
+  "the-way-through-the-shop": {
+   "title": "The way through the shop",
+   "materials": "paper and pencil",
+   "setup": "The list: {list}.",
+   "say": "Draw the shop with six stops and find the way. Dry things go first and cold things late. Heavy things go below soft ones. Raw meat or fish goes apart.\nOne good way: {way}.\nNow the bus is late. The trip home will take 90 minutes, and it is 95°F outside. What do you change?\nWrite the rule for a friend in two sentences.",
+   "watch": [
+    {
+     "see": "If the bread lies under the potatoes:",
+     "means": "Weight was forgotten.",
+     "next": "Draw the bag as well as the way."
+    },
+    {
+     "see": "If the cold food waits for two buses:",
+     "means": "Above 90°F, one hour is the limit.",
+     "next": "Use a cool bag with ice packs, or buy it another day."
+    },
+    {
+     "see": "If your way is different but keeps the rules:",
+     "means": "There are several good ways.",
+     "next": "Compare how many steps each one needs."
+    }
+   ],
+   "safety": "This is a plan on paper."
+  }
+ },
+ "lines": {
+  "sign": "What does this sign tell you most about? Tap one. Then tap the check mark.",
+  "sign.q": "it shows how much water, crispness or ripeness is there",
+  "sign.s": "it is about cold, time, heat or a closed pack, which decide whether germs can grow",
+  "sign.n": "it says nothing sure about taste or safety",
+  "sign.r1": "They are full of water.",
+  "sign.r2": "A limp one has lost water.",
+  "sign.r3": "It is full of juice.",
+  "sign.r4": "Smell and flavor grow as it ripens.",
+  "sign.r5": "It has dried out. It is dull raw, and fine in a soup.",
+  "sign.r6": "They have lost water.",
+  "sign.r7": "Yellow, open buds taste stronger and older.",
+  "sign.r8": "It has been stored for long.",
+  "sign.r9": "It was picked not long ago.",
+  "sign.r10": "The leaves are past their best.",
+  "sign.r11": "It is soft enough to eat.",
+  "sign.r12": "40°F or below slows germs down.",
+  "sign.r13": "2 hours is the limit, 1 when it is hotter than 90°F.",
+  "sign.r14": "Nobody knows what got in.",
+  "sign.r15": "That is the safe heat for ground beef.",
+  "sign.r16": "There, buy eggs only from a cold case.",
+  "sign.r17": "Gas inside is a danger sign: never open or taste it.",
+  "sign.r18": "Cut fruit has to be kept cold.",
+  "sign.r19": "Raw juice carries germs to food that is eaten raw.",
+  "sign.r20": "They were out of the cold too long.",
+  "sign.r21": "That is the safe heat for poultry.",
+  "sign.r22": "Air browns beef. This alone does not show that it is spoiled.",
+  "sign.r23": "Germs often have no smell, so it proves nothing.",
+  "sign.r24": "Shape does not change the taste.",
+  "sign.r25": "It may only be waxed or rubbed.",
+  "sign.r26": "Soil washes off.",
+  "sign.r27": "Some packs keep meat red.",
+  "sign.r28": "The skin of ripe oranges can be green.",
+  "sign.r29": "Color does not show safe heat. A thermometer does.",
+  "sign.r30": "Pretty, but the root may be old or new.",
+  "sign.r31": "An ad word with no fixed meaning.",
+  "sign.r32": "The color depends on the kind of hen.",
+  "shop.i1": "Which will be better tonight? Tap one. Then tap the check mark.",
+  "shop.i1.why": "For whole raw leaves, crispness shows how fresh they are now.",
+  "shop.i2": "Which one? Tap one. Then tap the check mark.",
+  "shop.i2.why": "For raw meat, date and cold count. Looks and smell do not show germs.",
+  "shop.i3": "What is wrong? Tap one. Then tap the check mark.",
+  "shop.i3.why": "It was out far longer than 2 hours: throw it out.",
+  "shop.i4": "Which has the most juice? Tap one. Then tap the check mark.",
+  "shop.i4.why": "Juice has weight.",
+  "shop.i5": "Which one? Tap one. Then tap the check mark.",
+  "shop.i5.why": "Smell and a little give mean ripe. Wet and brown means rot.",
+  "shop.i6": "Which are the better buy? Tap one. Then tap the check mark.",
+  "shop.i6.why": "Peaches go on ripening after they are picked.",
+  "shop.i7": "What is the trouble? Tap one. Then tap the check mark.",
+  "shop.i7.why": "A gentle touch near the stem is enough. Or choose by the time you need it.",
+  "shop.i8": "What do you do? Tap one. Then tap the check mark.",
+  "shop.i8.why": "A healed scar is part of growing outdoors.",
+  "shop.i9": "What do you do? Tap one. Then tap the check mark.",
+  "shop.i9.why": "In soft fruit mold goes deeper than you see and spreads to its neighbors.",
+  "shop.i10": "What does the color prove? Tap one. Then tap the check mark.",
+  "shop.i10.why": "Air first reddens beef, and later browns it.",
+  "shop.i11": "What goes into the cart last? Tap one. Then tap the check mark.",
+  "shop.i11.why": "Cold food should be out of the cold for as short a time as possible.",
+  "shop.i12": "What should change? Tap one. Then tap the check mark.",
+  "shop.i12.why": "Raw juice can leak, and the salad is not cooked.",
+  "shop.i13": "Which one? Tap one. Then tap the check mark.",
+  "shop.i13.why": "The puddle is juice of leaves that have broken down.",
+  "shop.i14": "What is the better reading? Tap one. Then tap the check mark.",
+  "shop.i14.why": "A ripe cantaloupe smells sweet at the stem end.",
+  "shop.i15": "What do you do? Tap one. Then tap the check mark.",
+  "shop.i15.why": "Germs can get in through a crack.",
+  "shop.i16": "What about them? Tap one. Then tap the check mark.",
+  "shop.i16.why": "They have lost water. The soup gives it back.",
+  "shop.i17": "What about them? Tap one. Then tap the check mark.",
+  "shop.i17.why": "They are rotting.",
+  "shop.i18": "What do you do? Tap one. Then tap the check mark.",
+  "shop.i18.why": "A sharp smell means that it is breaking down.",
+  "shop.i19": "What fits? Tap one. Then tap the check mark.",
+  "shop.i19.why": "Cook it to 145°F. Smell can show that fish is bad, never that it is safe.",
+  "shop.i20": "What about it? Tap one. Then tap the check mark.",
+  "shop.i20.why": "Green and sprouting potatoes hold a poison that cooking does not remove.",
+  "shop.i21": "What is the better check? Tap one. Then tap the check mark.",
+  "shop.i21.why": "Raw ground meat can carry germs without any taste.",
+  "shop.i22": "Which one? Tap one. Then tap the check mark.",
+  "shop.i22.why": "Three signs together beat one.",
+  "shop.i23": "What do you do? Tap one. Then tap the check mark.",
+  "shop.i23.why": "A bad smell always counts, whatever the date. It may have been warm on the way.",
+  "shop.i24": "Which sign helps? Tap one. Then tap the check mark.",
+  "shop.i24.why": "Weight and firmness are signs for the hand."
+ }
+}

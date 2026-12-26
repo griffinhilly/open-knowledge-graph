@@ -1,0 +1,785 @@
+{
+ "topic": "garden-and-planting-basics",
+ "learner": "self",
+ "understand": {
+  "match": "a plant does well when light, winter cold and soil fit it; care comes second",
+  "zone": "a zone tells how cold the coldest winter night usually gets, in steps of 10°F; it says nothing about summer heat or rain",
+  "soil": "compost helps clay to drain and sand to hold water; more is not better",
+  "water": "wilting can mean too dry or too wet; a finger in the soil tells which",
+  "tag": "depth and spacing are for the grown plant, not for the seedling",
+  "safe": "soil beside old painted walls or busy roads can hold lead; test it or use clean soil in a raised bed or pot"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads a plant's trouble and names the likely lack"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "judges plant choices from tags, zones and numbers"
+  },
+  "soil": {
+   "claim": "produce",
+   "does": "works out the volume of a bed"
+  },
+  "design": {
+   "claim": "transfer",
+   "does": "plans a bed on paper and defends plant, place and amounts"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-wrong",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plant",
+    "groups": {
+     "l": "too little light",
+     "w": "too much water",
+     "z": "too cold for it in winter"
+    },
+    "items": [
+     {
+      "t": "Tomatoes under a maple: long, thin stems that lean out, and two fruits. Soil just damp.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Sunflowers on the north side of a wall bend over sideways to the gap between houses.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The tag says full sun. The bed has direct sun from 8 to 10 only. Few flowers.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Peppers behind a high fence: large, pale leaves, no fruit. Watered by the finger test.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Lettuce grew well there. Beans in the same place climb thinly and do not flower.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A pot of basil in a dark hall drops leaves. By the sunny window its twin is thick.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A rose has bloomed for years. The neighbor's tree has grown, and now it does not.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Squash leaves on the shady half are small, on the sunny half large. Same soil, same hose.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Seedlings on a deep shelf are white and as thin as thread.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Marigolds get 2 hours of sun and hardly bloom, though they were fed twice.",
+      "g": "l",
+      "e": {
+       "w": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Leaves hang, and the soil is wet an inch down. It has been wet for a week.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The pot has no hole. The lower leaves are yellow, and it smells of rot.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A cactus on a sunny sill gets water every day and has turned soft at its base.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Water stands in the bed two days after each rain. The bean roots are brown and mushy.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The timer waters each morning, rain or not. Leaves turn yellow from the bottom up.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A lavender in heavy clay beside the downspout falls apart in the middle.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A sunny herb pot stands in a full saucer all week. Tiny flies rise from the soil.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The plant hung its leaves, so it got more water, and now it hangs more. The soil is mud.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Green slime covers the soil in a bright pot, and the stem is dark at the ground.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The tray under the seedlings is never empty. They fall over at soil level.",
+      "g": "w",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "z": "jumps-to-the-end"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Garden in zone 5. A shrub marked “hardy to zone 8” grew all summer and was dead in April.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A young fig, zones 7 to 10, stood in a zone 4 yard. After January nothing came back.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Zone 6 garden. The palm for zone 9 was green until the first deep frost.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A hedge for zone 7 was planted in zone 5. Only the part under the snow lives.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The perennial says zones 8 to 11. The gardener in zone 6 buys it new each year.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Zone 3 village. A rose “to zone 6” died down to nothing in its first winter.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A rosemary for zone 8 lives by the stove in winter. Its twin outside in zone 5 is dead.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A lemon tree stayed out one night at 15°F. Its bark split.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Garden center in zone 8 sells a shrub “hardy there”. In the buyer's zone 5 garden it dies in winter.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A sunny, well-drained bed in zone 4. The zone 7 grass did not come back in spring.",
+      "g": "z",
+      "e": {
+       "l": "jumps-to-the-end",
+       "w": "jumps-to-the-end"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tag-and-number",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tag",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A tag says “hardy to zone 5”. The garden lies in zone 6.",
+      "a": "Yes, zone 6 is milder than zone 5",
+      "no": {
+       "No, the two numbers must be the same": "does-not-know-it-yet",
+       "No, 6 is colder than 5": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“My zone is 9, so any plant marked 9 will love my dry, hot summer.”",
+      "a": "Heat and rain",
+      "no": {
+       "The coldest night of the winter there": "mixes-up-near-ones",
+       "The name of the state": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two beds get the same sun. In clay, water stands. In sand, it is gone in a minute.",
+      "a": "Compost, mixed in",
+      "no": {
+       "Sand for the clay and clay for the sand, half and half": "old-rule",
+       "More water for both": "more-is-better"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A new bed: 8 feet by 3 feet. It gets 3 inches of compost.",
+      "a": "6",
+      "no": {
+       "14": "wrong-number",
+       "72": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A bag holds 1 cubic foot. It covers 12 square feet with 1 inch. The bed has 48 square feet.",
+      "a": "4",
+      "no": {
+       "36": "wrong-number",
+       "48": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A row is 6 feet long. The tag says 18 inches between plants. The first stands at the start, the last at the end.",
+      "a": "5",
+      "no": {
+       "12": "wrong-number",
+       "4, since 72 / 18 is 4": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Seedlings look lost in the big bed. Kim plants them twice as close.",
+      "a": "They take light and air from each other",
+      "no": {
+       "They fruit twice as much": "more-is-better",
+       "They stay small for good": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Leaves hang at noon on a hot day. At 8 in the evening they stand up again. The soil is damp.",
+      "a": "Nothing, watch it again tomorrow",
+      "no": {
+       "Water twice at noon each day from now on": "more-is-better",
+       "Dig it up": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A plant hangs its leaves.",
+      "a": "The soil an inch down",
+      "no": {
+       "The date of the last watering in the calendar": "old-rule",
+       "The color of the pot": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The bed lies one step from a painted wall of 1930. You want to grow carrots.",
+      "a": "A soil test for lead, by a grown-up",
+      "no": {
+       "A deep dig": "does-too-much",
+       "A good wash of the carrots": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The soil test says that there is much lead.",
+      "a": "Clean soil in pots or a raised bed",
+      "no": {
+       "The same soil, well watered": "treats-the-sign",
+       "The same soil, but only for salad": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Seed packet: “Sow 1/2 inch deep.” A friend presses the seeds in as deep as a finger is long.",
+      "a": "The sprout runs out of food before it reaches the light",
+      "no": {
+       "The roots grow upward": "does-not-know-it-yet",
+       "The seeds get too warm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A shrub is set in a hole twice as deep as its root ball.",
+      "a": "It sinks, and its stem is buried",
+      "no": {
+       "Its roots get too much room": "mixes-up-near-ones",
+       "It gets too much sun": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Tomatoes get 3 hours of sun. The gardener adds fertilizer each week. Still no fruit.",
+      "a": "Move them into the sun",
+      "no": {
+       "Give them fertilizer twice a week": "more-is-better",
+       "Give them more water": "more-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You have no garden, only a sill with sun from 9 to 4.",
+      "a": "Herbs in a pot with a hole",
+      "no": {
+       "A squash that grows ten feet long": "goes-by-the-look",
+       "Ferns, which love shade": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Fresh manure is natural, so it is safe on salad.”",
+      "a": "It can carry germs that make you ill",
+      "no": {
+       "It is too expensive": "goes-by-price",
+       "It has no nitrogen": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Old wood is offered for free to build a raised bed. It is gray-green and was a deck in 1995.",
+      "a": "It may be treated with arsenic",
+      "no": {
+       "It is too heavy": "goes-by-the-look",
+       "It rots in a week": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two pots, same plant, same soil. One stands in sun and gets one cup a day, one stands in shade and gets two cups.",
+      "a": "Two things differ at once",
+      "no": {
+       "There should be at least one hundred pots": "too-careful",
+       "Plants cannot be tested": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Raised bed: 6 feet by 4 feet, 1 foot deep.",
+      "a": "24 cubic feet",
+      "no": {
+       "11 cubic feet": "wrong-number",
+       "288 cubic feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Of those 24 cubic feet, a quarter should be compost.",
+      "a": "6 cubic feet",
+      "no": {
+       "4 cubic feet": "wrong-number",
+       "18 cubic feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The packet says “60 days to harvest”. Sown on May 10.",
+      "a": "Around July 9",
+      "no": {
+       "Around June 10": "wrong-number",
+       "Around August 9": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Annual or perennial? The tag says “blooms once a year, comes back each spring”.",
+      "a": "Perennial, and it matters",
+      "no": {
+       "Annual, because “once a year” stands on the tag": "mixes-up-near-ones",
+       "Perennial, and it never matters": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A mushroom comes up between your beans.",
+      "a": "Leave it alone and tell a grown-up",
+      "no": {
+       "Taste a tiny bit": "stays-in-danger",
+       "Cook it, heat makes it safe": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The family wants to dig a new bed on Saturday. It is Tuesday. Nobody has called 811.",
+      "a": "A grown-up calls 811, then we wait",
+      "no": {
+       "Dig on Saturday, but only with hand shovels": "stays-in-danger",
+       "Beds are not deep enough to matter": "old-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "volume-of-a-bed",
+   "can": "soil",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "solid",
+   "items": 8,
+   "params": {
+    "forms": [
+     "box"
+    ]
+   }
+  },
+  {
+   "id": "a-bed-on-paper",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "place": "8 feet by 4 feet, sun from 9 to 5, zone 6, new bed",
+      "key": "all four get enough sun, and lavender lives through a zone 6 winter if the soil drains. Compost: 8 × 4 × 1/4 = 8 cubic feet"
+     },
+     {
+      "place": "6 feet by 2 feet, sun from 7 to 11, zone 6, new bed",
+      "key": "4 hours: lettuce fits, the others want more. Compost: 6 × 2 × 1/4 = 3 cubic feet"
+     },
+     {
+      "place": "4 feet by 4 feet, sun all day, zone 3, new bed",
+      "key": "tomato, bean and lettuce are for one summer, so the zone does not stop them. Lavender would die in winter. Compost: 4 × 4 × 1/4 = 4 cubic feet"
+     },
+     {
+      "place": "10 feet by 2 feet, sun all day, zone 7, beside a painted wall of 1950",
+      "key": "first a soil test for lead by a grown-up, or another place. Until then the bed stays on paper. Compost: 10 × 2 × 1/4 = 5 cubic feet"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler; seed packets or plant tags if you have some",
+   "setup": "your place: {place} | plants to choose from. Tomato: 6 to 8 hours of sun, 24 inches apart. Bush bean: 6 to 8 hours, 4 inches apart. Lettuce: 4 hours are enough, 8 inches apart. Lavender: 6 hours, dry soil, zones 5 to 9",
+   "ask": "draw the bed, one square for 6 inches | choose two plants and mark where each one stands when it is grown | work out the compost for a layer of 3 inches | write why you left the other two out | compare: {key}",
+   "watch": [
+    {
+     "see": "If each plant has the room of a grown plant",
+     "means": "July will look the way you drew it.",
+     "next": "Draw the bed again for the month of sowing."
+    },
+    {
+     "see": "If you chose by taste and forgot the sun",
+     "means": "Everybody does that once.",
+     "next": "Write the hours of sun on top of the page."
+    },
+    {
+     "see": "If your compost number has cubic feet",
+     "means": "That is what stands on the bag.",
+     "next": "Check that you turned 3 inches into 1/4 foot."
+    },
+    {
+     "see": "If you planned the bed by the old wall",
+     "means": "Look at the year of the wall.",
+     "next": "Move the bed or use pots with clean soil."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | in a real garden: gloves, only plants you know, nothing in the mouth, hands washed after; no digging before a grown-up has called 811"
+  }
+ ],
+ "left_out": {
+  "care of a grown lawn, mowing, mulch": "in lawn-garden-and-landscape-maintenance"
+ },
+ "lines": {
+  "plant": "A garden note. What is the most likely trouble?",
+  "plant.l": "the place is too dark for this plant, and water or food cannot make up for it",
+  "plant.w": "the soil stays wet, and roots without air die",
+  "plant.z": "the plant's zone number is higher than the garden's",
+  "plant.w1": "they stretch toward the light",
+  "plant.w2": "they grow to where the light is",
+  "plant.w3": "full sun means at least 6 hours",
+  "plant.w4": "much leaf and no fruit in the shade",
+  "plant.w5": "beans need more sun than lettuce",
+  "plant.w6": "same pot, same water, another light",
+  "plant.w7": "the tree took the sun away",
+  "plant.w8": "only the light differs",
+  "plant.w9": "they stretch in the dark",
+  "plant.w10": "food does not take the place of light",
+  "plant.w11": "wet and still limp: the roots cannot breathe",
+  "plant.w12": "the water cannot leave",
+  "plant.w13": "the base rots",
+  "plant.w14": "healthy roots are pale and firm",
+  "plant.w15": "nobody asks the soil",
+  "plant.w16": "roof water runs to it, and clay holds it",
+  "plant.w17": "the soil never dries at the top",
+  "plant.w18": "water was not what it lacked",
+  "plant.w19": "it is wet all the time",
+  "plant.w20": "wet soil lets stem rot in",
+  "plant.w21": "zone 5 has much colder nights than zone 8",
+  "plant.w22": "4 is colder than 7",
+  "plant.w23": "its limit is far above that cold",
+  "plant.w24": "snow shields; the air above was too cold",
+  "plant.w25": "it cannot live through that winter outside",
+  "plant.w26": "three zones too warm for the place",
+  "plant.w27": "the twin met the cold",
+  "plant.w28": "it is a plant for places with hardly any frost",
+  "plant.w29": "what counts is the zone where it will stand",
+  "plant.w30": "sun and drainage were right, the winter was not",
+  "tag.i1": "Can it live there in winter?",
+  "tag.i1.why": "the higher the number, the milder the winter",
+  "tag.i2": "What does the zone leave out?",
+  "tag.i2.why": "the map rests on the average coldest winter night only",
+  "tag.i3": "What helps both?",
+  "tag.i3.why": "it loosens clay and helps sand to hold water; a little sand in clay can set hard",
+  "tag.i4": "How many cubic feet?",
+  "tag.i4.why": "3 inches are 1/4 foot; 8 × 3 × 1/4 = 6",
+  "tag.i5": "How many bags for 1 inch?",
+  "tag.i5.why": "48 / 12 = 4",
+  "tag.i6": "How many plants fit?",
+  "tag.i6.why": "6 feet are 72 inches; 72 / 18 = 4 gaps, and 4 gaps need 5 plants",
+  "tag.i7": "What happens by July?",
+  "tag.i7.why": "the spacing is for the grown plant; tight leaves also stay wet and get sick",
+  "tag.i8": "What do you do?",
+  "tag.i8.why": "some plants droop in the heat and come back by themselves",
+  "tag.i9": "What do you check before you water?",
+  "tag.i9.why": "dry soil: water; wet soil: wait",
+  "tag.i10": "What comes first?",
+  "tag.i10.why": "old paint can leave lead in the soil; until the result is known, stay out of that soil",
+  "tag.i11": "Which garden still works?",
+  "tag.i11.why": "EPA advises raised beds with clean soil above a barrier; leaves and roots carry soil dust",
+  "tag.i12": "What is the risk?",
+  "tag.i12.why": "a small seed carries little food",
+  "tag.i13": "What goes wrong?",
+  "tag.i13.why": "wide is good, deep is not; a buried stem can rot",
+  "tag.i14": "What is the honest advice?",
+  "tag.i14.why": "plants make their food with light; fertilizer is not a meal",
+  "tag.i15": "Which plan fits?",
+  "tag.i15.why": "seven hours of sun suit herbs; the pot stands inside, where it cannot fall out of the window",
+  "tag.i16": "What is wrong?",
+  "tag.i16.why": "natural does not mean harmless; use finished compost, and wash what you eat raw",
+  "tag.i17": "Why not take it?",
+  "tag.i17.why": "deck wood from before 2004 was often treated with it; do not saw, sand or burn it",
+  "tag.i18": "Why does this test prove nothing about water?",
+  "tag.i18.why": "sun or water: nobody can say which one made the difference",
+  "tag.i19": "How much soil fills it?",
+  "tag.i19.why": "6 × 4 × 1 = 24",
+  "tag.i20": "How much compost is that?",
+  "tag.i20.why": "24 / 4 = 6, and the other 18 are soil",
+  "tag.i21": "When about?",
+  "tag.i21.why": "21 days are left in May, June has 30, that makes 51; 9 more lead to July 9",
+  "tag.i22": "Which is it, and does the zone matter?",
+  "tag.i22.why": "it has to live through the winter where it stands",
+  "tag.i23": "What do you do with it?",
+  "tag.i23.why": "some are deadly, also when cooked; nobody can tell from a picture in a book alone",
+  "tag.i24": "What do you say?",
+  "tag.i24.why": "any digging with a shovel needs the call, at least three working days ahead; some states ask for more"
+ },
+ "sources": [
+  "https://planthardiness.ars.usda.gov/",
+  "https://extension.oregonstate.edu/catalog/em-9308-how-use-compost-gardens-landscapes",
+  "https://www.epa.gov/lead/healthy-gardening-practices-reduce-exposure-lead-contaminated-soil",
+  "https://yardandgarden.extension.iastate.edu/how-to/tree-planting-basics",
+  "https://extension.umd.edu/resource/overwatered-indoor-plants (summary only)",
+  "from memory, please check: raw manure and salad; lead arsenate is not named; CCA wood until 2004 stands on the fastener page",
+  "https://811beforeyoudig.com/Before-You-Dig/ (opened: any digging, also a garden; a few business days ahead)",
+  "https://extension.umd.edu/resource/overwatered-indoor-plants (opened)"
+ ]
+}

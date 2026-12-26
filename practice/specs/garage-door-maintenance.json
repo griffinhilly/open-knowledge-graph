@@ -1,0 +1,734 @@
+{
+ "topic": "garage-door-maintenance",
+ "learner": "self",
+ "understand": {
+  "force": "springs carry most of the weight of the door; springs, cables and their brackets are under great tension also when nothing moves",
+  "two": "two guards for people: the door reverses when it touches something, and an electric eye stops it when something is in the way",
+  "test": "a grown-up tests both every month; you know the result that counts and write it down",
+  "signs": "crooked, loud, heavy, a gap in a spring, a frayed cable: nobody uses the door",
+  "who": "you: look from the floor with the door shut, log, warn | a grown-up: tests, oil, wall button | a technician: springs, cables, brackets, tracks"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "knows who does which job at a garage door"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains the guards and decides what a sign means"
+  },
+  "log": {
+   "claim": "produce",
+   "does": "makes a monthly log that a grown-up can use, and reads what it shows"
+  },
+  "teach": {
+   "claim": "transfer",
+   "does": "explains one danger to somebody younger without fear and without a trick"
+  }
+ },
+ "errors": {
+  "too-careful": {
+   "looks": "gives a harmless job to a specialist",
+   "suggests": "may see danger in everything about the house",
+   "next": "ask: does anybody climb, open or touch something here?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "bought-once-means-for-ever": {
+   "looks": "trusts a thing or a repair for ever",
+   "suggests": "may have heard that in an advertisement",
+   "next": "ask: what wears out, clogs or runs down here?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "whose-part-is-it",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "garage",
+    "groups": {
+     "y": "you",
+     "g": "a grown-up, with the manual",
+     "t": "a trained technician"
+    },
+    "items": [
+     {
+      "t": "write the date of the last test on the calendar",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "tell a grown-up that the door sounds different",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "with the door shut, look from a few steps back and note what looks crooked",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "remind the family on the first of the month",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "explain to a small cousin why nobody runs under a closing door",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "draw the door and label spring, cable, track and eye",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "read the safety page of the manual aloud",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "tell a grown-up that the door has stopped halfway, and stay away from it",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "put “out of order” on the family board",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "look up the make and year on last year's bill",
+      "g": "y",
+      "e": {
+       "g": "too-careful",
+       "t": "too-careful"
+      }
+     },
+     {
+      "t": "lay a flat board on the floor and test whether the door turns back",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pass a broom handle through the beam while the door closes",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "move the wall button higher, out of reach of small children",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "put a little silicone spray on the rollers, opener unplugged",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "wipe the glass of the electric eye, opener unplugged",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "change the battery in the remote and keep it out of children's hands",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "unplug the opener when a test fails, with the door fully shut",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "read the manual and follow its order for the monthly test",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "decide that nobody uses the door until it is repaired",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "call the repair service and describe the fault",
+      "g": "g",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "replace a spring with a gap in it",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "tighten the bracket at the bottom corner",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "put a cable back on its drum",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "straighten a bent track",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "wind up a spring that has grown weak",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "take off a fastener with a red head",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "balance a door that drops by itself",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "free a door that hangs crooked in its tracks",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "fit new springs on both sides",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "t": "swap a frayed cable",
+      "g": "t",
+      "e": {
+       "y": "takes-on-a-trained-job",
+       "g": "takes-on-a-trained-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "door-sense",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "door",
+    "items": [
+     {
+      "id": "q1",
+      "show": "The motor is small, yet the heavy door goes up.",
+      "a": "The springs",
+      "no": {
+       "The rollers in the tracks": "does-not-know-it-yet",
+       "The electric eye at the floor": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "The door is shut and quiet.",
+      "a": "No, they are under the greatest tension",
+      "no": {
+       "Yes, nothing moves, so nothing can happen": "goes-by-the-look",
+       "Yes, unless the opener is plugged in": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "In the board test the closing door touches the board and stops, but does not go up again.",
+      "a": "The test has failed",
+      "no": {
+       "The test is passed, because it stopped": "goes-by-the-look",
+       "The board was too short for the test": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "The board test fails. The door is fully shut.",
+      "a": "Disconnect the opener until it is repaired",
+      "no": {
+       "Test it once more with something softer": "stays-in-danger",
+       "Use it, but only when no child is at home": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "The door turns back when it touches the board. The electric eye does not react to the broom.",
+      "a": "No, one of two guards is broken",
+      "no": {
+       "Yes, one guard is enough for a small door": "bought-once-means-for-ever",
+       "Yes, if everybody walks faster": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "The electric eye sits 4 to 6 inches above the floor.",
+      "a": "A small child or a pet on the floor is seen",
+      "no": {
+       "It is easier to dust down there": "does-not-know-it-yet",
+       "It only has to see the tires of a car": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "An opener was made in 1985. It does not turn back.",
+      "a": "Replace it",
+      "no": {
+       "Keep it, it has worked for so long": "bought-once-means-for-ever",
+       "Bend the eye until it works": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "One spring shows a gap of two fingers.",
+      "a": "Nobody uses the door, a technician comes",
+      "no": {
+       "They push the two ends together again": "takes-on-a-trained-job",
+       "They open it only one last time to get the car out": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A cable looks like a frayed shoelace.",
+      "a": "It can snap, and the door can fall",
+      "no": {
+       "It can scratch the paint on the door": "does-not-know-it-yet",
+       "It can make the opener use more power": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Friends play: who rolls under the closing door last?",
+      "a": "I am out. Doors like this have killed children",
+      "no": {
+       "Only with the electric eye switched on": "stays-in-danger",
+       "Only once, and I go first": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "Your little brother rides his scooter toward the closing door.",
+      "a": "Shout stop, and stay out of the doorway yourself",
+      "no": {
+       "Run under the door to hold it up": "stays-in-danger",
+       "Wait and see whether the eye works": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "The wall button hangs at the height of a four-year-old.",
+      "a": "A grown-up puts it as high as is practical",
+      "no": {
+       "It gets a brighter color to be seen": "does-not-know-it-yet",
+       "Nothing, small children love to press buttons": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "The door screams on its way up. A neighbor says: spray oil on everything.",
+      "a": "Springs, cables and tracks are left alone",
+      "no": {
+       "Nothing, oil never hurts a door": "does-not-know-it-yet",
+       "Oil is only for garage doors that are made of wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "The remote lies on the kitchen table. The three-year-old presses it.",
+      "a": "Remotes are kept away from children",
+      "no": {
+       "Remotes work only in the garage": "does-not-know-it-yet",
+       "The table should be nearer the garage": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "The power is out. The door is open. Somebody wants to pull the red cord.",
+      "a": "The door could fall",
+      "no": {
+       "The cord could break, and a new one costs money": "does-not-know-it-yet",
+       "The motor could start to turn": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "The door closes and jumps up again each evening at the same time. Nothing is in the way.",
+      "a": "Low sun shines into the eye",
+      "no": {
+       "The motor is too warm in the evening": "does-not-know-it-yet",
+       "The springs are too strong": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Somebody wants to hold the wall button down, because then the door closes in spite of the eye.",
+      "a": "It switches off the guard for people",
+      "no": {
+       "It wears out the button too fast": "does-not-know-it-yet",
+       "It makes the door close far too slowly in winter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The log says: “March ok, April ok, May –, June board test failed”.",
+      "a": "Nobody knows since when it has been unsafe",
+      "no": {
+       "The door will not work in May": "does-not-know-it-yet",
+       "The April result does not count any more": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The door works every day. “Why test it?”",
+      "a": "Working and stopping in time are two things",
+      "no": {
+       "A test makes the door quieter": "does-not-know-it-yet",
+       "The law fines each family without a log": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A technician says: “I always replace both springs.” Only one is broken.",
+      "a": "Both have worked equally long",
+      "no": {
+       "Springs are sold only in summer": "does-not-know-it-yet",
+       "One new spring would be too quiet": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "A door hangs crooked, one corner lower. It is half open.",
+      "a": "Stay out from under it, tell a grown-up",
+      "no": {
+       "Push the low corner up with both hands": "takes-on-a-trained-job",
+       "Walk through while it still holds": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "You live in an apartment. The building has a big garage door for all.",
+      "a": "Know the manager's number and wait until it is shut",
+      "no": {
+       "Test it with a board after school": "does-not-know-it-yet",
+       "Hold it open for the cars behind": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The door is 7 feet wide and weighs 150 pounds. The springs carry nine tenths.",
+      "a": "15 pounds",
+      "no": {
+       "135 pounds": "counts-it-wrong",
+       "9 pounds": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A video shows how to change such a spring with two screwdrivers.",
+      "a": "What happens when a screwdriver slips",
+      "no": {
+       "How long a new spring lasts": "does-not-know-it-yet",
+       "How much new screwdrivers cost": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "garage-log",
+   "can": "log",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "log": "March: board ok, eye ok | April: board ok, eye slow | May: board ok, eye does not react",
+      "read": "the eye is failing: stop using the opener, repair it"
+     },
+     {
+      "log": "March: board ok, eye ok | April: no entry | May: board: stops, does not go up",
+      "read": "failed; nobody knows since when"
+     },
+     {
+      "log": "March: ok, quiet | April: ok, loud on the left | May: ok, left corner lower",
+      "read": "the tests pass, but the door is crooked: nobody uses it, a technician comes"
+     },
+     {
+      "log": "March: ok | April: ok | May: ok, small cousin moves in next month",
+      "read": "the door has not changed, the people have: wall button, remote, rules"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil",
+   "setup": "a family log of three months | {log}",
+   "ask": "make a better log sheet for one year: date, board test, eye test, sound, looks, who tested, what was done | copy these three months into it | what do they tell you together that no single line tells? (one reading: {read}) | write the note you would leave on the kitchen table | write in big letters what is done when a test fails | you keep the log; a grown-up does the tests while nobody else is near the door",
+   "watch": [
+    {
+     "see": "stops is counted as ok",
+     "means": "it has to go up again",
+     "next": "write the words must reverse at the top"
+    },
+    {
+     "see": "each month is judged alone",
+     "means": "then the slow change is missed",
+     "next": "read down the column, not along the line"
+    },
+    {
+     "see": "you plan to do the board test yourself",
+     "means": "the door is heavy and moves by motor",
+     "next": "your part is pen and calendar"
+    }
+   ],
+   "safety": "paper only; nobody stands in or near the door while a grown-up tests it"
+  },
+  {
+   "id": "explain-to-the-cousins",
+   "can": "teach",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "who": "a cousin of six who races under the door",
+      "fact": "the door is as heavy as two grown-ups, and it does not see everything"
+     },
+     {
+      "who": "a friend of twelve who wants to look inside the spring",
+      "fact": "the spring is wound tight even when the door is shut; it is for technicians only"
+     },
+     {
+      "who": "a grandfather who has taped over the electric eye because it is annoying",
+      "fact": "the eye is the guard that sends the door back up before it touches a child"
+     },
+     {
+      "who": "a neighbor who says that an old door without a reverse has never hurt anybody",
+      "fact": "US rules have asked for it since 1991, because children died"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "explain the danger to {who} | the fact you need: {fact}",
+   "ask": "write four sentences: what they like about it or why they do it | the fact | what to do instead | a friendly end | read it aloud: would that person listen? | cut one sentence | then write the question they will ask back, and your answer",
+   "watch": [
+    {
+     "see": "you only say it is forbidden",
+     "means": "a rule without a reason is soon forgotten",
+     "next": "put the fact first"
+    },
+    {
+     "see": "the text is scary",
+     "means": "fear makes people look away",
+     "next": "one fact is enough, then what to do"
+    },
+    {
+     "see": "you tell a grandparent what to do",
+     "means": "it can work if you ask",
+     "next": "try: may we ask somebody to look at the eye together?"
+    }
+   ],
+   "safety": "words only; nobody shows the danger at the real door"
+  }
+ ],
+ "left_out": {
+  "the balance test by hand": "the CPSC sheet describes it for grown-ups: opener off, door moved by hand; left out here, because a weak spring lets the door fall",
+  "spring repair": "trained technicians only"
+ },
+ "sources": [
+  "https://www.cpsc.gov/s3fs-public/garage.pdf (opened: about 73 children from 2 to 14 trapped and killed since March 1982, no end year given, sheet marked 04/11, so the number is not used; board test with a 2x4; check every 30 days; openers since 1991 must reverse, second guard since 1993; eye 4 to 6 inches above the floor; wall button as high as practical; remote away from children; an unbalanced door can crash down)",
+  "from memory: which parts are under tension; no lubricant on tracks"
+ ],
+ "lines": {
+  "garage": "who does this?",
+  "garage.y": "it is done by looking from a safe place, writing or telling; nothing is touched and nothing moves",
+  "garage.g": "it needs the door to run or the opener to be unplugged, but none of the parts under tension",
+  "garage.t": "the part is under great tension or carries the weight of the door",
+  "garage.w1": "rollers and hinges only, door shut; never springs, cables or tracks",
+  "garage.w2": "the cable pulls on it; when it comes loose it flies",
+  "door.q1": "what does most of the lifting?",
+  "door.q1.why": "The springs are stretched or wound while the door comes down. On the way up they give that force back.",
+  "door.q2": "are the springs harmless now?",
+  "door.q2.why": "With the door down the springs are wound the tightest. Quiet does not mean slack.",
+  "door.q3": "what does that mean?",
+  "door.q3.why": "It must reverse. A door that only stops could still hold a person down.",
+  "door.q4": "what does the grown-up do?",
+  "door.q4.why": "An opener that does not reverse can kill. It stays off until it is adjusted, repaired or replaced.",
+  "door.q5": "is the door safe to use?",
+  "door.q5.why": "The eye should send the door back up before it touches anybody.",
+  "door.q6": "why so low?",
+  "door.q6.why": "A beam at the height of a grown-up's belt would pass over a crawling child.",
+  "door.q7": "what is right?",
+  "door.q7.why": "US openers made since 1991 must reverse, and since 1993 there has to be a second guard.",
+  "door.q8": "what does the family do?",
+  "door.q8.why": "A gap means that the spring is broken. The door can drop with its full weight.",
+  "door.q9": "what is the danger?",
+  "door.q9.why": "The cable carries weight each time the door moves. Nobody opens or closes it, not even by hand.",
+  "door.q10": "what is the best answer?",
+  "door.q10.why": "In the US dozens of children from 2 to 14 have been trapped and killed under such doors.",
+  "door.q11": "what do you do first?",
+  "door.q11.why": "Never run toward a moving door. Then call a grown-up. The guards are there for accidents, not for trying out.",
+  "door.q12": "what should change?",
+  "door.q12.why": "A child who can start the door can also be under it.",
+  "door.q13": "what is wrong?",
+  "door.q13.why": "A grown-up may treat hinges and rollers by the manual. New noise can also mean worn parts: ask a technician.",
+  "door.q14": "what is the rule?",
+  "door.q14.why": "Whoever starts the door must see it. From the kitchen nobody does.",
+  "door.q15": "why is that a bad idea now?",
+  "door.q15.why": "The cord sets the door free from the opener. If a spring is weak, nothing holds the open door.",
+  "door.q16": "what may be the reason?",
+  "door.q16.why": "Bright light, dust or a shifted eye can break the beam. A grown-up looks at it; nobody tapes it over.",
+  "door.q17": "what is wrong?",
+  "door.q17.why": "Some openers allow this for a fault. The right answer is to find out why the eye reacts.",
+  "door.q18": "what does the May line cost?",
+  "door.q18.why": "A missing test is a hole in what you know. That is why it is done every month.",
+  "door.q19": "what is the best reason?",
+  "door.q19.why": "Every day shows that it opens and shuts. Only the test shows that it turns back.",
+  "door.q20": "what could be a good reason?",
+  "door.q20.why": "They have lifted the door together the same number of times. You can still ask for the reason and the price.",
+  "door.q21": "what do you do?",
+  "door.q21.why": "Something has let go. A crooked door can fall at any moment.",
+  "door.q22": "what is useful for you?",
+  "door.q22.why": "Shared doors open and shut for many cars. Tests are the manager's job.",
+  "door.q23": "how much is left for the opener?",
+  "door.q23.why": "One tenth of 150 is 15. If a spring breaks, all 150 pounds are there at once.",
+  "door.q24": "what does the maker not tell?",
+  "door.q24.why": "A wound spring turns a tool into a missile. Technicians use fitting bars and training."
+ }
+}

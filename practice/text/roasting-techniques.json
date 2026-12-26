@@ -1,0 +1,183 @@
+{
+ "title": "Roasting in the oven",
+ "intro": "You are learning what hot, dry air does to food and how to tell when meat is safe. A grown-up does the oven work.",
+ "errors": {
+  "stops-too-soon": {
+   "means": "One number may seem easy to keep for all foods, so you may have stopped below the right one.",
+   "next": "Ask: which food is it? Is it ground, whole or poultry?"
+  },
+  "forgets-the-rest": {
+   "means": "The number is reached, so it may seem done without the rest.",
+   "next": "Whole cuts need 145°F and 3 minutes of rest."
+  },
+  "back-in-for-nothing": {
+   "means": "You may be using 165°F for everything.",
+   "next": "Compare with the list of numbers."
+  },
+  "color-shows-it": {
+   "means": "Brown food looks done, so color or juice may have decided it.",
+   "next": "Brown is about flavor, and the thermometer is about safety."
+  },
+  "hotter-is-better": {
+   "means": "Heat browns, so a hotter oven may seem to cure all.",
+   "next": "Ask: is the outside dry, and is there space?"
+  },
+  "forgets-the-water": {
+   "means": "You cannot see the water in the oven, so it is easy to forget.",
+   "next": "Ask where the steam goes."
+  },
+  "believes-the-saying": {
+   "means": "You hear everywhere that searing seals the juice in.",
+   "next": "Think of the hiss in the pan. That is juice leaving."
+  }
+ },
+ "tasks": {
+  "what-does-the-thermometer-say": {
+   "title": "What does the thermometer say?",
+   "about": "This checks that you can read an inside temperature and say what comes next."
+  },
+  "what-went-wrong": {
+   "title": "What went wrong?",
+   "about": "This checks that you can find the cause of a roasting result."
+  },
+  "one-pan-one-clock": {
+   "title": "One pan, one clock",
+   "materials": "paper and pencil",
+   "setup": "A grown-up will roast one evening.\nThe pan holds: {foods}.\nDinner is at {time}.",
+   "say": "Draw the pan from above, with space between the pieces.\nWork backward from dinner. When does each food go in?\nAnswer: {plan}.\nTry a second way: all go in together, but in other sizes. Which must be small, and which large?\nWrite three orders for the cook, one of them about drying the vegetables. Give the reason for each.",
+   "watch": [
+    {
+     "see": "If you counted forward from the first food:",
+     "means": "Dinner will be late.",
+     "next": "Start at the end and go back."
+    },
+    {
+     "see": "If the pan has no gaps:",
+     "means": "The vegetables will steam.",
+     "next": "Use two pans."
+    },
+    {
+     "see": "If meat is to go on the same pan:",
+     "means": "Raw juice runs to the vegetables.",
+     "next": "Give the meat a pan of its own, and use a thermometer."
+    },
+    {
+     "see": "If both ways give one dinner time:",
+     "means": "Then you see how size and time go together.",
+     "next": "Say which way you would choose, and why."
+    }
+   ],
+   "safety": "Use paper only, with no oven and no knife.\nCooking is something to do with a grown-up in the kitchen. The grown-up does the work at the oven."
+  },
+  "answer-the-saying": {
+   "title": "Answer the saying",
+   "materials": "nothing but you and a partner, if you like",
+   "setup": "Somebody at the table says: “{claim}.”",
+   "say": "Say first what is right in it, or why people believe it.\nThen give the fact: {fact}.\nHow could somebody find out without trusting you? Plan a fair test or name a source.\nEnd with one sentence that they can keep.",
+   "watch": [
+    {
+     "see": "If you win and the other person is silent:",
+     "means": "That person may not have changed their mind.",
+     "next": "Ask what would convince them."
+    },
+    {
+     "see": "If your proof is “my book says so”:",
+     "means": "That is a start.",
+     "next": "Say who wrote it and how they know."
+    },
+    {
+     "see": "If the plan has one difference only:",
+     "means": "Then the test can answer.",
+     "next": "Say what you would write down."
+    }
+   ],
+   "safety": "This is talk and paper only."
+  }
+ },
+ "lines": {
+  "temp": "A grown-up measures in the thickest part. What comes next? Tap one. Then tap the check mark.",
+  "temp.s": "it has reached the safe number for this food",
+  "temp.r": "a whole cut has reached 145°F, and the rest belongs to it",
+  "temp.n": "it is below the safe number for this food",
+  "temp.r1": "All poultry, also ground, needs 165°F. 165 is just enough.",
+  "temp.r2": "All poultry, also ground, needs 165°F. 167 is above it.",
+  "temp.r3": "All poultry, also ground, needs 165°F. 166 is above it.",
+  "temp.r4": "All poultry, also ground, needs 165°F. 170 is above it.",
+  "temp.r5": "Ground beef and pork need 160°F, since grinding spreads germs all through. 161 is above it.",
+  "temp.r6": "Ground beef and pork need 160°F, since grinding spreads germs all through. 163 is above it.",
+  "temp.r7": "Fish needs 145°F. 146 is above it.",
+  "temp.r8": "Fish needs 145°F. 148 is above it.",
+  "temp.r9": "Egg dishes need 160°F. 162 is above it.",
+  "temp.r10": "Leftovers and casseroles need 165°F. 168 is above it.",
+  "temp.r11": "Whole cuts need 145°F and then 3 minutes of rest. 146 is above it.",
+  "temp.r12": "Whole cuts need 145°F and then 3 minutes of rest. 148 is above it.",
+  "temp.r13": "Whole cuts need 145°F and then 3 minutes of rest. 145 is just enough.",
+  "temp.r14": "Whole cuts need 145°F and then 3 minutes of rest. 147 is above it.",
+  "temp.r15": "Whole cuts need 145°F and then 3 minutes of rest. 150 is above it.",
+  "temp.r16": "Whole cuts need 145°F and then 3 minutes of rest. 149 is above it.",
+  "temp.r17": "Whole cuts need 145°F and then 3 minutes of rest. 151 is above it.",
+  "temp.r18": "Whole cuts need 145°F and then 3 minutes of rest. 152 is above it.",
+  "temp.r19": "Whole cuts need 145°F and then 3 minutes of rest. 146 is above it.",
+  "temp.r20": "Whole cuts need 145°F and then 3 minutes of rest. 148 is above it.",
+  "temp.r21": "All poultry, also ground, needs 165°F. 158 is 7 too few.",
+  "temp.r22": "All poultry, also ground, needs 165°F. 160 is 5 too few.",
+  "temp.r23": "All poultry, also ground, needs 165°F. 161 is 4 too few.",
+  "temp.r24": "All poultry, also ground, needs 165°F. 155 is 10 too few.",
+  "temp.r25": "Ground beef and pork need 160°F, since grinding spreads germs all through. 145 is 15 too few.",
+  "temp.r26": "Ground beef and pork need 160°F, since grinding spreads germs all through. 152 is 8 too few.",
+  "temp.r27": "Whole cuts need 145°F and then 3 minutes of rest. 138 is 7 too few.",
+  "temp.r28": "Whole cuts need 145°F and then 3 minutes of rest. 141 is 4 too few.",
+  "temp.r29": "Whole cuts need 145°F and then 3 minutes of rest. 140 is 5 too few.",
+  "temp.r30": "Fish needs 145°F. 131 is 14 too few.",
+  "temp.r31": "Egg dishes need 160°F. 150 is 10 too few.",
+  "temp.r32": "Leftovers and casseroles need 165°F. 149 is 16 too few.",
+  "oven.i1": "What was the cause? Tap one. Then tap the check mark.",
+  "oven.i1.why": "The pieces steamed one another.",
+  "oven.i2": "What would help? Tap one. Then tap the check mark.",
+  "oven.i2.why": "The oven’s heat first has to turn the water into steam.",
+  "oven.i3": "What does the cook do? Tap one. Then tap the check mark.",
+  "oven.i3.why": "The skin is ready, the middle is not: 165°F.",
+  "oven.i4": "What was the cause? Tap one. Then tap the check mark.",
+  "oven.i4.why": "Cut the beets smaller, or put the carrots in later.",
+  "oven.i5": "What would the cook try next time? Tap one. Then tap the check mark.",
+  "oven.i5.why": "The outer part got far too hot while the middle warmed up.",
+  "oven.i6": "What does searing really do? Tap one. Then tap the check mark.",
+  "oven.i6.why": "Seared meat goes on losing juice. The crust is not waterproof.",
+  "oven.i7": "What can they learn from it? Tap one. Then tap the check mark.",
+  "oven.i7.why": "A fair test changes one thing only.",
+  "oven.i8": "What counts? Tap one. Then tap the check mark.",
+  "oven.i8.why": "Ovens and pieces differ. 145°F and 3 minutes of rest is the goal.",
+  "oven.i9": "What does the cook know? Tap one. Then tap the check mark.",
+  "oven.i9.why": "Clear juice can come before 165°F.",
+  "oven.i10": "What is the mistake? Tap one. Then tap the check mark.",
+  "oven.i10.why": "A clean plate for cooked food, every time.",
+  "oven.i11": "Is the chicken done? Tap one. Then tap the check mark.",
+  "oven.i11.why": "Bone heats in another way than meat, so the number misleads.",
+  "oven.i12": "What is the puddle? Tap one. Then tap the check mark.",
+  "oven.i12.why": "It has to leave as steam before they can brown.",
+  "oven.i13": "What would the grown-up do? Tap one. Then tap the check mark.",
+  "oven.i13.why": "The hot pan browns the side that touches it.",
+  "oven.i14": "What happens? Tap one. Then tap the check mark.",
+  "oven.i14.why": "The recipe counts from a hot oven.",
+  "oven.i15": "Why? Tap one. Then tap the check mark.",
+  "oven.i15.why": "The outside was hotter. The heat goes on inward.",
+  "oven.i16": "What is right? Tap one. Then tap the check mark.",
+  "oven.i16.why": "The words differ by the food: bread is baked, vegetables and meat are roasted.",
+  "oven.i17": "How will they come out? Tap one. Then tap the check mark.",
+  "oven.i17.why": "The foil keeps the steam in.",
+  "oven.i18": "What is the likeliest result? Tap one. Then tap the check mark.",
+  "oven.i18.why": "First dry them and give them space.",
+  "oven.i19": "What comes next? Tap one. Then tap the check mark.",
+  "oven.i19.why": "Every part has to get there.",
+  "oven.i20": "What happened? Tap one. Then tap the check mark.",
+  "oven.i20.why": "Brown is sweet and nutty. Black is bitter.",
+  "oven.i21": "What does a young person do? Tap one. Then tap the check mark.",
+  "oven.i21.why": "The grown-up turns the oven off and keeps the door shut.",
+  "oven.i22": "Why? Tap one. Then tap the check mark.",
+  "oven.i22.why": "More water has to leave first.",
+  "oven.i23": "What is the slip? Tap one. Then tap the check mark.",
+  "oven.i23.why": "Grinding carries germs from the outside to the inside: 160°F.",
+  "oven.i24": "What must the cook find out? Tap one. Then tap the check mark.",
+  "oven.i24.why": "200°C is about 390°F. 200°F is far too cool."
+ }
+}

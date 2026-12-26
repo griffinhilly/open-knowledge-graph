@@ -25,61 +25,88 @@ status: validated
 # Pan Preheating and Readiness
 
 ## Core Idea
-Heating your pan to the proper temperature before cooking ensures even cooking, proper browning, and prevents sticking. Different cooking methods—searing, sauteing, shallow frying—require different preheat temperatures based on desired outcomes and ingredient behavior.
+A pan needs some time until the heat has spread. In a metal pan that is hot enough, food hisses, browns and sticks less. A nonstick pan is never heated empty and never on high, because its coat can give off harmful fumes. Signs tell you more than the clock: oil that shimmers is ready, and oil that smokes is too hot.
 
 ## How It's Best Learned
-Watch a video of water drops in a pan at low, medium and high heat, and sort the pictures by heat. At the stove an adult does it: a dry, empty pan with no oil in it, two or three drops from the fingertips, face back, and children at least 3 feet (1 m) away. Never put water in a pan with oil: it spits and burns. Never heat an empty nonstick pan on high heat. Compare the timing and the water beads in the videos to develop intuition for proper preheating.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. You can learn everything on this page at a table with paper.
+
+1. Draw a pan from above. Color where the heat is after 10 seconds, 1 minute and 3 minutes.
+2. Watch a video of water drops at low, medium and high heat. Sort them: lies flat, hisses away, rolls about.
+3. Make a table for thin steel, iron and nonstick. May it be heated empty? Which heat?
+4. Watch a video of oil in a pan. Stop it when the oil shimmers.
+
+The water test is a grown-up’s job. It needs a dry, empty metal pan with no nonstick coat and no oil. Two or three drops are enough, with the face held back. Never put water in a pan with oil.
+
+If a nonstick pan overheats and gives off fumes, a grown-up turns the burner off. You leave the kitchen at once, and birds come out too. Anyone who feels ill calls Poison Help at 1-800-222-1222. If somebody has trouble breathing, call 911.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+If you are stuck, ask: which pan is it, and what is in it?
 
 ## Common Misconceptions
-- All cooking requires the same pan temperature (sauteing requires less heat than searing; oils break down at high temperatures)
-- Pans preheat in under a minute (most pans need 2–3 minutes to heat thoroughly and evenly)
-- Preheating is unnecessary for low-heat cooking (cold pans cause sticking and uneven cooking even at low heat)
+- “Every pan may be heated empty.” Never heat a nonstick one empty.
+- “A fixed time does it.” Thin pans need a minute, and heavy ones need several.
+- “All food needs a hot pan.” Garlic in oil or bacon can start cold.
+- “Smoke shows that the pan is ready.” It shows that the pan is too hot.
+- “Drops that last long mean a cool pan.” If they roll about, the pan is very hot.
 
 ## Questions
 
 ```yaml
-- question: "A cook places chicken breast directly into a cold stainless steel pan and turns the heat to medium-high, reasoning the chicken will cook more gently from a cold start. The chicken sticks badly and tears when flipped. What most directly caused the sticking?"
+- question: "Chicken goes into a cold steel pan and sticks. What most likely helps next time?"
   type: multiple-choice
   options:
-    - "Medium-high heat is always too high for chicken — it should be cooked on low heat regardless of pan temperature"
-    - "The protein in the chicken bonded to the metal surface before the pan reached the temperature needed to form a quick-release cooked crust"
-    - "Cold pans cause sticking only in cast iron — stainless steel should not exhibit this problem"
-    - "The chicken needed more oil to prevent sticking regardless of pan temperature"
-  answer: 1
-  explanation: "Proteins adhere to metal surfaces through molecular bonding at low temperatures. In a properly preheated pan, the intense contact heat cooks the protein surface almost instantly, forming a coagulated crust before it can bond to the metal — the food then releases cleanly. In a cold or insufficiently hot pan, the protein has time to chemically grip the metal before the heat arrives to release it. This is the key physical mechanism behind the preheating rule, not just 'more heat equals less sticking.'"
+    - "a cold pan with much less fat in it"
+    - "turning it every second"
+    - "a hot pan with a little oil"
+    - "a lid on the pan"
+  answer: 2
+  explanation: "On hot metal the outside sets quickly and then lets go. The grown-up waits until the oil shimmers. Chicken is done at 165°F (74°C) inside."
 
-- question: "A cook sees thin wisps of smoke rising from olive oil in a preheated pan and immediately adds a steak. Is this the right moment to add the food?"
+- question: "A cook sees thin smoke over the oil. What does it mean?"
   type: multiple-choice
   options:
-    - "Yes — smoking oil signals optimal searing temperature and maximum Maillard reaction potential"
-    - "No — smoking oil is too hot, turns bitter and can catch fire; the steak goes in when oil shimmers, before any smoke"
-    - "Yes — the smoke itself contributes to browning and crust development through direct heat transfer"
-    - "No — the pan still needs several more minutes on high heat, until the smoke is thick and steady, so that the crust forms faster"
+    - "Now the pan is ready."
+    - "It is too hot: burner off."
+    - "It needs a splash of water first."
+    - "It needs more oil."
   answer: 1
-  explanation: "When oil just barely begins to smoke, it has reached its smoke point — beyond which the fat breaks down into acrolein and other bitter compounds. For searing, the ideal moment is just before smoking: when the oil shimmers and flows easily across the pan (roughly 250-300°F), indicating the pan is hot enough for rapid crust development. At the first wisp of smoke, turn the burner off, leave the pan where it is and let it cool: oil that smokes is too hot and can catch fire. If the pan is on fire, a child gets out and shouts for a grown-up. The grown-up turns the burner off if that is safe, slides a lid on from the side and leaves it until the pan is cold. Never use water and never carry the pan. If the fire does not go out, everyone gets out, then calls 911. The goal is the temperature range where rapid Maillard browning occurs without degrading the cooking fat."
+  explanation: "Smoking oil can catch fire. The pan stays there and cools. Water would make the oil spit."
 
-- question: "Pan preheating is only necessary for high-heat cooking like searing — for gentle low-heat applications like scrambled eggs, a cold pan is acceptable and may even produce better results."
+- question: "A nonstick pan should be heated empty on high before the food goes in."
   type: true-false
   answer: false
-  explanation: "Even low-heat cooking requires a preheated pan. The Common Misconceptions section explicitly states that cold pans cause sticking and uneven cooking even at low heat. For scrambled eggs specifically, a preheated pan at medium-low heat allows proteins to set gently and evenly; a cold pan means the eggs begin cooking before the pan reaches temperature, creating uneven contact and promoting the protein-to-metal bonding that causes sticking. Preheating matters at every temperature level — the target temperature changes, not the need to preheat."
+  explanation: "Its coat can get too hot within minutes and give off harmful fumes. Fat or food goes in first, and the heat stays at low to medium."
 
-- question: "When water droplets form spherical beads that skitter across a very hot pan's surface for 20-30 seconds rather than evaporating immediately, this indicates the pan is near searing temperature."
+- question: "On a very hot, dry metal pan, water drops can roll about for many seconds instead of vanishing."
   type: true-false
   answer: true
-  explanation: "This is the Leidenfrost effect: at around 370°F (188°C), water droplets form an insulating vapor cushion beneath themselves, causing them to skitter across the surface rather than immediately boiling away. This visual cue indicates the pan is in the searing temperature zone. For optimal searing, you want the pan just slightly below this point — hot enough to sear protein on contact, but not so hot that cooking fat degrades the moment it hits the surface."
+  explanation: "Steam under each drop holds it up and slows the heat. It is called the Leidenfrost effect and starts at about 380°F (193°C). A grown-up does this test, with no oil in the pan."
 
-- question: "Why does a properly preheated pan reduce sticking for proteins like eggs or fish, even without a nonstick coating?"
+- question: "Why do cooks look for signs and not only at the clock when a pan warms up?"
   type: short-answer
-  answer: "Proteins bond to metal surfaces through molecular adhesion at low temperatures — given time and contact, they grip the pan before cooking. A properly preheated pan delivers intense heat at the moment of contact, causing the protein surface to coagulate and form a cooked crust almost instantly. That crust is physically solid and releases from the metal cleanly, before the slower process of molecular bonding can take hold. A cold pan reverses the order: the protein grips the metal before the heat arrives to release it."
-  explanation: "This mechanism explains why adding food to a cold pan and turning up the heat doesn't achieve the same result as preheating first — the initial low-temperature contact is when the bonding happens, and it can't be undone by subsequently raising the temperature. It also explains why the oil-shimmer readiness cue matters: you need the whole surface at temperature before food touches it, which is why heavier pans (cast iron, carbon steel) produce more consistent results — their thermal mass means the surface temperature drops less dramatically when cold food lands."
+  answer: "Pans and burners differ. A thin pan is hot in a minute, a heavy one takes several. Oil that shimmers shows that it is ready, whatever the clock says."
+  explanation: "Smoke is a sign too: it means too hot, burner off."
 ```
 
 ## Explainer
 
-A pan placed on a cold burner doesn't heat uniformly — the area directly over the heating element gets hot first while the edges lag behind. This temperature gradient means food added too early lands on a patchwork of hot and cool zones, producing uneven browning and inconsistent doneness. Preheating allows time for heat to spread through the pan's metal until the whole surface is at a stable, uniform temperature. Heavier pans — cast iron, carbon steel — take the longest to preheat but retain heat most consistently once hot; lighter pans like thin stainless heat faster but also fluctuate more when cold food lands in them.
+How can you tell that a pan is ready? You read its signs.
 
-The **water drop test** is the simplest readiness indicator. An adult lets two or three drops fall into the dry, empty pan, before any oil goes in: water in hot oil spits and burns. On a cold pan, water spreads and simmers quietly. As the pan reaches medium heat, the drops spit and evaporate quickly. At high heat, something remarkable happens: at around 370°F (188°C), water droplets form spherical beads that skitter across the surface for 30 seconds or more before evaporating. This is the **Leidenfrost effect** — a thin vapor cushion forms under each drop, insulating it from the hot surface. For searing, you want the pan just below this point (around 350°F/175°C): hot enough to sear immediately on contact, but not so hot that the cooking fat breaks down the moment it hits the surface.
+Heat starts above the burner and spreads. Thick metal spreads it slowly, and thin metal quickly. A heavy pan holds more heat when cold food comes in.
 
-Why does a properly preheated pan reduce sticking? Protein in food (eggs, fish, meat) bonds chemically with metal surfaces at low temperatures — this is molecular adhesion. At higher temperatures, the proteins cook quickly enough on contact that they form a coagulated crust before they have time to bond thoroughly with the pan surface, then release cleanly. The pan is effectively sealing the food surface before it can grip. This is why the instruction to add food only to a properly preheated pan is so commonly emphasized; a protein in a cool pan is practically glued to the metal before the heat arrives to release it.
+A nonstick pan has a slippery coat. It is never heated empty and never on high. It can get far too hot within minutes and give off harmful fumes. Fumes can kill birds. If it happens, a grown-up turns the burner off. You leave the kitchen at once, and birds come out too.
 
-Different cooking tasks require different preheat temperatures, which connects directly to your understanding of burner control. **Sautéing** aromatics like onions or garlic needs medium heat — too hot and they burn before they soften. **Searing** meat requires high heat to develop the Maillard crust before the interior overcooks — the pan needs to be hot enough that you hear a forceful sizzle the moment the meat lands. **Scrambled eggs** need medium-low heat on a preheated pan so the proteins set gently rather than turning rubbery. The oil also gives you feedback: when a drop of oil shimmers and flows easily (around 250–300°F/120–150°C), the pan is ready for sautéing; the shimmer is also the sign for searing, and the food goes in then. Any smoke, also a thin wisp, means too hot: turn the burner off, let the pan cool, and never leave the pan.
+With oil in the pan, watch it. Cool oil is thick and slow. Oil that shimmers, glittering in moving ripples, is ready. Oil that smokes is too hot, so the grown-up turns the burner off.
+
+The water test is only for a grown-up, in a dry, empty metal pan with no coat and no oil. A drop that lies flat and steams shows less than 212°F (100°C). A drop that hisses away shows more. A drop that rolls like a bead shows about 380°F (193°C) or more. That is more than most cooking needs. All water is gone before oil goes in.
+
+Why do signs beat the clock? Pans differ, and burners differ. A thin pan may be hot after a minute, while a heavy one needs several. A pan that was warm from before is faster again.
+
+**One example from start to end.** A grown-up makes breakfast with three pans. The nonstick pan is for eggs. Butter goes in, on medium-low heat, and the eggs follow when it foams. The steel pan is for potatoes. It takes medium heat with oil in it. After 2 minutes the oil shimmers. The iron pan is for bread. It gets 5 minutes on medium, until the edge is warm too. In all three cases, the food was ready on the table before the heat went on.
+
+Some foods start cold, such as garlic in oil or bacon. Never leave a pan that is warming up.
+
+Try the signs on paper. Write three words in a row: still, shimmer, smoke. Under each, write what the cook does: wait, add the food, or turn the burner off. A plan like this names a sign and not a time, so it fits any pan.

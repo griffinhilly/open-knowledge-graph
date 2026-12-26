@@ -1,0 +1,201 @@
+{
+ "title": "Locks and deadbolts",
+ "intro": "You are learning to tell a lock fault from a door fault. A lock must also let everybody out.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "which-part": {
+   "title": "Lock, door or way out?",
+   "about": "This checks that you can name the part that makes the trouble."
+  },
+  "what-the-test-shows": {
+   "title": "What does the test show?",
+   "about": "This checks that you can say what a test shows and what a lock must never do."
+  },
+  "find-the-fault": {
+   "title": "Find the fault",
+   "about": "This checks that you can put a search or a safety check in order."
+  },
+  "a-note-for-the-locksmith": {
+   "title": "Write for the locksmith",
+   "materials": "Paper and a pencil.",
+   "setup": "Somebody told you this:\n{story}",
+   "say": "Write a note that a locksmith or a landlord can use. Say what happens, when, what you tested and what it blocks. Underline what you do not know yet. Add one line: can everybody get out?\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If the note says “with the door open” or “shut”:",
+     "means": "The reader can tell lock from frame.",
+     "next": "Add since when."
+    },
+    {
+     "see": "If you wrote “broken”:",
+     "means": "That does not say what happens.",
+     "next": "Write what moves and what does not."
+    },
+    {
+     "see": "If you put the way out first:",
+     "means": "People come before locks.",
+     "next": "Say who might not be able to open it."
+    },
+    {
+     "see": "If you suggested a repair as well:",
+     "means": "That is fine as a question.",
+     "next": "Mark it: “maybe”."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. Keep notes about locks, codes and copies inside the family; do not post them.",
+   "values": {
+    "shut: the bolt goes home only under pressure; since the damp weather. Not known: does it run freely with the door open? Way out: ask if it opens easily from inside": "Shut: the bolt goes home only under pressure; since the damp weather. Not known: does it run freely with the door open? Way out: ask if it opens easily from inside.",
+    "she may not get out in a fire. That is urgent, whatever else works. The landlord or a locksmith fits a thumbturn": "She may not get out in a fire. That is urgent, whatever else works. The landlord or a locksmith fits a thumbturn.",
+    "the knob moves nothing, door open or shut; a part inside is loose. The door stays open until it is mended, which is right. Not known: which lock it is": "The knob moves nothing, door open or shut; a part inside is loose. The door stays open until it is mended, which is right. Not known: which lock it is.",
+    "stiff, door open too; sprayed weekly with an unknown product. Not known: what the maker says. A locksmith may have to clean it": "Stiff, door open too; sprayed weekly with an unknown product. Not known: what the maker says. A locksmith may have to clean it."
+   }
+  }
+ },
+ "lines": {
+  "lock": "A door makes trouble. Which part should somebody look at first? Tap one. Then tap the check mark.",
+  "lock.c": "The trouble is there with the door open too, or it is in the way it turns.",
+  "lock.s": "The lock runs freely when the door is open, so the two halves do not meet.",
+  "lock.x": "Whatever else is wrong, people could be stuck inside.",
+  "lock.w1": "The frame has nothing to do with it.",
+  "lock.w2": "The long screws that hold both halves are loose.",
+  "lock.w3": "Worn pins or a worn copy.",
+  "lock.w4": "The copy is not exact.",
+  "lock.w5": "The link inside has come loose.",
+  "lock.w6": "Damp has got inside it.",
+  "lock.w7": "Dirt or old oil in the cylinder.",
+  "lock.w8": "A part inside has broken or slipped.",
+  "lock.w9": "A locksmith draws it out.",
+  "lock.w10": "Its spring is weak or dirty.",
+  "lock.w11": "The bolt hits the metal plate.",
+  "lock.w12": "The door has dropped.",
+  "lock.w13": "The bolt hits there each time.",
+  "lock.w14": "The wood swells and moves the bolt.",
+  "lock.w15": "It does not reach into its hole.",
+  "lock.w16": "The bolt sits too far out.",
+  "lock.w17": "The hole is no longer where it was.",
+  "lock.w18": "The seal holds the door too far out.",
+  "lock.w19": "The hinge lets the door sink.",
+  "lock.w20": "The hole behind the plate is not deep enough.",
+  "lock.w21": "In smoke nobody finds it.",
+  "lock.w22": "Somebody could be shut in.",
+  "lock.w23": "They could not get out alone.",
+  "lock.w24": "That way out is gone.",
+  "lock.w25": "They shut people in as well as out.",
+  "lock.w26": "The way out is blocked until it is mended.",
+  "lock.w27": "Such locks need a small release on the outer side.",
+  "lock.w28": "A way out must be free.",
+  "lock.w29": "A sticking door can trap somebody.",
+  "lock.w30": "There is no second way.",
+  "proof.i1": "What is ruled out? Tap one. Then tap the check mark.",
+  "proof.i1.why": "The same lock runs well when it does not have to meet the frame.",
+  "proof.i2": "What is the next cheap step? Tap one. Then tap the check mark.",
+  "proof.i2.why": "Dirt or a dry cylinder is common; makers name different products, so the manual decides.",
+  "proof.i3": "Which one do you follow? Tap one. Then tap the check mark.",
+  "proof.i3.why": "The maker knows what the cylinder stands; oil can catch dust.",
+  "proof.i4": "What is the answer? Tap one. Then tap the check mark.",
+  "proof.i4.why": "A way out has to open at once, from the inside, with one move.",
+  "proof.i5": "Why does the deadbolt not do that? Tap one. Then tap the check mark.",
+  "proof.i5.why": "Only turning moves a deadbolt. A latch has a slanted end and a spring.",
+  "proof.i6": "What is a fair request to the landlord? Tap one. Then tap the check mark.",
+  "proof.i6.why": "A locksmith can change the pins and keep the lock; that is called rekeying.",
+  "proof.i7": "What do you check on the box? Tap one. Then tap the check mark.",
+  "proof.i7.why": "This distance is called the backset. Many locks in US homes are made for 2 3/8 or 2 3/4 inches.",
+  "proof.i8": "What should be done first? Tap one. Then tap the check mark.",
+  "proof.i8.why": "The door has sunk; when it is up again, the latch may meet its hole.",
+  "proof.i9": "What is wise? Tap one. Then tap the check mark.",
+  "proof.i9.why": "Metal snaps, and then half of it sits in the lock.",
+  "proof.i10": "What do you do? Tap one. Then tap the check mark.",
+  "proof.i10.why": "Broken glass and climbing hurt people; a phone number on paper in your bag helps.",
+  "proof.i11": "What is weak here? Tap one. Then tap the check mark.",
+  "proof.i11.why": "A door gives way at its weakest part.",
+  "proof.i12": "What is a good reply? Tap one. Then tap the check mark.",
+  "proof.i12.why": "A low first number with an open end is a known trick.",
+  "proof.i13": "When is that repair due? Tap one. Then tap the check mark.",
+  "proof.i13.why": "It is a way out, and she could be alone at the door.",
+  "proof.i14": "Why does that matter? Tap one. Then tap the check mark.",
+  "proof.i14.why": "One test saves a wrong part and a second trip.",
+  "proof.i15": "What is it for? Tap one. Then tap the check mark.",
+  "proof.i15.why": "A grown-up should know where the small tool for it lies.",
+  "proof.i16": "What makes the lock safe again? Tap one. Then tap the check mark.",
+  "proof.i16.why": "A code is a copy that spreads by talking.",
+  "proof.i17": "What is the matter? Tap one. Then tap the check mark.",
+  "proof.i17.why": "A deadbolt holds only when it is all the way out.",
+  "proof.i18": "Which question comes before the purchase? Tap one. Then tap the check mark.",
+  "proof.i18.why": "The way out may not depend on power or a phone.",
+  "proof.i19": "What was the poor choice? Tap one. Then tap the check mark.",
+  "proof.i19.why": "Start such a job early, with a photo of each step.",
+  "proof.i20": "What is better? Tap one. Then tap the check mark.",
+  "proof.i20.why": "A flame can set fire to the door, and boiling water scalds and freezes again.",
+  "proof.i21": "What do you want to know? Tap one. Then tap the check mark.",
+  "proof.i21.why": "9 − 5 = 4.",
+  "proof.i22": "What is the difference? Tap one. Then tap the check mark.",
+  "proof.i22.why": "New pins: 3 × 25 + 60 = 135. New locks: 3 × 45 + 60 = 195. The difference: 195 − 135 = 60.",
+  "proof.i23": "Who does it? Tap one. Then tap the check mark.",
+  "proof.i23.why": "A chisel is a blade, and old paint may hold lead.",
+  "proof.i24": "What must be true before a grown-up does that? Tap one. Then tap the check mark.",
+  "proof.i24.why": "A half-built lock can jam; the door stays open, with somebody on both sides.",
+  "order1": "A bolt will not go home. How do you search? Tap them in order. Then tap the check mark.",
+  "order1.why": "The quick test comes early, because it halves the search.",
+  "order2": "A grown-up changes a lock. Tap them in order. Then tap the check mark.",
+  "order2.why": "Measure before you buy. Test with the door open first, or somebody stands outside.",
+  "order3": "A family checks its way out at bedtime. Tap them in order. Then tap the check mark.",
+  "order3.why": "The test counts only if each person can do it alone."
+ }
+}

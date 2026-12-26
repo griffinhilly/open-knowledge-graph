@@ -1,0 +1,793 @@
+{
+ "topic": "moisture-intrusion-identification-and-sources",
+ "learner": "self",
+ "understand": {
+  "four": "four ways: rain or ground water leaks in, a pipe leaks, damp air turns to water on cold surfaces, water creeps up through stone",
+  "when": "the best clue is when it is wet: with rain, with water use, in cold or muggy weather, or all the time",
+  "where": "the wet place is where the water ended, not where it came in",
+  "log": "a log of a few weeks beats one look",
+  "who": "you look, note and tell; you do not press, open or taste; pros find what is hidden"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "uses time and place to name the way the water came"
+  },
+  "log": {
+   "claim": "explain",
+   "does": "uses notes of days and weather to rule causes in and out"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "makes two ways of water visible on a table and matches them to a home"
+  },
+  "report": {
+   "claim": "produce",
+   "does": "plans a log for two rival causes and says what would decide"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-in",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "r": "rain that leaks in",
+     "p": "a leaking pipe or drain",
+     "c": "damp air on a cold surface",
+     "g": "water creeping up from the ground"
+    },
+    "items": [
+     {
+      "t": "a ring under the skylight grows after each storm",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the window sill is wet when wind drives from the west",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the attic board is dark beside the chimney, and only after wet weeks",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "water shows when the snow on the roof melts",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a drip in the porch starts an hour after the rain",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the wall is wet under a crack in the outside plaster, in stormy weather only",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the top corner of the bedroom turns dark after each storm, summer and winter",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the door frame swells after rain from one side",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the ceiling spot grows when somebody showers above",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a warm wet patch on the floor, summer and winter",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the water meter creeps on with all taps shut",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the cabinet under the sink is wet after each dishwashing",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a stain below the washing machine on the floor above",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the wall behind the toilet is damp, also in dry weeks",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it hisses in the wall, and a wet stripe runs down from there",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the spot smells of drains and grows on days with much flushing",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the bathroom mirror runs after a hot shower",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "drops along the lower edge of the window on frosty mornings",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the cold water pipe is beaded with water on a muggy day",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a glass of ice water stands in its own puddle",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the basement floor sweats in July when the door is open",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the corner behind the dresser is wet in winter, where no air moves",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the metal door frame drips in a cold snap",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the toilet tank is wet outside on hot, damp days, and the floor below it too",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a damp band one foot high runs around the old stone basement",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "white salt marks end in a wavy line above the floor",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "plaster crumbles only near the floor, all along the wall",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the brick wall is darkest at the bottom, in any season",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the low band stays, rain or not, and no pipe is near",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "an old barn wall is wet to the height of a knee",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "tiles lift along the foot of an old wall without a barrier below",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "paint bubbles from the floor up to a hand's height, on all walls",
+      "g": "g",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-log",
+   "can": "log",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "log",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Mon rain, wet. Tue dry, dry. Wed rain, wet. Thu dry, dry.",
+      "a": "Rain gets in somewhere",
+      "no": {
+       "A pipe that leaks all the time": "one-reason-for-all",
+       "Water creeping up from the ground": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Mon rain, dry. Tue sun, wet: guests showered. Wed rain, dry. Thu sun, wet: bath day.",
+      "a": "Water use upstairs",
+      "no": {
+       "Rain that gets in at the roof": "one-reason-for-all",
+       "Damp air from the yard": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "January, frost: the window drips. April, mild: dry. July, hot: dry.",
+      "a": "Damp room air on cold glass",
+      "no": {
+       "Rain through the window frame": "one-reason-for-all",
+       "A pipe inside the window": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "July, muggy: basement wall wet. October, rain: dry. January, frost: dry.",
+      "a": "Damp summer air on cool walls",
+      "no": {
+       "Rain through the basement wall": "one-reason-for-all",
+       "Frost that creeps out of the ground": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Damp band, 12 inches high: March yes, June yes, September yes, December yes. No pipe near.",
+      "a": "Water drawn up from the ground",
+      "no": {
+       "Rain through a crack": "one-reason-for-all",
+       "Damp air on cold glass": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Meter at 10 p.m.: 4,512. Meter at 6 a.m.: 4,519. Nobody used water.",
+      "a": "A pipe leaks",
+      "no": {
+       "The meter counts the hours": "does-not-know-it-yet",
+       "Rain has got into the meter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Ring on the ceiling: May 3 one hand wide, May 10 one hand wide, two storms between.",
+      "a": "An old mark, dry for now",
+      "no": {
+       "The roof leaks more each week": "one-reason-for-all",
+       "A pipe has just burst": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Ring on the ceiling: June 1 one hand, June 8 two hands, June 15 three hands. No rain at all.",
+      "a": "A leak that goes on without rain",
+      "no": {
+       "Rain that comes through the roof": "one-reason-for-all",
+       "An old mark: nothing to do": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "The bathroom fan is broken since May. Since May the ceiling is speckled.",
+      "a": "Repair the fan and note four weeks",
+      "no": {
+       "Paint the ceiling twice this week": "more-is-better",
+       "Open the ceiling to look inside": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A stain sits on the first floor. Above it is a bathroom, above that the roof.",
+      "a": "A log of rain and of showers",
+      "no": {
+       "The color of the bathroom tiles": "does-not-know-it-yet",
+       "The age of the person who saw it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "“The stain is here, so the hole is right above.”",
+      "a": "Water runs along beams before it drips",
+      "no": {
+       "Water always falls straight through": "does-not-know-it-yet",
+       "Holes are always in the basement": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "“Damp at the bottom of the wall always comes from the ground.”",
+      "a": "A washing machine that leaks onto the floor",
+      "no": {
+       "An old wall with salt marks low down": "does-not-know-it-yet",
+       "A stone basement that is damp all year": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "“Rain and stain on the same day: so it is the roof.”",
+      "a": "A window, the wall or a gutter",
+      "no": {
+       "Nothing, a roof is the only way in": "does-not-know-it-yet",
+       "Nothing, the same day is proof enough": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "The pipe is dry when wrapped in insulation. Bare, it was wet on muggy days.",
+      "a": "The water came from the air",
+      "no": {
+       "The pipe had a hole that is now shut": "does-not-know-it-yet",
+       "The insulation has soaked up the leak": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A dehumidifier runs. The band at the bottom of the wall stays wet.",
+      "a": "Water keeps coming through the wall",
+      "no": {
+       "The machine blows water at the wall": "does-not-know-it-yet",
+       "The band was painted on": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A window is wet inside, between two panes that nobody can reach.",
+      "a": "The seal between the panes",
+      "no": {
+       "The curtain in front of it": "does-not-know-it-yet",
+       "The gutter above the window": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "You see a wet patch around an outlet.",
+      "a": "Keep out, fetch a grown-up",
+      "no": {
+       "Feel how wet it is": "stays-in-danger",
+       "Pull out the lamp first": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Somebody wants to press on a brown ceiling to feel whether it is soft.",
+      "a": "It can come down, and mold can fly up",
+      "no": {
+       "Fingers leave marks on white paint": "does-not-know-it-yet",
+       "It would dry too fast after that": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The basement is wet after rain. Two causes are possible: pipe end at the wall, crack in the wall.",
+      "a": "A longer pipe end, then wait for rain",
+      "no": {
+       "Dig up the whole yard at once": "more-is-better",
+       "Fill the crack from a ladder": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Three neighbors in one block have a damp corner, all below each other.",
+      "a": "One cause runs down the building",
+      "no": {
+       "Three families shower too long": "does-not-know-it-yet",
+       "Each home has a leak of its own": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "The dresser was moved a hand's width from the cold wall. After a month the wall is dry.",
+      "a": "Air can now warm and dry the wall",
+      "no": {
+       "A leak in the wall has stopped by itself": "does-not-know-it-yet",
+       "The dresser had kept the rain out": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A note says: “wet again!!!”",
+      "a": "Date, weather, size",
+      "no": {
+       "One more exclamation mark": "does-not-know-it-yet",
+       "The name of the wall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The stain dried in the summer. In November it is back.",
+      "a": "The source was never repaired",
+      "no": {
+       "Every stain comes back in November": "does-not-know-it-yet",
+       "The paint on it was too thin": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "The plumber finds no leak. The roofer finds no hole. It is worst on frosty mornings.",
+      "a": "Damp air on cold spots",
+      "no": {
+       "A second roof above the first": "does-not-know-it-yet",
+       "A pipe outside in the garden": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "drops-from-nowhere",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "do": "Put a cold, dry metal can from the refrigerator on the table. Wait ten minutes. Then do the same with a can at room temperature.",
+      "out": "the cold one gets wet outside, the other stays dry; in very dry air both stay dry",
+      "home": "window glass in winter, cold pipes in summer"
+     },
+     {
+      "do": "Hang a strip of paper towel into a cup with one finger of cold water, so that most of it is above the water. Wait ten minutes.",
+      "out": "the water climbs up the strip, against its weight",
+      "home": "a damp band at the bottom of an old wall"
+     },
+     {
+      "do": "Lay a pencil across a tilted tray. Let ten drops of cold water fall at the top, above one end of the pencil.",
+      "out": "water runs along the pencil and falls off somewhere else",
+      "home": "a beam that carries water away from the hole"
+     },
+     {
+      "do": "Lay one dry sheet of paper towel under a cold can, and put a bag of frozen peas on another sheet.",
+      "out": "both sheets get damp although nothing leaks",
+      "home": "a puddle under a cold tank that is not a leak"
+     }
+    ]
+   },
+   "materials": "a closed can or a bag from the refrigerator, paper towels, a cup, cold water, a tray, a pencil, a cloth",
+   "setup": "on a table, away from anything electric | {do}",
+   "ask": "first write what you expect and why | then look every two minutes and draw it | likely: {out} | where in a home does the same thing happen? ({home}) | how would you tell it from a leaking pipe? name a day on which one is wet and the other is not | last: which single note in a log would have shown it?",
+   "watch": [
+    {
+     "see": "nothing gets wet outside the can",
+     "means": "the air is dry, or the can not cold enough",
+     "next": "that is a result: write how damp the air may be"
+    },
+    {
+     "see": "you say the can leaks",
+     "means": "it looks like that",
+     "next": "wipe it, weigh the idea: is it still full?"
+    },
+    {
+     "see": "the match to a home is right, but the test is missing",
+     "means": "a guess needs a day that could prove it wrong",
+     "next": "think of a dry week with frost"
+    }
+   ],
+   "safety": "cold water only; wipe the table; no experiments at a real damp wall"
+  },
+  {
+   "id": "moisture-log",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "spot": "a ring on the bedroom ceiling, under the bathroom and the roof",
+      "two": "rain or shower",
+      "key": "days with rain and no shower, days with showers and no rain"
+     },
+     {
+      "spot": "wet window corners in the living room",
+      "two": "rain at the frame or damp air on the glass",
+      "key": "frosty dry days against mild rainy days"
+     },
+     {
+      "spot": "a damp basement wall",
+      "two": "rain from the yard or muggy summer air",
+      "key": "a dry muggy week against a cool rainy one"
+     },
+     {
+      "spot": "a wet floor beside the washing machine",
+      "two": "the machine or the wall behind it",
+      "key": "days with and without washing"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil",
+   "setup": "a made-up case: {spot} | two suspects: {two}",
+   "ask": "make a table for 14 days: date, weather, what was used, size of the spot, photo yes or no | which days would tell the two apart? (good ones: {key}) | fill in five invented days so that the first suspect is guilty, then five others for the second | give it to a partner, or read it tomorrow: can the guilty one be found from the table alone? | write the report: what we saw, what it points to, what we do not know",
+   "watch": [
+    {
+     "see": "each day has rain and shower",
+     "means": "then nothing can be told apart",
+     "next": "put in days with only one of them"
+    },
+    {
+     "see": "the size is written as big or small",
+     "means": "next week you will not know what big was",
+     "next": "measure against a door mat or a hand in a photo"
+    },
+    {
+     "see": "you name the cause as sure",
+     "means": "a log points, it does not prove",
+     "next": "write points to"
+    },
+    {
+     "see": "you want to touch or press the spot",
+     "means": "current, mold or a loose ceiling can be there",
+     "next": "look from the floor, take a photo"
+    }
+   ],
+   "safety": "made-up cases; a real damp wall is looked at from a step away and not touched"
+  }
+ ],
+ "left_out": {
+  "what to do after the water": "water-damage-mold-basics",
+  "yard and gutters": "gutter-and-water-drainage-assessment",
+  "pressing or opening walls": "cables, asbestos, lead and mold can be there",
+  "vapor through walls": "named on the page, not scored: it cannot be told by looking"
+ },
+ "sources": [
+  "https://extension.umn.edu/moisture-and-mold-indoors/moisture-basements-causes-and-solutions (opened: liquid water, capillary suction with a ring of damp at the base, vapor, condensation often taken for a leak)",
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened)",
+  "https://extension.umn.edu/protecting-home-rain-and-ice/dealing-and-preventing-ice-dams (opened)"
+ ],
+ "lines": {
+  "way": "which way did the water most likely come?",
+  "way.r": "it comes with rain or melting snow, at the roof, a window or an outside wall",
+  "way.p": "it goes with the use of water or stays the same in any weather, near pipes",
+  "way.c": "warm, damp air meets something cold and leaves drops there",
+  "way.g": "stone and concrete draw it up like a sponge, so it stays low on the wall",
+  "way.w1": "salts travel with the water and stay when it dries",
+  "log.q1": "what do the notes point to?",
+  "log.q1.why": "The spot follows the rain. A steady leak would be wet on Tuesday too.",
+  "log.q2": "what do the notes point to?",
+  "log.q2.why": "It goes with showers and not with rain.",
+  "log.q3": "what do the notes point to?",
+  "log.q3.why": "It comes with cold glass. In April it rains too, and the window is dry.",
+  "log.q4": "what do the notes point to?",
+  "log.q4.why": "Many people take this for a leak. The rainy October speaks against it.",
+  "log.q5": "what do the notes point to?",
+  "log.q5.why": "It is always there and always low.",
+  "log.q6": "what do the notes point to?",
+  "log.q6.why": "With all taps shut the number must stand still.",
+  "log.q7": "what do the notes point to?",
+  "log.q7.why": "It did not grow in two storms. Go on noting: it can still wake up with rain from another side.",
+  "log.q8": "what do the notes point to?",
+  "log.q8.why": "It grows without rain. Somebody has to look at the pipes above, soon.",
+  "log.q9": "what is a good first test?",
+  "log.q9.why": "Change one thing and watch. If it stays speckled, look for another cause.",
+  "log.q10": "what splits the two causes best?",
+  "log.q10.why": "Rain without showers, showers without rain: two such days tell you a lot.",
+  "log.q11": "what is wrong?",
+  "log.q11.why": "The wet place is the end of the way.",
+  "log.q12": "which case breaks this?",
+  "log.q12.why": "Low is a clue, not proof. Ask when it is wet.",
+  "log.q13": "what else could it be?",
+  "log.q13.why": "Rain can enter on many ways. Wind direction is a good extra note.",
+  "log.q14": "what does that show?",
+  "log.q14.why": "A hole would go on leaking under the wrap. Here the warm air no longer meets the cold pipe.",
+  "log.q15": "what does that tell you?",
+  "log.q15.why": "Drying the air does not stop water that is drawn up from the ground.",
+  "log.q16": "what has failed?",
+  "log.q16.why": "Damp air has got in between. Wiping does not help.",
+  "log.q17": "what do you do?",
+  "log.q17.why": "Nobody touches wall, cord or switch. The power company cuts the power.",
+  "log.q18": "why not?",
+  "log.q18.why": "Looking and noting are enough. A professional tests it with the right gear.",
+  "log.q19": "which test is cheap and tells much?",
+  "log.q19.why": "A grown-up puts it on from the ground. If the wall stays wet, the crack is next.",
+  "log.q20": "what does the pattern say?",
+  "log.q20.why": "A shared pipe, wall or gutter is likely. The manager should hear from all three together.",
+  "log.q21": "why?",
+  "log.q21.why": "No hole was closed. So it was damp air that had stood still there.",
+  "log.q22": "what is missing?",
+  "log.q22.why": "Feelings do not show a pattern. Three small facts do.",
+  "log.q23": "what does this prove?",
+  "log.q23.why": "A dry season hides a leak. It does not mend it.",
+  "log.q24": "what have both missed?",
+  "log.q24.why": "No leak is also a result. Cold weather and a cold surface point to the air in the room."
+ }
+}

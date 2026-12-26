@@ -1,0 +1,946 @@
+{
+ "topic": "kabuki-theatre-conventions",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: convention, stylized, hanamichi, mie, onnagata, kumadori, kurogo, kakegoe",
+  "frame": "kabuki shows openly that it is theater; the audience knows the signs",
+  "women": "begun by a woman, Okuni, in Kyoto about 1603; the government banned women from the stage in 1629 and the troupes of young men in 1652; adult men went on and built the art of the onnagata; the ban on women is long gone, but on the main kabuki stages men still play all roles",
+  "now": "performed today in Tokyo, Kyoto and elsewhere; UNESCO list 2008",
+  "colors": "make-up: red for strength and right, blue for evil or ghosts, brown for demons and spirits; books differ in detail",
+  "same": "realist acting has conventions too; we just stop seeing them"
+ },
+ "can": {
+  "term": {
+   "claim": "recognize",
+   "does": "names the convention from what happens on stage"
+  },
+  "when": {
+   "claim": "recognize",
+   "does": "puts the history in order"
+  },
+  "kind": {
+   "claim": "explain",
+   "does": "tells a kabuki convention from a realist one and from what both share (counterexample job)"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "says what a sign means and what it does not"
+  },
+  "show": {
+   "claim": "transfer",
+   "does": "builds a slow held pose for a turning point of your own"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a neighbor of the right one",
+   "suggests": "may know the family but not the difference",
+   "next": "say in one sentence what sets the two apart"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse order",
+   "suggests": "may have read the question the other way round",
+   "next": "say which one comes first, then go on"
+  },
+  "swaps-two-steps": {
+   "looks": "puts two steps in the wrong order",
+   "suggests": "may be sure of the ends but not of the middle",
+   "next": "take only two of them and ask which comes before"
+  },
+  "judges-by-another-tradition": {
+   "looks": "places a custom in the wrong kind of theater",
+   "suggests": "may know one kind of theater only",
+   "next": "ask: does it hide that this is theater, or show it?"
+  },
+  "takes-a-custom-for-an-order": {
+   "looks": "takes a custom for a law",
+   "suggests": "a custom that everybody keeps can feel like a law",
+   "next": "ask: who gave the order, and does it still hold?"
+  },
+  "takes-the-story-for-the-rule": {
+   "looks": "mixes up the story and the way it is shown",
+   "suggests": "may stay inside the story",
+   "next": "ask: does it happen to the characters, or between stage and audience?"
+  },
+  "thinks-all-was-fixed": {
+   "looks": "thinks that an old kind of theater cannot change",
+   "suggests": "may take old for finished",
+   "next": "ask: what was new in it, and when?"
+  },
+  "takes-an-order-for-a-custom": {
+   "looks": "takes an order for a proof that somebody could not act",
+   "suggests": "may think that every rule has a good reason",
+   "next": "ask: who gave the order, and what reason did they give?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-called",
+   "can": "term",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kab",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "the raised walkway through the audience",
+      "a": "hanamichi",
+      "near": [
+       "suppon",
+       "agemaku"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "the held pose at the peak of a scene",
+      "a": "mie",
+      "near": [
+       "roppo",
+       "kata"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "an actor who specializes in women’s roles",
+      "a": "onnagata",
+      "near": [
+       "aragoto",
+       "kurogo"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "the painted lines on the faces of heroes and villains",
+      "a": "kumadori",
+      "near": [
+       "kata",
+       "joshiki-maku"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "the helper in black whom everyone agrees not to see",
+      "a": "kurogo",
+      "near": [
+       "onnagata",
+       "geza"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "the shout from the audience, often an actor’s house name",
+      "a": "kakegoe",
+      "near": [
+       "nagauta",
+       "tsuke"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "the curtain in black, green and brown stripes",
+      "a": "joshiki-maku",
+      "near": [
+       "agemaku",
+       "hanamichi"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "the turning stage",
+      "a": "mawari-butai",
+      "near": [
+       "seri",
+       "suppon"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "the lift in the stage floor",
+      "a": "seri",
+      "near": [
+       "mawari-butai",
+       "hanamichi"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "the small lift in the walkway, for ghosts and spirits",
+      "a": "suppon",
+      "near": [
+       "seri",
+       "agemaku"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "the wooden clappers that beat with a pose or a run",
+      "a": "tsuke",
+      "near": [
+       "geza",
+       "kakegoe"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "the music and sounds played out of sight",
+      "a": "geza",
+      "near": [
+       "tsuke",
+       "nagauta"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "the rough, larger-than-life style for heroes",
+      "a": "aragoto",
+      "near": [
+       "onnagata",
+       "mie"
+      ],
+      "w": "p13"
+     },
+     {
+      "q": "the bounding exit along the walkway",
+      "a": "roppo",
+      "near": [
+       "mie",
+       "hikinuki"
+      ],
+      "w": "p14"
+     },
+     {
+      "q": "the costume change in an instant, in full view",
+      "a": "hikinuki",
+      "near": [
+       "kumadori",
+       "roppo"
+      ],
+      "w": "p15"
+     },
+     {
+      "q": "the fixed way of playing a scene, handed down",
+      "a": "kata",
+      "near": [
+       "kakegoe",
+       "aragoto"
+      ],
+      "w": "p16"
+     },
+     {
+      "q": "the long song that goes with dances",
+      "a": "nagauta",
+      "near": [
+       "geza",
+       "kata"
+      ],
+      "w": "p17"
+     },
+     {
+      "q": "the curtain with metal rings at the end of the walkway",
+      "a": "agemaku",
+      "near": [
+       "joshiki-maku",
+       "suppon"
+      ],
+      "w": "p18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-kabuki-grew",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "women-and-men",
+      "steps": [
+       "Okuni and her troupe perform in Kyoto",
+       "the government bans women from the stage",
+       "the troupes of young men are banned too",
+       "adult men go on and play all roles"
+      ]
+     },
+     {
+      "id": "from-river-to-world",
+      "steps": [
+       "dances by a dry riverbed in Kyoto",
+       "women lose the right to perform",
+       "the turning stage is built",
+       "the turning stage becomes known abroad",
+       "UNESCO puts kabuki on its list"
+      ]
+     },
+     {
+      "id": "one-entrance",
+      "steps": [
+       "the metal rings of the curtain rattle",
+       "the actor steps onto the walkway",
+       "the actor stops and freezes in a pose",
+       "a voice in the audience calls the house name"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-kind-of-convention",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kabkind",
+    "groups": {
+     "k": "in kabuki, not in realist plays",
+     "r": "in realist plays, not in kabuki",
+     "b": "in both"
+    },
+    "items": [
+     {
+      "t": "A helper in black hands the actor a fan.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The hero freezes, eyes crossed, while clappers beat.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "Someone in the audience calls out the actor’s house name at the peak.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "An actor walks to the stage through the audience on a raised path every time the role asks for it.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "Lines of red on the face show strength.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "A robe falls away and another color appears, in full view.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The run of an actor is beaten out on a board.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "A soft drumbeat stands for falling snow.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "A ghost rises from a lift in the walkway.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The floor turns with the lights on, and the next room comes round.",
+      "g": "k",
+      "e": {
+       "r": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The actors act as if nobody were watching.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "Make-up tries to look like no make-up.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "A pause sounds as if the person were searching for words.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "Helpers change the set only in the dark, so that nobody sees them.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The kitchen on stage has a tap with real water.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "Two people talk at once, as they do at home.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "An actor turns their back to the audience, as if by chance.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The door of the room has a lock that really clicks.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The stage light copies the light of a real afternoon.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The actor mumbles, because this person would mumble.",
+      "g": "r",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "b": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "An actor who “dies” gets up for the next show.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "One evening on stage can stand for many years.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The audience knows that the sword is not sharp.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "An adult can play somebody much older.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The words were learned by heart beforehand.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "A painted wall stands for a house.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The people on stage speak loudly enough for the last row.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "Somebody weeps on stage and is not sad.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The end of a scene is marked for the audience.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     },
+     {
+      "t": "The one who plays the doctor has never studied medicine.",
+      "g": "b",
+      "e": {
+       "k": "judges-by-another-tradition",
+       "r": "judges-by-another-tradition"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-it-tell-you",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kabread",
+    "items": [
+     {
+      "id": "i1",
+      "a": "so that they vanish against the snow",
+      "no": {
+       "because they play the spirits of the snow": "takes-the-story-for-the-rule",
+       "because white is for mourning": "takes-the-story-for-the-rule"
+      },
+      "show": "Snow falls on the stage. The helpers wear white, not black."
+     },
+     {
+      "id": "i2",
+      "a": "a ghost or another strange being",
+      "no": {
+       "a servant who brings the hero a letter": "takes-the-story-for-the-rule",
+       "the end of the play": "takes-the-story-for-the-rule"
+      },
+      "show": "A figure rises through the small lift in the walkway."
+     },
+     {
+      "id": "i3",
+      "a": "this person is strong and on the right side",
+      "no": {
+       "this person has done wrong and is ashamed": "judges-by-another-tradition",
+       "this person is ill": "judges-by-another-tradition"
+      },
+      "show": "A face is painted with bold red lines."
+     },
+     {
+      "id": "i4",
+      "a": "an evil person or a ghost",
+      "no": {
+       "a calm and gentle person": "judges-by-another-tradition",
+       "someone who has come from the sea": "judges-by-another-tradition"
+      },
+      "show": "Blue lines cover a face."
+     },
+     {
+      "id": "i5",
+      "a": "a fan calls the house name of the actor",
+      "no": {
+       "a guest is annoyed": "judges-by-another-tradition",
+       "the play has to be stopped for a while": "judges-by-another-tradition"
+      },
+      "show": "Someone in the audience shouts “Naritaya!” at the peak of a scene."
+     },
+     {
+      "id": "i6",
+      "a": "to hold the peak of the feeling for everyone to see",
+      "no": {
+       "to give the actor time to recall the next words": "judges-by-another-tradition",
+       "to show that the hero has died": "takes-the-story-for-the-rule"
+      },
+      "show": "The hero stops, turns the head and holds quite still."
+     },
+     {
+      "id": "i7",
+      "a": "nothing; it was an order of the government",
+      "no": {
+       "that they acted badly and nobody came to see them": "takes-an-order-for-a-custom",
+       "that they wanted to stop": "takes-an-order-for-a-custom"
+      },
+      "show": "In 1629 women were banned from the stage."
+     },
+     {
+      "id": "i8",
+      "a": "a custom that is kept up",
+      "no": {
+       "a law of Japan": "takes-a-custom-for-an-order",
+       "proof that women cannot do it": "takes-an-order-for-a-custom"
+      },
+      "show": "On the main kabuki stages today men play the women’s roles."
+     },
+     {
+      "id": "i9",
+      "a": "an art form with its own steps, voice and gestures",
+      "no": {
+       "a joke about women": "judges-by-another-tradition",
+       "himself, as he is at home and with his friends": "takes-the-story-for-the-rule"
+      },
+      "show": "An onnagata does not copy one real woman."
+     },
+     {
+      "id": "i10",
+      "a": "a line of actors and their way of playing",
+      "no": {
+       "only the right to live in a certain house": "takes-the-story-for-the-rule",
+       "the part of a king": "takes-the-story-for-the-rule"
+      },
+      "show": "An actor takes over the name of his teacher in a ceremony."
+     },
+     {
+      "id": "i11",
+      "a": "turn round: somebody is about to enter",
+      "no": {
+       "leave: the show is over": "judges-by-another-tradition",
+       "look for a lamp that has come loose": "judges-by-another-tradition"
+      },
+      "show": "You hear metal rings rattle behind you, at the end of the walkway."
+     },
+     {
+      "id": "i12",
+      "a": "it agrees not to see the helper",
+      "no": {
+       "it takes the helper for a thief": "takes-the-story-for-the-rule",
+       "it waits for the helper to speak": "takes-the-story-for-the-rule"
+      },
+      "show": "A helper in black moves a stool while the hero speaks."
+     },
+     {
+      "id": "i13",
+      "a": "it measures kabuki by the aim of another theater",
+      "no": {
+       "kabuki is in fact as natural as any film we know": "judges-by-another-tradition",
+       "nothing is wrong with it": "judges-by-another-tradition"
+      },
+      "show": "A friend says: “Kabuki is unnatural, so the acting is poor.”"
+     },
+     {
+      "id": "i14",
+      "a": "women began it, and later only men played",
+      "no": {
+       "it is still played in Kyoto, where it once began": "thinks-all-was-fixed",
+       "it has old plays": "thinks-all-was-fixed"
+      },
+      "show": "A guidebook says: “Kabuki has not changed since 1603.”"
+     },
+     {
+      "id": "i15",
+      "a": "falling snow",
+      "no": {
+       "a real army near the theater": "takes-the-story-for-the-rule",
+       "the break begins": "judges-by-another-tradition"
+      },
+      "show": "A drum beats softly and slowly, though no drummer is on stage."
+     },
+     {
+      "id": "i16",
+      "a": "a quick change in full view",
+      "no": {
+       "a mishap with the costume": "judges-by-another-tradition",
+       "a new actor has come in": "takes-the-story-for-the-rule"
+      },
+      "show": "Threads are pulled, and the dancer stands there in a new color."
+     },
+     {
+      "id": "i17",
+      "a": "it brings the actor close to the audience",
+      "no": {
+       "the stage is full": "judges-by-another-tradition",
+       "the actor has lost the way to the stage": "takes-the-story-for-the-rule"
+      },
+      "show": "The actor stops halfway down the walkway and speaks."
+     },
+     {
+      "id": "i18",
+      "a": "yes; new plays use the old means",
+      "no": {
+       "no; only plays from the old days count": "thinks-all-was-fixed",
+       "no; comics have no heroes": "judges-by-another-tradition"
+      },
+      "show": "A new kabuki play tells a story from a comic book."
+     },
+     {
+      "id": "i19",
+      "a": "seeing the change itself",
+      "no": {
+       "a mistake of the crew": "judges-by-another-tradition",
+       "a magic trick nobody can explain": "takes-the-story-for-the-rule"
+      },
+      "show": "The set turns away, and another room turns in, with the lights on."
+     },
+     {
+      "id": "i20",
+      "a": "a demon or a spirit in the shape of an animal",
+      "no": {
+       "a farmer who has worked in the sun all day": "takes-the-story-for-the-rule",
+       "a sick old man": "judges-by-another-tradition"
+      },
+      "show": "A brown-painted face with dark lines comes on."
+     },
+     {
+      "id": "i21",
+      "a": "while an actor speaks or sings",
+      "no": {
+       "just as a great pose is being held": "judges-by-another-tradition",
+       "never": "judges-by-another-tradition"
+      },
+      "show": "You sit in the theater for the first time and want to call out."
+     },
+     {
+      "id": "i22",
+      "a": "a player with two blocks at the side of the stage",
+      "no": {
+       "the actor’s own wooden shoes on the floor": "takes-the-story-for-the-rule",
+       "the audience": "judges-by-another-tradition"
+      },
+      "show": "Clappers beat fast while the actor runs."
+     },
+     {
+      "id": "i23",
+      "a": "the play begins, and nobody hides how",
+      "no": {
+       "the rope of the curtain is broken today": "judges-by-another-tradition",
+       "the hero is at sea": "takes-the-story-for-the-rule"
+      },
+      "show": "The striped curtain is pulled aside by hand."
+     },
+     {
+      "id": "i24",
+      "a": "the head turns, and everything stands still",
+      "no": {
+       "nothing does; it needs the clappers and shouts": "judges-by-another-tradition",
+       "the lights go out": "judges-by-another-tradition"
+      },
+      "show": "A deaf visitor watches the great pose."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hold-the-moment",
+   "can": "show",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "you find the lost letter",
+      "c": "your eyes meet the letter"
+     },
+     {
+      "m": "you decide to tell the truth",
+      "c": "your hand lets go of the chair"
+     },
+     {
+      "m": "you see who stands at the door",
+      "c": "your head has turned to the door"
+     }
+    ]
+   },
+   "materials": "a free piece of floor or a chair, paper, a mirror if you like",
+   "setup": "the moment: {m} | peak: {c}",
+   "ask": "write what happens in three steps: before, turn, peak | show the first two steps slowly, standing or sitting, both feet safe | at the peak hold quite still for four counts; breathe; pick one spot for your eyes | choose one sign that tells the audience “now”: a tap on the table, a line of color on paper held beside your face, a light | then play the same moment the realist way, small and as if nobody watched | write what each way tells better, and which parts you took from kabuki",
+   "watch": [
+    {
+     "see": "the pose wobbles",
+     "means": "the feet may be too close or the turn too fast",
+     "next": "make it smaller, or sit down"
+    },
+    {
+     "see": "you pull a funny face",
+     "means": "the peak has become a joke",
+     "next": "think only of what the person has just understood"
+    },
+    {
+     "see": "the pose comes too early",
+     "means": "nothing has led up to it yet",
+     "next": "make the second step twice as slow"
+    },
+    {
+     "see": "the realist version shows nothing",
+     "means": "small signs need time as well",
+     "next": "use the hands or the breath"
+    }
+   ],
+   "safety": "move slowly on a clear, dry floor; no jumps, no weapons, nothing tight round the neck; draw face colors on paper, not on skin; no accent or costume that mimics a people"
+  }
+ ],
+ "left_out": {
+  "painting faces": "skin and care of a living art: colors stay on paper",
+  "plots with suicide or killing": "not needed for the conventions"
+ },
+ "sources": [
+  "https://www2.ntj.jac.go.jp/unesco/kabuki/en/history/history1.html",
+  "https://www2.ntj.jac.go.jp/unesco/kabuki/en/stage/index.html",
+  "https://www2.ntj.jac.go.jp/unesco/kabuki/en/production/performance5.html",
+  "https://www2.ntj.jac.go.jp/unesco/kabuki/en/production/performance7.html",
+  "https://www2.ntj.jac.go.jp/unesco/kabuki/en/character-actor/actor1.html",
+  "https://www.nippon.com/en/japan-glances/jg00141/",
+  "https://en.wikipedia.org/wiki/Izumo_no_Okuni",
+  "https://en.wikipedia.org/wiki/Kumadori",
+  "https://ich.unesco.org/en/RL/kabuki-theatre-00163",
+  "https://www.japanesewiki.com/culture/O-muko.html",
+  "https://en.wikipedia.org/wiki/Kabuki",
+  "https://en.wikipedia.org/wiki/Onnagata",
+  "https://en.wikipedia.org/wiki/Revolving_stage",
+  "https://ja.wikipedia.org/wiki/黒衣",
+  "https://en.wikipedia.org/wiki/Super_Kabuki_II:_One_Piece (summary only)"
+ ],
+ "lines": {
+  "kab": "what is this called in kabuki?",
+  "kab.flip": "which description fits this word?",
+  "kab.why": "the word names just this",
+  "kab.p1": "actors enter, leave and stop on it",
+  "kab.p2": "the actor freezes, often to the beat of wooden clappers",
+  "kab.p3": "an art of its own, handed on from teacher to pupil",
+  "kab.p4": "the lines follow the muscles of the face",
+  "kab.p5": "black means: not there",
+  "kab.p6": "called at entrances, exits and great poses",
+  "kab.p7": "it is pulled to the side",
+  "kab.p8": "one scene turns away while the next turns in",
+  "kab.p9": "people and whole sets rise on it",
+  "kab.p10": "whoever rises here is not an ordinary human",
+  "kab.p11": "struck on a board at the side of the stage",
+  "kab.p12": "drums and flute tell of snow, river or night",
+  "kab.p13": "big steps, big voice, bold lines",
+  "kab.p14": "arms and legs swing wide",
+  "kab.p15": "threads are pulled and the upper robe falls away",
+  "kab.p16": "a pattern of moves, voice and dress",
+  "kab.p17": "sung with the shamisen, a lute with three strings",
+  "kab.p18": "its rattle tells you that somebody is coming",
+  "women-and-men": "put the early history in order, earliest first",
+  "women-and-men.why": "c. 1603, 1629, 1652 and soon after: each ban changed who could act",
+  "from-river-to-world": "which came first? put these in order",
+  "from-river-to-world.why": "c. 1603, 1629, after 1700, after 1868, 2008",
+  "one-entrance": "a hero enters: put the moments in order",
+  "one-entrance.why": "the rings warn you, the walkway shows the actor close by, the pose is the peak, the shout answers it",
+  "kabkind": "on which stage is this an agreed habit?",
+  "kabkind.k": "it shows openly that this is theater",
+  "kabkind.r": "it hides that this is theater",
+  "kabkind.b": "both kinds of theater count on it",
+  "kabread.i1": "why?",
+  "kabread.i1.why": "the color follows the set: white in snow, blue by the sea",
+  "kabread.i2": "what do you expect?",
+  "kabread.i2.why": "this lift is kept for ghosts and spirits",
+  "kabread.i3": "what does it usually say?",
+  "kabread.i3.why": "red stands for strength and right here",
+  "kabread.i4": "what is the usual sense?",
+  "kabread.i4.why": "blue is the cold side in this make-up",
+  "kabread.i5": "what is going on?",
+  "kabread.i5.why": "Naritaya is the house name of the Ichikawa Danjuro line",
+  "kabread.i6": "what is the mie for?",
+  "kabread.i6.why": "time stops for a moment, as in a close-up",
+  "kabread.i7": "what does the ban tell you about their acting?",
+  "kabread.i7.why": "the order spoke of public morals; women’s troupes were very popular",
+  "kabread.i8": "what is this now?",
+  "kabread.i8.why": "the old ban is gone; women do perform kabuki in some other groups and schools",
+  "kabread.i9": "what does he show instead?",
+  "kabread.i9.why": "it is a trained art, not a copy and not a joke",
+  "kabread.i10": "what does the name carry?",
+  "kabread.i10.why": "names go from one generation to the next",
+  "kabread.i11": "what do you do?",
+  "kabread.i11.why": "the rings belong to the curtain of the walkway",
+  "kabread.i12": "what does the audience do?",
+  "kabread.i12.why": "black means: not there",
+  "kabread.i13": "what is wrong with that?",
+  "kabread.i13.why": "looking natural is not what kabuki is after",
+  "kabread.i14": "which fact speaks against it?",
+  "kabread.i14.why": "who acts, the stage and the plays all changed",
+  "kabread.i15": "what can it stand for?",
+  "kabread.i15.why": "the music out of sight paints weather and places",
+  "kabread.i16": "what has happened?",
+  "kabread.i16.why": "hikinuki: the change itself is part of the show",
+  "kabread.i17": "why there?",
+  "kabread.i17.why": "the walkway is a second stage among the seats",
+  "kabread.i18": "can that be kabuki?",
+  "kabread.i18.why": "kabuki makers have staged manga stories in recent years",
+  "kabread.i19": "what does the audience enjoy?",
+  "kabread.i19.why": "the turning stage hides nothing",
+  "kabread.i20": "what may it be?",
+  "kabread.i20.why": "brown stands for beings that are not human",
+  "kabread.i21": "when would it disturb?",
+  "kabread.i21.why": "the callers know the moments; newcomers watch first",
+  "kabread.i22": "who makes that sound?",
+  "kabread.i22.why": "tsuke: two wooden blocks struck on a board",
+  "kabread.i23": "what does it show you?",
+  "kabread.i23.why": "the curtain opens to the side, to the beat of clappers",
+  "kabread.i24": "what shows its peak without sound?",
+  "kabread.i24.why": "the pose is made for the eye"
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "title": "Tile repair and regrouting",
+ "intro": "You are learning to read the signs on a tiled wall or floor. You find the cause before anybody mends it.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "what-is-the-sign": {
+   "title": "Joint, bond or water?",
+   "about": "This checks that you can sort a sign by what it points to."
+  },
+  "weak-step": {
+   "title": "Find the weak step",
+   "about": "This checks that you can see where a repair goes wrong, and why."
+  },
+  "order-of-work": {
+   "title": "In what order?",
+   "about": "This checks that you can put a tile repair in order."
+  },
+  "a-tile-map": {
+   "title": "Draw a tile map",
+   "materials": "Squared paper, a pencil and, if you like, a colored pen.",
+   "setup": "On squared paper, draw a floor or wall of tiles, one square for each tile:\n{size}",
+   "say": "Mark these findings:\n{found}\nWork out the share of tiles that are hollow. Write one sentence on what the pattern suggests. Write one on what you still do not know.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If your tiles on paper and the count agree:",
+     "means": "The map can be checked.",
+     "next": "Write the share as a fraction too."
+    },
+    {
+     "see": "If you named a cause as certain:",
+     "means": "A pattern is a hint, not a proof.",
+     "next": "Write “may” and name the next check."
+    },
+    {
+     "see": "If you want to try it at home:",
+     "means": "Tap lightly with a knuckle and draw what you hear.",
+     "next": "Leave loose, broken and very old tiles alone."
+    },
+    {
+     "see": "If you counted the joints and not the tiles:",
+     "means": "That gives another number.",
+     "next": "Count one square for each tile."
+    }
+   ],
+   "safety": "At home look and tap lightly with a knuckle only. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.",
+   "values": {
+    "10 tiles wide and 8 high": "10 tiles wide and 8 high.",
+    "hollow tiles in column 3, rows 1 to 8": "Hollow tiles in column 3, rows 1 to 8.",
+    "8 of 80 tiles, 10 percent, in one straight line. The floor below may move there. Nobody knows yet how old the floor is": "8 of 80 tiles, 10 percent, in one straight line. The floor below may move there. Nobody knows yet how old the floor is.",
+    "6 tiles wide and 10 high, a shower wall": "6 tiles wide and 10 high, a shower wall.",
+    "the lowest two rows sound hollow, and the joint at the tub is cracked": "The lowest two rows sound hollow, and the joint at the tub is cracked.",
+    "12 of 60 tiles, 20 percent, all close to the water. Water may have got in at the tub. The board behind has to be checked": "12 of 60 tiles, 20 percent, all close to the water. Water may have got in at the tub. The board behind has to be checked.",
+    "5 tiles wide and 5 high, a kitchen backsplash": "5 tiles wide and 5 high, a kitchen backsplash.",
+    "one hollow tile in the middle; everything is dry": "One hollow tile in the middle; everything is dry.",
+    "1 of 25 tiles, 4 percent, alone and dry. It may never have had enough glue. It can wait": "1 of 25 tiles, 4 percent, alone and dry. It may never have had enough glue. It can wait.",
+    "12 tiles wide and 5 high, a hall floor": "12 tiles wide and 5 high, a hall floor.",
+    "15 hollow tiles, spread all over": "15 hollow tiles, spread all over.",
+    "15 of 60 tiles, 25 percent, with no pattern. The glue layer may be poor in the whole hall. A tile setter should look": "15 of 60 tiles, 25 percent, with no pattern. The glue layer may be poor in the whole hall. A tile setter should look."
+   }
+  }
+ },
+ "lines": {
+  "tile": "A sign on a tiled wall or floor. What does it point to? Tap one. Then tap the check mark.",
+  "tile.j": "The tile sits firmly, and only the filling between tiles has failed.",
+  "tile.b": "The glue layer under the tile no longer holds.",
+  "tile.w": "The wall or floor behind the tiles is wet or was wet.",
+  "tile.w1": "Solid sound and a dry place: only the filling is gone.",
+  "tile.w2": "Two walls move against each other, and stiff grout cracks there.",
+  "tile.w3": "Cement grout is porous and takes up stains.",
+  "tile.w4": "The filling itself was weak, often from too much water in the mix.",
+  "tile.w5": "Air was left in when the joint was filled.",
+  "tile.w6": "A color difference in the filling is no fault of tile or wall.",
+  "tile.w7": "The tub moves and grout does not. A flexible sealant belongs there.",
+  "tile.w8": "Feet and grit wear the filling away.",
+  "tile.w9": "Salts from the cement came to the top; the bond is sound.",
+  "tile.w10": "The damage stops at the filling.",
+  "tile.w11": "There is air where glue should be.",
+  "tile.w12": "It moves up and down, so nothing holds it below.",
+  "tile.w13": "It has come away on that side.",
+  "tile.w14": "The tile moves and breaks each new filling.",
+  "tile.w15": "The glue never took hold of the tile.",
+  "tile.w16": "The layer below has let go in that strip.",
+  "tile.w17": "They had no room to spread, and the bond broke.",
+  "tile.w18": "With no support below, a step was enough to break it.",
+  "tile.w19": "A tile that moves has lost its glue.",
+  "tile.w20": "The blow broke the glue layer.",
+  "tile.w21": "Board gets soft when it stays wet.",
+  "tile.w22": "Water runs through the floor above.",
+  "tile.w23": "Bubbling paint means that water pushes from behind.",
+  "tile.w24": "Mold may grow where nobody sees it.",
+  "tile.w25": "Water is stored behind the tiles and runs out slowly.",
+  "tile.w26": "Wood swells when it takes up water.",
+  "tile.w27": "Water travels under the tiles to the next room.",
+  "tile.w28": "The board has been wet for a long time.",
+  "tile.w29": "The water has come right through.",
+  "tile.w30": "The meter finds what eyes cannot.",
+  "weak.i1": "What will happen? Tap one. Then tap the check mark.",
+  "weak.i1.why": "A thin skin on a failed joint has no hold; old filling comes out first.",
+  "weak.i2": "Where does this fail? Tap one. Then tap the check mark.",
+  "weak.i2.why": "Cement grout is porous; a waterproof layer behind the tiles does the real work.",
+  "weak.i3": "What belongs in that corner? Tap one. Then tap the check mark.",
+  "weak.i3.why": "The walls move apart and back; the tile council says caulk instead of grout where surfaces meet.",
+  "weak.i4": "What was rushed? Tap one. Then tap the check mark.",
+  "weak.i4.why": "Pushing grout into the joints shifts tiles whose glue is still soft; the bag says how long.",
+  "weak.i5": "What is the price? Tap one. Then tap the check mark.",
+  "weak.i5.why": "The extra water dries out and leaves tiny holes.",
+  "weak.i6": "What comes first? Tap one. Then tap the check mark.",
+  "weak.i6.why": "Old floor tiles and their glue may hold asbestos, and nobody can tell by looking.",
+  "weak.i7": "What is wrong? Tap one. Then tap the check mark.",
+  "weak.i7.why": "The dust holds silica, which scars lungs for good. A tile setter uses water or a vacuum, and a respirator.",
+  "weak.i8": "Which plan is best? Tap one. Then tap the check mark.",
+  "weak.i8.why": "Wet work keeps the dust down; dry sweeping and a fan spread it.",
+  "weak.i9": "What is your part? Tap one. Then tap the check mark.",
+  "weak.i9.why": "Each shower sends more water into the wall.",
+  "weak.i10": "What share is that? Tap one. Then tap the check mark.",
+  "weak.i10.why": "9 / 60 = 0.15.",
+  "weak.i11": "How many tiles are on the wall? Tap one. Then tap the check mark.",
+  "weak.i11.why": "6 × 8 = 48.",
+  "weak.i12": "What follows? Tap one. Then tap the check mark.",
+  "weak.i12.why": "1/4 is wider than 1/8; in wide joints grout without sand shrinks and cracks.",
+  "weak.i13": "Where is the gap in this? Tap one. Then tap the check mark.",
+  "weak.i13.why": "A firm tile can stand on a wet wall for a while. Damp, smell and soft board are other signs.",
+  "weak.i14": "What is the best question to ask A? Tap one. Then tap the check mark.",
+  "weak.i14.why": "The price is lower because a step is missing.",
+  "weak.i15": "What is right? Tap one. Then tap the check mark.",
+  "weak.i15.why": "Wet cement burns; the pain may come only hours later.",
+  "weak.i16": "How urgent is it? Tap one. Then tap the check mark.",
+  "weak.i16.why": "No tile moves and no water stands there.",
+  "weak.i17": "What does the line suggest? Tap one. Then tap the check mark.",
+  "weak.i17.why": "A line that goes from tile to tile comes from below; new tiles alone would crack again.",
+  "weak.i18": "Why does a beginner often not start with it? Tap one. Then tap the check mark.",
+  "weak.i18.why": "A mistake stays; it also needs gloves and fresh air.",
+  "weak.i19": "What is true? Tap one. Then tap the check mark.",
+  "weak.i19.why": "Sealer slows water down; it does not take the place of the layer behind.",
+  "weak.i20": "What is a sound plan? Tap one. Then tap the check mark.",
+  "weak.i20.why": "No load, no water: watching with a date is a plan.",
+  "weak.i21": "What does this mean for breaking out a tile? Tap one. Then tap the check mark.",
+  "weak.i21.why": "One blow too deep can open a pipe or hit a wire.",
+  "weak.i22": "What was never asked? Tap one. Then tap the check mark.",
+  "weak.i22.why": "The same repair twice gives the same crack twice.",
+  "weak.i23": "May the family shower there? Tap one. Then tap the check mark.",
+  "weak.i23.why": "Dry to the touch is not hard all through; the label decides.",
+  "weak.i24": "Which sign counts more? Tap one. Then tap the check mark.",
+  "weak.i24.why": "A soft wall is wet inside, whatever the front looks like.",
+  "order1": "A tile setter replaces one broken wall tile. Tap them in order. Then tap the check mark.",
+  "order1.why": "Check for old, dangerous material before any scraping. Grout waits until the mortar is hard.",
+  "order2": "A grown-up renews a short joint in a newer home. Tap them in order. Then tap the check mark.",
+  "order2.why": "Clean and empty before new grout, and hard before water.",
+  "order3": "From sign to plan. Tap them in order. Then tap the check mark.",
+  "order3.why": "The cause comes before the filling, or the crack returns."
+ }
+}

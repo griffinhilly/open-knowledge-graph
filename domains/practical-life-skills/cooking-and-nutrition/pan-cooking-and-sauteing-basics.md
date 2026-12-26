@@ -25,53 +25,82 @@ status: validated
 # Cooking in a Pan: Sautéing and Frying
 
 ## Core Idea
-Cooking food in a pan with oil over heat creates browning and flavor development. The cook learns to control the heat, to prevent oil fires and to check that food is cooked through, using a food thermometer for meat, fish and eggs. Hot oil is a job for an adult, or for a teenager with an adult beside them; young children stay 3 feet away from the stove.
+A pan with a little hot oil cooks fast and browns food. The oil gives signs: when it shimmers it is ready, and when it smokes, the burner goes off. A pan that is on is never left alone, and water never goes into hot oil. Hot oil is a job for a grown-up. You plan and learn the signs on paper, away from the stove. A food thermometer, not the crust, shows when meat, fish and eggs are done.
+
+## How It's Best Learned
+You can do this with paper, alone or with any partner.
+
+1. Draw oil lying still, oil that shimmers and oil that smokes. Write what happens next for each.
+2. Read a recipe that uses a pan. Write “grown-up” beside each step with heat or a sharp knife.
+3. Write a plan for a grown-up: which fat, which sign means go, and which means off.
+4. Check your plan. Who stays at the pan when the phone rings?
+
+If you are stuck, ask: what does the oil show now?
+
+## Common Misconceptions
+- “Smoking oil means the pan is ready.” It is too hot, and the burner goes off.
+- “One oil is right for everything.” Fats differ in the heat they stand.
+- “Water puts out burning oil.” Water throws the oil about. Get out and shout for a grown-up.
+- “A pan can be left for a short while.” Whoever has to go turns the burner off first.
+- “A brown crust shows that meat is done.” Only a food thermometer shows it.
 
 ## Questions
 
 ```yaml
-- question: "A cook places a large batch of mushrooms in a small pan over high heat. Instead of browning, they turn grey and soft and release a lot of liquid. What went wrong?"
+- question: "The oil in the pan begins to smoke. What does the grown-up do first?"
   type: multiple-choice
   options:
-    - "The heat was too high, burning the mushrooms before they could brown"
-    - "The pan was overcrowded: released moisture couldn't evaporate, keeping the surface below 100°C and preventing the Maillard reaction"
-    - "Mushrooms require slow, low-heat cooking and never brown at high heat"
-    - "The cook should have added the oil after the mushrooms, not before"
-  answer: 1
-  explanation: "When food is overcrowded in a pan, the moisture that food releases accumulates as steam. As long as water is present, the surface temperature is capped near 100°C — far below the ~140°C threshold for the Maillard reaction. The food steams rather than sears. The fix is cooking in smaller batches so moisture evaporates quickly and the surface can climb to browning temperature. This is why 'don't overcrowd the pan' is one of the most repeated rules in cooking."
+    - "turn the burner off"
+    - "put the food in quickly"
+    - "add a little water"
+    - "carry the pan to the sink"
+  answer: 0
+  explanation: "Smoking oil is close to catching fire. The pan stays where it is and cools. Water makes hot oil spit, and carrying it can spill it."
 
-- question: "A cook wants to achieve a hard sear on steak in a hot pan. Which fat is the best choice?"
+- question: "Which fat stands high heat best?"
   type: multiple-choice
   options:
-    - "Extra-virgin olive oil — it adds the most flavor and is the default high-quality cooking oil"
-    - "Butter — it is the traditional choice for searing and adds rich flavor"
-    - "Avocado oil or refined vegetable oil — they have high smoke points and can handle searing temperatures"
-    - "Any oil works for a 2-minute sear since the cooking time is too short for smoke points to matter"
-  answer: 2
-  explanation: "Searing needs a hot pan, but the oil must stay below its smoke point; browning starts at about 140°C (285°F), far below the smoke point of refined oils. Smoke means too hot: turn the burner off. Extra-virgin olive oil and butter have low smoke points and will burn, producing bitter off-flavors and smoke before the pan reaches searing temperature. High-smoke-point refined oils (avocado, grapeseed, refined vegetable) can handle the required heat. Butter's exceptional flavor can be added as a finishing element near the end of cooking, after the temperature drops."
+    - "butter"
+    - "unrefined flax oil"
+    - "olive oil and butter, half and half"
+    - "refined vegetable oil"
+  answer: 3
+  explanation: "Refined oils begin to smoke later. Butter and unrefined oils smoke early. Any oil that smokes is too hot."
 
-- question: "Patting meat dry before placing it in a hot pan helps achieve a better browned crust."
+- question: "Food that is patted dry spits less in hot oil."
   type: true-false
   answer: true
-  explanation: "Surface moisture is the primary obstacle to browning. As long as water is present on the food's surface, the surface temperature stays near 100°C (water's boiling point), far below the ~140°C needed for the Maillard reaction. Removing surface moisture by patting dry eliminates this barrier, allowing the surface to reach browning temperature almost immediately upon contact with the hot pan. This is one of the highest-leverage habits in pan cooking."
+  explanation: "Water turns to steam in hot oil and throws drops about. Dry food also browns better. The grown-up throws the paper towel away and washes their hands after raw meat."
 
-- question: "Adding a small amount of water to a sauté pan helps speed up browning by creating a humid, hot environment around the food."
+- question: "If oil in a pan catches fire, water is a quick way to put it out."
   type: true-false
   answer: false
-  explanation: "The opposite is true. Water caps the surface temperature at 100°C (its boiling point), which is far below the ~140°C threshold for the Maillard reaction. Adding water — or failing to evaporate the water already in wet food — steams the food rather than browning it. Browning only begins once all surface moisture has evaporated. A humid environment actively prevents the Maillard reaction. It is also dangerous: water that meets hot oil spatters and burns. Never add water to a pan of hot oil."
+  explanation: "Water turns to steam and throws burning oil about. Get out and shout for a grown-up. If the fire does not go out at once, everyone leaves and calls 911 from outside."
 
-- question: "Explain why an overcrowded pan produces grey, steamed food rather than browning, using what you know about the Maillard reaction."
+- question: "The cook has to leave the kitchen for one minute. What comes first, and why?"
   type: short-answer
-  answer: "The Maillard reaction — which creates browning and flavor — requires the food's surface to reach approximately 140°C. Water boils at 100°C, and as long as surface moisture is present, the surface temperature cannot exceed that limit. When a pan is overcrowded, released moisture from the food accumulates as steam around the food rather than evaporating into the air. The food is effectively steaming at 100°C, which prevents the surface from reaching Maillard temperatures. Only by cooking in smaller batches does the moisture evaporate quickly enough for the surface to climb into browning range."
-  explanation: "This is the central physical insight of sautéing: moisture is the enemy of browning. Everything else — drying food beforehand, using a hot pan, not overcrowding — is downstream of this principle. Understanding it lets you diagnose why food steams instead of browns and fix it, rather than just following a rule without knowing why."
+  answer: "Burner off. Oil can get too hot and catch fire within minutes, and nobody is there to see the smoke."
+  explanation: "Low heat or a lid is not enough. A pan that is on is never left alone."
 ```
 
 ## Explainer
 
-Sautéing is one of the most fundamental cooking techniques because it gives you direct, responsive control over heat at high temperatures. The basic setup — hot pan, oil, food — looks deceptively simple, but real understanding of what's happening at the surface of the pan makes you a better cook than any recipe can.
+Sautéing means cooking food quickly in a pan with a little hot oil. It browns food and gives it flavor. Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. You can learn everything on this page at a table with paper.
 
-The most important thing happening in a hot pan is the **Maillard reaction**: a chemical process between amino acids and reducing sugars that occurs above roughly 140°C (285°F). This reaction produces hundreds of new flavor compounds and the brown, caramelized crust that makes seared meat, toasted bread, and sautéed onions so appealing. To achieve Maillard browning, the surface of the food must actually reach that temperature — and the key obstacle is water. Water boils at 100°C, and as long as surface moisture is present, the pan can't push the food's surface above that limit. This is why you pat meat dry before searing (throw the paper towel away and wash your hands; dry food also spatters less), why an overcrowded pan produces grey, steamed food instead of a browned crust, and why you wait until the oil shimmers, never until it smokes, before adding food. If it smokes, turn the burner off at once. Stay at the stove the whole time, with a lid or baking sheet beside it. If the oil catches fire, turn the burner off if it can be reached, slide the lid on and leave it on; never use water and never carry the pan. If the fire is not out at once, everyone gets out and calls 911 from outside. Moisture must evaporate before browning can begin.
+Oil gives signs. At first it lies still. Then it shimmers, which means it glitters in moving ripples, and it runs easily. That is ready. Smoke means too hot: the burner goes off, the pan stays where it is, and it cools.
 
-**Heat control** is the practical skill that sautéing develops. Different foods need different approaches. Delicate proteins like fish need moderate heat so the outside doesn't burn before the center sets. Vegetables are often started at high heat to develop color, then the heat is reduced to let the interior soften. Tougher proteins benefit from initial high heat for crust development, then may be finished at lower heat or transferred to an oven. Your feedback system is sensory: the sizzle should be vigorous but not spitting; food should release from the pan easily when a crust forms (it sticks when it's still building its crust, releases when it's ready to flip); color change at the edges tells you how fast the heat is traveling inward.
+The smoke point is the heat at which a fat begins to smoke. It is a limit and not a goal. Butter and unrefined oils smoke early. Unrefined means little cleaned after pressing. Refined oils smoke later. Food browns well below the smoke point of refined oils.
 
-**Oil selection** matters because different oils have different **smoke points** — the temperature at which the oil begins to break down, produce smoke, and generate bitter off-flavors. For high-heat sautéing, refined oils with high smoke points (refined olive oil, avocado oil, vegetable oil, grapeseed oil) outperform extra-virgin olive oil or butter alone, which smoke at lower temperatures. Butter adds exceptional flavor but burns easily; the common solution is to start with a high-smoke-point oil for the initial high-heat cooking, then add butter near the end as a finishing element when the pan cools slightly. Understanding these trade-offs lets you choose the right fat for the specific cooking task rather than defaulting to one oil for everything.
+A refined oil suits high heat. Butter suits low heat, or goes in near the end. Any oil you like suits a salad. Mind allergies, and homes that keep meat and milk apart.
+
+The signs matter more than a clock, because pans and burners differ. Never leave a pan that is on, not even for a short while. Whoever has to go turns the burner off first.
+
+**One example from start to end.** A grown-up fries potato slices. You sit at the table with the plan. The grown-up calls out the signs, and you say what each one means. The slices are patted dry, and oil goes into the pan on medium heat. “It shimmers,” so you say: ready. “A steady hiss,” so you say: fine. “The edges go dark fast,” so you say: less heat. The phone rings, and you say: burner off before anyone answers. When the slices are done, the burner goes off and then the plates are filled.
+
+Water in hot oil spits or makes a fire jump. A grown-up keeps a lid beside the stove. Only a grown-up uses it. The burner goes off first, if it can be reached. The lid slides on from the side and stays until the pan is cold. Nobody carries the pan.
+
+Fire in a pan or in the oven: Get out and shout for a grown-up. Do not fight the fire, and put no water on it. If no grown-up comes at once, or the fire does not go out, everyone leaves the home and calls 911 from outside.
+
+A food thermometer shows when food is done: chicken 165°F (74°C), ground beef and pork 160°F (71°C), fish 145°F (63°C). Steaks and chops need 145°F (63°C), then 3 minutes of rest. Eggs are done when they are firm.
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.

@@ -1,0 +1,735 @@
+{
+ "topic": "fourth-wall-convention-and-breaking",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: fourth wall, realism, direct address, aside, soliloquy, epic theater, alienation effect (Verfremdungseffekt)",
+  "def": "the fourth wall is the imagined wall between stage and audience; the actors act as if nobody were there",
+  "age": "Diderot asked actors in 1758 to imagine a wall at the front of the stage; the wall ruled the realist theater of the 19th century",
+  "before": "a Greek chorus or a Shakespeare epilogue broke nothing: talking to the audience was normal",
+  "brecht": "Brecht wanted the audience to think, not only to feel with the hero: placards, songs, visible lamps",
+  "effect": "a break can make us laugh, think or feel caught; what it does has to be shown in the text or in the audience",
+  "film": "in film the look into the lens does the same job; a look past the camera does not"
+ },
+ "can": {
+  "see": {
+   "claim": "recognize",
+   "does": "says whether there is a wall and whether it is broken (counterexample job)"
+  },
+  "when": {
+   "claim": "recognize",
+   "does": "puts the history in order"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "tells a claim from an effect with evidence"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes a break that does a job"
+  }
+ },
+ "errors": {
+  "overlooks-the-break": {
+   "looks": "misses that the character knows about the audience",
+   "suggests": "may look for words like you only",
+   "next": "who is being looked at or spoken to?"
+  },
+  "forgets-the-time": {
+   "looks": "sees a broken wall where nobody had built one",
+   "suggests": "may think the wall is as old as theater",
+   "next": "ask: did this kind of play pretend that no one is watching?"
+  },
+  "sees-a-break-in-any-odd-thing": {
+   "looks": "calls something a break that stays inside the story",
+   "suggests": "may take any surprise for a break",
+   "next": "ask: does the character know about the audience?"
+  },
+  "starts-at-the-end": {
+   "looks": "puts the steps in reverse order",
+   "suggests": "may have read the question the other way round",
+   "next": "say which one comes first, then go on"
+  },
+  "swaps-two-steps": {
+   "looks": "puts two steps in the wrong order",
+   "suggests": "may be sure of the ends but not of the middle",
+   "next": "take only two of them and ask which comes before"
+  },
+  "overlooks-the-evidence": {
+   "looks": "misses the evidence",
+   "suggests": "may stop reading after the claim",
+   "next": "look for what was said or done"
+  },
+  "sees-evidence-where-none-is": {
+   "looks": "finds evidence in a bare claim",
+   "suggests": "may be convinced by a strong word",
+   "next": "point to the thing seen or heard on the stage"
+  }
+ },
+ "tasks": [
+  {
+   "id": "is-the-wall-broken",
+   "can": "see",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wall",
+    "groups": {
+     "s": "the wall stays up",
+     "b": "the wall is broken",
+     "n": "there was no wall to break"
+    },
+    "items": [
+     {
+      "t": "In a realist play a mother talks to an empty chair as if her son sat there.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a drama a man looks out of an imagined window, over our heads.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a film a girl looks into a mirror and practices a speech.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a family play all fall silent and hear a car outside.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A film hero glances past the camera at a door.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a kitchen drama two sisters whisper so that the father will not hear.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a crime film a detective talks to himself in the car.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a realist play somebody reads a letter aloud, alone in the room.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a series two friends watch a play and clap.",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a drama a woman says into the phone: “You will be sorry for this.”",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a series a teacher asks her class: “Are you all listening?”",
+      "g": "s",
+      "e": {
+       "b": "sees-a-break-in-any-odd-thing",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a realist play the father stops, turns to row one and says: “You would have done the same.”",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a film the pupil looks into the lens and tells us how to skip school.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a drama a lamp falls, and the dead man says: “That was not in the script.”",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A character in a comic climbs over the frame and complains about the artist.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a novel the hero says: “I know that you are only turning pages.”",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a quiet family play the daughter asks the audience to vote on the ending.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a crime series the thief winks at us behind the detective’s back.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a game the wizard says: “Put the controller down and have a drink of water.”",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a realist play the actor takes off her wig in the middle and speaks as herself.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A cartoon cat rubs out the edge of the picture and walks off the page.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "In a realist play the servant looks at us and sighs each time his master lies.",
+      "g": "b",
+      "e": {
+       "s": "overlooks-the-break",
+       "n": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A stand-up comedian asks a man in front where he comes from.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A Greek chorus tells the audience what it fears.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A street storyteller begins: “Listen, good people!”",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "At the end of an old comedy a player asks for applause, as was usual then.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A news reader looks into the camera and says good evening.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A puppet asks the children: “Where is the crocodile?”, as it always does.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A singer at a concert thanks the audience.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A magician asks someone to pick a card.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A teacher in a learning video says: “Now you try.”",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A clown at the circus bows to row one and borrows a hat.",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     },
+     {
+      "t": "A poet at a reading asks: “Shall I read one more?”",
+      "g": "n",
+      "e": {
+       "b": "forgets-the-time",
+       "s": "overlooks-the-break"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-wall-through-time",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "long-view",
+      "steps": [
+       "Greek choruses speak to the audience",
+       "Puck asks the audience for its hands",
+       "Diderot asks actors to imagine a wall",
+       "Brecht’s “Short Organum” comes out",
+       "Ferris Bueller talks into the camera"
+      ]
+     },
+     {
+      "id": "how-the-idea-came",
+      "steps": [
+       "players talk to the audience as a matter of course",
+       "the idea of an imagined wall is written down",
+       "realist plays act as if nobody watched",
+       "Brecht breaks the illusion on purpose"
+      ]
+     },
+     {
+      "id": "one-break",
+      "steps": [
+       "the scene runs as if nobody watched",
+       "the actor stops and turns",
+       "a sentence goes straight to the audience",
+       "the scene goes on, and we see it differently"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "claim-or-evidence",
+   "can": "prove",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wallproof",
+    "groups": {
+     "c": "only a claim",
+     "e": "an effect, but no evidence",
+     "p": "an effect with evidence"
+    },
+    "items": [
+     {
+      "t": "“The break is brilliant.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It works really well here.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“The writer uses this device skillfully.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“The scene is unforgettable.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“This moment is very interesting.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“The look into the camera is super effective.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It is a clever trick by the director.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“The break gives the play something special.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“The director has found a truly wonderful answer to a very hard scene.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It is by far the best and boldest moment of the whole long evening.”",
+      "g": "c",
+      "e": {
+       "e": "sees-evidence-where-none-is",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It makes the audience feel guilty.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It makes us trust the narrator less.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“The break turns fear into laughter.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“We stop feeling with the hero and begin to judge.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It makes us accomplices of the thief.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It reminds us that we are only watching.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It slows the story and makes us think.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“The audience feels closer to her than to the others.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It takes away our hope that the family will still find a way out.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“By the end it has turned the whole audience from guests into judges.”",
+      "g": "e",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "p": "sees-evidence-where-none-is"
+      }
+     },
+     {
+      "t": "“It makes us accomplices: he says ‘our little secret’ to us alone.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“It turns fear into laughter: three rows laughed right after the shot.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“We begin to judge, because she asks us: ‘Would you have opened the door?’”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“It makes us doubt him: he says ‘I never lie’, and the letter shows he did.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“It slows the story: a placard tells us the ending before the scene starts.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“We feel caught: he counts the empty seats aloud and then looks at us.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“It brings her close: only to us does she give her real name.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“It breaks the illusion: the lamps are lowered while she is dying.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“We laugh: he bows to us, though dead.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     },
+     {
+      "t": "“It scares us: she names our own town.”",
+      "g": "p",
+      "e": {
+       "c": "overlooks-the-evidence",
+       "e": "overlooks-the-evidence"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-a-wall-and-break-it",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "two people wait for a call",
+      "j": "the audience should feel caught"
+     },
+     {
+      "s": "a cook tells a guest that all is fresh",
+      "j": "the audience should know more than the guest"
+     },
+     {
+      "s": "a family is silent at dinner",
+      "j": "the audience should begin to judge"
+     }
+    ]
+   },
+   "materials": "paper; a watcher or a phone to film yourself if you like",
+   "setup": "scene: {s} | job of the break: {j}",
+   "ask": "write eight lines in which nobody knows that we are there; that builds the wall | choose the line after which it breaks, and write one or two sentences to the audience | write two more lines: does the wall go up again? | read it once with the break and once without | write one sentence: the break makes us ..., because in the line “...” | test it: let someone read both, or lay it away for a day and mark where you yourself felt it | last question: would the scene be stronger without it?",
+   "watch": [
+    {
+     "see": "the break comes in line one",
+     "means": "there was no wall yet",
+     "next": "let the scene run first"
+    },
+    {
+     "see": "the sentence to the audience explains the plot",
+     "means": "then it does the work of a narrator",
+     "next": "let it ask or admit something"
+    },
+    {
+     "see": "it is only funny",
+     "means": "that may be the job, or it may have slipped",
+     "next": "compare it with the job on the card"
+    },
+    {
+     "see": "your proof says “it is effective”",
+     "means": "that is a claim",
+     "next": "quote the words that do it"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which break is best": "taste; the evidence is scored, not the liking"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fourth_wall",
+  "https://en.wikipedia.org/wiki/Epic_theatre",
+  "https://en.wikipedia.org/wiki/Soliloquy",
+  "https://en.wikipedia.org/wiki/Theatre_of_ancient_Greece"
+ ],
+ "lines": {
+  "wall": "what happens to the fourth wall here?",
+  "wall.s": "nobody in the story takes notice of the audience",
+  "wall.b": "there was a wall, and somebody speaks to us or shows that the story is made up",
+  "wall.n": "in this kind of show, turning to the audience is normal",
+  "long-view": "put these in order, earliest first",
+  "long-view.why": "5th century BC, about 1595, 1758, 1949, 1986",
+  "how-the-idea-came": "which came first? put them in order",
+  "how-the-idea-came.why": "talking to the audience is older than the wall; the wall had to be there before it could be broken",
+  "one-break": "a break inside a scene: put it in order",
+  "one-break.why": "the wall must stand first; then the break is noticed; then we see the scene with new eyes",
+  "wallproof": "somebody writes about a break. How well is it shown?",
+  "wallproof.c": "it says that the break is good or works, not what it does",
+  "wallproof.e": "it names what the break does and gives nothing to check",
+  "wallproof.p": "it names what the break does and points to a line, an act or a reaction"
+ }
+}

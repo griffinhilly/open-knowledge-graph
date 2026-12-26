@@ -1,0 +1,800 @@
+{
+ "topic": "concrete-crack-repair-basics",
+ "learner": "self",
+ "understand": {
+  "normal": "concrete shrinks as it hardens, so thin cracks are common and mostly harmless",
+  "signs": "width, height difference, direction, change and water tell harmless from serious",
+  "watch": "a crack that grows says more than a crack that is wide; mark the ends, write the date",
+  "cause": "water that freezes, roots and soil that sinks go on working under a patch",
+  "who": "you measure with a ruler or a paper gauge, draw and date; brushing, mixing and filling is a grown-up's work; walls that bow and steps in height are for an engineer"
+ },
+ "can": {
+  "triage": {
+   "claim": "recognize",
+   "does": "sorts cracks into watch, fill and engineer"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the wrong step in a reading or a repair"
+  },
+  "gauge": {
+   "claim": "produce",
+   "does": "makes a paper gauge and a crack record"
+  },
+  "size": {
+   "claim": "transfer",
+   "does": "compares widths given as fractions"
+  }
+ },
+ "errors": {
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "bigger-bottom-is-bigger": {
+   "looks": "takes the fraction with the bigger bottom number",
+   "suggests": "may think that more parts means more",
+   "next": "cut one strip into 8 and one into 16 and look at a single part"
+  },
+  "looks-at-one-number": {
+   "looks": "looks at only one of the two numbers",
+   "suggests": "may read a fraction as two separate numbers",
+   "next": "ask of each fraction: is it more or less than a half?"
+  },
+  "counts-the-missing-parts": {
+   "looks": "takes the fraction with the fewest parts missing",
+   "suggests": "may forget that the parts differ in size",
+   "next": "compare both with a half"
+  }
+ },
+ "tasks": [
+  {
+   "id": "watch-fill-or-call",
+   "can": "triage",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "crack",
+    "groups": {
+     "w": "watch it: mark, date, look again",
+     "f": "a grown-up fills it",
+     "e": "an engineer looks at it"
+    },
+    "items": [
+     {
+      "t": "Hairline in a patio, thin as a pencil line, same as last year.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A web of fine lines on a garage floor, level and dry.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Thin line that starts at the corner of a post hole in a new slab, level.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Straight, planned groove in a sidewalk with a thin crack at its bottom.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Hairline in a basement floor. A coin rides over it with no bump. Dry all year.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Thin upright line in a basement wall, dry, the same in three yearly photos.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "One short hairline in a front step, found today for the first time. Level, dry.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Crack in a shed floor, too thin for a sheet of paper.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Fine lines in the rim of a concrete planter, both sides flush.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Hairline between two marks from 2023. In 2026 it still ends at both marks.",
+      "g": "w",
+      "e": {
+       "f": "too-careful",
+       "e": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Driveway crack 1/4 inch wide, both sides level, same width for two years, weeds in it.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Patio crack 3/16 inch wide, level. Water stands in it after rain.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A level crack where the walk meets the porch, 1/4 inch wide, no change since the first photo.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Garage floor, 1/4 inch, level, steady. Dirt and salt collect in it.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Sidewalk crack with crumbly edges, 1/4 inch wide, level, unchanged.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A steady, level crack across a concrete ramp for bins. Wheels chip its edge.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Level crack in a pool deck, 3/16 inch, no growth in two summers, ants carry sand out.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Steady 1/4 inch crack in a carport slab before a winter with much frost.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Level crack in a basketball court, wide enough for a coin to stand in, same as last year.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Old filling has crumbled out of a level crack that has not grown.",
+      "g": "f",
+      "e": {
+       "w": "waits-too-long",
+       "e": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "One side of a driveway crack stands an inch higher than the other.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Crack that runs sideways along a basement wall. The wall bends inward.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Upright wall crack that was 1/16 inch in May and is 1/4 inch in October.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Crack in a basement wall, wide at the top and thin at the bottom.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Wall crack that lets water in after every rain.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Porch slab that has cracked and now tilts toward the house.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "New wall crack, and two doors above it have begun to stick.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Crack through a post that carries a balcony.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Stair-shaped crack in a block wall. A finger fits in.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Crack in a retaining wall that leans out over the sidewalk.",
+      "g": "e",
+      "e": {
+       "w": "waits-too-long",
+       "f": "treats-the-sign"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wrong-step",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“It is a crack in concrete, so the house is falling down.”",
+      "a": "Concrete shrinks as it hardens",
+      "no": {
+       "Concrete is soft": "does-not-know-it-yet",
+       "Houses never move": "old-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Crack A is 1/4 inch wide and has not changed in 6 years. Crack B is 1/8 inch and doubled since spring.",
+      "a": "Crack B",
+      "no": {
+       "Crack A, because the wider crack is always the worse one": "goes-by-the-look",
+       "Neither, both are under an inch": "waits-too-long"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One side of a crack is higher. Somebody fills it until the top looks smooth.",
+      "a": "It breaks open again before long",
+      "no": {
+       "The low side comes up": "does-not-know-it-yet",
+       "The ground stops sinking": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The patch was put into a wet crack at 36°F. The bag says dry, 40°F or more. It popped out in spring.",
+      "a": "Two",
+      "no": {
+       "One, because wet concrete is always cold as well": "does-not-know-it-yet",
+       "None, patches never last": "old-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Water fills a crack and freezes.",
+      "a": "It takes more room and pushes the sides apart",
+      "no": {
+       "It glues the sides together": "does-not-know-it-yet",
+       "It dries the crack out": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You mark the ends of a crack with pencil and write 3/14. In fall it reaches 2 inches past the mark.",
+      "a": "It is growing",
+      "no": {
+       "The pencil mark has moved along the wall": "does-not-know-it-yet",
+       "It was caused by the frost of last winter": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A crack is 1/8 inch wide in May and 3/16 inch in September.",
+      "a": "1/16 inch",
+      "no": {
+       "2/8 inch, a quarter of an inch": "wrong-number",
+       "1/2 inch": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A worker cuts the crack wider with a dry power saw. Gray dust hangs in the air.",
+      "a": "Only trained people with a respirator",
+      "no": {
+       "All who stand three steps away": "stays-in-danger",
+       "Only children, they are small": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Someone kneels in wet patching cement in shorts. It does not hurt.",
+      "a": "Rinse at once, get the wet clothes off",
+      "no": {
+       "Finish the job first": "goes-by-the-look",
+       "Let it dry and brush it off": "old-rule"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“All cracks need an engineer,” says one neighbor. “None does,” says another.",
+      "a": "It depends on height, bend and growth",
+      "no": {
+       "The first one is right, better safe than sorry": "too-careful",
+       "The second one is right": "waits-too-long"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Crack in a basement wall. The report says: “Runs sideways, wall 1 inch out of line.”",
+      "a": "Call an engineer and keep away from the wall",
+      "no": {
+       "Fill it with strong cement": "treats-the-sign",
+       "Look at it again in a year": "waits-too-long"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Tree roots lift one slab of a walk by 2 inches.",
+      "a": "People can trip there",
+      "no": {
+       "The tree gets too little sun from the walk": "does-not-know-it-yet",
+       "The slab turns darker": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A crack has been filled three times in the same place.",
+      "a": "Find out what moves below it",
+      "no": {
+       "A thicker filling": "more-is-better",
+       "A darker color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You put a coin on edge into a crack to show its size in a photo.",
+      "a": "Everybody knows how big a coin is",
+      "no": {
+       "It keeps the crack open": "does-not-know-it-yet",
+       "Coins find hidden water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Rain from a downspout runs straight into a driveway crack.",
+      "a": "The way of the water",
+      "no": {
+       "The color of the whole driveway": "goes-by-the-look",
+       "The thickness of the filling": "more-is-better"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The estimate says: “Patch crack, 90 dollars. Cause not checked.”",
+      "a": "What made it crack?",
+      "no": {
+       "Can we have it for 70 dollars if we pay today?": "goes-by-price",
+       "Do you have a nicer gray?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Deep crack, 1/2 inch wide. A soft foam rope goes in before the sealant.",
+      "a": "It keeps the sealant from sinking in",
+      "no": {
+       "It warms the concrete": "does-not-know-it-yet",
+       "It makes the crack grow": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A slab has grooves every few feet. One groove has a thin crack in it.",
+      "a": "The groove did its job",
+      "no": {
+       "The slab was poured by someone who made mistakes": "jumps-to-the-end",
+       "The slab must be torn out": "too-careful"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“The crack is dry today, so no water gets in.” It has not rained for a month.",
+      "a": "Look again after rain",
+      "no": {
+       "A dry month proves that the wall is tight": "goes-by-the-look",
+       "Cracks take in water only at night": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A paper gauge shows 1/16, 1/8 and 1/4 inch. The crack hides the 1/8 line exactly.",
+      "a": "1/8 inch, with the date",
+      "no": {
+       "“Quite wide, but not too bad, I think”": "goes-by-the-look",
+       "8 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The driveway crack is level and 1/4 inch wide. The family has time in July or in December.",
+      "a": "In July",
+      "no": {
+       "In December, when the crack is full of snow": "does-not-know-it-yet",
+       "It makes no difference at all": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two boards in the basement ceiling sag beside a cracked wall.",
+      "a": "An engineer's, and today",
+      "no": {
+       "Yours, with a prop made of a strong stick": "does-too-much",
+       "A painter's, next spring": "waits-too-long"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An ad says: “One foam fixes every crack.”",
+      "a": "One in a wall that bows",
+      "no": {
+       "One in a level patio that never grows": "does-not-know-it-yet",
+       "None, ads are checked": "old-rule"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You rent a room in a basement. A crack in the wall is new and wet.",
+      "a": "Photo, date, note to the landlord now",
+      "no": {
+       "Hang a poster over it until you move out": "treats-the-sign",
+       "Buy cement and fill it": "does-too-much"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-is-wider",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracMore",
+   "items": 8,
+   "params": {
+    "kinds": [
+     "bottom",
+     "half"
+    ],
+    "max": 16
+   }
+  },
+  {
+   "id": "gauge-and-record",
+   "can": "gauge",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "record": "patio, level: March 1/16 inch, September 1/16 inch, March 1/16 inch",
+      "key": "no change in a year. Watch it"
+     },
+     {
+      "record": "basement wall, upright: April 1/16 inch, July 1/8 inch, October 3/16 inch",
+      "key": "it grew by 1/8 inch and is three times as wide. An engineer looks, whatever the width"
+     },
+     {
+      "record": "driveway, level: June 1/4 inch, June next year 1/4 inch, weeds in it",
+      "key": "wide but steady. A grown-up fills it in dry, warm weather"
+     },
+     {
+      "record": "front walk: May 1/8 inch, level; May next year 1/8 inch, one side 1/2 inch higher",
+      "key": "the width stayed, the height changed. The ground has moved, and people can trip. A grown-up marks it at once and asks a professional"
+     }
+    ]
+   },
+   "materials": "white card or stiff paper, a sharp pencil, a ruler with sixteenths of an inch or with millimeters",
+   "setup": "make a gauge: draw five short bars on the card, 1/16, 1/8, 3/16, 1/4 and 1/2 inch wide, and write the width beside each | this is a crack record that somebody kept: {record}",
+   "ask": "draw the crack at its first and last date, with the right widths | write how much it changed | decide: watch, fill or engineer, and give the sign that decided it | compare: {key} | then use your gauge on a crack in a sidewalk or a wall that you may touch, away from cars",
+   "watch": [
+    {
+     "see": "If your record has width, place and date",
+     "means": "The next look has something to compare with.",
+     "next": "Add whether both sides are level."
+    },
+    {
+     "see": "If you looked at the width only",
+     "means": "Height and growth can weigh more.",
+     "next": "Lay a pencil across the crack: does it rock?"
+    },
+    {
+     "see": "If your bars are not exact",
+     "means": "A blunt pencil adds its own width.",
+     "next": "Draw two thin lines and fill between them."
+    },
+    {
+     "see": "If you can say which sign decided",
+     "means": "You read the crack like a professional.",
+     "next": "Ask what would change your mind."
+    }
+   ],
+   "safety": "look and measure only, on level ground, away from cars | keep away from a wall that bows or leans | no brushing, chipping or mixing. Tile, mortar, grout and concrete hold silica: cutting, grinding or drilling them makes a fine dust that scars the lungs for good and can cause cancer. No power tool on them, except by a trained worker who has water or a vacuum on the tool and a respirator."
+  }
+ ],
+ "left_out": {
+  "filling a crack": "wet cement, dust, solvents: grown-up",
+  "sealing the whole surface": "in concrete-sealing-and-waterproofing"
+ },
+ "lines": {
+  "crack": "A crack in concrete. What fits best?",
+  "crack.w": "it is thin, level, dry and not known to grow",
+  "crack.f": "it is level and does not grow, but it is wide enough for water, dirt or weeds",
+  "crack.e": "height, bend, growth or water in a wall says that something moves or pushes",
+  "crack.w1": "thin and unchanged",
+  "crack.w2": "the surface shrank as it hardened",
+  "crack.w3": "corners are where new concrete usually cracks",
+  "crack.w4": "the groove is there so that it cracks in that place",
+  "crack.w5": "no height difference and no water",
+  "crack.w6": "upright, thin, dry and still",
+  "crack.w7": "nobody knows yet if it grows, so today is the first date",
+  "crack.w8": "paper does not go in, so hardly any water does",
+  "crack.w9": "small, level and carries no load",
+  "crack.w10": "three years with no growth",
+  "crack.w11": "wide enough for water and roots, and it is not growing",
+  "crack.w12": "frost would push it apart",
+  "crack.w13": "water runs down beside the porch",
+  "crack.w14": "salt water eats at the edges",
+  "crack.w15": "the edges break further when nothing protects them",
+  "crack.w16": "each wheel breaks off a little more",
+  "crack.w17": "sand washes out from below if it stays open",
+  "crack.w18": "full of water, it would be wider in spring",
+  "crack.w19": "water and grit get in, and nothing moves",
+  "crack.w20": "the crack is quiet, only the filling is worn out",
+  "crack.w21": "the ground under one part has sunk or lifted",
+  "crack.w22": "wet soil pushes from outside; keep away from that wall",
+  "crack.w23": "four times as wide in five months",
+  "crack.w24": "one end of the house may be sinking",
+  "crack.w25": "the wall has to be made tight from the right side",
+  "crack.w26": "it leads rain to the basement and shows that the soil sinks",
+  "crack.w27": "the whole corner may be moving",
+  "crack.w28": "the post holds weight; nobody stands on or under the balcony",
+  "crack.w29": "wide and stepped: the ground has moved",
+  "crack.w30": "tons of soil push on it; keep people away",
+  "step.i1": "Which fact calms this down?",
+  "step.i1.why": "thin, level cracks come from shrinking and are common",
+  "step.i2": "Which one worries an engineer more?",
+  "step.i2.why": "growth shows that something is moving now",
+  "step.i3": "What will happen?",
+  "step.i3.why": "the patch lies on ground that still moves",
+  "step.i4": "How many rules were broken?",
+  "step.i4.why": "wet and too cold: each alone can ruin the hold",
+  "step.i5": "What does the ice do?",
+  "step.i5.why": "water grows by about 9 percent when it freezes",
+  "step.i6": "What have you learned?",
+  "step.i6.why": "the mark shows growth, not the reason",
+  "step.i7": "How much did it grow?",
+  "step.i7.why": "1/8 = 2/16, and 3/16 − 2/16 = 1/16",
+  "step.i8": "Who should stay?",
+  "step.i8.why": "the dust holds silica; the saw needs water or a vacuum, and other people keep far away",
+  "step.i9": "What is right?",
+  "step.i9.why": "cement burns; the pain can come hours later",
+  "step.i10": "What would you say?",
+  "step.i10.why": "most thin, level cracks are harmless; a few signs change that",
+  "step.i11": "What comes next?",
+  "step.i11.why": "soil pushes the wall in, and it can give way",
+  "step.i12": "What is the problem today, before any repair?",
+  "step.i12.why": "mark the edge at once with something bright; then plan",
+  "step.i13": "What should the next step be?",
+  "step.i13.why": "the same patch in the same place fails for the same reason",
+  "step.i14": "Why is that useful?",
+  "step.i14.why": "a photo without a known size can fool everybody",
+  "step.i15": "What should change first?",
+  "step.i15.why": "a longer pipe leads it away; else each rain washes soil out from below",
+  "step.i16": "What do you ask?",
+  "step.i16.why": "the honest note tells you what is missing",
+  "step.i17": "What is the rope for?",
+  "step.i17.why": "the sealant then has the right depth and can stretch",
+  "step.i18": "What does that show?",
+  "step.i18.why": "the groove is a planned weak line; the crack hides there",
+  "step.i19": "What is weak here?",
+  "step.i19.why": "one dry day is no test",
+  "step.i20": "What do you write?",
+  "step.i20.why": "a number and a date can be compared next year",
+  "step.i21": "When, where winters freeze?",
+  "step.i21.why": "dry and warm lets the filling hold, and it is ready before the frost",
+  "step.i22": "Whose job is this?",
+  "step.i22.why": "wall and ceiling carry the house; go out of the room and tell a grown-up",
+  "step.i23": "Which crack breaks this promise?",
+  "step.i23.why": "foam can stop water; it does not hold a wall that is being pushed",
+  "step.i24": "What do you do?",
+  "step.i24.why": "new and wet are two signs that should not wait"
+ },
+ "sources": [
+  "https://www.thisoldhouse.com/foundations/foundation-cracks",
+  "https://www.thisoldhouse.com/masonry/fixing-cracks-in-concrete",
+  "https://www.concretenetwork.com/concrete/crack_injection/",
+  "https://www.osha.gov/silica-crystalline",
+  "https://www.poison.org/articles/cement",
+  "no university extension page was found for the widths; guides differ between 1/8 and 1/4 inch as the point to ask an expert, so no game rests on a width alone"
+ ]
+}

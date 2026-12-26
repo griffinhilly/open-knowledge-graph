@@ -1,0 +1,232 @@
+{
+ "title": "Knowing a tune again",
+ "intro": "You are learning what makes a tune stay the same tune: the gaps from note to note, and the rhythm.",
+ "errors": {
+  "misreads-one-move": {
+   "means": "You got one move wrong. You may have read the numbers too fast.",
+   "next": "Cover all but two numbers and move along."
+  },
+  "changes-a-gap": {
+   "means": "You may have checked only the start and the end.",
+   "next": "Check every gap."
+  },
+  "keeps-only-the-shape": {
+   "means": "This row goes up and down alike, but with other gaps. You may have left out sharps and flats.",
+   "next": "Count the half steps of each move."
+  },
+  "overlooks-the-pattern": {
+   "means": "You may think that the same notes are enough.",
+   "next": "Ask: could you still tap it and draw its shape?"
+  },
+  "says-more-than-it-can-know": {
+   "means": "You may be filling in the gap from imagination.",
+   "next": "Ask: which word tells me so?"
+  },
+  "takes-the-sound-for-the-tune": {
+   "means": "You may think that instrument, speed or loudness belong to the tune.",
+   "next": "Ask: did the gaps or the rhythm change?"
+  },
+  "mixed-up": {
+   "means": "You may have mixed up the words, or not heard the difference.",
+   "next": "Use the game with numbers instead; it teaches the same thing without sound."
+  },
+  "picks-lower-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again: higher or lower?"
+  },
+  "picks-higher-always": {
+   "means": "You may be listening for one word only.",
+   "next": "Read the question again: higher or lower?"
+  }
+ },
+ "tasks": {
+  "up-down-or-same": {
+   "title": "Up, down or same?",
+   "about": "This checks that you can read the shape of a tune from numbers."
+  },
+  "same-tune-new-start": {
+   "title": "Same tune, new start",
+   "about": "This checks that you can find a tune again on another starting note."
+  },
+  "still-the-same-tune": {
+   "title": "Still the same tune?",
+   "about": "This checks that you can say what must stay for a tune to stay itself."
+  },
+  "hear-a-whole-step": {
+   "title": "Which is higher?",
+   "about": "This checks that you can hear which of two sounds is higher. If you are deaf or hard of hearing, use the number games instead."
+  },
+  "a-tune-in-one-line": {
+   "title": "A tune in one line",
+   "materials": "paper, pencil; if you like: an instrument",
+   "setup": "A tune out of copyright: {t}.\nIt starts {n}.",
+   "say": "Draw each note as a short dash, higher or lower, longer or shorter. Join nothing and write no letters. Show it to any partner with three titles to choose from, or lay it away and try to name it yourself next day. Then draw a false twin: the same ups and downs, but one jump too small. What is still right, and what is not? You can also draw the shape in the air or on a palm: no ear is needed.",
+   "watch": [
+    {
+     "see": "If your dashes go up where the letters fall:",
+     "means": "Letter order is not everything: after G comes A, and it is higher.",
+     "next": "Number the half steps first, then draw."
+    },
+    {
+     "see": "If your partner names the wrong tune:",
+     "means": "Many tunes share a shape.",
+     "next": "Add the lengths, or two more notes."
+    },
+    {
+     "see": "If your partner knows it from the rhythm alone:",
+     "means": "Rhythm is a strong clue.",
+     "next": "Draw it again with all dashes equally long and ask someone else."
+    },
+    {
+     "see": "If somebody does not know the tune at all:",
+     "means": "Nobody can recognize what they have never met.",
+     "next": "Let them pick a tune they grew up with and draw that."
+    }
+   ],
+   "safety": "Sing, do not shout. Keep anything loud away from your ears. Play music at a volume you can talk over. Keep headphones low, or use none."
+  }
+ },
+ "lines": {
+  "shape.i1": "A larger number is a higher note: which way does the tune go? Tap one. Then tap the check mark.",
+  "shape.i1.why": "Compare each number with the next: 11 to 4, 4 to 9, 9 to 0.",
+  "shape.i2": "How does its path go? Tap one. Then tap the check mark.",
+  "shape.i2.why": "Compare each number with the next: 12 to 12, 12 to 9, 9 to 9.",
+  "shape.i3": "What is the shape of the tune? Tap one. Then tap the check mark.",
+  "shape.i3.why": "Compare each number with the next: 0 to 12, 12 to 4, 4 to 4.",
+  "shape.i4": "A higher fret is a higher note: how does the tune move? Tap one. Then tap the check mark.",
+  "shape.i4.why": "Compare each number with the next: 9 to 12, 12 to 9, 9 to 0.",
+  "shape.i5": "Which contour is that? Tap one. Then tap the check mark.",
+  "shape.i5.why": "Compare each number with the next: 2 to 12, 12 to 11, 11 to 2.",
+  "shape.i6": "Which moves does the hand make? Tap one. Then tap the check mark.",
+  "shape.i6.why": "Compare each number with the next: 2 to 9, 9 to 4, 4 to 7.",
+  "shape.i7": "Which way do you go from key to key? Tap one. Then tap the check mark.",
+  "shape.i7.why": "Compare each number with the next: 7 to 0, 0 to 5, 5 to 0.",
+  "shape.i8": "What does the melody do from block to block? Tap one. Then tap the check mark.",
+  "shape.i8.why": "Compare each number with the next: 0 to 0, 0 to 12, 12 to 0.",
+  "shape.i9": "A larger number is a higher note: which way does the tune go? Tap one. Then tap the check mark.",
+  "shape.i9.why": "Compare each number with the next: 5 to 11, 11 to 12, 12 to 7.",
+  "shape.i10": "How does its path go? Tap one. Then tap the check mark.",
+  "shape.i10.why": "Compare each number with the next: 12 to 0, 0 to 12, 12 to 2.",
+  "shape.i11": "What is the shape of the tune? Tap one. Then tap the check mark.",
+  "shape.i11.why": "Compare each number with the next: 9 to 9, 9 to 0, 0 to 2.",
+  "shape.i12": "A higher fret is a higher note: how does the tune move? Tap one. Then tap the check mark.",
+  "shape.i12.why": "Compare each number with the next: 9 to 4, 4 to 7, 7 to 2.",
+  "shape.i13": "Which contour is that? Tap one. Then tap the check mark.",
+  "shape.i13.why": "Compare each number with the next: 12 to 7, 7 to 7, 7 to 7.",
+  "shape.i14": "Which moves does the hand make? Tap one. Then tap the check mark.",
+  "shape.i14.why": "Compare each number with the next: 5 to 4, 4 to 4, 4 to 4.",
+  "shape.i15": "Which way do you go from key to key? Tap one. Then tap the check mark.",
+  "shape.i15.why": "Compare each number with the next: 5 to 2, 2 to 11, 11 to 2.",
+  "shape.i16": "What does the melody do from block to block? Tap one. Then tap the check mark.",
+  "shape.i16.why": "Compare each number with the next: 5 to 12, 12 to 2, 2 to 12.",
+  "shape.i17": "A larger number is a higher note: which way does the tune go? Tap one. Then tap the check mark.",
+  "shape.i17.why": "Compare each number with the next: 0 to 0, 0 to 12, 12 to 5.",
+  "shape.i18": "How does its path go? Tap one. Then tap the check mark.",
+  "shape.i18.why": "Compare each number with the next: 11 to 11, 11 to 9, 9 to 11.",
+  "shape.i19": "What is the shape of the tune? Tap one. Then tap the check mark.",
+  "shape.i19.why": "Compare each number with the next: 7 to 2, 2 to 9, 9 to 5.",
+  "shape.i20": "A higher fret is a higher note: how does the tune move? Tap one. Then tap the check mark.",
+  "shape.i20.why": "Compare each number with the next: 12 to 12, 12 to 0, 0 to 11.",
+  "shape.i21": "Which contour is that? Tap one. Then tap the check mark.",
+  "shape.i21.why": "Compare each number with the next: 12 to 2, 2 to 11, 11 to 7.",
+  "shape.i22": "Which moves does the hand make? Tap one. Then tap the check mark.",
+  "shape.i22.why": "Compare each number with the next: 2 to 7, 7 to 4, 4 to 9.",
+  "shape.i23": "Which way do you go from key to key? Tap one. Then tap the check mark.",
+  "shape.i23.why": "Compare each number with the next: 7 to 11, 11 to 5, 5 to 9.",
+  "shape.i24": "What does the melody do from block to block? Tap one. Then tap the check mark.",
+  "shape.i24.why": "Compare each number with the next: 9 to 2, 2 to 9, 9 to 11.",
+  "shape.i25": "A larger number is a higher note: which way does the tune go? Tap one. Then tap the check mark.",
+  "shape.i25.why": "Compare each number with the next: 4 to 2, 2 to 9, 9 to 11.",
+  "shape.i26": "How does its path go? Tap one. Then tap the check mark.",
+  "shape.i26.why": "Compare each number with the next: 11 to 11, 11 to 7, 7 to 12.",
+  "shape.i27": "What is the shape of the tune? Tap one. Then tap the check mark.",
+  "shape.i27.why": "Compare each number with the next: 5 to 5, 5 to 5, 5 to 12.",
+  "shape.i28": "A higher fret is a higher note: how does the tune move? Tap one. Then tap the check mark.",
+  "shape.i28.why": "Compare each number with the next: 0 to 9, 9 to 11, 11 to 9.",
+  "shape.i29": "Which contour is that? Tap one. Then tap the check mark.",
+  "shape.i29.why": "Compare each number with the next: 5 to 9, 9 to 7, 7 to 4.",
+  "shape.i30": "Which moves does the hand make? Tap one. Then tap the check mark.",
+  "shape.i30.why": "Compare each number with the next: 4 to 12, 12 to 11, 11 to 2.",
+  "shape.i31": "Which way do you go from key to key? Tap one. Then tap the check mark.",
+  "shape.i31.why": "Compare each number with the next: 11 to 0, 0 to 2, 2 to 2.",
+  "shape.i32": "What does the melody do from block to block? Tap one. Then tap the check mark.",
+  "shape.i32.why": "Compare each number with the next: 4 to 12, 12 to 0, 0 to 0.",
+  "move.i1": "Now it starts on D: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i1.why": "Up 2, up 2, down 4 from D gives D – E – F♯ – D.",
+  "move.i2": "Beginning on F, how does it go? Tap one. Then tap the check mark.",
+  "move.i2.why": "Up 2, up 2, down 4 from F gives F – G – A – F.",
+  "move.i3": "A friend starts on B♭: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i3.why": "Same, up 7, same, up 2 from B♭ gives B♭ – B♭ – F – F – G.",
+  "move.i4": "Which row is that tune, begun on E♭? Tap one. Then tap the check mark.",
+  "move.i4.why": "Same, up 7, same, up 2 from E♭ gives E♭ – E♭ – B♭ – B♭ – C.",
+  "move.i5": "Now it starts on C♯: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i5.why": "Same, up 1, up 2 from C♯ gives C♯ – C♯ – D – E.",
+  "move.i6": "Beginning on G, how does it go? Tap one. Then tap the check mark.",
+  "move.i6.why": "Same, up 1, up 2 from G gives G – G – A♭ – B♭.",
+  "move.i7": "A friend starts on E: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i7.why": "Up 2, down 2, down 2, down 1 from E gives E – F♯ – E – D – C♯.",
+  "move.i8": "Which row is that tune, begun on D? Tap one. Then tap the check mark.",
+  "move.i8.why": "Up 2, down 2, down 2, down 1 from D gives D – E – D – C – B.",
+  "move.i9": "Now it starts on B: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i9.why": "Down 2, down 2, up 2, up 2 from B gives B – A – G – A – B.",
+  "move.i10": "Beginning on F♯, how does it go? Tap one. Then tap the check mark.",
+  "move.i10.why": "Down 2, down 2, up 2, up 2 from F♯ gives F♯ – E – D – E – F♯.",
+  "move.i11": "A friend starts on F: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i11.why": "Up 4, up 3, down 3 from F gives F – A – C – A.",
+  "move.i12": "Which row is that tune, begun on E♭? Tap one. Then tap the check mark.",
+  "move.i12.why": "Up 4, up 3, down 3 from E♭ gives E♭ – G – B♭ – G.",
+  "move.i13": "Now it starts on F: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i13.why": "Down 3, down 4, up 2 from F gives F – D – B♭ – C.",
+  "move.i14": "Beginning on E, how does it go? Tap one. Then tap the check mark.",
+  "move.i14.why": "Down 3, down 4, up 2 from E gives E – C♯ – A – B.",
+  "move.i15": "A friend starts on D: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i15.why": "Up 2, up 2, up 3, down 3 from D gives D – E – F♯ – A – F♯.",
+  "move.i16": "Which row is that tune, begun on A? Tap one. Then tap the check mark.",
+  "move.i16.why": "Up 2, up 2, up 3, down 3 from A gives A – B – C♯ – E – C♯.",
+  "move.i17": "Now it starts on C: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i17.why": "Down 2, down 1, down 2, down 2 from C gives C – B♭ – A – G – F.",
+  "move.i18": "Beginning on G, how does it go? Tap one. Then tap the check mark.",
+  "move.i18.why": "Up 4, down 2, up 3, down 1 from G gives G – B – A – C – B.",
+  "move.i19": "A friend starts on E♭: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i19.why": "Up 4, down 2, up 3, down 1 from E♭ gives E♭ – G – F – A♭ – G.",
+  "move.i20": "Which row is that tune, begun on B♭? Tap one. Then tap the check mark.",
+  "move.i20.why": "Up 7, down 2, down 1 from B♭ gives B♭ – F – E♭ – D.",
+  "move.i21": "Now it starts on D: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i21.why": "Up 7, down 2, down 1 from D gives D – A – G – F♯.",
+  "move.i22": "Beginning on C♯, how does it go? Tap one. Then tap the check mark.",
+  "move.i22.why": "Up 3, up 2, down 2 from C♯ gives C♯ – E – F♯ – E.",
+  "move.i23": "A friend starts on F♯: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i23.why": "Up 3, up 2, down 2 from F♯ gives F♯ – A – B – A.",
+  "move.i24": "Which row is that tune, begun on G? Tap one. Then tap the check mark.",
+  "move.i24.why": "Up 5, down 1, down 2, down 2 from G gives G – C – B – A – G.",
+  "move.i25": "Now it starts on E♭: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i25.why": "Up 5, down 1, down 2, down 2 from E♭ gives E♭ – A♭ – G – F – E♭.",
+  "move.i26": "Beginning on B♭, how does it go? Tap one. Then tap the check mark.",
+  "move.i26.why": "Up 4, down 2, down 2 from B♭ gives B♭ – D – C – B♭.",
+  "move.i27": "A friend starts on C: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i27.why": "Up 4, down 2, down 2 from C gives C – E – D – C.",
+  "move.i28": "Which row is that tune, begun on F♯? Tap one. Then tap the check mark.",
+  "move.i28.why": "Up 7, down 4, up 2 from F♯ gives F♯ – C♯ – A – B.",
+  "move.i29": "Now it starts on A: which row keeps every gap? Tap one. Then tap the check mark.",
+  "move.i29.why": "Up 7, down 4, up 2 from A gives A – E – C – D.",
+  "move.i30": "Beginning on G, how does it go? Tap one. Then tap the check mark.",
+  "move.i30.why": "Up 9, down 2, down 3 from G gives G – E – D – B.",
+  "move.i31": "A friend starts on A: which notes are the same tune? Tap one. Then tap the check mark.",
+  "move.i31.why": "Up 9, down 2, down 3 from A gives A – F♯ – E – C♯.",
+  "move.i32": "Which row is that tune, begun on G? Tap one. Then tap the check mark.",
+  "move.i32.why": "Up 11, down 2, down 2 from G gives G – F♯ – E – D.",
+  "keep": "Somebody changes a tune that everybody in the room knows: is it still that tune? Tap one. Then tap the check mark.",
+  "keep.s": "Only the sound around the pattern changes.",
+  "keep.n": "The order, the gaps or the rhythm no longer fit.",
+  "keep.c": "The sentence does not tell what happened to the pattern.",
+  "keep.w1": "All gaps stay the same.",
+  "keep.w2": "Something is added; the tune itself stays.",
+  "keep.w3": "The gaps inside each line stay.",
+  "keep.w4": "Same notes, but another order.",
+  "keep.w5": "Neither shape nor rhythm is left.",
+  "keep.w6": "A tune needs notes one after another.",
+  "keep.w7": "You do not know how they play it.",
+  "keep.w8": "Some versions keep the pattern, some drop it.",
+  "keep.w9": "Memory may be right or wrong."
+ }
+}

@@ -24,43 +24,66 @@ status: validated
 # Basic Nutrition Fundamentals
 
 ## Core Idea
-Nutrition is the study of how food supplies the body with energy and building materials. Calories measure energy content, while nutrients — vitamins, minerals, proteins, fats, carbohydrates, and water — serve structural, regulatory, and metabolic functions. No single food provides everything the body needs, which is why dietary variety is the foundation of good nutrition.
+Food does three jobs for you. It gives energy, it gives material to build and repair, and it helps your body run. You need carbohydrates, fat and protein in large amounts, and vitamins and minerals in small ones. Water and fiber count too, and since no single food has everything, people eat many kinds. No food is good or bad, and what you eat does not make you good or bad.
 
 ## How It's Best Learned
-Compare nutrient profiles of common foods side by side. Track meals for 3–5 days and identify gaps (e.g., consistently low fiber or calcium). Use visual guides like the USDA MyPlate to anchor proportional thinking before moving to detailed macronutrient analysis.
+You can do this alone or with any partner.
+
+1. Take three sheets: energy, build and repair, run and protect.
+2. Write foods from a story, a menu or a shop window on them. Many belong on two sheets.
+3. Choose one food and ask: what does it bring, and what does it leave open?
+4. Find two partners that close the gap. Think of somebody who eats no meat, or has an allergy.
+5. Collect three sentences from ads. Is each a fact, a judgment or an empty promise?
+6. Say one of the judgments again without “good” or “bad.”
+
+If you are stuck, ask: what does this food do?
+
+Take questions about your own body to a doctor or a dietitian. A dietitian is a trained food expert. If thoughts about food or your body worry you often, tell a grown-up you trust. For some people it is an illness. It is nobody’s fault, and there is help.
 
 ## Common Misconceptions
-- Fat is inherently bad — dietary fat is essential for hormone production, vitamin absorption, and brain function.
-- 'Natural' or 'organic' labels indicate nutritional superiority — these terms refer to production methods, not nutrient content.
+- “Fat is bad.” Your cells, hormones and some vitamins need it.
+- “A calorie is something harmful.” It is a unit of energy, and growing needs a lot of energy.
+- “Natural or organic means better for you.” These words are about how the food was made.
+- “There are good foods and bad foods.” Each food does something, and none does it all.
+- “More vitamins are always better.” Too much of some of them can make you ill.
+- “One rule fits everyone.” Age, growth, illness and activity differ.
 
 ## Questions
 
 ```yaml
-- question: "Which macronutrient provides the most calories per gram?"
+- question: "What does the body use fat for?"
   type: multiple-choice
-  options: ["Carbohydrates (4 cal/g)", "Protein (4 cal/g)", "Fat (9 cal/g)", "All macronutrients provide the same number of calories per gram"]
-  answer: 2
-  explanation: "Fat provides 9 calories per gram — more than twice as much as carbohydrates or protein (4 cal/g each). This is why fat-rich foods like oils, nuts, and butter are calorie-dense: small portions contain a lot of energy. This does not make fat harmful; it simply means portion size matters more for fat-rich foods."
+  options: ["for cells, hormones and some vitamins", "only for storing energy for later on", "for nothing that the body could ever need", "only for keeping the skin nice and warm"]
+  answer: 0
+  explanation: "Fat is in the wall of every cell, helps to make hormones and carries vitamins A, D, E and K. It also stores energy and keeps us warm."
 
-- question: "Dietary fat should be minimized as much as possible because it has no essential function in the body."
+- question: "A calorie is a unit of energy. It does not tell you whether a food is good or bad."
   type: true-false
-  answer: false
-  explanation: "Dietary fat is essential. It supports hormone production, brain function, absorption of fat-soluble vitamins (A, D, E, K), and cell membrane structure. The misconception that 'fat is bad' conflates caloric density with harm — what matters is the type and quantity of fat, not fat's presence in the diet."
+  answer: true
+  explanation: "Your body needs energy to grow, think, move and keep warm. The word only says how much energy there is."
 
-- question: "Why does eating a variety of foods matter more than eating a large quantity of just one nutritious food?"
+- question: "Why do people eat many kinds of food and not only one?"
   type: short-answer
-  answer: "No single food provides all the nutrients the body needs. Different foods supply different vitamins, minerals, and macronutrients, so variety ensures the body gets everything required for energy, growth, and regulation."
-  explanation: "Even highly nutritious foods like spinach or eggs lack certain nutrients. Spinach is low in calories and vitamin B12; eggs lack fiber and vitamin C. The body requires dozens of distinct nutrients, and only a varied diet reliably covers them all."
+  answer: "No single food brings everything the body needs. Eggs have protein but no fiber; oranges have vitamin C but little protein. Together they fill the gaps."
+  explanation: "It does not have to happen in one meal or one day."
 ```
 
 ## Explainer
 
-Nutrition is simply the science of what food does inside your body. Every food you eat is doing one of three things: supplying energy (calories), providing building materials (proteins, fats, minerals), or enabling chemical reactions (vitamins, minerals, water). The three macronutrients — carbohydrates, fats, and proteins — are called "macro" because you need them in large amounts. Micronutrients (vitamins and minerals) are needed in small amounts but are no less critical.
+Food does three jobs for you. A good way to understand it is to ask which job a food does.
 
-Calories are a unit of energy, not a measure of goodness or badness. Carbohydrates and proteins each provide 4 calories per gram; fat provides 9 calories per gram, which is why fat-rich foods are calorie-dense. This density doesn't make fat harmful — in fact, dietary fat is essential for absorbing fat-soluble vitamins (A, D, E, K), building every cell membrane in your body, and producing hormones. The problem is quantity and type, not fat itself.
+The first job is energy. Starch, sugar and fat give it. The second job is material to build and repair. Protein, calcium, fat and water are examples. The third job is to run and protect the body. Vitamins, minerals, fiber and water help with that.
 
-One of the most important insights in nutrition is that no single food covers all your needs. Eggs are rich in protein and fat-soluble vitamins but low in vitamin C and fiber. Spinach is packed with iron and folate but lacks significant calories or B12. This is why variety is the foundational principle: eating across food groups — grains, vegetables, fruits, proteins, and dairy or alternatives — is the practical way to fill all nutritional gaps.
+You need some things in large amounts. These are carbohydrates, fat and protein. Carbohydrates are sugar, starch and fiber. Fiber is the part of plants that passes through you and keeps the gut moving. You need vitamins and minerals in small amounts. Iron is a mineral for the blood. Vitamin D helps your body take up calcium.
 
-If you've used fractions and percentages, you already have the tools to read nutrition labels. When a label says "20% Daily Value of calcium," that means one serving delivers a fifth of the recommended daily intake for an average adult. Tracking these percentages across a few days of eating quickly reveals gaps — perhaps you're consistently low on fiber or vitamin D — and lets you adjust before deficiencies become problems.
+A calorie is a unit of energy, just as an inch is a unit of length. It does not say whether a food is good or bad.
 
-Finally, be skeptical of simple labels. "Natural," "organic," and "low-fat" describe production methods or single nutrients, not overall nutritional quality. A low-fat cookie may still be high in sugar; an organic chip is still mostly refined starch. Learning to read the actual nutrient information, rather than front-of-package claims, is the core skill of nutritional literacy.
+**One example from start to end.** Somebody in a story lives on rice only. Rice brings energy and a little protein. It leaves open vitamin C, calcium and much of the fiber. So the story adds beans, which bring protein, fiber and iron. Tomatoes bring vitamin C. Yogurt, or a plant drink with added calcium, brings calcium. Now the gaps are closed, and the meal tastes better. It need not all happen in one meal.
+
+Words on packs can mislead. “Organic” says how the food was grown. “Low fat” is about one thing only. “Super” and “detox” say nothing that anybody can check.
+
+Look again at the story. Before, each job had only part of what it needed. The beans added material for building, and the tomatoes added something that helps to protect. You can ask the same question about any food: what does it bring, and what does it leave open?
+
+There are no good or bad foods. Food is also taste, family, feast and faith. People eat differently for allergy, money, faith or liking, and that is their own matter.
+
+A doctor or a dietitian answers personal questions. A dietitian is a trained food expert. If you often worry about food or your body, tell a grown-up you trust. A doctor, school nurse or counselor can help. It is nobody’s fault.

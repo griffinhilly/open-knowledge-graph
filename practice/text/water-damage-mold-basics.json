@@ -1,0 +1,167 @@
+{
+ "title": "After a leak: water and mold",
+ "intro": "You are learning what to do first after a leak and why the clock matters. You notice, stay out and tell somebody fast.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": {
+  "who-handles-this": {
+   "title": "Who handles this?",
+   "about": "This checks that you can decide whether drying, a protected grown-up or a professional fits."
+  },
+  "mold-reasons": {
+   "title": "First things first",
+   "about": "This checks that you can put the steps in order and find the mistake in a plan."
+  },
+  "first-48-hours": {
+   "title": "The first 48 hours",
+   "materials": "paper and pencil",
+   "setup": "A made-up case:\n{case}",
+   "say": "Draw a line of 48 hours. Write the steps on it in order: people safe, water stopped, photos, dry, clean, repair. Leave out what does not fit.\nBehind each step write who: you, a grown-up, a plumber or a professional.\nMain points: {key}.\nMark the hour from which mold is likely.\nLast, write three lines to the landlord or insurer: what, since when, what has been done.",
+   "watch": [
+    {
+     "see": "If your name stands at cleaning:",
+     "means": "That is not your part.",
+     "next": "Warn others, note the time and make the call list."
+    },
+    {
+     "see": "If the leak comes after the drying:",
+     "means": "Then it gets wet again.",
+     "next": "Move it up."
+    },
+    {
+     "see": "If you forgot the lamp:",
+     "means": "Water and current are the first question.",
+     "next": "Put “Is electricity near?” at the top."
+    },
+    {
+     "see": "If you call it small because the patch is small:",
+     "means": "Sewage and old houses change the answer.",
+     "next": "Ask what kind of water it was."
+    }
+   ],
+   "safety": "This is paper only. In a real case:\nWater at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.",
+   "values": {
+    "water off, photos, dry until Wednesday evening, plumber": "water off, photos, drying until Wednesday evening and a plumber",
+    "everybody out of the room, no switch, power company and grown-up, then roofer": "everybody out of the room, no switch, a grown-up and the power company, then a roofer",
+    "it is older than 48 hours: nobody clears it out alone; photos from the door, professional": "it is older than 48 hours, so nobody clears it out alone, with photos from the door and a professional",
+    "sewage: door shut, nobody goes in, professional, whatever the size": "sewage, so the door stays shut, nobody goes in and a professional comes, whatever the size"
+   }
+  },
+  "myth-poster": {
+   "title": "Answer a wrong tip",
+   "materials": "paper and pencil",
+   "setup": "A tip from a video:\n“{tip}”",
+   "say": "Make a small poster. Put the tip in a gray box. Below it, write why people believe it.\nThen give the fact: {true}. Then give the better step, and say who does it.\nCut it to forty words. Would somebody who trusts the video read on?\nLast, which official page would you print at the bottom? Choose the EPA or CDC page on mold, or your country’s health office.",
+   "watch": [
+    {
+     "see": "If your poster repeats the myth in big letters:",
+     "means": "People remember what is big.",
+     "next": "Make the fact the largest line."
+    },
+    {
+     "see": "If it makes fun of people:",
+     "means": "Nobody learns from being laughed at.",
+     "next": "Say why the tip sounds good."
+    },
+    {
+     "see": "If the better step has no person:",
+     "means": "Somebody may do it with bare hands.",
+     "next": "Write who: a protected grown-up or a professional."
+    }
+   ],
+   "safety": "This is words only, and nobody tries out a tip.\nNever mix bleach or any disinfectant with any other cleaner. With an acid or with ammonia, bleach makes poison gas.\nFumes, stinging eyes or a cough mean that everyone goes out to fresh air at once.\nThen call Poison Help 1-800-222-1222, or 911 if breathing is hard."
+  }
+ },
+ "lines": {
+  "mold": "What fits this case? You keep away in each of them. Tap one. Then tap the check mark.",
+  "mold.d": "It has been wet for less than two days, and the water was clean.",
+  "mold.g": "The patch is small, on a hard surface, and nothing hides behind it.",
+  "mold.p": "It is large, dirty, hidden, or in material that may hold lead or asbestos.",
+  "mold.w1": "Sewage carries germs, whatever the size.",
+  "mold.w2": "The fan would blow it through the home.",
+  "mold.w3": "Old filler can hold asbestos, old paint lead.",
+  "step.q1": "What comes first? Tap one. Then tap the check mark.",
+  "step.q1.why": "Water and electricity can kill. Nobody steps in, and the power company cuts the power.",
+  "step.q2": "What comes first? Tap one. Then tap the check mark.",
+  "step.q2.why": "Water is heavy, and the board can come down without warning.",
+  "step.q3": "Until when should it be dry? Tap one. Then tap the check mark.",
+  "step.q3.why": "24 hours lead to Tuesday, 48 to Wednesday.",
+  "step.q4": "What is wrong? Tap one. Then tap the check mark.",
+  "step.q4.why": "The surface dries first. A repairer checks inside with a meter before closing or painting.",
+  "step.q5": "Why? Tap one. Then tap the check mark.",
+  "step.q5.why": "Paint hides mold for a while. First the water is stopped, then the mold is removed.",
+  "step.q6": "What was left out? Tap one. Then tap the check mark.",
+  "step.q6.why": "Cleaning takes away what grew. If the wall stays damp, it grows again.",
+  "step.q7": "What does the EPA say? Tap one. Then tap the check mark.",
+  "step.q7.why": "Killing is not removing. The agency does not advise bleach as a routine.",
+  "step.q8": "What do you say? Tap one. Then tap the check mark.",
+  "step.q8.why": "Bleach is never mixed with any other cleaner. Fumes: everybody out to fresh air.",
+  "step.q9": "Is it under the EPA's 10 square feet? Tap one. Then tap the check mark.",
+  "step.q9.why": "2 times 3 is 6. Size is one question; what lies under it and who cleans are two more.",
+  "step.q10": "What follows? Tap one. Then tap the check mark.",
+  "step.q10.why": "3 times 5 is 15 square feet.",
+  "step.q11": "What follows? Tap one. Then tap the check mark.",
+  "step.q11.why": "Two rules meet, and the stricter one wins.",
+  "step.q12": "What is right? Tap one. Then tap the check mark.",
+  "step.q12.why": "People with asthma, allergies or a weak immune system stay away, and so do children.",
+  "step.q13": "What happens to it? Tap one. Then tap the check mark.",
+  "step.q13.why": "Mold grows into soft material. Washing does not reach it.",
+  "step.q14": "What is the danger? Tap one. Then tap the check mark.",
+  "step.q14.why": "Air helps to dry clean water early. Once mold is there, it spreads it.",
+  "step.q15": "What was missing? Tap one. Then tap the check mark.",
+  "step.q15.why": "Dated photos show what was wet and how far it went.",
+  "step.q16": "What is a good guess? Tap one. Then tap the check mark.",
+  "step.q16.why": "Smell is a sign without a picture. A grown-up looks for the source.",
+  "step.q17": "What does that mean? Tap one. Then tap the check mark.",
+  "step.q17.why": "A grown-up finds the source, airs or uses a dehumidifier.",
+  "step.q18": "What does this tell you? Tap one. Then tap the check mark.",
+  "step.q18.why": "Drying does not end while the source is open.",
+  "step.q19": "What belongs at the front? Tap one. Then tap the check mark.",
+  "step.q19.why": "First the record, then the source. Drying and cleaning only last after that.",
+  "step.q20": "Which, and why? Tap one. Then tap the check mark.",
+  "step.q20.why": "Time is the thing you can change most easily.",
+  "step.q21": "What does the EPA say in most cases? Tap one. Then tap the check mark.",
+  "step.q21.why": "Any visible mold is removed and its water stopped. The color does not say how harmful it is.",
+  "step.q22": "What is wrong? Tap one. Then tap the check mark.",
+  "step.q22.why": "Every kind can bother people. Size, place and who lives there matter more.",
+  "step.q23": "What helps most? Tap one. Then tap the check mark.",
+  "step.q23.why": "Tell a grown-up. The source may lie in a wall or roof that belongs to the owner.",
+  "step.q24": "What do you do? Tap one. Then tap the check mark.",
+  "step.q24.why": "A cough that comes with a place is a useful clue. Sleep somewhere else until it is solved."
+ },
+ "words": {
+  "The list says: clean, dry, find the leak, photo.": "The list says:\n1. Clean.\n2. Dry.\n3. Find the leak.\n4. Photo."
+ }
+}

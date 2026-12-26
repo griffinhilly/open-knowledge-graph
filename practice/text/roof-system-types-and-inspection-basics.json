@@ -1,0 +1,164 @@
+{
+ "title": "Kinds of roof and how they age",
+ "intro": "You are learning that a roof is a stack of layers. Each kind wears out in its own way. You name, calculate and plan.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "bought-once-means-for-ever": {
+   "means": "You may think that one purchase settles the matter for good.",
+   "next": "Ask: what wears out, clogs or runs down here?"
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "sees-the-sign-not-the-cause": {
+   "means": "You may have stopped at the first thing that can be seen.",
+   "next": "Ask: and what caused that?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": {
+  "which-roof-is-it": {
+   "title": "Which roof is it?",
+   "about": "This checks that you can tell four kinds of roof by looks, build and first trouble."
+  },
+  "roof-reasoning": {
+   "title": "Roof reasoning",
+   "about": "This checks that you can use the layers, the ranges and the slope to answer a question."
+  },
+  "build-the-stack": {
+   "title": "Build the layers",
+   "materials": "a cereal box or a folder as the slope, kitchen wrap as the second layer, strips of baking paper as shingles, tape, a straw, a bit of kitchen foil, a spoon, cold water, a tray, a cloth",
+   "setup": "Prop the slope up in the tray on a book, away from anything electric.\nWrap over the cardboard is the second layer.\nToday: {test}.",
+   "say": "Draw the layers from the side and name them: boards, second layer, covering.\nBet where the drops will go. Let ten drops fall near the top, one after another.\nWhat happened? Likely: {out}.\nWhich layer did the work, and which was only the reserve? Write one sentence.\nWhat would happen on a flat roof, and what does it need instead?",
+   "watch": [
+    {
+     "see": "If drops hang on the strips and do not run:",
+     "means": "The slope is too flat, or the paper soaks.",
+     "next": "Prop it steeper, or use baking paper."
+    },
+    {
+     "see": "If water gets in at the tape:",
+     "means": "Your joint leaks, as real ones do.",
+     "next": "Remember that flashing is made for this."
+    },
+    {
+     "see": "If it stays dry with a strip missing:",
+     "means": "The reserve holds, for now.",
+     "next": "Ask what sun and wind would do to it in a year."
+    },
+    {
+     "see": "If your bet was wrong:",
+     "means": "That is why people build models.",
+     "next": "Say what you had not thought of."
+    }
+   ],
+   "safety": "Use only cold water, a table and paper. Wipe up spills. A real roof is for roofers.",
+   "values": {
+    "water runs under the edges: rows must be laid from the bottom up": "water runs under the edges, so rows must be laid from the bottom up",
+    "bare: drops run down the straw; with a collar most of them run off": "on the bare straw drops run down it, and with a collar most of them run off"
+   }
+  },
+  "price-per-year": {
+   "title": "Price for one year",
+   "materials": "paper and pencil",
+   "setup": "These prices are made up, for {fam}.\nOffer 1: {a}.\nOffer 2: {b}.",
+   "say": "Work out the price for one year of each. Then check: {per}.\nWrite two things that this number leaves out.\nChoose one offer and give your reason in three sentences.\nThen argue for the other one as well as you can.\nLast, which one question to the roofer could change your mind?",
+   "watch": [
+    {
+     "see": "If the cheaper year wins at once:",
+     "means": "The sum is right, but the choice may not be.",
+     "next": "Ask how many of those years these people will use."
+    },
+    {
+     "see": "If the lowest price wins at once:",
+     "means": "Money paid now also counts.",
+     "next": "Ask what they pay for by the time a second roof is due."
+    },
+    {
+     "see": "If your reason names people, years and risk:",
+     "means": "You may be weighing, not only counting.",
+     "next": "Ask what a storm in year 3 would change."
+    },
+    {
+     "see": "If you want exact years:",
+     "means": "Nobody has them.",
+     "next": "Take the lowest and highest guess, and see if the choice holds."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "roof": "Which kind of roof does this describe? Tap one. Then tap the check mark.",
+  "roof.a": "Thin, flat pieces with a gritty face that overlap in rows.",
+  "roof.m": "Long sheets of metal with ribs or seams, held by screws or clips.",
+  "roof.t": "Separate hard, heavy pieces of baked clay or stone.",
+  "roof.f": "Nearly level, so it needs one tight skin instead of overlapping pieces.",
+  "sys.q1": "Why not? Tap one. Then tap the check mark.",
+  "sys.q1.why": "Under the covering lies a second barrier. It is a reserve, not a roof: sun and wind wear it out.",
+  "sys.q2": "What is wrong? Tap one. Then tap the check mark.",
+  "sys.q2.why": "It is made to be covered. Open to the weather, it fails far sooner.",
+  "sys.q3": "Why there? Tap one. Then tap the check mark.",
+  "sys.q3.why": "Overlapping pieces shed water by themselves. Where something breaks the surface, metal has to do it.",
+  "sys.q4": "What should the owner do? Tap one. Then tap the check mark.",
+  "sys.q4.why": "Twenty is a rough figure. It is a good time to plan and to ask a roofer, not a date to fear.",
+  "sys.q5": "Which explains it best? Tap one. Then tap the check mark.",
+  "sys.q5.why": "Sun, heat, trees, storms and good work change how long a roof lasts.",
+  "sys.q6": "What else matters for the choice? Tap one. Then tap the check mark.",
+  "sys.q6.why": "Who moves out in five years pays for years that others will enjoy. A buyer may pay a little more for it.",
+  "sys.q7": "What must an engineer check first? Tap one. Then tap the check mark.",
+  "sys.q7.why": "Tile weighs several times as much as shingles. A house built for shingles may need stronger beams.",
+  "sys.q8": "What is it for? Tap one. Then tap the check mark.",
+  "sys.q8.why": "Standing water finds each weak seam. A slight slope keeps it moving.",
+  "sys.q9": "How large is the roof itself? Tap one. Then tap the check mark.",
+  "sys.q9.why": "A slope is longer than the ground under it, as a ramp is longer than the floor below.",
+  "sys.q10": "How large are both halves together? Tap one. Then tap the check mark.",
+  "sys.q10.why": "30 times 20 is 600 for one half; twice that is 1,200.",
+  "sys.q11": "How many squares? Tap one. Then tap the check mark.",
+  "sys.q11.why": "1,800 divided by 100 is 18.",
+  "sys.q12": "For how many squares of 100 square feet does the family pay? Tap one. Then tap the check mark.",
+  "sys.q12.why": "2,000 is 20 squares; one tenth of that is 2; together 22.",
+  "sys.q13": "Which is cheaper for each year? Tap one. Then tap the check mark.",
+  "sys.q13.why": "9,000 divided by 20 is 450. 16,000 divided by 40 is 400.",
+  "sys.q14": "What changes? Tap one. Then tap the check mark.",
+  "sys.q14.why": "The price per year counts for somebody who stays. A short stay can turn the choice around.",
+  "sys.q15": "What is a good question? Tap one. Then tap the check mark.",
+  "sys.q15.why": "Each layer adds weight and hides the boards. Building rules often limit the number of layers.",
+  "sys.q16": "What does a roofer look at first? Tap one. Then tap the check mark.",
+  "sys.q16.why": "Metal panels leak where they were pierced. A dried-out ring lets water down along the screw.",
+  "sys.q17": "Which fact breaks this? Tap one. Then tap the check mark.",
+  "sys.q17.why": "The sheet is tight, the joints may not be. A roof is as good as its weakest joint.",
+  "sys.q18": "Where may the leak be? Tap one. Then tap the check mark.",
+  "sys.q18.why": "Under a sealed skin water can creep far before it finds a hole down.",
+  "sys.q19": "What is the rule? Tap one. Then tap the check mark.",
+  "sys.q19.why": "Old cement sheets can hold asbestos. A trained person takes a sample; nobody breaks, brushes or drills them.",
+  "sys.q20": "What does this roof need? Tap one. Then tap the check mark.",
+  "sys.q20.why": "The parts age apart. Good shingles beside bad metal still let water in.",
+  "sys.q21": "What does this show? Tap one. Then tap the check mark.",
+  "sys.q21.why": "Life spans come from many roofs in many places. Yours has only one place.",
+  "sys.q22": "Whom do they tell first? Tap one. Then tap the check mark.",
+  "sys.q22.why": "A renter reports, with date and photo. The owner sends a roofer.",
+  "sys.q23": "What does a good roofer talk about most? Tap one. Then tap the check mark.",
+  "sys.q23.why": "A hole in a tight surface is a promise to keep closed. That is the work that can fail.",
+  "sys.q24": "Which roof shows best that this is wrong? Tap one. Then tap the check mark.",
+  "sys.q24.why": "One kind with a clearly different life span breaks “all”."
+ }
+}

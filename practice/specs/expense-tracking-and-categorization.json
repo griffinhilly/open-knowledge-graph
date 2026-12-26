@@ -1,0 +1,1262 @@
+{
+ "topic": "expense-tracking-and-categorization",
+ "learner": "self",
+ "understand": {
+  "back": "a record looks back: what was really spent; a plan looks ahead",
+  "line": "a useful line holds the date, the amount, what for, and how it was paid",
+  "check": "start + what came in − what went out must give what is there now; the difference is the gap",
+  "gap": "a gap is not a crime; look for cash, automatic payments and refunds",
+  "lines": "categories are few, clear, and do not overlap; other stays small",
+  "rare": "people guess everyday costs quite well and forget the rare ones: gifts, repairs, yearly fees"
+ },
+ "can": {
+  "line": {
+   "claim": "recognize",
+   "does": "sees what is missing or wrong in a record"
+  },
+  "gap": {
+   "claim": "produce",
+   "does": "finds the gap between record and wallet"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "reads sums and differences from a chart of costs"
+  },
+  "backahead": {
+   "claim": "explain",
+   "does": "tells record, plan and guess apart"
+  },
+  "keep": {
+   "claim": "transfer",
+   "does": "designs a record that somebody could really keep"
+  }
+ },
+ "errors": {
+  "recordplanorgu-as-r": {
+   "looks": "puts something else under \"record\"",
+   "suggests": "may take any number for a fact",
+   "next": "has it been paid already, and is there a number?"
+  },
+  "recordplanorgu-as-p": {
+   "looks": "puts something else under \"plan\"",
+   "suggests": "may mix up looking back and looking ahead",
+   "next": "is it over, or is it still to come?"
+  },
+  "recordplanorgu-as-g": {
+   "looks": "puts something else under \"guess\"",
+   "suggests": "may doubt a line because it sounds everyday",
+   "next": "did somebody write it down?"
+  },
+  "whatiswrongwit-as-k": {
+   "looks": "puts something else under \"nothing, the line is useful\"",
+   "suggests": "may know what is meant and fill it in yourself",
+   "next": "can you tell when, how much and what for? then it is enough"
+  },
+  "whatiswrongwit-as-a": {
+   "looks": "puts something else under \"the amount is missing or unclear\"",
+   "suggests": "may have read past the number",
+   "next": "try to add the line up"
+  },
+  "whatiswrongwit-as-w": {
+   "looks": "puts something else under \"nobody can tell what for\"",
+   "suggests": "may expect a longer text",
+   "next": "in two months, which category would it be?"
+  },
+  "forgets-what-came-in": {
+   "looks": "leaves out the money that came in",
+   "suggests": "may look at the start and the end only",
+   "next": "start plus what came in: that much could be spent"
+  },
+  "gives-the-list-sum": {
+   "looks": "gives what the list shows",
+   "suggests": "may have stopped at the first sum",
+   "next": "compare the list with what really went"
+  },
+  "gives-what-really-went": {
+   "looks": "gives all that went out",
+   "suggests": "may have stopped one step early",
+   "next": "take away what the list explains"
+  },
+  "adds-the-list": {
+   "looks": "adds where it should take away",
+   "suggests": "may have lost the direction",
+   "next": "written costs explain a part of what is gone"
+  },
+  "gives-what-is-left": {
+   "looks": "gives the money that is there now",
+   "suggests": "may have answered another question",
+   "next": "the gap is what nobody wrote down"
+  },
+  "slips-in-the-sum": {
+   "looks": "a little off",
+   "suggests": "may have slipped in adding",
+   "next": "add once more in another order"
+  },
+  "counts-the-lines": {
+   "looks": "counts lines instead of reading the scale",
+   "suggests": "may take each line for one",
+   "next": "read the numbers at the side"
+  },
+  "adds-instead": {
+   "looks": "adds where a difference is asked for",
+   "suggests": "may have read more as plus",
+   "next": "how much would the shorter bar need to catch up?"
+  },
+  "reads-one-bar": {
+   "looks": "gives one bar",
+   "suggests": "may have stopped early",
+   "next": "read every bar the question names"
+  },
+  "leaves-a-bar-out": {
+   "looks": "leaves out a bar",
+   "suggests": "may have lost count",
+   "next": "write each number down first"
+  },
+  "reads-the-wrong-bar": {
+   "looks": "reads another bar",
+   "suggests": "may have looked one place off",
+   "next": "put a finger on the name"
+  },
+  "one-line-off": {
+   "looks": "one line too high or too low",
+   "suggests": "may have read the scale one step off",
+   "next": "go across from the top of the bar"
+  }
+ },
+ "tasks": [
+  {
+   "id": "record-plan-or-guess",
+   "can": "backahead",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "recordplanorgu",
+    "groups": {
+     "r": "record",
+     "p": "plan",
+     "g": "guess"
+    },
+    "items": [
+     {
+      "t": "Tuesday, 6 dollars 40, bus, paid in cash.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "In May 212 dollars went on food, says the list.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "The receipt shows 18 dollars for paint.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "On the third the phone bill of 30 dollars went out.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "Four trips at 2 dollars 50 are in the notebook for last week.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "March closed with 41 dollars more out than in, by the list.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "The statement shows a refund of 15 dollars on June 9.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "Last month's lines for snacks add up to 23 dollars.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "Two dollars for a lost locker token, written down on Friday.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "The list for July has 37 lines and a sum of 640 dollars.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "Paid on the first: rent, 700 dollars.",
+      "g": "r",
+      "e": {
+       "p": "recordplanorgu-as-p",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "Next month no more than 200 dollars may go on food.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "From July on, 15 dollars a week go into the trip box.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "We set aside 40 dollars for the birthday in June.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "The new shoes have to wait until August.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "For October the list allows 60 dollars for the bus.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "If the bill is under 50, the rest goes into the savings jar.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "This winter the heating line gets 90 dollars a month.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "Half of the next pay is meant for the rent.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "In September the streaming service will be ended.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "Until the fair we want to put 5 dollars aside each week.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "The money for the school trip is to be paid next Monday.",
+      "g": "p",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "g": "recordplanorgu-as-g"
+      }
+     },
+     {
+      "t": "I hardly ever buy snacks.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "It must have been around 50 dollars, more or less.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "We always spend about the same.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "Most of it probably went on food.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "I think the phone was cheaper last year.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "Surely the bus costs us more than anything else.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "It feels as if everything went on gifts in May.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "There cannot have been more than three taxi rides.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "As far as I remember, the paint was cheap.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "I would say we eat out once a week or so.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     },
+     {
+      "t": "My money just disappears, mostly on weekends.",
+      "g": "g",
+      "e": {
+       "r": "recordplanorgu-as-r",
+       "p": "recordplanorgu-as-p"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-wrong-with-the-line",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatiswrongwit",
+    "groups": {
+     "k": "nothing, the line is useful",
+     "a": "the amount is missing or unclear",
+     "w": "nobody can tell what for"
+    },
+    "items": [
+     {
+      "t": "May 3, 12.50, school lunch, cash",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "June 8, 40.00, bus pass for June, card",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "March 21, 7.20, bread and milk, cash",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "April 2, 65.00, winter boots, card",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "July 14, 3.00, locker at the pool, cash",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Oct 1, 700.00, rent for October, transfer",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Aug 5, 9.00, streaming service, taken off automatically",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Feb 11, 18.75, medicine at the pharmacy, card",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Sept 9, 5.60, stamps, cash",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Jan 17, 24.00, haircut, card",
+      "g": "k",
+      "e": {
+       "a": "whatiswrongwit-as-a",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "May 4, school lunch, not much",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "March 22, shoes, on sale",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "April 6, gift for Sam, half of it paid by Kim",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "May 28, bread, milk, eggs, cash",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Oct 3, fuel, a full tank",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Nov 19, movie theater for everybody",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Feb 14, flowers, a few dollars",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Dec 2, new lamp, got a discount",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "June 12, taxi home, too much",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "Aug 30, notebooks and pens, card",
+      "g": "a",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "w": "whatiswrongwit-as-w"
+      }
+     },
+     {
+      "t": "May 5, 23.00, card",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "March 25, 50.00, cash from the ATM",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "April 9, 31.20, store",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "July 3, 14.00, for Kim",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "May 27, 60.00, online",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "Nov 21, 75.00, transfer",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "Feb 16, 42.00, as agreed",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "Dec 4, 27.30, various",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "Sept 14, 19.99, card",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     },
+     {
+      "t": "Jan 6, 8.00, the usual thing",
+      "g": "w",
+      "e": {
+       "k": "whatiswrongwit-as-k",
+       "a": "whatiswrongwit-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-gap",
+   "can": "gap",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "findthegap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Start: $40. Came in: $39. On the list: $16, $24, $5. In the wallet now: $30.",
+      "a": "$4",
+      "no": {
+       "$30": "gives-what-is-left",
+       "$6": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Start: $35. Came in: $45. All costs: $17, $5, $22.",
+      "a": "$36",
+      "no": {
+       "$124": "adds-the-list",
+       "$26": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Start: $23. Came in: $48. On the list: $5, $21, $8. In the wallet now: $30.",
+      "a": "$7",
+      "no": {
+       "$34": "gives-the-list-sum",
+       "$6": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Start: $53. Came in: $16. All costs: $21, $6, $22.",
+      "a": "$20",
+      "no": {
+       "$4": "forgets-what-came-in",
+       "$10": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Start: $25. Came in: $41. On the list: $18, $16, $21. In the wallet now: $4.",
+      "a": "$7",
+      "no": {
+       "$4": "gives-what-is-left",
+       "$6": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Start: $72. Came in: $24. All costs: $4, $19, $22.",
+      "a": "$51",
+      "no": {
+       "$141": "adds-the-list",
+       "$61": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Start: $28. Came in: $85. On the list: $23, $24, $25. In the wallet now: $27.",
+      "a": "$14",
+      "no": {
+       "$72": "gives-the-list-sum",
+       "$71": "forgets-what-came-in"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Start: $34. Came in: $23. All costs: $18, $9, $7.",
+      "a": "$23",
+      "no": {
+       "$33": "slips-in-the-sum",
+       "$13": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Start: $56. Came in: $39. On the list: $21, $7, $15. In the wallet now: $40.",
+      "a": "$12",
+      "no": {
+       "$40": "gives-what-is-left",
+       "$11": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Start: $59. Came in: $40. All costs: $19, $13, $6.",
+      "a": "$61",
+      "no": {
+       "$21": "forgets-what-came-in",
+       "$38": "gives-the-list-sum"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Start: $26. Came in: $30. On the list: $12, $12, $5. In the wallet now: $12.",
+      "a": "$15",
+      "no": {
+       "$12": "gives-what-is-left",
+       "$14": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Start: $74. Came in: $30. All costs: $6, $12, $5.",
+      "a": "$81",
+      "no": {
+       "$127": "adds-the-list",
+       "$91": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Start: $24. Came in: $53. On the list: $7, $18, $4. In the wallet now: $40.",
+      "a": "$8",
+      "no": {
+       "$37": "gives-what-really-went",
+       "$45": "forgets-what-came-in"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Start: $49. Came in: $50. All costs: $13, $20, $10.",
+      "a": "$56",
+      "no": {
+       "$6": "forgets-what-came-in",
+       "$142": "adds-the-list"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Start: $35. Came in: $77. On the list: $7, $25, $24. In the wallet now: $47.",
+      "a": "$9",
+      "no": {
+       "$68": "forgets-what-came-in",
+       "$8": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Start: $62. Came in: $52. All costs: $13, $11, $13.",
+      "a": "$77",
+      "no": {
+       "$37": "gives-the-list-sum",
+       "$67": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Start: $24. Came in: $46. On the list: $20, $19, $21. In the wallet now: $4.",
+      "a": "$6",
+      "no": {
+       "$4": "gives-what-is-left",
+       "$5": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Start: $50. Came in: $25. All costs: $15, $12, $22.",
+      "a": "$26",
+      "no": {
+       "$49": "gives-the-list-sum",
+       "$36": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Start: $41. Came in: $27. On the list: $19, $12, $22. In the wallet now: $7.",
+      "a": "$8",
+      "no": {
+       "$61": "gives-what-really-went",
+       "$10": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Start: $57. Came in: $29. All costs: $4, $8, $5.",
+      "a": "$69",
+      "no": {
+       "$40": "forgets-what-came-in",
+       "$79": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Start: $26. Came in: $48. On the list: $8, $8, $20. In the wallet now: $25.",
+      "a": "$13",
+      "no": {
+       "$36": "gives-the-list-sum",
+       "$12": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Start: $42. Came in: $34. All costs: $12, $11, $4.",
+      "a": "$49",
+      "no": {
+       "$27": "gives-the-list-sum",
+       "$39": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Start: $49. Came in: $36. On the list: $21, $23, $23. In the wallet now: $5.",
+      "a": "$13",
+      "no": {
+       "$5": "gives-what-is-left",
+       "$12": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Start: $38. Came in: $31. All costs: $18, $11, $20.",
+      "a": "$20",
+      "no": {
+       "$49": "gives-the-list-sum",
+       "$118": "adds-the-list"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Start: $29. Came in: $51. On the list: $14, $23, $20. In the wallet now: $15.",
+      "a": "$8",
+      "no": {
+       "$57": "gives-the-list-sum",
+       "$65": "gives-what-really-went"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Start: $57. Came in: $27. All costs: $10, $7, $7.",
+      "a": "$60",
+      "no": {
+       "$33": "forgets-what-came-in",
+       "$70": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Start: $52. Came in: $57. On the list: $18, $4, $8. In the wallet now: $72.",
+      "a": "$7",
+      "no": {
+       "$72": "gives-what-is-left",
+       "$6": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Start: $71. Came in: $17. All costs: $18, $17, $14.",
+      "a": "$39",
+      "no": {
+       "$22": "forgets-what-came-in",
+       "$29": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Start: $50. Came in: $20. On the list: $12, $15, $11. In the wallet now: $19.",
+      "a": "$13",
+      "no": {
+       "$7": "forgets-what-came-in",
+       "$12": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Start: $80. Came in: $18. All costs: $20, $15, $22.",
+      "a": "$41",
+      "no": {
+       "$155": "adds-the-list",
+       "$51": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Start: $57. Came in: $38. On the list: $11, $9, $18. In the wallet now: $49.",
+      "a": "$8",
+      "no": {
+       "$46": "gives-what-really-went",
+       "$30": "forgets-what-came-in"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Start: $72. Came in: $17. All costs: $21, $7, $12.",
+      "a": "$49",
+      "no": {
+       "$40": "gives-the-list-sum",
+       "$59": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Start: $56. Came in: $83. On the list: $25, $13, $18. In the wallet now: $75.",
+      "a": "$8",
+      "no": {
+       "$75": "forgets-what-came-in",
+       "$7": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Start: $73. Came in: $57. All costs: $14, $7, $20.",
+      "a": "$89",
+      "no": {
+       "$41": "gives-the-list-sum",
+       "$79": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Start: $56. Came in: $20. On the list: $15, $20, $18. In the wallet now: $12.",
+      "a": "$11",
+      "no": {
+       "$9": "forgets-what-came-in",
+       "$10": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Start: $63. Came in: $44. All costs: $8, $4, $11.",
+      "a": "$84",
+      "no": {
+       "$130": "adds-the-list",
+       "$94": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Start: $60. Came in: $79. On the list: $20, $11, $18. In the wallet now: $86.",
+      "a": "$4",
+      "no": {
+       "$53": "gives-what-really-went",
+       "$6": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Start: $37. Came in: $35. All costs: $8, $21, $22.",
+      "a": "$21",
+      "no": {
+       "$51": "gives-the-list-sum",
+       "$11": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "Start: $45. Came in: $41. On the list: $4, $24, $16. In the wallet now: $28.",
+      "a": "$14",
+      "no": {
+       "$27": "forgets-what-came-in",
+       "$13": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Start: $66. Came in: $30. All costs: $16, $21, $5.",
+      "a": "$54",
+      "no": {
+       "$24": "forgets-what-came-in",
+       "$42": "gives-the-list-sum"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "Start: $33. Came in: $26. On the list: $16, $18, $10. In the wallet now: $3.",
+      "a": "$12",
+      "no": {
+       "$3": "gives-what-is-left",
+       "$11": "slips-in-the-sum"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Start: $35. Came in: $14. All costs: $22, $14, $8.",
+      "a": "$5",
+      "no": {
+       "$44": "gives-the-list-sum",
+       "$15": "slips-in-the-sum"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-month",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "barGraph",
+   "items": 8,
+   "params": {
+    "labels": [
+     "food",
+     "bus",
+     "phone",
+     "gifts",
+     "clothes",
+     "fun",
+     "school"
+    ],
+    "scale": [
+     10,
+     20,
+     50
+    ],
+    "tall": [
+     1,
+     8
+    ],
+    "asks": [
+     "more",
+     "all"
+    ]
+   }
+  },
+  {
+   "id": "a-record-somebody-would-keep",
+   "can": "keep",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Bo pays almost everything with a card and hates writing",
+      "h": "the statement does the writing; Bo only names the category once a week"
+     },
+     {
+      "w": "Sila sells cakes at the market and is paid in cash",
+      "h": "a small book in the cash box; two columns, in and out; the box is counted every evening"
+     },
+     {
+      "w": "three friends share an apartment and take turns buying food",
+      "h": "one sheet on the fridge with name, day, amount, what for; settled on the first of the month"
+     },
+     {
+      "w": "Mr. Novak has a small pension and forgets the yearly bills",
+      "h": "one page for each month; the rare bills are written into the coming months at once"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a ruler; or a spreadsheet",
+   "setup": "invented: {w}",
+   "ask": "draw the form: which columns are needed, and which are not? | fill in five invented lines, one of them a refund or a rare cost | choose at most seven categories; try each line: does it fit in just one? | write when it is filled in, and how long that takes | write how a mistake would show | compare: {h}",
+   "watch": [
+    {
+     "see": "your form has more than six columns",
+     "means": "a record with much to fill in is soon given up",
+     "next": "strike each column that answers no question"
+    },
+    {
+     "see": "one line fits in two categories",
+     "means": "the categories overlap",
+     "next": "write one rule, for example: food at work counts as food"
+    },
+    {
+     "see": "other is the largest category",
+     "means": "it hides what you wanted to see",
+     "next": "split it"
+    },
+    {
+     "see": "nothing would show a mistake",
+     "means": "a slip then stays forever",
+     "next": "add a check: start plus in less out"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "fixed or variable, needed or wanted, share of the whole": "expense-categorization-and-analysis",
+  "the plan itself": "personal-budget-fundamentals",
+  "apps that read bank accounts": "not recommended here; that is a choice for the owner of the account"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/consumer-tools/educator-tools/your-money-your-goals/toolkit/",
+  "https://www.stern.nyu.edu/experience-stern/faculty-research/adam-alter-exceptional-expense",
+  "https://research-repository.st-andrews.ac.uk/bitstream/10023/24931/1/Howard_2022_JMR_ExpensePredictionBias_CC.pdf (summary only)"
+ ],
+ "lines": {
+  "recordplanorgu": "what kind of sentence is this?",
+  "recordplanorgu.r": "it says what was really paid, on a day that is over",
+  "recordplanorgu.p": "it says what is meant to happen; it is not over yet",
+  "recordplanorgu.g": "it talks about the past or about a habit without having counted",
+  "whatiswrongwit": "somebody looks at this line in two months; what is the matter?",
+  "whatiswrongwit.k": "day, amount and use are there",
+  "whatiswrongwit.a": "without a clear number nothing can be added up",
+  "whatiswrongwit.w": "the number is there, but it cannot be put into any category",
+  "findthegap.i1": "How many dollars are missing from the list?",
+  "findthegap.i1.why": "40 plus 39 is 79; 30 are left, so 49 went; the list explains 45; 4 are missing",
+  "findthegap.i2": "How many dollars should be in the wallet now?",
+  "findthegap.i2.why": "35 plus 45 is 80; 17 and 5 and 22 are 44; 80 less 44 is 36",
+  "findthegap.i3": "How many dollars are missing from the list?",
+  "findthegap.i3.why": "23 plus 48 is 71; 30 are left, so 41 went; the list explains 34; 7 are missing",
+  "findthegap.i4": "How many dollars should be in the wallet now?",
+  "findthegap.i4.why": "53 plus 16 is 69; 21 and 6 and 22 are 49; 69 less 49 is 20",
+  "findthegap.i5": "How many dollars are missing from the list?",
+  "findthegap.i5.why": "25 plus 41 is 66; 4 are left, so 62 went; the list explains 55; 7 are missing",
+  "findthegap.i6": "How many dollars should be in the wallet now?",
+  "findthegap.i6.why": "72 plus 24 is 96; 4 and 19 and 22 are 45; 96 less 45 is 51",
+  "findthegap.i7": "How many dollars are missing from the list?",
+  "findthegap.i7.why": "28 plus 85 is 113; 27 are left, so 86 went; the list explains 72; 14 are missing",
+  "findthegap.i8": "How many dollars should be in the wallet now?",
+  "findthegap.i8.why": "34 plus 23 is 57; 18 and 9 and 7 are 34; 57 less 34 is 23",
+  "findthegap.i9": "How many dollars are missing from the list?",
+  "findthegap.i9.why": "56 plus 39 is 95; 40 are left, so 55 went; the list explains 43; 12 are missing",
+  "findthegap.i10": "How many dollars should be in the wallet now?",
+  "findthegap.i10.why": "59 plus 40 is 99; 19 and 13 and 6 are 38; 99 less 38 is 61",
+  "findthegap.i11": "How many dollars are missing from the list?",
+  "findthegap.i11.why": "26 plus 30 is 56; 12 are left, so 44 went; the list explains 29; 15 are missing",
+  "findthegap.i12": "How many dollars should be in the wallet now?",
+  "findthegap.i12.why": "74 plus 30 is 104; 6 and 12 and 5 are 23; 104 less 23 is 81",
+  "findthegap.i13": "How many dollars are missing from the list?",
+  "findthegap.i13.why": "24 plus 53 is 77; 40 are left, so 37 went; the list explains 29; 8 are missing",
+  "findthegap.i14": "How many dollars should be in the wallet now?",
+  "findthegap.i14.why": "49 plus 50 is 99; 13 and 20 and 10 are 43; 99 less 43 is 56",
+  "findthegap.i15": "How many dollars are missing from the list?",
+  "findthegap.i15.why": "35 plus 77 is 112; 47 are left, so 65 went; the list explains 56; 9 are missing",
+  "findthegap.i16": "How many dollars should be in the wallet now?",
+  "findthegap.i16.why": "62 plus 52 is 114; 13 and 11 and 13 are 37; 114 less 37 is 77",
+  "findthegap.i17": "How many dollars are missing from the list?",
+  "findthegap.i17.why": "24 plus 46 is 70; 4 are left, so 66 went; the list explains 60; 6 are missing",
+  "findthegap.i18": "How many dollars should be in the wallet now?",
+  "findthegap.i18.why": "50 plus 25 is 75; 15 and 12 and 22 are 49; 75 less 49 is 26",
+  "findthegap.i19": "How many dollars are missing from the list?",
+  "findthegap.i19.why": "41 plus 27 is 68; 7 are left, so 61 went; the list explains 53; 8 are missing",
+  "findthegap.i20": "How many dollars should be in the wallet now?",
+  "findthegap.i20.why": "57 plus 29 is 86; 4 and 8 and 5 are 17; 86 less 17 is 69",
+  "findthegap.i21": "How many dollars are missing from the list?",
+  "findthegap.i21.why": "26 plus 48 is 74; 25 are left, so 49 went; the list explains 36; 13 are missing",
+  "findthegap.i22": "How many dollars should be in the wallet now?",
+  "findthegap.i22.why": "42 plus 34 is 76; 12 and 11 and 4 are 27; 76 less 27 is 49",
+  "findthegap.i23": "How many dollars are missing from the list?",
+  "findthegap.i23.why": "49 plus 36 is 85; 5 are left, so 80 went; the list explains 67; 13 are missing",
+  "findthegap.i24": "How many dollars should be in the wallet now?",
+  "findthegap.i24.why": "38 plus 31 is 69; 18 and 11 and 20 are 49; 69 less 49 is 20",
+  "findthegap.i25": "How many dollars are missing from the list?",
+  "findthegap.i25.why": "29 plus 51 is 80; 15 are left, so 65 went; the list explains 57; 8 are missing",
+  "findthegap.i26": "How many dollars should be in the wallet now?",
+  "findthegap.i26.why": "57 plus 27 is 84; 10 and 7 and 7 are 24; 84 less 24 is 60",
+  "findthegap.i27": "How many dollars are missing from the list?",
+  "findthegap.i27.why": "52 plus 57 is 109; 72 are left, so 37 went; the list explains 30; 7 are missing",
+  "findthegap.i28": "How many dollars should be in the wallet now?",
+  "findthegap.i28.why": "71 plus 17 is 88; 18 and 17 and 14 are 49; 88 less 49 is 39",
+  "findthegap.i29": "How many dollars are missing from the list?",
+  "findthegap.i29.why": "50 plus 20 is 70; 19 are left, so 51 went; the list explains 38; 13 are missing",
+  "findthegap.i30": "How many dollars should be in the wallet now?",
+  "findthegap.i30.why": "80 plus 18 is 98; 20 and 15 and 22 are 57; 98 less 57 is 41",
+  "findthegap.i31": "How many dollars are missing from the list?",
+  "findthegap.i31.why": "57 plus 38 is 95; 49 are left, so 46 went; the list explains 38; 8 are missing",
+  "findthegap.i32": "How many dollars should be in the wallet now?",
+  "findthegap.i32.why": "72 plus 17 is 89; 21 and 7 and 12 are 40; 89 less 40 is 49",
+  "findthegap.i33": "How many dollars are missing from the list?",
+  "findthegap.i33.why": "56 plus 83 is 139; 75 are left, so 64 went; the list explains 56; 8 are missing",
+  "findthegap.i34": "How many dollars should be in the wallet now?",
+  "findthegap.i34.why": "73 plus 57 is 130; 14 and 7 and 20 are 41; 130 less 41 is 89",
+  "findthegap.i35": "How many dollars are missing from the list?",
+  "findthegap.i35.why": "56 plus 20 is 76; 12 are left, so 64 went; the list explains 53; 11 are missing",
+  "findthegap.i36": "How many dollars should be in the wallet now?",
+  "findthegap.i36.why": "63 plus 44 is 107; 8 and 4 and 11 are 23; 107 less 23 is 84",
+  "findthegap.i37": "How many dollars are missing from the list?",
+  "findthegap.i37.why": "60 plus 79 is 139; 86 are left, so 53 went; the list explains 49; 4 are missing",
+  "findthegap.i38": "How many dollars should be in the wallet now?",
+  "findthegap.i38.why": "37 plus 35 is 72; 8 and 21 and 22 are 51; 72 less 51 is 21",
+  "findthegap.i39": "How many dollars are missing from the list?",
+  "findthegap.i39.why": "45 plus 41 is 86; 28 are left, so 58 went; the list explains 44; 14 are missing",
+  "findthegap.i40": "How many dollars should be in the wallet now?",
+  "findthegap.i40.why": "66 plus 30 is 96; 16 and 21 and 5 are 42; 96 less 42 is 54",
+  "findthegap.i41": "How many dollars are missing from the list?",
+  "findthegap.i41.why": "33 plus 26 is 59; 3 are left, so 56 went; the list explains 44; 12 are missing",
+  "findthegap.i42": "How many dollars should be in the wallet now?",
+  "findthegap.i42.why": "35 plus 14 is 49; 22 and 14 and 8 are 44; 49 less 44 is 5"
+ }
+}

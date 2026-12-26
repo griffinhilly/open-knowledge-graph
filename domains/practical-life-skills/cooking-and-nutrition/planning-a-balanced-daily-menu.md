@@ -23,53 +23,86 @@ status: validated
 # Planning Balanced Meals for a Day
 
 ## Core Idea
-Planning meals for a whole day means choosing foods from different groups that work together nutritionally and keep you feeling good. A balanced day includes breakfast, lunch, snacks, and dinner with variety across food groups.
+Planning a day means looking at all its meals together. There are five groups: vegetables, fruits, grains, protein foods, and dairy or foods in its place. Not every meal needs them all, because a day or a few days together do the job. A good plan also fits the people: their time, money, faith, allergies and liking.
+
+## How It's Best Learned
+You can do this alone or with any partner.
+
+1. Make up a family of four. Write when each one can eat, and who cooks.
+2. Plan one day for them. Write the food group beside each food.
+3. Take one food away. What was it there for? Find another that does the same job.
+4. Write the shopping list.
+
+If you are stuck, ask: who eats, where, and who cooks?
+
+## Common Misconceptions
+- “Every meal needs all five groups.” A day, or a few days together, can do the job.
+- “A missed group has to be made up.” Nothing has to be made up for.
+- “Any food can take the place of any other.” First ask what the food was there for.
+- “One good plan suits everybody.” A plan has to fit time, money, faith, allergies and liking.
 
 ## Questions
 
 ```yaml
-- question: "A person eats oatmeal with milk for breakfast, skips lunch due to a busy schedule, has a very large pasta dinner, and snacks on chips in the evening. What is the most significant nutritional planning failure in this day?"
+- question: "Oatmeal with milk, a cheese sandwich with an apple, pasta with beans. Which food would bring a new group?"
   type: multiple-choice
   options:
-    - "The breakfast lacks sufficient protein to sustain morning energy"
-    - "Skipping lunch led to poor energy distribution across the day and likely contributed to overeating at dinner — the day's nutrition was concentrated in one meal rather than spread effectively"
-    - "Chips are categorically inappropriate as a snack choice"
-    - "Oatmeal alone is not a complete breakfast without additional protein"
-  answer: 1
-  explanation: "The explainer identifies distribution as central: breakfast provides fuel for morning activity; skipping lunch 'reliably leads to energy dips and overeating later.' The very large dinner is a symptom of the skipped lunch, and a heavy meal before sleep can disrupt rest and digestion. While breakfast protein and snack quality matter, the core failure is systemic — the day's nutrition is concentrated rather than distributed, causing energy spikes and crashes that individual-meal thinking misses."
+    - "a slice of bread"
+    - "a glass of milk"
+    - "a pear"
+    - "a carrot"
+  answer: 3
+  explanation: "Grains, dairy, fruit and a protein food are there. A vegetable is not. The day is fine as it is, and tomorrow may bring one."
 
-- question: "Which of the following day's meal plans best demonstrates good nutritional distribution across the day?"
+- question: "Kai has practice on Monday at 6 and gets home at 8. What makes the plan work?"
   type: multiple-choice
   options:
-    - "Breakfast: black coffee only; Lunch: large pepperoni pizza; Dinner: chicken salad; Snack: cookies"
-    - "Breakfast: yogurt with berries; Lunch: turkey sandwich with vegetables; Dinner: salmon with quinoa and broccoli; Snack: apple with peanut butter"
-    - "Breakfast: eggs and toast; Lunch: skipped; Dinner: large pasta with meat sauce; Snack: protein bar"
-    - "Breakfast: cereal with milk; Lunch: hamburger; Dinner: hamburger; Snack: potato chips"
-  answer: 1
-  explanation: "Option B distributes meals throughout the day, includes multiple food groups at each meal (protein, vegetables, complex carbs, healthy fats, dairy), and uses snacks to bridge energy gaps. Option A skips breakfast, concentrates calories at lunch, and offers little nutritional variety. Option C skips lunch and concentrates food at dinner. Option D lacks vegetables and repeats the same protein without variety — narrow range of foods leaves nutritional gaps even if total calories seem adequate."
+    - "a dinner that takes two hours"
+    - "dinner at 6, as on other days"
+    - "soup cooked on Sunday"
+    - "five groups in every meal"
+  answer: 2
+  explanation: "The plan has to fit the clock. Soup from Sunday, kept cold, is ready in minutes once a grown-up brings it to a full boil. At 6 Kai is at practice."
 
-- question: "Planning meals the night before allows you to identify nutritional gaps — such as insufficient protein or no vegetables across the day — and correct them before cooking."
-  type: true-false
-  answer: true
-  explanation: "This is one of the key practical benefits of day-level thinking. The explainer notes that planning in advance lets you 'spot nutritional gaps: if a day skews heavily toward carbohydrates with little protein, you can adjust before cooking rather than noticing the imbalance too late.' Individual-meal thinking makes this impossible — you only discover the gap after the day is done. Planning ahead converts nutritional awareness from reactive to proactive."
-
-- question: "As long as total daily caloric intake is adequate, the timing and distribution of meals across the day does not significantly affect energy levels or overall well-being."
+- question: "Every meal has to contain all five food groups."
   type: true-false
   answer: false
-  explanation: "The explainer explicitly states that 'timing and distribution of meals matters as much as total intake.' Skipping breakfast reliably leads to energy dips and overeating later. Very large meals close to sleep can disrupt rest and digestion. A pattern of moderate breakfast, substantial lunch, lighter dinner, and small snacks supports steadier energy across the day. Total calories is a necessary condition for nutrition, but distribution determines whether those calories fuel activity at the right times."
+  explanation: "Look at the day, or at a few days together. An apple alone is a fine snack."
 
-- question: "Explain why a day's nutrition is better thought of as a system rather than a collection of independent meals. What does this perspective reveal that individual-meal thinking misses?"
+- question: "A plan can fit a person who fasts from dawn to sunset for their faith."
+  type: true-false
+  answer: true
+  explanation: "The meals move to before dawn and after sunset. Children and people who are ill are often not asked to fast; families and doctors know more."
+
+- question: "A menu has fish, and one guest is allergic to it. How do you change the plan?"
   type: short-answer
-  answer: "Thinking at the day level reveals patterns that individual meals can't show: whether food groups are distributed across the day rather than concentrated, whether energy-supplying meals align with periods of activity, and whether perishable ingredients are used before they spoil. Individual-meal thinking can produce each meal in isolation without noticing that the day has no vegetables, or that protein only appears at dinner, or that a skipped lunch is setting up a huge dinner. The system perspective shows the interactions — how skipping one meal affects another, how variety across meals fills nutritional gaps that any single 'adequate' meal might miss."
-  explanation: "The analogy is that individual meals are like individual instruments, and a day's nutrition is the full piece of music. Each instrument might sound fine alone, but whether they work together — whether the day as a whole supports sustained energy, covers nutritional bases, and avoids the crash-and-overeat cycle — only becomes visible at the system level."
+  answer: "Take another protein food, such as chickpeas or tofu, for everybody or cooked apart with clean tools. Tell the cook about the allergy early."
+  explanation: "The swap keeps the job of the food. Safety for the guest comes first."
 ```
 
 ## Explainer
 
-You've already practiced preparing individual meals — breakfast, lunch, and snacks as separate tasks. This topic shifts the perspective: instead of asking "what should I eat right now?", you ask "what does my body need across the full day, and how do individual meals distribute that need?" A day's nutrition is a system, not a collection of independent meals, and planning at the day level reveals patterns that individual-meal thinking misses.
+When you plan food, look at the day and not at one plate.
 
-A useful framework is **distribution across food groups**: protein, complex carbohydrates, healthy fats, fruits, vegetables, and dairy or alternatives. No single food group needs to appear at every meal, but each should appear somewhere across the day. Breakfast often supplies carbohydrates and dairy; lunch tends to anchor protein and vegetables; dinner fills in additional vegetables and protein; snacks bridge energy gaps between meals. The goal is variety — eating a narrow range of foods leaves nutritional gaps even if the total calories look adequate.
+There are five food groups. Vegetables are foods such as carrots and spinach. Fruits are foods such as apples and berries. Grains are foods such as rice and tortillas. Protein foods are those such as beans and tofu, which help to build the body. Dairy is milk food such as yogurt and cheese. A plant drink with added calcium can stand in its place. Fat, such as oil and nuts, comes along with them.
 
-**Timing and distribution** of meals matters as much as total intake. Breakfast provides fuel for morning cognitive and physical activity; skipping it reliably leads to energy dips and overeating later. Very large meals close to sleep can disrupt rest and digestion. A practical pattern — moderate breakfast, substantial lunch, lighter dinner, small snacks between — supports steadier energy across the day rather than spikes and crashes.
+There is no perfect day, and nothing has to be made up for. You need no numbers.
 
-Planning in advance — even just the night before — prevents the "nothing to eat" problem that leads to poor choices when hungry. It also lets you distribute perishable ingredients intentionally: if you buy a bunch of spinach, you can plan to use it across three meals that week before it wilts. You can also spot nutritional gaps: if a day skews heavily toward carbohydrates with little protein, you can adjust before cooking rather than noticing the imbalance too late. The habit of thinking about tomorrow's meals tonight is a small investment that makes eating well sustainable rather than effortful.
+A day is not the only measure. Groups can also be spread over some days. If Monday has no fruit, nobody has to eat twice as much on Tuesday. A plan is a help, not a rule or a punishment. It should make the week easier.
+
+**One example from start to end.** You plan a day for a made-up family.
+
+1. When can they eat? At 7, 12 and 6.
+2. What is there? Oats, eggs, rice, carrots and apples.
+3. Make a first plan. Breakfast is oatmeal with apple. Lunch is an egg sandwich. Dinner is rice with carrots.
+4. Check the groups. Grain, fruit, protein food and vegetable are there. Dairy, or a food in its place, is open. So milk goes on the oatmeal.
+5. Then comes trouble: the bread is gone. Lunch becomes egg with rice. Dinner becomes carrots with noodles.
+6. Write the list: milk and noodles.
+
+A plan has to fit the people: allergies, faith, liking, money, teeth and time. Most people do well with regular meals at school and sport. Some fast at certain times for their faith, and that is planned in another way.
+
+When you change a food, ask what it was there for. Beans can take the place of fish as a protein food. A plant drink with added calcium can stand in for milk.
+
+Cold food that travels stays out at most 2 hours, or 1 hour above 90°F.
+
+Cooking is something to do with a grown-up in the kitchen. If eating worries you often, tell a grown-up you trust.

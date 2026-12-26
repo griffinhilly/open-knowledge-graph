@@ -1,0 +1,1496 @@
+{
+ "topic": "money-fundamentals-definition-and-characteristics",
+ "learner": "self",
+ "understand": {
+  "jobs": "money does three jobs: medium of exchange (people take it in trade), store of value (it can be kept for later), unit of account (prices are told in it)",
+  "traits": "good money lasts, is easy to carry, can be divided, each piece is like the next, there is not too much of it, and people accept it",
+  "trust": "a bill is worth more than its paper because people trust that others will take it, and because law and a central bank stand behind it",
+  "cost": "printing a 20-dollar bill cost 7.3 cents in 2025 (Federal Reserve; without fixed costs)",
+  "inflation": "when prices rise, money keeps its number and loses buying power",
+  "barter": "barter needs two people who each want what the other has; small groups also used gifts and debts"
+ },
+ "can": {
+  "job": {
+   "claim": "recognize",
+   "does": "names the job money does in a scene"
+  },
+  "trait": {
+   "claim": "explain",
+   "does": "says which trait a would-be money lacks"
+  },
+  "chain": {
+   "claim": "produce",
+   "does": "works out trades without money and counts the prices saved"
+  },
+  "make": {
+   "claim": "transfer",
+   "does": "designs a money and tries to break it"
+  }
+ },
+ "errors": {
+  "whichjob-as-e": {
+   "looks": "puts something else under \"medium of exchange\"",
+   "suggests": "may see trade in every scene with money",
+   "next": "does it change hands now?"
+  },
+  "whichjob-as-s": {
+   "looks": "puts something else under \"store of value\"",
+   "suggests": "may take keeping for measuring",
+   "next": "does it lie and wait?"
+  },
+  "whichjob-as-u": {
+   "looks": "puts something else under \"unit of account\"",
+   "suggests": "may see only the number in the scene",
+   "next": "would the scene work if nobody paid?"
+  },
+  "whatisitlackin-as-d": {
+   "looks": "puts something else under \"it does not last\"",
+   "suggests": "may think that it spoils sooner than it does",
+   "next": "what will it be in a year?"
+  },
+  "whatisitlackin-as-p": {
+   "looks": "puts something else under \"it is hard to carry\"",
+   "suggests": "may have thought of a whole heap of it",
+   "next": "take it to the shop: how?"
+  },
+  "whatisitlackin-as-v": {
+   "looks": "puts something else under \"it cannot be divided\"",
+   "suggests": "may have thought of its price only",
+   "next": "how would you pay for one apple with it?"
+  },
+  "whatisitlackin-as-l": {
+   "looks": "puts something else under \"there is far too much of it\"",
+   "suggests": "may think that everybody could have it",
+   "next": "could anybody pick up or make as much as they like?"
+  },
+  "adds-the-rates": {
+   "looks": "adds the two numbers",
+   "suggests": "may see two steps as plus",
+   "next": "each of the first things brings several of the second"
+  },
+  "stops-at-the-middle": {
+   "looks": "stops after the first trade",
+   "suggests": "may have lost the second step",
+   "next": "go on: what does each of these bring?"
+  },
+  "turns-a-rate-round": {
+   "looks": "uses a rate the wrong way round",
+   "suggests": "may have mixed up who gives what",
+   "next": "write: 1 of this = so many of that"
+  },
+  "counts-the-things": {
+   "looks": "gives the number of things",
+   "suggests": "may mix up things and pairs",
+   "next": "each thing has a price against each other thing"
+  },
+  "counts-pairs-twice": {
+   "looks": "counts each pair twice",
+   "suggests": "bread for fish and fish for bread are one pair",
+   "next": "take half"
+  },
+  "mixes-up-the-jobs": {
+   "looks": "takes one job of money for another",
+   "suggests": "the names are new",
+   "next": "changes hands? waits? only measures?"
+  },
+  "worth-is-in-the-paper": {
+   "looks": "looks for the worth in the material",
+   "suggests": "was true for some old coins",
+   "next": "who would take it, and why?"
+  },
+  "number-is-the-worth": {
+   "looks": "thinks the number tells all",
+   "suggests": "may leave out prices",
+   "next": "what can be bought with it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-job",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichjob",
+    "groups": {
+     "e": "medium of exchange",
+     "s": "store of value",
+     "u": "unit of account"
+    },
+    "items": [
+     {
+      "t": "Ola hands over four dollars and gets a sandwich.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "The farmer sells grain and pays the smith with the coins.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A bus driver takes the fare.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A game costs 20 dollars; Emil taps his card and has it.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A singer is paid and buys strings with it.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "At the market nobody asks what else you have to trade; they take the bills.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A baker who needs no shoes still sells bread to the shoemaker.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "Rent is paid on the first of the month.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "Two strangers trade a lamp for 15 dollars in a minute.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "Lia gives the ferryman three dollars and steps into the boat.",
+      "g": "e",
+      "e": {
+       "s": "whichjob-as-s",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A jar on the shelf holds the money for next summer.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "Mrs. Adler sold her cow in the fall and keeps the coins until spring.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "In the savings account lie 300 dollars for a rainy day.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "What was earned in June is still there in December.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A chest with silver is dug up and spent a hundred years later.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A fisher cannot keep fish until winter, but the price of the fish he can.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "Grandpa puts one bill into an envelope each birthday.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "The class keeps what it earned in May for the trip in June.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "Her pay lies in the account for the days when she will not work.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A family puts 20 dollars aside each week for a trip in two years.",
+      "g": "s",
+      "e": {
+       "e": "whichjob-as-e",
+       "u": "whichjob-as-u"
+      }
+     },
+     {
+      "t": "A museum says that the painting is worth 9,000 dollars; it is not for sale.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "A list of all things in the club, each with a sum beside it.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "Which is more expensive, the tent or the bike? Look at the two tags.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "A company adds up its trucks, desks and tools into one number.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "The damage from the storm is put at 2 million dollars.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "Goats, bricks and haircuts all stand on one price board.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "A student works out what a year of bus rides would cost.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "An old book tells what a horse cost in 1820, in dollars.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "Two offers are compared: 18 or 21 an hour.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     },
+     {
+      "t": "A form asks what all the furniture in the room is worth.",
+      "g": "u",
+      "e": {
+       "e": "whichjob-as-e",
+       "s": "whichjob-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-it-lacking",
+   "can": "trait",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whatisitlackin",
+    "groups": {
+     "d": "it does not last",
+     "p": "it is hard to carry",
+     "v": "it cannot be divided",
+     "l": "there is far too much of it"
+    },
+    "items": [
+     {
+      "t": "strawberries",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "snowballs in a town with mild winters",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "fresh fish",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "soap bubbles",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "slices of bread",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "candles that are lit all day",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "cut flowers",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "ice cubes",
+      "g": "d",
+      "e": {
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "stone wheels as tall as a man",
+      "g": "p",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "barrels of water",
+      "g": "p",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "anvils",
+      "g": "p",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "iron bars of a hundred pounds each",
+      "g": "p",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "stoves",
+      "g": "p",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "tree trunks",
+      "g": "p",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "blocks of granite",
+      "g": "p",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "v": "whatisitlackin-as-v",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "paintings, each by another famous painter",
+      "g": "v",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "violins",
+      "g": "v",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "single large diamonds",
+      "g": "v",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "wedding dresses",
+      "g": "v",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "rare stamps",
+      "g": "v",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "pocket watches",
+      "g": "v",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "baseballs signed by a star",
+      "g": "v",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "l": "whatisitlackin-as-l"
+      }
+     },
+     {
+      "t": "sand at the seaside",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     },
+     {
+      "t": "fallen leaves in the fall",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     },
+     {
+      "t": "pebbles from the river bank",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     },
+     {
+      "t": "any scrap of paper with a number written on it by anybody",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     },
+     {
+      "t": "grass from the meadow",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     },
+     {
+      "t": "seawater in cups, on the coast",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     },
+     {
+      "t": "acorns in an oak forest",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     },
+     {
+      "t": "snow in a winter that lasts all year",
+      "g": "l",
+      "e": {
+       "d": "whatisitlackin-as-d",
+       "p": "whatisitlackin-as-p",
+       "v": "whatisitlackin-as-v"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "trade-without-money",
+   "can": "chain",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tradewithoutmo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "No money here. 1 coat is traded for 4 pots. Each of the pots is traded for 8 spoons.",
+      "a": "32",
+      "no": {
+       "36": "turns-a-rate-round",
+       "64": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "No money here. 1 goat is traded for 8 sacks of corn. Each of the sacks of corn is traded for 3 jars of honey. You have 2 of the first kind to trade.",
+      "a": "48",
+      "no": {
+       "22": "adds-the-rates",
+       "72": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A market without money has 22 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "231",
+      "no": {
+       "21": "counts-the-things",
+       "462": "counts-pairs-twice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "No money here. 1 chair is traded for 4 blankets. Each of the blankets is traded for 3 onions. You have 2 of the first kind to trade.",
+      "a": "24",
+      "no": {
+       "14": "adds-the-rates",
+       "32": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "No money here. 1 coat is traded for 5 pots. Each of the pots is traded for 4 spoons. You have 2 of the first kind to trade.",
+      "a": "40",
+      "no": {
+       "18": "adds-the-rates",
+       "10": "stops-at-the-middle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A market without money has 7 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "21",
+      "no": {
+       "42": "counts-pairs-twice",
+       "7": "counts-the-things"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "No money here. 1 chicken is traded for 6 loaves. Each of the loaves is traded for 9 eggs.",
+      "a": "54",
+      "no": {
+       "15": "adds-the-rates",
+       "9": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "No money here. 1 coat is traded for 4 pots. Each of the pots is traded for 3 spoons. You have 4 of the first kind to trade.",
+      "a": "48",
+      "no": {
+       "64": "turns-a-rate-round",
+       "60": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A market without money has 6 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "15",
+      "no": {
+       "6": "counts-the-things",
+       "30": "counts-pairs-twice"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "No money here. 1 drum is traded for 5 bowls. Each of the bowls is traded for 2 beads. You have 4 of the first kind to trade.",
+      "a": "40",
+      "no": {
+       "60": "turns-a-rate-round",
+       "50": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "No money here. 1 chair is traded for 7 blankets. Each of the blankets is traded for 4 onions.",
+      "a": "28",
+      "no": {
+       "11": "adds-the-rates",
+       "35": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A market without money has 5 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "10",
+      "no": {
+       "5": "counts-the-things",
+       "20": "counts-pairs-twice"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "No money here. 1 coat is traded for 2 pots. Each of the pots is traded for 3 spoons. You have 2 of the first kind to trade.",
+      "a": "12",
+      "no": {
+       "10": "adds-the-rates",
+       "18": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "No money here. 1 goat is traded for 6 sacks of corn. Each of the sacks of corn is traded for 3 jars of honey. You have 2 of the first kind to trade.",
+      "a": "36",
+      "no": {
+       "18": "adds-the-rates",
+       "12": "stops-at-the-middle"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A market without money has 8 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "28",
+      "no": {
+       "56": "counts-pairs-twice",
+       "8": "counts-the-things"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "No money here. 1 goat is traded for 6 sacks of corn. Each of the sacks of corn is traded for 5 jars of honey. You have 3 of the first kind to trade.",
+      "a": "90",
+      "no": {
+       "18": "stops-at-the-middle",
+       "15": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "No money here. 1 coat is traded for 5 pots. Each of the pots is traded for 9 spoons.",
+      "a": "45",
+      "no": {
+       "50": "turns-a-rate-round",
+       "90": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A market without money has 19 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "171",
+      "no": {
+       "342": "counts-pairs-twice",
+       "19": "counts-the-things"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "No money here. 1 chicken is traded for 4 loaves. Each of the loaves is traded for 9 eggs. You have 2 of the first kind to trade.",
+      "a": "72",
+      "no": {
+       "80": "turns-a-rate-round",
+       "108": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "No money here. 1 drum is traded for 3 bowls. Each of the bowls is traded for 4 beads. You have 4 of the first kind to trade.",
+      "a": "48",
+      "no": {
+       "28": "adds-the-rates",
+       "60": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A market without money has 13 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "78",
+      "no": {
+       "12": "counts-the-things",
+       "156": "counts-pairs-twice"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "No money here. 1 goat is traded for 4 sacks of corn. Each of the sacks of corn is traded for 2 jars of honey. You have 2 of the first kind to trade.",
+      "a": "16",
+      "no": {
+       "8": "stops-at-the-middle",
+       "24": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "No money here. 1 chair is traded for 2 blankets. Each of the blankets is traded for 7 onions. You have 4 of the first kind to trade.",
+      "a": "56",
+      "no": {
+       "8": "stops-at-the-middle",
+       "28": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A market without money has 21 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "210",
+      "no": {
+       "420": "counts-pairs-twice",
+       "21": "counts-the-things"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "No money here. 1 drum is traded for 6 bowls. Each of the bowls is traded for 5 beads. You have 4 of the first kind to trade.",
+      "a": "120",
+      "no": {
+       "24": "stops-at-the-middle",
+       "20": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "No money here. 1 goat is traded for 3 sacks of corn. Each of the sacks of corn is traded for 5 jars of honey. You have 3 of the first kind to trade.",
+      "a": "45",
+      "no": {
+       "54": "turns-a-rate-round",
+       "60": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A market without money has 16 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "120",
+      "no": {
+       "16": "counts-the-things",
+       "240": "counts-pairs-twice"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "No money here. 1 drum is traded for 7 bowls. Each of the bowls is traded for 2 beads. You have 3 of the first kind to trade.",
+      "a": "42",
+      "no": {
+       "63": "turns-a-rate-round",
+       "56": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "No money here. 1 chicken is traded for 3 loaves. Each of the loaves is traded for 6 eggs. You have 3 of the first kind to trade.",
+      "a": "54",
+      "no": {
+       "18": "turns-a-rate-round",
+       "63": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A market without money has 20 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "190",
+      "no": {
+       "19": "counts-the-things",
+       "380": "counts-pairs-twice"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "No money here. 1 coat is traded for 3 pots. Each of the pots is traded for 5 spoons.",
+      "a": "15",
+      "no": {
+       "3": "stops-at-the-middle",
+       "18": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "No money here. 1 chicken is traded for 5 loaves. Each of the loaves is traded for 3 eggs. You have 2 of the first kind to trade.",
+      "a": "30",
+      "no": {
+       "16": "adds-the-rates",
+       "6": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A market without money has 9 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "36",
+      "no": {
+       "72": "counts-pairs-twice",
+       "9": "counts-the-things"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "No money here. 1 basket is traded for 9 candles. Each of the candles is traded for 3 apples. You have 4 of the first kind to trade.",
+      "a": "108",
+      "no": {
+       "48": "adds-the-rates",
+       "36": "stops-at-the-middle"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "No money here. 1 drum is traded for 4 bowls. Each of the bowls is traded for 8 beads. You have 3 of the first kind to trade.",
+      "a": "96",
+      "no": {
+       "108": "turns-a-rate-round",
+       "128": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A market without money has 23 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "253",
+      "no": {
+       "506": "counts-pairs-twice",
+       "22": "counts-the-things"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "No money here. 1 basket is traded for 2 candles. Each of the candles is traded for 6 apples. You have 2 of the first kind to trade.",
+      "a": "24",
+      "no": {
+       "28": "turns-a-rate-round",
+       "36": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "No money here. 1 basket is traded for 2 candles. Each of the candles is traded for 3 apples. You have 3 of the first kind to trade.",
+      "a": "18",
+      "no": {
+       "6": "stops-at-the-middle",
+       "24": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "A market without money has 4 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "6",
+      "no": {
+       "4": "counts-the-things",
+       "3": "counts-the-things"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "No money here. 1 coat is traded for 9 pots. Each of the pots is traded for 4 spoons. You have 3 of the first kind to trade.",
+      "a": "108",
+      "no": {
+       "12": "turns-a-rate-round",
+       "135": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "No money here. 1 chair is traded for 2 blankets. Each of the blankets is traded for 5 onions.",
+      "a": "10",
+      "no": {
+       "2": "stops-at-the-middle",
+       "5": "turns-a-rate-round"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "A market without money has 24 kinds of goods. Every kind can be traded for every other, and each pair has its own price.",
+      "a": "276",
+      "no": {
+       "552": "counts-pairs-twice",
+       "24": "counts-the-things"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-reason-hold",
+   "can": "trait",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "doesthereasonh",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A game pays its players in points. Points buy hats in the game and nothing else.",
+      "a": "none",
+      "no": {
+       "all three jobs": "mixes-up-the-jobs",
+       "they store value": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Before coins, a debt was cut into a stick, and each side kept half.",
+      "a": "It showed who owed how much.",
+      "no": {
+       "It was worth its weight in wood.": "worth-is-in-the-paper",
+       "It could buy bread from strangers.": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“A 20-dollar bill is worth 20 dollars because it is hard to print.”",
+      "a": "Others will take it for goods.",
+      "no": {
+       "The green ink costs about 20 dollars to make.": "worth-is-in-the-paper",
+       "It weighs as much as gold.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In 10 years prices have doubled. A jar has held 100 dollars all that time.",
+      "a": "what the 100 dollars can buy",
+      "no": {
+       "the number on the bills": "number-is-the-worth",
+       "nothing, 100 is 100": "number-is-the-worth"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "On an island everybody takes red shells, and only divers find a few each year.",
+      "a": "Yes, they are accepted and scarce.",
+      "no": {
+       "No, money must be made by a state.": "worth-is-in-the-paper",
+       "No, shells are of no use to eat.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A storm washes a million red shells onto the beach.",
+      "a": "They rise.",
+      "no": {
+       "They fall to zero at once.": "number-is-the-worth",
+       "They stay as they were.": "number-is-the-worth"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A camp pays with candy. By evening half of it has been eaten.",
+      "a": "It does not last.",
+      "no": {
+       "It cannot be carried.": "mixes-up-the-jobs",
+       "Nobody accepts it.": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“We need no money, we can trade.” Ann has eggs and wants shoes. The shoemaker hates eggs.",
+      "a": "a shoemaker who wants eggs",
+      "no": {
+       "a fair price for the shoes": "mixes-up-the-jobs",
+       "a larger basket": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A bank app shows 80 dollars. There is no bill to touch.",
+      "a": "Yes, it can be used to pay.",
+      "no": {
+       "No, money must be metal or paper.": "worth-is-in-the-paper",
+       "Only if it is printed first.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A gift card for one shop holds 50 dollars.",
+      "a": "Only one shop takes it.",
+      "no": {
+       "It is lighter than bills are.": "worth-is-in-the-paper",
+       "It has a smaller number on it.": "number-is-the-worth"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Ten coins look alike, but two are lighter and people notice.",
+      "a": "try to pass on the light ones first",
+      "no": {
+       "throw all ten into the sea": "worth-is-in-the-paper",
+       "treat them all as equal forever": "number-is-the-worth"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A state prints ten times as many bills, and there are no more goods than before.",
+      "a": "Each bill buys less.",
+      "no": {
+       "Everybody is ten times richer.": "number-is-the-worth",
+       "Bills become larger.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In prison camps cigarettes were used to pay, also by people who did not smoke.",
+      "a": "They could pass them on to others.",
+      "no": {
+       "They planned to start smoking soon.": "worth-is-in-the-paper",
+       "They could not count.": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“The house is worth 200,000,” but nobody is selling it.",
+      "a": "unit of account",
+      "no": {
+       "medium of exchange": "mixes-up-the-jobs",
+       "store of value": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Gold is scarce and lasts. Why did people still weigh it at each sale?",
+      "a": "Lumps are not all alike.",
+      "no": {
+       "Gold rots after a few days in the air.": "worth-is-in-the-paper",
+       "Gold is too light to feel.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A traveler has 100 dollars in a village that takes only its own coins.",
+      "a": "acceptance",
+      "no": {
+       "durability": "mixes-up-the-jobs",
+       "scarcity": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Barter was how all people lived before money.”",
+      "a": "Many small groups used gifts and debts.",
+      "no": {
+       "It is proved for every single people on earth.": "mixes-up-the-jobs",
+       "They had coins from the start.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The town prints notes and promises: each can be swapped for a loaf. The bakery closes for good.",
+      "a": "Trust in them falls.",
+      "no": {
+       "They become worth two loaves instead.": "number-is-the-worth",
+       "Nothing, the ink is still good.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One coin is worth a whole cow. You want an apple.",
+      "a": "It cannot be split small enough.",
+      "no": {
+       "It does not last long enough in the rain.": "mixes-up-the-jobs",
+       "It is too heavy to be carried.": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Prices rose 3% this year, the savings account added 1%.",
+      "a": "It fell a little.",
+      "no": {
+       "It rose by 4%.": "number-is-the-worth",
+       "It rose by 1%.": "number-is-the-worth"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A torn bill can be changed at the bank for a new one.",
+      "a": "that money lasts",
+      "no": {
+       "that money is heavy": "mixes-up-the-jobs",
+       "that there is little of it": "mixes-up-the-jobs"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A child draws a perfect 20 on paper.",
+      "a": "No one may count on it being taken.",
+      "no": {
+       "The drawing is too beautiful to be used.": "worth-is-in-the-paper",
+       "It has the wrong size.": "worth-is-in-the-paper"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A country says: from today, taxes can be paid only in the new notes.",
+      "a": "Everybody owes taxes.",
+      "no": {
+       "The new notes smell good.": "worth-is-in-the-paper",
+       "Taxes are then free.": "number-is-the-worth"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Money makes the work easier, since I need only one list of prices.”",
+      "a": "unit of account",
+      "no": {
+       "store of value": "mixes-up-the-jobs",
+       "medium of exchange": "mixes-up-the-jobs"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-a-money",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "an island with fishers, a baker and a boat builder",
+      "b": "a visitor arrives with a sack full of the same thing"
+     },
+     {
+      "p": "a school fair with forty stands",
+      "b": "somebody has a color copier"
+     },
+     {
+      "p": "a camp in the desert where water comes once a week",
+      "b": "it rains for three days"
+     },
+     {
+      "p": "a space station with twelve people",
+      "b": "half of them fly home"
+     }
+    ]
+   },
+   "materials": "paper and pencil; things from a drawer if you like",
+   "setup": "the place: {p}",
+   "ask": "choose something as money; it need not be paper | check it: does it last? can it be carried? divided? are the pieces alike? is there not too much? will people take it? | write three prices and pay for one thing with change | now this happens: {b} | does your money still work? mend it | write one sentence: why would somebody take it?",
+   "watch": [
+    {
+     "see": "you say: because it is pretty or useful",
+     "means": "that helps, but people must be able to pass it on",
+     "next": "ask why the third person would take it"
+    },
+    {
+     "see": "there is no change",
+     "means": "small purchases are then impossible",
+     "next": "add a small piece"
+    },
+    {
+     "see": "the event ruins your money",
+     "means": "that has happened to real money too",
+     "next": "who could limit how much there is, and how?"
+    },
+    {
+     "see": "you chose numbers on a list that somebody keeps",
+     "means": "that is close to how banks work",
+     "next": "who keeps the list, and why is that person trusted?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "coins and bills by name": "money-coins-paper-bills-2nd",
+  "how a central bank works": "economics topics",
+  "cryptocurrency as an investment": "left out"
+ },
+ "sources": [
+  "https://www.federalreserveeducation.org/teaching-resources/economics/money/functions-of-money",
+  "https://www.federalreserve.gov/faqs/currency_12771.htm"
+ ],
+ "lines": {
+  "whichjob": "which job does money do here?",
+  "whichjob.e": "money changes hands for something",
+  "whichjob.s": "money is kept so that it can buy something later",
+  "whichjob.u": "money is only the measure; nobody has to pay",
+  "whatisitlackin": "somebody proposes this as money; what is the main trouble?",
+  "whatisitlackin.d": "it rots, melts, dies or breaks",
+  "whatisitlackin.p": "it is too heavy or too large to take along",
+  "whatisitlackin.v": "a part of it is worth far less than its share, so there is no change",
+  "whatisitlackin.l": "anybody can pick up or make as much as they like",
+  "tradewithoutmo.i1": "How many spoons can you get in all?",
+  "tradewithoutmo.i1.why": "1 coat brings 4 pots, and 4 times 8 is 32",
+  "tradewithoutmo.i2": "How many jars of honey can you get in all?",
+  "tradewithoutmo.i2.why": "1 goat brings 8 sacks of corn, and 8 times 3 is 24; times 2 is 48",
+  "tradewithoutmo.i3": "How many prices must people know?",
+  "tradewithoutmo.i3.why": "22 times 21 is 462, and each pair was counted twice: 231; with money it would be only 22 prices",
+  "tradewithoutmo.i4": "How many onions can you get in all?",
+  "tradewithoutmo.i4.why": "1 chair brings 4 blankets, and 4 times 3 is 12; times 2 is 24",
+  "tradewithoutmo.i5": "How many spoons can you get in all?",
+  "tradewithoutmo.i5.why": "1 coat brings 5 pots, and 5 times 4 is 20; times 2 is 40",
+  "tradewithoutmo.i6": "How many prices must people know?",
+  "tradewithoutmo.i6.why": "7 times 6 is 42, and each pair was counted twice: 21; with money it would be only 7 prices",
+  "tradewithoutmo.i7": "How many eggs can you get in all?",
+  "tradewithoutmo.i7.why": "1 chicken brings 6 loaves, and 6 times 9 is 54",
+  "tradewithoutmo.i8": "How many spoons can you get in all?",
+  "tradewithoutmo.i8.why": "1 coat brings 4 pots, and 4 times 3 is 12; times 4 is 48",
+  "tradewithoutmo.i9": "How many prices must people know?",
+  "tradewithoutmo.i9.why": "6 times 5 is 30, and each pair was counted twice: 15; with money it would be only 6 prices",
+  "tradewithoutmo.i10": "How many beads can you get in all?",
+  "tradewithoutmo.i10.why": "1 drum brings 5 bowls, and 5 times 2 is 10; times 4 is 40",
+  "tradewithoutmo.i11": "How many onions can you get in all?",
+  "tradewithoutmo.i11.why": "1 chair brings 7 blankets, and 7 times 4 is 28",
+  "tradewithoutmo.i12": "How many prices must people know?",
+  "tradewithoutmo.i12.why": "5 times 4 is 20, and each pair was counted twice: 10; with money it would be only 5 prices",
+  "tradewithoutmo.i13": "How many spoons can you get in all?",
+  "tradewithoutmo.i13.why": "1 coat brings 2 pots, and 2 times 3 is 6; times 2 is 12",
+  "tradewithoutmo.i14": "How many jars of honey can you get in all?",
+  "tradewithoutmo.i14.why": "1 goat brings 6 sacks of corn, and 6 times 3 is 18; times 2 is 36",
+  "tradewithoutmo.i15": "How many prices must people know?",
+  "tradewithoutmo.i15.why": "8 times 7 is 56, and each pair was counted twice: 28; with money it would be only 8 prices",
+  "tradewithoutmo.i16": "How many jars of honey can you get in all?",
+  "tradewithoutmo.i16.why": "1 goat brings 6 sacks of corn, and 6 times 5 is 30; times 3 is 90",
+  "tradewithoutmo.i17": "How many spoons can you get in all?",
+  "tradewithoutmo.i17.why": "1 coat brings 5 pots, and 5 times 9 is 45",
+  "tradewithoutmo.i18": "How many prices must people know?",
+  "tradewithoutmo.i18.why": "19 times 18 is 342, and each pair was counted twice: 171; with money it would be only 19 prices",
+  "tradewithoutmo.i19": "How many eggs can you get in all?",
+  "tradewithoutmo.i19.why": "1 chicken brings 4 loaves, and 4 times 9 is 36; times 2 is 72",
+  "tradewithoutmo.i20": "How many beads can you get in all?",
+  "tradewithoutmo.i20.why": "1 drum brings 3 bowls, and 3 times 4 is 12; times 4 is 48",
+  "tradewithoutmo.i21": "How many prices must people know?",
+  "tradewithoutmo.i21.why": "13 times 12 is 156, and each pair was counted twice: 78; with money it would be only 13 prices",
+  "tradewithoutmo.i22": "How many jars of honey can you get in all?",
+  "tradewithoutmo.i22.why": "1 goat brings 4 sacks of corn, and 4 times 2 is 8; times 2 is 16",
+  "tradewithoutmo.i23": "How many onions can you get in all?",
+  "tradewithoutmo.i23.why": "1 chair brings 2 blankets, and 2 times 7 is 14; times 4 is 56",
+  "tradewithoutmo.i24": "How many prices must people know?",
+  "tradewithoutmo.i24.why": "21 times 20 is 420, and each pair was counted twice: 210; with money it would be only 21 prices",
+  "tradewithoutmo.i25": "How many beads can you get in all?",
+  "tradewithoutmo.i25.why": "1 drum brings 6 bowls, and 6 times 5 is 30; times 4 is 120",
+  "tradewithoutmo.i26": "How many jars of honey can you get in all?",
+  "tradewithoutmo.i26.why": "1 goat brings 3 sacks of corn, and 3 times 5 is 15; times 3 is 45",
+  "tradewithoutmo.i27": "How many prices must people know?",
+  "tradewithoutmo.i27.why": "16 times 15 is 240, and each pair was counted twice: 120; with money it would be only 16 prices",
+  "tradewithoutmo.i28": "How many beads can you get in all?",
+  "tradewithoutmo.i28.why": "1 drum brings 7 bowls, and 7 times 2 is 14; times 3 is 42",
+  "tradewithoutmo.i29": "How many eggs can you get in all?",
+  "tradewithoutmo.i29.why": "1 chicken brings 3 loaves, and 3 times 6 is 18; times 3 is 54",
+  "tradewithoutmo.i30": "How many prices must people know?",
+  "tradewithoutmo.i30.why": "20 times 19 is 380, and each pair was counted twice: 190; with money it would be only 20 prices",
+  "tradewithoutmo.i31": "How many spoons can you get in all?",
+  "tradewithoutmo.i31.why": "1 coat brings 3 pots, and 3 times 5 is 15",
+  "tradewithoutmo.i32": "How many eggs can you get in all?",
+  "tradewithoutmo.i32.why": "1 chicken brings 5 loaves, and 5 times 3 is 15; times 2 is 30",
+  "tradewithoutmo.i33": "How many prices must people know?",
+  "tradewithoutmo.i33.why": "9 times 8 is 72, and each pair was counted twice: 36; with money it would be only 9 prices",
+  "tradewithoutmo.i34": "How many apples can you get in all?",
+  "tradewithoutmo.i34.why": "1 basket brings 9 candles, and 9 times 3 is 27; times 4 is 108",
+  "tradewithoutmo.i35": "How many beads can you get in all?",
+  "tradewithoutmo.i35.why": "1 drum brings 4 bowls, and 4 times 8 is 32; times 3 is 96",
+  "tradewithoutmo.i36": "How many prices must people know?",
+  "tradewithoutmo.i36.why": "23 times 22 is 506, and each pair was counted twice: 253; with money it would be only 23 prices",
+  "tradewithoutmo.i37": "How many apples can you get in all?",
+  "tradewithoutmo.i37.why": "1 basket brings 2 candles, and 2 times 6 is 12; times 2 is 24",
+  "tradewithoutmo.i38": "How many apples can you get in all?",
+  "tradewithoutmo.i38.why": "1 basket brings 2 candles, and 2 times 3 is 6; times 3 is 18",
+  "tradewithoutmo.i39": "How many prices must people know?",
+  "tradewithoutmo.i39.why": "4 times 3 is 12, and each pair was counted twice: 6; with money it would be only 4 prices",
+  "tradewithoutmo.i40": "How many spoons can you get in all?",
+  "tradewithoutmo.i40.why": "1 coat brings 9 pots, and 9 times 4 is 36; times 3 is 108",
+  "tradewithoutmo.i41": "How many onions can you get in all?",
+  "tradewithoutmo.i41.why": "1 chair brings 2 blankets, and 2 times 5 is 10",
+  "tradewithoutmo.i42": "How many prices must people know?",
+  "tradewithoutmo.i42.why": "24 times 23 is 552, and each pair was counted twice: 276; with money it would be only 24 prices",
+  "doesthereasonh.i1": "Which job do they do outside the game?",
+  "doesthereasonh.i1.why": "where nobody accepts them, they are no money",
+  "doesthereasonh.i2": "What did the stick do?",
+  "doesthereasonh.i2.why": "a record both sides trust can do a part of the work of money",
+  "doesthereasonh.i3": "What is the better reason?",
+  "doesthereasonh.i3.why": "printing one cost about 7 cents in 2025; its worth is that people accept it",
+  "doesthereasonh.i4": "What changed?",
+  "doesthereasonh.i4.why": "the number is the same; it buys about half as much",
+  "doesthereasonh.i5": "Can shells be money there?",
+  "doesthereasonh.i5.why": "shells have been money in many places",
+  "doesthereasonh.i6": "What happens to prices in shells?",
+  "doesthereasonh.i6.why": "with shells everywhere, sellers ask for more of them",
+  "doesthereasonh.i7": "Which trait is missing?",
+  "doesthereasonh.i7.why": "what is eaten cannot store value",
+  "doesthereasonh.i8": "What is missing?",
+  "doesthereasonh.i8.why": "barter needs two wishes that fit; money does not",
+  "doesthereasonh.i9": "Is it money?",
+  "doesthereasonh.i9.why": "most money today is a number in an account",
+  "doesthereasonh.i10": "Why is it weaker than 50 dollars in bills?",
+  "doesthereasonh.i10.why": "what makes money strong is how many people accept it",
+  "doesthereasonh.i11": "What will people do?",
+  "doesthereasonh.i11.why": "each piece should be worth the same as the next; that is uniformity",
+  "doesthereasonh.i12": "What is likely?",
+  "doesthereasonh.i12.why": "the goods are the same; more bills chase them",
+  "doesthereasonh.i13": "Why did they take them?",
+  "doesthereasonh.i13.why": "a medium of exchange is taken because the next person takes it as well",
+  "doesthereasonh.i14": "Which job does money do here?",
+  "doesthereasonh.i14.why": "the sum only measures; nothing changes hands",
+  "doesthereasonh.i15": "What was the trouble?",
+  "doesthereasonh.i15.why": "coins with a stamp saved the weighing",
+  "doesthereasonh.i16": "What is lacking?",
+  "doesthereasonh.i16.why": "good money in one place may be paper in another",
+  "doesthereasonh.i17": "What do we know?",
+  "doesthereasonh.i17.why": "researchers of early peoples found few that lived mainly by barter with neighbors",
+  "doesthereasonh.i18": "What happens to the notes?",
+  "doesthereasonh.i18.why": "the promise carried them, not the paper",
+  "doesthereasonh.i19": "Which trait is lacking?",
+  "doesthereasonh.i19.why": "good money comes in small pieces too",
+  "doesthereasonh.i20": "What happened to buying power?",
+  "doesthereasonh.i20.why": "the number grew, but prices grew faster",
+  "doesthereasonh.i21": "Which trait does this help?",
+  "doesthereasonh.i21.why": "paper wears out; new bills keep the money going",
+  "doesthereasonh.i22": "Why is it no money?",
+  "doesthereasonh.i22.why": "money works because everybody can rely on the next person taking it",
+  "doesthereasonh.i23": "Why will people want them?",
+  "doesthereasonh.i23.why": "what the state takes for taxes, others will take too",
+  "doesthereasonh.i24": "Which job is meant?",
+  "doesthereasonh.i24.why": "one measure for all things"
+ }
+}

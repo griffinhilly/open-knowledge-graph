@@ -1,0 +1,789 @@
+{
+ "topic": "pasta-and-noodle-cooking",
+ "learner": "self",
+ "understand": {
+  "starch": "pasta is mostly starch; in hot water it swells and gets soft, and some of it goes into the water",
+  "stir": "the outside is sticky in the first minutes; stirring keeps the pieces apart",
+  "oil": "oil floats on the water; it does little against sticking, and some of it can coat the drained pasta",
+  "dente": "al dente, Italian for to the tooth: cooked, with a little bite left",
+  "water": "the cloudy water helps sauce and pasta hold together",
+  "finish": "a last minute in the sauce lets the pasta take it up",
+  "rinse": "rinsing takes the starch off: good for cold salads and many Asian noodles, not for hot pasta with sauce",
+  "many": "noodles differ: wheat, rice, buckwheat, egg, mung bean; the pack tells how; soft is right in many dishes",
+  "danger": "pouring off boiling water is a grown-up’s job: steam and splashes burn"
+ },
+ "can": {
+  "decide": {
+   "claim": "explain",
+   "does": "says what a step does to pasta"
+  },
+  "mend": {
+   "claim": "explain",
+   "does": "finds the cause of a pasta problem"
+  },
+  "time": {
+   "claim": "transfer",
+   "does": "plans the steps so that sauce and pasta meet"
+  },
+  "shape": {
+   "claim": "produce",
+   "does": "designs a shape for a sauce"
+  }
+ },
+ "errors": {
+  "cooks-it-twice": {
+   "looks": "forgets that pasta goes on cooking in the sauce",
+   "suggests": "the pack gives one number",
+   "next": "take the minutes in the sauce away from the minutes on the pack"
+  },
+  "oil-against-sticking": {
+   "looks": "trusts oil in the water",
+   "suggests": "oil is slippery",
+   "next": "ask: where does the oil float?"
+  },
+  "rinses-by-habit": {
+   "looks": "rinses all pasta",
+   "suggests": "rinsing looks clean",
+   "next": "ask: hot with sauce, or cold as a salad?"
+  },
+  "pours-it-all-away": {
+   "looks": "throws away all of the water",
+   "suggests": "cloudy water looks dirty",
+   "next": "ask: what makes it cloudy?"
+  },
+  "one-way-for-all": {
+   "looks": "treats all noodles like Italian pasta",
+   "suggests": "one knows one kind best",
+   "next": "read the pack: rice noodles often only soak"
+  },
+  "more-heat-is-hotter": {
+   "looks": "thinks a wilder boil is hotter",
+   "suggests": "it looks hotter",
+   "next": "boiling water stays at one heat; more fire makes more steam"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-it-do",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "step",
+    "groups": {
+     "a": "it keeps the pieces apart",
+     "b": "it helps sauce and pasta hold together",
+     "c": "it stops the pasta from getting too soft"
+    },
+    "items": [
+     {
+      "t": "Stirring in the first two minutes.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Dropping in the spaghetti spread out like a fan.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Shaking loose flour off fresh noodles.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Pulling a nest of dry noodles apart with a fork in the water.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Taking a pot with room for all of it.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Waiting for a real boil before the pasta goes in.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Loosening cold cooked noodles with a little sauce.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Laying lasagna sheets in one by one.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Lifting the pasta from the bottom with the spoon.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Not letting drained noodles stand in a dry heap.",
+      "g": "a",
+      "e": {
+       "b": "pours-it-all-away",
+       "c": "cooks-it-twice"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Keeping a cup of the cloudy water.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Tossing the pasta in the hot sauce for a minute.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Not rinsing hot pasta.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Leaving the oil out of the water.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Choosing ridged tubes for a chunky sauce.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Adding a splash of pasta water to oil and cheese.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Letting a thin sauce cook down before the pasta comes.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Serving it at once, while it is wet and hot.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Moving the pasta into the sauce while it still drips.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Grating the cheese finely.",
+      "g": "b",
+      "e": {
+       "a": "oil-against-sticking",
+       "c": "cooks-it-twice"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Tasting a cooled piece two minutes before the time.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Taking it out early when it will finish in the sauce.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A cold rinse for a noodle salad.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Pouring the water off as soon as it is done.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Setting a timer when the pasta goes in.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Having the strainer in the sink before the timer rings.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Soaking thin rice noodles in place of boiling them.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Cooking the noodles for tomorrow’s bake a little less.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Adding noodles to the soup just before it is eaten.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Cooking thin angel hair for less time than thick rigatoni.",
+      "g": "c",
+      "e": {
+       "a": "oil-against-sticking",
+       "b": "pours-it-all-away"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-pasta-doctor",
+   "can": "mend",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "past",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The pack says 10 minutes. The pasta will cook in the hot sauce for the last 2 minutes.",
+      "a": "after about 8 minutes",
+      "no": {
+       "after about 10 minutes": "cooks-it-twice",
+       "after about 12 minutes": "cooks-it-twice"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The pack says 12 minutes. The pasta will cook in the hot sauce for the last 3 minutes.",
+      "a": "after about 9 minutes",
+      "no": {
+       "after about 12 minutes": "cooks-it-twice",
+       "after about 15 minutes": "cooks-it-twice"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The pack says 9 minutes. The pasta will cook in the hot sauce for the last 2 minutes.",
+      "a": "after about 7 minutes",
+      "no": {
+       "after about 9 minutes": "cooks-it-twice",
+       "after about 11 minutes": "cooks-it-twice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The pack says 11 minutes. The pasta will cook in the hot sauce for the last minute.",
+      "a": "after about 10 minutes",
+      "no": {
+       "after about 11 minutes": "cooks-it-twice",
+       "after about 12 minutes": "cooks-it-twice"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The pack says 9 minutes. The penne stayed in the water for all 9, and then in the hot sauce for 3 more.",
+      "a": "softer than planned",
+      "no": {
+       "just as the pack says": "cooks-it-twice",
+       "harder than planned": "cooks-it-twice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "All the spaghetti is one lump. It lay in the water for six minutes and nobody touched it.",
+      "a": "stirring at the start",
+      "no": {
+       "oil in the water": "oil-against-sticking",
+       "a cold rinse at the start": "rinses-by-habit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Oil went into the water. The sauce slides off the penne.",
+      "a": "the penne came out through the oil",
+      "no": {
+       "the oil cooled the water": "oil-against-sticking",
+       "penne never holds sauce": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Oil, garlic and cheese lie in greasy puddles. The pasta is dry.",
+      "a": "a splash of pasta water",
+      "no": {
+       "another large spoon of oil": "oil-against-sticking",
+       "a splash of cold milk": "pours-it-all-away"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The water is poured off. Now the recipe says: add half a cup of pasta water.",
+      "a": "a cup by the stove as a reminder",
+      "no": {
+       "more oil in the pot": "oil-against-sticking",
+       "no salt in the water": "pours-it-all-away"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A cook turns the burner to the top so that the pasta is done sooner.",
+      "a": "more steam, hardly less time",
+      "no": {
+       "the water gets twice as hot": "more-heat-is-hotter",
+       "the pasta needs half the time": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "High in the mountains the pack time is not enough.",
+      "a": "water boils at a lower heat there",
+      "no": {
+       "the air makes pasta hard": "one-way-for-all",
+       "water never boils up there": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Cold noodle salad: the noodles are gluey.",
+      "a": "a cold rinse",
+      "no": {
+       "a hot sauce": "rinses-by-habit",
+       "oil in the boiling water": "oil-against-sticking"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Hot spaghetti was rinsed “to make it clean”. The sauce will not cling.",
+      "a": "the starch",
+      "no": {
+       "the salt of the sauce": "pours-it-all-away",
+       "the dirt": "rinses-by-habit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Rice noodles were boiled for 10 minutes like spaghetti. Now they are mush.",
+      "a": "not reading the pack",
+      "no": {
+       "far too little oil in the water": "oil-against-sticking",
+       "too little water": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Nonna wants bite in her pasta. Lena’s family likes it soft. A small brother needs it very soft.",
+      "a": "all of them",
+      "no": {
+       "Nonna, al dente is the rule": "one-way-for-all",
+       "nobody, the pack decides": "cooks-it-twice"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Ramen in broth: the noodles are springy at first and soft at the end.",
+      "a": "they go on swelling in hot broth",
+      "no": {
+       "the broth has oil in it": "oil-against-sticking",
+       "the bowl gets hotter": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The timer rings. The pasta has a white, chalky dot in the middle.",
+      "a": "the water has not reached the middle",
+      "no": {
+       "it has cooked for too long": "cooks-it-twice",
+       "it was rinsed too early": "rinses-by-habit"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The pot foams up to the rim.",
+      "a": "turn the heat down",
+      "no": {
+       "put the lid on the pot": "more-heat-is-hotter",
+       "add more pasta": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A 12-year-old wants to pour off a big pot of boiling pasta.",
+      "a": "a grown-up pours",
+      "no": {
+       "pour it slowly and look inside": "one-way-for-all",
+       "pour it with a wet towel": "one-way-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Cooked plain pasta stood on the counter all night.",
+      "a": "throw it out",
+      "no": {
+       "rinse it and eat it": "rinses-by-habit",
+       "boil it again, then it is safe": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A guest has celiac disease. The pasta is gluten-free, and the water was used for wheat pasta before.",
+      "a": "there is gluten in the water",
+      "no": {
+       "nothing, since boiling destroys it": "more-heat-is-hotter",
+       "the water is too salty": "pours-it-all-away"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Thin olive oil sauce, and huge shells.",
+      "a": "the oil runs out of the shells",
+      "no": {
+       "the shells soak up all of it": "one-way-for-all",
+       "the oil cooks the shells soft": "cooks-it-twice"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Little water, much stirring: the pasta is fine, and the water is very cloudy.",
+      "a": "the water binds sauce better",
+      "no": {
+       "the pasta holds many more vitamins": "pours-it-all-away",
+       "the pasta was cooked colder": "more-heat-is-hotter"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Salt in the water: one cook says for the taste, the other says to make it boil much hotter.",
+      "a": "the first",
+      "no": {
+       "the second": "more-heat-is-hotter",
+       "both": "more-heat-is-hotter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-they-meet",
+   "can": "time",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pasta": "penne, 11 minutes on the pack, the last 2 of them in the sauce",
+      "sauce": "tomato sauce, 25 minutes",
+      "water": "12 minutes until the water boils",
+      "plan": "minute 0 sauce on; minute 4 water on; minute 16 pasta in; minute 25 pasta into the sauce; minute 27 on the table"
+     },
+     {
+      "pasta": "rice noodles, 8 minutes in hot water, no boiling",
+      "sauce": "vegetables in a pan, 6 minutes",
+      "water": "10 minutes until the water is hot",
+      "plan": "minute 0 water on; minute 10 noodles in; minute 12 vegetables on; minute 18 all together"
+     },
+     {
+      "pasta": "spaghetti, 10 minutes on the pack, the last 1 of them in the sauce",
+      "sauce": "garlic and oil, 4 minutes",
+      "water": "12 minutes until the water boils",
+      "plan": "minute 0 water on; minute 12 spaghetti in; minute 17 garlic on; minute 21 together; minute 22 on the table"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a grown-up will cook this; you write the timetable | {pasta} | {sauce} | {water}",
+   "ask": "draw one line for the pot and one for the pan, with minutes below | sauce and pasta should be ready together: start at the end and go back | one good plan: {plan} | mark the minute when a cup of cloudy water is dipped out, or cross it out if the dish needs none | mark the hot moments, when only the grown-up is at the stove and the sink | what do you change if a guest comes ten minutes late?",
+   "watch": [
+    {
+     "see": "when the pasta waits for the sauce",
+     "means": "it goes on swelling and sticks",
+     "next": "sauces can wait, pasta cannot"
+    },
+    {
+     "see": "when you counted the minutes in the sauce twice",
+     "means": "easy to do",
+     "next": "take them off the time on the pack"
+    },
+    {
+     "see": "when your plan differs and both meet",
+     "means": "then it is right",
+     "next": "compare which has more quiet minutes"
+    }
+   ],
+   "safety": "paper only, no stove | cooking is something to do with a grown-up in the kitchen, who does the work at the stove and pours off the hot water"
+  },
+  {
+   "id": "a-shape-for-the-sauce",
+   "can": "shape",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "sauce": "thick sauce with small lentils",
+      "idea": "something with a hollow or ridges"
+     },
+     {
+      "sauce": "thin oil with herbs",
+      "idea": "long strands with a lot of outside"
+     },
+     {
+      "sauce": "soup for a cold day",
+      "idea": "small enough for a spoon"
+     },
+     {
+      "sauce": "a sauce for people who eat with one hand",
+      "idea": "one bite, easy to pick up"
+     }
+    ]
+   },
+   "materials": "paper, scissors, tape; or playdough from a shop",
+   "setup": "the sauce: {sauce}",
+   "ask": "design a new shape: draw it from two sides, then build it from paper | a hint: {idea} | why does it hold the sauce? where is it thin, where thick, and will both be done at one time? | give it a name and a cooking hint in one sentence | compare it with a real shape: what does the real one do better?",
+   "watch": [
+    {
+     "see": "when one part is three times as thick",
+     "means": "the thin part will be mush",
+     "next": "make it even"
+    },
+    {
+     "see": "when it looks fine but holds nothing",
+     "means": "beauty counts too",
+     "next": "add one groove"
+    },
+    {
+     "see": "when you can say why it works",
+     "means": "that is design",
+     "next": "invent a sauce that would not work on it"
+    }
+   ],
+   "safety": "paper or shop-bought playdough, never dough from raw flour; nothing here is eaten; playdough can contain wheat, so mind allergies; sit down to cut"
+  }
+ ],
+ "left_out": {
+  "exact amounts of water and salt": "cooks differ",
+  "pasta water in more depth": "pasta-water-starch-sauce-binding",
+  "boiling in general": "boiling-and-simmering"
+ },
+ "sources": [
+  "https://extension.colostate.edu/resource/high-elevation-food-preparation/",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://physicsworld.com/a/how-to-cook-pasta-the-scientific-way/",
+  "https://www.cdc.gov/food-safety/foods/no-raw-dough.html"
+ ],
+ "lines": {
+  "step": "what does this step do, most of all?",
+  "step.a": "sticky pieces are moved or kept from touching",
+  "step.b": "starch stays or comes to the sauce",
+  "step.c": "the cooking ends in time",
+  "step.r1": "the outside is stickiest then",
+  "step.r2": "the strands do not lie in a bundle",
+  "step.r3": "loose flour turns to glue",
+  "step.r4": "water gets between them",
+  "step.r5": "the pieces can move",
+  "step.r6": "the bubbles keep it moving",
+  "step.r7": "the strands slide again",
+  "step.r8": "they do not lie on each other from the start",
+  "step.r9": "what lies on the bottom sticks first",
+  "step.r10": "they would dry together into a lump",
+  "step.r11": "there is starch in it",
+  "step.r12": "starch and sauce mix",
+  "step.r13": "the starch stays on the outside",
+  "step.r14": "nothing slippery gets on the pasta",
+  "step.r15": "ridges and holes hold the pieces",
+  "step.r16": "starch keeps fat and water together",
+  "step.r17": "a thick sauce clings better",
+  "step.r18": "later it dries, and the sauce slides off",
+  "step.r19": "the drops bring starch along",
+  "step.r20": "fine cheese melts into the sauce",
+  "step.r21": "you notice the right moment",
+  "step.r22": "the sauce cooks it on",
+  "step.r23": "the cold ends the cooking",
+  "step.r24": "in hot water it goes on swelling",
+  "step.r25": "nobody has to guess",
+  "step.r26": "no time is lost",
+  "step.r27": "boiling would turn them to mush",
+  "step.r28": "the oven cooks them on",
+  "step.r29": "they do not swell for an hour",
+  "step.r30": "thin pasta is done sooner",
+  "past.i1": "when does the grown-up take it out of the water?",
+  "past.i1.why": "10 − 2 = 8; the rest happens in the sauce; taste a cooled piece to be sure",
+  "past.i2": "when does the grown-up take it out of the water?",
+  "past.i2.why": "12 − 3 = 9; the rest happens in the sauce; taste a cooled piece to be sure",
+  "past.i3": "when does the grown-up take it out of the water?",
+  "past.i3.why": "9 − 2 = 7; the rest happens in the sauce; taste a cooled piece to be sure",
+  "past.i4": "when does the grown-up take it out of the water?",
+  "past.i4.why": "11 − 1 = 10; the rest happens in the sauce; taste a cooled piece to be sure",
+  "past.i5": "how will it be?",
+  "past.i5.why": "9 + 3 = 12 minutes of cooking in all: the sauce cooks it on",
+  "past.i6": "what would have helped?",
+  "past.i6.why": "the outside is stickiest in the first minutes",
+  "past.i7": "what may be one reason?",
+  "past.i7.why": "oil floats on top; some of it can coat what is drained through it",
+  "past.i8": "what does a cook add?",
+  "past.i8.why": "its starch helps fat and water to stay mixed",
+  "past.i9": "what should happen next time?",
+  "past.i9.why": "the grown-up dips it out before the rest goes down the drain",
+  "past.i10": "what happens?",
+  "past.i10.why": "boiling water in an open pot stays at one heat",
+  "past.i11": "why?",
+  "past.i11.why": "at 5,000 feet it is about 203°F and not 212°F",
+  "past.i12": "what was left out?",
+  "past.i12.why": "here the loose starch is in the way",
+  "past.i13": "what went down the drain?",
+  "past.i13.why": "for hot pasta with sauce the starch stays on",
+  "past.i14": "what was the mistake?",
+  "past.i14.why": "many thin rice noodles only soak in hot water",
+  "past.i15": "who is right?",
+  "past.i15.why": "al dente is one custom; taste and age decide",
+  "past.i16": "why?",
+  "past.i16.why": "so many people eat them quickly",
+  "past.i17": "what does it mean?",
+  "past.i17.why": "cook on for a minute and test again",
+  "past.i18": "what does the grown-up do?",
+  "past.i18.why": "starch makes the foam strong; less heat, less foam",
+  "past.i19": "what is right?",
+  "past.i19.why": "steam and splashes burn, and wet cloth lets heat through",
+  "past.i20": "what about it?",
+  "past.i20.why": "at most 2 hours out of the cold; some germs leave a poison that heat does not destroy",
+  "past.i21": "what is wrong?",
+  "past.i21.why": "fresh water, a clean pot and a clean strainer",
+  "past.i22": "what may happen?",
+  "past.i22.why": "thin sauces coat long, thin strands well; it is a custom with a reason, not a law",
+  "past.i23": "what is the extra good?",
+  "past.i23.why": "the same starch in less water",
+  "past.i24": "who is right?",
+  "past.i24.why": "a few spoons change the heat so little that nobody would notice"
+ }
+}

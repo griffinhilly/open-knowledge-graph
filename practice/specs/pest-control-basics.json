@@ -1,0 +1,756 @@
+{
+ "topic": "pest-control-basics",
+ "learner": "self",
+ "understand": {
+  "why": "pests come for food, water and shelter, and through gaps",
+  "order": "find out which animal it is, take away what it needs, close the way in, then traps or baits, sprays last",
+  "who": "you: look, name, store food, take out the trash | a grown-up: sealing, traps, baits, poisons by the label, droppings | a licensed service: termites, wasps nests at a home, large infestations, most bed bugs",
+  "label": "a pesticide label says where, how much and who must stay away; twice as much is not better"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "names the step of pest control that an action belongs to"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "chooses the next step and finds the mistake in a plan"
+  },
+  "case": {
+   "claim": "transfer",
+   "does": "goes from signs to the animal, the reason and the first two steps"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "reads a made-up label and turns it into a notice for the family"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-step-is-this",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pest",
+    "groups": {
+     "f": "take away food and water",
+     "g": "close the way in or the hiding place",
+     "k": "catch or kill"
+    },
+    "items": [
+     {
+      "t": "put the rice into a jar with a tight lid",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "wipe up the crumbs under the toaster, once it is unplugged",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "take out the kitchen trash before the night",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "mend the drip under the sink",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "bring in the cat's bowl in the evening",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "rinse the bottles before they go into the box",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "empty the saucers under the plants",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pick up the fallen apples in the yard",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "close the lid of the trash can outside",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "sweep up spilled bird seed",
+      "g": "f",
+      "e": {
+       "g": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "stuff steel wool into the gap around a pipe and seal it",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "put a brush strip under the front door",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "mend the hole in the window screen",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "carry the stack of old cartons to the recycling",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "put wire mesh over the vent, as the vent's maker allows",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "move the firewood away from the house wall",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "fill the crack along the baseboard",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "look into used boxes before they come inside",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "trim the branch that touches the roof edge",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "close a hole as wide as a pencil",
+      "g": "g",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "k": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "set a snap trap behind the stove",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "put ant bait where the ants walk",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "spray into a crack as the label says",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "bring in a service for termites",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "hang a sticky strip for flies",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "wash bedding on high heat against bed bugs",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "vacuum up a line of ants",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "have a wasp nest taken away",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "lay a closed bait box for rats",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "treat the bed frame with heat machines",
+      "g": "k",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "think-like-a-pest",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "pest",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Ants march to the honey jar.",
+      "a": "Wipe the jar, close it, clean the trail",
+      "no": {
+       "Spray the whole kitchen": "more-is-better",
+       "Put the honey on a higher shelf": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "A family sprays the kitchen against roaches. Two weeks later they are in the bathroom.",
+      "a": "Food, water and the gaps",
+      "no": {
+       "The color of the kitchen walls": "does-not-know-it-yet",
+       "The amount: it was not enough": "more-is-better"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Mouse droppings lie under the sink.",
+      "a": "A grown-up: gloves, soak with disinfectant, wipe",
+      "no": {
+       "You: with a broom, quickly": "stays-in-danger",
+       "Anybody: with the vacuum cleaner": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "A gap around a pipe is as wide as a pencil.",
+      "a": "Yes, 1/4 inch is enough",
+      "no": {
+       "No, a mouse is wider than a pencil": "counts-it-wrong",
+       "Only a baby mouse, and that does no harm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Winged insects at the window: all four wings equally long, straight feelers, no waist.",
+      "a": "Termites",
+      "no": {
+       "Flying ants": "mixes-up-near-ones",
+       "Fruit flies": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Winged insects at the window: thin waist, bent feelers, front wings longer.",
+      "a": "Flying ants",
+      "no": {
+       "Termites": "mixes-up-near-ones",
+       "Mosquitoes": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "The label says: “Keep children and pets away until dry.”",
+      "a": "Stay out of the room until then",
+      "no": {
+       "Walk through on tiptoe": "stays-in-danger",
+       "Open the can to see how it works": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "“Twice as much works twice as well.”",
+      "a": "Too much can harm your family",
+      "no": {
+       "Right, in a large room": "does-not-know-it-yet",
+       "Right, if the windows are open": "more-is-better"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "Somebody pours bug spray into an empty lemonade bottle.",
+      "a": "Somebody drinks it",
+      "no": {
+       "The bottle loses its label": "does-not-know-it-yet",
+       "The spray gets sticky and useless": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A spray for the garden is left over. Somebody wants to use it in the bedroom.",
+      "a": "Outdoor products can be dangerous inside",
+      "no": {
+       "It would smell of flowers all night": "does-not-know-it-yet",
+       "Indoor bugs do not know that spray": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A “bug bomb” can stands near a gas stove with a pilot flame.",
+      "a": "Its gas can catch fire",
+      "no": {
+       "The flame blows the mist outside": "does-not-know-it-yet",
+       "The stove gets too clean": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "Bed bugs in an apartment. A friend says: throw everything out.",
+      "a": "Most things can be treated and kept",
+      "no": {
+       "Throw it out, and the neighbors' things too": "more-is-better",
+       "Put it all in the hall for a week": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Somebody has bed bugs and is ashamed.",
+      "a": "They come to clean homes too",
+      "no": {
+       "Only dirty people have them": "does-not-know-it-yet",
+       "They come only to old houses": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Trap A catches a mouse each night for two weeks.",
+      "a": "They still have a way in",
+      "no": {
+       "The bait in the trap is too weak": "does-not-know-it-yet",
+       "It works, so all is well": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A small ant likes sugar, another likes grease. The bait is sweet. Nobody comes.",
+      "a": "It is the wrong bait for this ant",
+      "no": {
+       "There is too little of it": "more-is-better",
+       "Bait only works at night": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A wasp nest hangs over the front door.",
+      "a": "Use another door and tell a grown-up",
+      "no": {
+       "Go in and out under it quickly": "takes-on-a-trained-job",
+       "Wait and see whether it grows": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Honey bees hang in a clump on a branch.",
+      "a": "A beekeeper",
+      "no": {
+       "The person with the largest spray can": "takes-on-a-trained-job",
+       "The fire department, to wash them off": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A service offers to spray the whole house each month, without looking first.",
+      "a": "Which pest is it, and why did it come?",
+      "no": {
+       "Does the spray come in other scents?": "does-not-know-it-yet",
+       "Could you come every two weeks?": "more-is-better"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "Three families in a block have roaches. One cleans perfectly. Hers come back.",
+      "a": "They move along the pipes",
+      "no": {
+       "Roaches love a clean home most": "does-not-know-it-yet",
+       "She uses the wrong soap": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A dead mouse lies in the yard.",
+      "a": "Leave it and tell a grown-up",
+      "no": {
+       "Pick it up by the tail": "stays-in-danger",
+       "Give it to the cat": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "One spider sits in the basement window.",
+      "a": "Mostly not: it eats flies",
+      "no": {
+       "Yes, each insect inside is one": "one-reason-for-all",
+       "Yes, spiders eat wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "Little piles of fine dust lie under a wooden beam.",
+      "a": "Take a photo and tell a grown-up",
+      "no": {
+       "Sweep it up and forget it": "goes-by-the-look",
+       "Push a screwdriver into the beam": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The plan says: 1 spray, 2 clean, 3 find out what it is.",
+      "a": "It is upside down",
+      "no": {
+       "Step 2 is missing": "does-not-know-it-yet",
+       "Nothing: spraying is quickest": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "Mice were gone in summer. In October they are back.",
+      "a": "It is cold, and the gap is still there",
+      "no": {
+       "The traps were too old": "does-not-know-it-yet",
+       "Mice are born only in October": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pest-detective",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "A line of small ants goes from the window sill to the cat food.",
+      "who": "ants",
+      "why": "food that stands open, and a gap at the sill",
+      "step": "food away, trail wiped; a grown-up seals the gap"
+     },
+     {
+      "case": "Black grains like rice behind the oat bag. The corner of the bag is chewed.",
+      "who": "mice",
+      "why": "oats in paper, a hole behind the stove",
+      "step": "keep out, a grown-up cleans wet and never sweeps; oats into a jar; close the hole"
+     },
+     {
+      "case": "Small wings lie in a heap on the sill. A door frame sounds hollow.",
+      "who": "perhaps termites",
+      "why": "damp wood that touches the soil",
+      "step": "photo of the wings, no spray, a licensed service"
+     },
+     {
+      "case": "Tiny flies rise from the fruit bowl and the sink.",
+      "who": "fruit flies",
+      "why": "ripe fruit, a wet drain, bottles that were not rinsed",
+      "step": "fruit into the refrigerator, bottles rinsed, trash out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a made-up case | {case}",
+   "ask": "write down: signs, not guesses | who may it be? ({who}) which sign speaks for it, which would speak against it? | what does it find here? ({why}) | the first two steps, and who does them ({step}) | which step would only treat the animals that are there? why does it not come first? | last: write a question for a service",
+   "watch": [
+    {
+     "see": "you begin with spray",
+     "means": "that treats today's animals",
+     "next": "ask why they came"
+    },
+    {
+     "see": "you name the animal from one sign",
+     "means": "some look alike",
+     "next": "look for a second sign, such as waist, wings, droppings"
+    },
+    {
+     "see": "the droppings are swept up in your plan",
+     "means": "that can blow germs into the air",
+     "next": "a grown-up with gloves soaks them first"
+    },
+    {
+     "see": "you add the neighbors",
+     "means": "pests do not stop at a wall",
+     "next": "put the manager on the list"
+    }
+   ],
+   "safety": "made-up cases; you do not touch traps, bait, sprays, nests or droppings | on skin or in an eye: rinse at once under running water for at least 20 minutes; breathed in: out to fresh air at once; swallowed, breathed in, in an eye or on skin: call Poison Help 1-800-222-1222 at once, day or night: a grown-up, or you if nobody is there; 911 if somebody collapses, has a seizure, has trouble breathing or cannot be woken; never make the person throw up"
+  },
+  {
+   "id": "read-the-label",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "label": "ANT BAIT, closed box. Indoors. Place where ants walk, out of reach of children and pets. Do not open. Do not spray near it.",
+      "trap": "why no spray near the bait? the ants must carry it home"
+     },
+     {
+      "label": "CRACK SPRAY. Only into cracks. Not on food, dishes or beds. People and pets out until dry. Air the room.",
+      "trap": "may the whole floor be sprayed? no: only into cracks"
+     },
+     {
+      "label": "GARDEN DUST. Outdoors only. Not on windy days. Wear gloves. Keep off treated plants for 2 days.",
+      "trap": "may it be used in the basement? no: outdoors only"
+     },
+     {
+      "label": "FOGGER. One can for a room of 25 by 25 feet. All flames and pilot lights out. Everybody and pets out for 4 hours. Then air.",
+      "trap": "two cans in a small room? no: fire and poison"
+     }
+    ]
+   },
+   "materials": "paper and pencil; no real can or box: the label stands here",
+   "setup": "a made-up label | {label}",
+   "ask": "mark in the label: where, how much, who stays away, how long | write a notice for the kitchen door: what happens, when, who stays out until when, whom to ask | a question that often goes wrong: {trap} | put the help number on the notice: Poison Help 1-800-222-1222, 911 if somebody cannot breathe or cannot be woken | last: is there a way without this product? write it below",
+   "watch": [
+    {
+     "see": "the notice names no time",
+     "means": "people come back too early",
+     "next": "add from and until"
+    },
+    {
+     "see": "the number is missing",
+     "means": "nobody looks for it calmly later",
+     "next": "put it in the largest letters"
+    },
+    {
+     "see": "you would use a bit more to be sure",
+     "means": "more is a danger, not a safety",
+     "next": "go back to how much"
+    },
+    {
+     "see": "you find a way without it",
+     "means": "that is the first step, not the last",
+     "next": "write it at the top"
+    }
+   ],
+   "safety": "words only; real pesticides stay in their own container, locked up, and grown-ups use them by the label"
+  }
+ ],
+ "left_out": {
+  "setting traps, laying bait, spraying, cleaning droppings": "grown-ups only",
+  "wasp and bee nests": "keep away; a service or a beekeeper"
+ },
+ "sources": [
+  "https://www.epa.gov/safepestcontrol/dos-and-donts-pest-control (opened)",
+  "https://www.epa.gov/safepestcontrol/termites-how-identify-and-control-them (opened)",
+  "https://www.epa.gov/safepestcontrol/safety-precautions-total-release-foggers (opened)",
+  "https://www.epa.gov/bedbugs/top-ten-tips-prevent-or-control-bed-bugs (opened)",
+  "https://www.cdc.gov/healthy-pets/rodent-control/clean-up.html (opened)",
+  "https://www.cdc.gov/healthy-pets/rodent-control/seal-up.html (opened: 1/4 inch, 6 millimeters)",
+  "from memory: carpenter ants, wasps, honey bees"
+ ],
+ "lines": {
+  "pest": "which step is this? Some of these jobs are for grown-ups.",
+  "pest.f": "without food and water the animals have no reason to stay",
+  "pest.g": "what cannot get in, or finds no shelter, cannot settle",
+  "pest.k": "this works on the animals that are there, not on the reason why they came; a grown-up or a service does it",
+  "pest.w1": "steel wool alone gets pushed out, so it is sealed in",
+  "pest.w2": "a mouse fits through 1/4 inch, 6 millimeters",
+  "pest.q1": "what comes first?",
+  "pest.q1.why": "Without the honey the march ends. Sprays would lie where food is made.",
+  "pest.q2": "what was left as it was?",
+  "pest.q2.why": "Spray reaches what sits in the open. The rest finds another corner.",
+  "pest.q3": "who cleans, and how?",
+  "pest.q3.why": "Sweeping and vacuuming can blow germs into the air, says the CDC. You leave the room and tell somebody.",
+  "pest.q4": "can a mouse get in?",
+  "pest.q4.why": "Mice are soft and flat. What looks small to you is a door to them.",
+  "pest.q5": "what are they likely?",
+  "pest.q5.why": "Ants have a thin waist, bent feelers and longer front wings.",
+  "pest.q6": "what are they likely?",
+  "pest.q6.why": "Look at waist, feelers and wings. One sign alone can fool you.",
+  "pest.q7": "what do you do?",
+  "pest.q7.why": "The label is the law for the user. It names how long the danger lasts.",
+  "pest.q8": "what does the EPA say?",
+  "pest.q8.why": "The amount on the label was tested. More poison for insects is more poison for people.",
+  "pest.q9": "what is the danger?",
+  "pest.q9.why": "Pesticides stay in their own container, locked away. Poison Help: 1-800-222-1222.",
+  "pest.q10": "why not?",
+  "pest.q10.why": "Outside, wind and rain carry it off. In a room it stays.",
+  "pest.q11": "what is the danger?",
+  "pest.q11.why": "A flame, a pilot light or a spark can set off the gas, says the EPA. A fogger stays six feet or more from all of them.",
+  "pest.q12": "what does the EPA say?",
+  "pest.q12.why": "First make sure what it is. High heat in washer and dryer helps; often a service is needed.",
+  "pest.q13": "what is true?",
+  "pest.q13.why": "They travel in bags and furniture. The sooner it is told, the easier it is.",
+  "pest.q14": "what does that tell you?",
+  "pest.q14.why": "Catching goes on as long as the door is open. Look for gaps and food.",
+  "pest.q15": "what may be wrong?",
+  "pest.q15.why": "First find out which animal it is. Then the bait can fit.",
+  "pest.q16": "what do you do?",
+  "pest.q16.why": "Wasps defend a nest together. A service takes it down. Face or throat swells: 911 at once.",
+  "pest.q17": "whom does a grown-up call?",
+  "pest.q17.why": "A swarm is resting and mostly moves on. Beekeepers are glad to fetch it.",
+  "pest.q18": "what is a good question?",
+  "pest.q18.why": "A good service finds the cause and uses as little as it can.",
+  "pest.q19": "why?",
+  "pest.q19.why": "In a block the whole building has to act. The manager is told.",
+  "pest.q20": "what do you do?",
+  "pest.q20.why": "Animals can carry germs and fleas. A grown-up with gloves takes care of it.",
+  "pest.q21": "is that a pest?",
+  "pest.q21.why": "An animal is a pest when it does harm. A single house spider is rarely a problem, and it is not an insect. Leave it alone: a few kinds bite.",
+  "pest.q22": "what is right?",
+  "pest.q22.why": "It can be from insects in the wood. A service finds out which.",
+  "pest.q23": "what is wrong?",
+  "pest.q23.why": "First name it, then take away food and gaps, then decide whether anything more is needed.",
+  "pest.q24": "what has changed?",
+  "pest.q24.why": "Warmth is a reason to come in. The way in was never closed."
+ }
+}

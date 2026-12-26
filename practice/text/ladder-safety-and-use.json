@@ -1,0 +1,154 @@
+{
+ "title": "Ladder safety",
+ "intro": "You are learning why ladders fall and how to check a setup in a drawing. Grown-ups climb; you stay clear.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  }
+ },
+ "tasks": {
+  "ladder-place-or-climber": {
+   "title": "Ladder, place or climber?",
+   "about": "This checks that you can say where the fault lies."
+  },
+  "check-the-setup": {
+   "title": "Check the setup",
+   "about": "This checks that you can check numbers and reasons for a setup that a grown-up made."
+  },
+  "ladder-on-paper": {
+   "title": "A ladder on paper",
+   "materials": "grid paper, a ruler, a pencil, a strip of paper",
+   "setup": "Draw a ladder from the side.\nLength from foot to top support: {len}.\nScale: {scale}.",
+   "say": "Draw the ground and the wall. Cut a paper strip as long as the ladder at your scale.\nFirst work out where the foot belongs. Then check: {foot} from the wall. Lay the strip there and draw it.\nDraw it again with the foot halfway to the wall, then twice as far.\nUnder each drawing write: right, tips back or slides.\nExplain with the strip why the rule is a share, not one fixed number.",
+   "watch": [
+    {
+     "see": "If your foot stands a quarter of the wall height away:",
+     "means": "That is close, but the rule uses the length up to the top support.",
+     "next": "Measure along the strip."
+    },
+    {
+     "see": "If the steep drawing says “slides”:",
+     "means": "The two dangers have changed places.",
+     "next": "Put your finger where the person hangs, and look which side of the foot it is."
+    },
+    {
+     "see": "If you say why a share works for each length:",
+     "means": "You may see that the angle stays the same.",
+     "next": "Check with a second ladder of another length beside the first."
+    }
+   ],
+   "safety": "Make a drawing only. No real ladder is set up, climbed or held."
+  },
+  "stop-the-climb": {
+   "title": "Find the faults",
+   "materials": "paper and pencil",
+   "setup": "Read the scene, then cover it.\n{scene}",
+   "say": "Draw it from memory, then compare. Mark each fault with a number.\nFaults to find: {faults}.\nPut the one that could kill first at the top.\nWrite one sentence for each: what a grown-up changes before anybody climbs.\nLast, write what you would call out if you walked by, without going near.",
+   "watch": [
+    {
+     "see": "If one fault is missing:",
+     "means": "It is one that is easy to overlook.",
+     "next": "Ask about the ladder, the place and the climber."
+    },
+    {
+     "see": "If your call sounds like blame:",
+     "means": "People in a hurry do not listen to blame.",
+     "next": "Say what you see, such as: the wire is right above you."
+    },
+    {
+     "see": "If you put the wire first:",
+     "means": "Electricity kills at once.",
+     "next": "Put the high fall next."
+    },
+    {
+     "see": "If you want to go and hold the ladder:",
+     "means": "That is kind, but the danger is there.",
+     "next": "Call out from where you are and fetch another grown-up."
+    }
+   ],
+   "safety": "These scenes are made up. You never walk up to a ladder in use."
+  }
+ },
+ "lines": {
+  "fault": "A grown-up wants to use a ladder. Where is the fault? Tap one. Then tap the check mark.",
+  "fault.l": "The ladder is damaged, dirty or wrong for this job. It is put aside or cleaned first.",
+  "fault.p": "The ladder may be fine, but it does not stand where and how it should.",
+  "fault.c": "Ladder and place may be fine; the person on it shifts the weight or loses hold.",
+  "fault.w1": "The rating counts person, clothes, tools and materials together.",
+  "fault.w2": "Without the lock a stepladder can fold up.",
+  "fault.w3": "Metal carries electricity; so does any wet ladder.",
+  "fault.w4": "Too steep: it can tip over backward.",
+  "fault.w5": "Too flat: the foot can slide away.",
+  "fault.w6": "A stepladder is made to stand open and locked.",
+  "fault.w7": "The weight leaves the space between the rails.",
+  "set.q1": "How far from the wall does its foot belong? Tap one. Then tap the check mark.",
+  "set.q1.why": "16 divided by 4 is 4.",
+  "set.q2": "How far from the wall does its foot belong? Tap one. Then tap the check mark.",
+  "set.q2.why": "20 divided by 4 is 5. Four is the number you divide by, not the answer.",
+  "set.q3": "Is that right? Tap one. Then tap the check mark.",
+  "set.q3.why": "12 divided by 4 is 3.",
+  "set.q4": "How far from the wall does its foot belong? Tap one. Then tap the check mark.",
+  "set.q4.why": "The rule works in any unit: 6 divided by 4 is 1.5.",
+  "set.q5": "What can happen? Tap one. Then tap the check mark.",
+  "set.q5.why": "A quarter would be 6 feet. At 2 feet it is far too steep.",
+  "set.q6": "What can happen? Tap one. Then tap the check mark.",
+  "set.q6.why": "A quarter would be 4 feet. At 9 feet it is far too flat.",
+  "set.q7": "Is this ladder strong enough? Tap one. Then tap the check mark.",
+  "set.q7.why": "The rating counts everything on the ladder: 190 plus 45 is 235.",
+  "set.q8": "Is this ladder strong enough? Tap one. Then tap the check mark.",
+  "set.q8.why": "180 plus 30 plus 35 is 245. It is close to the limit; one more box is too much.",
+  "set.q9": "How far must it reach above the edge? Tap one. Then tap the check mark.",
+  "set.q9.why": "The part above the edge gives the person something to hold while stepping over.",
+  "set.q10": "What is wrong with this? Tap one. Then tap the check mark.",
+  "set.q10.why": "Behind the climber there is only air. A little lean toward the wall keeps the ladder there.",
+  "set.q11": "Which one keeps it? Tap one. Then tap the check mark.",
+  "set.q11.why": "Two feet and one hand, or two hands and one foot: three of the four always hold.",
+  "set.q12": "What is the safe way? Tap one. Then tap the check mark.",
+  "set.q12.why": "Leaning takes the weight outside the rails. Moving takes two minutes.",
+  "set.q13": "How does it get there? Tap one. Then tap the check mark.",
+  "set.q13.why": "Both hands are for the ladder. The bucket comes up when the person stands securely.",
+  "set.q14": "Why is that a bad idea? Tap one. Then tap the check mark.",
+  "set.q14.why": "Now two things can slide. The ladder needs firm ground that is dry and level.",
+  "set.q15": "Why? Tap one. Then tap the check mark.",
+  "set.q15.why": "On the top step the knees have no support, and a small sway is enough.",
+  "set.q16": "What is wrong? Tap one. Then tap the check mark.",
+  "set.q16.why": "Nobody stands under a ladder. A second grown-up who holds it stands clear of what may fall.",
+  "set.q17": "Which one is used? Tap one. Then tap the check mark.",
+  "set.q17.why": "Tape holds no person. A damaged ladder is marked and taken away.",
+  "set.q18": "What decides here? Tap one. Then tap the check mark.",
+  "set.q18.why": "One bad point is enough. Work near wires is for the power company or trained people.",
+  "set.q19": "Which fact breaks this argument? Tap one. Then tap the check mark.",
+  "set.q19.why": "Each use can be the one that bent or cracked it. That is why it is looked at each time.",
+  "set.q20": "Why is the chair a poor choice? Tap one. Then tap the check mark.",
+  "set.q20.why": "A chair is made for sitting: its feet are close together and there is no rail.",
+  "set.q21": "What do you do? Tap one. Then tap the check mark.",
+  "set.q21.why": "A low fall can kill too. A ball is worth less than a broken neck.",
+  "set.q22": "What should the grown-up have done? Tap one. Then tap the check mark.",
+  "set.q22.why": "A ladder that stands alone invites small children, and wind can push it.",
+  "set.q23": "Which step is in the wrong place? Tap one. Then tap the check mark.",
+  "set.q23.why": "Look up before the ladder goes up. Its top can touch a wire on the way.",
+  "set.q24": "Is one quarter enough? Tap one. Then tap the check mark.",
+  "set.q24.why": "The angle lowers the push at the foot. It does not make ice hold."
+ }
+}

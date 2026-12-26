@@ -1,0 +1,181 @@
+{
+ "title": "Timbre, or tone color",
+ "intro": "You are learning what makes two sounds differ when pitch, loudness and length are the same.",
+ "errors": {
+  "names-another-property": {
+   "means": "You named something that stayed the same. You may not have compared line by line.",
+   "next": "Compare pitch, loudness, length and instrument one after the other."
+  },
+  "one-multiple-off": {
+   "means": "You took the neighbor in the row of harmonics. You may have started counting at the wrong place.",
+   "next": "Remember that the first harmonic is the note itself, and count on from there."
+  },
+  "doubles-each-time": {
+   "means": "You may be doubling again and again. Octaves double, overtones do not.",
+   "next": "Take the lowest number that many times."
+  },
+  "adds-one-hertz": {
+   "means": "You may think that the row goes up by one.",
+   "next": "Remember that overtones are whole multiples: times 2, times 3."
+  },
+  "takes-color-for-pitch": {
+   "means": "A brighter sound can seem higher.",
+   "next": "Ask: could you still sing the same note?"
+  },
+  "expects-every-act-to-change-the-sound": {
+   "means": "You may be thinking of the show, not of the air.",
+   "next": "Ask: what vibrates in another way now?"
+  }
+ },
+ "tasks": {
+  "what-has-changed": {
+   "title": "What has changed?",
+   "about": "This checks that you can say which property of a sound changed."
+  },
+  "harmonics": {
+   "title": "Work out the harmonics",
+   "about": "This checks that you can work out harmonics."
+  },
+  "what-does-it-do": {
+   "title": "What does it do?",
+   "about": "This checks that you can say what a player’s action does to a sound."
+  },
+  "one-tap-many-colors": {
+   "title": "One tap, many colors",
+   "materials": "{o}, a pencil, a spoon, paper",
+   "setup": "Use only {o} and light taps. No glass.",
+   "say": "Tap a short rhythm with {a}, then the same with {b}, equally loud. Write one word for each: dull, bright, dry, hollow, sharp ... Keep the tool and change the place: middle, edge, corner. For a fair test, change one thing at a time and write what you kept the same. A partner turns around and says which was which, ten times. How many right would guessing give? (about five) Without hearing: lay your other hand flat on it and feel the taps. Which one buzzes, which one thuds? A free sound program can also show the peaks.",
+   "watch": [
+    {
+     "see": "If one version is much louder:",
+     "means": "Then you compare loudness too.",
+     "next": "Tap the louder one more softly and test again."
+    },
+    {
+     "see": "If you call the bright one higher:",
+     "means": "That is a common mix-up: brighter is not always higher.",
+     "next": "Hum along with both, or look at the lowest peak."
+    },
+    {
+     "see": "If your partner uses other words:",
+     "means": "There is no fixed dictionary for tone color.",
+     "next": "Ask what each word is compared with."
+    },
+    {
+     "see": "If you change tool and place together:",
+     "means": "Then you cannot tell which one did it.",
+     "next": "Go back one step and change one thing."
+    }
+   ],
+   "safety": "Use light taps. Use nothing of glass or china. Keep anything loud away from your ears."
+  }
+ },
+ "lines": {
+  "prop": "Compare the two sounds: hertz tells the pitch, decibels the loudness. What has changed? Tap one. Then tap the check mark.",
+  "prop.p": "Higher or lower.",
+  "prop.l": "Louder or softer.",
+  "prop.d": "Longer or shorter.",
+  "prop.t": "Another instrument, all numbers the same.",
+  "prop.w1": "Only the hertz number changed: 262 to 330.",
+  "prop.w2": "Only the hertz number changed: 294 to 440.",
+  "prop.w3": "Only the hertz number changed: 330 to 262.",
+  "prop.w4": "Only the hertz number changed: 392 to 294.",
+  "prop.w5": "Only the hertz number changed: 440 to 349.",
+  "prop.w6": "Only the hertz number changed: 349 to 392.",
+  "prop.w7": "Only the hertz number changed: 294 to 262.",
+  "prop.w8": "Only the decibels changed: 50 to 65.",
+  "prop.w9": "Only the decibels changed: 70 to 55.",
+  "prop.w10": "Only the decibels changed: 60 to 72.",
+  "prop.w11": "Only the decibels changed: 48 to 62.",
+  "prop.w12": "Only the decibels changed: 66 to 50.",
+  "prop.w13": "Only the decibels changed: 55 to 68.",
+  "prop.w14": "Only the decibels changed: 62 to 45.",
+  "prop.w15": "Only the seconds changed: 1 to 3.",
+  "prop.w16": "Only the seconds changed: 4 to 2.",
+  "prop.w17": "Only the seconds changed: 2 to 5.",
+  "prop.w18": "Only the seconds changed: 1 to 2.",
+  "prop.w19": "Only the seconds changed: 6 to 3.",
+  "prop.w20": "Only the seconds changed: 3 to 1.",
+  "prop.w21": "Only the seconds changed: 2 to 4.",
+  "prop.w22": "Same pitch, loudness and length: only flute and oboe differ.",
+  "prop.w23": "Same pitch, loudness and length: only violin and trumpet differ.",
+  "prop.w24": "Same pitch, loudness and length: only piano and harp differ.",
+  "prop.w25": "Same pitch, loudness and length: only clarinet and saxophone differ.",
+  "prop.w26": "Same pitch, loudness and length: only viola and cello differ.",
+  "prop.w27": "Same pitch, loudness and length: only guitar and banjo differ.",
+  "prop.w28": "Same pitch, loudness and length: only horn and bassoon differ.",
+  "harm.i1": "The fundamental counts as the first harmonic: where is the fifth? Tap one. Then tap the check mark.",
+  "harm.i1.why": "5 × 220 = 1100.",
+  "harm.i2": "The fundamental counts as the first harmonic: where is the second? Tap one. Then tap the check mark.",
+  "harm.i2.why": "2 × 196 = 392.",
+  "harm.i3": "The fundamental counts as the first harmonic: where is the second? Tap one. Then tap the check mark.",
+  "harm.i3.why": "2 × 440 = 880.",
+  "harm.i4": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i4.why": "980 ÷ 5 = 196.",
+  "harm.i5": "The fundamental counts as the first harmonic: where is the third? Tap one. Then tap the check mark.",
+  "harm.i5.why": "3 × 110 = 330.",
+  "harm.i6": "The fundamental counts as the first harmonic: where is the second? Tap one. Then tap the check mark.",
+  "harm.i6.why": "2 × 150 = 300.",
+  "harm.i7": "The fundamental counts as the first harmonic: where is the fifth? Tap one. Then tap the check mark.",
+  "harm.i7.why": "5 × 110 = 550.",
+  "harm.i8": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i8.why": "1200 ÷ 6 = 200.",
+  "harm.i9": "The fundamental counts as the first harmonic: where is the fifth? Tap one. Then tap the check mark.",
+  "harm.i9.why": "5 × 250 = 1250.",
+  "harm.i10": "The fundamental counts as the first harmonic: where is the fourth? Tap one. Then tap the check mark.",
+  "harm.i10.why": "4 × 440 = 1760.",
+  "harm.i11": "The fundamental counts as the first harmonic: where is the second? Tap one. Then tap the check mark.",
+  "harm.i11.why": "2 × 330 = 660.",
+  "harm.i12": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i12.why": "800 ÷ 4 = 200.",
+  "harm.i13": "The fundamental counts as the first harmonic: where is the sixth? Tap one. Then tap the check mark.",
+  "harm.i13.why": "6 × 150 = 900.",
+  "harm.i14": "The fundamental counts as the first harmonic: where is the sixth? Tap one. Then tap the check mark.",
+  "harm.i14.why": "6 × 196 = 1176.",
+  "harm.i15": "The fundamental counts as the first harmonic: where is the second? Tap one. Then tap the check mark.",
+  "harm.i15.why": "2 × 200 = 400.",
+  "harm.i16": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i16.why": "1320 ÷ 3 = 440.",
+  "harm.i17": "The fundamental counts as the first harmonic: where is the fourth? Tap one. Then tap the check mark.",
+  "harm.i17.why": "4 × 330 = 1320.",
+  "harm.i18": "The fundamental counts as the first harmonic: where is the second? Tap one. Then tap the check mark.",
+  "harm.i18.why": "2 × 110 = 220.",
+  "harm.i19": "The fundamental counts as the first harmonic: where is the sixth? Tap one. Then tap the check mark.",
+  "harm.i19.why": "6 × 100 = 600.",
+  "harm.i20": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i20.why": "660 ÷ 6 = 110.",
+  "harm.i21": "The fundamental counts as the first harmonic: where is the second? Tap one. Then tap the check mark.",
+  "harm.i21.why": "2 × 262 = 524.",
+  "harm.i22": "The fundamental counts as the first harmonic: where is the fourth? Tap one. Then tap the check mark.",
+  "harm.i22.why": "4 × 196 = 784.",
+  "harm.i23": "The fundamental counts as the first harmonic: where is the sixth? Tap one. Then tap the check mark.",
+  "harm.i23.why": "6 × 440 = 2640.",
+  "harm.i24": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i24.why": "750 ÷ 3 = 250.",
+  "harm.i25": "The fundamental counts as the first harmonic: where is the third? Tap one. Then tap the check mark.",
+  "harm.i25.why": "3 × 100 = 300.",
+  "harm.i26": "The fundamental counts as the first harmonic: where is the sixth? Tap one. Then tap the check mark.",
+  "harm.i26.why": "6 × 250 = 1500.",
+  "harm.i27": "The fundamental counts as the first harmonic: where is the sixth? Tap one. Then tap the check mark.",
+  "harm.i27.why": "6 × 262 = 1572.",
+  "harm.i28": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i28.why": "1000 ÷ 4 = 250.",
+  "harm.i29": "The fundamental counts as the first harmonic: where is the fifth? Tap one. Then tap the check mark.",
+  "harm.i29.why": "5 × 100 = 500.",
+  "harm.i30": "The fundamental counts as the first harmonic: where is the third? Tap one. Then tap the check mark.",
+  "harm.i30.why": "3 × 262 = 786.",
+  "harm.i31": "The fundamental counts as the first harmonic: where is the third? Tap one. Then tap the check mark.",
+  "harm.i31.why": "3 × 220 = 660.",
+  "harm.i32": "Where is the fundamental? Tap one. Then tap the check mark.",
+  "harm.i32.why": "600 ÷ 4 = 150.",
+  "act": "A player does something: what does it mainly do to the sound? Tap one. Then tap the check mark.",
+  "act.c": "The written note stays the same; its mixture of harmonics or its start is new.",
+  "act.p": "The sound now swings faster or slower.",
+  "act.n": "The air shakes just as before.",
+  "act.w1": "The soft felt strip of some upright pianos.",
+  "act.w2": "The air space is shorter, so the note is higher.",
+  "act.w3": "The string is already still.",
+  "prop.n1": "Only the hertz number changed: 392 to 440.",
+  "prop.n2": "Same pitch, loudness and length: only oboe and flute differ."
+ }
+}

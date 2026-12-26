@@ -1,0 +1,745 @@
+{
+ "topic": "exterior-maintenance-roofing-and-gutters",
+ "learner": "self",
+ "understand": {
+  "chain": "roof, gutter, downspout, ground: each hands the water on; the first broken link explains the damage",
+  "time": "two looks a year and one after a big storm, each with a date",
+  "cost": "a small job now against a large one later: the water keeps working meanwhile",
+  "who": "you look, record and remind; grown-ups clean low gutters; trained people do high gutters, roofs and wires"
+ },
+ "can": {
+  "link": {
+   "claim": "recognize",
+   "does": "names the first link in the chain that failed"
+  },
+  "decide": {
+   "claim": "explain",
+   "does": "gives the reason for a date, an order or a cost"
+  },
+  "trace": {
+   "claim": "explain",
+   "does": "follows the water through the whole chain and finds the first broken link"
+  },
+  "calendar": {
+   "claim": "produce",
+   "does": "makes a year plan with names, dates and signs that move a date"
+  }
+ },
+ "errors": {
+  "sees-the-sign-not-the-cause": {
+   "looks": "treats the mark and leaves what made it",
+   "suggests": "may stop at the first thing that can be seen",
+   "next": "ask: and what caused that?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "bought-once-means-for-ever": {
+   "looks": "trusts a thing or a repair for ever",
+   "suggests": "may have heard that in an advertisement",
+   "next": "ask: what wears out, clogs or runs down here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "find-the-broken-link",
+   "can": "link",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "link",
+    "groups": {
+     "r": "at the roof",
+     "g": "at the gutter",
+     "d": "at the downspout or the ground"
+    },
+    "items": [
+     {
+      "t": "rain drips into the attic beside the chimney",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "three shingles lie on the lawn after a storm",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the bedroom ceiling gets a ring when wind drives rain at the skylight",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "water runs in where a pipe goes through the slope",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a branch has punched a hole near the ridge",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a strip of metal in the valley has rusted through",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "hail has split the covering on the west side",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "ice at the edge has pushed water back under the shingles",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "a cracked tile lets rain onto the boards",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the seal at the vent has let go, and the wall below it is wet",
+      "g": "r",
+      "e": {
+       "g": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "rain falls over the front edge like a curtain",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the middle hangs down, and water stands in it",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a seedling grows up there in old leaves",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "water drips from the seam between two pieces",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the board behind it is dark and soft",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "a rusty hole lets a thin stream fall on the porch",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "one end has pulled away from the house",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a tennis ball sits in the outlet",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "it leans the wrong way, and the low end overflows",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a nest fills the channel from side to side",
+      "g": "g",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "d": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the pipe ends right beside the basement wall",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the elbow at the bottom has come off, and rain washes out the soil at the wall",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the lawn slopes toward the house, so the puddle stays at the wall",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the splash stone points back at the wall",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a long pipe leads the rain into the flower bed under the basement window",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the buried drain is full, and water wells up beside the steps",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "somebody mowed off the last piece of pipe, and it was never replaced",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "water leaves the pipe as it should and runs back along the path to the door",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a paving stone has sunk toward the wall below the outlet",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the rain barrel is full and spills over at the foundation",
+      "g": "d",
+      "e": {
+       "r": "sees-the-sign-not-the-cause",
+       "g": "sees-the-sign-not-the-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "now-or-later",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "q1",
+      "show": "A family looks at roof and gutter in spring and in fall.",
+      "a": "After winter damage, and after the leaves",
+      "no": {
+       "Roofs are softer in spring and in fall": "does-not-know-it-yet",
+       "The law sets these two days for all homes": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "The gutter overflows in June. “We do it in fall.”",
+      "a": "Each rain until then wets the same wall",
+      "no": {
+       "Leaves come down in fall, so nothing blocks it before": "does-not-know-it-yet",
+       "One wet wall dries again by fall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Cleaning costs 150. A rotten board behind the gutter costs 900.",
+      "a": "How likely the board is to rot",
+      "no": {
+       "That 900 is more than 150": "counts-it-wrong",
+       "That boards are made of wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "150 a year for cleaning, for ten years. Or one repair of 2,400 after ten years.",
+      "a": "Cleaning, at 1,500",
+      "no": {
+       "The repair, because it comes only once": "counts-it-wrong",
+       "Both cost the same after ten years": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Somebody says: a clogged gutter is only ugly.",
+      "a": "Its water has to go somewhere: down the wall",
+      "no": {
+       "It is ugly, and guests will talk about it": "does-not-know-it-yet",
+       "It is ugly, and plants may grow in it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "The gutter is clean. The basement is still wet after rain.",
+      "a": "Where the downspout lets the water go",
+      "no": {
+       "Clean the same gutter again, but better": "one-reason-for-all",
+       "Look for missing shingles on the roof": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "The end of the pipe is moved from 1 foot to 6 feet from the wall. The basement stays wet.",
+      "a": "There is a second cause",
+      "no": {
+       "The distance never mattered": "does-not-know-it-yet",
+       "The pipe must go back to 1 foot": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Hail fell on Monday. The roof looks fine from the lawn.",
+      "a": "This week, while the date is known",
+      "no": {
+       "Never, since it looks fine from here": "goes-by-the-look",
+       "In ten years, when it is old anyway": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "The gutter hangs above a second-floor window.",
+      "a": "A gutter service",
+      "no": {
+       "The tallest person in the family": "takes-on-a-trained-job",
+       "Whoever has the longest broom": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "You are in the yard. A cable has come down and touches the gutter.",
+      "a": "Everybody stays at least 35 feet away from both",
+      "no": {
+       "Lift the cable with a dry stick": "stays-in-danger",
+       "Clear the leaves before help comes": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "The neighbor's boy of 12 offers to clean your gutter for ten dollars.",
+      "a": "No: ladders are for grown-ups",
+      "no": {
+       "Yes, if he promises to be careful": "takes-on-a-trained-job",
+       "Yes, but only on the low side": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A guard is sold with the words: never clean again.",
+      "a": "Less often, but not never",
+      "no": {
+       "True, a guard ends all the work": "bought-once-means-for-ever",
+       "False, a guard keeps nothing out": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "The report says: “gutter fine, roof fine, wall wet at one corner”.",
+      "a": "At the ground and the pipe at that corner",
+      "no": {
+       "At the roof, since roofs always leak first": "one-reason-for-all",
+       "At the front door on the other side": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A roof sheds water into the gutter.",
+      "a": "To catch the water and carry it to the pipe",
+      "no": {
+       "To store the water for dry weeks": "does-not-know-it-yet",
+       "To keep the shingles from sliding": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A family has money for one job: a missing shingle, or new paint on the gutter.",
+      "a": "The shingle",
+      "no": {
+       "The paint, since everybody sees it": "goes-by-the-look",
+       "Neither, they cost the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "The list says: 1 paint the stained wall, 2 fix the leaking gutter.",
+      "a": "The order",
+      "no": {
+       "Nothing, the list is fine": "does-not-know-it-yet",
+       "The number of jobs": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "A photo from last fall shows a straight gutter. This year it bends in the middle.",
+      "a": "Show for sure that the bend is new since last fall",
+      "no": {
+       "Show who bent it last winter": "does-not-know-it-yet",
+       "Show how much a repair will cost": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The family rents the house. The gutter leaks.",
+      "a": "A message to the landlord, with the date and a photo",
+      "no": {
+       "They climb up and tape it themselves": "takes-on-a-trained-job",
+       "They stop using the front door for good": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A house in a desert has no gutters.",
+      "a": "Not always: little rain, wide edges",
+      "no": {
+       "Yes, each house needs them by nature": "one-reason-for-all",
+       "Yes, each wall rots without them": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "In snow country the gutter fills with ice each year. A guard is offered as the cure.",
+      "a": "Warm air that melts snow on the roof",
+      "no": {
+       "The number of leaves that fall in summer": "does-not-know-it-yet",
+       "The length of the winter in this town": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "You see a drip at the seam during rain.",
+      "a": "Second seam left of the door, May 4, heavy rain",
+      "no": {
+       "Gutter is very bad, please do something": "does-not-know-it-yet",
+       "It drips, I think, or it did at some time": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A bill lists: “gutter cleaned 120, downspout pushed clear 40, extension 25”.",
+      "a": "185",
+      "no": {
+       "160": "counts-it-wrong",
+       "165": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Fall is here. Half the leaves are still on the tree.",
+      "a": "When most of the leaves have come down",
+      "no": {
+       "Before the first leaf has fallen": "does-not-know-it-yet",
+       "In the middle of the first storm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "“The roof is new, so we skip the look this year.”",
+      "a": "One storm can hurt a new roof as well as an old one",
+      "no": {
+       "New roofs need a look every week": "does-not-know-it-yet",
+       "New roofs change color in summer": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-one-drop",
+   "can": "trace",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "The gutter is full of leaves. The board behind it is dark. The basement is dry.",
+      "first": "the gutter",
+      "next": "the wall behind the board, then the ground"
+     },
+     {
+      "case": "The gutter is clean and straight. The pipe ends one hand from the wall. The basement smells musty.",
+      "first": "the end of the downspout",
+      "next": "the soil, then the basement wall"
+     },
+     {
+      "case": "A bent strip of metal at the chimney. The gutter works. A bedroom ceiling has a ring.",
+      "first": "the metal at the chimney",
+      "next": "the boards, then the ceiling"
+     },
+     {
+      "case": "The pipe leads five feet away, but the ground there slopes back to the house. There is a puddle at the wall.",
+      "first": "the slope of the ground",
+      "next": "the soil at the wall, then the basement"
+     }
+    ]
+   },
+   "materials": "paper and two colored pencils",
+   "setup": "a house on paper, seen from the side: ridge, slope, gutter, pipe, ground, basement | the case: {case}",
+   "ask": "draw the way a drop should take in one color | draw the way it takes here in the other color | where do the two part? (first broken link: {first}) | where will the damage show next? (likely: {next}) | write who mends it: a grown-up from the ground, a gutter service, or a roofer | then change one thing in the drawing so that both ways are the same again",
+   "watch": [
+    {
+     "see": "you start at the wet spot",
+     "means": "that is where the water ended",
+     "next": "go to the ridge and come down with the drop"
+    },
+    {
+     "see": "you find two broken links",
+     "means": "that happens in real homes",
+     "next": "mend the upper one first, then look again"
+    },
+    {
+     "see": "the repair is new paint",
+     "means": "paint hides the way of the water",
+     "next": "ask where the drop goes now"
+    }
+   ],
+   "safety": "a drawing; the real chain is watched through a window or from the ground on a dry, calm day, never in thunder"
+  },
+  {
+   "id": "two-page-calendar",
+   "can": "calendar",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a house under tall oak trees",
+      "more": "one more gutter date in late fall, when the last leaves are down"
+     },
+     {
+      "home": "a house in a dry region with two storms a year",
+      "more": "a look after each storm counts more than fixed months"
+     },
+     {
+      "home": "a rented row house",
+      "more": "who writes to the landlord, and what the contract says"
+     },
+     {
+      "home": "an apartment on the top floor of a tall block",
+      "more": "ceilings and window edges after storms; the manager gets the note"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil",
+   "setup": "make a plan for one year for {home}",
+   "ask": "four columns: when, what is looked at, by whom, what is written down | put in spring, fall and after a storm | add this: {more} | each job gets a name: you, a grown-up, a service, a roofer; you get only looking, writing and reminding | add one sign that moves a date forward | show it to somebody and ask which line they would forget first",
+   "watch": [
+    {
+     "see": "your name stands on a ladder job",
+     "means": "the plan has a hole",
+     "next": "give it to a service, and take the reminder yourself"
+    },
+    {
+     "see": "the plan has twenty lines",
+     "means": "nobody keeps that up",
+     "next": "keep the five that stop water"
+    },
+    {
+     "see": "after a storm is missing",
+     "means": "weather does not follow months",
+     "next": "add it, with the words: a grown-up looks for wires first"
+    }
+   ],
+   "safety": "you do the looking from the ground and the writing; ladders, roofs and wires are never on your line"
+  }
+ ],
+ "left_out": {
+  "signs on the roof": "roof-inspection-basics",
+  "kinds of roof": "roof-system-types-and-inspection-basics",
+  "slope and size of gutters": "gutter-downspout-systems",
+  "cleaning": "grown-ups and gutter services"
+ },
+ "sources": [
+  "https://mycentral.coop/power-line-safety (opened: a fallen line near your home, stay inside unless told to evacuate, call 911)",
+  "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts (opened: downspout at least 5 feet from the foundation)",
+  "https://extension.umn.edu/moisture-and-mold-indoors/moisture-basements-causes-and-solutions (opened: at least 4 feet; a downspout without an extension can be worse than none)",
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf (opened)",
+  "https://www.thisoldhouse.com/roofing/how-long-does-a-roof-last (opened)",
+  "practice/SAFETY-FACTS.md for fallen wires (35 feet)"
+ ],
+ "lines": {
+  "link": "where does the chain of the water break first?",
+  "link.r": "the water gets in before any gutter can catch it",
+  "link.g": "the roof has done its job; the water leaves the gutter in the wrong place",
+  "link.d": "roof and gutter have done their job; the water is let go too near the house",
+  "link.w1": "the ice dams the water, and it goes in under the covering",
+  "link.w2": "water that spills over the back edge soaks this board",
+  "link.w3": "the outlet is part of the gutter: nothing gets into the pipe",
+  "plan.q1": "why these two times?",
+  "plan.q1.why": "Ice and wind work in winter; leaves come down in fall. Under tall trees some families add a look.",
+  "plan.q2": "what is the best reply?",
+  "plan.q2.why": "The date is a habit, the water is a fact. A blocked gutter is cleared when it is blocked.",
+  "plan.q3": "what does this comparison leave out?",
+  "plan.q3.why": "A fair comparison needs the chance as well as the price. Water that spills each month makes it likely.",
+  "plan.q4": "which costs less money?",
+  "plan.q4.why": "150 times 10 is 1,500, which is 900 less than 2,400.",
+  "plan.q5": "what is the best answer?",
+  "plan.q5.why": "Follow the water. It soaks the board behind the gutter, the wall and the ground.",
+  "plan.q6": "what comes next in the chain?",
+  "plan.q6.why": "One link is in order, so go to the next one: pipe, end of the pipe, slope of the ground.",
+  "plan.q7": "what do you learn?",
+  "plan.q7.why": "One repair can be right and still not be enough. Next: does the ground slope toward the house?",
+  "plan.q8": "when should somebody ask a roofer?",
+  "plan.q8.why": "Bruises hide, and many insurance contracts have a deadline.",
+  "plan.q9": "who cleans it?",
+  "plan.q9.why": "At that height a fall kills. Trained people have the gear, and nobody leans out of a window.",
+  "plan.q10": "what is the first step?",
+  "plan.q10.why": "Metal gutters carry electricity along the whole wall. Call 911 and the power company. If you are inside, stay in and touch no metal.",
+  "plan.q11": "what is the right answer?",
+  "plan.q11.why": "It is kind of him, but a fall from a low roof can kill too. He could rake leaves instead.",
+  "plan.q12": "what is honest?",
+  "plan.q12.why": "Seeds, grit and needles still get in or lie on top. Somebody has to look.",
+  "plan.q13": "where do you look?",
+  "plan.q13.why": "The report has cleared two links. What is left is near that corner.",
+  "plan.q14": "what is the gutter's whole job?",
+  "plan.q14.why": "It catches and leads. A gutter full of standing water does not do its job.",
+  "plan.q15": "which first?",
+  "plan.q15.why": "One lets water in now. The other is about looks.",
+  "plan.q16": "what is wrong?",
+  "plan.q16.why": "First stop the water, then let the wall dry, then paint. Otherwise the stain comes back.",
+  "plan.q17": "what can the photo do that memory cannot?",
+  "plan.q17.why": "Two dated photos turn “I think” into “since last fall”.",
+  "plan.q18": "what is the first step?",
+  "plan.q18.why": "Roof and gutters belong to the owner in most contracts. The message should say where and since when.",
+  "plan.q19": "is that a mistake?",
+  "plan.q19.why": "Where it hardly rains or the roof reaches far out, a home can do without. The rule depends on the water.",
+  "plan.q20": "what does the guard not change?",
+  "plan.q20.why": "Ice at the edge starts with heat that leaks into the attic. Cold leaves the edge frozen.",
+  "plan.q21": "what is the most useful note?",
+  "plan.q21.why": "Place, date and weather let a repairer find the seam on a dry day.",
+  "plan.q22": "what is the total?",
+  "plan.q22.why": "120 plus 40 plus 25 is 185.",
+  "plan.q23": "when is the last cleaning best?",
+  "plan.q23.why": "A cleaning in between helps too, but the last one should not leave half the leaves to come.",
+  "plan.q24": "which fact speaks against it?",
+  "plan.q24.why": "Age is only one reason for damage. Wind and branches do not ask for the date."
+ }
+}

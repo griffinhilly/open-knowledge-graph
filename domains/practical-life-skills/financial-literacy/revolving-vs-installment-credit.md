@@ -22,61 +22,100 @@ status: validated
 # Revolving vs. Installment Credit
 
 ## Core Idea
-Credit falls into two main types: revolving (open-ended credit like credit cards with variable monthly amounts and balances) and installment (fixed repayment schedules like mortgages and auto loans), each with different purposes, interest structures, and impacts on credit utilization.
+There are two main ways to borrow. Installment credit: one sum, set payments and an end date, such as a car loan. Revolving credit: a limit that can be used, repaid and used again, such as a credit card. With revolving credit, interest is on what is still owed, and there is no end date by itself. Which one fits depends on what the money is for.
 
 ## How It's Best Learned
-Compare a credit card statement showing varying balance and minimum payment with a mortgage statement showing fixed payment and declining balance. Practice calculating credit utilization ratios.
+1. Look for a last payment: if there is one, it is installment.
+2. Look for a limit that can be used again: that is revolving.
+3. Follow one card month by month: add interest, take off the payment.
+4. Follow one loan: payments times sum.
+5. Work out the share of a limit that is in use: owed, shared by limit.
+6. Choose a form for three invented purposes, and give reasons.
+
+If you are stuck: Ask “What happens to the money I have paid back?”
+Use invented numbers only.
 
 ## Common Misconceptions
-All debt is the same—in fact, installment debt is often considered less risky by lenders than high revolving utilization. Revolving credit is always bad when it can be a useful tool if managed properly.
+- “The limit is your money.” It is what you may borrow.
+- “The least payment settles the bill.” The rest stays and costs interest.
+- “A card always costs interest.” Whoever pays all by the due date usually pays none on purchases.
+- “Loans are good and cards are bad.” Each fits another purpose.
+- “30% of the limit is a magic line.” Lower is usually better, and paying on time counts most.
 
 ## Questions
 
 ```yaml
-- question: "You have one credit card with a $6,000 limit and a $1,800 balance, and you just paid off a second card with a $4,000 limit. Your friend advises you to close the paid-off card to simplify your finances. What will happen to your credit utilization?"
+- question: "Which of these is revolving credit?"
   type: multiple-choice
   options:
-    - "It will improve — less total debt means lower utilization"
-    - "It will stay the same — the paid-off card had no balance"
-    - "It will worsen — removing the $4,000 limit raises your utilization ratio"
-    - "It will improve — lenders see fewer open accounts as more responsible"
+    - "a home loan for 15 years"
+    - "a car loan with 60 equal payments"
+    - "a card with a limit of 1,000"
+    - "a sofa in 12 parts"
   answer: 2
-  explanation: "Closing the paid-off card removes its $4,000 limit from your available revolving credit. Before closing: $1,800 / $10,000 = 18% utilization. After closing: $1,800 / $6,000 = 30% utilization. A higher ratio signals more financial stress, which can lower your credit score. Keeping unused cards open preserves your available credit and keeps utilization low — which is why closing a card you've paid off can hurt rather than help."
+  explanation: "What is repaid can be used again. The others have set payments and an end."
 
-- question: "Which of the following best explains why lenders treat high revolving credit utilization as a risk signal?"
+- question: "Owed: 1,000 dollars. This month 2% interest is added, then 50 dollars are paid. What is owed now?"
   type: multiple-choice
   options:
-    - "Revolving credit balances take longer to repay than installment loans"
-    - "Someone consistently using most of their available credit may be spending beyond their means"
-    - "Revolving credit accounts always charge higher interest than installment loans"
-    - "A high balance means you have borrowed more total money than someone with a large mortgage"
+    - "950 dollars"
+    - "970 dollars"
+    - "930 dollars"
+    - "1,020 dollars"
   answer: 1
-  explanation: "Credit utilization is a proxy for financial health. Someone using 90% of their available credit may be doing so because their income doesn't cover expenses — a risk signal for lenders. It's not about the absolute amount borrowed (a $200,000 mortgage is more debt than a $5,000 card balance), but the ratio: how much of your available revolving credit are you relying on? High reliance suggests financial stress."
+  explanation: "2% of 1,000 is 20. 1,020 less 50 is 970. 950 forgets the interest."
 
-- question: "Unlike a late payment, damage to your credit score from high revolving credit utilization can be undone relatively quickly by paying down balances."
-  type: true-false
-  answer: true
-  explanation: "Utilization is recalculated every billing cycle when your balance is reported to the credit bureaus. Pay down a high balance this month and your score can recover quickly next month. Late payments, by contrast, stay on your credit report for up to 7 years and reflect a history of behavior, not a snapshot. This is why utilization damage is reversible in a way that payment history damage is not."
-
-- question: "Installment debt (like a mortgage or car loan) is considered riskier by lenders than revolving debt at high utilization."
+- question: "If you pay the least sum on the bill, the rest is canceled."
   type: true-false
   answer: false
-  explanation: "This is the opposite of what lenders believe. Installment debt is viewed as evidence of responsible long-term borrowing — you took on a structured obligation and make regular fixed payments. High revolving utilization (not installment debt itself) is the warning sign. The misconception may arise from the fact that mortgages are large loans, but size alone doesn't determine how lenders assess credit risk."
+  explanation: "The rest is still owed, and interest is added."
 
-- question: "Why does closing a credit card you've fully paid off sometimes hurt your credit score rather than help it?"
+- question: "If you pay an installment loan as agreed, you know the last date from the start."
+  type: true-false
+  answer: true
+  explanation: "Sum, number and dates of the payments are set."
+
+- question: "A card has a limit of 2,000 dollars; 500 are owed. What percent of the limit is in use?"
   type: short-answer
-  answer: "Closing the card reduces your total available revolving credit, which raises your credit utilization ratio — the percentage of your available credit you're currently using. Even though your balance didn't change, the denominator (available credit) shrinks, so the ratio increases."
-  explanation: "Credit scoring models care about the ratio, not just the balance. A $2,000 balance on $10,000 available is 20% utilization; the same $2,000 on $6,000 available (after closing a $4,000-limit card) is 33% — above the ~30% threshold where scores start to suffer. Keeping old cards open preserves available credit and keeps utilization low, even if you never use them."
+  answer: "25%."
+  explanation: "500 of 2,000 is a quarter. Many experts advise staying below 30% (CFPB), but lower is usually better."
 ```
 
 ## Explainer
 
-You know from your prerequisites how credit scores are calculated and why they matter. Now let's look at the two fundamentally different structures of debt, because understanding the difference changes how you manage both your borrowing and your score.
+Two friends owe 1,200 dollars each. Mai knows the day of the last payment. Leo does not. Why?
 
-**Installment credit** is the simpler structure: you borrow a fixed amount, receive a repayment schedule with equal monthly payments, and the balance declines predictably until it reaches zero. A mortgage, car loan, and student loan are all installment credit. The payment is the same every month — part principal, part interest — and the loan ends on a known date. There's no ongoing decision to make beyond paying on time. Lenders view installment debt favorably because it's predictable and evidence of your ability to manage a structured long-term obligation.
+Mai has an installment loan: 1,200 dollars once, then 12 payments of 107. The last one is due in December. Then it is over.
 
-**Revolving credit** is fundamentally different: there's no fixed repayment amount and no fixed end date. A credit card gives you a **credit limit** — say $5,000 — and you can borrow up to that amount, repay some or all of it, and borrow again. The balance fluctuates month to month based on your spending and payments. The minimum payment required is typically a small percentage of your balance, but carrying a balance means interest accrues on the remaining amount. Unlike a mortgage, a credit card can theoretically remain open and active indefinitely.
+Leo has a credit card with a limit of 3,000, the most that may be owed on it. He has used 1,200. What he repays can be used again. This is revolving credit. There is no last day.
 
-The crucial concept connecting revolving credit to your credit score is **credit utilization** — the percentage of your available revolving credit that you're currently using. If your credit limit is $10,000 and your balance is $3,000, your utilization is 30%. Scoring models treat high utilization (above roughly 30%) as a sign of financial stress, because someone who consistently maxes their cards may be living beyond their means. Importantly, utilization resets every month when your statement is reported — so unlike a late payment that affects your score for years, high utilization damage can be undone quickly by paying down balances.
+Mai and Leo are invented. Here is Mai's sum:
 
-The practical implication is that you should manage these two debt types differently. For installment debt, the discipline is simply paying on time every month — the schedule handles everything else. For revolving debt, the active management is keeping your balance low relative to your limit, ideally paying in full each month to avoid interest entirely. Keeping an old credit card open even if you rarely use it raises your available limit, which improves your utilization ratio — which is why closing a credit card you've paid off can sometimes *hurt* your score rather than help it.
+12 times 107 is 1,284.
+1,284 less 1,200 is 84.
+
+The loan costs Mai 84 dollars.
+
+Leo pays interest of 2% a month, the price of borrowing. He pays 40 each month.
+
+First month: 2% of 1,200 is 24.
+1,200 and 24 less 40 is 1,184.
+
+Only 16 of the 40 made the debt smaller.
+
+Second month: 2% of 1,184 is 23.68.
+Again he pays 40.
+
+At this pace it takes years, though he pays every month. If he paid 107 a month, as Mai does, it would be done in about 13 months.
+
+So is the card bad? No. If he pays the whole bill by the due date, there is usually no interest on purchases at all. The open end is the point: it is handy, and it lets a debt last.
+
+One number belongs to cards: the share of the limit in use.
+
+1,200 of 3,000 is 40%.
+
+Many experts advise staying below 30%. There is no magic line. Lower is usually better for the credit score, and paying on time counts most.
+
+Which form fits? A roof that lasts thirty years suits set payments. A need that comes and goes suits a line that is used and repaid. Sometimes neither fits, and waiting a month costs nothing.
+
+The limit itself is not your money. It is what you may owe.

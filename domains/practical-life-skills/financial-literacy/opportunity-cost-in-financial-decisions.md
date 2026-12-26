@@ -22,59 +22,89 @@ status: validated
 # Opportunity Cost in Financial Decisions
 
 ## Core Idea
-Every financial decision involves choosing one option over others; the opportunity cost is the value of the next-best alternative you forgo. Understanding opportunity cost helps evaluate whether purchases and investments are truly worth their price. This concept is fundamental to rational financial decision-making.
+When you choose one thing, you give up the others. The opportunity cost is the best of those others, the one you would have taken instead. It can be money, time or something you enjoy. Every choice has such a cost, a good choice too; knowing it helps you to choose on purpose.
 
 ## How It's Best Learned
-Compare two concrete scenarios (e.g., spending $5,000 on a vacation vs. investing it at 7% annual return over 30 years) and calculate the difference in outcomes. Reflect on past decisions and identify what you gave up.
+1. Take a choice of an invented person with one sum or one free day.
+2. List three or four things that could be done with it.
+3. Put them into an order for this person.
+4. The first is chosen. The second is the opportunity cost.
+5. Put a number on it if you can: hours times wage, less what it would have cost.
+6. Strike everything that is paid in any case.
+7. Change the person and look whether the order turns.
+
+If you are stuck: Finish the sentence “if I had not done this, I would have ...”
 
 ## Common Misconceptions
-People often only count explicit monetary costs, ignoring what they could have earned or gained otherwise. 'Free' options are rarely truly free if they cost time or preclude other opportunities.
+- “All the other things add up.” Only one of them could have been done.
+- “It is the price.” The price is one part, what you give up is the other.
+- “Free things cost nothing.” They can cost an afternoon.
+- “A cost shows that the choice was wrong.” Good choices have one too.
+- “Money that is already spent counts.” It is the same in both ways.
 
 ## Questions
 
 ```yaml
-- question: "Maria has $3,000 in a savings account earning 2% annually and also carries a $3,000 credit card balance at 22% interest. She keeps the savings 'for emergencies' rather than paying off the debt. What is her approximate net annual opportunity cost of this decision?"
+- question: "Mia can earn 60 dollars with cakes, 45 with lawns or 30 with dogs on one Saturday. She chooses cakes. What is the opportunity cost?"
   type: multiple-choice
   options:
-    - "$0 — maintaining savings is financially responsible regardless of debt"
-    - "$660 — the full interest charged on her credit card balance"
-    - "$600 — the net difference (20% × $3,000) between what the debt costs and what savings earns"
-    - "$60 — the interest earned on her savings account"
+    - "45 dollars"
+    - "30 dollars"
+    - "75 dollars"
+    - "60 dollars"
+  answer: 0
+  explanation: "The best of the others is 45. 75 adds two things that could not both be done. 60 is what she chose."
+
+- question: "Tara's pool pass is paid until June. Today she would rather read. What counts for her choice today?"
+  type: multiple-choice
+  options:
+    - "the price of the pass"
+    - "half the price of the pass"
+    - "what she likes more today"
+    - "how often she went in May"
   answer: 2
-  explanation: "Maria pays 22% on her debt and earns only 2% on savings — a net cost of 20 percentage points on $3,000, or about $600 per year. She is effectively paying $600 annually for the psychological comfort of having cash in savings. This is a direct application of opportunity cost: the alternative she's forgoing (paying down high-interest debt) is worth far more than what she's getting (2% on savings). The 'safe' choice is mathematically costly."
+  explanation: "The pass is paid either way. Only today's swim and today's book can be compared."
 
-- question: "You decide not to spend $200 on concert tickets. Your friend says, 'Great — you saved $200!' What is incomplete about this framing?"
-  type: multiple-choice
-  options:
-    - "Nothing — declining a purchase always produces a saving of that exact amount"
-    - "The $200 is only 'saved' if it's directed toward the best alternative use; not spending is not the same as gaining"
-    - "You should calculate the enjoyment you missed before concluding you made the right choice"
-    - "The framing is incorrect because concert tickets are a form of investment in experience"
-  answer: 1
-  explanation: "Not spending money is not the same as gaining it — you've avoided an explicit cost, but the opportunity cost analysis isn't complete until you account for what the $200 actually does next. If it sits unspent or funds something lower-value, the 'savings' may be smaller than assumed. Opportunity cost always asks: compared to what alternative? The question isn't whether you spent money but whether your choice was the highest-value use of that money."
-
-- question: "If two financial options cost exactly the same amount of money, they have the same opportunity cost."
+- question: "Two things with the same price always have the same opportunity cost."
   type: true-false
   answer: false
-  explanation: "Opportunity cost is not just the explicit monetary cost — it is the value of the best alternative foregone, which includes non-monetary factors: time spent, flexibility lost, skills developed, investment returns compounded over time, and quality of life. Two options priced identically can have very different opportunity costs. For example, two jobs paying the same salary might differ dramatically in opportunity cost if one offers career-building experience and flexible hours while the other does not."
+  explanation: "One may take an hour and the other a week. What you give up is not in the price."
 
-- question: "Opportunity cost applies only to large financial decisions like buying a house or car; everyday small purchases are too minor for it to matter."
+- question: "Opportunity cost only matters for large choices."
   type: true-false
   answer: false
-  explanation: "Opportunity cost applies to every decision, and small recurring costs are especially significant because they compound. $100/month in unused subscriptions is not $100 — it's $100 per month plus its 30-year investment value. The concept matters at every scale; in fact, habitual small decisions often have larger cumulative opportunity costs than one-time large purchases because they repeat indefinitely. The goal is not anxiety about every coffee but conscious awareness of patterns."
+  explanation: "An hour or five dollars can be used only once too. For small things a short thought is enough."
 
-- question: "Why does opportunity cost thinking change the question from 'Can I afford this?' to something more useful, and what is that better question?"
+- question: "The tent is a gift. Why can the camping weekend still cost something?"
   type: short-answer
-  answer: "The question 'Can I afford this?' only asks whether you have enough money to make a purchase — it ignores what else you could do with that money. The better question is: 'Is this the best use of this money compared to every alternative?' or 'Is this worth more to me than the next-best thing I could do with it?' This reframe forces you to evaluate the full set of tradeoffs — explicit costs, foregone returns, time, and non-monetary factors — rather than treating the decision as binary (buy or don't buy)."
-  explanation: "Opportunity cost thinking transforms financial decisions from transactions into trade-offs. Asking 'can I afford it' treats money as a barrier; asking 'is this worth more than what I'm giving up' treats money as a resource that must be allocated wisely. This shift is foundational to rational personal finance."
+  answer: "Because the time could have been used for something else, such as a shift for 80 dollars."
+  explanation: "The price is only one part of the cost."
 ```
 
 ## Explainer
 
-Every financial decision is a fork in the road, and the fork you did not take has a real value. **Opportunity cost** is the value of the best alternative you give up when you choose one option over another. It is not the cost of every option you did not choose — it is specifically the cost of the next-best one. When you spend $1,000 on a vacation, the opportunity cost is not every other thing you could have done with $1,000; it is whatever the single best alternative would have been — perhaps investing it, paying down debt, or building an emergency fund. Honest financial decision-making means asking not just "Can I afford this?" but "Is this worth more to me than the best thing I could otherwise do with this money?"
+Hugo has 120 dollars and one wish too many: a skateboard, a day at the fair and a film course. Each costs 120.
 
-The concept becomes powerful when you apply a time dimension. $5,000 spent today is not $5,000 — it is $5,000 plus all the growth that money would have earned over time. At 7% average annual return, $5,000 becomes approximately $75,000 in 40 years. This does not mean you should never spend money on experiences or goods — it means you should make that trade-off consciously. The person who spends $100/month on subscriptions they barely use has not spent $100; they have spent $100 plus its 30-year compounded value. Framing decisions this way is not about deprivation — it is about clarity.
+He takes the skateboard. What did it cost? “120 dollars,” says the receipt. “The film course,” says Hugo, because that is what he would have done otherwise.
 
-Opportunity cost also applies to debt. When you carry a credit card balance at 20% interest, every dollar you hold in a savings account earning 2% has an opportunity cost of 18 percentage points — you are effectively paying 18% annually to maintain that cash balance instead of paying down the debt. The "obvious" move of keeping cash in savings while carrying high-interest debt feels safe but is mathematically costly. Recognizing this is a direct application of opportunity cost thinking.
+This is the opportunity cost: the best other thing that you give up. It is not the fair as well, since the money was there only once.
 
-Finally, opportunity cost applies to time and decisions that are not purely monetary. Taking a lower-paying job that comes with flexible hours, remote work, or skill development may have a lower explicit salary but a lower opportunity cost when you account for what you gain. Financial literacy includes building the habit of surfacing the full picture — explicit costs, foregone returns, and non-monetary tradeoffs — before committing to a path. You will not always choose the highest-return option, and you should not, but you should choose deliberately.
+Here is another case. On Saturday there is a game, and the ticket is 15 dollars. To go, he gives up 4 hours of work at 14 dollars. The bus to work would have cost 6.
+
+4 times 14 is 56.
+56 less 6 is 50.
+15 plus 50 is 65.
+
+So the afternoon costs him 65 dollars in all. That does not mean he should stay away. The game with friends may well be worth 65. Now he knows what is being paid.
+
+Here are three traps:
+
+1. Adding up all that was not chosen.
+2. Counting what is paid in any case. A phone plan costs the same, game or no game.
+3. Thinking that free things cost nothing. A free game can eat a weekend.
+
+Time is used once, land is used once, and so is a classroom. Towns and schools have opportunity costs too.
+
+Two people with the same choice can have different costs, because they would have done different things.
+
+A cost is no blame. Every choice has one.

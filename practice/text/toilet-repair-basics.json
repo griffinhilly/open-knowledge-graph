@@ -1,0 +1,207 @@
+{
+ "title": "Toilet repair basics",
+ "intro": "You are learning how a toilet works and how to trace a fault to one place. You also learn who mends it.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "which-seal": {
+   "title": "Where is the fault?",
+   "about": "This checks that you can trace a sign to the flapper, the fill valve or the floor seal."
+  },
+  "what-does-it-prove": {
+   "title": "What does it prove?",
+   "about": "This checks that you can say what a sign or a test shows, and what comes next."
+  },
+  "one-flush": {
+   "title": "Step by step",
+   "about": "This checks that you can put a flush, a test and a repair in order."
+  },
+  "the-repair-note": {
+   "title": "Write the repair note",
+   "materials": "Paper and a pencil.",
+   "setup": "These are somebody’s findings:\n{found}",
+   "say": "Write a note of four lines for a landlord or a plumber. Say what was seen and when. Say what was tested and what is not known yet.\nThen compare with this reading:\n{reading}\nCross out each word in your note that claims more than the findings show.",
+   "watch": [
+    {
+     "see": "If your note has times and counts:",
+     "means": "A stranger can check it.",
+     "next": "Add the date."
+    },
+    {
+     "see": "If you wrote a cause as if it were seen:",
+     "means": "A cause is a guess until a test shows it.",
+     "next": "Write “likely” and name the test."
+    },
+    {
+     "see": "If you left out what is not known:",
+     "means": "The reader will think that everything was checked.",
+     "next": "Add one line: “Not checked: ...”."
+    },
+    {
+     "see": "If you wrote “fix it now!” only:",
+     "means": "It says that you mind, not what is wrong.",
+     "next": "Begin with what you saw."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. In a real bathroom a grown-up lifts the lid, handles the dye and does the repair.",
+   "values": {
+    "the tank tops itself up at 7:05, 7:35 and 8:05 in the evening; no dye test was done": "The tank tops itself up at 7:05, 7:35 and 8:05 in the evening; no dye test was done.",
+    "every 30 minutes it refills. Water is lost somewhere, most likely past the flapper. Not tested yet": "Every 30 minutes it refills. Water is lost somewhere, most likely past the flapper. Not tested yet.",
+    "a puddle at the foot after three flushes out of three; tank, hose and valve were dry to a paper towel": "A puddle at the foot after three flushes out of three; tank, hose and valve were dry to a paper towel.",
+    "it leaks at the floor seal when the bowl empties. Nobody knows how wet the floor below is": "It leaks at the floor seal when the bowl empties. Nobody knows how wet the floor below is.",
+    "a whistle for four minutes after each flush, then silence; dye test clear": "A whistle for four minutes after each flush, then silence; dye test clear.",
+    "the refill is slow and loud, so the fill valve is the likely part. The flapper seals": "The refill is slow and loud, so the fill valve is the likely part. The flapper seals.",
+    "the toilet rocks; no water to be seen; the ceiling below has a fresh yellow ring": "The toilet rocks; no water to be seen; the ceiling below has a fresh yellow ring.",
+    "it is loose, and water may already get out below. That is urgent. Where the water runs is not known": "It is loose, and water may already get out below. That is urgent. Where the water runs is not known."
+   }
+  }
+ },
+ "lines": {
+  "seal": "A sign from a bathroom. Where is the fault most likely? Tap one. Then tap the check mark.",
+  "seal.f": "The flapper is the rubber disk that closes the hole between tank and bowl.",
+  "seal.v": "The fill valve lets water into the tank, and the float tells it when to stop.",
+  "seal.r": "A ring seals the toilet to the drain pipe in the floor.",
+  "seal.w1": "The only way for the dye is past the rubber disk.",
+  "seal.w2": "The tank empties slowly past the disk, and the fill valve only answers.",
+  "seal.w3": "The disk cannot lie flat, so water slips by.",
+  "seal.w4": "A bent disk leaves a gap in the seal.",
+  "seal.w5": "No water came in, so it went out into the bowl.",
+  "seal.w6": "The disk lies on scale and not on the rim, so it does not seal.",
+  "seal.w7": "A short chain never lets the disk close.",
+  "seal.w8": "Pressing closes the gap, so the gap was the fault.",
+  "seal.w9": "Old rubber no longer fits the rim. EPA says to change it at least every five years.",
+  "seal.w10": "The water is too low to go over the tube, so it passes the disk.",
+  "seal.w11": "The refill does not stop at the mark.",
+  "seal.w12": "The float tells the valve to stop too late.",
+  "seal.w13": "The inlet lets through too little water.",
+  "seal.w14": "The raised float closes the valve, so the float or valve is at fault.",
+  "seal.w15": "The noise comes when water passes the inlet.",
+  "seal.w16": "A low float says “not full yet”, so the water keeps coming.",
+  "seal.w17": "Water waits at the toilet, but the valve lets none in.",
+  "seal.w18": "The ball rises too far before the valve closes.",
+  "seal.w19": "Grit narrows the way in.",
+  "seal.w20": "The valve closes too late.",
+  "seal.w21": "The bolts are loose or the floor has given way, and rocking wears out the ring.",
+  "seal.w22": "Flush water leaves on its way to the drain.",
+  "seal.w23": "Water gets out between toilet and drain pipe.",
+  "seal.w24": "The ring also keeps sewer gas in the pipe.",
+  "seal.w25": "Water has reached the wood for a long time; a plumber and a carpenter look.",
+  "seal.w26": "They hold the toilet down on its ring.",
+  "seal.w27": "The water comes from below the toilet.",
+  "seal.w28": "The bolt no longer holds the toilet to the floor.",
+  "seal.w29": "A toilet that moves breaks its ring.",
+  "seal.w30": "It leaks where the bowl meets the drain.",
+  "prove.i1": "What does it prove? Tap one. Then tap the check mark.",
+  "prove.i1.why": "Blue water moved from tank to bowl; the ring and the refill were not tested.",
+  "prove.i2": "What follows? Tap one. Then tap the check mark.",
+  "prove.i2.why": "The test clears the flapper only; the wet foot is a sign of its own.",
+  "prove.i3": "What does the test show? Tap one. Then tap the check mark.",
+  "prove.i3.why": "The flush itself carried the dye down; the test needs 10 minutes with no flush.",
+  "prove.i4": "What did Omar leave out? Tap one. Then tap the check mark.",
+  "prove.i4.why": "EPA: a worn flapper can leak thousands of gallons a year without a sound.",
+  "prove.i5": "How much is that in 30 days? Tap one. Then tap the check mark.",
+  "prove.i5.why": "20 × 30 = 600.",
+  "prove.i6": "How much in one day and night? Tap one. Then tap the check mark.",
+  "prove.i6.why": "2 × 24 = 48.",
+  "prove.i7": "What is a good next step? Tap one. Then tap the check mark.",
+  "prove.i7.why": "A toilet is heavy and can crack into sharp pieces; the drain below holds sewer gas.",
+  "prove.i8": "What comes before the tank is opened up and emptied? Tap one. Then tap the check mark.",
+  "prove.i8.why": "With the water shut, the tank stays empty after the flush.",
+  "prove.i9": "What does a sensible grown-up do? Tap one. Then tap the check mark.",
+  "prove.i9.why": "An old valve can break off, and then only the main valve stops the water.",
+  "prove.i10": "Which one fits? Tap one. Then tap the check mark.",
+  "prove.i10.why": "EPA advises to bring the old one, or a picture, to the store.",
+  "prove.i11": "What went wrong? Tap one. Then tap the check mark.",
+  "prove.i11.why": "Grit under the disk makes a leak that wastes more than the brick saved.",
+  "prove.i12": "What was the mistake? Tap one. Then tap the check mark.",
+  "prove.i12.why": "The refill was an answer to a leak past the flapper; ten minutes of test would have shown it.",
+  "prove.i13": "What helps most? Tap one. Then tap the check mark.",
+  "prove.i13.why": "In a rented home the owner has the repair done; a clear note speeds it up.",
+  "prove.i14": "What must not happen now? Tap one. Then tap the check mark.",
+  "prove.i14.why": "Another tank of water has nowhere to go but the floor.",
+  "prove.i15": "What do you do? Tap one. Then tap the check mark.",
+  "prove.i15.why": "Nobody steps into water that has reached a cord; the power company cuts the power.",
+  "prove.i16": "Which line explains the extra? Tap one. Then tap the check mark.",
+  "prove.i16.why": "The flange is the collar in the floor; nobody could see it until the toilet was off.",
+  "prove.i17": "Which step was wrong? Tap one. Then tap the check mark.",
+  "prove.i17.why": "A leak runs from tank to bowl, never uphill, so this test shows nothing.",
+  "prove.i18": "What is a fair reading? Tap one. Then tap the check mark.",
+  "prove.i18.why": "The bill says that something may leak, not what.",
+  "prove.i19": "What else could it be? Tap one. Then tap the check mark.",
+  "prove.i19.why": "Dry the tank, lay paper at the foot and flush. The place that gets wet first tells you.",
+  "prove.i20": "Which case proves that wrong? Tap one. Then tap the check mark.",
+  "prove.i20.why": "One silent leak is enough to break the rule.",
+  "prove.i21": "Why does it spoil the dye test? Tap one. Then tap the check mark.",
+  "prove.i21.why": "The test needs clear water in the bowl. A grown-up takes the tablet out, waits and starts again.",
+  "prove.i22": "When has the part paid for itself? Tap one. Then tap the check mark.",
+  "prove.i22.why": "After one month 6 dollars are saved, after two months 12, which is more than 8.",
+  "prove.i23": "What may the gap be for? Tap one. Then tap the check mark.",
+  "prove.i23.why": "A leak that is sealed in would rot the floor unseen; local rules differ.",
+  "prove.i24": "What is the danger? Tap one. Then tap the check mark.",
+  "prove.i24.why": "The lid is heavy and brittle; a grown-up lays it flat on a towel on the floor.",
+  "order1": "What happens from the push on the handle to the full tank? Tap them in order. Then tap the check mark.",
+  "order1.why": "Each step sets off the next; the refill can only gain height once the disk has closed.",
+  "order2": "A dye test, from start to end. Tap them in order. Then tap the check mark.",
+  "order2.why": "The wait stands between dye and look; without it the test shows nothing.",
+  "order3": "A grown-up changes the flapper. Tap them in order. Then tap the check mark.",
+  "order3.why": "Water off before the tank is emptied, and the proof at the end.",
+  "order4": "From sign to repair. Tap them in order. Then tap the check mark.",
+  "order4.why": "Test before you buy, and test again after the repair."
+ }
+}

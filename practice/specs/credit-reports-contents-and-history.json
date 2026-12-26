@@ -1,0 +1,1364 @@
+{
+ "topic": "credit-reports-contents-and-history",
+ "learner": "self",
+ "understand": {
+  "what": "a credit report is a record of how a person has borrowed and paid back; private companies called credit bureaus keep it",
+  "in": "in it: who you are, accounts with limits, balances and payments, debts sent to collectors, bankruptcies, who has looked",
+  "out": "not in it: income, savings, faith, and usually no score",
+  "three": "in the US three bureaus, Equifax, Experian and TransUnion; the three can differ",
+  "look": "your own look, or an employer's, does not lower the score; a lender's look after you ask for credit can, a little",
+  "long": "most bad marks may stay up to 7 years, a bankruptcy up to 10",
+  "free": "free once a week at AnnualCreditReport.com (2026); errors may be disputed for free",
+  "not": "a report shows payments, not what somebody is worth or why a payment was late"
+ },
+ "can": {
+  "inside": {
+   "claim": "recognize",
+   "does": "says what stands in a report"
+  },
+  "look": {
+   "claim": "recognize",
+   "does": "tells hard from soft inquiries"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads an invented report and finds errors"
+  },
+  "years": {
+   "claim": "produce",
+   "does": "works out when a mark may drop out"
+  },
+  "letter": {
+   "claim": "transfer",
+   "does": "writes a dispute for an invented error"
+  }
+ },
+ "errors": {
+  "whichsection-as-p": {
+   "looks": "puts something else under \"who the person is\"",
+   "suggests": "may take all facts about a person for this part",
+   "next": "would it help to find the right person?"
+  },
+  "whichsection-as-a": {
+   "looks": "puts something else under \"accounts and payments\"",
+   "suggests": "may look for each payment in life here",
+   "next": "was it borrowed?"
+  },
+  "whichsection-as-i": {
+   "looks": "puts something else under \"who has looked (inquiries)\"",
+   "suggests": "may see a look into the report where nobody looked",
+   "next": "did somebody ask to see the report?"
+  },
+  "whichsection-as-n": {
+   "looks": "puts something else under \"not in the report\"",
+   "suggests": "may think that the report holds less than it does",
+   "next": "is it about borrowing, about the person, or about who looked?"
+  },
+  "hardlookorsoft-as-h": {
+   "looks": "puts something else under \"a hard inquiry: it can lower the score a little\"",
+   "suggests": "may think that each look hurts",
+   "next": "did the person ask for credit?"
+  },
+  "hardlookorsoft-as-s": {
+   "looks": "puts something else under \"a soft inquiry: it does not touch the score\"",
+   "suggests": "may think that no look counts",
+   "next": "who looks, and why?"
+  },
+  "hardlookorsoft-as-n": {
+   "looks": "puts something else under \"no look at the report at all\"",
+   "suggests": "may think that nobody looks here",
+   "next": "does anybody need to know about old debts here?"
+  },
+  "wrong-start": {
+   "looks": "counts from another date",
+   "suggests": "may have taken the wrong date",
+   "next": "begin with the date of the late payment"
+  },
+  "bankruptcy-for-late": {
+   "looks": "takes 10 years for 7 or 7 for 10",
+   "suggests": "may have mixed up the two rules",
+   "next": "most marks 7, a bankruptcy 10"
+  },
+  "one-off-year": {
+   "looks": "one year off",
+   "suggests": "may be one year off in counting",
+   "next": "start with the year after"
+  },
+  "report-is-the-score": {
+   "looks": "takes the report for the score",
+   "suggests": "they are often named together",
+   "next": "the report is the list; the score is a number made from it"
+  },
+  "knows-the-reason": {
+   "looks": "reads a reason into a date",
+   "suggests": "may fill the gap with a guess",
+   "next": "what does the line say, and what not?"
+  },
+  "error-overlooked": {
+   "looks": "passes over a contradiction",
+   "suggests": "may read only the names",
+   "next": "compare dates, limits and addresses"
+  },
+  "cannot-be-changed": {
+   "looks": "thinks that nothing can be done",
+   "suggests": "may think a printed list is final",
+   "next": "errors can be disputed for free"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-section",
+   "can": "inside",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichsection",
+    "groups": {
+     "p": "who the person is",
+     "a": "accounts and payments",
+     "i": "who has looked (inquiries)",
+     "n": "not in the report"
+    },
+    "items": [
+     {
+      "t": "the birth date",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "the name, and a former name",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "the street where she lived in 2021",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a phone number",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "the social security number",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "an old address in another state",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a second way of spelling her name",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "the address where he has lived since May",
+      "g": "p",
+      "e": {
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a card with a limit of 2,000 dollars and 300 owed",
+      "g": "a",
+      "e": {
+       "p": "whichsection-as-p",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "the car loan, opened in May 2024",
+      "g": "a",
+      "e": {
+       "p": "whichsection-as-p",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a payment that came 30 days late",
+      "g": "a",
+      "e": {
+       "p": "whichsection-as-p",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a student loan that has been paid off",
+      "g": "a",
+      "e": {
+       "p": "whichsection-as-p",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "the month in which the store card was closed",
+      "g": "a",
+      "e": {
+       "p": "whichsection-as-p",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "how much of the loan is still owed",
+      "g": "a",
+      "e": {
+       "p": "whichsection-as-p",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a home loan with no late payment in six years",
+      "g": "a",
+      "e": {
+       "p": "whichsection-as-p",
+       "i": "whichsection-as-i",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a bank asked for the report on March 3, after a request for a card",
+      "g": "i",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a car dealer's lender looked at it in June",
+      "g": "i",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "the person looked at it on Sunday",
+      "g": "i",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "an insurance company checked an old customer",
+      "g": "i",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a landlord asked for it before renting out the apartment",
+      "g": "i",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "an employer looked at it, with written permission",
+      "g": "i",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "a phone company asked for the report in April, before a new contract",
+      "g": "i",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "n": "whichsection-as-n"
+      }
+     },
+     {
+      "t": "how much money lies in the savings account",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     },
+     {
+      "t": "the wage",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     },
+     {
+      "t": "which church somebody goes to",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     },
+     {
+      "t": "what was bought at the grocery store",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     },
+     {
+      "t": "the grades from school",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     },
+     {
+      "t": "how healthy somebody is",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     },
+     {
+      "t": "how many hours somebody works each week",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     },
+     {
+      "t": "what somebody paid for concert tickets in cash",
+      "g": "n",
+      "e": {
+       "p": "whichsection-as-p",
+       "a": "whichsection-as-a",
+       "i": "whichsection-as-i"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hard-look-or-soft-look",
+   "can": "look",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hardlookorsoft",
+    "groups": {
+     "h": "a hard inquiry: it can lower the score a little",
+     "s": "a soft inquiry: it does not touch the score",
+     "n": "no look at the report at all"
+    },
+    "items": [
+     {
+      "t": "Lin asks for a new credit card, and the bank checks.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "A couple wants a home loan; the lender asks for their reports.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Raul wants to buy a car in monthly payments; the lender looks.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "A student asks for a private loan, and the lender checks the report.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "A shop offers its own credit card; Mia signs the request.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Pat asks the bank for a loan for a new roof.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Theo asks a second lender for a card, the week after the first.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Ana wants a personal loan of 2,000 dollars and sends the request.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Kim asks for a loan to buy a boat, and the lender looks.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Omar signs a request for a line of credit; the bank checks him.",
+      "g": "h",
+      "e": {
+       "s": "hardlookorsoft-as-s",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Lin reads her own report on Sunday.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "An employer looks at it, after Raul has agreed.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "A bank sorts people for an advertisement by mail.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "The card company looks again at a customer it already has.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Mia looks at all three of her reports in one week.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "An insurance company checks a customer it already insures.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Theo gets a letter: “You may be chosen for our card!” He asked for nothing.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Before asking for a loan, Pat checks her own report for errors.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "A lender sends Kim an offer she never asked for, after a quick look at its list.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Omar gets his free report and reads it line by line.",
+      "g": "s",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "n": "hardlookorsoft-as-n"
+      }
+     },
+     {
+      "t": "Ana pays for bread with cash.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Raul counts the coins in his jar.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Lin gives her sister 10 dollars.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Theo works out a budget.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Mia changes the color of her bank card.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Pat buys a bus ticket at the machine.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Lin puts 40 dollars into her savings account.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Raul borrows a book from the library.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Kim trades a scarf for a hat at a swap table.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     },
+     {
+      "t": "Omar pays back 5 dollars to a classmate.",
+      "g": "n",
+      "e": {
+       "h": "hardlookorsoft-as-h",
+       "s": "hardlookorsoft-as-s"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "when-may-it-drop-out",
+   "can": "years",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whenmayitdropo",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The account was opened in 2020. A debt was sent to a collector, and the first missed payment was in March 2022. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2029",
+      "no": {
+       "2027": "wrong-start",
+       "2028": "one-off-year"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The account was opened in 2023. A payment was missed in April 2025. In general 7 years is the longest it may stay.",
+      "a": "2032",
+      "no": {
+       "2030": "wrong-start",
+       "2033": "one-off-year"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The account was opened in 2019. A payment was missed in July 2025. In general 7 years is the longest it may stay.",
+      "a": "2032",
+      "no": {
+       "2035": "bankruptcy-for-late",
+       "2033": "one-off-year"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The account was opened in 2011. A payment was missed in April 2017. In general 7 years is the longest it may stay.",
+      "a": "2024",
+      "no": {
+       "2025": "one-off-year",
+       "2023": "one-off-year"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The account was opened in 2023. A bankruptcy was filed in May 2026. In general 10 years is the longest it may stay.",
+      "a": "2036",
+      "no": {
+       "2033": "wrong-start",
+       "2035": "one-off-year"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The account was opened in 2020. A bankruptcy was filed in February 2022. In general 10 years is the longest it may stay.",
+      "a": "2032",
+      "no": {
+       "2033": "one-off-year",
+       "2031": "one-off-year"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The account was opened in 2017. A bankruptcy was filed in August 2022. In general 10 years is the longest it may stay.",
+      "a": "2032",
+      "no": {
+       "2029": "bankruptcy-for-late",
+       "2033": "one-off-year"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The account was opened in 2012. A debt was sent to a collector, and the first missed payment was in October 2018. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2025",
+      "no": {
+       "2028": "bankruptcy-for-late",
+       "2024": "one-off-year"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The account was opened in 2015. A debt was sent to a collector, and the first missed payment was in September 2018. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2025",
+      "no": {
+       "2026": "one-off-year",
+       "2024": "one-off-year"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The account was opened in 2014. A bankruptcy was filed in September 2018. In general 10 years is the longest it may stay.",
+      "a": "2028",
+      "no": {
+       "2024": "wrong-start",
+       "2025": "bankruptcy-for-late"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The account was opened in 2013. A debt was sent to a collector, and the first missed payment was in February 2018. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2025",
+      "no": {
+       "2028": "bankruptcy-for-late",
+       "2026": "one-off-year"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The account was opened in 2022. A debt was sent to a collector, and the first missed payment was in November 2026. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2033",
+      "no": {
+       "2036": "bankruptcy-for-late",
+       "2032": "one-off-year"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The account was opened in 2020. A bankruptcy was filed in March 2022. In general 10 years is the longest it may stay.",
+      "a": "2032",
+      "no": {
+       "2030": "wrong-start",
+       "2031": "one-off-year"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The account was opened in 2015. A debt was sent to a collector, and the first missed payment was in July 2020. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2027",
+      "no": {
+       "2028": "one-off-year",
+       "2026": "one-off-year"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The account was opened in 2015. A bankruptcy was filed in July 2019. In general 10 years is the longest it may stay.",
+      "a": "2029",
+      "no": {
+       "2025": "wrong-start",
+       "2026": "bankruptcy-for-late"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The account was opened in 2017. A payment was missed in March 2020. In general 7 years is the longest it may stay.",
+      "a": "2027",
+      "no": {
+       "2024": "wrong-start",
+       "2026": "one-off-year"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The account was opened in 2022. A debt was sent to a collector, and the first missed payment was in March 2026. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2033",
+      "no": {
+       "2034": "one-off-year",
+       "2032": "one-off-year"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The account was opened in 2023. A debt was sent to a collector, and the first missed payment was in October 2026. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2033",
+      "no": {
+       "2036": "bankruptcy-for-late",
+       "2034": "one-off-year"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The account was opened in 2021. A debt was sent to a collector, and the first missed payment was in July 2023. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2030",
+      "no": {
+       "2028": "wrong-start",
+       "2031": "one-off-year"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The account was opened in 2018. A payment was missed in August 2020. In general 7 years is the longest it may stay.",
+      "a": "2027",
+      "no": {
+       "2025": "wrong-start",
+       "2028": "one-off-year"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The account was opened in 2024. A bankruptcy was filed in March 2026. In general 10 years is the longest it may stay.",
+      "a": "2036",
+      "no": {
+       "2034": "wrong-start",
+       "2037": "one-off-year"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The account was opened in 2022. A payment was missed in July 2026. In general 7 years is the longest it may stay.",
+      "a": "2033",
+      "no": {
+       "2036": "bankruptcy-for-late",
+       "2034": "one-off-year"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The account was opened in 2013. A debt was sent to a collector, and the first missed payment was in August 2018. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2025",
+      "no": {
+       "2020": "wrong-start",
+       "2026": "one-off-year"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The account was opened in 2017. A debt was sent to a collector, and the first missed payment was in December 2022. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2029",
+      "no": {
+       "2024": "wrong-start",
+       "2028": "one-off-year"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The account was opened in 2017. A bankruptcy was filed in December 2019. In general 10 years is the longest it may stay.",
+      "a": "2029",
+      "no": {
+       "2026": "bankruptcy-for-late",
+       "2030": "one-off-year"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The account was opened in 2021. A payment was missed in June 2025. In general 7 years is the longest it may stay.",
+      "a": "2032",
+      "no": {
+       "2033": "one-off-year",
+       "2031": "one-off-year"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The account was opened in 2021. A payment was missed in April 2026. In general 7 years is the longest it may stay.",
+      "a": "2033",
+      "no": {
+       "2028": "wrong-start",
+       "2036": "bankruptcy-for-late"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The account was opened in 2020. A payment was missed in December 2022. In general 7 years is the longest it may stay.",
+      "a": "2029",
+      "no": {
+       "2032": "bankruptcy-for-late",
+       "2028": "one-off-year"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The account was opened in 2020. A debt was sent to a collector, and the first missed payment was in December 2024. Count 7 years from that date. (The law allows up to 180 days more.)",
+      "a": "2031",
+      "no": {
+       "2027": "wrong-start",
+       "2030": "one-off-year"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The account was opened in 2015. A payment was missed in June 2020. In general 7 years is the longest it may stay.",
+      "a": "2027",
+      "no": {
+       "2030": "bankruptcy-for-late",
+       "2028": "one-off-year"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-an-invented-report",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "readaninvented",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Loan: opened in 2024, first payment in 2022.",
+      "a": "the two dates",
+      "no": {
+       "the two names": "error-overlooked",
+       "the two sums": "error-overlooked"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Three looks by car lenders in one week.",
+      "a": "One person compared offers.",
+      "no": {
+       "Somebody bought three cars.": "knows-the-reason",
+       "The report was printed badly.": "error-overlooked"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Closed at the request of the customer.”",
+      "a": "No, it only says who closed it.",
+      "no": {
+       "Yes, closing is a punishment.": "knows-the-reason",
+       "Yes, the customer owed money.": "knows-the-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An error was disputed. The bureau answers: “Checked, and it stays.” The proof is clear.",
+      "a": "ask the lender, and add a statement",
+      "no": {
+       "nothing more, the answer is final": "cannot-be-changed",
+       "pay a company to have it erased": "cannot-be-changed"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Card, opened May 2023, closed April 2022.",
+      "a": "It was closed before it was opened.",
+      "no": {
+       "It is a card and not a loan.": "error-overlooked",
+       "Nothing, both are dates.": "error-overlooked"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Card, limit 1,000, owed 250.",
+      "a": "25%",
+      "no": {
+       "75%": "error-overlooked",
+       "250%": "error-overlooked"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Bureau A shows a loan. Bureau B does not.",
+      "a": "The lender does not report to all bureaus.",
+      "no": {
+       "Bureau B has lost all of its loans.": "error-overlooked",
+       "The loan is not real, so it can be ignored.": "error-overlooked"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“30 days late in June 2024.”",
+      "a": "nothing",
+      "no": {
+       "that the person did not care": "knows-the-reason",
+       "that the person had no money": "knows-the-reason"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A loan is listed twice, with the same number and the same sum.",
+      "a": "how much is owed",
+      "no": {
+       "where the person lives": "error-overlooked",
+       "how old the person is": "error-overlooked"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Under addresses stands a town where Ivo has never been.",
+      "a": "a mix-up, or somebody using his name",
+      "no": {
+       "a vacation, or bad weather": "error-overlooked",
+       "none, the bureau is always right": "cannot-be-changed"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The report shows no number between 300 and 850.",
+      "a": "No, the score is something else.",
+      "no": {
+       "Yes, page one is missing.": "report-is-the-score",
+       "Yes, the score stands on each line.": "report-is-the-score"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two sites show Kim 702 and 688 on the same day.",
+      "a": "There are several scores.",
+      "no": {
+       "One of the sites has invented it.": "report-is-the-score",
+       "Kim has lost 14 dollars.": "report-is-the-score"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Loan, first sum 9,000, owed 0, “paid off 2025.”",
+      "a": "No, it shows that it was paid.",
+      "no": {
+       "Yes, paid loans must vanish.": "cannot-be-changed",
+       "Yes, 0 is a bad mark.": "error-overlooked"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An unknown card, opened last month, 900 owed.",
+      "a": "tell the lender and the bureaus",
+      "no": {
+       "pay the 900, so that it is quiet": "cannot-be-changed",
+       "wait whether it grows": "error-overlooked"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A company writes: “For 400 dollars we erase every bad mark.”",
+      "a": "True marks cannot be erased for money.",
+      "no": {
+       "It costs 400 everywhere.": "cannot-be-changed",
+       "Only companies may dispute errors.": "cannot-be-changed"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Income is not in the report.",
+      "a": "whether the person can pay today",
+      "no": {
+       "whether the person paid last year": "error-overlooked",
+       "whether a loan was opened": "error-overlooked"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Four late payments in 2021, none since.",
+      "a": "There has been no late one since 2021.",
+      "no": {
+       "The person is careless.": "knows-the-reason",
+       "The person is rich now.": "knows-the-reason"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Nineteen-year-old Sol has an empty report.",
+      "a": "Sol has not borrowed yet.",
+      "no": {
+       "Sol has bad credit.": "knows-the-reason",
+       "Sol has been forgotten and is in trouble.": "error-overlooked"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Balance 1,200” on the report of May 1. On April 28 Uma paid 700.",
+      "a": "The report is a few weeks behind.",
+      "no": {
+       "The 700 are lost.": "error-overlooked",
+       "Uma cannot add.": "knows-the-reason"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A father and a son have the same name. The son's report shows the father's home loan.",
+      "a": "Two people were mixed up.",
+      "no": {
+       "The son must pay it now.": "cannot-be-changed",
+       "Homes pass to sons by report.": "cannot-be-changed"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Somebody looks at a report and says: “This is a good person.”",
+      "a": "bills that were paid on time",
+      "no": {
+       "kindness": "knows-the-reason",
+       "honesty in all things": "knows-the-reason"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Limit 500, owed 640.",
+      "a": "More is owed than the limit.",
+      "no": {
+       "140 dollars are left to use.": "error-overlooked",
+       "The limit was not reached.": "error-overlooked"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A collector's line has no date.",
+      "a": "Nobody can tell when it must go.",
+      "no": {
+       "It does not; dates are decoration.": "error-overlooked",
+       "It means that it is brand new.": "knows-the-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Rent was always paid on time. It stands nowhere in Bea's report.",
+      "a": "Many landlords do not report it.",
+      "no": {
+       "Paying rent on time is a bad mark.": "knows-the-reason",
+       "She did not pay it in fact.": "knows-the-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-the-dispute",
+   "can": "letter",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "Vera Holm, invented: a payment in March is marked late; her statement shows that it arrived on time",
+      "k": "names the account, says what is wrong, adds a copy of the statement, asks for a correction"
+     },
+     {
+      "e": "Sam Oyo, invented: a loan stands there that belongs to a man with the same name",
+      "k": "says that it is another person, adds proof of his own birth date by a safe way, asks to take it out"
+     },
+     {
+      "e": "Lou Marsh, invented: a card that was paid off in 2024 shows 480 dollars as owed",
+      "k": "adds the letter of the lender with balance zero, asks for a correction"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "an invented error: {e}",
+   "ask": "write a letter of at most 90 words to the bureau | first line: what is wrong and where | second: how you know it | third: what should be done | list the copies you add; originals stay at home | read it as somebody who gets 200 letters a day: is the point clear after five seconds? | compare: {k}",
+   "watch": [
+    {
+     "see": "the letter begins with how unfair it is",
+     "means": "that is understandable, but the reader looks for the line",
+     "next": "put the account and the error first"
+    },
+    {
+     "see": "you claim it without a paper",
+     "means": "then it is word against word",
+     "next": "which paper would show it?"
+    },
+    {
+     "see": "you ask to take out a true mark",
+     "means": "that is not an error",
+     "next": "write only what is wrong"
+    },
+    {
+     "see": "it has more than 90 words",
+     "means": "the point gets lost",
+     "next": "strike one sentence in three"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home | in the invented letter write “account ending in 0000”"
+  }
+ ],
+ "left_out": {
+  "how a score is worked out": "credit-scores-and-reports",
+  "freeze and alerts": "identity-theft-and-financial-security-protection",
+  "how much of a limit to use": "revolving-vs-installment-credit"
+ },
+ "sources": [
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-report-en-309/",
+  "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-inquiry-en-1317/",
+  "https://www.consumerfinance.gov/ask-cfpb/how-long-does-information-stay-on-my-credit-report-en-323/",
+  "https://consumer.ftc.gov/articles/free-credit-reports",
+  "https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-credit-report-and-a-credit-score-en-2069/"
+ ],
+ "lines": {
+  "whichsection": "where in a US credit report does this stand, if at all?",
+  "whichsection.p": "it serves to tell people apart",
+  "whichsection.a": "it is about credit, its limit or balance, and how it was paid",
+  "whichsection.i": "it lists who asked for the report, and when",
+  "whichsection.n": "the report does not hold it",
+  "hardlookorsoft": "what kind of look is it?",
+  "hardlookorsoft.h": "the person has asked for new credit, and a lender looks",
+  "hardlookorsoft.s": "nobody decides about new credit that the person asked for",
+  "hardlookorsoft.n": "nobody opens the credit report for this",
+  "whenmayitdropo.i1": "In March of which year is that time over?",
+  "whenmayitdropo.i1.why": "2022 and 7 years is 2029",
+  "whenmayitdropo.i2": "In April of which year is that time over?",
+  "whenmayitdropo.i2.why": "2025 and 7 years is 2032",
+  "whenmayitdropo.i3": "In July of which year is that time over?",
+  "whenmayitdropo.i3.why": "2025 and 7 years is 2032",
+  "whenmayitdropo.i4": "In April of which year is that time over?",
+  "whenmayitdropo.i4.why": "2017 and 7 years is 2024",
+  "whenmayitdropo.i5": "In May of which year is that time over?",
+  "whenmayitdropo.i5.why": "2026 and 10 years is 2036",
+  "whenmayitdropo.i6": "In February of which year is that time over?",
+  "whenmayitdropo.i6.why": "2022 and 10 years is 2032",
+  "whenmayitdropo.i7": "In August of which year is that time over?",
+  "whenmayitdropo.i7.why": "2022 and 10 years is 2032",
+  "whenmayitdropo.i8": "In October of which year is that time over?",
+  "whenmayitdropo.i8.why": "2018 and 7 years is 2025",
+  "whenmayitdropo.i9": "In September of which year is that time over?",
+  "whenmayitdropo.i9.why": "2018 and 7 years is 2025",
+  "whenmayitdropo.i10": "In September of which year is that time over?",
+  "whenmayitdropo.i10.why": "2018 and 10 years is 2028",
+  "whenmayitdropo.i11": "In February of which year is that time over?",
+  "whenmayitdropo.i11.why": "2018 and 7 years is 2025",
+  "whenmayitdropo.i12": "In November of which year is that time over?",
+  "whenmayitdropo.i12.why": "2026 and 7 years is 2033",
+  "whenmayitdropo.i13": "In March of which year is that time over?",
+  "whenmayitdropo.i13.why": "2022 and 10 years is 2032",
+  "whenmayitdropo.i14": "In July of which year is that time over?",
+  "whenmayitdropo.i14.why": "2020 and 7 years is 2027",
+  "whenmayitdropo.i15": "In July of which year is that time over?",
+  "whenmayitdropo.i15.why": "2019 and 10 years is 2029",
+  "whenmayitdropo.i16": "In March of which year is that time over?",
+  "whenmayitdropo.i16.why": "2020 and 7 years is 2027",
+  "whenmayitdropo.i17": "In March of which year is that time over?",
+  "whenmayitdropo.i17.why": "2026 and 7 years is 2033",
+  "whenmayitdropo.i18": "In October of which year is that time over?",
+  "whenmayitdropo.i18.why": "2026 and 7 years is 2033",
+  "whenmayitdropo.i19": "In July of which year is that time over?",
+  "whenmayitdropo.i19.why": "2023 and 7 years is 2030",
+  "whenmayitdropo.i20": "In August of which year is that time over?",
+  "whenmayitdropo.i20.why": "2020 and 7 years is 2027",
+  "whenmayitdropo.i21": "In March of which year is that time over?",
+  "whenmayitdropo.i21.why": "2026 and 10 years is 2036",
+  "whenmayitdropo.i22": "In July of which year is that time over?",
+  "whenmayitdropo.i22.why": "2026 and 7 years is 2033",
+  "whenmayitdropo.i23": "In August of which year is that time over?",
+  "whenmayitdropo.i23.why": "2018 and 7 years is 2025",
+  "whenmayitdropo.i24": "In December of which year is that time over?",
+  "whenmayitdropo.i24.why": "2022 and 7 years is 2029",
+  "whenmayitdropo.i25": "In December of which year is that time over?",
+  "whenmayitdropo.i25.why": "2019 and 10 years is 2029",
+  "whenmayitdropo.i26": "In June of which year is that time over?",
+  "whenmayitdropo.i26.why": "2025 and 7 years is 2032",
+  "whenmayitdropo.i27": "In April of which year is that time over?",
+  "whenmayitdropo.i27.why": "2026 and 7 years is 2033",
+  "whenmayitdropo.i28": "In December of which year is that time over?",
+  "whenmayitdropo.i28.why": "2022 and 7 years is 2029",
+  "whenmayitdropo.i29": "In December of which year is that time over?",
+  "whenmayitdropo.i29.why": "2024 and 7 years is 2031",
+  "whenmayitdropo.i30": "In June of which year is that time over?",
+  "whenmayitdropo.i30.why": "2020 and 7 years is 2027",
+  "readaninvented.i1": "What should be compared?",
+  "readaninvented.i1.why": "nobody pays back before borrowing, so one of the dates is wrong",
+  "readaninvented.i2": "What may be the reason?",
+  "readaninvented.i2.why": "scores often count such looks close together as one",
+  "readaninvented.i3": "Is that a bad mark?",
+  "readaninvented.i3.why": "nothing about late payment stands there",
+  "readaninvented.i4": "What can the person still do?",
+  "readaninvented.i4.why": "in the US a complaint to the CFPB is possible as well",
+  "readaninvented.i5": "What is odd?",
+  "readaninvented.i5.why": "one of the dates must be wrong; that can be disputed",
+  "readaninvented.i6": "What part of the limit is used?",
+  "readaninvented.i6.why": "250 of 1,000 is a quarter",
+  "readaninvented.i7": "What is a likely reason?",
+  "readaninvented.i7.why": "the three reports are kept apart",
+  "readaninvented.i8": "What do you know about the reason?",
+  "readaninvented.i8.why": "illness, a lost letter or a mistake look the same in the report",
+  "readaninvented.i9": "What does it make look worse?",
+  "readaninvented.i9.why": "the debt seems twice as large; it can be disputed",
+  "readaninvented.i10": "What are two possible reasons?",
+  "readaninvented.i10.why": "both need a look: compare the accounts next",
+  "readaninvented.i11": "Is it incomplete?",
+  "readaninvented.i11.why": "a score is worked out from the report by a formula, and there are several",
+  "readaninvented.i12": "How can that be?",
+  "readaninvented.i12.why": "formula, bureau and day can differ",
+  "readaninvented.i13": "Is it bad that it still stands there?",
+  "readaninvented.i13.why": "finished accounts can stay for years, and good ones help",
+  "readaninvented.i14": "What is the first step?",
+  "readaninvented.i14.why": "it may be theft; US: IdentityTheft.gov",
+  "readaninvented.i15": "What is true?",
+  "readaninvented.i15.why": "errors can be disputed for free by the person; what is true stays until its time is over",
+  "readaninvented.i16": "What does the report then not show?",
+  "readaninvented.i16.why": "it looks back at payments, not into the wallet",
+  "readaninvented.i17": "What can you say for sure?",
+  "readaninvented.i17.why": "the report shows dates, not character",
+  "readaninvented.i18": "What does it mean?",
+  "readaninvented.i18.why": "no record is not a bad record, but lenders have little to go by",
+  "readaninvented.i19": "What is likely?",
+  "readaninvented.i19.why": "lenders send in numbers about once a month",
+  "readaninvented.i20": "What happened?",
+  "readaninvented.i20.why": "birth date and number show who is who; he can dispute it",
+  "readaninvented.i21": "What did the report really show?",
+  "readaninvented.i21.why": "it is a list of payments, not of a life",
+  "readaninvented.i22": "What does that tell you?",
+  "readaninvented.i22.why": "640 less 500 is 140 above it; interest and fees can do that",
+  "readaninvented.i23": "Why does that matter?",
+  "readaninvented.i23.why": "most bad marks have a time limit, which is counted from a date",
+  "readaninvented.i24": "Why?",
+  "readaninvented.i24.why": "what is not sent to the bureaus is not in the report"
+ }
+}

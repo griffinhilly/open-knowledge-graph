@@ -1,0 +1,205 @@
+{
+ "title": "Cabinet and drawer care",
+ "intro": "You are learning to tell a small hardware fault from a danger. You also make a list that helps a grown-up mend it.",
+ "errors": {
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "old-rule": {
+   "means": "This follows a rule of thumb that does not fit here. You have probably heard it often.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "small-or-serious": {
+   "title": "Small, worn or danger?",
+   "about": "This checks that you can tell a small fault from a worn part and a danger."
+  },
+  "why-does-it-hold": {
+   "title": "Why does it hold?",
+   "about": "This checks that you can say why a repair holds or fails again."
+  },
+  "repair-in-order": {
+   "title": "Put it in order",
+   "about": "This checks that you can put a repair or a safety job in order."
+  },
+  "the-hardware-list": {
+   "title": "Make a hardware list",
+   "materials": "Paper, a pencil and a ruler or tape.",
+   "setup": "Your room:\n{room}\nOpen one drawer at a time and shut it again before the next.\nFirst only look. If a piece leans, stands off the wall or is not fastened to it, open nothing there. Tell a grown-up.",
+   "say": "Count the doors and drawers. For each fault write the place, the part, the size and how many. Mark each one: small, swap or danger. Write what the grown-up should do first, and why.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If your list has places and sizes:",
+     "means": "Somebody can buy the right part at once.",
+     "next": "Add a photo with a ruler in it."
+    },
+    {
+     "see": "If the loose knob stands above the loose dresser:",
+     "means": "The knob is only a bother.",
+     "next": "Ask of each line: could it fall on somebody?"
+    },
+    {
+     "see": "If you wrote “hinge broken” for a crooked door:",
+     "means": "Crooked can be set, broken cannot.",
+     "next": "Look: is every piece of the hinge whole?"
+    },
+    {
+     "see": "If you found the cause as well:",
+     "means": "Then the repair will last.",
+     "next": "Write it beside the part."
+    }
+   ],
+   "safety": "One drawer at a time; nobody climbs on or hangs from furniture; no screws. Anything loose on the wall or likely to tip: go away from it and tell a grown-up. Knives and cleaners stay where they are.",
+   "values": {
+    "a kitchen you may look at": "A kitchen you may look at.",
+    "a good list lets a stranger find each fault. Danger first: loose wall cabinets, cleaners or knives in reach of small children": "A good list lets a stranger find each fault. Danger first: loose wall cabinets, cleaners or knives in reach of small children.",
+    "your own room or any room with a dresser": "Your own room or any room with a dresser.",
+    "the first line is about tipping: is the dresser or bookcase fixed to the wall? Handles come later": "The first line is about tipping: is the dresser or bookcase fixed to the wall? Handles come later.",
+    "this kitchen on paper: 10 doors, 4 drawers; door 3 crooked, hinge whole; drawer 2 bumps, roller flat; wall cabinet 1/4 inch off the wall; sink cabinet: catch broken, a toddler lives here": "This kitchen on paper:\n10 doors, 4 drawers.\nDoor 3 is crooked, its hinge whole.\nDrawer 2 bumps, its roller flat.\nA wall cabinet is 1/4 inch off the wall.\nSink cabinet: catch broken, and a toddler lives here.",
+    "first the wall cabinet and the cleaners. Then one roller of the same size. Then a turn of the screw on door 3": "First the wall cabinet and the cleaners. Then one roller of the same size. Then a turn of the screw on door 3.",
+    "this bedroom on paper: dresser 50 inches high, not fixed; TV on top; one knob lost, the others have one screw each": "This bedroom on paper:\nA dresser 50 inches high, not fixed.\nA TV stands on top.\nOne knob is lost. The others have one screw each.",
+    "the dresser and TV first: a grown-up moves the TV to a low, firm place and anchors both. The knob costs three dollars and can wait": "The dresser and TV first: a grown-up moves the TV to a low, firm place and anchors both. The knob costs three dollars and can wait."
+   }
+  }
+ },
+ "lines": {
+  "hw": "Something about a cabinet or dresser is not right. What is it? Tap one. Then tap the check mark.",
+  "hw.a": "The part is whole and only out of place or loose.",
+  "hw.r": "The part itself is broken or used up.",
+  "hw.d": "Somebody could be hit, trapped or poisoned.",
+  "hw.w1": "These screws move the door up, in and to the side.",
+  "hw.w2": "One screw from behind holds it.",
+  "hw.w3": "A turn on the side screw moves one away.",
+  "hw.w4": "The depth can be set.",
+  "hw.w5": "Nothing is worn, something is in the way.",
+  "hw.w6": "One of two screws has worked loose.",
+  "hw.w7": "It goes back to its place.",
+  "hw.w8": "The pin moves to the right hole.",
+  "hw.w9": "The slot is made for setting it.",
+  "hw.w10": "The hole still holds.",
+  "hw.w11": "It bumps at every turn.",
+  "hw.w12": "Nothing can be set on a broken arm.",
+  "hw.w13": "The slide is used up.",
+  "hw.w14": "It has lost its oil.",
+  "hw.w15": "The screw has nothing to grip.",
+  "hw.w16": "A new catch costs little.",
+  "hw.w17": "Bent metal does not run straight again.",
+  "hw.w18": "A pin of the same size goes in.",
+  "hw.w19": "The spring is part of the hinge.",
+  "hw.w20": "Nobody uses it until the new one is on.",
+  "hw.w21": "It can fall with all its weight.",
+  "hw.w22": "It can fall on a child.",
+  "hw.w23": "The dresser can fall with him.",
+  "hw.w24": "Poison is in reach.",
+  "hw.w25": "It can fall on a sleeper.",
+  "hw.w26": "Both can come down together.",
+  "hw.w27": "Water and power meet there, so keep your hands off.",
+  "hw.w28": "It can drop and break.",
+  "hw.w29": "Pills are in reach.",
+  "hw.w30": "It is on its way down.",
+  "hold.i1": "What has given way? Tap one. Then tap the check mark.",
+  "hold.i1.why": "The crumbs have broken out, and the thread bites on nothing.",
+  "hold.i2": "What will happen? Tap one. Then tap the check mark.",
+  "hold.i2.why": "More force breaks more crumbs away.",
+  "hold.i3": "Why does it hold now? Tap one. Then tap the check mark.",
+  "hold.i3.why": "The filling gives back what was lost.",
+  "hold.i4": "What comes before any new handles? Tap one. Then tap the check mark.",
+  "hold.i4.why": "It can tip in a moment; a grown-up fastens it to a stud.",
+  "hold.i5": "What does weight change? Tap one. Then tap the check mark.",
+  "hold.i5.why": "Open drawers move the weight to the front, and then even a heavy one tips.",
+  "hold.i6": "What follows? Tap one. Then tap the check mark.",
+  "hold.i6.why": "Measure from the middle of one hole to the middle of the other before you buy.",
+  "hold.i7": "How many knobs? Tap one. Then tap the check mark.",
+  "hold.i7.why": "14 + 6 × 2 = 26.",
+  "hold.i8": "What is cheapest? Tap one. Then tap the check mark.",
+  "hold.i8.why": "2 × 22 + 6 × 3 = 62.",
+  "hold.i9": "What is a quick test for the slide? Tap one. Then tap the check mark.",
+  "hold.i9.why": "The good one shows how rollers, balls and rails should look.",
+  "hold.i10": "What is the honest repair? Tap one. Then tap the check mark.",
+  "hold.i10.why": "95 − 75 = 20 pounds too much; the next one would bend as well.",
+  "hold.i11": "What does nobody do yet? Tap one. Then tap the check mark.",
+  "hold.i11.why": "The paint may hold lead; a test comes first.",
+  "hold.i12": "What is the better plan? Tap one. Then tap the check mark.",
+  "hold.i12.why": "It weighs more than it looks, and it comes down when the last screw is out.",
+  "hold.i13": "What was not compared? Tap one. Then tap the check mark.",
+  "hold.i13.why": "Take the old one, or a photo with a ruler, to the store.",
+  "hold.i14": "What can be done in one minute? Tap one. Then tap the check mark.",
+  "hold.i14.why": "First the danger, then the part.",
+  "hold.i15": "What is the difference in price? Tap one. Then tap the check mark.",
+  "hold.i15.why": "14 × 9 = 126, and 126 − 2 = 124; the dots are worth a try first.",
+  "hold.i16": "What may be the cause? Tap one. Then tap the check mark.",
+  "hold.i16.why": "Perhaps towels hang on them; mend the habit too.",
+  "hold.i17": "What does a tighter screw change? Tap one. Then tap the check mark.",
+  "hold.i17.why": "The load is the cause.",
+  "hold.i18": "Why is that a risk? Tap one. Then tap the check mark.",
+  "hold.i18.why": "A shelf with plates comes down at one corner.",
+  "hold.i19": "What do you do first? Tap one. Then tap the check mark.",
+  "hold.i19.why": "The screws may be tearing out; a grown-up empties it from the side.",
+  "hold.i20": "What is a complete job for you? Tap one. Then tap the check mark.",
+  "hold.i20.why": "The list saves the grown-up a trip and a wrong part.",
+  "hold.i21": "What is weak? Tap one. Then tap the check mark.",
+  "hold.i21.why": "It belongs in a stud, put in by a skilled grown-up.",
+  "hold.i22": "What do you ask the landlord? Tap one. Then tap the check mark.",
+  "hold.i22.why": "Fixed cabinets mostly belong to the home; ask in writing.",
+  "hold.i23": "What do you order? Tap one. Then tap the check mark.",
+  "hold.i23.why": "You replace the slide, so its own size counts; also note how it is mounted.",
+  "hold.i24": "What was missing? Tap one. Then tap the check mark.",
+  "hold.i24.why": "A stop keeps it in. Knives go into a block, or a low drawer with a catch if small children live there.",
+  "order1": "A grown-up mends a worn screw hole. Tap them in order. Then tap the check mark.",
+  "order1.why": "The hole needs its time; a screw in wet glue slips again.",
+  "order2": "You make a hardware list. Tap them in order. Then tap the check mark.",
+  "order2.why": "Look for danger before you open anything, and at all parts before you measure one.",
+  "order3": "Two grown-ups make a tall dresser safe. Tap them in order. Then tap the check mark.",
+  "order3.why": "Clear the room first, and test last."
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "title": "Reading a recipe",
+ "intro": "You are learning to read a recipe for what it says, what it hides and what it forgets. You also change its amounts for more or fewer people.",
+ "errors": {
+  "overlooks-the-comma": {
+   "means": "Both lines have the same words, so you may have read past the comma or the order.",
+   "next": "Say aloud what the hands do first."
+  },
+  "sees-work-where-none-is": {
+   "means": "You may be expecting a trick and adding a step that is not there.",
+   "next": "Ask which word names a job."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have the right numbers, turned round.",
+   "next": "Ask first: do we need more or less?"
+  },
+  "doubles-or-halves-only": {
+   "means": "Doubling and halving are the most common cases, so you may use them for any numbers.",
+   "next": "Divide what you want by what the recipe makes."
+  },
+  "keeps-the-number": {
+   "means": "The number you see may have stayed as it was.",
+   "next": "Ask whether there will be enough for all."
+  },
+  "adds-instead": {
+   "means": "More people need more, so you may have added the same number to each amount.",
+   "next": "Remember that twice as many people need twice as much."
+  },
+  "adds-or-takes-instead": {
+   "means": "You may be mixing up “3 more” and “3 times.”",
+   "next": "Draw one tablespoon as three teaspoons."
+  },
+  "reads-one-step-only": {
+   "means": "The first step looks easy, so you may start before you read the end.",
+   "next": "Look for “overnight,” “chilled” and “meanwhile.”"
+  },
+  "trusts-the-minutes": {
+   "means": "A number looks exact, so you may be going by the time only.",
+   "next": "Look for the word “until.”"
+  },
+  "swaps-at-random": {
+   "means": "Two things are both in the kitchen, so one may seem to stand in for the other.",
+   "next": "Ask what the thing does in the dish."
+  }
+ },
+ "tasks": {
+  "mind-the-comma": {
+   "title": "Mind the comma",
+   "about": "This checks that you can read the order of measuring and cutting from the words."
+  },
+  "more-or-fewer-people": {
+   "title": "More or fewer people",
+   "about": "This checks that you can change the amounts for other numbers of people."
+  },
+  "spoons-and-cups": {
+   "title": "Spoons and cups",
+   "about": "This checks that you can change spoons and cups."
+  },
+  "read-between-the-lines": {
+   "title": "Read between the lines",
+   "about": "This checks that you can find what a recipe says, hides or forgets."
+  },
+  "mend-the-recipe": {
+   "title": "Mend the recipe",
+   "materials": "paper and pencil",
+   "setup": "The recipe:\n“{rec}”",
+   "say": "Read it like a person who has never cooked. Mark each place where you would have to guess. Some gaps: {gaps}.\nWrite it again: people, amounts, one verb per step, and a sign for done.\nPut “grown-up” beside each step with heat, a sharp knife or raw meat.\nThen change it for a different number of people and show your sum.\nA partner reads it aloud while you act it out with empty hands. Where do you stop?",
+   "watch": [
+    {
+     "see": "When you know what is meant and read past the gap:",
+     "means": "Experience fills it in.",
+     "next": "Pretend that you do not know the word."
+    },
+    {
+     "see": "If one step has three verbs:",
+     "means": "The reader loses the place.",
+     "next": "Make three steps."
+    },
+    {
+     "see": "If your amounts are guesses:",
+     "means": "That is honest, if you say so.",
+     "next": "Look into two other recipes and compare."
+    },
+    {
+     "see": "If the partner acts it out without a question:",
+     "means": "The recipe works.",
+     "next": "Try it on somebody who reads with pictures."
+    }
+   ],
+   "safety": "Use paper and empty hands only.\nCooking is something to do with a grown-up in the kitchen."
+  }
+ },
+ "lines": {
+  "comma": "What does this line tell the cook to do? Tap one. Then tap the check mark.",
+  "comma.a": "the word for the job stands before the food",
+  "comma.b": "the word for the job stands after a comma",
+  "comma.n": "no job is named",
+  "comma.r1": "“Chopped” stands before the food, so it is done first. Whole pieces leave more gaps.",
+  "comma.r2": "“Grated” stands before the food, so it is done first. Grated pieces lie closer or looser than whole ones.",
+  "comma.r3": "“Shredded” stands before the food, so it is done first. Shreds and blocks fill the cup in different ways.",
+  "comma.r4": "“Chopped” stands before the food, so it is done first. Whole pieces leave more gaps.",
+  "comma.r5": "“Diced” stands before the food, so it is done first. Small cubes fill the cup better than large pieces.",
+  "comma.r6": "“Sifted” stands before the food, so it is done first. Sifting puts air into flour.",
+  "comma.r7": "“Shredded” stands before the food, so it is done first. Shreds and blocks fill the cup in different ways.",
+  "comma.r8": "“Ground” stands before the food, so it is done first. Ground ones fill all the gaps.",
+  "comma.r9": "“Minced” stands before the food, so it is done first. Minced garlic fills the spoon better than whole cloves.",
+  "comma.r10": "“Cooked” stands before the food, so it is done first. Cooked leaves shrink a lot.",
+  "comma.r11": "“Cubed” stands before the food, so it is done first. Cubes and slices leave different gaps.",
+  "comma.r12": "“Chopped” stands after the comma, so you measure first. Whole pieces leave more gaps.",
+  "comma.r13": "“Grated” stands after the comma, so you measure first. Grated pieces lie closer or looser than whole ones.",
+  "comma.r14": "“Shredded” stands after the comma, so you measure first. Shreds and blocks fill the cup in different ways.",
+  "comma.r15": "“Chopped” stands after the comma, so you measure first. Whole pieces leave more gaps.",
+  "comma.r16": "“Diced” stands after the comma, so you measure first. Small cubes fill the cup better than large pieces.",
+  "comma.r17": "“Sifted” stands after the comma, so you measure first. Sifting puts air into flour.",
+  "comma.r18": "“Shredded” stands after the comma, so you measure first. Shreds and blocks fill the cup in different ways.",
+  "comma.r19": "“Ground” stands after the comma, so you measure first. Ground ones fill all the gaps.",
+  "comma.r20": "“Minced” stands after the comma, so you measure first. Minced garlic fills the spoon better than whole cloves.",
+  "comma.r21": "“Cooked” stands after the comma, so you measure first. Cooked leaves shrink a lot.",
+  "comma.r22": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r23": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r24": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r25": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r26": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r27": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r28": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r29": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r30": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "comma.r31": "Nothing has to be done to it. It goes from its pack into the cup or spoon.",
+  "scale.i1": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i1.why": "8 people instead of 4 is 2 times as many, so 3/4 × 2 = 1 1/2.",
+  "scale.i2": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i2.why": "3 people instead of 6 is half as many, so 2/3 × 1/2 = 1/3.",
+  "scale.i3": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i3.why": "8 people instead of 4 is 2 times as many, so 1 1/2 × 2 = 3.",
+  "scale.i4": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i4.why": "6 people instead of 2 is 3 times as many, so 1/2 × 3 = 1 1/2.",
+  "scale.i5": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i5.why": "4 people instead of 6 is 2/3 as many, so 3 × 2/3 = 2.",
+  "scale.i6": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i6.why": "2 people instead of 4 is half as many, so 1/2 × 1/2 = 1/4.",
+  "scale.i7": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i7.why": "4 people instead of 6 is 2/3 as many, so 1 1/2 × 2/3 = 1.",
+  "scale.i8": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i8.why": "8 people instead of 4 is 2 times as many, so 1/3 × 2 = 2/3.",
+  "scale.i9": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i9.why": "4 people instead of 2 is 2 times as many, so 1 1/2 × 2 = 3.",
+  "scale.i10": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i10.why": "6 people instead of 4 is 3/2 times as many, so 1 × 3/2 = 1 1/2.",
+  "scale.i11": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i11.why": "2 people instead of 6 is a third as many, so 2 1/4 × 1/3 = 3/4.",
+  "scale.i12": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i12.why": "4 people instead of 2 is 2 times as many, so 3/4 × 2 = 1 1/2.",
+  "scale.i13": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i13.why": "2 people instead of 4 is half as many, so 5 × 1/2 = 2 1/2.",
+  "scale.i14": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i14.why": "9 people instead of 6 is 3/2 times as many, so 2 × 3/2 = 3.",
+  "scale.i15": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i15.why": "10 people instead of 5 is 2 times as many, so 1 1/4 × 2 = 2 1/2.",
+  "scale.i16": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i16.why": "4 people instead of 8 is half as many, so 2/3 × 1/2 = 1/3.",
+  "scale.i17": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i17.why": "9 people instead of 3 is 3 times as many, so 1/4 × 3 = 3/4.",
+  "scale.i18": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i18.why": "6 people instead of 8 is 3/4 as many, so 4 × 3/4 = 3.",
+  "scale.i19": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i19.why": "4 people instead of 10 is 2/5 as many, so 5 × 2/5 = 2.",
+  "scale.i20": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i20.why": "12 people instead of 4 is 3 times as many, so 1/4 × 3 = 3/4.",
+  "read.i1": "Which habit would have helped? Tap one. Then tap the check mark.",
+  "read.i1.why": "Waiting times hide in the steps.",
+  "read.i2": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "read.i2.why": "Ovens differ. “Until” names the goal.",
+  "read.i3": "What is missing? Tap one. Then tap the check mark.",
+  "read.i3.why": "Minutes do not show that poultry is safe.",
+  "read.i4": "What will most likely happen? Tap one. Then tap the check mark.",
+  "read.i4.why": "Heat takes longer to reach the middle of a thick cake. Amounts double, times do not.",
+  "read.i5": "What does “divided” mean? Tap one. Then tap the check mark.",
+  "read.i5.why": "The steps say how much goes where.",
+  "read.i6": "What do the hands do? Tap one. Then tap the check mark.",
+  "read.i6.why": "So the air stays in.",
+  "read.i7": "Which pieces are smaller? Tap one. Then tap the check mark.",
+  "read.i7.why": "Minced is as fine as possible. Diced means small cubes.",
+  "read.i8": "What happens to the heat? Tap one. Then tap the check mark.",
+  "read.i8.why": "A simmer has only a few small bubbles.",
+  "read.i9": "What is the safe reading? Tap one. Then tap the check mark.",
+  "read.i9.why": "Raw ground meat can carry germs. Ground beef is safe at 160°F.",
+  "read.i10": "Which number do you multiply by? Tap one. Then tap the check mark.",
+  "read.i10.why": "6 ÷ 4 = 1 1/2.",
+  "read.i11": "What do you expect as a beginner? Tap one. Then tap the check mark.",
+  "read.i11.why": "Such times are for quick hands, and the work may hide in the list.",
+  "read.i12": "How far off are you? Tap one. Then tap the check mark.",
+  "read.i12.why": "1 tablespoon is 3 teaspoons. The letters b and s matter.",
+  "read.i13": "How far off are you? Tap one. Then tap the check mark.",
+  "read.i13.why": "The cake will taste of soap.",
+  "read.i14": "What is it in °F? Tap one. Then tap the check mark.",
+  "read.i14.why": "200 × 9/5 + 32 = 392.",
+  "read.i15": "Which one does the same job? Tap one. Then tap the check mark.",
+  "read.i15.why": "It is sour and creamy too.",
+  "read.i16": "What will the cake be like? Tap one. Then tap the check mark.",
+  "read.i16.why": "Baking powder makes the bubbles.",
+  "read.i17": "What is the best step? Tap one. Then tap the check mark.",
+  "read.i17.why": "Less or longer does not make it safe.",
+  "read.i18": "What is a fair reading of the recipe? Tap one. Then tap the check mark.",
+  "read.i18.why": "Beans, chicken or mushrooms may do the job. The cook checks the new times.",
+  "read.i19": "What do you conclude? Tap one. Then tap the check mark.",
+  "read.i19.why": "Compare the list with the steps before you shop.",
+  "read.i20": "Which are the wet ones? Tap one. Then tap the check mark.",
+  "read.i20.why": "What runs is wet. Sugar is counted differently in some books.",
+  "read.i21": "When does the grown-up turn the oven on? Tap one. Then tap the check mark.",
+  "read.i21.why": "Reading ahead saves an hour of empty heat.",
+  "read.i22": "Who can work with it? Tap one. Then tap the check mark.",
+  "read.i22.why": "A beginner needs numbers and signs.",
+  "read.i23": "What would help Jo cook it with others? Tap one. Then tap the check mark.",
+  "read.i23.why": "One picture for each step is a recipe too.",
+  "read.i24": "What is a safer order? Tap one. Then tap the check mark.",
+  "read.i24.why": "Oil on the heat needs somebody’s eyes all the time.",
+  "scale.i21": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i21.why": "8 muffins instead of 12 is 2/3 as many, so 1 1/2 × 2/3 = 1.",
+  "scale.i22": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i22.why": "20 rolls instead of 12 is 1 2/3 times as many, so 3 × 1 2/3 = 5.",
+  "scale.i23": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i23.why": "10 bowls instead of 6 is 1 2/3 times as many, so 4 1/2 × 1 2/3 = 7 1/2.",
+  "scale.i24": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i24.why": "5 people instead of 8 is 5/8 as many, so 2 × 5/8 = 1 1/4.",
+  "scale.i25": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i25.why": "16 crackers instead of 24 is 2/3 as many, so 3/4 × 2/3 = 1/2.",
+  "scale.i26": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i26.why": "10 people instead of 4 is 2 1/2 times as many, so 2 × 2 1/2 = 5.",
+  "scale.i27": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i27.why": "5 jars instead of 3 is 1 2/3 times as many, so 1 1/2 × 1 2/3 = 2 1/2.",
+  "scale.i28": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i28.why": "6 wraps instead of 10 is 3/5 as many, so 2 1/2 × 3/5 = 1 1/2.",
+  "scale.i29": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i29.why": "40 dumplings instead of 16 is 2 1/2 times as many, so 1 × 2 1/2 = 2 1/2.",
+  "scale.i30": "How much do you need? Tap one. Then tap the check mark.",
+  "scale.i30.why": "8 people instead of 6 is 1 1/3 times as many, so 3/4 × 1 1/3 = 1."
+ }
+}

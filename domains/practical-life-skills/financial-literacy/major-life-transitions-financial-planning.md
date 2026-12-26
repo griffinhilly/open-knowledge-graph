@@ -21,59 +21,91 @@ status: validated
 # Major Life Transitions Financial Planning
 
 ## Core Idea
-Significant life events (marriage, children, homeownership, job change, divorce, retirement) require updated financial planning including insurance reassessment, beneficiary updates, budget adjustments, tax strategy changes, and sometimes legal document updates.
+A new job, a baby, a move or a loss changes several money matters at once. Go through six places: income, costs, insurance, names on forms, taxes and papers. First comes what has a date; the rest can wait until things are calm. Happy changes need this look as well as hard ones.
 
 ## How It's Best Learned
-When a major life event occurs, make a checklist: (1) review and update insurance coverage and beneficiaries, (2) recalculate your budget and emergency fund, (3) update tax withholdings, (4) review investment allocation, (5) update or create legal documents. Schedule these within 30 days.
+1. Choose an invented change: a birth, a move, a new job, a lost job.
+2. Write the six places as headings.
+3. Write one question under each.
+4. Put a star where there is a date.
+5. Work out the month before and the month after.
+6. Strike what can wait half a year.
+7. Change one fact and look again.
+
+If you are stuck: Ask “Who or what is new, and who or what is gone?”
+Use invented people; nobody has to tell about a change at home.
 
 ## Common Misconceptions
-Financial planning is only for the rich when every life transition affects financial security. You don't need a will when failure to plan means the state decides where your assets go. Only major events like marriage matter when job changes and moves are also transitions requiring review.
+- “Only bad changes need a plan.” A baby or a better job changes as much.
+- “The forms change by themselves.” Each one is changed by hand.
+- “More pay means more left over.” Costs may rise faster.
+- “All of it must be done at once.” First what has a date.
+- “A change is planned badly if money is short afterward.” Two apartments simply cost more than one.
 
 ## Questions
 
 ```yaml
-- question: "Sarah recently changed jobs and moved her 401(k) to a new employer's plan. She updated her salary, benefits, and health insurance. Which critical financial task is most likely to be overlooked in this transition?"
+- question: "Jon got married and wrote a new will. His pension form still names his father. What should he do?"
   type: multiple-choice
   options:
-    - "Updating her gym membership payment method"
-    - "Updating beneficiary designations on the new 401(k) and any life insurance policies"
-    - "Signing up for the new employer's direct deposit"
-    - "Notifying her bank of her new address"
+    - "nothing, the will is newer"
+    - "look at the form as well"
+    - "write the will once more"
+    - "wait until he retires"
   answer: 1
-  explanation: "Beneficiary designations on retirement accounts and life insurance operate outside of a will — they supersede it. A 401(k) transferred to a new plan requires new beneficiary designations; the old ones don't carry over. This is the most consequential task to skip because it controls who receives the funds on death, regardless of what any will says. Address changes and direct deposit are important but lower stakes."
+  explanation: "The will does not reach the form. It has to be changed separately. In many US job plans the law puts the new spouse first, so Jon asks the plan."
 
-- question: "A couple just had their first child. Their financial plan most urgently needs to be updated to address which of the following?"
+- question: "A baby was born. Which step has a date in most US health plans?"
   type: multiple-choice
   options:
-    - "Only their grocery budget, since child-rearing costs are predictable"
-    - "Only their savings rate, since they will need more money over time"
-    - "Multiple interconnected components simultaneously: life insurance, will with guardian designation, budget, and tax withholdings"
-    - "Only their investment allocation, since they now have a longer time horizon"
-  answer: 2
-  explanation: "Having a child changes the entire financial system at once. Term life insurance needs to be added or increased to cover a dependent's remaining years. A will needs to name a guardian — without one, a court decides. The budget changes significantly. Tax withholdings may need adjustment. Treating this as a one-thing update misses the systemic nature of major life transitions."
+    - "choosing a larger apartment for three"
+    - "framing the first photo"
+    - "saving for school"
+    - "adding the baby to the plan"
+  answer: 3
+  explanation: "Job plans must give at least 30 days after a birth, the marketplace usually 60. The others can wait."
 
-- question: "If you have an up-to-date will that names your spouse as your beneficiary, you don't need to update beneficiary designations on your life insurance or retirement accounts after marriage."
+- question: "A new will also changes the names on insurance and pension forms."
   type: true-false
   answer: false
-  explanation: "This is a dangerous misconception. Beneficiary designations on life insurance policies and retirement accounts (401k, IRA) are legal contracts that operate independently of a will — and they supersede it. If your life insurance policy still lists a parent or ex-partner as beneficiary, that person receives the payout regardless of what your will says. Both documents require independent updates after major transitions like marriage."
+  explanation: "Each form is a paper of its own and has to be changed separately."
 
-- question: "Financial planning professionals recommend completing a financial review within 30 days of a major life transition."
+- question: "After a large change, things with a date come first."
   type: true-false
   answer: true
-  explanation: "The 30-day window is deliberate — completing the review while the change is fresh prevents the 'I'll update that later' drift that leaves mismatched coverage and outdated documents in place for years. The transition period is when relevant documents (new employer paperwork, marriage certificate, birth certificate) are most accessible and the motivation to act is highest."
+  explanation: "Some rights end after 30 or 60 days. A budget can wait a week, curtains a year."
 
-- question: "Why should a major life transition prompt a review of your ENTIRE financial plan rather than just the obviously changed parts?"
+- question: "A person earns 200 dollars more in a new town, and the rent is 250 higher. What is left over, and what else could change?"
   type: short-answer
-  answer: "A financial plan is a system of interconnected components — income, expenses, insurance, investments, legal documents, tax situation — that were calibrated to your circumstances at the time they were set. A major transition typically changes several components simultaneously. Reviewing only the obvious change leaves hidden gaps, such as correctly increasing life insurance coverage but failing to name a guardian in a will, or updating tax withholdings but not beneficiary designations."
-  explanation: "The systemic view is the key insight here. Each component of a financial plan was calibrated to a particular set of life circumstances. When those circumstances change substantially, the calibration across all components needs re-examination together — not piecemeal — because gaps in one area can have catastrophic consequences that the updated areas cannot compensate for."
+  answer: "50 dollars less than before; travel, insurance, addresses and taxes can change too."
+  explanation: "One change touches several places, so look at all of them."
 ```
 
 ## Explainer
 
-You've already learned how to set financial goals — but those goals were set at a particular point in life with a particular set of circumstances. Life doesn't stay still. Major life transitions are moments when your circumstances change dramatically enough that your entire financial picture needs to be re-examined from scratch. What worked for a single person with no dependents may be dangerously inadequate for someone who just got married, had a child, or changed careers.
+A phone call: Ines gets the job in the next town. Everybody is glad, and a list begins.
 
-Think of your financial plan as a system with many interconnected parts: income, expenses, insurance, investments, legal documents, and tax situation. A major life transition typically changes several of these simultaneously. **Marriage** combines two incomes and two sets of financial habits, changes your tax filing status, requires updating beneficiary designations on all accounts and insurance policies, and raises questions about how you'll manage joint versus separate finances. Skipping any of these creates gaps — for example, an old employer listed as the beneficiary on a life insurance policy from ten years ago, which could direct a payout away from your spouse if you never updated it.
+A large change touches several money matters at once. Six places help you look: income, costs, insurance, names on forms, taxes and papers.
 
-**Having children** introduces the most significant insurance need many people ever face: term life insurance sufficient to replace your income for your dependents' remaining years. It also triggers estate planning questions — who would care for your children if you and your partner both died? Without a will naming a guardian, a court decides. Similarly, a **job change** often means a new benefits package, a new 401(k) requiring rollover decisions, a salary change that may affect tax withholdings and savings rates, and possibly a gap in health insurance coverage.
+Here is the plan of Ines, who is invented. Until now 2,400 dollars came in and 2,100 went out.
 
-The practical discipline is to treat each major transition as a trigger for a structured financial review, not just a celebration or adjustment. The checklist from the Core Idea — insurance, beneficiaries, budget, tax withholdings, investments, legal documents — is your review protocol. Doing this within 30 days of the transition while the change is fresh prevents the "I'll update that later" drift that leaves people with mismatched coverage and outdated documents for years. A well-maintained financial plan isn't one that was built perfectly once; it's one that gets updated every time your life substantially changes.
+2,400 less 2,100 is 300.
+
+The new job brings 2,700. The new rent is 180 higher, and the train costs 90.
+
+2,100 and 180 and 90 are 2,370.
+2,700 less 2,370 is 330.
+
+So 30 more is left, not 300 more. The move costs 900 once. That is nearly three months of what is left.
+
+Now insurance. The old job ends on June 30, and the new cover begins on August 1. July needs a plan. When cover is lost, United States rules give a special time to choose new cover, usually 60 days.
+
+Now names on forms. At the new job a line asks who gets the insurance if she dies. She fills it in.
+
+Then taxes and papers: a new address for the bank, the tax office and the doctor.
+
+Last, she puts a star where there is a date. The notice for the apartment gets one, and so does cover for July. The new curtains get none.
+
+Hard changes work in the same way, but slower. After a loss or an illness only the starred lines count at first, and somebody should help.
+
+If less is left after a change, that is often plain arithmetic. Two apartments cost more than one.

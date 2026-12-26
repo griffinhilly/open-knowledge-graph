@@ -18,62 +18,74 @@ status: validated
 # Doubling Conventions in Major and Minor Triads
 
 ## Core Idea
-In root position major and minor triads, the root is the strongest chord member to double; the fifth is acceptable; the third should generally not be doubled because it defines the chord quality. Doubling decisions depend on voice leading: avoiding parallel fifths/octaves and maintaining smooth voice motion often determine which tone is doubled. Inversion and context modify these basic rules.
+These are rules of one style: European four-part choral writing, above all of the time of J. S. Bach, who died in 1750. Other music does other things on purpose. A triad has three notes, so four voices need one of them twice, and that is doubling. With the root in the bass, this style likes to double the root. The fifth is possible and the third is rare. Step 7 of the key, the leading tone, is not doubled. Both copies would want to go up to the home note. This is an order of preference, and a smooth line can be worth an exception.
 
 ## How It's Best Learned
-Analyze four-part chorale excerpts and mark which chord members are doubled in each harmony. Try voicing the same chord progression in different ways to feel the voice leading consequences of each doubling choice.
+You can do this alone or with any partner. Letters are enough; you need no sound.
+
+1. Write C major: C, E, G, with C3 in the bass.
+2. Put G3, E4 and C5 above it. Count: C comes twice, E and G once.
+3. Swap the upper notes. Which other complete version can you find?
+4. Write a G major chord in the key of C: G, B, D. Here B is the leading tone, so keep it single.
+5. Go on to C major. B goes up to C. With two B’s, both would go to C, and you would have parallel octaves.
+6. Write the name of the doubled note under each chord.
+
+If you are stuck, first make the chord complete. Then ask which note comes twice.
 
 ## Common Misconceptions
-- Assuming the root must always be doubled (inversions and voice leading often require doubling other chord members).
-- Doubling leading tones is always forbidden (it is heavily discouraged but context and inversion can justify it).
-- All inner voice doublings are equally acceptable (the doubled note's position affects voice independence and timbre).
+- The point of doubling here is not loudness. It fills the fourth voice.
+- “Doubling the third is forbidden.” In this style it is rare. The leading tone is the strict case.
+- “Doubling the root always prevents parallels.” You must still check each pair of voices.
+- “These rules hold for all music.” Guitar chords and orchestras double as they need.
 
 ## Questions
 
 ```yaml
-- question: "In four-part writing, the soprano is on the root, the bass is on the root (root position), and smooth voice leading from the previous chord places both alto and tenor naturally on the third. What should the student do?"
+- question: "C major, bass C3, in this style. Which version is complete and doubles the root?"
   type: multiple-choice
-  options:
-    - "Always follow the rule — move one inner voice to the root to avoid doubling the third"
-    - "Move the soprano to the root instead, regardless of soprano voice leading"
-    - "Accept the doubled third if voice leading is smooth — root doubling is a preference, not an absolute prohibition"
-    - "Reject the voicing and restart the progression from the previous chord"
-  answer: 2
-  explanation: "Voice leading is the final arbiter. The root-doubling preference exists because it usually produces the most voice-leading freedom going forward — but when smooth motion from the previous chord naturally places both inner voices on the third, forcing them to the root might require awkward leaps that create the very parallels you're trying to avoid. The rule about the third is a strong preference, not an absolute prohibition."
+  options: ["G3, E4, C5", "E3, E4, G4", "G3, G4, E5", "C4, E4, C5"]
+  answer: 0
+  explanation: "With the bass, the right version holds C, G, E, C. The version E3, E4, G4 gives two E’s. The version G3, G4, E5 gives two G’s. The version C4, E4, C5 has no G at all."
 
-- question: "Why is doubling the leading tone in a V chord particularly problematic?"
+- question: "In the key of C, two voices both sing B in a G major chord and both go up to C. What happens?"
   type: multiple-choice
-  options:
-    - "It creates a dissonant clash because two voices are sounding the same pitch"
-    - "The leading tone has strong obligatory motion to the tonic, so two voices both resolving to the same pitch will almost certainly create parallel octaves"
-    - "The leading tone is too rare a chord member to be worth emphasizing"
-    - "Doubling any chord third is absolutely forbidden, making the leading tone a special application of a general rule"
+  options: ["Parallel fifths", "Parallel octaves", "A missing root", "A wide gap"]
   answer: 1
-  explanation: "The leading tone has one job: resolve upward by step to the tonic. With two voices both obligated to resolve to the same destination, you face a near-certain setup for parallel octaves. You could suppress the resolution in one voice, but then you've introduced a different problem — a leading tone that doesn't resolve. This is why the warning about doubling thirds is most urgent for V chords."
+  explanation: "The two B’s are an octave or a unison apart, and so are the two C’s. Two voices then move as one, which this style avoids."
 
-- question: "The reason to avoid doubling the third in a root-position chord is connected to voice leading — doubled thirds increase the likelihood of parallel octaves at cadences, especially when the third is the leading tone."
+- question: "E4 over C3, then F4 over D3, is not a case of parallel fifths or octaves."
   type: true-false
   answer: true
-  explanation: "The harmonic rule has a voice-leading rationale. When the third carries obligatory motion (as the leading tone does), having two voices on it creates two voices both needing to move to the same destination — a near-certain setup for parallel octaves. The rule is not arbitrary convention; it derives from understanding what the doubled pitch will need to do next."
+  explanation: "E over C is a third and F over D is a third. The voices run in parallel, but in thirds, and this style likes that."
 
-- question: "Doubling the root in a root-position triad always avoids parallel fifths and octaves."
+- question: "If you double the root, you can never get parallel fifths or octaves."
   type: true-false
   answer: false
-  explanation: "Root doubling is the default because it tends to produce the most voice-leading freedom, but 'always avoids parallels' is too strong. Depending on what the preceding and following chords are, even a root-doubled voicing can produce parallel fifths or octaves in the voice motion. Voice leading context — not just the static doubling choice — determines whether parallels arise."
+  explanation: "Doubling the root helps, but two voices can still move in fifths or octaves. Check each pair of voices."
 
-- question: "Why is the root generally the safest chord member to double in a root-position triad, and under what conditions might you choose a different doubling?"
+- question: "Why does this style avoid two leading tones? Give one kind of music where nobody would mind."
   type: short-answer
-  answer: "The root carries the most acoustic weight and defines the chord's tonal center, so doubling it reinforces stability and tends to give inner voices the most freedom to move smoothly to the next chord. You might choose a different doubling when smooth voice leading from the preceding chord naturally places two voices on the fifth (tonally neutral, acceptable), or when forcing inner voices to the root would require leaps that generate the very parallel fifths or octaves you are trying to avoid."
-  explanation: "The practical wisdom is that root doubling is not a mechanical rule but a statistical default — it usually produces the best voice-leading outcome. When it doesn't, voice leading wins. Analyzing the full four-voice motion to and from the chord, rather than looking at the static snapshot, is what determines the correct doubling."
+  answer: "Both leading tones want to go up to the home note, so two voices move in octaves and sound like one. In a brass band or a rock song many players share one line, and that is wanted."
+  explanation: "The answer names the aim: four voices that can be told apart."
 ```
 
 ## Explainer
 
-When you write a chord in four voices but the chord only has three distinct pitches, one pitch must appear twice. Which pitch you double is not arbitrary — it shapes how the chord sounds, how easy it is for the four voices to move to the next chord without creating forbidden parallels, and how clearly the chord's quality is expressed. The doubling rules you're learning are not bureaucratic restrictions; they are practical wisdom accumulated over centuries of choral writing.
+These are rules of one style: European four-part choral writing, above all of the time of J. S. Bach, who died in 1750. Other music does other things on purpose.
 
-The hierarchy goes: **root** is the safest doubling, **fifth** is acceptable, **third** should generally be avoided. Here is the reasoning behind each tier. The root defines the tonal center of the chord and carries the most acoustic weight. When it appears in two voices, it reinforces stability and the chord's identity. The fifth is tonally neutral — it doesn't define the chord's quality (major vs. minor is determined by the third), so doubling it creates no confusion. The **third**, however, is the pitch that tells you whether the chord is major or minor. Doubling it draws extra attention to a note that is already harmonically significant, and in the case of the **leading tone** (the third of a V chord in major keys), doubling is particularly problematic: the leading tone has strong obligatory motion upward to the tonic, and with two voices both obligated to resolve by step to the same pitch, you will almost inevitably create parallel octaves at the cadence.
+A triad has three notes: the root, the third and the fifth. In the chord C, E, G, the root is C, the third is E and the fifth is G. A choir in four parts has four voices: soprano, alto, tenor and bass. Three notes cannot fill four voices on their own. So one note has to come twice. Choosing that note is called doubling.
 
-The practical rule simplifies to this: **in a root-position triad, double the root unless voice leading forces otherwise**. "Voice leading forces otherwise" happens more often than you might expect. If the soprano is already on the root and the bass is on the root (standard root-position writing), then the inner voices (alto and tenor) need to distribute the third and fifth between them — and that's already a complete chord. If smooth voice leading from the previous chord places both inner voices on the third and fifth naturally, you may end up with a "forbidden" doubling that is actually the smoothest possible connection. The rule about the third is a strong preference, not an absolute prohibition: the voice leading context is always the final arbiter.
+With the root in the bass, there is an order of preference. Double the root first. The fifth is possible. The third comes seldom. With the third in the bass, the style often doubles another note. With the fifth in the bass, it usually doubles that bass note.
 
-A helpful diagnostic when you are stuck: write out the motion of all four voices from chord to chord. If two voices are moving in parallel — both ascending by a second, both descending by a third — check if they arrive on the same pitch class (parallel unisons/octaves) or on pitches a fifth apart (parallel fifths). These are the voice-leading problems that doubling rules help you avoid. When you double the root in root position and allow the inner voices to find smooth stepwise paths to the next chord, you are reducing the probability of these collisions. That is why root doubling is the default: it tends to produce the most voice-leading freedom going forward.
+Here is one worked example, from G major to C major. Listed from the top, the first chord is B4, G4, D4, G2. The soprano sings B4, the alto G4, the tenor D4 and the bass G2. The next chord is C5, G4, E4, C3.
+
+Now follow each voice. The soprano’s B goes up to C. The alto stays on G. The tenor moves from D to E. The bass goes from G to C. The first chord doubles G, and the second doubles C. Check each pair of voices: no two keep an octave or a fifth while both move.
+
+What would go wrong with two B’s? B is the leading tone here, and it wants to rise to C. Two B’s would both rise to two C’s. Those two voices would move in octaves and sound like one.
+
+The order is a preference. Sometimes a smoother line is worth another doubling, even a doubled third.
+
+When you check somebody’s chord, work in two steps. First see that the chord is complete. Then ask which note comes twice.
+
+Other styles choose other sounds. Organum in the Middle Ages and the power chords of a rock guitar love parallel fifths.
 

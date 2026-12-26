@@ -1,0 +1,735 @@
+{
+ "topic": "gutter-downspout-systems",
+ "learner": "self",
+ "understand": {
+  "four": "a gutter works if four things fit: slope, width, number and size of pipes, and a good end for the water",
+  "weak": "the weakest of the four decides how much rain it can take",
+  "slope": "the slope is small and guides differ: a trade rule is 1/4 inch per 10 feet, a US building guide asks for at least 1/16 inch per foot, that is 5/8 inch per 10 feet",
+  "pipe": "rules of thumb: 1 square inch of pipe opening for 100 square feet of roof; one pipe for 20 to 50 feet of gutter",
+  "who": "you calculate and check plans; installers climb"
+ },
+ "can": {
+  "limit": {
+   "claim": "recognize",
+   "does": "finds which part of the design is too weak"
+  },
+  "size": {
+   "claim": "produce",
+   "does": "calculates slope, pipes and roof area for a plan"
+  },
+  "design": {
+   "claim": "transfer",
+   "does": "designs a whole system for a given roof and defends the numbers"
+  },
+  "model": {
+   "claim": "explain",
+   "does": "finds the narrowest point in a model and explains why it sets the limit"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "bought-once-means-for-ever": {
+   "looks": "trusts a thing or a repair for ever",
+   "suggests": "may have heard that in an advertisement",
+   "next": "ask: what wears out, clogs or runs down here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-holds-it-back",
+   "can": "limit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lim",
+    "groups": {
+     "s": "the right slope",
+     "z": "enough room",
+     "e": "a good end for the water"
+    },
+    "items": [
+     {
+      "t": "it hangs perfectly level, and a film of water stays in it",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "after the rain a puddle stands at the end far from the pipe",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it sags between two hooks, and the low place never dries",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "mosquitoes breed in the middle of the run",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "the end near the pipe is the highest point",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "in light rain it already drips at the far end, and the pipe is dry",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the house has settled, and one corner has dropped",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a dirt line shows that water stands two fingers deep",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it was hung by eye along a crooked roof edge",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the water runs away from the pipe",
+      "g": "s",
+      "e": {
+       "z": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it copes with drizzle and spills in each downpour",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "one small pipe serves 80 feet of gutter",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a new wing was added to the roof, the old gutter stayed",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "water shoots over the edge where two steep slopes meet",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the pipe roars, full to the top, and the gutter runs over",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a four-inch gutter hangs under a very large roof",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "all neighbors with six-inch gutters stay dry in the same storm",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a second pipe at the other end cured it",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the outlet hole is much narrower than the pipe below it",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "it fills faster than it empties, although it leans the right way",
+      "g": "z",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the pipe stops above a basement window",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "water comes out one foot from the wall",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it shoots across the sidewalk and freezes there",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the buried pipe has no outlet and wells up at the steps",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it empties onto the neighbor's path",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the last piece points back at the house",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it washes a hole into the bed beside the foundation",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the pipe ends on a lower roof and wears a groove in the shingles",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the barrel has no overflow, and it runs over at the wall",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it drops onto the driveway, which slopes to the garage",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "z": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "size-it-up",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "size",
+    "items": [
+     {
+      "id": "q1",
+      "show": "Trade rule: 1/4 inch of fall for 10 feet. The gutter is 40 feet long.",
+      "a": "1 inch",
+      "no": {
+       "10 inches": "counts-it-wrong",
+       "1/4 inch": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Trade rule: 1/4 inch for 10 feet. The gutter is 20 feet long.",
+      "a": "1/2 inch",
+      "no": {
+       "1/8 inch": "counts-it-wrong",
+       "5 inches": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Trade rule: 1/4 inch for 10 feet. The gutter falls 3/4 inch in all.",
+      "a": "30 feet",
+      "no": {
+       "7.5 feet": "counts-it-wrong",
+       "75 feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "A US guide asks for at least 1/16 inch for each foot. The gutter is 32 feet long.",
+      "a": "2 inches",
+      "no": {
+       "1/2 inch": "counts-it-wrong",
+       "16 inches": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "A guide in metric units asks for 3 millimeters for each meter. The gutter is 8 meters long.",
+      "a": "24 millimeters",
+      "no": {
+       "11 millimeters": "counts-it-wrong",
+       "2.7 millimeters": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Two guides name different slopes, 1/4 inch and 5/8 inch for 10 feet.",
+      "a": "Both want a small fall toward the pipe",
+      "no": {
+       "One of them wants it to be level": "does-not-know-it-yet",
+       "Both want it to fall to the far end": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "Rule of thumb: 1 square inch of pipe opening for 100 square feet of roof. The roof side has 900 square feet.",
+      "a": "9 square inches",
+      "no": {
+       "900 square inches": "counts-it-wrong",
+       "90 square inches": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A pipe measures 2 by 3 inches. Rule: 1 square inch for 100 square feet of roof.",
+      "a": "600 square feet",
+      "no": {
+       "500 square feet": "counts-it-wrong",
+       "60 square feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A pipe measures 3 by 4 inches. Rule: 1 square inch for 100 square feet of roof.",
+      "a": "1,200 square feet",
+      "no": {
+       "700 square feet": "counts-it-wrong",
+       "340 square feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A roof side has 1,000 square feet. Each pipe of 2 by 3 inches serves 600.",
+      "a": "2",
+      "no": {
+       "1": "counts-it-wrong",
+       "6": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A gutter is 120 feet long. The plan wants a pipe for each 40 feet.",
+      "a": "3",
+      "no": {
+       "4": "counts-it-wrong",
+       "80": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "The gutter was widened from 5 to 6 inches. It still spills in a downpour. The pipe stayed the same.",
+      "a": "The narrow pipe sets the limit",
+      "no": {
+       "Six inches is still not wide enough": "more-is-better",
+       "A wide gutter needs no pipe": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A 60-foot gutter has one pipe at the left end.",
+      "a": "High in the middle, a pipe at each end",
+      "no": {
+       "High at both ends, no pipe at all": "does-not-know-it-yet",
+       "High at the left end, pipe stays there": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A gutter is highest in the middle and has a pipe at the left end only.",
+      "a": "Water collects at the right end",
+      "no": {
+       "Water climbs over the middle to the left": "does-not-know-it-yet",
+       "The right side stays dry all year": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Somebody says: the biggest gutter is always the best.",
+      "a": "It costs more, and the pipe may still be too small",
+      "no": {
+       "Big gutters always pull the board off": "does-not-know-it-yet",
+       "Big gutters are not allowed to slope": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "The far end spills, the pipe stays dry, nothing is clogged.",
+      "a": "It leans the wrong way",
+      "no": {
+       "The gutter is too narrow": "mixes-up-near-ones",
+       "The pipe is too wide for it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "The pipe runs full, the whole gutter spills, nothing is clogged.",
+      "a": "Too little pipe for this roof",
+      "no": {
+       "It leans the wrong way": "mixes-up-near-ones",
+       "The gutter has no end piece": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Rain runs well through gutter and pipe and stands beside the wall.",
+      "a": "An extension that leads it away",
+      "no": {
+       "A wider gutter with more slope": "mixes-up-near-ones",
+       "A lid that keeps the rain out": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A leaf guard is added to a gutter that is too small.",
+      "a": "Nothing: it is still too small",
+      "no": {
+       "All problems with rain are over": "bought-once-means-for-ever",
+       "It holds twice as much water": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A guard lets rain through and holds pine needles on top. After two years it spills.",
+      "a": "The layer of needles sheds the rain",
+      "no": {
+       "The gutter has become too small": "does-not-know-it-yet",
+       "A guard only works for one year": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "A plan ends the pipe in a barrel of 50 gallons. The roof side sends 300 gallons in a storm.",
+      "a": "250 gallons",
+      "no": {
+       "350 gallons": "counts-it-wrong",
+       "50 gallons": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "The buried drain must fall 1/2 inch for each foot and be 10 feet long.",
+      "a": "5 inches",
+      "no": {
+       "20 inches": "counts-it-wrong",
+       "10.5 inches": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "An installer's drawing shows a slope of 5 inches on 20 feet, seen from the street.",
+      "a": "A gutter that looks crooked",
+      "no": {
+       "A roof that has become higher": "does-not-know-it-yet",
+       "A pipe that is too short": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "House A: 4 pipes, 2 blocked at the end. House B: 2 pipes, both open. Same roof.",
+      "a": "Both about the same",
+      "no": {
+       "A, since 4 is more than 2": "counts-it-wrong",
+       "B, since fewer pipes are better": "counts-it-wrong"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "design-office",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "roof": "one roof side, 40 feet long, 800 square feet",
+      "need": "8 square inches of pipe: two pipes of 2 by 3 inches, or one of 3 by 4",
+      "trap": "the front door is in the middle"
+     },
+     {
+      "roof": "one roof side, 60 feet long, 1,200 square feet",
+      "need": "12 square inches: two pipes of 2 by 3 inches, one at each end",
+      "trap": "the lawn on the left rises toward the street"
+     },
+     {
+      "roof": "a shed, 12 feet long, 120 square feet",
+      "need": "1.2 square inches: one small pipe is plenty",
+      "trap": "a vegetable bed that would like the water"
+     },
+     {
+      "roof": "one roof side, 100 feet long, 1,500 square feet",
+      "need": "15 square inches: three pipes of 2 by 3 inches",
+      "trap": "the sidewalk is on the right, and it freezes in winter"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil",
+   "setup": "you are the planner | the roof: {roof} | something to think about: {trap}",
+   "ask": "draw it from the front | rule of thumb: 1 square inch of pipe opening for 100 square feet of roof (one good answer: {need}) | mark the high point and draw arrows to each pipe | draw where each pipe lets the water go, at least 5 feet from the wall | write three sentences for the owner: why so many pipes, why this slope, why this end | then attack your own plan: a leaf blocks one pipe; what happens now?",
+   "watch": [
+    {
+     "see": "the pipes fit, but the arrows run away from them",
+     "means": "slope and pipes were planned apart",
+     "next": "start at the high point again"
+    },
+    {
+     "see": "all pipes end on the sidewalk or at the neighbor's",
+     "means": "the water has only moved",
+     "next": "find ground that can soak it up"
+    },
+    {
+     "see": "one blocked pipe floods the plan",
+     "means": "real leaves do that",
+     "next": "a second pipe is a reserve"
+    },
+    {
+     "see": "you round 2.5 pipes down to 2",
+     "means": "check whether one is enough",
+     "next": "there is no fifth of a pipe: round up"
+    }
+   ],
+   "safety": "desk work: installers hang gutters"
+  },
+  {
+   "id": "paper-gutter-race",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "one": "a wide channel with a narrow end",
+      "two": "a narrow channel with a wide end",
+      "out": "both spill: one at the end, one along the way"
+     },
+     {
+      "one": "a channel with one way out",
+      "two": "the same channel, high in the middle, with a way out at each end",
+      "out": "two ways out empty it faster"
+     },
+     {
+      "one": "a level channel",
+      "two": "one end lifted by a pencil",
+      "out": "level: some water stays; lifted: it runs out"
+     },
+     {
+      "one": "one end lifted by a pencil",
+      "two": "the same, with a net of fruit-bag mesh and some torn paper on top",
+      "out": "the net keeps the paper out, and some water runs over it"
+     }
+    ]
+   },
+   "materials": "a strip of cereal-box card folded into a channel and covered with wide tape, a tray, a cup of cold water, a spoon, a pencil, a piece of net from a fruit bag, torn paper, a cloth",
+   "setup": "race two gutters in the tray | first: {one} | second: {two}",
+   "ask": "bet which one takes more spoons of water in ten seconds before it spills | pour evenly and count | likely: {out} | point to the place that set the limit | say it as a rule: the system is only as good as ... | where else in life does the narrowest place decide? (a door, a road, a slow web line)",
+   "watch": [
+    {
+     "see": "water creeps under the card",
+     "means": "the tape has a gap",
+     "next": "tape it again"
+    },
+    {
+     "see": "both take the same",
+     "means": "the spoon may be the limit, not the gutter",
+     "next": "pour faster, from a cup"
+    },
+    {
+     "see": "your rule is about this channel only",
+     "means": "go one step further",
+     "next": "try it on a crowd leaving a hall"
+    }
+   ],
+   "safety": "cold water and a tray; wipe the floor"
+  }
+ ],
+ "left_out": {
+  "why the wall is wet": "gutter-and-water-drainage-assessment",
+  "which guard is best": "depends on the tree and the maker; tests were not opened",
+  "one exact slope": "guides differ, so no question rests on one figure without naming it"
+ },
+ "sources": [
+  "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts (opened: slope, 1 square inch per 100 square feet, pipes 20 to 50 feet apart, 4, 5 and 6 inch gutters, end at least 5 feet out, buried drain at least 10 feet)",
+  "https://extension.umn.edu/moisture-and-mold-indoors/moisture-basements-causes-and-solutions (opened: at least one pipe for 50 feet, at least 4 feet out)"
+ ],
+ "lines": {
+  "lim": "nothing is clogged. What does this gutter lack?",
+  "lim.s": "water moves only downhill, and here it is not led to the pipe",
+  "lim.z": "the water is led the right way, but gutter or pipe cannot take so much at once",
+  "lim.e": "the water gets through the system and is then let go in a bad place",
+  "lim.w1": "they need standing water",
+  "lim.w2": "the narrowest point sets the limit",
+  "lim.w3": "water that leaves well can still end where people slip",
+  "size.q1": "how much does it fall in all?",
+  "size.q1.why": "Four times 10 feet, so four times 1/4 inch.",
+  "size.q2": "how much does it fall in all?",
+  "size.q2.why": "Twice 10 feet, so twice 1/4 inch.",
+  "size.q3": "how long is it?",
+  "size.q3.why": "3/4 is three times 1/4, so three times 10 feet.",
+  "size.q4": "how much must it fall at least?",
+  "size.q4.why": "32 sixteenths are 2 whole inches.",
+  "size.q5": "how much does it fall?",
+  "size.q5.why": "8 times 3 is 24.",
+  "size.q6": "which sentence is true?",
+  "size.q6.why": "Guides differ in the figure. They agree on the direction and that it is small.",
+  "size.q7": "how much opening does it need?",
+  "size.q7.why": "900 divided by 100 is 9.",
+  "size.q8": "how much roof can it serve?",
+  "size.q8.why": "2 times 3 is 6 square inches, and 6 times 100 is 600.",
+  "size.q9": "how much roof can it serve?",
+  "size.q9.why": "3 times 4 is 12, and 12 times 100 is 1,200.",
+  "size.q10": "how many of them does it need?",
+  "size.q10.why": "One serves 600, which is not enough. Two serve 1,200. You round up.",
+  "size.q11": "how many pipes?",
+  "size.q11.why": "120 divided by 40 is 3.",
+  "size.q12": "why?",
+  "size.q12.why": "Water leaves only as fast as the narrowest part lets it.",
+  "size.q13": "what is a good change on paper?",
+  "size.q13.why": "From the middle the water has only 30 feet to go on each side.",
+  "size.q14": "what happens on the right?",
+  "size.q14.why": "It runs down to the right and finds no way out.",
+  "size.q15": "what speaks against it?",
+  "size.q15.why": "Size only helps where size was the limit.",
+  "size.q16": "what is wrong?",
+  "size.q16.why": "A narrow gutter would still send water down the pipe. Here nothing arrives.",
+  "size.q17": "what is wrong?",
+  "size.q17.why": "The water arrives at the pipe, so the slope is right. The pipe cannot take more.",
+  "size.q18": "which part of the plan is missing?",
+  "size.q18.why": "The end of the way is part of the design.",
+  "size.q19": "what changes in a downpour?",
+  "size.q19.why": "A guard keeps leaves out. It adds no room and no slope.",
+  "size.q20": "why?",
+  "size.q20.why": "Even a good guard has to be looked at and cleared.",
+  "size.q21": "how much must the overflow lead away?",
+  "size.q21.why": "300 minus 50 is 250. That is why a barrel needs an overflow that ends away from the wall.",
+  "size.q22": "how much does it fall in all?",
+  "size.q22.why": "Half an inch, ten times.",
+  "size.q23": "what will people notice?",
+  "size.q23.why": "Too much slope looks odd and leaves a gap under the roof edge. That is one reason for the small figure.",
+  "size.q24": "which copes better?",
+  "size.q24.why": "Only open pipes count: two and two."
+ }
+}

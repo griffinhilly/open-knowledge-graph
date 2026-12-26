@@ -23,59 +23,91 @@ status: validated
 # Roof System Types and Inspection Basics
 
 ## Core Idea
-Roofs are made from different materials (asphalt shingles, metal, tile, flat membrane) with different lifespans and failure modes. Understanding your roof type helps you know what to inspect for and when to expect repairs or replacement.
+Your roof is a stack of layers, not one thing. The top layer sheds the rain, a second one is the reserve, and thin metal closes the joints. Shingles, metal, tile and flat roofs wear out in different ways and after different times. If you know the kind, you know which sign to look for and when a family should start to plan.
 
 ## How It's Best Learned
-Observe your roof from a distance and note its shape and materials. Use binoculars to see shingle condition without climbing. Read your home inspection report or warranty documentation. Research the typical lifespan for your specific roof type and climate.
+1. Look at pictures of four roofs: shingles, metal, clay tile and flat. Name them.
+2. Draw a slope from the side with its layers: boards, second layer, covering. Add a chimney and the metal around it.
+3. Beside each kind, write its first sign of age.
+4. On a walk with a grown-up, name the roofs you pass from the sidewalk. Stay out of the street and never look toward the sun.
+5. Write the life span of each kind as a range, such as 40 to 80 years.
+6. Try one sum: price divided by years.
+
+If you are stuck, ask how water leaves this roof, and where it could get stuck.
 
 ## Common Misconceptions
-- All roofs last the same number of years. - Missing one shingle doesn't matter. - Roof leaks come from the location where you see water inside. - You should never walk on your own roof. - Asphalt shingles cannot be repaired.
+- “All roofs last the same time.” Shingles last about 20 to 30 years, slate often a lifetime.
+- One missing shingle does matter. The layer below is only a reserve.
+- “The leak is right above the stain.” Water runs along the wood first.
+- Walking on your own roof is not all right, even if you are careful. A fall can kill, and only trained people go up.
+- “Worn shingles always mean a new roof.” A roofer can often replace a few.
+- Metal can leak too, since it has screws and seams.
 
 ## Questions
 
 ```yaml
-- question: "You notice a water stain on your ceiling directly below a vent pipe that passes through the roof. What is the most accurate approach for finding the source of the leak?"
+- question: "A ceiling stain lies right below a vent pipe that goes through the roof. What does a roofer check first?"
   type: multiple-choice
   options:
-    - "Seal the area around the ceiling stain and repaint to prevent further damage"
-    - "Replace all shingles in the area directly above the stain"
-    - "Inspect the flashing around the vent pipe and trace the water path uphill from the interior stain"
-    - "The stain is directly below the entry point, so the vent pipe itself must be the problem"
-  answer: 2
-  explanation: "Water that enters a roof breach travels along the decking, rafters, or insulation before dripping — sometimes several feet from the actual entry point. The stain shows where water eventually fell, not where it entered. Near a vent pipe, the most likely culprit is the flashing (the metal pieces that seal the joint between the pipe and the roof). Tracing a leak means following the path uphill from visible moisture, not just looking directly above the stain."
+    - "The paint around the stain and the color it left behind"
+    - "The inside of the pipe, to see whether leaves or a nest block it"
+    - "Every single shingle on the other side of the whole house"
+    - "The metal and seal around the pipe, and the slope above it"
+  answer: 3
+  explanation: "Joints leak more often than whole shingles, and water runs downhill along wood before it drips. Paint only hides the mark."
 
-- question: "You have a standard 3-tab asphalt shingle roof installed 18 years ago. From the ground, the roof looks fine — no visible missing shingles or obvious damage. What is the most appropriate conclusion?"
+- question: "Three-tab shingles last about 20 years. This roof is 18 and looks fine from the ground. What is sensible?"
   type: multiple-choice
   options:
-    - "The roof is in excellent condition and needs no attention"
-    - "The roof will last another 15–20 years based on its appearance"
-    - "The roof is near the end of its typical lifespan and should be in your planning horizon for replacement"
-    - "Only a professional inspection can determine anything about a roof's condition"
+    - "Wait until it leaks"
+    - "Order a new roof for this week"
+    - "Ask a roofer to look, and start to save"
+    - "Paint the shingles to make them last"
   answer: 2
-  explanation: "Standard 3-tab asphalt shingles have a typical lifespan of 15–20 years. At 18 years, this roof is at or near the end of its rated life. 'Looks fine from the ground' is unreliable: granule loss, underlayment degradation, and flashing failures may not be visible without closer inspection. Proactive replacement planning — before a failure causes interior water damage — is almost always cheaper than emergency replacement. The material's age is a key planning input regardless of surface appearance."
+  explanation: "The figure is a rough one: some roofs last longer and some fail sooner. Paint does not mend worn shingles, and waiting risks wet ceilings."
 
-- question: "The location where water damage appears on a ceiling is usually directly below the spot where rain is entering the roof."
+- question: "The wet spot on a ceiling is usually right below the hole in the roof."
   type: true-false
   answer: false
-  explanation: "This is the most practically important misconception about roof leaks. Water enters at a breach, then travels along roof decking, rafters, or insulation — sometimes several feet horizontally — before dripping and staining a ceiling. Repairing only what's directly above the stain often fails to fix the leak. Accurate diagnosis requires tracing the water path uphill and toward any roof penetrations (chimneys, vents, skylights) where flashing may have failed."
+  explanation: "Water runs along boards and beams before it drips, sometimes for several feet."
 
-- question: "A roof with one or two missing shingles can still provide some water protection because the underlayment beneath acts as a secondary barrier."
+- question: "If one shingle is missing, the layer below can keep water out for a while."
   type: true-false
   answer: true
-  explanation: "Roofs are systems of layers. Beneath the shingles is an underlayment (felt paper or synthetic membrane) that provides a secondary water barrier. A missing shingle exposes the underlayment, which can protect the roof temporarily — this is why contractors sometimes install only underlayment as short-term protection on a damaged roof. However, the shingles must still be repaired promptly: underlayment is not designed for long-term exposure to sun and weather."
+  explanation: "That layer is a reserve and is not made for sun and wind. The shingle still has to be replaced soon."
 
-- question: "Why are flashing failures disproportionately responsible for roof leaks, and where should you look first when tracing a suspected leak?"
+- question: "Why do roofs leak more often at a chimney than in the middle of the slope?"
   type: short-answer
-  answer: "Flashing is thin metal placed at joints where two surfaces meet — around chimneys, vent pipes, skylights, and roof valleys. These are inherently vulnerable points because water naturally flows toward and collects at low points and penetrations. Flashing can crack, separate, or corrode over time. When tracing a leak, inspect flashing at any roof penetration near (and uphill from) where you see interior moisture, since water typically enters there and travels before appearing inside."
-  explanation: "Flat roof surfaces shed water well; joints and penetrations are where systems fail. This is why roofers pay careful attention to flashing installation and why flashing is often the first thing to inspect or replace when a leak develops. The principle connects to the broader idea that a roof is a system — understanding each layer's role helps diagnose which layer has failed."
+  answer: "In the middle, overlapping pieces carry the water down. At a chimney the surface is broken, and thin metal and a seal must close the joint. They can bend, rust or come loose."
+  explanation: "A good answer names the joint and what closes it."
 ```
 
 ## Explainer
 
-Your home's roof is not one material — it is a **system** of layers that work together to shed water away from the structure. Understanding how the system is designed tells you what to look for when inspecting it and why specific failure modes matter. The roof's primary job is to move water from where it falls to where it can harmlessly drain away, and every component is designed with that principle in mind.
+Rain wants to run down. A good roof lets it do that without coming in. To see how, look at what lies under the part you can see.
 
-The most common residential roof in North America is the **asphalt shingle** roof: a sloped surface (the slope is often described as pitch — rise over run, which connects to your angle and geometry background) covered in overlapping shingles that direct water downhill like fish scales. Beneath the shingles is a layer of **underlayment** (typically felt paper or synthetic membrane) that provides a secondary water barrier if a shingle is damaged. Beneath that is the **roof deck** — oriented strand board or plywood — that gives the whole assembly structural integrity. At the edges and at penetrations (chimneys, vents, skylights), **flashing** — thin metal pieces — redirects water away from joints where two surfaces meet. Flashing failures are responsible for a disproportionate share of roof leaks; if you see water staining inside near a chimney or vent, the flashing is the first place to investigate.
+A sloped roof is a stack. On top is the covering. Under it lies a second layer of felt or plastic, and then boards. At each joint, thin metal called flashing closes the gap.
 
-Roof material determines expected lifespan. Standard 3-tab asphalt shingles last roughly 15-20 years; architectural (dimensional) shingles, 25-30 years; metal roofing, 40-70 years; clay or concrete tile, 50+ years. The corollary: a roof near the end of its rated lifespan needs to be in your planning horizon. A 22-year-old 3-tab shingle roof that looks fine today is likely within 3-5 years of needing replacement — proactive replacement, rather than emergency replacement after a leak causes interior damage, is almost always cheaper. **Area calculations** you have already practiced apply here: multiply the footprint of the roof (in squares — a square equals 100 square feet) to estimate material quantities for replacement quotes.
+There are four common kinds.
 
-Ground-level inspection with binoculars covers most of what a homeowner needs to assess. Signs of aging in asphalt shingles: **granule loss** (the gritty coating on shingles wears off and shows up as sediment in gutters or exposed dark substrate on the shingles), **curling** at the edges (cupped or clawed shingles), missing shingles, and dark streaks (algae growth, which is cosmetic but indicates moisture exposure). For metal roofs, look for rust at fasteners and sealant cracking at seams. For flat or low-slope membrane roofs, look for ponding water, cracks in the membrane, and deteriorating seams. The critical diagnostic insight: **leaks rarely appear directly above where you see water damage inside**. Water enters at a breach, then travels along roof decking, rafters, or insulation before dropping and staining a ceiling that may be several feet from the actual entry point. Tracing leaks requires following the path uphill from where you see moisture.
+**Asphalt shingles** last about 20 to 30 years. The first signs of age are grit and curling.
+
+**Metal panels** last about 40 to 80 years. Look for rust or loose screws.
+
+**Clay tile and slate** often last 60 to 100 years or more. Cracked pieces are the first sign. These roofs are very heavy.
+
+**A flat roof** is one sealed skin of rubber or plastic. It lasts about 7 to 25 years. Puddles and open seams warn you.
+
+All these numbers are ranges. Sun, storms, trees and the quality of the work move them.
+
+A slope is longer than the ground under it. So a sloped roof is larger than the floor plan. Roofers count in squares of 100 square feet.
+
+**One example from start to end.** Each half of a roof is 30 feet long. It runs 20 feet up the slope. 30 times 20 is 600. Two halves make 1,200 square feet, which is 12 squares. New shingles cost 9,600 dollars and last 20 years. That is 480 a year. The price is made up.
+
+That single number helps you compare two offers. But the sum does not tell how long the people will stay. Nor does it tell how heavy the covering is, or who can repair it.
+
+A leak often starts at a joint, some way uphill from the wet spot inside.
+
+From the ground, you can name the kind and the signs. Nobody walks on a roof to look. Roofers are trained and tied on.
+
+Old gray cement sheets on a shed or house can hold asbestos. Nobody breaks, brushes or drills them. In a rented home, the owner takes care of the roof, and you report what you see.

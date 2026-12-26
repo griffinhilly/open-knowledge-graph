@@ -1,0 +1,865 @@
+{
+ "topic": "commedia-dell-arte-tradition",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: stock character, scenario (canovaccio), lazzo (plural lazzi), zanni, vecchi, innamorati, improvisation, mask",
+  "when": "Italy, 16th to 18th century; professional troupes; a contract from Padua 1545 is often named as the first",
+  "women": "women acted for pay in these troupes from the 1560s: Lucrezia Di Siena signed a contract in Rome on 10 October 1564, when in England only men and boys played",
+  "masks": "half masks of leather for the old men and the servants; the lovers and the women usually without; a half mask leaves the mouth free to speak",
+  "fixed": "fixed: the types, the plot outline, practiced jokes and speeches; free: the words and the timing of the evening",
+  "trace": "traces: Molière, Goldoni, Punch (from Pulcinella), pantomime, clowns; “like” is not yet “comes from”"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "names types and terms"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "finds the type behind a line, by what they want"
+  },
+  "fixed": {
+   "claim": "explain",
+   "does": "tells what was fixed before from what was made up in the evening (counterexample job)"
+  },
+  "play": {
+   "claim": "transfer",
+   "does": "writes and plays a scenario with one lazzo"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses a neighbor of the right one",
+   "suggests": "may know the family but not the difference",
+   "next": "say in one sentence what sets the two apart"
+  },
+  "mixes-up-the-types": {
+   "looks": "gives the line to another type",
+   "suggests": "may know the names but not the wishes",
+   "next": "ask: what does this one want most?"
+  },
+  "thinks-all-was-made-up": {
+   "looks": "thinks a fixed part was made up on the spot",
+   "suggests": "may have heard that all was improvised",
+   "next": "plot outline, types and practiced gags were fixed"
+  },
+  "thinks-all-was-fixed": {
+   "looks": "thinks a free part was fixed",
+   "suggests": "may think of a written play",
+   "next": "the exact words were found in the moment"
+  }
+ },
+ "tasks": [
+  {
+   "id": "types-and-terms",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "com",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "the rich old merchant from Venice who guards his money",
+      "a": "Pantalone",
+      "near": [
+       "Dottore",
+       "Capitano"
+      ],
+      "w": "p1"
+     },
+     {
+      "q": "the talker from Bologna who is proud of his learning",
+      "a": "Dottore",
+      "near": [
+       "Pantalone",
+       "Brighella"
+      ],
+      "w": "p2"
+     },
+     {
+      "q": "the soldier who boasts and runs away",
+      "a": "Capitano",
+      "near": [
+       "Dottore",
+       "Pulcinella"
+      ],
+      "w": "p3"
+     },
+     {
+      "q": "the hungry, quick servant in patches",
+      "a": "Arlecchino",
+      "near": [
+       "Brighella",
+       "Pantalone"
+      ],
+      "w": "p4"
+     },
+     {
+      "q": "the sly servant who plans the tricks",
+      "a": "Brighella",
+      "near": [
+       "Arlecchino",
+       "Capitano"
+      ],
+      "w": "p5"
+     },
+     {
+      "q": "the clown from Naples in white, with a hooked nose",
+      "a": "Pulcinella",
+      "near": [
+       "Arlecchino",
+       "Dottore"
+      ],
+      "w": "p6"
+     },
+     {
+      "q": "the clever maid who sees through everybody",
+      "a": "Colombina",
+      "near": [
+       "Lucrezia Di Siena",
+       "Brighella"
+      ],
+      "w": "p7"
+     },
+     {
+      "q": "the young lovers",
+      "a": "innamorati",
+      "near": [
+       "zanni",
+       "vecchi"
+      ],
+      "w": "p8"
+     },
+     {
+      "q": "the servants",
+      "a": "zanni",
+      "near": [
+       "vecchi",
+       "innamorati"
+      ],
+      "w": "p9"
+     },
+     {
+      "q": "the old men",
+      "a": "vecchi",
+      "near": [
+       "zanni",
+       "innamorati"
+      ],
+      "w": "p10"
+     },
+     {
+      "q": "the outline of the plot, without full dialogue",
+      "a": "scenario",
+      "near": [
+       "lazzo",
+       "improvisation"
+      ],
+      "w": "p11"
+     },
+     {
+      "q": "a practiced comic turn that can be put in anywhere",
+      "a": "lazzo",
+      "near": [
+       "scenario",
+       "half mask"
+      ],
+      "w": "p12"
+     },
+     {
+      "q": "a type the audience knows at first sight",
+      "a": "stock character",
+      "near": [
+       "innamorati",
+       "scenario"
+      ],
+      "w": "p13"
+     },
+     {
+      "q": "making up words and action as you play",
+      "a": "improvisation",
+      "near": [
+       "scenario",
+       "lazzo"
+      ],
+      "w": "p14"
+     },
+     {
+      "q": "the leather cover for the upper face",
+      "a": "half mask",
+      "near": [
+       "lazzo",
+       "stock character"
+      ],
+      "w": "p15"
+     },
+     {
+      "q": "the actress whose contract of 1564 is still known",
+      "a": "Lucrezia Di Siena",
+      "near": [
+       "Colombina",
+       "Flaminio Scala"
+      ],
+      "w": "p16"
+     },
+     {
+      "q": "the man who had fifty outlines printed in 1611",
+      "a": "Flaminio Scala",
+      "near": [
+       "Carlo Goldoni",
+       "Lucrezia Di Siena"
+      ],
+      "w": "p17"
+     },
+     {
+      "q": "the writer of “The Servant of Two Masters”",
+      "a": "Carlo Goldoni",
+      "near": [
+       "Flaminio Scala",
+       "Dottore"
+      ],
+      "w": "p18"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-says-that",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "comline",
+    "groups": {
+     "p": "Pantalone",
+     "d": "Dottore",
+     "c": "Capitano",
+     "a": "Arlecchino"
+    },
+    "items": [
+     {
+      "t": "“Three candles? One is enough, and blow it out when you blink.”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“My daughter marries whom I choose, and he brings the furniture.”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Who has moved my purse by a finger’s breadth?”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“A doctor costs a ducat. I feel better already.”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Love, love! What does it earn in a year?”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Count the spoons before the guests go.”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“You want wages? You live here for nothing!”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Put out the fire. The guests are warm enough from talking.”",
+      "g": "p",
+      "e": {
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“A door, from the Latin porta, is either open or not closed.”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“As I said in my third book, which nobody has read ...”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Allow me to explain rain, beginning with Adam.”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“He who sleeps is, strictly speaking, not awake.”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I shall be brief. There are nineteen points.”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“In Bologna even the pigeons quote me.”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“This soup, scientifically seen, is wet.”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Silence, please! I am about to quote myself.”",
+      "g": "d",
+      "e": {
+       "p": "mixes-up-the-types",
+       "c": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I once beat forty men before breakfast. A mouse? Where?”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I am not hiding. I am watching the enemy from under the table.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“My sword is so feared that I leave it at home.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I would fight him, but he is lucky that it is Tuesday.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Moonlight turns pale when I step outside.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“That noise was my courage. It is stretching.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Hold me back! Why is nobody holding me back?”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I let the lion go. He had a family.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "a": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I gave the letter to the soup and ate the ... no, wait.”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“Two masters, two dinners. Who could say no?”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“You said run, so I ran. Where to, you did not say.”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“If I sleep now, I shall be hungry later. If I eat now ... good plan!”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I have lost the key, but I know just where the hole is.”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“The cheese looked lonely, sir.”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I was so quick that I was back before I left the parcel.”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     },
+     {
+      "t": "“I ate the note, sir, but I remember how it tasted.”",
+      "g": "a",
+      "e": {
+       "p": "mixes-up-the-types",
+       "d": "mixes-up-the-types",
+       "c": "mixes-up-the-types"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fixed-or-found-in-the-moment",
+   "can": "fixed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "comfix",
+    "groups": {
+     "f": "settled before",
+     "m": "found while playing"
+    },
+    "items": [
+     {
+      "t": "Pantalone is a miser.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The lovers marry at the end.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The outline says: scene 4, night, a ladder.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The actress knows a page of love speeches by heart.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The servant’s mask is of leather.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The two servants have practiced the trick with the letter for weeks.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "Who enters after the quarrel stands in the written outline.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The boaster carries a long sword.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The old men stand in the way of the lovers.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The signal that ends a comic turn is agreed.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The doctor comes from Bologna.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The troupe has a contract about pay.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The actors agreed on the ending an hour ago.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The lute player knows which song follows the quarrel.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "A ladder stands ready behind the curtain for the night scene.",
+      "g": "f",
+      "e": {
+       "m": "thinks-all-was-made-up"
+      }
+     },
+     {
+      "t": "The servant answers a sneeze in the third row.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "A joke gets a big laugh, so the actor adds one more round.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "It begins to drizzle, and the boaster blames the rain.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "The maid names the market square of the town they are in today.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "A dog walks on, and the doctor gives it a lecture.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "The audience is tired, so the speech is cut short.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "The mask strap slips, and the actor turns it into a joke.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "The merchant borrows a hat from a man in front.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "The lovers wait longer today because the servant is on a roll.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "Church bells ring, and all of them count along.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "Somebody calls out the answer, and the servant thanks him.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "A line goes wrong, and the partner saves it with another.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "The servant spots a baker in the crowd and smells bread all evening.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "Thunder rolls, and the lovers swear by it.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     },
+     {
+      "t": "The boaster forgets a trick and makes a trick of that.",
+      "g": "m",
+      "e": {
+       "f": "thinks-all-was-fixed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-plan-without-lines",
+   "can": "play",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a letter must reach a lover, and the old man wants to read it",
+      "l": "the letter sticks to every hand"
+     },
+     {
+      "p": "a boaster must fetch a bucket from the dark cellar",
+      "l": "he finds ever new reasons to go later"
+     },
+     {
+      "p": "a hungry servant guards a cake",
+      "l": "he looks away, and his own hand creeps nearer"
+     }
+    ]
+   },
+   "materials": "paper; two hats or paper signs with the names; alone: play both parts, or use two spoons as puppets",
+   "setup": "plot: {p} | comic turn (lazzo): {l}",
+   "ask": "write a plan of five lines: who comes, what they want, what goes wrong; no dialogue | say what each person wants in three words | work out the comic turn in three steps: it goes well, it goes a little wrong, it goes quite wrong | agree on the signal that ends it | play it twice; the words may change, the plan may not | write what was the same both times and what was new | choose a type by what they want, never by a people, an accent or a body",
+   "watch": [
+    {
+     "see": "you write out all the lines",
+     "means": "then it is a script",
+     "next": "cross them out and keep the wishes"
+    },
+    {
+     "see": "nobody knows how to go on",
+     "means": "someone has forgotten what they want",
+     "next": "say the wish aloud, in the part"
+    },
+    {
+     "see": "the turn goes on too long",
+     "means": "the signal is missing",
+     "next": "give it after the third step"
+    },
+    {
+     "see": "the joke is that someone is hit",
+     "means": "the old plays had plenty of beating",
+     "next": "let the object win, not the stick"
+    }
+   ],
+   "safety": "no hitting, falling, tripping or pushing; a clear floor; the plan can be played sitting; stop when one of you says stop"
+  }
+ ],
+ "left_out": {
+  "beatings and falls": "left out on purpose, and said so",
+  "the old jokes about foreigners, women and bodies": "told as a fact of the time in the lesson, not played"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Commedia_dell%27arte",
+  "https://encyclopedia.com/literature-and-arts/performing-arts/theater/commedia-dellarte",
+  "https://en.wikipedia.org/wiki/Flaminio_Scala"
+ ],
+ "lines": {
+  "com": "who or what is it?",
+  "com.flip": "which description fits this name?",
+  "com.why": "the name belongs to just this",
+  "com.p1": "red trousers, dark cape, purse",
+  "com.p2": "much Latin, little sense",
+  "com.p3": "long sword, short courage",
+  "com.p4": "his patches later became diamonds",
+  "com.p5": "he thinks first and looks for his gain",
+  "com.p6": "the English Punch comes from him",
+  "com.p7": "usually without a mask",
+  "com.p8": "fine speech, no masks",
+  "com.p9": "they keep the plot moving",
+  "com.p10": "they stand in the way of the lovers",
+  "com.p11": "it tells what happens, not what to say",
+  "com.p12": "the fly, the letter, the ladder",
+  "com.p13": "the same from play to play",
+  "com.p14": "inside an agreed plan",
+  "com.p15": "the mouth stays free",
+  "com.p16": "signed in Rome on 10 October 1564",
+  "com.p17": "so we can still read them",
+  "com.p18": "he later wrote the words out in full",
+  "comline": "which type could say this? Look at what the person wants.",
+  "comline.p": "he wants to keep his money and give the orders",
+  "comline.d": "he wants to be admired for his learning",
+  "comline.c": "he wants to be thought brave",
+  "comline.a": "he wants his dinner and gets things muddled",
+  "comfix": "was this settled before the show, or found while playing?",
+  "comfix.f": "known, agreed or practiced beforehand",
+  "comfix.m": "it answers this evening and this audience"
+ }
+}

@@ -1,0 +1,741 @@
+{
+ "topic": "thermostat-and-hvac-control",
+ "learner": "self",
+ "understand": {
+  "switch": "most thermostats are a switch and not a gas pedal: higher does not mean faster",
+  "loss": "a home loses heat in step with the difference between inside and outside; a cooler home loses less",
+  "setback": "the lower and the longer, the more is saved; limits are people, pets, pipes, damp and some heat pumps",
+  "fit": "a heat pump and a radiator under the floor need other settings; not every thermostat fits every home",
+  "who": "you: read, count, propose a schedule, press buttons if the family agrees | an electrician or heating technician: wires"
+ },
+ "can": {
+  "effect": {
+   "claim": "recognize",
+   "does": "predicts what a change does to the energy used"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons about rate, loss and limits, with numbers"
+  },
+  "plan": {
+   "claim": "produce",
+   "does": "writes a heating schedule that fits people and saves, and works out by how much the loss falls"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "finds things at home that are a switch with a target, and tests the idea by thinking"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "saves-or-not",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "save",
+    "groups": {
+     "d": "uses less",
+     "u": "uses more",
+     "n": "changes nothing much"
+    },
+    "items": [
+     {
+      "t": "62 instead of 70 degrees at night in January",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "close the shades on the sunny side in July",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "set the cooling at 80 while nobody is home",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "shut the window before the heating goes on",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "heat the guest room less when no guest is there, as long as pipes stay safe",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "set the night program to start one hour earlier in winter",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "air for five minutes with the window wide open, not all day on a slit, heating down",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "lower the winter setting from 72 to 69 for the whole day",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "let the winter sun in through the south window",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "use a fan over the table and set the cooling 3 degrees higher",
+      "g": "d",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "set 85 to get to 70 faster, and forget it there",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "cool to 68 instead of 76 in August",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "leave the front door open while heating",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "cancel the night program in winter",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "let the cooling run with the balcony door open",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "run a heater and the cooling at the same time in two rooms side by side",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "hold 74 day and night in winter instead of 68",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "stand a lamp under the thermostat in summer",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "leave the ceiling fan on in an empty room",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "press hold at the high setting before a trip in winter",
+      "g": "u",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "n": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "show the temperature in Celsius instead of Fahrenheit",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "hang a new frame around the thermostat, with its slots free",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "change the color of the screen",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "give the night program another name",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "set 85 instead of 72 for the first ten minutes, then back in time",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "lock the buttons and keep the same settings",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "read the temperature aloud each hour",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "swap the batteries for new ones of the same kind",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "put the same schedule on paper on the refrigerator",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "turn the brightness of the numbers down",
+      "g": "n",
+      "e": {
+       "d": "mixes-up-near-ones",
+       "u": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "thermostat-reasons",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "heat",
+    "items": [
+     {
+      "id": "q1",
+      "show": "It is 60 degrees in the room. You want 70. One sets 70, one sets 85. An ordinary furnace.",
+      "a": "Both at the same time",
+      "no": {
+       "The one with 85": "goes-by-the-look",
+       "The one with 70": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "A gas pedal, a light switch, an oven dial.",
+      "a": "The oven dial: it stops at a temperature",
+      "no": {
+       "The gas pedal: more gives more speed": "goes-by-the-look",
+       "The light switch: it knows no temperature": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "70 inside, 30 outside. At night 62 inside.",
+      "a": "By a fifth",
+      "no": {
+       "By 8 percent": "counts-it-wrong",
+       "By four fifths": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "70 inside, 50 outside. At night 62 inside.",
+      "a": "By 40 percent",
+      "no": {
+       "By 20 percent": "counts-it-wrong",
+       "By 8 percent": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "“In the morning the furnace must work so hard that nothing is saved.”",
+      "a": "The cooler house lost less all night",
+      "no": {
+       "The furnace never works in the morning": "does-not-know-it-yet",
+       "The house stays cool all day": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "Family A sets 60 for 8 hours, family B turns the heating off for the same 8 hours, and it falls to 55.",
+      "a": "B, but pipes, damp and people set a limit",
+      "no": {
+       "A, since off uses more than on": "does-not-know-it-yet",
+       "Neither, both lose the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A house falls only from 70 to 67 in one hour of shopping.",
+      "a": "Little: it hardly cools down",
+      "no": {
+       "Very much: each minute counts double": "more-is-better",
+       "Nothing: it even costs more": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A family has a heat pump with an electric extra heater. They set 60 at night and 72 at 6 a.m. The bill rises.",
+      "a": "The big jump turned on the extra heater",
+      "no": {
+       "The heat pump ran too little at night": "does-not-know-it-yet",
+       "Heat pumps cannot heat a home during the night": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "“A smart thermostat saves by itself.”",
+      "a": "When the family already keeps a good schedule",
+      "no": {
+       "When it hangs on an inside wall": "does-not-know-it-yet",
+       "When its screen is small": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "The thermostat hangs above a lamp. In winter the rooms stay cold.",
+      "a": "It feels the lamp and stops too early",
+      "no": {
+       "Lamps use up the heat of the room": "does-not-know-it-yet",
+       "The light makes it blink and then lose its settings": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "The bill fell from 200 to 150 after the new schedule. The month was much milder than last year's.",
+      "a": "Part of it may come from the weather",
+      "no": {
+       "The schedule saved 50 for sure": "goes-by-the-look",
+       "The schedule saved nothing": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "Up to 10 percent a year is what the US energy department names for a good schedule. Heating and cooling cost 900 a year.",
+      "a": "90",
+      "no": {
+       "9": "counts-it-wrong",
+       "900": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "The new thermostat costs 120 and saves 40 a year.",
+      "a": "After 3 years",
+      "no": {
+       "After 80 years": "counts-it-wrong",
+       "After 4 months": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "Grandmother is 85 and feels cold at 64.",
+      "a": "It keeps her room warmer",
+      "no": {
+       "It saves first, blankets are cheap": "does-not-know-it-yet",
+       "It heats the hall instead": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A family goes away for a week in January and wants to switch the heating off.",
+      "a": "Frozen pipes",
+      "no": {
+       "A furnace that wears out from resting": "does-not-know-it-yet",
+       "A higher bill than with heating on": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A dog stays at home in July. The family sets the cooling to off.",
+      "a": "The dog can die of the heat",
+      "no": {
+       "The dog will switch it on again": "does-not-know-it-yet",
+       "The cooling breaks if it rests": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "An old round thermostat is taken down. A small glass bulb with silver liquid is inside.",
+      "a": "Nobody opens it, a grown-up takes it away",
+      "no": {
+       "Leave it on a shelf for a few years": "stays-in-danger",
+       "Put it in the trash, since the amount is so small": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Your cousin wants to swap the thermostat with a video. Thick wires come out of the wall.",
+      "a": "Stop, that is for an electrician",
+      "no": {
+       "Turn it off with the button first": "takes-on-a-trained-job",
+       "Pull them out one by one": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "Upstairs it is 75, downstairs 66, one thermostat downstairs.",
+      "a": "It only knows the downstairs air",
+      "no": {
+       "The furnace is stronger upstairs": "does-not-know-it-yet",
+       "The number is an average of both": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "Sam sets 66, Kim sets 74, ten times a day.",
+      "a": "One schedule that both have agreed on",
+      "no": {
+       "A lock whose number only Sam has": "more-is-better",
+       "Two thermostats side by side": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "The screen says “auxiliary heat” all day at 45 degrees outside.",
+      "a": "Tell a grown-up to call the technician",
+      "no": {
+       "Be glad: more heat is better": "does-not-know-it-yet",
+       "Open the box and pull a wire": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "The schedule says 62 from 8 to 4. Since Monday somebody works at home.",
+      "a": "The schedule fits last week's life",
+      "no": {
+       "62 is forbidden by day": "does-not-know-it-yet",
+       "Schedules only work at night and on weekends": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "Two homes lower the setting by 8 degrees at night. One is well insulated and cools slowly.",
+      "a": "The leaky one, since it had more to lose",
+      "no": {
+       "The insulated one, since it is modern": "goes-by-the-look",
+       "Both save exactly the same": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "You rent and cannot change the thermostat: the owner heats for all.",
+      "a": "Shades, shut windows, a note about the hours",
+      "no": {
+       "Open the windows until the owner notices": "takes-on-a-trained-job",
+       "Take the cover off the thermostat": "takes-on-a-trained-job"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "schedule-for-a-week",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "two parents, two children, out from 8 to 4, asleep from 10 to 6; furnace; outside 30 degrees",
+      "limit": "the baby cousin sleeps here on weekends"
+     },
+     {
+      "home": "a grandfather at home all day, one teenager at school; furnace; outside 40 degrees",
+      "limit": "he feels cold below 68"
+     },
+     {
+      "home": "one parent on night shift, sleeps from 9 to 4; one child at school; furnace; outside 20 degrees",
+      "limit": "a water pipe runs in the outside wall"
+     },
+     {
+      "home": "a family with a heat pump and an electric extra heater; out from 8 to 3; outside 35 degrees",
+      "limit": "large jumps in the morning turn on the extra heater"
+     }
+    ]
+   },
+   "materials": "paper, a ruler, a pencil",
+   "setup": "a home in winter | {home} | the limit: {limit}",
+   "ask": "draw a line of 24 hours and mark who is home, awake or asleep | write a temperature for each part | work out for the night: inside minus outside before, inside minus outside now; by which share does the loss fall? | check the plan against the limit and change it | write the plan on one card so that everybody can read it | last: which person in the plan would complain first, and what would you offer?",
+   "watch": [
+    {
+     "see": "the plan has one number for the whole day",
+     "means": "then nothing is saved",
+     "next": "look for the hours when nobody needs it"
+    },
+    {
+     "see": "the share is worked out from the inside number alone",
+     "means": "8 out of 70 is not the point",
+     "next": "take the difference to the outside"
+    },
+    {
+     "see": "the limit is forgotten",
+     "means": "the saving costs somebody's health or a pipe",
+     "next": "write the limit at the top"
+    },
+    {
+     "see": "you want to put it into the real thermostat",
+     "means": "the family lives with it",
+     "next": "show them the card first"
+    }
+   ],
+   "safety": "paper only; nobody opens a thermostat or touches its wires"
+  },
+  {
+   "id": "pedal-or-switch",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "thing": "an oven set at 400 instead of 350, to be at 350 sooner",
+      "truth": "in most ovens the heat runs at full strength until the target; 350 comes no sooner, and the cake burns"
+     },
+     {
+      "thing": "a refrigerator turned to the coldest setting, to cool the milk faster",
+      "truth": "the motor runs longer, not harder; later the lettuce freezes"
+     },
+     {
+      "thing": "an elevator button pressed ten times",
+      "truth": "the call is already stored; more presses add nothing"
+     },
+     {
+      "thing": "a gas pedal pressed harder",
+      "truth": "here more does give more: it is no switch with a target; some modern heat pumps and burners also work like this in part"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a case | {thing}",
+   "ask": "say what people hope for | draw a graph: time along the bottom, temperature or place up the side; one line for the normal setting, one for the high one | where do the two lines run together, and where do they part? | compare: {truth} | write one sentence that would convince somebody who turns the thermostat up to 85 | last: find one more thing at home of each kind",
+   "watch": [
+    {
+     "see": "the high line is steeper from the start",
+     "means": "that is the pedal idea",
+     "next": "ask: does the machine know a middle strength?"
+    },
+    {
+     "see": "the lines never part",
+     "means": "then the high setting would do no harm",
+     "next": "let time run on beyond the target"
+    },
+    {
+     "see": "you say it is always a switch",
+     "means": "some machines can run at half strength",
+     "next": "write most, not all"
+    }
+   ],
+   "safety": "thinking and drawing only; the real oven, refrigerator and heating stay as they are"
+  }
+ ],
+ "left_out": {
+  "changing or wiring a thermostat": "heating technician or electrician",
+  "zones with dampers": "named on the page, not scored"
+ },
+ "sources": [
+  "https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf (opened: up to 10 percent a year for 7 to 10 F less for 8 hours a day; heat pumps are an exception; pets)",
+  "https://www.epa.gov/mercury/mercury-consumer-products (opened: old thermostats can hold mercury)",
+  "summary only: DOE and a state extension on the false idea that the furnace works harder after a setback",
+  "own sums: loss in step with the difference",
+  "from memory: some thermostats carry full line voltage"
+ ],
+ "lines": {
+  "save": "what does this do to the energy for heating or cooling, all else equal?",
+  "save.d": "the difference between inside and outside gets smaller, or less heat gets lost",
+  "save.u": "the difference gets larger, or heat or cold is let out",
+  "save.n": "it changes neither the temperature difference nor the loss of heat",
+  "save.w1": "the fan cools the people, so the air may be warmer; turn it off when nobody is there",
+  "save.w2": "it feels warm and lets the cooling run on",
+  "save.w3": "a fan cools skin, not air, and its motor uses power",
+  "save.w4": "the furnace runs at the same strength; only forgetting costs",
+  "heat.q1": "who gets to 70 first?",
+  "heat.q1.why": "The furnace is on or off. At 85 it just does not stop at 70.",
+  "heat.q2": "which works like most thermostats?",
+  "heat.q2.why": "The oven heats at full strength until it is hot enough. A higher number means later, not faster.",
+  "heat.q3": "by how much does the loss fall?",
+  "heat.q3.why": "The difference goes from 40 to 32. 8 out of 40 is one fifth, 20 percent.",
+  "heat.q4": "by how much does the loss fall?",
+  "heat.q4.why": "From 20 to 12: 8 out of 20. On mild nights the same step saves a larger share.",
+  "heat.q5": "what is wrong?",
+  "heat.q5.why": "Reheating puts back what is missing. That is less than what would have been lost at the high setting.",
+  "heat.q6": "who loses less heat?",
+  "heat.q6.why": "The lower, the less is lost. Off is not wrong because of energy, but it can freeze pipes and people.",
+  "heat.q7": "is a setback for that hour worth much?",
+  "heat.q7.why": "The saving comes from the hours at the lower temperature. Long and low saves the most.",
+  "heat.q8": "why?",
+  "heat.q8.why": "The extra heater uses much more power. A suitable thermostat or a steady setting avoids it.",
+  "heat.q9": "when is that wrong?",
+  "heat.q9.why": "The saving comes from fewer hours at a high temperature, whoever sets it.",
+  "heat.q10": "why?",
+  "heat.q10.why": "It only knows the air around itself. Sun, stove and lamps fool it.",
+  "heat.q11": "what can you say?",
+  "heat.q11.why": "Compare months with similar weather, or look at the degree days on the bill.",
+  "heat.q12": "what is the most you would expect?",
+  "heat.q12.why": "“Up to” means: many save less.",
+  "heat.q13": "when is it paid back?",
+  "heat.q13.why": "120 divided by 40.",
+  "heat.q14": "what does a good schedule do?",
+  "heat.q14.why": "Old people and babies cool down without noticing it. Money comes after health.",
+  "heat.q15": "what is the main danger?",
+  "heat.q15.why": "At 55 degrees Fahrenheit or more it saves much and stays safe.",
+  "heat.q16": "what is wrong?",
+  "heat.q16.why": "Set it higher, not off, with water and shade. Ask a vet what the animal can stand.",
+  "heat.q17": "what is right?",
+  "heat.q17.why": "It is mercury, a poison. A heating firm or collection point takes it. If it breaks, everybody leaves the room, and a grown-up calls Poison Help, 1-800-222-1222.",
+  "heat.q18": "what do you say?",
+  "heat.q18.why": "Some thermostats carry the full voltage of the house. Touching it can kill.",
+  "heat.q19": "why?",
+  "heat.q19.why": "Warm air rises, and the thermostat stops when its own place is warm enough.",
+  "heat.q20": "what helps?",
+  "heat.q20.why": "A plan by time and room beats a war of buttons. Warm clothes and a fan add some room.",
+  "heat.q21": "what is a good step?",
+  "heat.q21.why": "The expensive extra heater should seldom run in mild weather.",
+  "heat.q22": "what is wrong now?",
+  "heat.q22.why": "A schedule is good as long as it fits the people. Look at it again when life changes.",
+  "heat.q23": "which saves more in energy?",
+  "heat.q23.why": "The leaky home loses more each hour. It still needs more energy in all.",
+  "heat.q24": "what can you still do?",
+  "heat.q24.why": "Tell the owner with times and temperatures. In many places there is a rule for the lowest temperature."
+ }
+}

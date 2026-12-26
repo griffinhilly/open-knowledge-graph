@@ -21,59 +21,86 @@ status: validated
 # Gutter and Water Drainage Assessment
 
 ## Core Idea
-Gutters and downspouts direct roof water away from the foundation. Clogged or damaged gutters cause water to back up, overflow, or pool at the foundation, leading to basement leaks and structural damage. Proper grading around the house is equally important.
+A roof collects far more water than you would think. One inch of rain on 1,000 square feet makes about 620 gallons. That water has to be let go well away from the walls. Rain also runs over the ground, so the ground should fall away from the house. When a wall is wet, find out which water it is. Or is it not rain at all?
 
 ## How It's Best Learned
-Watch your gutters and downspouts during rain to verify water flows freely. Check that downspouts extend at least 4 feet from the foundation. Walk around your home after rain to observe where water pools or drains poorly. Compare gutters clogged with leaves to clean ones.
+1. While it rains, look through a window. Does water fall over the gutter? In thunder, stay away from the window and look later.
+2. Thirty minutes after the last thunder, go out if a grown-up says yes. Where are the puddles? Stay away from any cable or wire.
+3. Draw the home from above. Mark high and low ground and the end of each pipe.
+4. Draw arrows for the water.
+5. Write the date, the weather and which wall is wet.
+6. Rule causes out one by one: gutter, end of the pipe, slope. Last, ask: is it rain at all?
+7. Change only one thing, then wait for the next rain.
+
+If you are stuck, ask what you would see if your guess were wrong.
 
 ## Common Misconceptions
-- Gutters are only decorative. - Downspouts can discharge close to the foundation. - Gutters never need maintenance if leaves are cleared. - Gutter screens eliminate the need for all cleaning.
+- “Gutters are only for looks.” They catch hundreds of gallons in one storm.
+- A pipe that ends at the wall has only moved the water, not taken it away.
+- “Clean gutters mean good drainage.” The slope of the ground counts as well.
+- A leaf screen does not end all cleaning. Seeds and grit still get in.
+- “A wet basement always comes from rain.” Damp summer air or a pipe can do it too.
+- Level ground is not good enough. Water needs a reason to leave.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner cleans their gutters twice a year and they show no visible damage, yet they still get water in their basement after heavy rain. What is the most likely cause they have NOT yet investigated?"
+- question: "The gutters are clean and whole, but the basement is wet after each heavy rain. What is checked next?"
   type: multiple-choice
   options:
-    - "The gutters are too small for the roof area"
-    - "The downspouts discharge close to the foundation, or the ground slopes toward the house rather than away from it"
-    - "The roof pitch is too steep, creating excessive runoff"
-    - "The gutters need to be replaced with a seamless design"
-  answer: 1
-  explanation: "Clean, intact gutters still cause foundation problems if downspouts discharge too close to the house (less than 4 feet) or if the ground grading slopes toward the foundation. A gutter system that moves water from the roof to the soil immediately adjacent to the foundation has not solved the problem — it has relocated it. Both downspout discharge distance and positive grading away from the house are essential components of drainage assessment."
+    - "Where the pipes end and which way the ground slopes"
+    - "Whether the roof is too steep for the rain"
+    - "Whether the gutters are made in one piece"
+    - "Whether the basement door is painted against damp"
+  answer: 0
+  explanation: "The gutters have done their job. The next links are the end of the pipe and the slope of the ground."
 
-- question: "During a rainstorm you observe water cascading over the front lip of the gutters rather than flowing to the downspouts. Which is the LEAST likely explanation?"
+- question: "Water falls over the front edge of a gutter. Which of these cannot be the cause?"
   type: multiple-choice
   options:
-    - "Leaves and debris are blocking the gutter channel"
-    - "A blockage inside the downspout is preventing drainage"
-    - "The gutters are not pitched enough toward the downspouts"
-    - "The downspout extension terminates too far from the house"
+    - "Leaves in the channel"
+    - "A block of wet leaves and twigs somewhere in the downspout"
+    - "A gutter that leans away from the pipe"
+    - "A pipe that lets the water go far from the house"
   answer: 3
-  explanation: "Water overflowing the front of the gutter is a problem of water not reaching or exiting the downspout — caused by blockages in the gutter or downspout, or insufficient slope. Where the downspout discharges after leaving the house has nothing to do with whether water overflows the gutter. Downspout termination distance affects foundation protection, but not gutter overflow."
+  explanation: "Where the water goes after the pipe does not change what happens up in the gutter. Leaves, a blocked downspout or a wrong lean can keep water from getting into or through the pipe."
 
-- question: "If you install gutter guards or leaf screens, you no longer need to clean gutters because debris cannot accumulate."
+- question: "With a leaf screen nobody ever has to look at the gutter again."
   type: true-false
   answer: false
-  explanation: "Gutter guards reduce debris accumulation but do not eliminate it. Fine particulates, seeds, and small organic matter smaller than the screen mesh still accumulate over time. Gutters with screens require less frequent cleaning, not zero cleaning. Any system that relies on water flowing through it can clog."
+  explanation: "Grit, seeds and needles still get in or lie on top. A screen means less cleaning, not none."
 
-- question: "Water pooling at the foundation after rain is equally a grading problem as it is a gutter problem — even functional gutters cannot protect a foundation if the ground slopes toward the house."
+- question: "Even with perfect gutters a wall can get wet if the ground slopes toward the house."
   type: true-false
   answer: true
-  explanation: "Positive grading (ground sloping away from the house) is as important as proper gutter function. Gutters manage water coming off the roof; grading manages where surface and subsurface water goes once it hits the ground. A perfect gutter system discharging near a foundation surrounded by negative grading will still saturate the foundation perimeter. Assessment must include both systems."
+  explanation: "Rain that falls on the yard also runs to the lowest place. So the ground should fall away from the house."
 
-- question: "Why must downspouts discharge at least 4 feet from the foundation, and what problem does closer discharge create even if the gutters are functioning perfectly?"
+- question: "A downspout ends right at the wall. The gutter works perfectly. Why is the wall in danger?"
   type: short-answer
-  answer: "Downspouts that terminate within a few feet of the foundation relocate roof water from one problematic location (directly under the eaves) to another (the soil immediately adjacent to the foundation). The same volume of water that would have caused saturation by overflowing gutters is simply delivered by a pipe instead. The minimum 4-foot distance gives water space to spread and absorb before reaching the foundation zone, reducing the hydrostatic pressure that drives basement leaks and crack propagation."
-  explanation: "The principle is that gutters must move water away from the foundation perimeter, not just off the roof. Extensions, splash blocks, and underground drainage pipes are common solutions for sites where downspouts can't terminate 4 feet away naturally."
+  answer: "All the water of that part of the roof lands in one spot beside the wall. It soaks the soil there and can get in. The gutter has moved the water, but not away."
+  explanation: "Guides ask for at least 4 or 5 feet of distance. A good answer says that the water is gathered in one spot."
 ```
 
 ## Explainer
 
-Water is the single most destructive force in residential construction, and gutters exist for one reason: to intercept the enormous volume of water that falls on your roof during a storm and route it safely away from your foundation. A typical 1,500 square foot roof sheds roughly 900 gallons of water per inch of rainfall. Without gutters, that water cascades off the eaves in sheets, saturating the soil immediately adjacent to your foundation, eroding landscaping, and finding paths into your basement or crawl space. The gutter system — channels, **downspouts**, and discharge points — is the engineered solution to this physics problem.
+One inch of rain on 1,000 square feet of roof is about 620 gallons. In metric units, 1 millimeter on 1 square meter is 1 liter.
 
-From your study of exterior finish damage, you know that water intrusion is the primary mechanism of building envelope failure. Gutters are the first line of defense in that story. When gutters clog with leaves and debris, water overflows the sides rather than traveling to the downspouts. This overflow lands at the **drip line** — the perimeter just outside the eaves — which is often directly above the foundation. Repeated saturation of this zone leads to hydrostatic pressure against foundation walls, efflorescence, crack propagation, and eventually water infiltration into the living space. The damage pathway from a clogged gutter to a wet basement is direct, and the repair costs escalate dramatically at each stage.
+So drainage comes down to one simple question: where do all these gallons go?
 
-Assessment begins with direct observation during rain. Stand outside during a moderate storm and watch whether water flows cleanly to the downspouts and exits well away from the house, or whether it spills over the front edge or drips from joints. After the rain, check whether downspouts discharge at least four feet from the foundation — closer than that, and you are simply relocating the problem to a slightly different point on the perimeter. Also assess the **grading** — the slope of the ground away from the house. Positive grading means the ground slopes away from the foundation, shedding water. Negative grading means the ground bowls toward the house, collecting every rain event against the foundation regardless of how well the gutters function.
+There are two waters. One comes from the roof, through the gutter and the pipe. The other runs over the ground, from the yard, the street or a hill.
 
-During dry conditions, inspect gutters for sag, separation from the **fascia board**, rust or holes, and accumulated debris. Gutters should slope slightly toward downspouts — about a quarter inch of drop per ten feet — so standing water after rain indicates either clogs downstream or incorrect slope. Downspout extensions, splash blocks, and underground drains are common solutions for discharge that terminates too close to the house. Understanding this system lets you distinguish a simple cleaning task (debris clearing) from a repair task (re-sloping sagging gutters or replacing sections) from a grading project (landscaping or soil work around the foundation perimeter) — three very different scopes of work with different costs and skill requirements.
+**Distance.** The pipe should let go at least 4 or 5 feet from the wall.
+
+**Slope.** The ground should fall about 1 inch per foot for at least 6 feet. That is 6 inches in all.
+
+**One example from start to end.** A roof covers 1,500 square feet, and 1 inch of rain falls. 1.5 times 620 is about 930 gallons. The house has two pipes, so about 465 gallons come down at each. The left pipe ends at the wall, and the basement is wet on the left.
+
+A grown-up puts on a longer end. After the next rain, the left side is still a little damp. The ground there turns out to be level. Soil is added so that it falls away. After the next rain, the basement is dry. There were two causes, found one after the other.
+
+**Is it rain at all?** A basement that is wet in dry summer weather may have warm air to blame. It is damp and meets cool walls. A pipe may also be leaking.
+
+**How to look.** Look from a window while it rains. Go outside only 30 minutes after the last thunder. Keep away from cables and fallen wires. Nobody climbs to look into a gutter. If anything electric stands in water, nobody steps in. Fetch a grown-up; the power company cuts the power.
+
+**Who does the work?** A grown-up can fit a pipe end from the ground. A landscaper or drain service handles soil and buried pipes, after cables and pipes are marked. A gutter service handles the high gutters.
+
+If you live in an apartment, you can watch the courtyard drains and puddles, and send the manager a note.

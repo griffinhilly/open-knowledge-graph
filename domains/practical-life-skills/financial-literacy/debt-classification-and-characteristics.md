@@ -24,53 +24,99 @@ status: validated
 # Debt Types and Classification
 
 ## Core Idea
-Debt can be classified in multiple ways: secured debt (backed by collateral like mortgages) versus unsecured debt (like credit cards), revolving credit (reusable lines of credit) versus installment debt (fixed repayment schedules), and good debt (investments in appreciating assets) versus bad debt (financing depreciating goods). Each classification has different terms, interest rates, and implications for your financial health.
+A debt is money that has to be paid back. Four questions sort any debt: Is there a security? Is it borrowed once or again and again? Does the rate stay? How long does it run? The answers tell what it costs and what can happen if a payment is missed. They do not tell anything about the person who has it.
+
+## How It's Best Learned
+
+Work alone or with any partner.
+
+1. Take an invented debt.
+2. Security: could the lender take a thing?
+3. Repayment: set parts, or borrow again up to a limit?
+4. Rate: does it stay, or can it change?
+5. Time: how many payments?
+6. Work it out: payments times sum, plus fees, less what was borrowed.
+7. Compare two debts by these facts, and leave good and bad aside.
+
+If you are stuck: Look for the words security, limit, variable and until.
+Use invented debts only.
+
+## Common Misconceptions
+
+- “Unsecured means that nothing happens.” Fees, a collector or a court can follow.
+- “A small monthly sum means a cheap loan.” Count all payments.
+- “There are good and bad debts.” Look at rate, time and risk.
+- “A rate stays because it is written there.” A variable one moves.
+- “A debt shows a careless person.” Illness or a lost job can bring it too.
 
 ## Questions
 
 ```yaml
-- question: "Why do credit cards typically charge 20–30% APR while mortgages for the same borrower charge 6–8%?"
+- question: "A loan for a car: 48 equal payments, and the car can be taken. What kind is it?"
   type: multiple-choice
   options:
-    - "Credit cards are regulated differently and are legally permitted to charge higher rates"
-    - "Mortgages are subsidized by the government while credit cards are not"
-    - "Mortgages are secured by collateral the lender can seize, reducing default risk; credit cards are unsecured, so the lender has no recourse beyond collections"
-    - "Credit card companies take on shorter-term risk which paradoxically commands a premium"
-  answer: 2
-  explanation: "The rate difference is fundamentally about lender risk. A mortgage lender who is not repaid can foreclose and recover the property — the collateral backstops their exposure. A credit card lender who is not repaid has no such recourse: they can report to credit bureaus, sell the debt to collectors, or sue, but they have no asset to seize. This higher default risk is priced directly into the interest rate. The secured/unsecured distinction is not administrative — it is the mechanism that determines cost of borrowing."
-
-- question: "A borrower carries a $2,400 balance on a credit card with a $3,000 limit. They make every minimum payment on time. Beyond the interest they owe, what financial risk does this high balance create?"
-  type: multiple-choice
-  options:
-    - "None — on-time payments are the only factor that affects creditworthiness"
-    - "Their credit utilization ratio (80%) is very high, which significantly damages their credit score even though they are current on payments"
-    - "The balance will automatically be reclassified as installment debt by the lender after 90 days"
-    - "High revolving balances trigger mandatory credit limit reductions by law"
+    - "unsecured, revolving"
+    - "secured, installment"
+    - "secured, revolving"
+    - "unsecured, installment"
   answer: 1
-  explanation: "Credit utilization — balance divided by credit limit — is one of the most heavily weighted factors in credit scoring. An 80% utilization rate ($2,400 ÷ $3,000) signals high credit stress and substantially damages the credit score, regardless of payment history. On-time payments matter, but utilization is scored independently. This is a key insight about revolving credit: carrying a high balance hurts you even if you never miss a payment."
+  explanation: "The car is the security, and set parts make it an installment loan."
 
-- question: "Revolving credit differs from installment debt in that it can be borrowed against repeatedly up to the credit limit, without a fixed repayment schedule or end date."
-  type: true-false
-  answer: true
-  explanation: "This is the defining characteristic of revolving credit. Unlike installment debt (e.g., a car loan with 60 fixed payments and a closing date), a revolving line lets you borrow, repay, and borrow again continuously. The account remains open indefinitely. This flexibility is what makes revolving credit both useful and potentially dangerous — there is no natural forcing function to eliminate the balance."
+- question: "A: 30 payments of 150. B: 60 payments of 90. Both for the same sum borrowed. Which costs less in all?"
+  type: multiple-choice
+  options:
+    - "B, since 90 is less"
+    - "both the same"
+    - "A, by 900"
+    - "B, by 900"
+  answer: 2
+  explanation: "30 times 150 is 4,500. 60 times 90 is 5,400."
 
-- question: "Carrying a high balance on a revolving credit account only affects how much interest you pay — it does not impact your credit score."
+- question: "Unsecured debt has no consequences if it is not paid."
   type: true-false
   answer: false
-  explanation: "Credit utilization (balance ÷ limit) is scored as an independent factor from payment history. A $2,400 balance on a $3,000 card represents 80% utilization, which scores as high-risk regardless of whether payments are on time. Credit scoring models treat utilization as a forward-looking signal of financial stress. This is why financial advisors recommend keeping revolving balances below 30% of limits — not just to reduce interest, but to protect the credit score."
+  explanation: "No thing can be taken straight away. Fees, a collector, a court and a mark in the credit report can still follow."
 
-- question: "Why do secured loans typically carry lower interest rates than unsecured loans for the same borrower?"
+- question: "With a variable rate the payments can go up."
+  type: true-false
+  answer: true
+  explanation: "The rate follows something else, so today's number holds only today."
+
+- question: "Borrowed: 2,000 dollars. Paid back: 24 payments of 95 and a fee of 40. What does the loan cost?"
   type: short-answer
-  answer: "Secured loans are backed by collateral — an asset the lender can seize if the borrower defaults. This recourse reduces the lender's risk: even if the borrower stops paying, the lender can recover value from the asset. Unsecured loans have no such backstop; if the borrower defaults, the lender's only options are collections and lawsuits, which recover far less. Lower risk for the lender translates directly into a lower interest rate for the borrower."
-  explanation: "Interest rates are a price for risk. The lender is being compensated for the probability that they will not be repaid. When that probability is reduced by collateral, the compensation demanded falls. This is why the same person can simultaneously hold a 7% mortgage and a 25% credit card — the risk profile of each instrument is different, and the rates reflect that. Understanding this principle predicts why any debt with collateral (auto loans, secured personal loans) costs less than comparable debt without it."
+  answer: "320 dollars."
+  explanation: "24 times 95 is 2,280. With 40 it is 2,320. Less 2,000 is 320."
 ```
 
 ## Explainer
 
-From your understanding of money fundamentals, you know that money is a medium of exchange and a store of value. Debt adds a temporal dimension: it lets you access purchasing power *now* in exchange for repaying more than that amount *later*. The premium paid over time is **interest**, and the structure of the debt — who holds the collateral, how repayment is scheduled, what the interest rate is — determines how expensive and how risky the arrangement is for both parties.
+Two letters arrive. Pat owes 6,000 dollars, and Lou owes 900. Who has the harder debt? The sum does not tell. Four questions help.
 
-The most fundamental distinction is **secured vs. unsecured debt**. Secured debt is backed by **collateral** — an asset the lender can seize if you don't pay. A mortgage is secured by your home; an auto loan is secured by the car. Because the lender has recourse, secured debt almost always carries lower interest rates. Unsecured debt — credit cards, personal loans, medical debt — has no such backing. If you stop paying, the lender's only recourse is collections, lawsuits, and credit damage. The higher default risk for the lender translates directly into higher interest rates for the borrower: this is why credit card rates of 20–30% APR coexist with mortgage rates of 6–8% on the same person's balance sheet.
+First: is there a security, a thing the lender can take? Pat’s loan is for a car. If payments stop, the car can be taken, so the loan is secured. Behind the card that Lou uses stands no thing. It is unsecured, and for that the rate is often higher.
 
-The second axis is **revolving vs. installment**. Installment debt has a fixed principal, a fixed repayment schedule, and a defined end date — you borrow $20,000 for a car, make 60 equal payments, and the account closes. **Revolving credit** has no fixed schedule: you borrow up to a limit, repay as much or as little as you choose each month, and can borrow again immediately from the same line. Credit cards are the most common revolving product. The credit score implications differ: on installment debt, consistent on-time payment builds a payment history track record. On revolving credit, your **credit utilization ratio** — balance divided by credit limit — is one of the most heavily weighted scoring factors, which is why carrying a $2,000 balance on a $2,500-limit card damages your score even if you're current on payments.
+Second: once, or again and again? Pat borrowed once and pays in 36 set parts. That is an installment loan. Lou can use again what he has repaid, up to a limit. That is revolving credit.
 
-The informal "good debt vs. bad debt" framing is useful but requires nuance. The idea is that debt used to acquire appreciating assets — real estate, education that raises earning power — may generate returns exceeding its cost, while debt used to finance depreciating consumption simply moves future purchasing power backward in time at a premium. The more rigorous lens: what is the after-tax interest rate, and is the intended use likely to generate a return exceeding that rate? A mortgage on a reasonably priced property in a stable market passes this test. A car loan for a vehicle you don't need at 18% APR does not. Classification tells you the terms; this analysis tells you whether those terms are worth accepting.
+Third: does the rate stay? The rate that Pat pays is fixed. The rate on the card may change.
+
+Fourth: how long? The car loan ends after three years. The card has no end date.
+
+Now work it out. Pat makes 36 payments of 190.
+
+36 times 190 is 6,840.
+6,840 less 6,000 is 840.
+
+So the loan costs Pat 840 dollars.
+
+Lou pays 2% a month on 900.
+
+2% of 900 is 18.
+
+The first month costs 18 dollars in interest. If he pays 25, only 7 make his debt smaller. So the smaller debt can be the more stubborn one.
+
+A longer time makes each payment smaller and the whole loan more expensive. It can still be the only way that fits.
+
+You will hear of good debt and bad debt. The words sound simple but tell you nothing about cost or risk. Ask the four questions.
+
+The words also tell you nothing about people. Debts come from houses, studies, illness and bad luck.
+
+Whoever sees that a payment will not work should call the lender before the date. More is possible then than afterward.

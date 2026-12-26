@@ -1,0 +1,174 @@
+{
+ "title": "Gutter repairs: patch, renew or wood first",
+ "intro": "You are learning to find the cause before a repair. You read signs, compare offers and leave the work to trained people.",
+ "errors": {
+  "sees-the-sign-not-the-cause": {
+   "means": "You may have stopped at the first thing that can be seen.",
+   "next": "Ask: and what caused that?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "bought-once-means-for-ever": {
+   "means": "You may think that one purchase settles the matter for good.",
+   "next": "Ask: what wears out, clogs or runs down here?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  }
+ },
+ "tasks": {
+  "patch-renew-or-wood": {
+   "title": "Patch, renew or wood?",
+   "about": "This checks that you can choose the kind of repair from a description."
+  },
+  "cause-before-repair": {
+   "title": "Cause before repair",
+   "about": "This checks that you can find the cause and judge offers and repairs."
+  },
+  "second-opinion": {
+   "title": "Two offers for one gutter",
+   "materials": "paper and pencil",
+   "setup": "Two made-up offers are for the same gutter.\nA: {a}\nB: {b}",
+   "say": "Make a table with six rows: cause, work, length, waste, price, proof.\nFill it in for both, and leave gaps empty.\nThe main gap: {gap}. Write one polite question that would close it.\nWhich would you take if both answers are good? Which if A does not answer?\nLast, write one sentence for the grown-up who pays.",
+   "watch": [
+    {
+     "see": "If you choose by price:",
+     "means": "The prices are for different work.",
+     "next": "Put the same work side by side first."
+    },
+    {
+     "see": "If an empty box goes unnoticed:",
+     "means": "People read only what is there.",
+     "next": "Read the table column by column."
+    },
+    {
+     "see": "If your question accuses:",
+     "means": "The other person will defend and not explain.",
+     "next": "Begin with: could you tell us."
+    },
+    {
+     "see": "If you doubt that B is always right:",
+     "means": "That is a good doubt.",
+     "next": "Ask what B could be selling too much of."
+    }
+   ],
+   "safety": "These offers are made up. The work itself is for trained people.",
+   "values": {
+    "A says nothing about the board, the pipes or the waste": "A says nothing about the board, the pipes or the waste",
+    "A does not mention the nine holes; how many years is for years?": "A does not mention the nine holes, and does not say how many years it holds",
+    "A gives no reason for the back side, and pushes for today": "A gives no reason for the back side and pushes for today",
+    "A leaves the reason why the old hooks came out": "A leaves in place the reason why the old hooks came out"
+   }
+  },
+  "case-file": {
+   "title": "The case file",
+   "materials": "paper and pencil",
+   "setup": "A fault keeps coming back.\n{case}",
+   "say": "Write the fault at the top. Ask why, and write the answer below. Ask why of that answer too.\nGo on until you reach something that somebody can change. One possible chain: {why}. The bottom: {root}.\nWrite the quick repair beside the top line and the lasting one beside the bottom.\nWhat would you see after three months with the right cause?\nNow try it on something of yours that keeps breaking.",
+   "watch": [
+    {
+     "see": "If your chain ends with “somebody is stupid”:",
+     "means": "That is blame, not a cause.",
+     "next": "Ask what made the mistake easy."
+    },
+    {
+     "see": "If two answers fit at one step:",
+     "means": "Real faults can have two causes.",
+     "next": "Draw a fork and test each one."
+    },
+    {
+     "see": "If you stop at the first why:",
+     "means": "Only the quick repair sits there.",
+     "next": "Ask once more."
+    }
+   ],
+   "safety": "This is paper only.",
+   "values": {
+    "the hook pulls out | the screw does not grip | the board is rotten | water runs behind the gutter": "the hook pulls out, because the screw does not grip, because the board is rotten, because water runs behind the gutter",
+    "air gets out | there is a hole | it is always at the same spot | something sharp sits in the tire": "air gets out, because there is a hole, always at the same spot, where something sharp sits in the tire",
+    "it rubs at the top | the wood swells | the air is damp | the closet has no way for air": "it rubs at the top, because the wood swells, because the air is damp, because no air moves through the closet",
+    "it dries out | nobody waters on weekends and holidays | no one has the job | there is no list": "it dries out, because nobody waters on weekends and holidays, because no one has the job, because there is no list"
+   }
+  }
+ },
+ "lines": {
+  "fix": "A gutter service sends this note. What fits best? Tap one. Then tap the check mark.",
+  "fix.p": "The damage is small and in one place, and the rest is sound.",
+  "fix.n": "The damage is spread, so a patch here only moves the leak to the next place.",
+  "fix.w": "Nothing holds in rotten wood, neither the old gutter nor a new one.",
+  "why.q1": "What is likely? Tap one. Then tap the check mark.",
+  "why.q1.why": "The same fault at the same place points to a cause that was left there.",
+  "why.q2": "What does this tell you? Tap one. Then tap the check mark.",
+  "why.q2.why": "The patch is fine; the metal around it is going. Renewing the run is the better plan.",
+  "why.q3": "What was forgotten? Tap one. Then tap the check mark.",
+  "why.q3.why": "The hole is closed, but the water has no reason to move.",
+  "why.q4": "What can you judge? Tap one. Then tap the check mark.",
+  "why.q4.why": "Ask A for the same list. Then the prices can be compared.",
+  "why.q5": "What is the best question? Tap one. Then tap the check mark.",
+  "why.q5.why": "A new gutter on a rotten board will come down as the old one did.",
+  "why.q6": "Which costs less for each year? Tap one. Then tap the check mark.",
+  "why.q6.why": "80 divided by 2 is 40 a year. 400 divided by 20 is 20.",
+  "why.q7": "Which is wise now? Tap one. Then tap the check mark.",
+  "why.q7.why": "The price per year counts only if the years are used.",
+  "why.q8": "What is the total? Tap one. Then tap the check mark.",
+  "why.q8.why": "20 times 9 is 180, plus 60 is 240.",
+  "why.q9": "How many pieces are bought? Tap one. Then tap the check mark.",
+  "why.q9.why": "Three pieces are 30 feet, not enough. Four are 40, and 6 feet are left over.",
+  "why.q10": "What comes before scraping? Tap one. Then tap the check mark.",
+  "why.q10.why": "Before 1978 paint in the US could hold lead. Nobody scrapes until it is tested, and children stay away.",
+  "why.q11": "Who works there? Tap one. Then tap the check mark.",
+  "why.q11.why": "The line can kill without being touched. The metal ladder and the gutter carry electricity.",
+  "why.q12": "Which finding speaks against it? Tap one. Then tap the check mark.",
+  "why.q12.why": "A patch closes one hole. It does not make the metal younger.",
+  "why.q13": "Which case speaks against it? Tap one. Then tap the check mark.",
+  "why.q13.why": "A small, local fault can be mended. The size of the damage decides.",
+  "why.q14": "What may explain it? Tap one. Then tap the check mark.",
+  "why.q14.why": "Metal grows and shrinks with heat. A seal must stay soft enough to follow.",
+  "why.q15": "What went wrong? Tap one. Then tap the check mark.",
+  "why.q15.why": "Water and dirt keep it from gripping. That is why repairers wait for dry days.",
+  "why.q16": "What fits? Tap one. Then tap the check mark.",
+  "why.q16.why": "The wood holds and the gap is wide. Closer hooks carry the weight.",
+  "why.q17": "What is meant? Tap one. Then tap the check mark.",
+  "why.q17.why": "Fascia is the trade word for the long board along the roof edge.",
+  "why.q18": "What is fair? Tap one. Then tap the check mark.",
+  "why.q18.why": "Hidden damage is real. A photo and a yes before the work keep both sides honest.",
+  "why.q19": "What comes first? Tap one. Then tap the check mark.",
+  "why.q19.why": "It can fall at any moment, and its edges are sharp. A wire near it: 35 feet away.",
+  "why.q20": "What do you say? Tap one. Then tap the check mark.",
+  "why.q20.why": "In the US even paid roof work is barred under 18. Low roofs kill too.",
+  "why.q21": "What is the most useful reply? Tap one. Then tap the check mark.",
+  "why.q21.why": "Three dates show that the patch does not solve it. That is an argument, not a complaint.",
+  "why.q22": "What do you ask? Tap one. Then tap the check mark.",
+  "why.q22.why": "A fault that returns has a cause: a loose hook, a sinking corner, ice.",
+  "why.q23": "What do the installers look at before the new one goes up? Tap one. Then tap the check mark.",
+  "why.q23.why": "This is the only moment when the board is easy to see.",
+  "why.q24": "What would you check after the first rain, from a window? Tap one. Then tap the check mark.",
+  "why.q24.why": "The rain is the real test of a gutter. Note the date."
+ },
+ "words": {
+  "Offer A: “Gutter work, 600.” Offer B: “Replace 20 feet, board checked, old metal taken away, 680.”": "Offer A: “Gutter work, 600.”\nOffer B: “Replace 20 feet, board checked, old metal taken away, 680.”"
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "title": "A budget is a plan",
+ "intro": "You are learning to plan money that has not been spent yet. When the plan does not fit, you change the plan.",
+ "errors": {
+  "whatkindofline-as-i": {
+   "means": "You may take each sum that comes in for income.",
+   "next": "Does it come in, and does it have to go back?"
+  },
+  "whatkindofline-as-f": {
+   "means": "You may think that fixed means needed.",
+   "next": "Is the sum set before the month begins?"
+  },
+  "whatkindofline-as-v": {
+   "means": "You may think that every bill moves.",
+   "next": "Can the sum be known before the month ends?"
+  },
+  "whatkindofline-as-r": {
+   "means": "You may think that this money only moved.",
+   "next": "Is anybody richer or poorer because of it?"
+  },
+  "forgets-a-line": {
+   "means": "You may have lost a number or slipped in adding.",
+   "next": "Write all of them down, then add."
+  },
+  "forgets-the-yearly-bill": {
+   "means": "It does not fall into this month.",
+   "next": "Share it by 12."
+  },
+  "yearly-bill-in-full": {
+   "means": "You may have read past the word year.",
+   "next": "Share it by 12."
+  },
+  "adds-instead-of-takes": {
+   "means": "You may have lost the direction.",
+   "next": "Expenses go off."
+  },
+  "sum-of-expenses": {
+   "means": "You may have stopped early.",
+   "next": "Income less this sum."
+  },
+  "wrong-side-of-zero": {
+   "means": "You may have taken the larger from the smaller without a sign.",
+   "next": "Did more come in, or go out?"
+  },
+  "gives-the-change-only": {
+   "means": "You may have stopped one step early.",
+   "next": "Add or take away the change."
+  },
+  "adds-the-percent-as-an-amount": {
+   "means": "You may treat percent as dollars.",
+   "next": "Work out the percent of the old price first."
+  },
+  "takes-the-percent-as-an-amount": {
+   "means": "You may treat percent as dollars.",
+   "next": "Work out the percent of the old price first."
+  },
+  "goes-the-wrong-way": {
+   "means": "You may have missed the direction.",
+   "next": "Say first: more or less than before?"
+  },
+  "blames-the-person": {
+   "means": "You may think that money trouble is always a fault.",
+   "next": "Do the numbers add up at all?"
+  },
+  "believes-in-the-paper": {
+   "means": "You may have taken a number or a sentence as it stood.",
+   "next": "Ask what really happened."
+  },
+  "strikes-what-is-needed": {
+   "means": "You may look for the largest line.",
+   "next": "What happens next week without it?"
+  }
+ },
+ "tasks": {
+  "what-kind-of-line": {
+   "title": "What kind of line?",
+   "about": "This checks that you can sort the lines of a budget."
+  },
+  "how-does-the-month-end": {
+   "title": "How does the month end?",
+   "about": "This checks that you can work out what is left, what is missing and what to put aside."
+  },
+  "plan-and-month": {
+   "title": "Plan and month",
+   "about": "This checks that you can compare a plan with what was spent."
+  },
+  "what-is-wrong-with-this-budget": {
+   "title": "What is wrong here?",
+   "about": "This checks that you can find what is wrong with a budget."
+  },
+  "a-month-for-somebody": {
+   "title": "A month for somebody",
+   "materials": "Paper and pencil, or a spreadsheet.",
+   "setup": "Invented:\n{w}",
+   "say": "1. Write what comes in.\n2. Write what goes out: fixed, then variable, then a twelfth of the yearly bill.\n3. Work out what is left. Check:\n{k}\n4. Give each dollar a job. One job is joy.\n5. Now this happens:\n{e}\n6. Mend the plan. Which lines give, and how much?\n7. Write one line that must not be touched, and why.",
+   "watch": [
+    {
+     "see": "If you cut food or medicine first:",
+     "means": "Large lines draw the eye.",
+     "next": "Ask what happens next week without it."
+    },
+    {
+     "see": "If there is no line for joy:",
+     "means": "Such plans are soon given up.",
+     "next": "Put in a small one."
+    },
+    {
+     "see": "If it does not add up whatever you do:",
+     "means": "Some months cannot be mended by planning.",
+     "next": "Write what else could help: more time to pay, help from an office, extra hours."
+    },
+    {
+     "see": "If a partner planned it otherwise:",
+     "means": "Both plans can hold.",
+     "next": "Compare: does each end at zero or above?"
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Lina, 20, earns 1,520 a month after taxes; rent 610, food about 260, bus 48, phone 25; a yearly bill of 180": "Lina, 20, earns 1,520 a month after taxes.\nRent 610, food about 260, bus 48, phone 25.\nA yearly bill of 180.",
+    "15 a month for the yearly bill; without joy or a reserve 562 are left to share out": "15 a month for the yearly bill.\nWithout joy or a reserve 562 are left to share out.",
+    "her bike to work breaks: 90": "Her bike to work breaks: 90.",
+    "Tom and Ida earn 2,900 together; rent 1,150, food 520, car 310, daycare 480; a yearly bill of 600": "Tom and Ida earn 2,900 together.\nRent 1,150, food 520, car 310, daycare 480.\nA yearly bill of 600.",
+    "50 a month for the yearly bill; 390 are left to share out": "50 a month for the yearly bill.\n390 are left to share out.",
+    "Ida's hours are cut: 250 less a month": "Ida's hours are cut: 250 less a month.",
+    "a theater group takes in 420 a month; hall 200, lights 60, paint about 45; a yearly license of 240": "A theater group takes in 420 a month.\nHall 200, lights 60, paint about 45.\nA yearly license of 240.",
+    "20 a month for the license; 95 are left": "20 a month for the license.\n95 are left.",
+    "ten costumes are needed: 150": "Ten costumes are needed: 150."
+   }
+  }
+ },
+ "lines": {
+  "whatkindofline": "In a budget for one month, what is this line? Tap one. Then tap the check mark.",
+  "whatkindofline.i": "Money comes in that need not go back.",
+  "whatkindofline.f": "The same sum is due each month.",
+  "whatkindofline.v": "The sum depends on what is used or bought.",
+  "whatkindofline.r": "It only changes its place, or it is borrowed and must go back.",
+  "howdoesthemont.i1": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i1.why": "400 and 220 and 100 and 180 are 900.\n1,800 less 900 is 900.",
+  "howdoesthemont.i2": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i2.why": "480 shared by 12 is 40.\n1,500 less 1,000 less 40 is 460.",
+  "howdoesthemont.i3": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i3.why": "Planned: 290. Spent: 215.\n290 less 215 is 75.",
+  "howdoesthemont.i4": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i4.why": "800 and 260 and 110 and 220 are 1,390.\n1,300 less 1,390 is 90 below zero.",
+  "howdoesthemont.i5": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i5.why": "336 shared by 12 is 28.\n2,100 less 1,600 less 28 is 472.",
+  "howdoesthemont.i6": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i6.why": "Planned: 360. Spent: 385.\n385 less 360 is 25.",
+  "howdoesthemont.i7": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i7.why": "400 and 360 and 100 and 100 are 960.\n1,400 less 960 is 440.",
+  "howdoesthemont.i8": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i8.why": "564 shared by 12 is 47.\n1,800 less 900 less 47 is 853.",
+  "howdoesthemont.i9": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i9.why": "Planned: 400. Spent: 370.\n400 less 370 is 30.",
+  "howdoesthemont.i10": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i10.why": "900 and 420 and 80 and 250 are 1,650.\n1,300 less 1,650 is 350 below zero.",
+  "howdoesthemont.i11": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i11.why": "324 shared by 12 is 27.\n2,600 less 1,900 less 27 is 673.",
+  "howdoesthemont.i12": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i12.why": "Planned: 280. Spent: 285.\n285 less 280 is 5.",
+  "howdoesthemont.i13": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i13.why": "500 and 410 and 70 and 50 are 1,030.\n1,600 less 1,030 is 570.",
+  "howdoesthemont.i14": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i14.why": "60 shared by 12 is 5.\n1,600 less 1,300 less 5 is 295.",
+  "howdoesthemont.i15": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i15.why": "Planned: 390. Spent: 445.\n445 less 390 is 55.",
+  "howdoesthemont.i16": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i16.why": "400 and 200 and 60 and 220 are 880.\n1,300 less 880 is 420.",
+  "howdoesthemont.i17": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i17.why": "528 shared by 12 is 44.\n1,300 less 1,200 less 44 is 56.",
+  "howdoesthemont.i18": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i18.why": "Planned: 380. Spent: 365.\n380 less 365 is 15.",
+  "howdoesthemont.i19": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i19.why": "900 and 300 and 80 and 200 are 1,480.\n1,500 less 1,480 is 20.",
+  "howdoesthemont.i20": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i20.why": "636 shared by 12 is 53.\n2,600 less 900 less 53 is 1,647.",
+  "howdoesthemont.i21": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i21.why": "Planned: 410. Spent: 420.\n420 less 410 is 10.",
+  "howdoesthemont.i22": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i22.why": "800 and 450 and 70 and 120 are 1,440.\n1,900 less 1,440 is 460.",
+  "howdoesthemont.i23": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i23.why": "588 shared by 12 is 49.\n1,600 less 1,200 less 49 is 351.",
+  "howdoesthemont.i24": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i24.why": "Planned: 290. Spent: 255.\n290 less 255 is 35.",
+  "howdoesthemont.i25": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i25.why": "700 and 390 and 40 and 200 are 1,330.\n1,800 less 1,330 is 470.",
+  "howdoesthemont.i26": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i26.why": "144 shared by 12 is 12.\n2,500 less 1,900 less 12 is 588.",
+  "howdoesthemont.i27": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i27.why": "Planned: 330. Spent: 360.\n360 less 330 is 30.",
+  "howdoesthemont.i28": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i28.why": "500 and 200 and 60 and 230 are 990.\n1,700 less 990 is 710.",
+  "howdoesthemont.i29": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i29.why": "420 shared by 12 is 35.\n2,100 less 1,800 less 35 is 265.",
+  "howdoesthemont.i30": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i30.why": "Planned: 130. Spent: 205.\n205 less 130 is 75.",
+  "howdoesthemont.i31": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i31.why": "600 and 360 and 70 and 230 are 1,260.\n1,800 less 1,260 is 540.",
+  "howdoesthemont.i32": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i32.why": "96 shared by 12 is 8.\n2,500 less 1,100 less 8 is 1,392.",
+  "howdoesthemont.i33": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i33.why": "Planned: 540. Spent: 510.\n540 less 510 is 30.",
+  "howdoesthemont.i34": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i34.why": "500 and 350 and 50 and 220 are 1,120.\n1,700 less 1,120 is 580.",
+  "howdoesthemont.i35": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i35.why": "480 shared by 12 is 40.\n2,400 less 1,000 less 40 is 1,360.",
+  "howdoesthemont.i36": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i36.why": "Planned: 470. Spent: 490.\n490 less 470 is 20.",
+  "howdoesthemont.i37": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i37.why": "700 and 340 and 90 and 70 are 1,200.\n1,500 less 1,200 is 300.",
+  "howdoesthemont.i38": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i38.why": "564 shared by 12 is 47.\n1,300 less 1,200 less 47 is 53.",
+  "howdoesthemont.i39": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i39.why": "Planned: 250. Spent: 265.\n265 less 250 is 15.",
+  "howdoesthemont.i40": "What does the month end with? Tap one. Then tap the check mark.",
+  "howdoesthemont.i40.why": "600 and 300 and 50 and 160 are 1,110.\n1,800 less 1,110 is 690.",
+  "howdoesthemont.i41": "How many dollars are left in a month? Tap one. Then tap the check mark.",
+  "howdoesthemont.i41.why": "456 shared by 12 is 38.\n1,800 less 1,400 less 38 is 362.",
+  "howdoesthemont.i42": "How do plan and month compare in all? Tap one. Then tap the check mark.",
+  "howdoesthemont.i42.why": "Planned: 210. Spent: 160.\n210 less 160 is 50.",
+  "whatiswrongwit.i1": "What is the first thing to do? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i1.why": "500 and 240 and 50 are 790.\nThe plan was 100 too kind.",
+  "whatiswrongwit.i2": "What is wrong? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i2.why": "What comes once can go to a goal or a reserve, not into every month.",
+  "whatiswrongwit.i3": "Which number belongs in the plan? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i3.why": "Taxes and insurance are taken off before the pay arrives.",
+  "whatiswrongwit.i4": "What will likely go wrong? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i4.why": "A shared plan works if both have made it.",
+  "whatiswrongwit.i5": "What is wrong? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i5.why": "The sum is right, but nobody lives a month without food.",
+  "whatiswrongwit.i6": "What is a fairer view? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i6.why": "A small sum set aside each month catches such bills.",
+  "whatiswrongwit.i7": "What can the best plan not do? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i7.why": "Then it takes help, lower rent or more income. It is no lack of will.",
+  "whatiswrongwit.i8": "What goes wrong? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i8.why": "It must go back, with interest.",
+  "whatiswrongwit.i9": "What does this show? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i9.why": "A plan nobody uses helps nobody.",
+  "whatiswrongwit.i10": "What is likely to happen? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i10.why": "A wish is no plan. Begin with what was spent.",
+  "whatiswrongwit.i11": "What does the plan say? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i11.why": "Money planned for joy may be spent on joy.",
+  "whatiswrongwit.i12": "Which months surprise this person? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i12.why": "26 pays in a year are two more than 24.",
+  "whatiswrongwit.i13": "Which sum is safest to plan with? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i13.why": "What comes in above that can fill a reserve for thin months.",
+  "whatiswrongwit.i14": "How much poorer is the person? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i14.why": "The money has only moved.",
+  "whatiswrongwit.i15": "What is true? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i15.why": "Where rents are high and pay is low, needs take more.",
+  "whatiswrongwit.i16": "Is it a bad plan? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i16.why": "Every dollar can have a job, and saving is one of them.",
+  "whatiswrongwit.i17": "What should change? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i17.why": "Three months say that 250 is too low.\nThen another line must give 60.",
+  "whatiswrongwit.i18": "What helps next month? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i18.why": "What other things depend on comes first.",
+  "whatiswrongwit.i19": "What is the simple mend? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i19.why": "360 shared by 12 is 30.",
+  "whatiswrongwit.i20": "What can you tell about who plans better? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i20.why": "What is left depends on more than planning.",
+  "whatiswrongwit.i21": "With what did the month end? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i21.why": "What counts is what happened: 300 less 340.",
+  "whatiswrongwit.i22": "What is the next step? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i22.why": "Nobody can plan what has no name.",
+  "whatiswrongwit.i23": "What is wrong? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i23.why": "A doctor, a pharmacy or an office may know cheaper ways.",
+  "whatiswrongwit.i24": "What is missing? Tap one. Then tap the check mark.",
+  "whatiswrongwit.i24.why": "Small drifts are easy to mend early."
+ }
+}

@@ -21,59 +21,103 @@ status: validated
 # Gig Economy and Side Income Management
 
 ## Core Idea
-Side income from gig work, freelancing, or small businesses requires managing irregular income streams, meticulously tracking business expenses (which reduce taxable income), setting aside estimated quarterly taxes, and understanding self-employment tax obligations on 92.35% of net earnings.
+Whoever works for many customers, and not for one employer, does gig work or freelance work. What customers pay is the revenue; what is left after the expenses of the work is the profit. Nobody takes taxes off for you, so a part of the profit is not yours to spend. Income goes up and down, so a reserve helps.
 
 ## How It's Best Learned
-Track your first gig income month in a spreadsheet: gross income, every expense, and required deductions. Calculate your effective tax rate. Set aside 25-30% of income monthly for taxes. File a quarterly estimated tax payment to avoid penalties.
+1. Invent a small job, such as mending bikes.
+2. List what is bought only for the work.
+3. Count all hours, also those for travel and waiting.
+4. Work out the profit, then the profit for one hour.
+5. Draw a log: date, customer, money in, costs, hours.
+6. Fill in a good month and a thin one. Plan with the thin one.
+7. Set a share of the profit aside for taxes. How large it must be, a tax adviser or the tax office can say.
+
+If you are stuck: Ask “Would I have paid this without the job?”
+A real job is talked over with a parent if you are under 18.
 
 ## Common Misconceptions
-Gig income is all profit when expenses reduce taxable income. You pay taxes once a year when self-employed people must pay quarterly estimated taxes. Home office deductions are too complicated when the simplified option is $5/sq ft up to 300 sq ft.
+- “All that comes in is earned.” Expenses and taxes come off.
+- “Only the paid hours count.” Travel and waiting are work time too.
+- “Cash, or income without a form, is free of tax.” In the United States it is not.
+- “A good month is a normal month.” Plan with a thin one.
+- “The costs can be written down later.” Small ones are forgotten.
+- “A phone used for work and for friends counts in full.” Only the share for work does.
 
 ## Questions
 
 ```yaml
-- question: "A freelance consultant earns $60,000 this year and plans to settle her entire tax bill the following April. What critical error is she making?"
+- question: "Customers pay 600 dollars. Material costs 90, the website keeps 60. What is the profit?"
   type: multiple-choice
   options:
-    - "Freelance income above $50,000 must be reported monthly, not annually"
-    - "She is not paying quarterly estimated taxes — failing to pay as she earns will result in IRS underpayment penalties on top of the full tax bill, and the cash may no longer be available"
-    - "Self-employment income below $75,000 is exempt from quarterly estimated payment requirements"
-    - "She cannot deduct business expenses unless she files a separate Schedule C before year-end"
-  answer: 1
-  explanation: "The IRS expects self-employed workers to pay taxes as they earn through quarterly estimated payments (typically due in April, June, September, and January). Waiting until April means accumulating a large liability without reserved funds, and missing quarterly payments triggers underpayment penalties on top of the tax owed. The core issue: gig work inverts the withholding system — you receive the full payment and must manage the government's share yourself."
+    - "750 dollars"
+    - "510 dollars"
+    - "450 dollars"
+    - "600 dollars"
+  answer: 2
+  explanation: "600 less 90 less 60 is 450. 510 forgets the fee, 600 is the revenue."
 
-- question: "Why does self-employment tax burden gig workers more than employees earning the same gross income?"
+- question: "In the US, what is true of self-employment tax?"
   type: multiple-choice
   options:
-    - "Gig workers cannot deduct any business expenses, so their entire revenue is taxable at the highest marginal rate"
-    - "Self-employed workers pay both the employee and employer halves of FICA taxes — a combined 15.3% — because there is no employer to cover the other half"
-    - "Gig income is taxed at a flat federal rate that is structurally higher than the marginal bracket for W-2 employees"
-    - "The quarterly payment schedule adds a 5% surcharge on top of the standard tax rate for self-employed individuals"
+    - "An employer pays half of it."
+    - "It is 15.3% and covers both halves."
+    - "It replaces the income tax."
+    - "It is due only if a form arrives by mail."
   answer: 1
-  explanation: "Employees pay 7.65% of wages toward Social Security and Medicare; their employer pays a matching 7.65% directly. Self-employed workers pay both halves — a combined 15.3% on 92.35% of net self-employment income (the 92.35% approximates the 'employee share' after backing out the employer portion). This 15.3% is in addition to ordinary income tax, which is why 25–30% of every payment is a reasonable reserve target."
+  explanation: "In a job, worker and employer pay 7.65% each. Whoever is self-employed pays both. The self-employment tax is counted on 92.35% of the profit. Income tax is worked out separately."
 
-- question: "All money a freelancer receives from clients is profit and should be treated as fully taxable income."
+- question: "All the money customers pay is profit."
   type: true-false
   answer: false
-  explanation: "Revenue minus legitimate business expenses equals net profit — the actual taxable base. Mileage, software subscriptions, tools, professional development, and a portion of phone and internet bills can all reduce taxable income dollar for dollar. Treating gross revenue as all-profit overstates your tax liability and ignores one of the primary financial advantages of self-employment. Tracking expenses from day one is what makes the difference."
+  explanation: "The expenses of the work come off first."
 
-- question: "Setting aside 25–30% of every gig payment into a dedicated savings account is a sound practical approach for most gig workers to ensure quarterly tax payments are covered."
+- question: "In the US, self-employed people who expect to owe 1,000 dollars or more in tax usually pay in four parts."
   type: true-false
   answer: true
-  explanation: "This rule of thumb accounts for self-employment tax (~15.3% on 92.35% of net income) plus ordinary income tax at typical rates. The critical behavior is separating the reserve immediately at the moment of payment, before the money can be spent on other things. This one habit — automatic tax reserves — is what separates gig workers who stay financially stable from those who face a crisis every April when the tax bill exceeds available funds."
+  explanation: "The dates lie around April 15, June 15, September 15 and January 15. There are exceptions, for example if hardly any tax was due the year before."
 
-- question: "Why does the IRS apply self-employment tax to 92.35% of net income rather than 100%, and what concept does that percentage represent?"
+- question: "A job of 5 hours brings 100 dollars. Travel takes 1 hour and 10 dollars. What does an hour really bring?"
   type: short-answer
-  answer: "The 7.65% reduction represents the deduction for the 'employer's half' of FICA taxes. An employee only pays 7.65% because their employer pays the matching 7.65% directly — it never appears in the employee's income. A self-employed person is conceptually both employee and employer, so they pay both halves. To maintain rough parity, the IRS allows them to treat their 'employee portion' as 92.35% of net income (as if the employer's share had been backed out first before calculating the employee's contribution)."
-  explanation: "Without this adjustment, self-employed workers would pay SE tax on income that an equivalent employee would never have seen. The 92.35% factor is the practical mechanism for equalization. The self-employed worker also gets to deduct half of SE tax as a business expense when calculating ordinary income tax — a second adjustment that partially offsets the burden of paying both halves."
+  answer: "15 dollars."
+  explanation: "100 less 10 is 90. Shared by 6 hours is 15. Whoever takes 100 by 5 gets 20 and is wrong."
 ```
 
 ## Explainer
 
-If you have a traditional job, taxes are handled invisibly before you ever see your paycheck — your employer withholds federal, state, and FICA taxes and sends them to the government on your behalf. You can see this on a pay stub: the gap between gross and net pay is the government's share, already handled. Gig and freelance work inverts this entirely. You receive the full payment, and the entire responsibility for calculating and remitting taxes falls on you. If you don't build that system from the start, you can spend money that doesn't actually belong to you — and face a large, unexpected tax bill when the filing deadline arrives.
+Dara mends bikes on weekends. In May customers paid 400 dollars. She is glad: 400 earned! Not quite.
 
-The most important number in gig income is **net profit**, not gross revenue. Revenue is the total you are paid. Net profit is revenue minus **deductible business expenses** — the costs you genuinely incurred to earn that income. Common deductible expenses include mileage driven for work (tracked with a log or app), a portion of your phone and internet bills if used for business, tools and supplies, software subscriptions, and professional development. Each dollar of legitimate expense reduces your **taxable income** by a dollar, which reduces your tax bill proportionally. This is why meticulous tracking matters from day one rather than scrambling at tax time.
+The 400 dollars are the revenue, all that customers pay. Parts cost 85, and a stall at the market cost 25.
 
-**Self-employment tax** is the part that surprises most first-time gig workers. Traditional employees pay 7.65% of wages toward Social Security and Medicare, with their employer matching another 7.65%. As a self-employed person, you pay both halves — a combined 15.3% on 92.35% of your net self-employment income (the 92.35% figure accounts for the fact that you can deduct half of SE tax as a business expense). This is on top of ordinary income tax, which is why setting aside 25–30% of every payment is a reasonable rule of thumb for most income levels.
+85 plus 25 is 110.
+400 less 110 is 290.
 
-Because taxes are no longer withheld automatically, the IRS expects you to pay as you earn through **quarterly estimated tax payments** (typically due in April, June, September, and January). Missing these doesn't just result in a penalty — it means a large lump sum arrives at year-end when the cash may no longer be available. The simplest practical system: every time money comes in, immediately transfer 25–30% to a dedicated savings account earmarked for taxes. Don't touch it for anything else. When quarterly payments are due, the money is already waiting. This one habit — automatic tax reserves — is what separates gig workers who stay financially stable from those who run into trouble every April.
+That is the profit, what is left after the costs of the work.
+
+She worked 18 hours on bikes, and 11 more on travel, buying and messages.
+
+18 plus 11 is 29.
+290 shared by 29 is 10.
+
+That is 10 dollars an hour, and not 22. Now she can decide: raise the price, drive less, or go on for the fun of it.
+
+Then come the taxes. In a job the employer takes them off. Here nobody does. In the United States there is a self-employment tax for Social Security and Medicare:
+
+- the rate is 15.3%
+- it is counted on 92.35% of the profit
+- it is usually due once the profit of a year is 400 dollars or more
+
+Income tax may come on top.
+
+So she moves a part of each payment into a separate place on the same day. How large a part, she asks a tax adviser, since it depends on all of her income.
+
+Whoever expects to owe 1,000 dollars or more usually pays in four parts, in April, June, September and January.
+
+Cash counts, and so does income without a form.
+
+June brings 90 dollars, because it rains. That is normal. She plans with a thin month, and a good one fills the reserve, money kept for later.
+
+The best tool is a sheet of paper: date, customer, money in, costs and hours. Write one line on the day of the job.
+
+If you are under 18, you need a parent for contracts, accounts and most apps.
+
+These are United States rules as of 2026. Other countries have their own.

@@ -1,0 +1,1204 @@
+{
+ "topic": "major-and-minor-mood",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: triad (three notes stacked in thirds), root (the note it is built on), interval (the distance between two notes), natural minor",
+  "step": "a half step is one key to the very next key",
+  "third": "major chord: 4 half steps, then 3; minor chord: 3, then 4; only the middle note differs",
+  "scale": "natural minor lowers steps 3, 6 and 7 of the major scale on the same first note",
+  "habit": "many listeners who grew up with this music hear major as brighter; that is a learned habit at least in part, not a law",
+  "mood": "speed, loudness, high or low, words and memory change the mood too",
+  "more": "much music is neither major nor minor"
+ },
+ "can": {
+  "count": {
+   "claim": "recognize",
+   "does": "counts half steps and names the chord"
+  },
+  "change": {
+   "claim": "produce",
+   "does": "turns major into minor and back"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tells a fact about notes from a habit of listeners, and finds the false claim (counterexample job)"
+  },
+  "tune": {
+   "claim": "transfer",
+   "does": "puts a tune of your own into minor and tests what changes"
+  }
+ },
+ "errors": {
+  "swaps-major-and-minor": {
+   "looks": "takes major for minor, or the other way round",
+   "suggests": "may have the two pairs of numbers in the wrong order",
+   "next": "say it aloud: major 4 then 3, minor 3 then 4"
+  },
+  "miscounts-a-half-step": {
+   "looks": "is one half step off",
+   "suggests": "may count a key that is not there, such as one between E and F",
+   "next": "write the twelve names in a row and count the moves"
+  },
+  "counts-only-one-gap": {
+   "looks": "calls a chord major or minor when only one gap fits",
+   "suggests": "may stop counting after the first gap",
+   "next": "count both gaps before you answer"
+  },
+  "goes-the-wrong-way": {
+   "looks": "moves in the other direction",
+   "suggests": "may have swapped up and down",
+   "next": "say the direction first, then the size"
+  },
+  "changes-the-wrong-note": {
+   "looks": "moves a note that should stay",
+   "suggests": "may know that notes move, but not which",
+   "next": "chord: only the middle one moves; scale: only steps 3, 6 and 7"
+  },
+  "stops-after-one-note": {
+   "looks": "changes too few notes",
+   "suggests": "may think of the chord, where one note is enough",
+   "next": "tick off steps 3, 6 and 7 one by one"
+  },
+  "takes-a-habit-for-a-fact": {
+   "looks": "calls a listening habit a fact about the notes",
+   "suggests": "may not ask who is listening",
+   "next": "ask: would somebody who grew up with other music say so too?"
+  },
+  "calls-a-feeling-false": {
+   "looks": "calls what somebody feels false",
+   "suggests": "may look for one right mood",
+   "next": "a report of a feeling can be true for that person"
+  },
+  "takes-a-rule-of-thumb-for-a-law": {
+   "looks": "accepts a rule that has clear exceptions",
+   "suggests": "may have heard it often",
+   "next": "look for one case that breaks it"
+  },
+  "takes-a-fact-for-a-feeling": {
+   "looks": "calls a countable fact a feeling",
+   "suggests": "may think that everything about music is a matter of feeling",
+   "next": "ask: could I check this by counting?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "count-it-out",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "ma": "major: 4, then 3",
+     "mi": "minor: 3, then 4",
+     "no": "neither of the two"
+    },
+    "items": [
+     {
+      "t": "C – E – G",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "G – B – D",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "D – F♯ – A",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A – C♯ – E",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "E – G♯ – B",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "F – A – C",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "B♭ – D – F",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "E♭ – G – B♭",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A♭ – C – E♭",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "B – D♯ – F♯",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "F♯ – A♯ – C♯",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "D♭ – F – A♭",
+      "g": "ma",
+      "e": {
+       "mi": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "C – E♭ – G",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "G – B♭ – D",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "D – F – A",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A – C – E",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "E – G – B",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "F – A♭ – C",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "B♭ – D♭ – F",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "E♭ – G♭ – B♭",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "B – D – F♯",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "F♯ – A – C♯",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "C♯ – E – G♯",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "G♯ – B – D♯",
+      "g": "mi",
+      "e": {
+       "ma": "swaps-major-and-minor",
+       "no": "miscounts-a-half-step"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "C – E♭ – G♭",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "counts-only-one-gap"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "G – B♭ – D♭",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "counts-only-one-gap"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "D – F – A♭",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "counts-only-one-gap"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A – C – E♭",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "counts-only-one-gap"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "E – G – B♭",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "counts-only-one-gap"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "B – D – F",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "counts-only-one-gap"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "C – E – G♯",
+      "g": "no",
+      "e": {
+       "ma": "counts-only-one-gap",
+       "mi": "miscounts-a-half-step"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "G – B – D♯",
+      "g": "no",
+      "e": {
+       "ma": "counts-only-one-gap",
+       "mi": "miscounts-a-half-step"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "D – F♯ – A♯",
+      "g": "no",
+      "e": {
+       "ma": "counts-only-one-gap",
+       "mi": "miscounts-a-half-step"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "F – A – C♯",
+      "g": "no",
+      "e": {
+       "ma": "counts-only-one-gap",
+       "mi": "miscounts-a-half-step"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "C – F – G",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "miscounts-a-half-step"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "G – C – D",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "miscounts-a-half-step"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "D – G – A",
+      "g": "no",
+      "e": {
+       "ma": "miscounts-a-half-step",
+       "mi": "miscounts-a-half-step"
+      },
+      "w": "w37"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-note-moves",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "items": [
+     {
+      "id": "i1",
+      "a": "C – E♭ – G",
+      "no": {
+       "C – E – G♭": "changes-the-wrong-note",
+       "C – F – G": "goes-the-wrong-way"
+      },
+      "show": "C – E – G is a major chord."
+     },
+     {
+      "id": "i2",
+      "a": "C – E – G",
+      "no": {
+       "C – E♭ – G♯": "changes-the-wrong-note",
+       "C – D – G": "goes-the-wrong-way"
+      },
+      "show": "C – E♭ – G is a minor chord."
+     },
+     {
+      "id": "i3",
+      "a": "G – B♭ – D",
+      "no": {
+       "G – B – D♭": "changes-the-wrong-note",
+       "G – C – D": "goes-the-wrong-way"
+      },
+      "show": "G – B – D is a major chord."
+     },
+     {
+      "id": "i4",
+      "a": "G – B – D",
+      "no": {
+       "G – B♭ – D♯": "changes-the-wrong-note",
+       "G – A – D": "goes-the-wrong-way"
+      },
+      "show": "G – B♭ – D is a minor chord."
+     },
+     {
+      "id": "i5",
+      "a": "D – F – A",
+      "no": {
+       "D – F♯ – A♭": "changes-the-wrong-note",
+       "D – G – A": "goes-the-wrong-way"
+      },
+      "show": "D – F♯ – A is a major chord."
+     },
+     {
+      "id": "i6",
+      "a": "D – F♯ – A",
+      "no": {
+       "D – F – A♯": "changes-the-wrong-note",
+       "D – E – A": "goes-the-wrong-way"
+      },
+      "show": "D – F – A is a minor chord."
+     },
+     {
+      "id": "i7",
+      "a": "A – C – E",
+      "no": {
+       "A – C♯ – E♭": "changes-the-wrong-note",
+       "A – D – E": "goes-the-wrong-way"
+      },
+      "show": "A – C♯ – E is a major chord."
+     },
+     {
+      "id": "i8",
+      "a": "A – C♯ – E",
+      "no": {
+       "A – C – E♯": "changes-the-wrong-note",
+       "A – B – E": "goes-the-wrong-way"
+      },
+      "show": "A – C – E is a minor chord."
+     },
+     {
+      "id": "i9",
+      "a": "E – G – B",
+      "no": {
+       "E – G♯ – B♭": "changes-the-wrong-note",
+       "E – A – B": "goes-the-wrong-way"
+      },
+      "show": "E – G♯ – B is a major chord."
+     },
+     {
+      "id": "i10",
+      "a": "E – G♯ – B",
+      "no": {
+       "E – G – B♯": "changes-the-wrong-note",
+       "E – F♯ – B": "goes-the-wrong-way"
+      },
+      "show": "E – G – B is a minor chord."
+     },
+     {
+      "id": "i11",
+      "a": "F – A♭ – C",
+      "no": {
+       "F – A – C♭": "changes-the-wrong-note",
+       "F – B♭ – C": "goes-the-wrong-way"
+      },
+      "show": "F – A – C is a major chord."
+     },
+     {
+      "id": "i12",
+      "a": "F – A – C",
+      "no": {
+       "F – A♭ – C♯": "changes-the-wrong-note",
+       "F – G – C": "goes-the-wrong-way"
+      },
+      "show": "F – A♭ – C is a minor chord."
+     },
+     {
+      "id": "i13",
+      "a": "B♭ – D♭ – F",
+      "no": {
+       "B♭ – D – F♭": "changes-the-wrong-note",
+       "B♭ – E♭ – F": "goes-the-wrong-way"
+      },
+      "show": "B♭ – D – F is a major chord."
+     },
+     {
+      "id": "i14",
+      "a": "B♭ – D – F",
+      "no": {
+       "B♭ – D♭ – F♯": "changes-the-wrong-note",
+       "B♭ – C – F": "goes-the-wrong-way"
+      },
+      "show": "B♭ – D♭ – F is a minor chord."
+     },
+     {
+      "id": "i15",
+      "a": "E♭ – G – B♭",
+      "no": {
+       "E♭ – G♭ – B": "changes-the-wrong-note",
+       "E♭ – F – B♭": "goes-the-wrong-way"
+      },
+      "show": "E♭ – G♭ – B♭ is a minor chord."
+     },
+     {
+      "id": "i16",
+      "a": "A♭ – C – E♭",
+      "no": {
+       "A♭ – C♭ – E": "changes-the-wrong-note",
+       "A♭ – B♭ – E♭": "goes-the-wrong-way"
+      },
+      "show": "A♭ – C♭ – E♭ is a minor chord."
+     },
+     {
+      "id": "i17",
+      "a": "B – D – F♯",
+      "no": {
+       "B – D♯ – F": "changes-the-wrong-note",
+       "B – E – F♯": "goes-the-wrong-way"
+      },
+      "show": "B – D♯ – F♯ is a major chord."
+     },
+     {
+      "id": "i18",
+      "a": "F♯ – A – C♯",
+      "no": {
+       "F♯ – A♯ – C": "changes-the-wrong-note",
+       "F♯ – B – C♯": "goes-the-wrong-way"
+      },
+      "show": "F♯ – A♯ – C♯ is a major chord."
+     },
+     {
+      "id": "i19",
+      "a": "C♯ – E – G♯",
+      "no": {
+       "C♯ – E♯ – G": "changes-the-wrong-note",
+       "C♯ – F♯ – G♯": "goes-the-wrong-way"
+      },
+      "show": "C♯ – E♯ – G♯ is a major chord."
+     },
+     {
+      "id": "i20",
+      "a": "D♭ – F – A♭",
+      "no": {
+       "D♭ – F♭ – A": "changes-the-wrong-note",
+       "D♭ – E♭ – A♭": "goes-the-wrong-way"
+      },
+      "show": "D♭ – F♭ – A♭ is a minor chord."
+     },
+     {
+      "id": "i21",
+      "a": "G♯ – B – D♯",
+      "no": {
+       "G♯ – B♯ – D": "changes-the-wrong-note",
+       "G♯ – C♯ – D♯": "goes-the-wrong-way"
+      },
+      "show": "G♯ – B♯ – D♯ is a major chord."
+     },
+     {
+      "id": "i22",
+      "a": "C – D – E♭ – F – G – A♭ – B♭",
+      "no": {
+       "C – D – E♭ – F – G – A♭ – B": "stops-after-one-note",
+       "C – D♭ – E♭ – F – G – A♭ – B♭": "changes-the-wrong-note"
+      },
+      "show": "Major scale on C: C – D – E – F – G – A – B"
+     },
+     {
+      "id": "i23",
+      "a": "D – E – F – G – A – B♭ – C",
+      "no": {
+       "D – E – F – G – A – B – C♯": "stops-after-one-note",
+       "D – E♭ – F – G – A – B♭ – C": "changes-the-wrong-note"
+      },
+      "show": "Major scale on D: D – E – F♯ – G – A – B – C♯"
+     },
+     {
+      "id": "i24",
+      "a": "E – F♯ – G – A – B – C – D",
+      "no": {
+       "E – F♯ – G – A – B – C – D♯": "stops-after-one-note",
+       "E – F – G – A – B – C – D": "changes-the-wrong-note"
+      },
+      "show": "Major scale on E: E – F♯ – G♯ – A – B – C♯ – D♯"
+     },
+     {
+      "id": "i25",
+      "a": "F – G – A♭ – B♭ – C – D♭ – E♭",
+      "no": {
+       "F – G – A♭ – B♭ – C – D – E": "stops-after-one-note",
+       "F – G – A♭ – B♭ – C – D♭ – E": "stops-after-one-note"
+      },
+      "show": "Major scale on F: F – G – A – B♭ – C – D – E"
+     },
+     {
+      "id": "i26",
+      "a": "G – A – B♭ – C – D – E♭ – F",
+      "no": {
+       "G – A – B♭ – C – D – E – F♯": "stops-after-one-note",
+       "G – A♭ – B♭ – C – D – E♭ – F": "changes-the-wrong-note"
+      },
+      "show": "Major scale on G: G – A – B – C – D – E – F♯"
+     },
+     {
+      "id": "i27",
+      "a": "A – B – C – D – E – F – G",
+      "no": {
+       "A – B – C – D – E – F – G♯": "stops-after-one-note",
+       "A – B♭ – C – D – E – F – G": "changes-the-wrong-note"
+      },
+      "show": "Major scale on A: A – B – C♯ – D – E – F♯ – G♯"
+     },
+     {
+      "id": "i28",
+      "a": "B – C♯ – D – E – F♯ – G – A",
+      "no": {
+       "B – C♯ – D – E – F♯ – G♯ – A♯": "stops-after-one-note",
+       "B – C – D – E – F♯ – G – A": "changes-the-wrong-note"
+      },
+      "show": "Major scale on B: B – C♯ – D♯ – E – F♯ – G♯ – A♯"
+     },
+     {
+      "id": "i29",
+      "a": "B♭ – C – D♭ – E♭ – F – G♭ – A♭",
+      "no": {
+       "B♭ – C – D♭ – E♭ – F – G – A": "stops-after-one-note",
+       "B♭ – C – D♭ – E♭ – F – G♭ – A": "stops-after-one-note"
+      },
+      "show": "Major scale on B♭: B♭ – C – D – E♭ – F – G – A"
+     },
+     {
+      "id": "i30",
+      "a": "E♭ – F – G♭ – A♭ – B♭ – C♭ – D♭",
+      "no": {
+       "E♭ – F – G♭ – A♭ – B♭ – C – D": "stops-after-one-note",
+       "E♭ – F – G♭ – A♭ – B♭ – C♭ – D": "stops-after-one-note"
+      },
+      "show": "Major scale on E♭: E♭ – F – G – A♭ – B♭ – C – D"
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-or-habit",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "groups": {
+     "f": "a fact about the notes",
+     "h": "a habit or a feeling of listeners",
+     "x": "false"
+    },
+    "items": [
+     {
+      "t": "C – E – G and C – E♭ – G differ in one note.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A minor chord has 3 half steps at the bottom and 4 on top.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      }
+     },
+     {
+      "t": "A major chord has the wider gap at the bottom.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Both kinds of chord span 7 half steps.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "C major and A natural minor use the same seven notes.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Natural minor has a lower third step than major on the same first note.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      }
+     },
+     {
+      "t": "The top note of a C major and a C minor chord is G.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      }
+     },
+     {
+      "t": "Some chords are neither major nor minor.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "You can turn major into minor by moving the middle note down.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      }
+     },
+     {
+      "t": "Lowering a tune by an octave does not change major into minor.",
+      "g": "f",
+      "e": {
+       "h": "takes-a-fact-for-a-feeling",
+       "x": "miscounts-a-half-step"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Minor sounds sad to me.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Many films use minor for danger.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A listener finds the tune in major brighter.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      }
+     },
+     {
+      "t": "My grandfather calls this minor song cheerful.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "In a study in Sydney, most listeners called major happier.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "I feel calm when I hear this minor lullaby.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      }
+     },
+     {
+      "t": "Our choir likes to end concerts in major.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Major reminds her of parades.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      }
+     },
+     {
+      "t": "People who know this music well react more strongly to major and minor.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "He picks minor when he writes about winter.",
+      "g": "h",
+      "e": {
+       "f": "takes-a-habit-for-a-fact",
+       "x": "calls-a-feeling-false"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Every song in minor is slow.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "All people on Earth hear minor as sad.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "All music is either major or minor.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Major is louder than minor.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A minor chord has more notes than a major chord.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "You need training to hear any difference.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A song in major cannot have sad words.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "To get minor you lower every note.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Major chords are only played on high notes.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A minor scale has six notes, a major scale seven.",
+      "g": "x",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "h": "takes-a-rule-of-thumb-for-a-law"
+      },
+      "w": "w23"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-tune-two-ways",
+   "can": "tune",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "C D E G E D C",
+      "m": "C D E♭ G E♭ D C"
+     },
+     {
+      "t": "E G A G E D C",
+      "m": "E♭ G A♭ G E♭ D C"
+     },
+     {
+      "t": "G E C D E B C",
+      "m": "G E♭ C D E♭ B♭ C"
+     },
+     {
+      "t": "C E G A G E C",
+      "m": "C E♭ G A♭ G E♭ C"
+     }
+    ]
+   },
+   "materials": "paper; if you like: a keyboard or another instrument, or your voice",
+   "setup": "major tune: {t}",
+   "ask": "write the minor version: E, A and B each go down a half step | check: {m} | count the half steps from C to the third step in both: 4 and 3; draw them as two bars | play, sing or only look | now keep the minor notes and change something else: quick and bouncy, then slow and low | write down what changed the mood more for you, the notes or the way of playing | without hearing: compare the two bar drawings, and ask two people who hear the tunes for one word each",
+   "watch": [
+    {
+     "see": "you also changed C, D or G",
+     "means": "you may be lowering every note",
+     "next": "lower only steps 3, 6 and 7"
+    },
+    {
+     "see": "the quick minor tune does not feel sad",
+     "means": "speed and rhythm count too",
+     "next": "write one sentence that starts: minor is not always sad, for example"
+    },
+    {
+     "see": "two people choose different words",
+     "means": "moods differ from listener to listener",
+     "next": "ask each what in the tune made them say it"
+    },
+    {
+     "see": "you hear no difference",
+     "means": "the change is only one half step",
+     "next": "play only C and E, then C and E♭, or compare the numbers 4 and 3"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "harmonic and melodic minor": "later page on scales",
+  "naming a mood as the right answer": "listeners differ; only the notes and the kind of claim are scored",
+  "telling major from minor by ear on the screen": "the engine plays only two single tones, no chord"
+ },
+ "sources": [
+  "https://openmusictheory.github.io/scales.html",
+  "https://www.westernsydney.edu.au/news-centre/stories/2022/perceptions-of-happy-and-sad-music-may-not-be-universal-across-cultures-new-research-finds"
+ ],
+ "lines": {
+  "kind": "count half steps from note to note (C, C♯/D♭, D, D♯/E♭, E, F, F♯/G♭, G, G♯/A♭, A, A♯/B♭, B, and round again): what kind of chord is it?",
+  "kind.ma": "four half steps, then three",
+  "kind.mi": "three half steps, then four",
+  "kind.no": "another pair of numbers, so another kind of chord",
+  "kind.w1": "C to E is 4 half steps, E to G is 3",
+  "kind.w2": "G to B is 4 half steps, B to D is 3",
+  "kind.w3": "D to F♯ is 4 half steps, F♯ to A is 3",
+  "kind.w4": "A to C♯ is 4 half steps, C♯ to E is 3",
+  "kind.w5": "E to G♯ is 4 half steps, G♯ to B is 3",
+  "kind.w6": "F to A is 4 half steps, A to C is 3",
+  "kind.w7": "B♭ to D is 4 half steps, D to F is 3",
+  "kind.w8": "E♭ to G is 4 half steps, G to B♭ is 3",
+  "kind.w9": "A♭ to C is 4 half steps, C to E♭ is 3",
+  "kind.w10": "B to D♯ is 4 half steps, D♯ to F♯ is 3",
+  "kind.w11": "F♯ to A♯ is 4 half steps, A♯ to C♯ is 3",
+  "kind.w12": "D♭ to F is 4 half steps, F to A♭ is 3",
+  "kind.w13": "C to E♭ is 3 half steps, E♭ to G is 4",
+  "kind.w14": "G to B♭ is 3 half steps, B♭ to D is 4",
+  "kind.w15": "D to F is 3 half steps, F to A is 4",
+  "kind.w16": "A to C is 3 half steps, C to E is 4",
+  "kind.w17": "E to G is 3 half steps, G to B is 4",
+  "kind.w18": "F to A♭ is 3 half steps, A♭ to C is 4",
+  "kind.w19": "B♭ to D♭ is 3 half steps, D♭ to F is 4",
+  "kind.w20": "E♭ to G♭ is 3 half steps, G♭ to B♭ is 4",
+  "kind.w21": "B to D is 3 half steps, D to F♯ is 4",
+  "kind.w22": "F♯ to A is 3 half steps, A to C♯ is 4",
+  "kind.w23": "C♯ to E is 3 half steps, E to G♯ is 4",
+  "kind.w24": "G♯ to B is 3 half steps, B to D♯ is 4",
+  "kind.w25": "C to E♭ is 3 half steps, E♭ to G♭ is 3, so it is neither major nor minor",
+  "kind.w26": "G to B♭ is 3 half steps, B♭ to D♭ is 3, so it is neither major nor minor",
+  "kind.w27": "D to F is 3 half steps, F to A♭ is 3, so it is neither major nor minor",
+  "kind.w28": "A to C is 3 half steps, C to E♭ is 3, so it is neither major nor minor",
+  "kind.w29": "E to G is 3 half steps, G to B♭ is 3, so it is neither major nor minor",
+  "kind.w30": "B to D is 3 half steps, D to F is 3, so it is neither major nor minor",
+  "kind.w31": "C to E is 4 half steps, E to G♯ is 4, so it is neither major nor minor",
+  "kind.w32": "G to B is 4 half steps, B to D♯ is 4, so it is neither major nor minor",
+  "kind.w33": "D to F♯ is 4 half steps, F♯ to A♯ is 4, so it is neither major nor minor",
+  "kind.w34": "F to A is 4 half steps, A to C♯ is 4, so it is neither major nor minor",
+  "kind.w35": "C to F is 5 half steps, F to G is 2, so it is neither major nor minor",
+  "kind.w36": "G to C is 5 half steps, C to D is 2, so it is neither major nor minor",
+  "kind.w37": "D to G is 5 half steps, G to A is 2, so it is neither major nor minor",
+  "move.i1": "which row is the minor chord on the same lowest note?",
+  "move.i1.why": "the middle note goes down one half step: E becomes E♭",
+  "move.i2": "which row is the major chord on the same lowest note?",
+  "move.i2.why": "the middle note goes up one half step: E♭ becomes E",
+  "move.i3": "which row is the minor chord on the same lowest note?",
+  "move.i3.why": "the middle note goes down one half step: B becomes B♭",
+  "move.i4": "which row is the major chord on the same lowest note?",
+  "move.i4.why": "the middle note goes up one half step: B♭ becomes B",
+  "move.i5": "which row is the minor chord on the same lowest note?",
+  "move.i5.why": "the middle note goes down one half step: F♯ becomes F",
+  "move.i6": "which row is the major chord on the same lowest note?",
+  "move.i6.why": "the middle note goes up one half step: F becomes F♯",
+  "move.i7": "which row is the minor chord on the same lowest note?",
+  "move.i7.why": "the middle note goes down one half step: C♯ becomes C",
+  "move.i8": "which row is the major chord on the same lowest note?",
+  "move.i8.why": "the middle note goes up one half step: C becomes C♯",
+  "move.i9": "which row is the minor chord on the same lowest note?",
+  "move.i9.why": "the middle note goes down one half step: G♯ becomes G",
+  "move.i10": "which row is the major chord on the same lowest note?",
+  "move.i10.why": "the middle note goes up one half step: G becomes G♯",
+  "move.i11": "which row is the minor chord on the same lowest note?",
+  "move.i11.why": "the middle note goes down one half step: A becomes A♭",
+  "move.i12": "which row is the major chord on the same lowest note?",
+  "move.i12.why": "the middle note goes up one half step: A♭ becomes A",
+  "move.i13": "which row is the minor chord on the same lowest note?",
+  "move.i13.why": "the middle note goes down one half step: D becomes D♭",
+  "move.i14": "which row is the major chord on the same lowest note?",
+  "move.i14.why": "the middle note goes up one half step: D♭ becomes D",
+  "move.i15": "which row is the major chord on the same lowest note?",
+  "move.i15.why": "the middle note goes up one half step: G♭ becomes G",
+  "move.i16": "which row is the major chord on the same lowest note?",
+  "move.i16.why": "the middle note goes up one half step: C♭ becomes C; C♭ is the same key as B",
+  "move.i17": "which row is the minor chord on the same lowest note?",
+  "move.i17.why": "the middle note goes down one half step: D♯ becomes D",
+  "move.i18": "which row is the minor chord on the same lowest note?",
+  "move.i18.why": "the middle note goes down one half step: A♯ becomes A",
+  "move.i19": "which row is the minor chord on the same lowest note?",
+  "move.i19.why": "the middle note goes down one half step: E♯ becomes E; E♯ is the same key as F",
+  "move.i20": "which row is the major chord on the same lowest note?",
+  "move.i20.why": "the middle note goes up one half step: F♭ becomes F; F♭ is the same key as E",
+  "move.i21": "which row is the minor chord on the same lowest note?",
+  "move.i21.why": "the middle note goes down one half step: B♯ becomes B; B♯ is the same key as C",
+  "move.i22": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i22.why": "E, A and B each go down one half step",
+  "move.i23": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i23.why": "F♯, B and C♯ each go down one half step",
+  "move.i24": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i24.why": "G♯, C♯ and D♯ each go down one half step",
+  "move.i25": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i25.why": "A, D and E each go down one half step",
+  "move.i26": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i26.why": "B, E and F♯ each go down one half step",
+  "move.i27": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i27.why": "C♯, F♯ and G♯ each go down one half step",
+  "move.i28": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i28.why": "D♯, G♯ and A♯ each go down one half step",
+  "move.i29": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i29.why": "D, G and A each go down one half step",
+  "move.i30": "natural minor lowers steps 3, 6 and 7: which row is it?",
+  "move.i30.why": "G, C and D each go down one half step; C♭ is the same key as B",
+  "claim": "what kind of claim is it?",
+  "claim.f": "you can check it by counting half steps",
+  "claim.h": "it tells how people hear, and people differ",
+  "claim.x": "one example is enough to break it",
+  "claim.w1": "E and E♭; the other two are the same",
+  "claim.w2": "4 half steps below, 3 above",
+  "claim.w3": "4 + 3 and 3 + 4 are both 7",
+  "claim.w4": "only the home note differs",
+  "claim.w5": "B – D – F has 3 and 3",
+  "claim.w6": "all gaps stay the same",
+  "claim.w7": "a true report of one listener, not a rule for all",
+  "claim.w8": "a custom of film makers",
+  "claim.w9": "he may well be right about himself",
+  "claim.w10": "a finding about these listeners",
+  "claim.w11": "a choice, not a property of the notes",
+  "claim.w12": "the study in Papua New Guinea and Sydney found this",
+  "claim.w13": "his own choice; another writer picks major",
+  "claim.w14": "many quick dances are in minor",
+  "claim.w15": "in Papua New Guinea, listeners with little contact with Western music showed no clear link",
+  "claim.w16": "many scales and many kinds of music are neither",
+  "claim.w17": "loudness has nothing to do with the gaps",
+  "claim.w18": "both have three",
+  "claim.w19": "many listeners hear one without knowing the names",
+  "claim.w20": "many do",
+  "claim.w21": "then all gaps stay the same, and so does the kind",
+  "claim.w22": "both kinds are played high and low",
+  "claim.w23": "both have seven different notes"
+ }
+}

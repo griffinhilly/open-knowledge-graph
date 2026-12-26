@@ -1,0 +1,184 @@
+{
+ "title": "Stocking the kitchen shelf",
+ "intro": "You are learning what belongs on a kitchen shelf. You also learn when to use it and when to throw it out.",
+ "errors": {
+  "goes-by-the-pack": {
+   "means": "A can, jar or bag stood on a shop shelf, so it may seem to keep for ever.",
+   "next": "Ask: is it still closed, and what does the label say?"
+  },
+  "trusts-the-look": {
+   "means": "Bad food often does smell, so you may take looks, smell or taste as proof of safety.",
+   "next": "The worst germs give no sign. Never taste to find out."
+  },
+  "bigger-is-cheaper": {
+   "means": "The price for each ounce is lower, so a big pack may look like the better buy.",
+   "next": "Ask how much of it will be thrown away."
+  },
+  "somebody-elses-list": {
+   "means": "Lists look official, so you may be stocking what a list says.",
+   "next": "Name three meals at home that need it."
+  },
+  "date-is-safety": {
+   "means": "A date can look like a border that must not be crossed.",
+   "next": "Read the words before the date."
+  },
+  "buys-before-looking": {
+   "means": "The back of the shelf is easy to forget.",
+   "next": "Say it: look, list, shop."
+  }
+ },
+ "tasks": {
+  "where-does-it-go": {
+   "title": "Where does it go?",
+   "about": "This checks that you can say where a food belongs, closed or open."
+  },
+  "the-stock-keeper": {
+   "title": "The stock keeper",
+   "about": "This checks that you can decide what to buy, use first or throw out."
+  },
+  "from-meals-to-shelf": {
+   "title": "From meals to shelf",
+   "materials": "paper and pencil",
+   "setup": "A home eats these meals: {meals}.",
+   "say": "Under each meal, write what is in it that keeps on a shelf. Make a mark each time a thing comes up again.\nWhat comes up most? Here perhaps: {shared}.\nYou can carry six things home, and there is one small shelf. Choose, and say what you leave out and why.\nThen add one flavor that would turn two of the meals into something new.",
+   "watch": [
+    {
+     "see": "If fresh food gets onto the shelf list:",
+     "means": "It is part of the meal, but it will not keep.",
+     "next": "Make a second list for fresh things."
+    },
+    {
+     "see": "If all six things are flavors:",
+     "means": "Then there is nothing to put them on.",
+     "next": "Choose a base first."
+    },
+    {
+     "see": "If a recipe differs from yours:",
+     "means": "Every home cooks its own way.",
+     "next": "Use yours."
+    },
+    {
+     "see": "When you can name the meal that each thing serves:",
+     "means": "That is a stock and not a heap.",
+     "next": "Try it with four things."
+    }
+   ],
+   "safety": "This is a plan on paper.\nWhat a home has or can afford is private. Use the made-up home if you like."
+  },
+  "a-card-for-the-shelf": {
+   "title": "A card for the shelf",
+   "materials": "paper and a thick pen",
+   "setup": "The card is for {who}.",
+   "say": "Make a card that hangs on the shelf. Its columns: what, how many we want, how many are here, oldest date.\nThink of this need: {need}.\nFill in five things as an example.\nTest it: could a stranger write the shopping list from your card alone?",
+   "watch": [
+    {
+     "see": "If the card has too many columns:",
+     "means": "Nobody will fill them in.",
+     "next": "Keep the three that lead to an action."
+    },
+    {
+     "see": "If only you understand the signs:",
+     "means": "Short signs need a key.",
+     "next": "Write the key at the bottom."
+    },
+    {
+     "see": "If the date column is empty:",
+     "means": "Dates are the part that saves food.",
+     "next": "Write only the oldest one."
+    },
+    {
+     "see": "If somebody can use it without asking:",
+     "means": "The card works.",
+     "next": "Hang it up, if the others agree."
+    }
+   ],
+   "safety": ""
+  }
+ },
+ "lines": {
+  "shelf": "Where does this food keep best at home? Tap one. Then tap the check mark.",
+  "shelf.p": "dry or sealed food keeps without cold",
+  "shelf.r": "it is open, moist or fresh, so germs could grow",
+  "shelf.n": "the pack is damaged or the food has gone bad",
+  "shelf.r1": "Dry grains give germs no water.",
+  "shelf.r2": "Dry seeds keep for a year and more.",
+  "shelf.r3": "Sealed and heated, it needs no cold.",
+  "shelf.r4": "It is dry.",
+  "shelf.r5": "Sugar holds no free water for germs.",
+  "shelf.r6": "It is too sour for germs.",
+  "shelf.r7": "Dry, dark and closed keeps the smell in.",
+  "shelf.r8": "Salt does not spoil.",
+  "shelf.r9": "Dry, and safe from insects.",
+  "shelf.r10": "Closed, it keeps for months.",
+  "shelf.r11": "The can is whole.",
+  "shelf.r12": "Once it is open, germs can get in.",
+  "shelf.r13": "The label says: refrigerate after opening.",
+  "shelf.r14": "Sold cold, kept cold.",
+  "shelf.r15": "Cooked, it is moist: into the cold soon.",
+  "shelf.r16": "It is moist and no longer sealed.",
+  "shelf.r17": "Garlic in oil can grow a deadly poison. Keep it cold and throw it out after 4 days.",
+  "shelf.r18": "Cut fruit is moist and open.",
+  "shelf.r19": "It holds water and often egg.",
+  "shelf.r20": "Open and moist.",
+  "shelf.r21": "Moist and open.",
+  "shelf.r22": "Jars like this go cold once they are open.",
+  "shelf.r23": "Gas inside: germs may be at work.",
+  "shelf.r24": "Pressure from inside is a warning sign.",
+  "shelf.r25": "If something gets out, germs get in.",
+  "shelf.r26": "Far more than 2 hours: smell proves nothing.",
+  "shelf.r27": "Insects are in the whole bag.",
+  "shelf.r28": "Mold sends threads where you cannot see them.",
+  "shelf.r29": "After 4 days it goes out. The poison has no smell.",
+  "shelf.r30": "Glass splinters and germs.",
+  "shelf.r31": "Above 90°F one hour is the limit.",
+  "shelf.r32": "A sign of a deadly poison: nobody tastes it.",
+  "stock.i1": "Which goes in front? Tap one. Then tap the check mark.",
+  "stock.i1.why": "What is older gets used first.",
+  "stock.i2": "What does the date mean? Tap one. Then tap the check mark.",
+  "stock.i2.why": "On dry food this date is about quality. Look for insects or damp, then use it.",
+  "stock.i3": "What do you do? Tap one. Then tap the check mark.",
+  "stock.i3.why": "The poison of botulism has no smell or taste, and a tiny bit can kill.",
+  "stock.i4": "Which is the better buy? Tap one. Then tap the check mark.",
+  "stock.i4.why": "Flour that gets old and is thrown away costs the full price.",
+  "stock.i5": "What about fish sauce? Tap one. Then tap the check mark.",
+  "stock.i5.why": "A staple is what this home uses.",
+  "stock.i6": "Which two staples come first? Tap one. Then tap the check mark.",
+  "stock.i6.why": "Lentils are in two meals, and rice is a whole meal’s base.",
+  "stock.i7": "Which step did she skip? Tap one. Then tap the check mark.",
+  "stock.i7.why": "Look, list, shop.",
+  "stock.i8": "When does it go on the list? Tap one. Then tap the check mark.",
+  "stock.i8.why": "Nobody remembers it later.",
+  "stock.i9": "What is the trouble with it? Tap one. Then tap the check mark.",
+  "stock.i9.why": "And nobody should reach over a hot burner.",
+  "stock.i10": "What now? Tap one. Then tap the check mark.",
+  "stock.i10.why": "The seal is broken, so the shelf is no longer enough.",
+  "stock.i11": "Which plan fits? Tap one. Then tap the check mark.",
+  "stock.i11.why": "Even four staples make several meals.",
+  "stock.i12": "What would change most for little money? Tap one. Then tap the check mark.",
+  "stock.i12.why": "The base stays, the flavor changes.",
+  "stock.i13": "What does this shelf lack? Tap one. Then tap the check mark.",
+  "stock.i13.why": "Flavor needs something to go on.",
+  "stock.i14": "Why is B better? Tap one. Then tap the check mark.",
+  "stock.i14.why": "A label does not change the food, only what people know.",
+  "stock.i15": "Is it safe? Tap one. Then tap the check mark.",
+  "stock.i15.why": "Germs that make people ill often give no sign.",
+  "stock.i16": "What helps both when the shelf is stocked? Tap one. Then tap the check mark.",
+  "stock.i16.why": "Each can see what is in it, and crumbs do not mix.",
+  "stock.i17": "What is right? Tap one. Then tap the check mark.",
+  "stock.i17.why": "Baby formula is the exception: here the date counts.",
+  "stock.i18": "What follows? Tap one. Then tap the check mark.",
+  "stock.i18.why": "One saves money, the other saves time and fuel.",
+  "stock.i19": "What has happened? Tap one. Then tap the check mark.",
+  "stock.i19.why": "Old oil tastes bad. A smaller bottle would have been used in time.",
+  "stock.i20": "What will happen in a year? Tap one. Then tap the check mark.",
+  "stock.i20.why": "What stands in front is used. The rest is forgotten.",
+  "stock.i21": "What is a fair way with the beets? Tap one. Then tap the check mark.",
+  "stock.i21.why": "Closed and in date, it can be a meal for somebody else.",
+  "stock.i22": "Which does the stock need least? Tap one. Then tap the check mark.",
+  "stock.i22.why": "Count the meals, then fill the shelf.",
+  "stock.i23": "What do you do? Tap one. Then tap the check mark.",
+  "stock.i23.why": "A grown-up decides. A sharp dent, or one on the seam, is a reason to throw it out.",
+  "stock.i24": "What is the catch? Tap one. Then tap the check mark.",
+  "stock.i24.why": "A price is good only for what gets used."
+ }
+}

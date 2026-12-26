@@ -1,0 +1,174 @@
+{
+ "title": "Frozen pipes: heat, slow or move",
+ "intro": "You are learning why pipes burst and how a home gets ready for frost. You map and watch; others do the work on pipes.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": {
+  "heat-slow-or-move": {
+   "title": "Heat, slow or move?",
+   "about": "This checks that you can name the way in which a step protects a pipe."
+  },
+  "frost-reasons": {
+   "title": "Why pipes burst",
+   "about": "This checks that you can explain why pipes burst and choose the next step."
+  },
+  "nine-percent": {
+   "title": "The nine percent test",
+   "materials": "an open plastic cup (no glass, no lid), water, a pen that writes on plastic, a ruler, space in a freezer",
+   "setup": "The cup is {fill}.\nMark the water line and measure its height.\nStand the open cup level in the freezer until tomorrow.",
+   "say": "First write: will the ice be higher, lower or the same? By how much?\nNext day, mark the ice line and measure it.\nTake new height minus old height. Divide by the old height to get the percent.\nAbout 9 is expected. Why may you find something else?\nNow the pipe: {next}\nLast, draw a pipe with an ice plug. Show with arrows where the pressure goes.",
+   "watch": [
+    {
+     "see": "If the ice has a hill in the middle:",
+     "means": "The edge froze first.",
+     "next": "Measure edge and middle, and take a value between."
+    },
+    {
+     "see": "If you find 5 or 15 percent:",
+     "means": "The cup widens upward, and a ruler is coarse.",
+     "next": "Treat it as a result, and say how sure you are."
+    },
+    {
+     "see": "If you want to try it with a shut bottle:",
+     "means": "Glass or a lid can burst.",
+     "next": "Keep the open cup, which shows it just as well."
+    }
+   ],
+   "safety": "Use an open plastic cup, never glass and never a lid. Fill it no more than half. Salt water is not for drinking.",
+   "values": {
+    "half full, with a spoon of salt stirred in": "half full, with a spoon of salt stirred in",
+    "what would happen in a pipe that is full and shut at both ends?": "what would happen in a pipe that is full and shut at both ends?",
+    "why does a tap that is a little open help?": "why does a tap that is a little open help?",
+    "salt water freezes later: why does nobody put salt in the pipes at home? (they rust, and you drink from them)": "salt water freezes later, so why does nobody put salt in home pipes? Answer: they would rust, and you drink from them.",
+    "did the sock stop the ice, or only slow it?": "did the sock stop the ice, or only slow it?"
+   }
+  },
+  "frost-plan": {
+   "title": "A plan for a cold night",
+   "materials": "paper and pencil",
+   "setup": "The home: {home}.\nThe forecast: 15 degrees Fahrenheit, minus 9 Celsius, for three nights.",
+   "say": "Draw a rough plan. Mark the pipes at risk in red. Check: {risk}.\nList the evening before: what, who, until when.\nBehind each step, write: brings heat, slows the loss or moves the water.\nWrite where the main valve is, or a question to find out.\nWrite a note for the refrigerator: no water in the morning, what now?\nWhich step could be done in the fall already?",
+   "watch": [
+    {
+     "see": "If everything on your plan is foam:",
+     "means": "Foam wins hours, not days.",
+     "next": "Add a step that brings heat or moves the water."
+    },
+    {
+     "see": "If your own name stands at the heat cable:",
+     "means": "A heat cable can start a fire.",
+     "next": "Give it to a grown-up to unplug and check, and an electrician to put on."
+    },
+    {
+     "see": "If the cabinet doors are open and cleaners stand there:",
+     "means": "A small child can find them.",
+     "next": "Have a grown-up move them first."
+    },
+    {
+     "see": "If your note says to thaw it with a torch:",
+     "means": "A flame is never used.",
+     "next": "Write: a grown-up shuts the main valve if the way is dry and calls a plumber. You stay away from wet outlets."
+    }
+   ],
+   "safety": "This is paper only.\nWater at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.",
+   "values": {
+    "floor above the driveway, bathroom wall, meter; the manager must know": "floor above the driveway, bathroom wall, meter, and the manager must know",
+    "pipes below the floor; a grown-up has the cable checked, unplugged, before the frost": "pipes below the floor, and a grown-up has the cable checked, unplugged, before the frost",
+    "all pipes: a plumber empties them": "all pipes, so a plumber empties them",
+    "a small house: kitchen sink at the north wall, washing machine in an unheated garage, an outdoor faucet with a hose": "a small house: kitchen sink at the north wall, washing machine in an unheated garage, an outdoor faucet with a hose",
+    "an apartment on the first floor above an open driveway: bathroom at the outside wall, meter in the cold hall": "an apartment on the first floor above an open driveway, with the bathroom at the outside wall and the meter in the cold hall",
+    "a mobile home on blocks: pipes below the floor, a heat cable from last winter": "a mobile home on blocks, with pipes below the floor and a heat cable from last winter"
+   }
+  }
+ },
+ "lines": {
+  "pipe": "How does this step protect the pipe? Some steps are for grown-ups or a plumber. Tap one. Then tap the check mark.",
+  "pipe.h": "It brings heat to the pipe, from the room or from electricity.",
+  "pipe.s": "It makes no heat; it keeps the cold air away or holds the heat longer.",
+  "pipe.m": "Moving water freezes later, and an empty pipe cannot burst.",
+  "pipe.w1": "No heater is added; the cold wind stays out.",
+  "frost.q1": "Why there? Tap one. Then tap the check mark.",
+  "frost.q1.why": "The ice plug presses on the water behind it. That water passes the pressure on.",
+  "frost.q2": "How much room does the ice need? Tap one. Then tap the check mark.",
+  "frost.q2.why": "9 percent of 1,000 is 90 more.",
+  "frost.q3": "What is right? Tap one. Then tap the check mark.",
+  "frost.q3.why": "A sleeve has no source of heat. After days of frost the pipe is as cold as the air around it.",
+  "frost.q4": "What will you likely see? Tap one. Then tap the check mark.",
+  "frost.q4.why": "Slower loss wins time. In a short frost that can be enough.",
+  "frost.q5": "Was the foam useless? Tap one. Then tap the check mark.",
+  "frost.q5.why": "For long, hard cold heat has to get there, or the water has to go.",
+  "frost.q6": "Why is that bad? Tap one. Then tap the check mark.",
+  "frost.q6.why": "The insulation keeps the room warm and shuts the pipe out.",
+  "frost.q7": "Why does that help? Tap one. Then tap the check mark.",
+  "frost.q7.why": "Even when ice begins, the open tap gives the pressure a way out.",
+  "frost.q8": "What does the night cost? Tap one. Then tap the check mark.",
+  "frost.q8.why": "8 times 5 is 40 gallons, less than half of a hundred. A burst pipe costs thousands.",
+  "frost.q9": "What comes before opening the doors? Tap one. Then tap the check mark.",
+  "frost.q9.why": "One danger must not make another. Then the doors stay open.",
+  "frost.q10": "What is likely? Tap one. Then tap the check mark.",
+  "frost.q10.why": "Other taps still run. Tell a grown-up. They shut the main valve if the way there is dry, and call a plumber.",
+  "frost.q11": "What do you say? Tap one. Then tap the check mark.",
+  "frost.q11.why": "Walls catch fire, and trapped water turns to steam. Go away from it and get help.",
+  "frost.q12": "When does the flood often come? Tap one. Then tap the check mark.",
+  "frost.q12.why": "The ice plugs its own crack. That is why a grown-up shuts the main valve before anything thaws.",
+  "frost.q13": "What do you do? Tap one. Then tap the check mark.",
+  "frost.q13.why": "Nobody steps in. The power company cuts the power.",
+  "frost.q14": "What is the danger? Tap one. Then tap the check mark.",
+  "frost.q14.why": "Crossed cables get too hot. Only some makers allow it. An electrician looks at it.",
+  "frost.q15": "What does the CPSC say? Tap one. Then tap the check mark.",
+  "frost.q15.why": "Foam can burn. The cable itself lies on the bare pipe.",
+  "frost.q16": "What is wise? Tap one. Then tap the check mark.",
+  "frost.q16.why": "The heat for a week is cheaper than a flood that nobody sees.",
+  "frost.q17": "Can a pipe get down to 10 in this wind? Tap one. Then tap the check mark.",
+  "frost.q17.why": "“Feels like” is about skin. A pipe can get as cold as the air, no colder, but wind gets it there sooner.",
+  "frost.q18": "Can it burst from frost? Tap one. Then tap the check mark.",
+  "frost.q18.why": "It stretches a little. Fittings and repeated frost are its weak points.",
+  "frost.q19": "Why is that a risk? Tap one. Then tap the check mark.",
+  "frost.q19.why": "Off with the hose, then the water can run out. The crack is often inside the wall.",
+  "frost.q20": "Where do more pipes burst? Tap one. Then tap the check mark.",
+  "frost.q20.why": "Houses are built for the usual cold. That is why a rare frost does so much harm in warm places.",
+  "frost.q21": "Why not? Tap one. Then tap the check mark.",
+  "frost.q21.why": "Even a little can kill a child or a pet. A plumber uses other stuff, and never in drinking water pipes.",
+  "frost.q22": "What is your part? Tap one. Then tap the check mark.",
+  "frost.q22.why": "A grown-up moves the cleaners, then opens the doors. You report cold spots early.",
+  "frost.q23": "What is a better order? Tap one. Then tap the check mark.",
+  "frost.q23.why": "The map is made once, long before. The forecast tells when it is needed.",
+  "frost.q24": "What is a fair answer? Tap one. Then tap the check mark.",
+  "frost.q24.why": "You cannot see a flood that did not happen. Compare the cost: a little water and a few minutes."
+ },
+ "words": {
+  "The plan for the frost: 1 stream, 2 map of the pipes, 3 forecast.": "The plan for the frost:\n1. Stream of water.\n2. Map of the pipes.\n3. Forecast."
+ }
+}

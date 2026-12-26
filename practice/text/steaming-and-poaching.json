@@ -1,0 +1,172 @@
+{
+ "title": "Steaming and poaching",
+ "intro": "You are learning how steaming, poaching and boiling differ, and when food is done. A grown-up works at the stove.",
+ "errors": {
+  "mixes-up-the-methods": {
+   "means": "All three use a pot of water, so one may pass for another.",
+   "next": "Ask: does the food touch the water, and does the water move?"
+  },
+  "steam-is-cooler": {
+   "means": "Steam looks like fog, so it may seem gentle and cool.",
+   "next": "Steam from boiling water is as hot as the water, and it burns skin at once."
+  },
+  "liquid-heat-is-the-test": {
+   "means": "The heat or time of the liquid is easy to read, so you may have taken it for the test.",
+   "next": "Ask what the thermometer in the thickest part says."
+  },
+  "looks-done": {
+   "means": "Cooked food does change color, so color may have decided it.",
+   "next": "Color and juice do not show safe heat."
+  },
+  "more-heat-is-better": {
+   "means": "Faster may seem better.",
+   "next": "Ask what big bubbles do to soft food."
+  },
+  "forgets-the-water": {
+   "means": "The water looks as if it did nothing.",
+   "next": "Ask what is in the water afterward."
+  }
+ },
+ "tasks": {
+  "which-of-the-three": {
+   "title": "Which of the three?",
+   "about": "This checks that you can tell steaming, poaching and boiling apart."
+  },
+  "why-did-it-happen": {
+   "title": "Why did it happen?",
+   "about": "This checks that you can explain a result and find the mistake."
+  },
+  "plan-the-pot": {
+   "title": "Plan the pot",
+   "materials": "paper and pencil",
+   "setup": "A grown-up will cook this one day: {dish}.",
+   "say": "Choose steaming, poaching or boiling and give two reasons. One good choice: {way}.\nDraw the pot from the side: water, food, lid and where the steam goes.\nWrite the plan for the cook in six lines. Put in how they know that it is done, and when the water is checked.\nMark the two moments when somebody could be burned. Write what the grown-up does there.",
+   "watch": [
+    {
+     "see": "If your sign for done is a time:",
+     "means": "Pieces differ.",
+     "next": "Write the inside temperature for meat, fish and egg, or a fork for vegetables."
+    },
+    {
+     "see": "If the lid is not in the drawing:",
+     "means": "Much of the heat leaves there.",
+     "next": "Draw it, with an arrow for its far edge."
+    },
+    {
+     "see": "If you chose another method with good reasons:",
+     "means": "Cooks differ too.",
+     "next": "Say what the dish loses and what it gains."
+    }
+   ],
+   "safety": "Use paper only.\nCooking is something to do with a grown-up in the kitchen. The grown-up does the work at the stove."
+  },
+  "the-journey-of-a-drop": {
+   "title": "The journey of a drop",
+   "materials": "paper and a pencil",
+   "setup": "Tell the way of {start}.",
+   "say": "Draw it as a comic with four to six pictures.\nStations that could come up: {stations}.\nWrite one line of speech for each picture, and give a reason in at least one.\nThen show it to somebody and ask which method it was.",
+   "watch": [
+    {
+     "see": "If the drop just vanishes:",
+     "means": "It always goes somewhere.",
+     "next": "Draw the lid."
+    },
+    {
+     "see": "If steam looks like a gentle cloud:",
+     "means": "It is the hottest thing in the picture.",
+     "next": "Give it a warning sign."
+    },
+    {
+     "see": "If your reader names the right method:",
+     "means": "The pictures explain it.",
+     "next": "Try it without words."
+    }
+   ],
+   "safety": "Use paper only."
+  }
+ },
+ "lines": {
+  "three": "A grown-up cooks. Which method is it? Tap one. Then tap the check mark.",
+  "three.s": "the food is over the water, in steam",
+  "three.p": "the food is in liquid that hardly moves",
+  "three.b": "the food is in water with big bubbles",
+  "three.r1": "The basket keeps them out of the water.",
+  "three.r2": "Only the steam reaches it.",
+  "three.r3": "The steam would escape.",
+  "three.r4": "The water only makes the steam.",
+  "three.r5": "The steam goes round the husks.",
+  "three.r6": "The plate keeps it dry below.",
+  "three.r7": "The food never lay in it.",
+  "three.r8": "The steam of the stew comes through the holes.",
+  "three.r9": "They were in moist heat and never in water.",
+  "three.r10": "The steam turns back to water there.",
+  "three.r11": "They lie in liquid that hardly moves.",
+  "three.r12": "Still water keeps the white together.",
+  "three.r13": "Warm liquid below a simmer.",
+  "three.r14": "Gentle liquid, safe inside.",
+  "three.r15": "Nearly still is the sign.",
+  "three.r16": "The food lay in it.",
+  "three.r17": "Covered by warm liquid, no bubbles.",
+  "three.r18": "That is the usual range for it.",
+  "three.r19": "Nothing knocks them about.",
+  "three.r20": "Trembling, not bubbling.",
+  "three.r21": "Big bubbles move it.",
+  "three.r22": "The water moves them.",
+  "three.r23": "That is the boiling point there.",
+  "three.r24": "That is a full boil.",
+  "three.r25": "The bubbles knock it about.",
+  "three.r26": "The food was in bubbling water.",
+  "three.r27": "The color goes into the water.",
+  "three.r28": "They are in the water, and it bubbles.",
+  "three.r29": "Moving water all round it.",
+  "three.r30": "Dancing means big bubbles.",
+  "pot.i1": "What would the cook change? Tap one. Then tap the check mark.",
+  "pot.i1.why": "Big bubbles knock it apart, and high heat squeezes water out of it.",
+  "pot.i2": "Is it done? Tap one. Then tap the check mark.",
+  "pot.i2.why": "The middle warms up last. The thermometer goes into the thickest part.",
+  "pot.i3": "What does that prove? Tap one. Then tap the check mark.",
+  "pot.i3.why": "Color and juice do not show safe heat. 165°F does.",
+  "pot.i4": "Which kept more vitamin C, most likely? Tap one. Then tap the check mark.",
+  "pot.i4.why": "Vitamin C dissolves in water, so some can go into the pot.",
+  "pot.i5": "What is right? Tap one. Then tap the check mark.",
+  "pot.i5.why": "As steam turns back to water on the skin, it gives off a great deal of heat.",
+  "pot.i6": "What is the likeliest reason? Tap one. Then tap the check mark.",
+  "pot.i6.why": "A grown-up turns the burner off and lets the pot cool.",
+  "pot.i7": "How does the grown-up do it? Tap one. Then tap the check mark.",
+  "pot.i7.why": "The steam leaves on the open side.",
+  "pot.i8": "What made the difference? Tap one. Then tap the check mark.",
+  "pot.i8.why": "Green fades with long cooking, in steam as in water.",
+  "pot.i9": "What happens to steaming there? Tap one. Then tap the check mark.",
+  "pot.i9.why": "The steam there is only as hot as the boiling water.",
+  "pot.i10": "What is the better way? Tap one. Then tap the check mark.",
+  "pot.i10.why": "Food takes up flavor best from a liquid that it lies in.",
+  "pot.i11": "What does the cook do? Tap one. Then tap the check mark.",
+  "pot.i11.why": "Runny yolk is not fully cooked and can carry germs.",
+  "pot.i12": "What comes first? Tap one. Then tap the check mark.",
+  "pot.i12.why": "Raw fish was in it, so it has to boil before anybody tastes.",
+  "pot.i13": "Which are done first? Tap one. Then tap the check mark.",
+  "pot.i13.why": "The heat has a shorter way to the middle.",
+  "pot.i14": "What was wrong? Tap one. Then tap the check mark.",
+  "pot.i14.why": "Steam needs gaps.",
+  "pot.i15": "What was wrong? Tap one. Then tap the check mark.",
+  "pot.i15.why": "Those dumplings were boiled, not steamed.",
+  "pot.i16": "What is the better answer? Tap one. Then tap the check mark.",
+  "pot.i16.why": "More fire makes more steam, not hotter steam, and the pot runs dry sooner.",
+  "pot.i17": "What was too strong? Tap one. Then tap the check mark.",
+  "pot.i17.why": "Moving water tears the white before it sets.",
+  "pot.i18": "What helps after the cooking? Tap one. Then tap the check mark.",
+  "pot.i18.why": "Steam adds no flavor of its own.",
+  "pot.i19": "What is the good side of that? Tap one. Then tap the check mark.",
+  "pot.i19.why": "What leaves the kale is still in the soup.",
+  "pot.i20": "Which number says that the fish is done? Tap one. Then tap the check mark.",
+  "pot.i20.why": "145°F inside is the safe heat for fish.",
+  "pot.i21": "What is the careful plan? Tap one. Then tap the check mark.",
+  "pot.i21.why": "Only a thermometer shows 165°F inside.",
+  "pot.i22": "Which part is the hottest? Tap one. Then tap the check mark.",
+  "pot.i22.why": "Real steam cannot be seen. The fog is steam that has cooled to drops.",
+  "pot.i23": "Where did the rest go? Tap one. Then tap the check mark.",
+  "pot.i23.why": "The leaf walls go soft and fall together.",
+  "pot.i24": "Which method gives both? Tap one. Then tap the check mark.",
+  "pot.i24.why": "The liquid takes up flavor, boils down afterward, and becomes the sauce."
+ }
+}

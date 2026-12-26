@@ -1,0 +1,201 @@
+{
+ "title": "Money slants and offers",
+ "intro": "You are learning to tell a sound reason from a slant. You also see how offers use slants, and what helps.",
+ "errors": {
+  "soundreasonors-as-g": {
+   "means": "You may take a sure tone for a reason.",
+   "next": "Strike the feeling: what fact is left?"
+  },
+  "soundreasonors-as-b": {
+   "means": "You may suspect every reason.",
+   "next": "Which fact is named, and does it bear on the choice?"
+  },
+  "soundreasonors-as-n": {
+   "means": "You may have passed over what is said.",
+   "next": "Which reason does the person give?"
+  },
+  "whatdoestheoff-as-a": {
+   "means": "You may look at the numbers only.",
+   "next": "Is there a first number that pulls?"
+  },
+  "whatdoestheoff-as-h": {
+   "means": "You may hear the crowd in it.",
+   "next": "Does it say what others do?"
+  },
+  "whatdoestheoff-as-l": {
+   "means": "You may hear hurry in it.",
+   "next": "Does it say that time or stock runs out?"
+  },
+  "whatdoestheoff-as-d": {
+   "means": "You may see a trick in every form.",
+   "next": "Does something happen if you do nothing?"
+  },
+  "whichhelpfits-as-p": {
+   "means": "You may think that each rule helps against everything.",
+   "next": "Is it done before the tempting moment?"
+  },
+  "whichhelpfits-as-o": {
+   "means": "You may think that another person helps against everything.",
+   "next": "Does it show you where you were wrong?"
+  },
+  "whichhelpfits-as-f": {
+   "means": "You may think that looking harder is enough.",
+   "next": "Does your own judgment come first?"
+  },
+  "counts-the-hits-only": {
+   "means": "You may have stopped early.",
+   "next": "Turn the hits into a share of all guesses."
+  },
+  "counts-the-misses": {
+   "means": "You may have mixed up right and wrong.",
+   "next": "How many were right?"
+  },
+  "takes-the-feeling": {
+   "means": "A sure voice may pull you.",
+   "next": "Count the hits first. Is that more or less than the feeling?"
+  },
+  "mixes-the-two": {
+   "means": "You may have forgotten to change one into the other.",
+   "next": "Turn both into percent."
+  }
+ },
+ "tasks": {
+  "sound-reason-or-slant": {
+   "title": "Sound reason or slant?",
+   "about": "This checks that you can tell a slant from a sound reason."
+  },
+  "what-does-the-offer-use": {
+   "title": "What does the offer use?",
+   "about": "This checks that you can see which slant an offer uses."
+  },
+  "which-help-fits": {
+   "title": "Which help fits?",
+   "about": "This checks that you can match a help with a slant."
+  },
+  "how-good-was-the-guess": {
+   "title": "How good was the guess?",
+   "about": "This checks that you can check how good a guess was."
+  },
+  "take-the-offer-apart": {
+   "title": "Take the offer apart",
+   "materials": "Paper and pencil.",
+   "setup": "An invented advertisement:\n{o}",
+   "say": "1. Underline each part that tells you nothing about the thing.\n2. Beside each, write the slant it uses.\n3. Write an honest, friendly advertisement in at most 40 words.\n4. Write two questions a buyer should ask.\n5. Write one rule for a calm day that would have helped.\n6. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If your new text still has a clock or “only 3 left”:",
+     "means": "If it is true, it may stay. Then say until when.",
+     "next": "Ask whether a buyer could check it."
+    },
+    {
+     "see": "If nothing is left after you strike:",
+     "means": "Then the offer said nothing about the thing.",
+     "next": "Write what you would need to know."
+    },
+    {
+     "see": "If you find one slant that is not on the list:",
+     "means": "Offers use more than the four here.",
+     "next": "Describe it in a sentence."
+    },
+    {
+     "see": "If you still want the bag:",
+     "means": "That can be right.",
+     "next": "Write a reason that would stand without the advertisement."
+    }
+   ],
+   "safety": "Invented advertisements only. Nobody has to tell what they have bought.",
+   "values": {
+    "a first number, fear of missing out, the crowd, a ticked box; true and needed: 49 dollars, size, material, how to give it back": "A first number, fear of missing out, the crowd, a ticked box.\nTrue and needed: 49 dollars, size, material, how to give it back.",
+    "the free start, the crowd, a clock; needed: what a year costs, how and until when to end it": "The free start, the crowd, a clock.\nNeeded: what a year costs, how and until when to end it.",
+    "a high number first, the crowd; needed: what each plan holds": "A high number first, the crowd.\nNeeded: what each plan holds."
+   }
+  }
+ },
+ "lines": {
+  "soundreasonors": "Is this a sound reason, a slant, or too little to tell? Tap one. Then tap the check mark.",
+  "soundreasonors.g": "It names a fact about this case, and the fact fits the choice.",
+  "soundreasonors.b": "It rests on a first number, the crowd, money that is gone, or too much sureness.",
+  "soundreasonors.n": "No reason is given, so nobody can judge it.",
+  "whatdoestheoff": "Which slant is this offer built on? Tap one. Then tap the check mark.",
+  "whatdoestheoff.a": "A number is shown that nobody has to pay.",
+  "whatdoestheoff.h": "It says what others do and nothing about the thing.",
+  "whatdoestheoff.l": "It makes you feel that something is taken from you.",
+  "whatdoestheoff.d": "Doing nothing means yes.",
+  "whichhelpfits": "What does this help work against? Tap one. Then tap the check mark.",
+  "whichhelpfits.p": "It settles the matter before the wish of the moment comes.",
+  "whichhelpfits.o": "It lets a fact or another person contradict you.",
+  "whichhelpfits.f": "It makes you form your own view before you see theirs.",
+  "howgoodwastheg.i1": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i1.why": "18 of 25 is 72%.\nThe feeling said 80%.",
+  "howgoodwastheg.i2": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i2.why": "50 less 40 is 10.\n10 of 50 is 20%.",
+  "howgoodwastheg.i3": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i3.why": "32 of 50 is 64%.\nThe feeling said 70%.",
+  "howgoodwastheg.i4": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i4.why": "10 less 1 is 9.\n9 of 10 is 90%.",
+  "howgoodwastheg.i5": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i5.why": "32 of 50 is 64%.\nThe feeling said 70%.",
+  "howgoodwastheg.i6": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i6.why": "25 less 10 is 15.\n15 of 25 is 60%.",
+  "howgoodwastheg.i7": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i7.why": "18 of 20 is 90%.\nThe feeling said 70%.",
+  "howgoodwastheg.i8": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i8.why": "25 less 20 is 5.\n5 of 25 is 20%.",
+  "howgoodwastheg.i9": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i9.why": "16 of 20 is 80%.\nThe feeling said 95%.",
+  "howgoodwastheg.i10": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i10.why": "50 less 20 is 30.\n30 of 50 is 60%.",
+  "howgoodwastheg.i11": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i11.why": "18 of 20 is 90%.\nThe feeling said 70%.",
+  "howgoodwastheg.i12": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i12.why": "25 less 5 is 20.\n20 of 25 is 80%.",
+  "howgoodwastheg.i13": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i13.why": "8 of 10 is 80%.\nThe feeling said 70%.",
+  "howgoodwastheg.i14": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i14.why": "20 less 8 is 12.\n12 of 20 is 60%.",
+  "howgoodwastheg.i15": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i15.why": "25 of 50 is 50%.\nThe feeling said 95%.",
+  "howgoodwastheg.i16": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i16.why": "10 less 8 is 2.\n2 of 10 is 20%.",
+  "howgoodwastheg.i17": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i17.why": "7 of 10 is 70%.\nThe feeling said 95%.",
+  "howgoodwastheg.i18": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i18.why": "40 less 32 is 8.\n8 of 40 is 20%.",
+  "howgoodwastheg.i19": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i19.why": "38 of 50 is 76%.\nThe feeling said 95%.",
+  "howgoodwastheg.i20": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i20.why": "40 less 12 is 28.\n28 of 40 is 70%.",
+  "howgoodwastheg.i21": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i21.why": "36 of 50 is 72%.\nThe feeling said 90%.",
+  "howgoodwastheg.i22": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i22.why": "20 less 14 is 6.\n6 of 20 is 30%.",
+  "howgoodwastheg.i23": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i23.why": "34 of 50 is 68%.\nThe feeling said 80%.",
+  "howgoodwastheg.i24": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i24.why": "40 less 12 is 28.\n28 of 40 is 70%.",
+  "howgoodwastheg.i25": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i25.why": "36 of 50 is 72%.\nThe feeling said 95%.",
+  "howgoodwastheg.i26": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i26.why": "40 less 32 is 8.\n8 of 40 is 20%.",
+  "howgoodwastheg.i27": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i27.why": "4 of 10 is 40%.\nThe feeling said 70%.",
+  "howgoodwastheg.i28": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i28.why": "10 less 8 is 2.\n2 of 10 is 20%.",
+  "howgoodwastheg.i29": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i29.why": "34 of 50 is 68%.\nThe feeling said 95%.",
+  "howgoodwastheg.i30": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i30.why": "25 less 5 is 20.\n20 of 25 is 80%.",
+  "howgoodwastheg.i31": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i31.why": "5 of 10 is 50%.\nThe feeling said 90%.",
+  "howgoodwastheg.i32": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i32.why": "20 less 12 is 8.\n8 of 20 is 40%.",
+  "howgoodwastheg.i33": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i33.why": "32 of 50 is 64%.\nThe feeling said 80%.",
+  "howgoodwastheg.i34": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i34.why": "10 less 8 is 2.\n2 of 10 is 20%.",
+  "howgoodwastheg.i35": "How well did the feeling fit? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i35.why": "16 of 25 is 64%.\nThe feeling said 70%.",
+  "howgoodwastheg.i36": "What percent were right? Tap one. Then tap the check mark.",
+  "howgoodwastheg.i36.why": "20 less 12 is 8.\n8 of 20 is 40%."
+ }
+}

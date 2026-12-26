@@ -1,0 +1,753 @@
+{
+ "topic": "water-heater-basics",
+ "learner": "self",
+ "understand": {
+  "two": "a tank keeps hot water ready; a tankless heater warms it as it flows and has a limit per minute",
+  "temp": "120 degrees Fahrenheit (49 Celsius) is the usual setting in the US; hotter water burns in seconds",
+  "mix": "a hotter tank does stretch the supply, because more cold is mixed in; the price is burns and lost heat",
+  "valve": "the relief valve opens when the tank gets too hot or the pressure too high; nobody plugs it",
+  "gas": "a heater that burns gas or oil makes exhaust: a blocked or loose pipe can bring carbon monoxide into the home",
+  "who": "you: look from a step away, read, note, tell | a plumber or a grown-up by the manual: setting, valve test, draining, rod"
+ },
+ "can": {
+  "signs": {
+   "claim": "recognize",
+   "does": "sorts signs at a water heater by how fast people must act"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "reasons about heat, supply, safety and cost"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "fills in a passport for a described heater and says what needs a person"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "plans a morning so that the hot water lasts, with numbers"
+  }
+ },
+ "errors": {
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "too-careful": {
+   "looks": "gives a harmless job to a specialist",
+   "suggests": "may see danger in everything about the house",
+   "next": "ask: does anybody climb, open or touch something here?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "bought-once-means-for-ever": {
+   "looks": "trusts a thing or a repair for ever",
+   "suggests": "may have heard that in an advertisement",
+   "next": "ask: what wears out, clogs or runs down here?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "note-plumber-or-out",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "heat",
+    "groups": {
+     "o": "everybody out now, call from outside",
+     "p": "tell a grown-up today: a plumber",
+     "n": "nothing wrong: just note it"
+    },
+    "items": [
+     {
+      "t": "the carbon monoxide alarm sounds, and nobody feels ill",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "a smell of rotten eggs around the gas heater",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "a steady hiss from the gas pipe",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "two people have a headache, and the alarm beeps four times",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "the alarm beside the heater sounds again after a short stop",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "a strong gas smell on the basement stairs",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "the alarm sounds at night while the gas heater runs",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "gas can be smelled, and somebody says it is only a little",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "an excavator outside has hit the gas pipe, and it hisses in the basement",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      }
+     },
+     {
+      "t": "dizzy and sick in the bathroom beside the gas heater, better in fresh air",
+      "g": "o",
+      "e": {
+       "p": "stays-in-danger",
+       "n": "stays-in-danger"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "black soot on top of the gas heater, the heater is off and the working alarm is silent",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "the exhaust pipe has come loose, the heater is off and no alarm sounds",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "water drips from the end of the relief pipe",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "a small puddle under the tank, far from any outlet or cord",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "a grown-up measures 145 degrees Fahrenheit at the hot tap",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "rust-brown water comes from the hot tap only",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "somebody has screwed a cap on the relief pipe",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the tank knocks and pops loudly while it heats",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "the plastic rings above the gas heater look melted, it is off and the alarm is silent",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "the hot water runs out much sooner than last month",
+      "g": "p",
+      "e": {
+       "o": "too-careful",
+       "n": "goes-by-the-look"
+      }
+     },
+     {
+      "t": "the label says 50 gallons and a year",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "the dial stands at 120 degrees Fahrenheit",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "the tank feels cool to a grown-up's hand",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "a tankless heater clicks on when a tap opens",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "the first water is cold and then turns warm",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "the relief pipe points to the floor and is dry",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "a service sticker shows last spring's visit",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "a dishwasher and a shower at once make the shower a little cooler",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "the heater hums softly for a while after a long bath",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     },
+     {
+      "t": "a grown-up measures 118 degrees Fahrenheit at the hot tap",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "p": "too-careful"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hot-water-reasons",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "tank",
+    "items": [
+     {
+      "id": "q1",
+      "show": "The tank is set from 120 to 140 degrees. The shower stays at 105.",
+      "a": "Yes, but it can burn skin in seconds",
+      "no": {
+       "No, the tank just gets smaller inside": "does-not-know-it-yet",
+       "No, hotter water runs away faster": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Water of 150 degrees Fahrenheit gives most grown-ups a deep burn in 2 seconds, 140 degrees in 6.",
+      "a": "In about 30 seconds",
+      "no": {
+       "In about 8 seconds": "counts-it-wrong",
+       "Never, 130 is only warm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "A dial says 120 degrees Fahrenheit. The thermometer at the tap says 138.",
+      "a": "The water at the tap",
+      "no": {
+       "The dial, since it was made for this": "goes-by-the-look",
+       "The middle of both, 129": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Four people shower one after the other. The fourth gets cold water. The tank holds 40 gallons, one shower takes 12 hot.",
+      "a": "3",
+      "no": {
+       "4": "counts-it-wrong",
+       "28": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "A tank of 50 gallons. One shower uses 2 gallons of hot water a minute.",
+      "a": "About 25 minutes",
+      "no": {
+       "About 100 minutes": "counts-it-wrong",
+       "About 48 minutes": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "A tankless heater makes 5 gallons a minute. Two showers take 2 each, the dishwasher 2.",
+      "a": "No, they want 6 together",
+      "no": {
+       "Yes, each of them wants less than 5": "counts-it-wrong",
+       "Yes, tankless means without any limit": "bought-once-means-for-ever"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "“Tankless gives hot water at once.”",
+      "a": "The water in the pipe is still cold",
+      "no": {
+       "It heats only in the morning": "does-not-know-it-yet",
+       "It has to fill its tank first": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "Water heating takes about 18 percent of the energy in US homes. A home pays 2,000 a year for energy.",
+      "a": "About 360",
+      "no": {
+       "About 180": "counts-it-wrong",
+       "About 1,800": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A relief pipe drips. An uncle wants to plug it.",
+      "a": "The tank could burst",
+      "no": {
+       "The water would taste bad": "does-not-know-it-yet",
+       "The heater would turn off": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "The relief pipe ends in a safe place near the floor.",
+      "a": "Scalding water can shoot out",
+      "no": {
+       "Water looks nicer down there": "does-not-know-it-yet",
+       "Hot water always runs upward": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A rod of soft metal inside the tank has been eaten away.",
+      "a": "No, it is there to be eaten first",
+      "no": {
+       "Yes, good metal never gets eaten": "goes-by-the-look",
+       "Yes, now the water is poisoned": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "Minerals from the water, called scale, lie as a thick layer on the bottom of the tank.",
+      "a": "It keeps heat from the water",
+      "no": {
+       "It makes the water sweeter": "does-not-know-it-yet",
+       "It protects the tank, so more is better": "more-is-better"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A heater is 14 years old. Tank heaters last about 10 to 15.",
+      "a": "Plan and save for a new one now",
+      "no": {
+       "Wait, since it still works well": "goes-by-the-look",
+       "Rip it out tonight, before it is 15": "more-is-better"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A gas heater stands in a closet. Somebody wants to fill the slots in the closet door.",
+      "a": "The flame needs air",
+      "no": {
+       "People must see the heater from outside": "does-not-know-it-yet",
+       "Slots make the closet lighter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "An electric heater.",
+      "a": "No, nothing burns in it",
+      "no": {
+       "Yes, every heater makes it": "one-reason-for-all",
+       "Yes, but only at night": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Paint cans and rags stand beside a gas heater.",
+      "a": "Fumes can catch fire at the flame",
+      "no": {
+       "The paint gets too dry to use": "does-not-know-it-yet",
+       "The heater gets dirty from the cans": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Your baby cousin is going to have a bath.",
+      "a": "A grown-up: mix, stir, test with the hand",
+      "no": {
+       "Nobody: the dial says 120": "does-not-know-it-yet",
+       "The baby: it will cry if it is hot": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "Somebody wants to save energy and turns the tank to 90 degrees.",
+      "a": "Germs can grow in lukewarm water",
+      "no": {
+       "Cold water breaks the tank": "does-not-know-it-yet",
+       "Nothing: the lower, the better": "more-is-better"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "The plumber's bill: visit 90, new valve 35, 1 hour of work at 110.",
+      "a": "235",
+      "no": {
+       "200": "counts-it-wrong",
+       "145": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "You rent. A grown-up measures 140 degrees Fahrenheit at the tap.",
+      "a": "Tell a grown-up, who writes to the landlord",
+      "no": {
+       "Turn the dial a bit at a time": "takes-on-a-trained-job",
+       "Get used to it, others do too": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "The alarm beeps. “It is only the battery, stay in bed.”",
+      "a": "Go out, then call from outside",
+      "no": {
+       "Open a window and go on sleeping": "stays-in-danger",
+       "Look for the battery first, then decide": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A heater has a yellow label with energy cost per year: A 520, B 310. B costs 900 more to buy.",
+      "a": "After a bit more than 4",
+      "no": {
+       "After about 9": "counts-it-wrong",
+       "After about 2": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "“Turn the setting up, then the tank heats faster.”",
+      "a": "It heats for longer, not faster",
+      "no": {
+       "It heats faster, but only in winter": "does-not-know-it-yet",
+       "It heats just the same and stops at the same point": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "A shower turns cold when somebody starts the washer.",
+      "a": "Do one after the other",
+      "no": {
+       "Buy a tank twice as large": "more-is-better",
+       "Turn the heater to its hottest setting": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "heater-passport",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "heater": "Label: gas, 40 gallons, made 2011. Dial at 120. Relief pipe dry, ends a hand above the floor. A paint can stands beside it.",
+      "key": "fuel gas, older than the usual 10 to 15 years or close to it: plan a new one; a grown-up moves the paint can"
+     },
+     {
+      "heater": "Label: electric, 50 gallons, made 2022. Dial hidden. A grown-up measured 145 degrees Fahrenheit at the kitchen tap. No puddle.",
+      "key": "too hot at the tap: a grown-up has it lowered; cold water first until then"
+     },
+     {
+      "heater": "Label: gas, tankless, made 2019. No soot. A sticker: last service 2020.",
+      "key": "service is years ago: ask a plumber; no tank, so no store"
+     },
+     {
+      "heater": "Label: gas, 50 gallons, made 2016. Black soot on top. The exhaust pipe slopes down.",
+      "key": "exhaust may come back: a grown-up turns the heater off and calls a plumber today; an alarm sounds: everybody out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a photo and its label, in words | {heater}",
+   "ask": "draw a passport: fuel, tank or tankless, size, year, setting, relief pipe, last service | fill in what you know; put a question mark where you do not | mark one thing that is fine, one that needs a grown-up, and one that you would ask a plumber | compare: {key} | then work out how old it is this year, and what that means | last: write the two reasons for which everybody would leave the home",
+   "watch": [
+    {
+     "see": "gas and electric are treated alike",
+     "means": "only what burns makes exhaust",
+     "next": "write the fuel first"
+    },
+    {
+     "see": "a question mark feels like a mistake",
+     "means": "it is the most useful line",
+     "next": "make it a question for the plumber"
+    },
+    {
+     "see": "the paint can is missed",
+     "means": "danger can stand beside the machine",
+     "next": "look at what is within a step of it"
+    },
+    {
+     "see": "you want to open the heater to see more",
+     "means": "inside are flame, current and scalding water",
+     "next": "the label tells you enough"
+    }
+   ],
+   "safety": "a described photo; nobody touches a valve, pipe or dial | Carbon monoxide alarm: Everyone goes out to fresh air at once, also when nobody feels ill. Then call 911 from outside. Go back only when the responders say so. | Gas, a smell of rotten eggs or a hiss: Everyone goes out at once. Touch no switch, light no flame, use no phone inside. Call 911 or the gas company from well away outside. Go back only when they say so."
+  },
+  {
+   "id": "hot-water-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a tank with 40 gallons, 4 people, each shower 10 gallons of hot water, one load of dishes 5",
+      "sum": "4 showers are 40: the dishes must wait, or showers get shorter"
+     },
+     {
+      "home": "a tank with 30 gallons, 3 people, each shower 12 gallons of hot water",
+      "sum": "36 are wanted, 30 are there: one waits until it is heated again"
+     },
+     {
+      "home": "a tankless heater with 4 gallons a minute; a shower takes 2, the washer 3",
+      "sum": "2 and 3 are 5: not at once; two showers at once just fit"
+     },
+     {
+      "home": "a tank with 50 gallons, 5 people, each shower 8 gallons of hot water, a bath 20",
+      "sum": "5 showers are 40: the bath needs 10 more than is left"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a home and its hot water | {home}",
+   "ask": "work out what is wanted and what is there (check: {sum}) | make a plan for the morning with times and names | change it so that nobody gets cold water, without making the water hotter | write why hotter would be the wrong answer: at 140 degrees Fahrenheit, 60 Celsius, water burns skin in seconds | last: which single change saves the most hot water?",
+   "watch": [
+    {
+     "see": "you turn the setting up",
+     "means": "it stretches the water and burns people",
+     "next": "move times or shorten showers"
+    },
+    {
+     "see": "a tankless home gets a tank sum",
+     "means": "tankless counts per minute, not per morning",
+     "next": "ask what runs at the same time"
+    },
+    {
+     "see": "your plan cuts one person's shower to nothing",
+     "means": "the numbers fit, the people do not",
+     "next": "share it out"
+    }
+   ],
+   "safety": "numbers only; the setting is not touched"
+  }
+ ],
+ "left_out": {
+  "changing the setting, valve test, draining, rod": "grown-ups and plumbers",
+  "germs in lukewarm tanks": "some homes with ill people are told by a doctor or plumber to run hotter with a mixing valve; named on the page, not scored"
+ },
+ "sources": [
+  "https://www.cpsc.gov/s3fs-public/5098-Tap-Water-Scalds.pdf (opened: 120 F; third-degree burns at 150 F in two seconds, 140 F in six, 130 F in thirty, 120 F in five minutes)",
+  "https://www.energy.gov/sites/default/files/2022-08/energy-saver-guide-2022.pdf (opened: about 18 percent of home energy; storage heaters last 10 to 15 years, tankless more than 20; 120 F)",
+  "https://basc.pnnl.gov/diy-guides/look-signs-gas-water-heater-backdrafting (opened: soot, melted plastic, loose or falling flue; call a plumber)",
+  "https://www.iccsafe.org/wp-content/uploads/22-22035_PMG_CodeNotes_WaterHeaterSafety_FINAL.pdf (summary only: water from the relief valve is a sign of a fault)",
+  "from memory: a rod of softer metal protects the tank",
+  "own sum: cold 55, shower 105: tank at 120 gives 50/65 hot, tank at 140 gives 50/85 hot"
+ ],
+ "lines": {
+  "heat": "what does this call for?",
+  "heat.o": "gas or carbon monoxide may be in the air: people first, then the call",
+  "heat.p": "something is failing; tell a grown-up, who calls a plumber the same day; you touch no valve or pipe",
+  "heat.n": "that is how a sound heater looks, sounds or is set",
+  "heat.w1": "feeling better outside points to carbon monoxide; go out and stay out",
+  "heat.w2": "soot can mean that exhaust comes back into the home; the heater stays off until a plumber has mended it; an alarm sounds: everybody out",
+  "heat.w3": "then the tank has lost its last way out",
+  "heat.w4": "good insulation keeps the heat in",
+  "tank.q1": "does the hot water last longer?",
+  "tank.q1.why": "Less hot and more cold go into the shower. The price is water at every tap that burns in six seconds.",
+  "tank.q2": "and 130 degrees?",
+  "tank.q2.why": "The time grows quickly as the water gets cooler. At 120 it is about five minutes. Children burn faster.",
+  "tank.q3": "which one counts?",
+  "tank.q3.why": "A dial can be wrong. A grown-up lowers the setting and measures again hours later.",
+  "tank.q4": "how many full hot showers are in the tank?",
+  "tank.q4.why": "3 times 12 is 36. The fourth would need 48 gallons in all.",
+  "tank.q5": "how long does it last if nothing is heated meanwhile?",
+  "tank.q5.why": "50 divided by 2 is 25. Real tanks give a little less, because cold water flows in.",
+  "tank.q6": "does it keep up?",
+  "tank.q6.why": "2 plus 2 plus 2 is 6. The water gets cooler or slower.",
+  "tank.q7": "what is wrong?",
+  "tank.q7.why": "The heater starts at once, but the cold water between it and the tap comes first.",
+  "tank.q8": "how much goes to hot water?",
+  "tank.q8.why": "18 percent of 2,000 is 360.",
+  "tank.q9": "why must nobody do that?",
+  "tank.q9.why": "The valve is the last way out for steam and pressure. A drip means: call a plumber.",
+  "tank.q10": "why not at face height?",
+  "tank.q10.why": "When the valve opens, nobody should be in the way.",
+  "tank.q11": "is that a fault?",
+  "tank.q11.why": "It rusts in place of the steel tank. A plumber renews it in time.",
+  "tank.q12": "what does it do?",
+  "tank.q12.why": "The heater must work longer. How often a tank is drained is in its manual; it is hot work for a plumber.",
+  "tank.q13": "what is wise?",
+  "tank.q13.why": "A leaking tank gives little warning. A plan is cheaper than a flood.",
+  "tank.q14": "why not?",
+  "tank.q14.why": "Without enough air the flame makes carbon monoxide, and the exhaust can come back into the home.",
+  "tank.q15": "can it make carbon monoxide?",
+  "tank.q15.why": "The gas comes from burning. A home with a gas stove or a garage still needs alarms.",
+  "tank.q16": "what is the danger?",
+  "tank.q16.why": "A flame or spark sits near the floor. A grown-up moves such things far away.",
+  "tank.q17": "who checks the water, and how?",
+  "tank.q17.why": "Even at 120 a long touch burns, and small children's skin burns faster. A grown-up stays the whole time.",
+  "tank.q18": "what speaks against it?",
+  "tank.q18.why": "Some germs like lukewarm tanks. That is one reason why 120 is a common middle way.",
+  "tank.q19": "what is the total?",
+  "tank.q19.why": "90 plus 35 plus 110.",
+  "tank.q20": "what do you do?",
+  "tank.q20.why": "The landlord or manager has the setting changed. Until then cold water is turned on first.",
+  "tank.q21": "what does everybody do?",
+  "tank.q21.why": "Nobody can smell carbon monoxide. A mistake costs ten cold minutes.",
+  "tank.q22": "after how many years has B saved that?",
+  "tank.q22.why": "B saves 210 a year. 900 divided by 210 is about 4.3.",
+  "tank.q23": "what is true?",
+  "tank.q23.why": "The flame or the heating rod gives the same heat each minute.",
+  "tank.q24": "what is the cheapest first try?",
+  "tank.q24.why": "Often the timing is the problem, not the heater."
+ }
+}

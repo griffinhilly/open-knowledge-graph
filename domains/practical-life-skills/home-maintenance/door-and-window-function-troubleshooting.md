@@ -18,59 +18,89 @@ status: validated
 # Door and Window Function Troubleshooting
 
 ## Core Idea
-Doors and windows stick or don't close properly due to swelling, settlement, or misalignment. Simple adjustments (tightening hinges, shims, moving a latch, sealing the wood) fix most problems. Understanding the cause prevents recurrence.
+A door or window sticks from damp, loose or worn parts, too much paint or a moving house. Place and time tell them apart: where does it touch, since when, in which weather? The fix must fit the cause, or the trouble comes back. A bedroom window must open, because it may be the way out in a fire.
 
 ## How It's Best Learned
-Operate a sticky door or window carefully, noting exactly where it binds (top, bottom, or side). An adult tightens the hinge screws, one at a time, with a wedge under the door. Never loosen them: a door is heavy and falls. Keep fingers away from the hinge side and from under a window sash. Test whether the problem worsens with humidity. Experiment with adjusting or replacing weatherstripping.
+1. Choose one door that sticks. Leave painted windows of an old home shut.
+2. Ask at home: since when, and what changed then?
+3. Bring the door almost shut and watch where it touches first. Never shut yourself in behind a door that jams. Stand where you have another way out.
+4. Write date, weather and result for two weeks.
+5. Compare with the other doors.
+6. Take the diary to a grown-up.
+
+Opening and closing old painted windows makes lead dust too: test first. In a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. If the test finds either, or nobody tests, a certified contractor does the job, and children and pregnant women stay away. Keep fingers away from the hinge side and from under a window sash. Nobody leans out. A grown-up tightens hinge screws, one at a time, with a wedge under the door. Tell a grown-up today if a bedroom window does not open. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+
+Stuck? Ask what changed just before it began.
 
 ## Common Misconceptions
-- A sticking door always needs replacement. - Doors should be force-closed to seal tightly. - Paint makes doors seal better. - Window sashes cannot be adjusted.
+- “A sticking door must be replaced.” Most need a small repair.
+- “Slamming helps a door to seal.” It loosens hinges.
+- “One tight door shows a sinking house.” Look for several, and for cracks that grow.
+- “An insect screen keeps a small child in.” It does not.
 
 ## Questions
 
 ```yaml
-- question: "A door sticks in summer but swings freely in winter. What is the most likely cause and best fix?"
+- question: "A door sticks in summer and swings freely in winter. What is the most likely cause?"
   type: multiple-choice
   options:
-    - "Loose hinges are sagging the door; tighten the screws"
-    - "Paint has built up on the edges over many years; have the paint tested, then take some off"
-    - "The frame has racked from foundation settlement; shim behind one hinge"
-    - "Wood is absorbing moisture in humid weather; seal the door edges with paint or finish"
-  answer: 3
-  explanation: "Seasonal sticking — fine in winter, binding in summer — is the signature pattern of moisture-related wood swelling. The fix is to seal the door edges, which slows moisture absorption and keeps the wood more dimensionally stable. The other causes (loose hinges, paint buildup, settlement) produce year-round problems, not seasonal ones. Diagnosing the pattern first prevents planing or shimming a door that only needs sealing."
+    - "Loose hinge screws, which make the door sag"
+    - "Too many old coats of paint on its edge"
+    - "Damp air that makes the wood swell"
+    - "A wall that is slowly sinking"
+  answer: 2
+  explanation: "Loose screws, paint and a sinking wall do not stop in winter. Only damp comes and goes with the season. Sealing bare edges in the dry season helps."
 
-- question: "A door drags at the top corner near the latch but closes normally at the hinge side. What is the most likely cause?"
+- question: "Three doors on one side of the house begin to jam in the same spring, and cracks above them grow. What fits best?"
   type: multiple-choice
   options:
-    - "Paint buildup on the top edge of the door"
-    - "A loose or sagging hinge allowing the door to drop and bind at the top latch corner"
-    - "A warped door frame caused by a leaking roof"
-    - "Humidity swelling isolated to the latch side only"
-  answer: 1
-  explanation: "When a hinge loosens or sags, the door's weight pulls it downward and inward — the top latch corner drops into the frame and binds first. Tightening or replacing hinge screws corrects the sag. Paint buildup would affect a longer edge uniformly, not just one corner. Isolated humidity swelling is unlikely since moisture affects the whole door."
+    - "That side of the house may be moving"
+    - "All three doors were painted very badly last year"
+    - "The hinges of all three came loose by chance"
+    - "It is only the warm and heavy summer air"
+  answer: 0
+  explanation: "Several openings and growing cracks point to the building and not to a door. An engineer looks, and nobody planes the doors first."
 
-- question: "The first diagnostic step when a door sticks is to find the exact point of contact — where it binds and what evidence (rub marks, paint scrapes) the binding leaves."
+- question: "Finding the exact place where a door touches comes before any repair."
   type: true-false
   answer: true
-  explanation: "Diagnosing before acting is the core principle. Different causes produce binding at different locations: loose hinges → top latch corner; paint buildup or swelling → long edges; settlement → frame racking. Without locating the contact point, you risk planing or shimming the wrong edge, which wastes effort and can make fit worse. Marks left by binding — shiny rub spots, paint scrapes, compressed weatherstripping — are diagnostic evidence."
+  explanation: "The place, the time and the weather point to the cause. Without them, somebody may cut wood off an edge that was never the trouble."
 
-- question: "A door that sticks usually needs to be replaced rather than repaired."
+- question: "A strong insect screen in the window keeps a small child from falling out."
   type: true-false
   answer: false
-  explanation: "This is the most common misconception the topic addresses directly. Most sticking problems are caused by swelling, loose hinges, paint buildup, or frame racking — all of which are fixable in under an hour with basic tools. Replacement is rarely warranted for a door or window that simply needs its geometry restored. The 'always replace' reaction skips the diagnostic step and jumps to an expensive, unnecessary solution."
+  explanation: "A screen gives way under a child. A window guard or a stop at 4 inches helps, and grown-ups and older children must be able to open it in a fire. Beds and chairs belong away from the window."
 
-- question: "Why does diagnosing the cause of a sticking door before acting matter? What are the three most common causes of a sticking door, and what fix corresponds to each?"
+- question: "A bedroom window in a house from 1935 has been painted shut. Why is it urgent, and why may nobody just cut it open?"
   type: short-answer
-  answer: "Diagnosing first prevents fixing the wrong thing — each cause requires a different intervention. The three most common causes are: (1) Loose or sagging hinges, where the door drops and binds at the top latch side — fix by tightening or replacing hinge screws. (2) Paint buildup narrowing the clearance gap — fix by having the paint tested first; layers of old paint often mean a home from before 1978: then a lead-safe certified contractor takes it off. (3) Seasonal humidity swelling — fix by sealing the door edges with paint or finish to slow moisture absorption. Settlement-related frame racking is a fourth cause, corrected with a shim behind one hinge."
-  explanation: "The principle is: match the fix to the cause. A door binding only in summer doesn't need planing; it needs sealing. A door sagging at the hinge side doesn't need sanding; it needs screw tightening. Acting without diagnosing is the most common DIY mistake — you may solve a symptom temporarily while the actual cause persists."
+  answer: "It may be the second way out in a fire, so it has to open. But the old paint may hold lead, and cutting it or moving the window makes lead dust. So it is tested first, and a lead-safe certified contractor frees it."
+  explanation: "Two dangers pull in different directions. The answer is to hurry with the right person."
 ```
 
 ## Explainer
 
-Doors and windows are precision fits: they are cut and hung to match a specific frame opening, with just enough clearance to swing or slide freely while still sealing against drafts. This fit is never perfectly stable. Houses **settle** over years as foundations compress and framing lumber dries out; **seasonal humidity** makes wood swell in summer and shrink in winter; **paint buildup** gradually fills the clearance gap over decades. When a door starts sticking or a window stops latching, one of these forces has disturbed the fit — and diagnosing which one points you toward the right fix.
+When a door or window sticks, ask three questions. Where does it touch? Since when? In which weather?
 
-The first diagnostic step is to find the **exact point of contact**. Open the door and watch the top edge, side edges, and latch as you slowly close it. Where it binds first is where it's touching the frame. A mark left by the binding — a paint scrape, a shiny rub spot, a compressed weatherstrip — is your evidence. A door that drags only in summer and works fine in winter almost certainly swells from humidity; the wood is absorbing moisture and expanding. A door that has always been slightly tight all year probably has settled hinges or accumulated paint. Diagnosing before acting prevents the mistake of planing down the wrong edge.
+There are four causes, and each has its own pattern. Damp comes and goes with rain, steam or season. Loose or worn parts get worse in any weather. Too much paint starts to bind on painting day. A moving house shows in several places at once, and in cracks.
 
-For doors, the three most common fixes correspond to the three most common causes. If hinges are loose, tighten or replace the screws — a sagging door binds at the top latch side because the weight of the door is pulling it downward and inward. If paint is the problem, first ask how old the house is. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Where the paint is known to be newer, or tested free of lead, an adult takes the door off with a helper, works outdoors or with the room closed off, wears eye protection and a dust mask, and wipes up the dust with a damp cloth. If the frame itself has racked out of square from settlement, a shim placed behind one hinge can cant the door back into alignment; that hinge comes loose for it, so this takes two adults, one of them holding the wedged door. For humidity-related swelling, the most durable fix is sealing the door edges with paint or finish, which slows moisture absorption and keeps the wood more dimensionally stable year-round.
+Start with what is free and quick. Look for dirt in a track, and compare with the other doors. Write the date, the weather and the result each time. One day is not a pattern.
 
-Windows follow the same diagnostic logic but have a different mechanical vocabulary. Double-hung windows have **sashes** (the movable panels) that slide in **channels** — if a window is painted shut in a home built before 1978, or of unknown age, do not cut, scrape or plane it: opening and closing old painted windows makes lead dust too. Test first; a lead-safe certified contractor frees it. Where the paint is known to hold no lead, an adult scores the seam with a utility knife, cutting away from the body, other hand behind the blade; no hitting near the glass; eye protection and gloves. On an upper floor, nobody leans out or pushes hard on the glass. A bedroom window that does not open is no way out in a fire: have it fixed soon. Casement windows (the crank-out type) can have cranks that slip or hinges that sag. In all cases, the goal is restoring the original intended fit: enough clearance to move freely, enough contact to seal. Most sticking problems are solved in under an hour with basic tools — replacement is rarely warranted for a door or window that simply needs its geometry restored.
+**A worked example.** A family keeps a diary of a balcony door.
+Monday, rain: tight.
+Tuesday, rain: tight.
+Wednesday: tight.
+Thursday: free.
+Friday: free.
+So the door follows the rain, about a day late. The lower edge is bare wood. A grown-up asks about the paint and seals the edge in the dry season. The next wet weeks will show if it worked.
+
+Windows come in kinds. A sash window hangs on a cord or spring. A crank window turns a gear. A slider runs in a track. A sash that does not stay up can crash down. Keep your hands away, and let a repair person mend it.
+
+Every door on the way out must open from the inside at once, without a key. Every bedroom needs a second way out.
+
+Where small children live, windows need guards or stops at 4 inches. These must open from inside in a fire. A screen does not hold a child. Keep beds and chairs away from below the window.
+
+Opening and closing old painted windows makes lead dust too: test first.
+
+**Before you report.** Say which door or window it is and where it touches. Say since when, and in which weather. Say what changed at home just before, such as new paint or a leak. Say if anybody needs that opening to get out. Add what you have not checked yet. Then a grown-up can choose the next step. In an old home, a test for lead and asbestos comes before anybody cuts or scrapes.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

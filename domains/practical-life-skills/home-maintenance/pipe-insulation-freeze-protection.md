@@ -23,61 +23,88 @@ status: validated
 # Pipe Insulation and Freeze Protection
 
 ## Core Idea
-Water expands roughly 9% when it freezes, generating pressures that can burst copper, PEX, and PVC pipes alike — a single burst pipe can release hundreds of gallons of water per hour into your home. The most vulnerable pipes run through unheated spaces: exterior walls, crawl spaces, attics, and garages. Foam pipe insulation sleeves are the primary defense, maintaining pipe temperature above freezing during moderate cold spells. For severe climates or high-risk locations, heat cable with a thermostat can keep a pipe above freezing. Put on badly or worn out, it can start a fire: use the right size for the pipe, follow the maker's instructions, never cross it over itself unless the maker allows it, and never put it over insulation. If you are unsure, a licensed electrician puts it on. Winterization for vacant homes goes further, and is best left to a plumber. In this order: the water heater is switched off first (electric: at its breaker; gas: control to off) and cools down, since an empty tank that still heats is ruined and can be dangerous and its water can scald; the main water supply is shut off; the system is drained. A home with fire sprinklers or hot-water heating needs a professional, because those must not simply be drained. Last comes non-toxic propylene glycol antifreeze, the kind sold for plumbing or RVs, in the drain traps only. Never use car antifreeze (ethylene glycol): it is a poison and is not safe in any part of a home water system. Never put antifreeze into the water supply pipes, and keep the bottle away from children and pets.
+Water needs about 9 percent more room when it freezes, so a full pipe can split. Pipes in outside walls, crawl spaces, attics and garages are at risk, because room heat does not reach them. Foam around a pipe slows the loss of heat, but it makes none. In a hard frost heat must reach the pipe, or the water must move or be taken out.
+
+You can map the pipes and watch the forecast. Grown-ups, a plumber or an electrician do the work on pipes and cables, and nobody ever uses a flame.
 
 ## How It's Best Learned
-Before the first freeze of the season, trace your water supply lines from the main shut-off to each fixture, noting every section that passes through unheated space. Look into crawl spaces and attics from the opening; do not crawl in alone. Old wrap on pipes may hold asbestos: do not touch, cut or cover it, and ask a trained professional. Install foam pipe sleeves on exposed sections — they are cheap, already slit, and held by zip ties or tape. Do not put them on a pipe that has heat cable: foam can burn. There, use only insulation that does not burn, such as fiberglass, and only if the maker of the cable says so. Keep foam away from flues, water heater burners and other hot parts. During a cold snap, open cabinet doors under sinks on exterior walls to let room heat reach the pipes (first move cleaners and other poisons out of children's reach), and let a pencil-thin stream of water run from the farthest faucet to keep water moving.
+1. Draw your home and ask where the water comes in. Find the main valve with a grown-up.
+2. Mark the taps. Where does the pipe to each of them run?
+3. Color red what has no heat: outside wall, garage, crawl space, attic. Do not go into a crawl space or attic; ask.
+4. Old wrap on pipes may hold asbestos. Nobody touches it; a professional looks.
+5. In the fall, a grown-up puts foam on open pipes and takes off the garden hose. They have the heat cable checked.
+6. Before a hard frost, a grown-up puts the cleaners up high and opens the cabinet doors. A stream as thin as a pencil runs at the farthest tap, into an open drain.
+7. No water in the morning? Tell a grown-up. A grown-up shuts the main valve if the way is dry, and calls a plumber. No flame.
+
+If you are stuck, ask of each pipe: where would its heat come from?
 
 ## Common Misconceptions
-- Only metal pipes burst from freezing — PEX is more flexible than copper and resists bursting better, but it is not freeze-proof; repeated freeze-thaw cycles weaken it, and extreme cold will burst PEX just as it bursts copper.
-- Leaving a faucet dripping wastes more money than a burst pipe — the cost of a few gallons of water is negligible compared to the thousands of dollars in water damage, drywall repair, and mold remediation from a single burst pipe.
-- Pipes only freeze when outdoor temperatures drop well below 32F — pipes in poorly insulated exterior walls can freeze at outdoor temperatures in the mid-20s, especially with wind chill driving cold air through gaps in the wall assembly.
+- “Foam warms a pipe.” It only slows the loss of heat.
+- The pipe often breaks somewhere other than where the ice is.
+- “A running tap is pure waste.” A night costs little compared with a burst pipe.
+- Plastic pipes can burst too. They only hold out longer.
+- “Wind chill freezes pipes.” Wind cools faster, but never below the air temperature.
+- The thaw is not the end of the danger. That is when the water comes out.
 
 ## Questions
 
 ```yaml
-- question: "Your pipes run through an unheated crawl space. A cold snap is forecast to bring temperatures well below freezing for several days. Which statement best describes what foam pipe insulation will do?"
+- question: "A pipe with foam runs through a cold crawl space. Several days of hard frost are coming. What will the foam do?"
   type: multiple-choice
   options:
-    - "It will heat the pipes to keep water from freezing regardless of how cold it gets"
-    - "It will slow heat loss from the pipes, but cannot prevent freezing during a sustained, extreme cold event"
-    - "It will prevent any freezing so long as it is properly installed"
-    - "It works the same way as heat tape and will keep pipes warm indefinitely"
+    - "Heat the pipe for as long as the frost lasts"
+    - "Slow the cooling, but not for days"
+    - "Stop any freezing for sure"
+    - "Nothing at all"
   answer: 1
-  explanation: "Foam insulation is a thermal barrier — it slows the rate at which heat transfers from the pipe to the surrounding cold air. It does not generate heat. In a moderate cold snap, this delay may be enough to keep the pipe above 32°F overnight. But during a sustained, extreme cold event, the pipe will eventually equilibrate to the ambient temperature no matter how thick the insulation. For long extreme cold, foam alone is not enough: heat cable makes its own heat, but it must be put on by the maker's instructions, or by an electrician, because it can start a fire."
+  explanation: "Foam makes no heat, but it wins hours. For days of frost, a plumber or electrician finds another way."
 
-- question: "Why does a frozen pipe often burst at a section away from where the ice blockage actually formed?"
+- question: "Why does a frozen pipe often split far from the ice?"
   type: multiple-choice
   options:
-    - "Ice is heavier than water and sinks to the lowest point of the pipe, stressing bends"
-    - "Freezing water expands and generates pressure that transmits through the liquid water column, stressing the weakest point — often far from the ice"
-    - "Copper oxidizes at stress points when cold, making distant sections more vulnerable"
-    - "Cold air travels along the pipe toward uninsulated sections, freezing them first"
-  answer: 1
-  explanation: "When water freezes in a section of pipe, it expands roughly 9%, creating a plug of ice. The pressure generated by this expansion has no relief pathway — it transmits hydraulically through the remaining liquid water in the system. That pressure can rupture the pipe at the path of least resistance, which may be a fitting, a solder joint, or a thinner section far from where the ice formed. This is why the burst location is often surprising and why the failure isn't always at the coldest point."
+    - "The pressure in the trapped water finds the weakest spot"
+    - "The ice slides along"
+    - "Cold air collects there and squeezes the pipe tightly shut"
+    - "The metal of the pipe gets softer there"
+  answer: 0
+  explanation: "Ice takes more room and presses on the water. The water passes the pressure on to every point."
 
-- question: "Foam pipe insulation is effective because it heats the pipe during cold weather."
+- question: "Foam works because it warms the pipe."
   type: true-false
   answer: false
-  explanation: "Insulation is passive — it has no energy source and produces no heat. It works by creating a thermal barrier that slows the transfer of heat from the warm pipe to the cold surrounding air. The pipe remains above freezing because it loses heat more slowly, giving ambient indoor warmth more time to maintain pipe temperature. This distinction matters: in sustained extreme cold, insulation alone will eventually fail because it only delays the inevitable heat loss, not prevent it."
+  explanation: "It has no source of heat. It only keeps the heat of the water in for longer."
 
-- question: "Allowing a faucet to drip during a freeze event is primarily a waste of water with no significant protective benefit."
+- question: "A thin stream from the tap in a night of frost helps to protect the pipe."
   type: true-false
-  answer: false
-  explanation: "A dripping faucet provides two real protections at negligible water cost. First, moving water resists freezing better than standing water. Second — and more importantly — the open faucet provides a pressure relief pathway: if ice begins to form and compress the water column, the pressure can vent through the open faucet instead of rupturing the pipe. The cost of a few gallons of water is trivially small compared to the thousands of dollars in damage a single burst pipe can cause."
+  answer: true
+  explanation: "New water brings some warmth, and the open tap lets pressure out. The drain has to stay open."
 
-- question: "Explain why pipes in exterior walls are more vulnerable to freezing than pipes in interior walls, even when both are physically inside a heated building."
+- question: "Why does a pipe in an outside wall freeze sooner than one in an inside wall?"
   type: short-answer
-  answer: "Interior walls have warm interior air on both sides, so pipes inside them stay well above freezing. Exterior walls have cold outdoor air on one side and warm interior air on the other. Insulation batts are installed within the wall cavity, but if the water pipe runs on the cold side of those batts — between the insulation and the exterior sheathing — it is effectively exposed to near-outdoor temperatures despite being physically inside the structure. The wall insulation that protects the interior from cold air also isolates the pipe from the heat that would protect it."
-  explanation: "This geometry explains the 'surprise' freezes homeowners experience: a pipe inside the house freezes because its position within the wall assembly puts it on the wrong side of the thermal boundary. Tracing pipes to identify which side of the insulation they run on — and adding foam sleeve insulation around the pipe itself — addresses this risk."
+  answer: "An inside wall has warm rooms on both sides. An outside wall has the cold on one side, and insulation can even keep the heat of the room away from the pipe."
+  explanation: "A good answer says where the heat comes from and what stops it."
 ```
 
 ## Explainer
 
-From your study of plumbing basics, you know that household water supply lines maintain continuous pressure — typically 40–80 PSI — and are always full of water. That water is in thermal equilibrium with its surroundings. In a heated interior, pipes stay well above freezing. In an unheated space — an attic, crawl space, exterior wall cavity, or uninsulated garage — the pipe temperature tracks the ambient air temperature. Once the water inside drops to 32°F (0°C), it begins to freeze. The critical danger is not the ice itself but the **pressure buildup**: water expands roughly 9% as it freezes, and ice has no compressibility. The expanding ice wedges against the pipe walls, and if there is no relief pathway, something has to give — typically the pipe itself, splitting along a seam or at a fitting.
+Fill an open plastic cup half full and freeze it. The ice stands higher than the water did.
 
-**Foam pipe insulation** works by slowing the rate at which the pipe loses heat to the surrounding air — it does not add heat, it just delays the transfer. A well-insulated pipe in an exterior wall can stay above freezing through a cold night that would freeze an uninsulated pipe. The insulation is most effective for moderate cold exposure: a garage that drops to 20°F during a cold snap will benefit from insulation. A crawl space that sustains temperatures well below zero for days will eventually transfer cold through even thick insulation. For those severe exposures, **heat tape** (also called heat cable) adds the element that insulation alone cannot: an active heat source. With a thermostat, heat tape switches on only near freezing, so it uses little power. Before each winter, unplug it and look along the whole length for cracked or burnt insulation or bare wire; replace it if damaged. Never cross it over itself unless the maker allows it, and never put it over insulation. Put insulation on top of it only if the maker says so, and only a kind that does not burn, such as fiberglass.
+Ice needs about 9 percent more room. A full, shut pipe has no room to give. The plug of ice presses on the water behind it. The weakest spot splits, often far away from the ice.
 
-The geometry of vulnerability follows from where heat comes from. Interior walls contain warm interior air on both sides; pipes running through them rarely freeze. Exterior walls have cold air on one side and warm interior air on the other — if a pipe runs on the cold side of the insulation batts, it is effectively outdoors. Pipes in crawl spaces are particularly high-risk because crawl spaces are often vented to the exterior (to control moisture in summer) but receive no heating. Tracing your water supply lines from the main shut-off to each fixture and identifying every section that passes through unheated space gives you your complete risk map.
+**Where is the risk?** Look at outside walls, garages, crawl spaces, attics and floors above an open driveway. Inside walls are safe as a rule.
 
-When a freeze event is forecast, two cheap tactics provide meaningful insurance. **Opening cabinet doors** under kitchen and bathroom sinks on exterior walls allows warm room air to circulate around the pipes behind those cabinets — pipes that would otherwise be in a cold microenvironment even inside a heated house. **Allowing a faucet to drip** from the farthest fixture on any at-risk branch keeps water moving slightly through the pipes. Moving water resists freezing more than standing water, and the small flow also provides pressure relief if ice does begin to form — reducing the likelihood of a burst. The volume of water wasted this way is negligible compared to the cost of a burst pipe, which can release hundreds of gallons per hour into your walls before you discover it. If a pipe is already frozen, an adult opens its faucet and lays towels soaked in hot water on the pipe. Never use a torch or any other flame. If the pipe has split, shut the main valve if the way there is dry, and call a plumber. If water has reached an outlet, a cord or the breaker panel, nobody steps in: the power company cuts the power.
+There are three ways to protect a pipe. Bring heat to it, slow its loss of heat, or move the water away.
+
+**Foam** only slows the loss. It is good for a short frost and too little for a week.
+
+A **heat cable** makes heat, and it can also start a fire. An electrician puts it on. A grown-up unplugs it and has it checked before each winter. It is never crossed over itself unless the maker allows that. No foam goes on top of it.
+
+**One example from start to end.** The forecast says 15 degrees Fahrenheit for two nights. The red pipe on your map is at the kitchen sink, on the north wall.
+
+At 5 p.m., a grown-up puts the cleaners up high and opens the cabinet doors. The heating stays on. At 10 p.m., a thin stream runs at the farthest tap. It is as thin as a pencil and runs into an open drain. No bucket stands under it overnight. At 7 a.m., all taps run. The water costs far less than a burst pipe.
+
+**No water at one tap?** Tell a grown-up. A grown-up shuts the main valve if the way there is dry, and calls a plumber. Stay away from wet outlets. Never use a torch, candle or other flame. The flood often comes when the ice melts.
+
+Water at an outlet, a cord or the breaker panel: Nobody steps in. Shout, leave the room and fetch a grown-up. The power company cuts the power.
+
+Away in winter, a home keeps the heat at 55 degrees Fahrenheit, 13 Celsius, or more, and somebody looks in. For an empty house, a plumber drains the pipes. Car antifreeze is a poison and goes into no pipe or drain. A rare frost does the most harm in warm places, where pipes lie less protected. In an apartment, a grown-up moves the cleaners and opens the cabinet. Keep the room warm and tell the manager about cold spots.

@@ -1,0 +1,784 @@
+{
+ "topic": "steaming-and-poaching",
+ "learner": "self",
+ "understand": {
+  "steam": "steaming: food sits above boiling water in a closed pot; it touches steam, not water",
+  "poach": "poaching: food lies in liquid that hardly moves, about 160 to 180°F (71 to 82°C)",
+  "boil": "boiling: food tumbles in water at about 212°F (100°C) at sea level",
+  "water": "some vitamins, such as vitamin C, dissolve in water; steamed vegetables often lose less of them",
+  "gentle": "moving water breaks soft food; too much heat makes fish and egg tight and dry",
+  "safe": "the heat of the liquid is not the test: chicken 165°F (74°C), fish 145°F (63°C), eggs firm, on a thermometer",
+  "burn": "steam cannot always be seen and burns at once; a grown-up works at the stove and lifts the lid away from the face",
+  "dry": "the water in a steamer must not run out"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "tells steaming, poaching and boiling apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains results and finds the mistake"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "chooses a method for a dish and plans it"
+  },
+  "model": {
+   "claim": "produce",
+   "does": "draws where heat and water go"
+  }
+ },
+ "errors": {
+  "mixes-up-the-methods": {
+   "looks": "takes one wet method for another",
+   "suggests": "all three use a pot of water",
+   "next": "ask: does the food touch the water? does the water move?"
+  },
+  "steam-is-cooler": {
+   "looks": "thinks steam is gentle and cool",
+   "suggests": "it looks like fog",
+   "next": "steam from boiling water is as hot as the water, and it burns skin at once"
+  },
+  "liquid-heat-is-the-test": {
+   "looks": "takes the heat or the time of the liquid for the test",
+   "suggests": "the number is easy to read",
+   "next": "ask: what does the thermometer in the thickest part say?"
+  },
+  "looks-done": {
+   "looks": "goes by color",
+   "suggests": "cooked food does change color",
+   "next": "color and juice do not show safe heat"
+  },
+  "more-heat-is-better": {
+   "looks": "turns up the heat",
+   "suggests": "faster seems better",
+   "next": "ask what big bubbles do to soft food"
+  },
+  "forgets-the-water": {
+   "looks": "forgets what the water takes away, or that it runs out",
+   "suggests": "water looks as if it did nothing",
+   "next": "ask: what is in the water afterward?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-of-the-three",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "three",
+    "groups": {
+     "s": "steaming",
+     "p": "poaching",
+     "b": "boiling"
+    },
+    "items": [
+     {
+      "t": "Dumplings sit in a bamboo basket over a wok of bubbling water.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Broccoli lies on a metal rack; the water stays below it.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The lid must fit well, or the food will not cook.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The cook adds hot water below so that the pot does not run dry.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Tamales stand in a pot, wrapped, above an inch of water.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Fish cooks on a plate that rests on a ring over boiling water.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Afterward the water below is nearly clear.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Couscous swells in a pot with holes, on top of a stew.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Buns come out soft and white, with no crust.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Drops run down inside the lid and the rack is wet.",
+      "g": "s",
+      "e": {
+       "p": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Pears lie in warm juice with a cinnamon stick; the top just shivers.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "An egg slides into water that has no big bubbles.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Salmon lies in broth at 170°F until it reads 145°F inside.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Chicken lies in broth at 175°F until it reads 165°F inside.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The cook turns the heat down until the liquid is almost still.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Afterward the liquid tastes of the fish, and becomes a sauce once it has boiled.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "White fish cooks in milk that must not bubble.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A thermometer hangs in the liquid: 160 to 180°F.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Quinces go soft in warm syrup without breaking.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Soft fish balls float in broth that only trembles.",
+      "g": "p",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "b": "mixes-up-the-methods"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Pasta tumbles about in bubbling water.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Potatoes knock against each other in the pot.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The water is at 212°F, by the sea, and the corn is in it.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Large bubbles break all over the top while the beans cook.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The egg rattles in its shell.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The cook pours the noodles and the wild water into a strainer.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Beets lie under fast bubbles, and the water turns red.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Dumplings are thrown into bubbling water and float up.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Rice jumps about in a large pot of bubbling water.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The timer runs while the macaroni dances.",
+      "g": "b",
+      "e": {
+       "s": "mixes-up-the-methods",
+       "p": "mixes-up-the-methods"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-happen",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pot",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Salmon cooked in wild water came out dry and in pieces.",
+      "a": "turn the heat down",
+      "no": {
+       "cook it for longer": "more-heat-is-better",
+       "add more salt": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The liquid is at 175°F. The chicken has been in it for 15 minutes.",
+      "a": "only if it reads 165°F inside",
+      "no": {
+       "yes, 175 is more than 165": "liquid-heat-is-the-test",
+       "yes, 15 minutes are enough": "liquid-heat-is-the-test"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Poached chicken is white outside, and the juice runs clear.",
+      "a": "nothing sure",
+      "no": {
+       "that it is safe": "looks-done",
+       "that it is dry": "looks-done"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two pots of broccoli, four minutes each. One lay in water, one was steamed.",
+      "a": "the steamed one",
+      "no": {
+       "the one in water": "forgets-the-water",
+       "the one with the larger pot": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A cook says: “Steam is gentle, so I can hold my hand in it.”",
+      "a": "steam burns skin at once",
+      "no": {
+       "steam is cooler than water": "steam-is-cooler",
+       "only the pot is hot": "steam-is-cooler"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A steamer has been going for 40 minutes. It smells burnt.",
+      "a": "the water has run out",
+      "no": {
+       "the lid was on too tight": "forgets-the-water",
+       "the steam got too cool": "steam-is-cooler"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The lid of a steamer comes off.",
+      "a": "far edge up first, away from the face",
+      "no": {
+       "straight up, with a close look inside": "steam-is-cooler",
+       "near edge first, to see the food": "steam-is-cooler"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Green beans: bright after 4 minutes, dull green after 20. Both lots were steamed.",
+      "a": "the time",
+      "no": {
+       "the water": "forgets-the-water",
+       "the lid": "mixes-up-the-methods"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Water in the mountains boils at 203°F, at 5,000 feet.",
+      "a": "it takes longer",
+      "no": {
+       "it goes faster": "more-heat-is-better",
+       "nothing changes": "steam-is-cooler"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Someone puts the pears into the steamer basket and expects them to taste of cinnamon from the water.",
+      "a": "lay them in the spiced liquid",
+      "no": {
+       "close the lid tighter": "mixes-up-the-methods",
+       "boil the water harder": "more-heat-is-better"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A poached egg has a firm white and a runny yolk. A small child is at the table.",
+      "a": "cook it until the yolk is firm",
+      "no": {
+       "serve it, the white is firm": "looks-done",
+       "serve it with salt": "looks-done"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Raw fish was poached in broth. The cook wants the broth as a sauce.",
+      "a": "bring the broth to a full boil",
+      "no": {
+       "taste it": "looks-done",
+       "let it cool on the counter": "liquid-heat-is-the-test"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Potatoes are steamed whole. Others are steamed in small cubes.",
+      "a": "the cubes",
+      "no": {
+       "the whole ones": "more-heat-is-better",
+       "both at once, same steam": "steam-is-cooler"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The basket is packed full. The lid hardly shuts. The middle stays raw.",
+      "a": "the steam could not get between",
+      "no": {
+       "the food was too dry": "forgets-the-water",
+       "the water was too hot": "more-heat-is-better"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The water touches the bottom of the basket. The lowest dumplings are soggy.",
+      "a": "too much water below",
+      "no": {
+       "too little steam": "mixes-up-the-methods",
+       "a lid that fits too well": "mixes-up-the-methods"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“You need the wildest boil for good steam,” says a cook.",
+      "a": "steady bubbles are enough",
+      "no": {
+       "the wilder, the hotter the steam": "more-heat-is-better",
+       "no bubbles are needed": "steam-is-cooler"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An egg white hangs in threads all through the water.",
+      "a": "the bubbling",
+      "no": {
+       "the salt": "forgets-the-water",
+       "the lid": "mixes-up-the-methods"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Steamed carrots taste of carrot, but dull.",
+      "a": "lemon, herbs or a little salt",
+      "no": {
+       "ten more minutes": "more-heat-is-better",
+       "a bath in cold water": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The cook drinks the water in which kale was boiled, as soup.",
+      "a": "some vitamins went into it",
+      "no": {
+       "the water is cooler than steam": "steam-is-cooler",
+       "the kale is less cooked": "looks-done"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Fish: 145°F inside. Poaching liquid: 165°F.",
+      "a": "145°F",
+      "no": {
+       "165°F": "liquid-heat-is-the-test",
+       "both together": "liquid-heat-is-the-test"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "No food thermometer in the house. There is chicken for poaching.",
+      "a": "choose another dish",
+      "no": {
+       "cook it until it is white": "looks-done",
+       "cook it for 20 minutes": "liquid-heat-is-the-test"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Steam rises from a pot. Close to the lid there is a clear gap, then white fog.",
+      "a": "the clear gap",
+      "no": {
+       "the white fog": "steam-is-cooler",
+       "the air above the fog": "steam-is-cooler"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Spinach fills a whole pot. After two minutes of steam it is a handful.",
+      "a": "air and water left the leaves",
+      "no": {
+       "the steam ate the leaves": "forgets-the-water",
+       "the vitamins had filled the space": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A family wants soft white fish and a sauce from the same pot.",
+      "a": "poaching",
+      "no": {
+       "steaming": "mixes-up-the-methods",
+       "boiling hard": "more-heat-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-pot",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "dish": "pears for dessert, soft and spiced, in one piece",
+      "way": "poach: they lie in spiced juice that hardly moves"
+     },
+     {
+      "dish": "broccoli, bright and crisp",
+      "way": "steam: short, out of the water, lid on"
+     },
+     {
+      "dish": "chicken for a salad, tender",
+      "way": "poach at 175 to 180°F until it reads 165°F in the thickest part"
+     },
+     {
+      "dish": "dumplings that must not get soggy",
+      "way": "steam, with gaps, on paper or leaves"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a grown-up will cook this one day: {dish}",
+   "ask": "choose steaming, poaching or boiling and give two reasons | one good choice: {way} | draw the pot from the side: water, food, lid, where the steam goes | write the plan for the cook in six lines; put in how they know that it is done, and when the water is checked | mark the two moments when somebody could be burned, and write what the grown-up does there",
+   "watch": [
+    {
+     "see": "when your sign for done is a time",
+     "means": "pieces differ",
+     "next": "write the inside temperature for meat, fish and egg; a fork for vegetables"
+    },
+    {
+     "see": "when the lid is not in the drawing",
+     "means": "much of the heat leaves there",
+     "next": "draw it, and an arrow for its far edge"
+    },
+    {
+     "see": "when you chose another method with good reasons",
+     "means": "cooks differ too",
+     "next": "say what the dish loses and what it gains"
+    }
+   ],
+   "safety": "paper only | cooking is something to do with a grown-up in the kitchen, who does the work at the stove"
+  },
+  {
+   "id": "the-journey-of-a-drop",
+   "can": "model",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "start": "a drop of water under a steamer basket",
+      "stations": "bubble, steam, cool dumpling, drop again, back into the pot"
+     },
+     {
+      "start": "a bit of vitamin C in a leaf of cabbage in boiling water",
+      "stations": "leaf, water, drain or soup bowl"
+     },
+     {
+      "start": "a drop inside an egg white in still water",
+      "stations": "runny, the white sets around it, held fast"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "tell the way of {start}",
+   "ask": "draw it as a comic with four to six pictures | stations that could come up: {stations} | write one line of speech for each picture; at least one line gives a reason | then show it to somebody and ask them which method it was",
+   "watch": [
+    {
+     "see": "when the drop just vanishes",
+     "means": "it always goes somewhere",
+     "next": "draw the lid"
+    },
+    {
+     "see": "when steam looks like a gentle cloud",
+     "means": "it is the hottest thing in the picture",
+     "next": "give it a warning sign"
+    },
+    {
+     "see": "when your reader names the right method",
+     "means": "the pictures explain it",
+     "next": "try it without words"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "left_out": {
+  "boiling and simmering in full": "boiling-and-simmering",
+  "cooking an egg oneself": "something to do with a grown-up",
+  "protein chemistry": "later pages"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://extension.colostate.edu/resource/high-elevation-food-preparation/",
+  "https://pubmed.ncbi.nlm.nih.gov/17995854/ (summary only)",
+  "https://www.nbcnews.com/id/wbna16382205",
+  "https://medlineplus.gov/ency/article/002404.htm (opened by the second reader: vitamin C dissolves in water, cooking can reduce it)"
+ ],
+ "lines": {
+  "three": "a grown-up cooks; which method is it?",
+  "three.s": "the food is over the water, in steam",
+  "three.p": "the food is in liquid that hardly moves",
+  "three.b": "the food is in water with big bubbles",
+  "three.r1": "the basket keeps them out of the water",
+  "three.r2": "only the steam reaches it",
+  "three.r3": "the steam would escape",
+  "three.r4": "the water only makes the steam",
+  "three.r5": "the steam goes round the husks",
+  "three.r6": "the plate keeps it dry below",
+  "three.r7": "the food never lay in it",
+  "three.r8": "the steam of the stew comes through the holes",
+  "three.r9": "they were in moist heat and never in water",
+  "three.r10": "the steam turns back to water there",
+  "three.r11": "they lie in liquid that hardly moves",
+  "three.r12": "still water keeps the white together",
+  "three.r13": "warm liquid below a simmer",
+  "three.r14": "gentle liquid, safe inside",
+  "three.r15": "nearly still is the sign",
+  "three.r16": "the food lay in it",
+  "three.r17": "covered by warm liquid, no bubbles",
+  "three.r18": "that is the usual range for it",
+  "three.r19": "nothing knocks them about",
+  "three.r20": "trembling, not bubbling",
+  "three.r21": "big bubbles move it",
+  "three.r22": "the water moves them",
+  "three.r23": "that is the boiling point there",
+  "three.r24": "that is a full boil",
+  "three.r25": "the bubbles knock it about",
+  "three.r26": "the food was in bubbling water",
+  "three.r27": "the color goes into the water",
+  "three.r28": "they are in the water, and it bubbles",
+  "three.r29": "moving water all round it",
+  "three.r30": "dancing means big bubbles",
+  "pot.i1": "what would the cook change?",
+  "pot.i1.why": "big bubbles knock it apart, and high heat squeezes water out of it",
+  "pot.i2": "is it done?",
+  "pot.i2.why": "the middle warms up last; the thermometer goes into the thickest part",
+  "pot.i3": "what does that prove?",
+  "pot.i3.why": "color and juice do not show safe heat; 165°F does",
+  "pot.i4": "which kept more vitamin C, most likely?",
+  "pot.i4.why": "vitamin C dissolves in water, so some can go into the pot",
+  "pot.i5": "what is right?",
+  "pot.i5.why": "as steam turns back to water on the skin, it gives off a great deal of heat",
+  "pot.i6": "what is the likeliest reason?",
+  "pot.i6.why": "a grown-up turns the burner off and lets the pot cool",
+  "pot.i7": "how does the grown-up do it?",
+  "pot.i7.why": "the steam leaves on the open side",
+  "pot.i8": "what made the difference?",
+  "pot.i8.why": "green fades with long cooking, in steam as in water",
+  "pot.i9": "what happens to steaming there?",
+  "pot.i9.why": "the steam there is only as hot as the boiling water",
+  "pot.i10": "what is the better way?",
+  "pot.i10.why": "food takes up flavor best from a liquid that it lies in",
+  "pot.i11": "what does the cook do?",
+  "pot.i11.why": "runny yolk is not fully cooked and can carry germs",
+  "pot.i12": "what comes first?",
+  "pot.i12.why": "raw fish was in it, so it has to boil before anybody tastes",
+  "pot.i13": "which are done first?",
+  "pot.i13.why": "the heat has a shorter way to the middle",
+  "pot.i14": "what was wrong?",
+  "pot.i14.why": "steam needs gaps",
+  "pot.i15": "what was wrong?",
+  "pot.i15.why": "those dumplings were boiled, not steamed",
+  "pot.i16": "what is the better answer?",
+  "pot.i16.why": "more fire makes more steam, not hotter steam, and the pot runs dry sooner",
+  "pot.i17": "what was too strong?",
+  "pot.i17.why": "moving water tears the white before it sets",
+  "pot.i18": "what helps after the cooking?",
+  "pot.i18.why": "steam adds no flavor of its own",
+  "pot.i19": "what is the good side of that?",
+  "pot.i19.why": "what leaves the kale is still in the soup",
+  "pot.i20": "which number says that the fish is done?",
+  "pot.i20.why": "145°F inside is the safe heat for fish",
+  "pot.i21": "what is the careful plan?",
+  "pot.i21.why": "only a thermometer shows 165°F inside",
+  "pot.i22": "which part is the hottest?",
+  "pot.i22.why": "real steam cannot be seen; the fog is steam that has cooled to drops",
+  "pot.i23": "where did the rest go?",
+  "pot.i23.why": "the leaf walls go soft and fall together",
+  "pot.i24": "which method gives both?",
+  "pot.i24.why": "the liquid takes up flavor, boils down afterward, and becomes the sauce"
+ }
+}

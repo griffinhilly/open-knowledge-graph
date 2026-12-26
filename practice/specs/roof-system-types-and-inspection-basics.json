@@ -1,0 +1,799 @@
+{
+ "topic": "roof-system-types-and-inspection-basics",
+ "learner": "self",
+ "understand": {
+  "layers": "a sloped roof is a stack: covering on top, a second water barrier under it, boards below; flashing closes the joints",
+  "kinds": "shingles overlap, metal comes in long panels, tile and slate are heavy pieces, a flat roof is one sealed skin",
+  "fail": "each kind has its own first sign: grit and curling, rust and loose screws, cracked pieces, standing water and open seams",
+  "years": "life spans are ranges for planning, not dates",
+  "area": "a sloped roof is larger than the ground it covers"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells four kinds of roof by looks, build and first trouble"
+  },
+  "system": {
+   "claim": "explain",
+   "does": "uses the layers, the ranges and the slope to answer a question"
+  },
+  "model": {
+   "claim": "produce",
+   "does": "builds a paper model of the layers and tests it with drops"
+  },
+  "choose": {
+   "claim": "transfer",
+   "does": "weighs cost, years and the people who live there"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "bought-once-means-for-ever": {
+   "looks": "trusts a thing or a repair for ever",
+   "suggests": "may have heard that in an advertisement",
+   "next": "ask: what wears out, clogs or runs down here?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "sees-the-sign-not-the-cause": {
+   "looks": "treats the mark and leaves what made it",
+   "suggests": "may stop at the first thing that can be seen",
+   "next": "ask: and what caused that?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-roof-is-it",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "roof",
+    "groups": {
+     "a": "asphalt shingles",
+     "m": "metal panels",
+     "t": "clay tile or slate",
+     "f": "flat roof with a sealed skin"
+    },
+    "items": [
+     {
+      "t": "its first sign of age is grit in the gutter",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "thin sheets with a sandy face, nailed on in rows",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the edges curl up like old paper",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it comes in packs of flexible strips with tabs",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the most common covering on sloped homes in North America",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "bald, dark spots show where the grit has gone",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it softens in summer heat, and a shoe leaves a mark",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a cheap kind lasts about 20 years, a thicker one about 30",
+      "g": "a",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "rust starts around the screws",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "long ribs run from the ridge down to the edge",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "rain sounds like a drum if nothing quiets it",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the rubber rings under the screws dry out",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "snow slides off it in one big sheet",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "panels grow and shrink a little with the sun",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "salty air near the sea can eat it",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "its seams stand up like folded paper",
+      "g": "m",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "one piece can crack while its neighbors stay whole",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "so heavy that the beams must be built for it",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it is baked in a kiln, or split from stone",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it can last longer than the people who laid it",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "curved orange pieces, common around the Mediterranean",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "broken pieces lie on the ground like pottery",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "gray stone plates hang on nails or hooks",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "single pieces are swapped, and the rest stays for a century",
+      "g": "t",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "puddles still stand on it two days after rain",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it is one sheet of rubber or plastic, joined at the edges",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "drains sit in the middle instead of gutters at the edge",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "an open seam is its weak point",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "common on schools, shops and large apartment buildings",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "pebbles may lie on top to hold it down and shade it",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "bubbles rise where water or air got under the skin",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it must not hold water, although it looks level",
+      "g": "f",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones",
+       "t": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "roof-reasoning",
+   "can": "system",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "sys",
+    "items": [
+     {
+      "id": "q1",
+      "show": "A shingle roof loses one shingle in a storm. No water comes in that night.",
+      "a": "The layer under the shingles holds water off",
+      "no": {
+       "One shingle has nothing to do with keeping rain out": "does-not-know-it-yet",
+       "The boards underneath soak up all the rain": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "Somebody says: the second layer keeps water out, so the shingle can wait a year.",
+      "a": "That layer is not made for years in the open: sun and wind soon wear it out",
+      "no": {
+       "Nothing: a second layer lasts as long as the first": "bought-once-means-for-ever",
+       "The second layer is only there to look nice": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "Water comes in most often near a chimney, a pipe or a skylight.",
+      "a": "Each one is a joint that has to be closed",
+      "no": {
+       "Rain falls harder around chimneys and pipes": "does-not-know-it-yet",
+       "Shingles are thinner near each opening": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Three-tab shingles last about 20 years. This roof is 18 years old and looks fine.",
+      "a": "Start to save and plan for a new roof",
+      "no": {
+       "Replace it tomorrow, since 20 is nearly here": "more-is-better",
+       "Nothing, since no fault can be seen yet": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Two shingle roofs were laid in the same year. One is worn out, the other is not.",
+      "a": "One of them gets more sun and has less air moving under it",
+      "no": {
+       "One of the houses has more rooms": "does-not-know-it-yet",
+       "Shingles from one pack never age the same way": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "A metal roof costs twice as much as shingles and lasts twice as long.",
+      "a": "How long the family will stay",
+      "no": {
+       "How many rooms the house has": "does-not-know-it-yet",
+       "How many roofers do the work": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "A family wants clay tiles instead of shingles.",
+      "a": "Whether the beams of the house can carry the much greater weight",
+      "no": {
+       "Whether the tiles match the color of the walls": "does-not-know-it-yet",
+       "Whether it rains often enough for tiles": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "A flat roof has a slope so small that you do not see it.",
+      "a": "Rain should run to the drain and not stand there",
+      "no": {
+       "Workers should not get tired on it": "does-not-know-it-yet",
+       "Snow should stay on it all winter long": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A house covers 1,000 square feet of ground. Its roof has two slopes.",
+      "a": "More than 1,000 square feet",
+      "no": {
+       "Less than 1,000 square feet": "counts-it-wrong",
+       "Exactly 1,000 square feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Each half of a roof is 30 feet long and 20 feet up the slope.",
+      "a": "1,200 square feet",
+      "no": {
+       "600 square feet": "counts-it-wrong",
+       "100 square feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "A roof measures 1,800 square feet. Roofers count in squares of 100 square feet.",
+      "a": "18",
+      "no": {
+       "180": "counts-it-wrong",
+       "1.8": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A roof measures 2,000 square feet. The offer adds one tenth for waste.",
+      "a": "22",
+      "no": {
+       "20": "counts-it-wrong",
+       "30": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "Roof A costs 9,000 and lasts about 20 years. Roof B costs 16,000 and lasts about 40.",
+      "a": "B, at 400 a year",
+      "no": {
+       "A, because 9,000 is less than 16,000": "counts-it-wrong",
+       "Both cost the same per year": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "The same two roofs. The family moves out in six years.",
+      "a": "They will use only six of those years",
+      "no": {
+       "Roof B will now last only for six years": "does-not-know-it-yet",
+       "Roof A will become cheaper than it was": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "A roofer finds two old layers of shingles. The offer is to lay a third on top.",
+      "a": "Can the beams carry it, and is it allowed here?",
+      "no": {
+       "Can you start before lunch and finish by five?": "does-not-know-it-yet",
+       "Is the new layer the same color as the old ones?": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "Rust runs down from one screw on a metal roof.",
+      "a": "The screw and the rubber ring that seals its hole",
+      "no": {
+       "The paint inside the living room": "does-not-know-it-yet",
+       "The panel at the other end of the roof": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Somebody says: a metal roof cannot leak, since metal is waterproof.",
+      "a": "It has hundreds of screws and seams",
+      "no": {
+       "Metal gets hot when the sun is out": "does-not-know-it-yet",
+       "Some metal roofs are painted green": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "A school with a flat roof has a stain in room 12.",
+      "a": "Some way off: water spreads under the skin",
+      "no": {
+       "Straight above the stain in room 12": "sees-the-sign-not-the-cause",
+       "In the basement, below room 12": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "A house from 1930 has gray, brittle cement sheets on the shed roof.",
+      "a": "Leave them alone: they may hold asbestos",
+      "no": {
+       "Break one to see what is inside it": "takes-on-a-trained-job",
+       "Brush off the moss with a hard broom": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A report says: “covering good, flashing poor”.",
+      "a": "Work on the metal at the joints",
+      "no": {
+       "A completely new roof, to be on the safe side": "more-is-better",
+       "Nothing, because the covering is in good order": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "In a hot, sunny town the shingles last 15 years, in a cool one 25.",
+      "a": "A range fits better than one number",
+      "no": {
+       "One of the two towns must have lied": "does-not-know-it-yet",
+       "Shingles should be stored in the cold": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A family rents an apartment under a flat roof. They hear dripping.",
+      "a": "The landlord or the manager who looks after the building",
+      "no": {
+       "Nobody: they go up and have a look at it": "takes-on-a-trained-job",
+       "The shop where the roof was once bought": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "A new skylight is planned.",
+      "a": "The metal and seal around it",
+      "no": {
+       "The view from the new window": "does-not-know-it-yet",
+       "The color of the frame": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "“All roofs last 25 years.”",
+      "a": "Slate, at 60 years or more",
+      "no": {
+       "Shingles, at about 25 years": "does-not-know-it-yet",
+       "A roof that has never been looked at": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-the-stack",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "test": "lay the strips from the ridge down, so that each lower row covers the one above",
+      "out": "water runs under the edges: rows must be laid from the bottom up"
+     },
+     {
+      "test": "lay the strips from the bottom up, each row over the one below",
+      "out": "drops run from strip to strip and off the edge"
+     },
+     {
+      "test": "lay the rows from the bottom up and leave out one strip",
+      "out": "the wrap below catches the drops for a while"
+     },
+     {
+      "test": "push a straw through as a pipe, first bare, then with a collar of foil under the row above it",
+      "out": "bare: drops run down the straw; with a collar most of them run off"
+     }
+    ]
+   },
+   "materials": "a cereal box or a folder as the slope, kitchen wrap as the second layer, strips of baking paper as shingles, tape, a straw, a bit of kitchen foil, a spoon, cold water, a tray, a cloth",
+   "setup": "prop the slope up in the tray with a book behind it, away from anything electric | wrap over the cardboard is the second layer | today: {test}",
+   "ask": "draw the layers from the side and name them: boards, second layer, covering | bet where the drops will go | let ten drops fall near the top, one after another | what happened? likely: {out} | write one sentence: which layer did the work, and which was only the reserve? | then turn it around: what would happen on a flat roof, and what does it need instead?",
+   "watch": [
+    {
+     "see": "drops hang on the strips and do not run",
+     "means": "the slope is too flat, or the paper soaks",
+     "next": "prop it steeper, or use baking paper"
+    },
+    {
+     "see": "water gets in at the tape",
+     "means": "your joint leaks, as real ones do",
+     "next": "that is what flashing is for"
+    },
+    {
+     "see": "it stays dry with a strip missing",
+     "means": "the reserve holds, for now",
+     "next": "ask what sun and wind would do to it in a year"
+    },
+    {
+     "see": "your bet was wrong",
+     "means": "that is why models are built",
+     "next": "say what you had not thought of"
+    }
+   ],
+   "safety": "cold water, a table and paper only; wipe up spills; a real roof is for roofers"
+  },
+  {
+   "id": "price-per-year",
+   "can": "choose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "fam": "two grandparents who want to stay for good",
+      "a": "10,000 for shingles, about 20 years",
+      "b": "24,000 for metal, about 50 years",
+      "per": "500 against 480 a year"
+     },
+     {
+      "fam": "a family that plans to move in four years",
+      "a": "8,000 for shingles, about 20 years",
+      "b": "20,000 for metal, about 50 years",
+      "per": "400 against 400 a year"
+     },
+     {
+      "fam": "a school with a flat roof and a small budget",
+      "a": "30,000 for a skin, about 15 years",
+      "b": "44,000 for a thicker skin, about 22 years",
+      "per": "2,000 against 2,000 a year"
+     },
+     {
+      "fam": "a town hall with old clay tiles, one in ten broken",
+      "a": "6,000 to swap the broken ones, good for about 15 years",
+      "b": "60,000 for all new tiles, about 100 years",
+      "per": "400 against 600 a year"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "made-up prices for {fam} | offer 1: {a} | offer 2: {b}",
+   "ask": "work out the price for one year of each (answer: {per}) | write two things that this number leaves out | choose one offer and give your reason in three sentences | then argue for the other one as well as you can | last: which one question to the roofer could change your mind?",
+   "watch": [
+    {
+     "see": "the cheaper year wins at once",
+     "means": "the sum is right, the choice may not be",
+     "next": "ask how many of those years these people will use"
+    },
+    {
+     "see": "the lowest price wins at once",
+     "means": "money now also counts",
+     "next": "ask what they pay for by then a second roof"
+    },
+    {
+     "see": "your reason names people, years and risk",
+     "means": "you may be weighing, not only counting",
+     "next": "ask what a storm in year 3 would change"
+    },
+    {
+     "see": "you want exact years",
+     "means": "nobody has them",
+     "next": "take the lowest and the highest guess, and see if the choice holds"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "what to look for from the ground and how to report it": "roof-inspection-basics",
+  "gutters": "the gutter pages"
+ },
+ "sources": [
+  "https://www.thisoldhouse.com/roofing/how-long-does-a-roof-last (opened: three-tab shingles 20 years, architectural 30, metal 40 to 80, clay and concrete 100 or more, slate 60 to 150, rubber skins 7 to 25)",
+  "https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture (opened)",
+  "from memory: a roofing square is 100 square feet; an old roof covering of cement sheets can hold asbestos"
+ ],
+ "lines": {
+  "roof": "which kind of roof does this describe?",
+  "roof.a": "thin, flat pieces with a gritty face that overlap in rows",
+  "roof.m": "long sheets of metal with ribs or seams, held by screws or clips",
+  "roof.t": "separate hard, heavy pieces of baked clay or stone",
+  "roof.f": "nearly level, so it needs one tight skin instead of overlapping pieces",
+  "sys.q1": "why not?",
+  "sys.q1.why": "Under the covering lies a second barrier. It is a reserve, not a roof: sun and wind wear it out.",
+  "sys.q2": "what is wrong?",
+  "sys.q2.why": "It is made to be covered. Open to the weather, it fails far sooner.",
+  "sys.q3": "why there?",
+  "sys.q3.why": "Overlapping pieces shed water by themselves. Where something breaks the surface, metal has to do it.",
+  "sys.q4": "what should the owner do?",
+  "sys.q4.why": "Twenty is a rough figure. It is a good time to plan and to ask a roofer, not a date to fear.",
+  "sys.q5": "which explains it best?",
+  "sys.q5.why": "Sun, heat, trees, storms and good work change how long a roof lasts.",
+  "sys.q6": "what else matters for the choice?",
+  "sys.q6.why": "Who moves out in five years pays for years that others will enjoy. A buyer may pay a little more for it.",
+  "sys.q7": "what must an engineer check first?",
+  "sys.q7.why": "Tile weighs several times as much as shingles. A house built for shingles may need stronger beams.",
+  "sys.q8": "what is it for?",
+  "sys.q8.why": "Standing water finds each weak seam. A slight slope keeps it moving.",
+  "sys.q9": "how large is the roof itself?",
+  "sys.q9.why": "A slope is longer than the ground under it, as a ramp is longer than the floor below.",
+  "sys.q10": "how large are both halves together?",
+  "sys.q10.why": "30 times 20 is 600 for one half; twice that is 1,200.",
+  "sys.q11": "how many squares?",
+  "sys.q11.why": "1,800 divided by 100 is 18.",
+  "sys.q12": "for how many squares of 100 square feet does the family pay?",
+  "sys.q12.why": "2,000 is 20 squares; one tenth of that is 2; together 22.",
+  "sys.q13": "which is cheaper for each year?",
+  "sys.q13.why": "9,000 divided by 20 is 450. 16,000 divided by 40 is 400.",
+  "sys.q14": "what changes?",
+  "sys.q14.why": "The price per year counts for somebody who stays. A short stay can turn the choice around.",
+  "sys.q15": "what is a good question?",
+  "sys.q15.why": "Each layer adds weight and hides the boards. Building rules often limit the number of layers.",
+  "sys.q16": "what does a roofer look at first?",
+  "sys.q16.why": "Metal panels leak where they were pierced. A dried-out ring lets water down along the screw.",
+  "sys.q17": "which fact breaks this?",
+  "sys.q17.why": "The sheet is tight, the joints may not be. A roof is as good as its weakest joint.",
+  "sys.q18": "where may the leak be?",
+  "sys.q18.why": "Under a sealed skin water can creep far before it finds a hole down.",
+  "sys.q19": "what is the rule?",
+  "sys.q19.why": "Old cement sheets can hold asbestos. A trained person takes a sample; nobody breaks, brushes or drills them.",
+  "sys.q20": "what does this roof need?",
+  "sys.q20.why": "The parts age apart. Good shingles beside bad metal still let water in.",
+  "sys.q21": "what does this show?",
+  "sys.q21.why": "Life spans come from many roofs in many places. Yours has only one place.",
+  "sys.q22": "whom do they tell first?",
+  "sys.q22.why": "A renter reports, with date and photo. The owner sends a roofer.",
+  "sys.q23": "what does a good roofer talk about most?",
+  "sys.q23.why": "A hole in a tight surface is a promise to keep closed. That is the work that can fail.",
+  "sys.q24": "which roof shows best that this is wrong?",
+  "sys.q24.why": "One kind with a clearly different life span breaks “all”."
+ }
+}

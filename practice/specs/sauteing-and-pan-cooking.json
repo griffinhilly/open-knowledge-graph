@@ -1,0 +1,785 @@
+{
+ "topic": "sauteing-and-pan-cooking",
+ "learner": "self",
+ "understand": {
+  "word": "to sauté: cook small pieces fast in a wide pan with a little hot fat",
+  "brown": "browning needs a dry surface much hotter than boiling water; water holds it near 212°F (100°C)",
+  "space": "gaps let steam out; two small batches brown better than one full pan",
+  "still": "a piece has to lie still for a while to brown, then it is turned",
+  "clues": "the finished plate tells what happened: pale and wet, brown and dry, black and bitter",
+  "other": "pale and soft is no mistake if that is the goal, as with onions for a soup",
+  "who": "hot fat is a grown-up’s job; you read the signs, plan and explain"
+ },
+ "can": {
+  "goal": {
+   "claim": "explain",
+   "does": "matches pan work with the result it gives"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads the plate and finds the cause"
+  },
+  "batch": {
+   "claim": "transfer",
+   "does": "plans batches and order for a pan"
+  },
+  "model": {
+   "claim": "produce",
+   "does": "shows with paper why crowding steams"
+  }
+ },
+ "errors": {
+  "forgets-the-water": {
+   "looks": "leaves the water in the food out of the reason",
+   "suggests": "one sees oil, not water",
+   "next": "ask: what makes the hiss?"
+  },
+  "stirs-all-the-time": {
+   "looks": "thinks more stirring gives more brown",
+   "suggests": "busy hands feel useful",
+   "next": "ask: how long does one side touch the pan?"
+  },
+  "more-heat-cures-all": {
+   "looks": "turns up the heat as the only cure",
+   "suggests": "heat browns",
+   "next": "ask: is it dry? is there space?"
+  },
+  "more-oil-cures-all": {
+   "looks": "adds oil against sticking or pale food",
+   "suggests": "oil makes things slide",
+   "next": "oil does not take the water away"
+  },
+  "brown-is-always-the-goal": {
+   "looks": "thinks pale and soft is always a failure",
+   "suggests": "pictures show brown food",
+   "next": "ask what the dish needs"
+  },
+  "brown-means-safe": {
+   "looks": "takes a brown outside as proof that meat is done",
+   "suggests": "it looks done",
+   "next": "a thermometer in the thickest part tells"
+  }
+ },
+ "tasks": [
+  {
+   "id": "brown-or-soft",
+   "can": "goal",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "goal",
+    "groups": {
+     "b": "it helps the food to brown",
+     "s": "it steams the food: pale and soft",
+     "x": "it burns the food"
+    },
+    "items": [
+     {
+      "t": "The tofu is patted dry before it goes in.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The mushrooms get gaps on all sides.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Zucchini goes in as two small batches.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The slices lie still for a minute before they are turned.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A wide pan takes the place of a narrow pot.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The food goes in when the oil shimmers.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The lid stays off.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Washed peppers are dried with a towel.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The burner is turned up a little when the cold food goes in.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Wet mushrooms cook on until the puddle is gone.",
+      "g": "b",
+      "e": {
+       "s": "stirs-all-the-time",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A pound of mushrooms fills a small pan to the rim.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The lid goes on the pan with the onions.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Spinach goes in dripping from the sink.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The pan is still cold when the zucchini goes in.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Frozen peppers go in with their ice on.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The cook adds a splash of broth to the vegetables.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The slices lie on top of each other.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Salted eggplant goes in with drops all over it.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "All four portions go in at the same time.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The onions cook slowly, tightly covered, for a white sauce.",
+      "g": "s",
+      "e": {
+       "b": "forgets-the-water",
+       "x": "more-heat-cures-all"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Chopped garlic goes in first, on high heat, for five minutes.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The cook answers the phone while onions fry on high.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The dark crumbs of the last batch stay in the pan.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The sugar sauce goes on at the start, on high heat.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The oil smokes before the food goes in.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The bread stays on one side until it smells sharp.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Dry spices fry on high heat with no stirring.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Butter alone is heated on high until it is black.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Thin slices get the time that thick ones need.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The heat stays on high after the onions are brown.",
+      "g": "x",
+      "e": {
+       "b": "forgets-the-water",
+       "s": "forgets-the-water"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-plate",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plate",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Plate: mushrooms, gray, soft, in a puddle.",
+      "a": "too many at once",
+      "no": {
+       "too few at once": "forgets-the-water",
+       "too little stirring": "stirs-all-the-time"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Plate: tofu cubes, dark on one side, white on the others.",
+      "a": "turning them",
+      "no": {
+       "drying them": "forgets-the-water",
+       "salting them": "more-oil-cures-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Plate: tofu cubes, all sides pale. They had space and the pan was hot. The cook stirred without a stop.",
+      "a": "no side had time to brown",
+      "no": {
+       "the cubes were too dry": "forgets-the-water",
+       "too much stirring makes oil cold": "stirs-all-the-time"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Plate: onions, black at the tips, raw in the middle.",
+      "a": "too much heat, too little time",
+      "no": {
+       "too little heat": "more-heat-cures-all",
+       "too many in the pan": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Plate: brown chicken strips. The thermometer says 148°F.",
+      "a": "back into the pan, to 165°F",
+      "no": {
+       "serve them, they are brown": "brown-means-safe",
+       "let them rest for 3 minutes": "brown-means-safe"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Plate: soft, clear, golden onions for a soup.",
+      "a": "nothing",
+      "no": {
+       "they are not dark enough": "brown-is-always-the-goal",
+       "they had too little oil": "more-oil-cures-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Batch one was perfect. Batch two has black specks and tastes bitter.",
+      "a": "taking out the old crumbs",
+      "no": {
+       "adding water to the hot oil": "forgets-the-water",
+       "turning the heat up": "more-heat-cures-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Peppers and garlic went in together. The peppers are right, the garlic is black.",
+      "a": "garlic near the end",
+      "no": {
+       "garlic first of all": "more-heat-cures-all",
+       "garlic in larger heat": "more-heat-cures-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Potato cubes: brown outside, hard inside.",
+      "a": "lower heat and more time",
+      "no": {
+       "higher heat and less time": "more-heat-cures-all",
+       "more stirring": "stirs-all-the-time"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A fish fillet tears when the cook turns it after 20 seconds.",
+      "a": "it was turned too early",
+      "no": {
+       "it was turned too late": "stirs-all-the-time",
+       "the pan was too wide": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The pan hisses loudly, then goes quiet, although the burner is on.",
+      "a": "the water is nearly gone",
+      "no": {
+       "the pan has turned cold": "more-heat-cures-all",
+       "the oil has turned to water": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A cook drops wet beans into hot oil. It spits all over.",
+      "a": "water that turns to steam at once",
+      "no": {
+       "air inside the beans": "forgets-the-water",
+       "the salt": "more-oil-cures-all"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The recipe says: sauté until golden. The cook sees pale onions after 3 minutes, as in the recipe.",
+      "a": "the color",
+      "no": {
+       "the minutes": "stirs-all-the-time",
+       "the amount of oil": "more-oil-cures-all"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "One pound of beef strips goes in at once. The hiss stops, and gray water appears.",
+      "a": "three small batches",
+      "no": {
+       "twice as much oil": "more-oil-cures-all",
+       "a lid on the pan": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“More oil and it will not stick,” says a cook with a cold pan.",
+      "a": "heating the pan first",
+      "no": {
+       "a cup of oil in the cold pan": "more-oil-cures-all",
+       "stirring from the first second": "stirs-all-the-time"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Fried rice: yesterday’s cold, dry rice browned well. Today’s fresh rice went to mush.",
+      "a": "fresh rice is wetter",
+      "no": {
+       "old rice has more oil": "more-oil-cures-all",
+       "cold rice is hotter in the pan": "more-heat-cures-all"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two onions, same pan, same heat. A is in thin rings, B in thick wedges.",
+      "a": "A",
+      "no": {
+       "B": "more-heat-cures-all",
+       "both together, same heat": "more-heat-cures-all"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Ben: “It is brown because the oil is brown.” The oil is clear.",
+      "a": "from the food’s own sugar and protein",
+      "no": {
+       "from the metal of the pan": "forgets-the-water",
+       "from the salt that melts": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Boiled carrots and pan-browned carrots come from one bunch.",
+      "a": "one got hotter outside",
+      "no": {
+       "one of them had more vitamins": "forgets-the-water",
+       "one of them was older": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A cook wants soft white onions, and turns the heat high with a dry pan.",
+      "a": "low heat and a lid",
+      "no": {
+       "high heat and no lid": "brown-is-always-the-goal",
+       "high heat and much stirring": "stirs-all-the-time"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A brown film sticks to the pan after the meat is out. It is not black.",
+      "a": "the start of a sauce",
+      "no": {
+       "nothing, it is burnt": "more-heat-cures-all",
+       "cleaning the pan": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The cook fills the pan: “I save time with one batch.” It takes 18 minutes and stays gray. Two batches take 6 minutes each.",
+      "a": "12 minutes",
+      "no": {
+       "24 minutes": "stirs-all-the-time",
+       "18 minutes": "stirs-all-the-time"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Sam reads: “Stir now and then.” Sam’s partner reads: “Never touch it.”",
+      "a": "time to brown, then a turn",
+      "no": {
+       "no browning at all": "stirs-all-the-time",
+       "steam for the whole time": "forgets-the-water"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three things are wrong at once: wet food, full pan, constant stirring.",
+      "a": "none alone, all three matter",
+      "no": {
+       "only more heat": "more-heat-cures-all",
+       "only more oil": "more-oil-cures-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-batches",
+   "can": "batch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "36 mushroom slices; 12 lie in the pan with gaps; each batch takes 5 minutes",
+      "sum": "3 batches, 15 minutes",
+      "extra": "garlic, which burns after 1 minute"
+     },
+     {
+      "job": "40 tofu cubes; 20 lie in the pan with gaps; each batch takes 8 minutes",
+      "sum": "2 batches, 16 minutes",
+      "extra": "a sweet sauce, which burns quickly"
+     },
+     {
+      "job": "24 zucchini rounds; 8 lie in the pan with gaps; each batch takes 6 minutes",
+      "sum": "3 batches, 18 minutes",
+      "extra": "fresh basil, which turns black with heat"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a coin to draw round",
+   "setup": "a grown-up will cook this one day: {job} | also in the dish: {extra}",
+   "ask": "draw the pan as a large circle and the pieces of one batch as coins, with gaps | how many batches, and how many minutes? | answer: {sum} | where does the extra thing go, and why there? | put what is done on a warm plate: what happens to it if you pile it up? | write the orders for the cook on one card, five lines at most",
+   "watch": [
+    {
+     "see": "when the drawing has no gaps",
+     "means": "the steam is caught",
+     "next": "take three coins out"
+    },
+    {
+     "see": "when the extra thing goes in first",
+     "means": "it will burn or lose its smell",
+     "next": "think how small it is"
+    },
+    {
+     "see": "when you want to save a batch",
+     "means": "then you trade brown for time",
+     "next": "say what the eaters would notice"
+    },
+    {
+     "see": "when all the orders have a reason",
+     "means": "the cook can think along",
+     "next": "let a partner find a hole in the plan"
+    }
+   ],
+   "safety": "paper only, no stove | cooking is something to do with a grown-up in the kitchen, who does the work at the stove and with hot oil"
+  },
+  {
+   "id": "the-paper-pan",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "6 paper slices on a large sheet",
+      "q": "where does each drop go?"
+     },
+     {
+      "n": "16 paper slices on the same sheet",
+      "q": "how many drops land on another slice?"
+     },
+     {
+      "n": "6 slices, and a second sheet held above as a lid",
+      "q": "what becomes of the drops?"
+     }
+    ]
+   },
+   "materials": "paper, scissors, about 30 small bits of blue paper as water",
+   "setup": "the sheet is the pan | lay out {n} | put blue bits under each slice",
+   "ask": "each turn, every slice lets one bit of water go up and to the side | move it by a hand’s width and see where it lands | {q} | after three turns count: which slices are dry and may brown? | then change the number of slices and compare | write one sentence that begins: a full pan stays pale because",
+   "watch": [
+    {
+     "see": "when a drop lands on a neighbor",
+     "means": "that neighbor gets wet again",
+     "next": "count those drops"
+    },
+    {
+     "see": "when you say that the pan is too cold",
+     "means": "true as well: the water cools it",
+     "next": "tell both in one sentence"
+    },
+    {
+     "see": "when somebody asks what the model leaves out",
+     "means": "a good question",
+     "next": "the heat, the time, the turning: name one"
+    }
+   ],
+   "safety": "paper only; sit down to cut"
+  }
+ ],
+ "left_out": {
+  "when the pan is ready": "pan-preheating-and-readiness",
+  "which oil, and what if it smokes": "pan-cooking-and-sauteing-basics",
+  "heat up or down": "burner-heat-level-control"
+ },
+ "sources": [
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://en.wikipedia.org/wiki/Maillard_reaction",
+  "https://modernistcuisine.com/mc/the-maillard-reaction/"
+ ],
+ "lines": {
+  "goal": "a grown-up works at the stove; what does this do to the food?",
+  "goal.b": "the surface gets dry and hot, and has time",
+  "goal.s": "water stays around the food and keeps it near 212°F",
+  "goal.x": "the outside gets too hot for too long",
+  "goal.r1": "no water has to boil off first",
+  "goal.r2": "steam gets away between them",
+  "goal.r3": "less water in the pan at one time",
+  "goal.r4": "one side stays in touch with the heat",
+  "goal.r5": "more room for steam to leave",
+  "goal.r6": "the surface is hot from the start",
+  "goal.r7": "the steam goes into the air",
+  "goal.r8": "less water on the outside",
+  "goal.r9": "cold food cools the pan",
+  "goal.r10": "after the water has left, browning starts",
+  "goal.r11": "the steam is caught between them",
+  "goal.r12": "the steam drops back onto them",
+  "goal.r13": "the water has to boil first",
+  "goal.r14": "it lets its water out before the pan is hot",
+  "goal.r15": "the ice melts and boils",
+  "goal.r16": "now they cook in liquid and steam",
+  "goal.r17": "the upper ones sit in the steam of the lower ones",
+  "goal.r18": "the salt has pulled water out",
+  "goal.r19": "the pan cools and the water stays",
+  "goal.r20": "here soft and pale is the goal",
+  "goal.r21": "tiny pieces burn within a minute or two",
+  "goal.r22": "nobody turns them; and a pan is never left alone",
+  "goal.r23": "they are brown already and go black",
+  "goal.r24": "sugar burns quickly",
+  "goal.r25": "far too hot: burner off",
+  "goal.r26": "sharp smell means too far",
+  "goal.r27": "they are fine as dust and burn in seconds",
+  "goal.r28": "the milk part of butter burns early",
+  "goal.r29": "thin food is through long before",
+  "goal.r30": "brown goes on to black",
+  "plate.i1": "what happened in the pan?",
+  "plate.i1.why": "their water could not get away",
+  "plate.i2": "what did the cook skip?",
+  "plate.i2.why": "only the side on the pan browns",
+  "plate.i3": "what was the cause?",
+  "plate.i3.why": "each side touched the pan for a second only",
+  "plate.i4": "what was the cause?",
+  "plate.i4.why": "lower heat lets the middle catch up",
+  "plate.i5": "what now?",
+  "plate.i5.why": "color does not show that poultry is safe",
+  "plate.i6": "what is wrong with them?",
+  "plate.i6.why": "for soup, soft and sweet is what the cook wants",
+  "plate.i7": "what was forgotten?",
+  "plate.i7.why": "crumbs left behind burn; a grown-up clears them once the pan has cooled a little",
+  "plate.i8": "what is the better order?",
+  "plate.i8.why": "small pieces need less time",
+  "plate.i9": "what helps?",
+  "plate.i9.why": "the middle needs time to get hot",
+  "plate.i10": "what was the cause?",
+  "plate.i10.why": "once a crust has formed, it lets go more easily",
+  "plate.i11": "what may it mean?",
+  "plate.i11.why": "the hiss is water turning to steam; now browning, and then burning, goes fast",
+  "plate.i12": "what spits?",
+  "plate.i12.why": "that is why food is dried first, and why nobody stands near",
+  "plate.i13": "what counts?",
+  "plate.i13.why": "pans and burners differ; a grown-up cooks on and watches",
+  "plate.i14": "what would have helped?",
+  "plate.i14.why": "the cold, wet meat cooled the pan",
+  "plate.i15": "what helps more?",
+  "plate.i15.why": "in a plain metal pan, food holds on until its outside has set",
+  "plate.i16": "why?",
+  "plate.i16.why": "less water, more browning; rice for this is cooled fast and kept cold",
+  "plate.i17": "which is soft first?",
+  "plate.i17.why": "the heat has a shorter way",
+  "plate.i18": "where does the brown come from?",
+  "plate.i18.why": "heat turns them into new brown stuff",
+  "plate.i19": "why do they taste different?",
+  "plate.i19.why": "boiling water stays near 212°F, too cool for browning",
+  "plate.i20": "what fits the goal better?",
+  "plate.i20.why": "steam and gentle heat keep them pale",
+  "plate.i21": "what is it good for?",
+  "plate.i21.why": "liquid loosens it; the grown-up lets the pan cool a little first, since liquid in hot fat spits",
+  "plate.i22": "what do two batches cost in all?",
+  "plate.i22.why": "6 + 6 = 12, and the food is brown",
+  "plate.i23": "what does “now and then” give?",
+  "plate.i23.why": "never turning burns one side; always turning browns none",
+  "plate.i24": "which cure alone would be enough?",
+  "plate.i24.why": "dry, spread out, left alone for a moment"
+ }
+}

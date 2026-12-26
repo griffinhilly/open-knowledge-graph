@@ -22,52 +22,78 @@ status: draft
 # Major and Minor: Musical Mood
 
 ## Core Idea
-Major and minor are two fundamental types of scales and keys in Western music. Music in a major key tends to sound bright, happy, or triumphant, while music in a minor key tends to sound dark, sad, or mysterious. The difference comes from a small change in the pattern of intervals between notes, but the effect on mood is dramatic.
+Major and minor are two patterns of steps. What differs is the gap from note 1 to note 3: 4 half steps in major, 3 in minor. C, E, G is C major, and C, E flat, G is C minor: one note moves by one half step. Many people who grew up with Western music hear major as happier. That is a habit they learned, not a rule. Speed, loudness, words and rhythm change the mood too, and much music is neither major nor minor.
 
 ## How It's Best Learned
-Play the same melody in major and then in minor and ask students to describe the difference in feeling. Listen to pairs of pieces, one in major and one in minor, and sort them. Find major and minor versions of familiar songs (like "Happy Birthday" played in minor) and discuss the transformation.
+You can do this alone or with any partner.
+
+1. Write C, E, G. Count half steps: C to E is 4, and E to G is 3.
+2. Lower the middle note by one half step: C, E flat, G. Now the count is 3, then 4.
+3. Play or sing both chords, or draw them as blocks on squared paper.
+4. Write what you notice before you write “happy” or “sad”.
+5. Play the minor one fast and the major one slowly. Does your word still fit?
+6. Ask two other people. Write down answers that differ from yours.
+
+If you cannot hear the difference, or do not hear at all, count and draw. That tells major from minor with full certainty.
+
+If you are stuck, remember that only the middle note matters. Count from the lowest one.
+
+Keep the volume so low that you can talk over it. Keep headphones low, or use none. Sing, do not shout.
 
 ## Common Misconceptions
-- Thinking major always means happy and minor always means sad; minor can sound mysterious, dramatic, or even energetic.
-- Believing major and minor are completely different systems; they share most of the same notes and differ by only a few intervals.
-- Assuming you cannot hear the difference without training; most people can distinguish major from minor even without knowing the terms.
+- “Minor means sad.” This is a habit of some traditions. There are lively dances and happy songs in minor.
+- “Major and minor are the only two.” There are other scales, in Europe too, and many traditions use other systems.
+- Major and minor chords have the same number of notes: three.
+- “Minor is lower.” Only some notes are lower, and the starting note can be the same.
 
 ## Questions
 
 ```yaml
-- question: "What is the most fundamental difference between a major scale and a minor scale?"
+- question: "C, E, G is a major chord. What do you do to make it C minor?"
   type: multiple-choice
-  options: ["Major is faster; minor is slower", "Major is louder; minor is softer", "Major uses different notes and intervals; minor uses a different pattern of intervals", "There is no difference; they're the same scale with different names"]
-  answer: 2
-  explanation: "Major and minor scales have different patterns of whole steps and half-steps, creating different sequences of intervals and thus different tonal colors."
+  options: ["Lower the G by one half step", "Lower the E by one half step", "Lower all of the three notes", "Play the same notes softly"]
+  answer: 1
+  explanation: "C to E is 4 half steps. In minor it is 3, so E becomes E flat. Lowering the G gives another chord. Lowering all three gives a major chord again. Playing softly changes no note."
 
 - question: "Music in a major key always sounds happy, and music in a minor key always sounds sad."
   type: true-false
   answer: false
-  explanation: "While major tends toward brightness and minor toward darker tones, context matters greatly. A minor key piece can feel mysterious, introspective, passionate, or even joyful."
+  explanation: "Many people who grew up with Western music hear it that way, but it is a habit, not a rule. There are lively dances in minor."
 
-- question: "Which piece would most likely be written in a major key?"
+- question: "A tune is fast, loud and in minor. What can you say for certain?"
   type: multiple-choice
-  options: ["A funeral march", "A joyful celebration song", "A haunting, mysterious piece", "A dramatic, tense thriller scene"]
-  answer: 1
-  explanation: "While not absolute, major keys are typically associated with bright, positive emotions like joy or celebration. Minor keys suit darker, more introspective moods."
+  options: ["People everywhere will hear it as sad", "It was written for a sad occasion", "It has fewer notes than a tune in major", "Note 3 is 3 half steps above note 1"]
+  answer: 3
+  explanation: "Minor tells you about the steps of the scale: from note 1 to note 3 there are 3 half steps. It does not tell you the mood or the occasion. Many dances are in minor."
 
-- question: "Every composition uses either major or minor; there are no other options."
+- question: "Every piece of music is either in major or in minor."
   type: true-false
   answer: false
-  explanation: "While major and minor are the most common, composers also use other modes, atonal music, and other harmonic systems."
+  explanation: "There are other scales, in Europe too, and many traditions use other systems."
 
-- question: "Listen to a piece in a major key and a piece in a minor key. Describe the different emotional colors they create, and explain why a composer might choose one over the other."
+- question: "Take one short tune in major. Change the third note of the scale to minor, then change only the speed. What does each change do, and what stays open?"
   type: short-answer
-  answer: "Example: A major-key piece sounds bright, open, and uplifting, creating a sense of clarity and positivity. A minor-key piece sounds darker, more introspective, and sometimes melancholic. A composer might choose major for celebrations or triumphs and minor for reflection, drama, or emotional complexity."
-  explanation: "A good answer identifies the tonal character of each key (brightness vs. darkness), connects this to emotional effect, and shows understanding that the composer's choice shapes the piece's character."
+  answer: "Example: lowering the third changes the pattern of steps, and to me the tune sounds darker. Playing it faster makes it livelier, though the notes are the same. Another listener may choose other words. The counts are facts; the words for the mood are reports."
+  explanation: "The count can be checked by anyone. The mood depends on the listener, the speed, the words and what people are used to."
 
 ```
 
 ## Explainer
 
-The distinction between **major** and **minor** is one of the most important concepts in music. Both use the same set of notes available to a keyboard or instrument, but they are organized in different patterns of intervals. A **major scale** follows a pattern of whole and half steps that creates a bright, open, stable sound. A **minor scale** follows a different pattern that creates a darker, more introspective, sometimes tense sound.
+Start with a count, not with a mood. A scale is a row of steps. A half step goes from one key to the very next key.
 
-This difference in sound is purely mathematical—it comes from the specific intervals between the notes. But our ears perceive these different patterns as having different emotional colors. Major sounds like sunshine, clarity, and affirmation. Minor sounds like shadow, mystery, and introspection. However, context matters enormously. A piece in minor can be passionate and joyful, or sad and reflective. A piece in major can be simple and cheerful or grand and triumphant. The key provides a tonal color, but the composer's choices about how to use that color create the full emotional meaning.
+A major scale climbs like this, counted in half steps: 2, 2, 1, 2, 2, 2, 1. The natural minor scale climbs like this: 2, 1, 2, 2, 1, 2, 2. You start on a note and follow the pattern until you reach the same note name again.
 
-Learning to hear the difference between major and minor by ear is a fundamental ear-training skill. You can practice by listening to pairs of pieces—like a major-key and minor-key version of the same song—and noticing how the change in key changes the character. As you develop this skill, you start to perceive the emotional landscape that the major-minor system creates, and you understand why so many beautiful compositions hinge on the difference between these two modes.
+Here is one worked example. You want to build a D major chord. Begin on D. Go up 4 half steps, and you reach F sharp. Go up 3 more half steps, and you reach A. Your chord is D, F sharp, A.
+
+Now build D minor. Begin on D again. Go up 3 half steps, and you reach F. Go up 4 more half steps, and you reach A. Your chord is D, F, A.
+
+Compare the two chords. The lowest note is still D, and the top note is still A. Only the middle note moved, from F sharp down to F.
+
+Now think about mood. Many listeners in Western countries link major with happy and minor with sad. They learn this link early, from songs and films.
+
+Is the link the same for everyone? A study from 2022 played music in major and minor to two groups of people. One group lived in Sydney. The others lived in villages in Papua New Guinea. In Sydney, the link was clear. Among people who hardly knew Western music, the study found no such link.
+
+So keep two kinds of sentences apart. “This chord is minor” is a fact about steps, and anyone can check it by counting. “This tune is sad” is a report from a listener. The report can be true for that person, while another person hears something else.
+
+If you are deaf or hard of hearing, you can do all of this by counting. Write the note names in a row, mark the steps and compare the numbers.

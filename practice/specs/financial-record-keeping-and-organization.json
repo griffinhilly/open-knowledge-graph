@@ -1,0 +1,1499 @@
+{
+ "topic": "financial-record-keeping-and-organization",
+ "learner": "self",
+ "understand": {
+  "why": "a record answers a later question: did I pay? what did it cost? when does the warranty end?",
+  "few": "few folders that everybody understands beat a clever system; file papers when they come",
+  "how": "some papers must be kept as originals, for others a clear copy will do, and some answer no question at all",
+  "tax": "US tax records (IRS, 2026): 3 years in most cases, 6 or 7 in some, without limit if no return or a false one was filed",
+  "safe": "a copy in a second place; what goes is shredded; numbers stay private",
+  "own": "a learner practices with made-up papers; real family papers belong to the grown-ups"
+ },
+ "can": {
+  "folder": {
+   "claim": "recognize",
+   "does": "puts a paper where it will be found"
+  },
+  "original": {
+   "claim": "explain",
+   "does": "says whether an original, a copy or nothing is needed, and why"
+  },
+  "until": {
+   "claim": "produce",
+   "does": "works out how long a paper has to stay"
+  },
+  "proof": {
+   "claim": "explain",
+   "does": "picks the paper that settles a question"
+  },
+  "system": {
+   "claim": "transfer",
+   "does": "designs a small filing system"
+  }
+ },
+ "errors": {
+  "whichfolder-as-i": {
+   "looks": "puts something else under \"income\"",
+   "suggests": "may file by the sender",
+   "next": "does money come in here?"
+  },
+  "whichfolder-as-e": {
+   "looks": "puts something else under \"expenses and warranties\"",
+   "suggests": "may think of spending with every paper",
+   "next": "was something bought or paid?"
+  },
+  "whichfolder-as-a": {
+   "looks": "puts something else under \"account statements\"",
+   "suggests": "may take each paper with numbers for a statement",
+   "next": "does it list a whole month of an account?"
+  },
+  "whichfolder-as-l": {
+   "looks": "puts something else under \"contracts, insurance, certificates\"",
+   "suggests": "may think that every paper proves a right",
+   "next": "does it say what holds between two sides, or who somebody is?"
+  },
+  "originalcopyor-as-o": {
+   "looks": "puts something else under \"the original\"",
+   "suggests": "may want to keep every original",
+   "next": "who would accept a photo of this?"
+  },
+  "originalcopyor-as-c": {
+   "looks": "puts something else under \"a clear copy is enough\"",
+   "suggests": "may keep all paper out of worry",
+   "next": "which question will come up, and does a copy answer it?"
+  },
+  "originalcopyor-as-n": {
+   "looks": "puts something else under \"nothing, it can go\"",
+   "suggests": "may think that old paper has no use any more",
+   "next": "what would you look up in it?"
+  },
+  "counts-from-the-tax-year": {
+   "looks": "counts from the year the money was earned",
+   "suggests": "may have taken the first year named",
+   "next": "the rule here counts from the day of filing"
+  },
+  "one-year-off": {
+   "looks": "one year or one month too early or too late",
+   "suggests": "may be one off in counting",
+   "next": "start with the year or month after"
+  },
+  "takes-another-rule": {
+   "looks": "uses the number from another rule",
+   "suggests": "may have read the wrong line",
+   "next": "read the rule in this folder again"
+  },
+  "mixes-months-and-years": {
+   "looks": "reads months as years or skips the year change",
+   "suggests": "may have lost the turn of the year",
+   "next": "12 months later is the same month, one year on"
+  },
+  "counts-what-is-there": {
+   "looks": "gives the number that is there",
+   "suggests": "may have stopped too early",
+   "next": "take what the receipts prove off the whole bill"
+  },
+  "wrong-difference": {
+   "looks": "leaves out one part of the sum",
+   "suggests": "may have skipped a paper",
+   "next": "add all papers first"
+  },
+  "takes-a-weak-paper": {
+   "looks": "picks a paper that shows only a part",
+   "suggests": "may take any paper with the name on it",
+   "next": "does it show who, what, how much and when?"
+  },
+  "takes-a-memory": {
+   "looks": "relies on memory or a promise",
+   "suggests": "may think that being sure is enough",
+   "next": "a paper speaks also when two people remember differently"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-folder",
+   "can": "folder",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "whichfolder",
+    "groups": {
+     "i": "income",
+     "e": "expenses and warranties",
+     "a": "account statements",
+     "l": "contracts, insurance, certificates"
+    },
+    "items": [
+     {
+      "t": "a pay stub for March",
+      "g": "i",
+      "e": {
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the form an employer sends in January with the pay of the whole year",
+      "g": "i",
+      "e": {
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a note of what neighbors paid for mowing, with dates",
+      "g": "i",
+      "e": {
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a letter about a scholarship of 500 dollars",
+      "g": "i",
+      "e": {
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "an invoice you wrote to a customer, marked as paid",
+      "g": "i",
+      "e": {
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a form from a website about sales in the past year",
+      "g": "i",
+      "e": {
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a slip that shows the tips paid out in August",
+      "g": "i",
+      "e": {
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the receipt for a bike helmet",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a bill from the dentist, paid on May 4",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the warranty for a washing machine, with the date it was bought",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a receipt for paint that was used for a paid job",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the ticket for a train ride that the employer will pay back",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the electric bill for February",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the receipt for a pair of work shoes",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a paid bill for a new tire",
+      "g": "e",
+      "e": {
+       "i": "whichfolder-as-i",
+       "a": "whichfolder-as-a",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the bank's list of all payments in June",
+      "g": "a",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the card company's sheet for April, with the date the payment is due",
+      "g": "a",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the yearly sheet of a savings account, with the interest",
+      "g": "a",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the sheet of a retirement account for the last three months",
+      "g": "a",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "a printout of the checking account from the 1st to the 31st",
+      "g": "a",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the monthly sheet that shows opening and closing balance",
+      "g": "a",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the card company's list of all purchases in October",
+      "g": "a",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "l": "whichfolder-as-l"
+      }
+     },
+     {
+      "t": "the lease for the apartment, signed by both sides",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     },
+     {
+      "t": "a birth certificate",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     },
+     {
+      "t": "the insurance policy for the car",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     },
+     {
+      "t": "a loan contract",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     },
+     {
+      "t": "the title that says who owns the car",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     },
+     {
+      "t": "a will",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     },
+     {
+      "t": "the policy that covers things in the rented room",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     },
+     {
+      "t": "a signed contract for a phone plan",
+      "g": "l",
+      "e": {
+       "i": "whichfolder-as-i",
+       "e": "whichfolder-as-e",
+       "a": "whichfolder-as-a"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "original-copy-or-nothing",
+   "can": "original",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "originalcopyor",
+    "groups": {
+     "o": "the original",
+     "c": "a clear copy is enough",
+     "n": "nothing, it can go"
+    },
+    "items": [
+     {
+      "t": "a birth certificate",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the signed will of a grandfather",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the title of a car",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a marriage certificate",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the deed of a house",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a signed loan contract that is still running",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a passport that is still valid",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a signed lease that is still running",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a divorce paper with the stamp of the court",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a certificate of citizenship",
+      "g": "o",
+      "e": {
+       "c": "originalcopyor-as-c",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the receipt for a used textbook",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a phone bill from March",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the bank statement for May",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a receipt for work gloves for a paid job",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the bill for a repair, with the date",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "a pay stub from last summer",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the ticket for a trip that will be paid back",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the statement of a card from last fall",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the receipt for a school calculator",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "the gas bill for November",
+      "g": "c",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "n": "originalcopyor-as-n"
+      }
+     },
+     {
+      "t": "an advertisement for a new card",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "the empty envelope of a bill",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "a flyer with this week's prices",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "a second printout of the same statement",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "the slip that says: thank you for waiting",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "a letter offering a loan to the resident at this address",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "an old bus timetable",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "a catalog from a furniture shop",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "a coupon that ran out last month",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     },
+     {
+      "t": "a menu from a pizza place",
+      "g": "n",
+      "e": {
+       "o": "originalcopyor-as-o",
+       "c": "originalcopyor-as-c"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-and-how-much",
+   "can": "until",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "howlongandhowm",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Tax papers for 2024, filed in August 2025. The rule on the folder: keep them 3 years from the day of filing.",
+      "a": "2028",
+      "no": {
+       "2027": "counts-from-the-tax-year",
+       "2029": "one-year-off"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A radio bought in June 2024. Warranty: 30 months.",
+      "a": "December 2026",
+      "no": {
+       "January 2027": "one-year-off",
+       "December 2025": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A bill of $174 is paid in 6 equal parts. The folder holds 2 receipts for $29 each.",
+      "a": "$116",
+      "no": {
+       "$58": "counts-what-is-there",
+       "$87": "wrong-difference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Tax papers for 2020, filed in June 2021. The rule on the folder: keep them 7 years from the day of filing.",
+      "a": "2028",
+      "no": {
+       "2029": "one-year-off",
+       "2031": "takes-another-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A clock bought in June 2024. Warranty: 30 months.",
+      "a": "December 2026",
+      "no": {
+       "January 2027": "one-year-off",
+       "December 2027": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A bill of $696 is paid in 12 equal parts. The folder holds 10 receipts for $58 each.",
+      "a": "$116",
+      "no": {
+       "$580": "counts-what-is-there",
+       "$696": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tax papers for 2022, filed in June 2023. The rule on the folder: keep them 3 years from the day of filing.",
+      "a": "2026",
+      "no": {
+       "2025": "counts-from-the-tax-year",
+       "2027": "one-year-off"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A fan bought in May 2024. Warranty: 6 months.",
+      "a": "November 2024",
+      "no": {
+       "November 2025": "mixes-months-and-years",
+       "November 2023": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A bill of $204 is paid in 12 equal parts. The folder holds 3 receipts for $17 each.",
+      "a": "$153",
+      "no": {
+       "$51": "counts-what-is-there",
+       "$187": "wrong-difference"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tax papers for 2020, filed in June 2021. The rule on the folder: keep them 3 years from the day of filing.",
+      "a": "2024",
+      "no": {
+       "2025": "one-year-off",
+       "2027": "takes-another-rule"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A clock bought in November 2027. Warranty: 18 months.",
+      "a": "May 2029",
+      "no": {
+       "May 2030": "mixes-months-and-years",
+       "May 2028": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bill of $432 is paid in 8 equal parts. The folder holds 2 receipts for $54 each.",
+      "a": "$324",
+      "no": {
+       "$108": "counts-what-is-there",
+       "$270": "wrong-difference"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Tax papers for 2022, filed in August 2023. The rule on the folder: keep them 6 years from the day of filing.",
+      "a": "2029",
+      "no": {
+       "2030": "one-year-off",
+       "2032": "takes-another-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A drill bought in September 2026. Warranty: 9 months.",
+      "a": "June 2027",
+      "no": {
+       "July 2027": "one-year-off",
+       "May 2027": "one-year-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A bill of $192 is paid in 8 equal parts. The folder holds 2 receipts for $24 each.",
+      "a": "$144",
+      "no": {
+       "$168": "wrong-difference",
+       "$48": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Tax papers for 2019, filed in April 2020. The rule on the folder: keep them 6 years from the day of filing.",
+      "a": "2026",
+      "no": {
+       "2027": "one-year-off",
+       "2029": "takes-another-rule"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A fan bought in September 2026. Warranty: 30 months.",
+      "a": "March 2029",
+      "no": {
+       "February 2029": "one-year-off",
+       "March 2030": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A bill of $480 is paid in 12 equal parts. The folder holds 8 receipts for $40 each.",
+      "a": "$160",
+      "no": {
+       "$320": "counts-what-is-there",
+       "$120": "wrong-difference"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Tax papers for 2020, filed in April 2021. The rule on the folder: keep them 3 years from the day of filing.",
+      "a": "2024",
+      "no": {
+       "2025": "one-year-off",
+       "2023": "counts-from-the-tax-year"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A radio bought in June 2024. Warranty: 6 months.",
+      "a": "December 2024",
+      "no": {
+       "January 2025": "one-year-off",
+       "November 2024": "one-year-off"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A bill of $530 is paid in 10 equal parts. The folder holds 4 receipts for $53 each.",
+      "a": "$318",
+      "no": {
+       "$212": "counts-what-is-there",
+       "$265": "wrong-difference"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tax papers for 2020, filed in May 2021. The rule on the folder: keep them 3 years from the day of filing.",
+      "a": "2024",
+      "no": {
+       "2025": "one-year-off",
+       "2023": "one-year-off"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A fan bought in September 2024. Warranty: 9 months.",
+      "a": "June 2025",
+      "no": {
+       "May 2025": "one-year-off",
+       "June 2026": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A bill of $354 is paid in 6 equal parts. The folder holds 3 receipts for $59 each.",
+      "a": "$177",
+      "no": {
+       "$295": "wrong-difference",
+       "$354": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Tax papers for 2024, filed in May 2025. The rule on the folder: keep them 3 years from the day of filing.",
+      "a": "2028",
+      "no": {
+       "2027": "counts-from-the-tax-year",
+       "2031": "takes-another-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A bike lock bought in June 2024. Warranty: 6 months.",
+      "a": "December 2024",
+      "no": {
+       "January 2025": "one-year-off",
+       "November 2024": "one-year-off"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A bill of $444 is paid in 12 equal parts. The folder holds 7 receipts for $37 each.",
+      "a": "$185",
+      "no": {
+       "$407": "wrong-difference",
+       "$148": "wrong-difference"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Tax papers for 2019, filed in July 2020. The rule on the folder: keep them 6 years from the day of filing.",
+      "a": "2026",
+      "no": {
+       "2025": "counts-from-the-tax-year",
+       "2029": "takes-another-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A clock bought in August 2025. Warranty: 24 months.",
+      "a": "August 2027",
+      "no": {
+       "July 2027": "one-year-off",
+       "August 2026": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A bill of $150 is paid in 6 equal parts. The folder holds 2 receipts for $25 each.",
+      "a": "$100",
+      "no": {
+       "$50": "counts-what-is-there",
+       "$75": "wrong-difference"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Tax papers for 2021, filed in September 2022. The rule on the folder: keep them 7 years from the day of filing.",
+      "a": "2029",
+      "no": {
+       "2030": "one-year-off",
+       "2028": "one-year-off"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A clock bought in January 2024. Warranty: 36 months.",
+      "a": "January 2027",
+      "no": {
+       "February 2027": "one-year-off",
+       "January 2026": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A bill of $128 is paid in 8 equal parts. The folder holds 4 receipts for $16 each.",
+      "a": "$64",
+      "no": {
+       "$112": "wrong-difference",
+       "$128": "counts-what-is-there"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Tax papers for 2023, filed in August 2024. The rule on the folder: keep them 7 years from the day of filing.",
+      "a": "2031",
+      "no": {
+       "2032": "one-year-off",
+       "2034": "takes-another-rule"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "A radio bought in September 2025. Warranty: 30 months.",
+      "a": "March 2028",
+      "no": {
+       "April 2028": "one-year-off",
+       "March 2027": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "A bill of $144 is paid in 6 equal parts. The folder holds 2 receipts for $24 each.",
+      "a": "$96",
+      "no": {
+       "$48": "counts-what-is-there",
+       "$72": "wrong-difference"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "Tax papers for 2024, filed in October 2025. The rule on the folder: keep them 7 years from the day of filing.",
+      "a": "2032",
+      "no": {
+       "2031": "counts-from-the-tax-year",
+       "2033": "one-year-off"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "A lamp bought in April 2025. Warranty: 18 months.",
+      "a": "October 2026",
+      "no": {
+       "November 2026": "one-year-off",
+       "October 2027": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "A bill of $456 is paid in 8 equal parts. The folder holds 3 receipts for $57 each.",
+      "a": "$285",
+      "no": {
+       "$171": "counts-what-is-there",
+       "$228": "wrong-difference"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Tax papers for 2024, filed in July 2025. The rule on the folder: keep them 3 years from the day of filing.",
+      "a": "2028",
+      "no": {
+       "2027": "counts-from-the-tax-year",
+       "2029": "one-year-off"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "A fan bought in July 2026. Warranty: 30 months.",
+      "a": "January 2029",
+      "no": {
+       "February 2029": "one-year-off",
+       "January 2030": "mixes-months-and-years"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "A bill of $120 is paid in 6 equal parts. The folder holds 3 receipts for $20 each.",
+      "a": "$60",
+      "no": {
+       "$120": "counts-what-is-there",
+       "$80": "wrong-difference"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-paper-settles-it",
+   "can": "proof",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whichpapersett",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The shop says that the lamp was bought three years ago. The owner says one year.",
+      "a": "the receipt with the date",
+      "no": {
+       "the lamp itself, which looks new": "takes-a-weak-paper",
+       "a friend who was there": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The landlord says that the rent for May is missing.",
+      "a": "the May statement with the transfer",
+      "no": {
+       "the lease, which names the monthly rent": "takes-a-weak-paper",
+       "a note: pay rent!": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A job promised 15 dollars an hour, the pay stub shows 13.",
+      "a": "the signed offer with the hourly pay",
+      "no": {
+       "the stub from the month before this one": "takes-a-weak-paper",
+       "what a coworker heard": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The jacket was returned, but the 40 dollars never came back.",
+      "a": "the slip for the return",
+      "no": {
+       "a photo of the jacket from last winter": "takes-a-weak-paper",
+       "the first receipt alone": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Somebody wants to know what the electric power cost in a whole year.",
+      "a": "the twelve bills of that year",
+      "no": {
+       "the highest bill, times twelve": "takes-a-weak-paper",
+       "the bill from last month": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A repair shop says that it never worked on this bike.",
+      "a": "its bill with the number of the bike",
+      "no": {
+       "a sticker of the shop on the frame of the bike": "takes-a-weak-paper",
+       "the memory of the owner": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The phone company raises the price early.",
+      "a": "the contract with the end date",
+      "no": {
+       "an advertisement for the plan on a wall": "takes-a-weak-paper",
+       "the last three bills": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two friends share a tent and disagree about who paid what.",
+      "a": "one sheet with name, day and amount",
+      "no": {
+       "a better tent": "takes-a-weak-paper",
+       "a promise to remember what was paid": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The insurance asks what was in the room before the fire.",
+      "a": "photos and receipts kept elsewhere",
+      "no": {
+       "a list written from memory a year later": "takes-a-memory",
+       "receipts that lay in the room": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A card statement shows 62 dollars at a shop, the owner thinks it was 26.",
+      "a": "the receipt of that day",
+      "no": {
+       "the usual price of such a meal": "takes-a-weak-paper",
+       "next month's statement": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A bank asks a new customer to prove who she is.",
+      "a": "an official paper with her name and photo",
+      "no": {
+       "a letter from her best friend": "takes-a-memory",
+       "her last receipt": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Ines sold her car. A year later a fine for it arrives.",
+      "a": "the signed bill of sale with the date",
+      "no": {
+       "the old key": "takes-a-weak-paper",
+       "a photo of the car from last summer": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The dentist sends a bill that was already paid in cash.",
+      "a": "the stamped receipt",
+      "no": {
+       "the cash that is gone from the wallet": "takes-a-weak-paper",
+       "the date in the calendar": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A side job: the tax form asks for the cost of tools.",
+      "a": "the receipts, with what they were for",
+      "no": {
+       "a round number that seems fair to both": "takes-a-memory",
+       "the tools in the box": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The school says that the form was never handed in.",
+      "a": "a copy with the day it was sent",
+      "no": {
+       "handing it in without a word": "takes-a-memory",
+       "writing in a nicer pen": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The club says that notice came too late.",
+      "a": "their mail that confirms the day",
+      "no": {
+       "the day the member stopped coming": "takes-a-weak-paper",
+       "the member's feeling": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An heir looks for the bank of an aunt.",
+      "a": "a list of banks, without passwords",
+      "no": {
+       "all passwords on a sheet in the hall": "takes-a-weak-paper",
+       "a hint at a party": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The heater breaks in month 23 of a 24-month warranty.",
+      "a": "the receipt and the warranty terms",
+      "no": {
+       "the box it came in": "takes-a-weak-paper",
+       "the name of the seller": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The employer's form shows more pay than Kojo got.",
+      "a": "his pay stubs for the year",
+      "no": {
+       "a list of the days he worked": "takes-a-weak-paper",
+       "what others earn": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A box holds 300 receipts from a year, unsorted. One from October is needed.",
+      "a": "It takes hours to find it.",
+      "no": {
+       "Receipts from October are not valid.": "takes-a-weak-paper",
+       "A box is not allowed by law.": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A scan is so pale that the sum cannot be read.",
+      "a": "nothing; scan it again",
+      "no": {
+       "as much as the paper": "takes-a-weak-paper",
+       "enough, since the day is known": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A family stores all its scans on one laptop.",
+      "a": "a copy in a second place",
+      "no": {
+       "a larger laptop": "takes-a-weak-paper",
+       "a password that all neighbors know": "takes-a-weak-paper"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Which of these proves that a loan is paid off?",
+      "a": "the lender's letter: balance zero",
+      "no": {
+       "the slip of the very first payment": "takes-a-weak-paper",
+       "the feeling of having paid": "takes-a-memory"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A store receipt on thermal paper fades after a year.",
+      "a": "a scan on the day it was printed",
+      "no": {
+       "writing over it with a thick marker": "takes-a-weak-paper",
+       "keeping it in the sun": "takes-a-weak-paper"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-box-that-works",
+   "can": "system",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Ana, 19, has one job, one bank account, a bike and a shared apartment",
+      "t": "the bill for the bike lock"
+     },
+     {
+      "w": "a couple with a baby, a leased apartment, two jobs and a car",
+      "t": "the birth certificate"
+     },
+     {
+      "w": "Mr. Ibe repairs radios at home for money and is paid in cash",
+      "t": "the receipts for parts from May"
+     },
+     {
+      "w": "a student club with 200 dollars in a box and many small purchases",
+      "t": "who paid for the paint"
+     }
+    ]
+   },
+   "materials": "paper, scissors, a few envelopes; or folders on a computer",
+   "setup": "invented: {w}",
+   "ask": "write twelve made-up papers on slips, with sums and dates but no real numbers | label at most five envelopes and sort | write on each envelope how long things stay and why | a test: find {t} in under half a minute | write one line: when are new papers filed, and by whom? | write where the second copy lies",
+   "watch": [
+    {
+     "see": "you have more than five envelopes",
+     "means": "the more places, the more often a paper lies in the wrong one",
+     "next": "put two together and try the test again"
+    },
+    {
+     "see": "one paper fits two envelopes",
+     "means": "then two people would look in two places",
+     "next": "write a rule on the envelope"
+    },
+    {
+     "see": "you kept everything",
+     "means": "then the important papers are hard to find",
+     "next": "ask of each slip: which question does it answer?"
+    },
+    {
+     "see": "you found it at once",
+     "means": "you made the system yourself a minute ago",
+     "next": "let a partner look, or try again tomorrow"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "which costs lower taxes": "gig-economy-and-side-income-management",
+  "state rules on how long": "they differ; the IRS page is federal",
+  "passwords": "identity-theft-and-financial-security-protection"
+ },
+ "sources": [
+  "https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"
+ ],
+ "lines": {
+  "whichfolder": "which folder does this paper belong in?",
+  "whichfolder.i": "it shows money that somebody was paid",
+  "whichfolder.e": "it shows what was bought or paid",
+  "whichfolder.a": "the bank or the card company lists what moved in a month",
+  "whichfolder.l": "it proves a right, a duty or who somebody is",
+  "originalcopyor": "what should be kept?",
+  "originalcopyor.o": "an office or a court may ask for the original, and a new one is hard to get",
+  "originalcopyor.c": "the question later is what, when and how much; a copy that can be read answers it",
+  "originalcopyor.n": "it answers no question that could come up later",
+  "howlongandhowm.i1": "In August of which year is the time over?",
+  "howlongandhowm.i1.why": "filed in 2025; 3 years later is 2028",
+  "howlongandhowm.i2": "In which month does the warranty end?",
+  "howlongandhowm.i2.why": "30 months after June 2024 is December 2026",
+  "howlongandhowm.i3": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i3.why": "2 times 29 is 58; 174 less 58 is 116",
+  "howlongandhowm.i4": "In June of which year is the time over?",
+  "howlongandhowm.i4.why": "filed in 2021; 7 years later is 2028",
+  "howlongandhowm.i5": "In which month does the warranty end?",
+  "howlongandhowm.i5.why": "30 months after June 2024 is December 2026",
+  "howlongandhowm.i6": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i6.why": "10 times 58 is 580; 696 less 580 is 116",
+  "howlongandhowm.i7": "In June of which year is the time over?",
+  "howlongandhowm.i7.why": "filed in 2023; 3 years later is 2026",
+  "howlongandhowm.i8": "In which month does the warranty end?",
+  "howlongandhowm.i8.why": "6 months after May 2024 is November 2024",
+  "howlongandhowm.i9": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i9.why": "3 times 17 is 51; 204 less 51 is 153",
+  "howlongandhowm.i10": "In June of which year is the time over?",
+  "howlongandhowm.i10.why": "filed in 2021; 3 years later is 2024",
+  "howlongandhowm.i11": "In which month does the warranty end?",
+  "howlongandhowm.i11.why": "18 months after November 2027 is May 2029",
+  "howlongandhowm.i12": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i12.why": "2 times 54 is 108; 432 less 108 is 324",
+  "howlongandhowm.i13": "In August of which year is the time over?",
+  "howlongandhowm.i13.why": "filed in 2023; 6 years later is 2029",
+  "howlongandhowm.i14": "In which month does the warranty end?",
+  "howlongandhowm.i14.why": "9 months after September 2026 is June 2027",
+  "howlongandhowm.i15": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i15.why": "2 times 24 is 48; 192 less 48 is 144",
+  "howlongandhowm.i16": "In April of which year is the time over?",
+  "howlongandhowm.i16.why": "filed in 2020; 6 years later is 2026",
+  "howlongandhowm.i17": "In which month does the warranty end?",
+  "howlongandhowm.i17.why": "30 months after September 2026 is March 2029",
+  "howlongandhowm.i18": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i18.why": "8 times 40 is 320; 480 less 320 is 160",
+  "howlongandhowm.i19": "In April of which year is the time over?",
+  "howlongandhowm.i19.why": "filed in 2021; 3 years later is 2024",
+  "howlongandhowm.i20": "In which month does the warranty end?",
+  "howlongandhowm.i20.why": "6 months after June 2024 is December 2024",
+  "howlongandhowm.i21": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i21.why": "4 times 53 is 212; 530 less 212 is 318",
+  "howlongandhowm.i22": "In May of which year is the time over?",
+  "howlongandhowm.i22.why": "filed in 2021; 3 years later is 2024",
+  "howlongandhowm.i23": "In which month does the warranty end?",
+  "howlongandhowm.i23.why": "9 months after September 2024 is June 2025",
+  "howlongandhowm.i24": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i24.why": "3 times 59 is 177; 354 less 177 is 177",
+  "howlongandhowm.i25": "In May of which year is the time over?",
+  "howlongandhowm.i25.why": "filed in 2025; 3 years later is 2028",
+  "howlongandhowm.i26": "In which month does the warranty end?",
+  "howlongandhowm.i26.why": "6 months after June 2024 is December 2024",
+  "howlongandhowm.i27": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i27.why": "7 times 37 is 259; 444 less 259 is 185",
+  "howlongandhowm.i28": "In July of which year is the time over?",
+  "howlongandhowm.i28.why": "filed in 2020; 6 years later is 2026",
+  "howlongandhowm.i29": "In which month does the warranty end?",
+  "howlongandhowm.i29.why": "24 months after August 2025 is August 2027",
+  "howlongandhowm.i30": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i30.why": "2 times 25 is 50; 150 less 50 is 100",
+  "howlongandhowm.i31": "In September of which year is the time over?",
+  "howlongandhowm.i31.why": "filed in 2022; 7 years later is 2029",
+  "howlongandhowm.i32": "In which month does the warranty end?",
+  "howlongandhowm.i32.why": "36 months after January 2024 is January 2027",
+  "howlongandhowm.i33": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i33.why": "4 times 16 is 64; 128 less 64 is 64",
+  "howlongandhowm.i34": "In August of which year is the time over?",
+  "howlongandhowm.i34.why": "filed in 2024; 7 years later is 2031",
+  "howlongandhowm.i35": "In which month does the warranty end?",
+  "howlongandhowm.i35.why": "30 months after September 2025 is March 2028",
+  "howlongandhowm.i36": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i36.why": "2 times 24 is 48; 144 less 48 is 96",
+  "howlongandhowm.i37": "In October of which year is the time over?",
+  "howlongandhowm.i37.why": "filed in 2025; 7 years later is 2032",
+  "howlongandhowm.i38": "In which month does the warranty end?",
+  "howlongandhowm.i38.why": "18 months after April 2025 is October 2026",
+  "howlongandhowm.i39": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i39.why": "3 times 57 is 171; 456 less 171 is 285",
+  "howlongandhowm.i40": "In July of which year is the time over?",
+  "howlongandhowm.i40.why": "filed in 2025; 3 years later is 2028",
+  "howlongandhowm.i41": "In which month does the warranty end?",
+  "howlongandhowm.i41.why": "30 months after July 2026 is January 2029",
+  "howlongandhowm.i42": "How many dollars cannot be proved yet?",
+  "howlongandhowm.i42.why": "3 times 20 is 60; 120 less 60 is 60",
+  "whichpapersett.i1": "Which of these shows when the lamp was bought?",
+  "whichpapersett.i1.why": "the date is the question, and the receipt shows it",
+  "whichpapersett.i2": "What proves that the rent for May was paid?",
+  "whichpapersett.i2.why": "the lease shows what is owed; the statement shows what was paid",
+  "whichpapersett.i3": "What shows which hourly pay was agreed?",
+  "whichpapersett.i3.why": "what was agreed stands in the offer",
+  "whichpapersett.i4": "What helps most?",
+  "whichpapersett.i4.why": "the first receipt proves the purchase, not the return",
+  "whichpapersett.i5": "What is needed?",
+  "whichpapersett.i5.why": "power use changes from month to month",
+  "whichpapersett.i6": "What proves that the shop worked on this bike?",
+  "whichpapersett.i6.why": "the bill names both sides, the bike and the work",
+  "whichpapersett.i7": "Where does it say how long the old price holds?",
+  "whichpapersett.i7.why": "the bills show what was paid, the contract what was agreed until when",
+  "whichpapersett.i8": "What would have helped?",
+  "whichpapersett.i8.why": "a line on the day itself saves a quarrel later",
+  "whichpapersett.i9": "What helps most?",
+  "whichpapersett.i9.why": "a copy in a second place survives the fire",
+  "whichpapersett.i10": "With what can the owner check the 62 dollars?",
+  "whichpapersett.i10.why": "turned digits are found by laying both papers side by side",
+  "whichpapersett.i11": "What fits?",
+  "whichpapersett.i11.why": "an office made the paper and checked the person",
+  "whichpapersett.i12": "What shows whose car it was on that day?",
+  "whichpapersett.i12.why": "the date shows whose car it was on the day of the fine",
+  "whichpapersett.i13": "What helps?",
+  "whichpapersett.i13.why": "cash leaves no line on a statement, so the receipt is all there is",
+  "whichpapersett.i14": "What is good proof?",
+  "whichpapersett.i14.why": "the tools do not say when they were bought or for how much",
+  "whichpapersett.i15": "What helps next time?",
+  "whichpapersett.i15.why": "a copy and a date show that it left the house",
+  "whichpapersett.i16": "What proves on which day the notice came?",
+  "whichpapersett.i16.why": "the answer of the club carries a date that both sides know",
+  "whichpapersett.i17": "What would have helped?",
+  "whichpapersett.i17.why": "names of banks are enough to begin; passwords in the open are a danger",
+  "whichpapersett.i18": "What is needed now?",
+  "whichpapersett.i18.why": "the receipt shows the start, the terms show the length",
+  "whichpapersett.i19": "What can he compare it with?",
+  "whichpapersett.i19.why": "the stubs add up to the true sum",
+  "whichpapersett.i20": "What is the real trouble?",
+  "whichpapersett.i20.why": "the paper is there; without an order it cannot be found in time",
+  "whichpapersett.i21": "What is it worth?",
+  "whichpapersett.i21.why": "a copy must show who, what, how much and when",
+  "whichpapersett.i22": "What is missing?",
+  "whichpapersett.i22.why": "one broken laptop would take everything with it",
+  "whichpapersett.i23": "Choose the strongest.",
+  "whichpapersett.i23.why": "only the lender can say that nothing more is owed",
+  "whichpapersett.i24": "What helps?",
+  "whichpapersett.i24.why": "such paper goes pale; a scan does not"
+ }
+}

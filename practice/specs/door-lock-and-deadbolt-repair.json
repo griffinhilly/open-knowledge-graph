@@ -1,0 +1,830 @@
+{
+ "topic": "door-lock-and-deadbolt-repair",
+ "learner": "self",
+ "understand": {
+  "parts": "a latch springs in by itself when the door shuts; a deadbolt moves only when somebody turns it",
+  "test": "open the door and turn the bolt: if it runs freely, the lock is fine and the door has moved",
+  "out": "a lock has two jobs: to keep strangers out and to let everybody out, at once and without a key",
+  "who": "who may hold a copy matters as much as the lock itself",
+  "part": "you test, listen, measure and write; a grown-up or a locksmith opens the lock; in a rented home the landlord decides"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "names the part that makes the trouble from what it does"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "explains what a test shows and what a lock must never do"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the search for the fault in order"
+  },
+  "note": {
+   "claim": "transfer",
+   "does": "writes a note that a locksmith or landlord can use"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way around",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-part",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "lock",
+    "groups": {
+     "c": "the lock itself",
+     "s": "the door and the strike plate",
+     "x": "the way out"
+    },
+    "items": [
+     {
+      "t": "It turns stiffly, door open or shut.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The outside part wobbles in its hole.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "You must jiggle each time, even with the door open.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The new copy sticks, and the old one works well.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Turning works, but the bolt stays where it is, door open.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "On cold mornings the cylinder is frozen.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It feels gritty inside, as if there were sand.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The knob spins round and round and moves nothing.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Half of a broken piece of metal sits in the slot.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The latch stays in when you let go of the handle, door open.",
+      "g": "c",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "x": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It turns well when open. When shut, it stops halfway.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "It locks only if you lift the door by its handle.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "There is a shiny scratch just below the hole in the plate.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "It locks in winter and jams in damp summers.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The latch clicks, but a push opens the door again.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "It locks only when somebody leans on the door.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The plate on the frame is loose and has slid down.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Since the new thick seal went on, the bolt will not go home.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The top hinge has a loose screw, and the bolt now scrapes.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The bolt leaves a dent in the wood behind the plate.",
+      "g": "s",
+      "e": {
+       "c": "jumps-to-the-end",
+       "x": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "From the inside, the front door opens only with a key.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A bedroom has a hook on the hall side.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A second bolt sits so high that children cannot reach it.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The back door is locked with a chain and padlock at night.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The window bars have no release on the inside.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The thumbturn broke off, so the bolt cannot be opened from inside.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A toddler can lock the bathroom, and nobody can open it from outside.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A shelf stands in front of the second door.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The basement room has one door, and it sticks so hard that a child cannot open it.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The door to the garage locks behind you, and the garage door has no power.",
+      "g": "x",
+      "e": {
+       "c": "stays-in-danger",
+       "s": "stays-in-danger"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-test-shows",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "proof",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The bolt is stiff with the door shut. With the door open it glides.",
+      "a": "A fault inside the lock",
+      "no": {
+       "A door that has sunk": "mixes-up-near-ones",
+       "A plate that has moved": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The bolt is stiff, door open or shut.",
+      "a": "Clean it and use the lubricant that its maker names",
+      "no": {
+       "Buy a new front door": "does-too-much",
+       "Move the plate": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A spray promises: “Works on everything!” The lock's manual says: “Dry lubricant only.”",
+      "a": "The manual",
+      "no": {
+       "The spray, since it is made for everything": "goes-by-the-look",
+       "Both, one after the other": "more-is-better"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A front door needs a key on both sides. “Safer against burglars,” says the seller.",
+      "a": "In a fire or smoke nobody may find it in time",
+      "no": {
+       "Good, because two are always safer than only one": "more-is-better",
+       "Fine if it always hangs on a hook in the hall": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "When the door shuts, the latch slips in by itself. The deadbolt stays where it is.",
+      "a": "Its end is square and has no spring",
+      "no": {
+       "It is made of a much harder metal than the latch": "does-not-know-it-yet",
+       "It is higher up": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You move into a rented apartment. Nobody knows who still has copies.",
+      "a": "New pins, so that old copies stop working",
+      "no": {
+       "A new door with a new frame and hinges for free": "more-is-better",
+       "A list of names is enough": "waits-too-long"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A new lock is on sale. The old one has 2 3/8 inches from the door's edge to the middle of the hole.",
+      "a": "That it fits 2 3/8 inches",
+      "no": {
+       "That it is shinier than the old one was": "goes-by-the-look",
+       "That it costs more than the old one": "goes-by-price"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The latch hits the plate 1/8 inch too low. The top hinge screw is loose.",
+      "a": "Tighten the hinge screw",
+      "no": {
+       "Cut the hole in the plate bigger": "treats-the-sign",
+       "Change the whole lock": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A copy goes in only with force. You are in a hurry.",
+      "a": "Stop, and look at which one it is",
+      "no": {
+       "Push harder and turn quickly": "more-is-better",
+       "Use pliers, they give a better grip": "more-is-better"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You are 13, alone, and the lock will not open from outside.",
+      "a": "Call a grown-up and wait where it is safe",
+      "no": {
+       "Climb in by the kitchen window, which is open": "stays-in-danger",
+       "Break the small glass pane": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“A costly lock makes the house safe.” The frame around it is cracked.",
+      "a": "The frame",
+      "no": {
+       "The lock, because costly ones break sooner": "does-not-know-it-yet",
+       "Nothing at all": "goes-by-price"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A locksmith is asked by phone for a price. He says: “From 19 dollars, the rest we see there.”",
+      "a": "“What is the whole price for this job, in writing?”",
+      "no": {
+       "“Great, please come at once!”": "goes-by-price",
+       "“Is 15 possible if we pay in cash right at the door?”": "goes-by-price"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A fire drill at night. The door sticks, and Mia, 6, cannot open it.",
+      "a": "Now, before the next night if it can be done",
+      "no": {
+       "At the next yearly check": "waits-too-long",
+       "When Mia is taller and stronger than she is today": "waits-too-long"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "You wrote: “Lock broken.” The locksmith asks: “With the door open too?”",
+      "a": "It splits lock faults from door faults",
+      "no": {
+       "It shows whether you know a lot about locks": "does-not-know-it-yet",
+       "It tells the price of the metal": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The knob on a bathroom door has a tiny hole on the outside.",
+      "a": "Opening it from outside when somebody is stuck",
+      "no": {
+       "Letting damp air out": "does-not-know-it-yet",
+       "Oiling the lock once a year from the hall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two friends know the code of the door pad. One of them told a third.",
+      "a": "A new code",
+      "no": {
+       "A stronger battery in the pad": "mixes-up-near-ones",
+       "A sign on the door": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The bolt goes only halfway into the frame. It “feels locked”.",
+      "a": "A half-out bolt can be pushed back or slip",
+      "no": {
+       "Nothing, half is enough for a home": "goes-by-the-look",
+       "It wears out more slowly that way": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A new smart lock runs on batteries.",
+      "a": "Does it open by hand from inside when they are empty?",
+      "no": {
+       "Does it come in blue?": "goes-by-the-look",
+       "How many songs can it play?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Dad takes the lock apart on the kitchen table at 9 in the evening. A spring jumps out.",
+      "a": "The hour: the door must lock tonight",
+      "no": {
+       "The kitchen table, a bed is much softer": "does-not-know-it-yet",
+       "The light": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The cylinder is frozen. A neighbor brings a lighter.",
+      "a": "De-icer that is made for locks",
+      "no": {
+       "A bigger flame for a shorter time": "stays-in-danger",
+       "Boiling water from the kettle": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "5 people live in a home, and 9 copies exist.",
+      "a": "Who has the other 4",
+      "no": {
+       "What 9 copies weigh all together": "does-not-know-it-yet",
+       "Nothing, more copies are handy": "waits-too-long"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "New pins cost 25 dollars a lock and 60 for the trip. There are 3 locks. New locks cost 45 each, put in by the same person for the same trip.",
+      "a": "60 dollars",
+      "no": {
+       "20 dollars": "wrong-number",
+       "195 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A bolt has to be moved up by 1/8 inch, and the frame must be cut with a chisel.",
+      "a": "A carpenter or a grown-up who has learned it",
+      "no": {
+       "Whoever has the steadiest hand in the class": "does-too-much",
+       "You, 1/8 inch is hardly anything": "does-too-much"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Practice on a bedroom door first,” says a web page.",
+      "a": "Nobody can end up locked in",
+      "no": {
+       "The bedroom has a nicer color than the front door": "goes-by-the-look",
+       "Nobody sleeps on that floor": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-fault",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "You ask what changed.",
+       "You open the door and turn the bolt.",
+       "It runs freely, so the lock is fine.",
+       "You bring the door almost shut and look at the plate.",
+       "You find the scratch where the bolt hits.",
+       "You write it down for a grown-up."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "The distance from the edge to the hole is measured.",
+       "A new lock of that size is bought.",
+       "The old lock comes out.",
+       "The new lock goes in.",
+       "It is tested with the door open.",
+       "It is tested with the door shut."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "The children lie in bed.",
+       "A grown-up presses the alarm button.",
+       "Each child goes to the door.",
+       "The door opens from inside with one move.",
+       "All meet at the place outside."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-note-for-the-locksmith",
+   "can": "note",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "story": "“The front door is impossible! I had to throw myself against it to lock up. In spring it was fine.”",
+      "key": "shut: the bolt goes home only under pressure; since the damp weather. Not known: does it run freely with the door open? Way out: ask if it opens easily from inside"
+     },
+     {
+      "story": "“The old lady upstairs has a lock that needs a key from inside too, and she keeps it in her purse.”",
+      "key": "she may not get out in a fire. That is urgent, whatever else works. The landlord or a locksmith fits a thumbturn"
+     },
+     {
+      "story": "“The handle spins like a top. We leave the door ajar so that nobody gets stuck.”",
+      "key": "the knob moves nothing, door open or shut; a part inside is loose. The door stays open until it is mended, which is right. Not known: which lock it is"
+     },
+     {
+      "story": "“It turns hard, always has. I spray something into it every week.”",
+      "key": "stiff, door open too; sprayed weekly with an unknown product. Not known: what the maker says. A locksmith may have to clean it"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "somebody told you this: {story}",
+   "ask": "write a note that a locksmith or a landlord can use: what happens, when, what you tested, what it blocks | underline what you do not know yet | add one line: can everybody get out? | compare: {key}",
+   "watch": [
+    {
+     "see": "If the note says “with the door open” or “shut”",
+     "means": "The reader can tell lock from frame.",
+     "next": "Add since when."
+    },
+    {
+     "see": "If you wrote “broken”",
+     "means": "That does not say what happens.",
+     "next": "Write what moves and what does not."
+    },
+    {
+     "see": "If you put the way out first",
+     "means": "People come before locks.",
+     "next": "Say who might not be able to open it."
+    },
+    {
+     "see": "If you suggested a repair as well",
+     "means": "That is fine as a question.",
+     "next": "Mark it: “maybe”."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | keep notes about locks, codes and copies inside the family; do not post them"
+  }
+ ],
+ "left_out": {
+  "ways round a lock": "the page's note on cards stays general, and no method is taught",
+  "chisel work and taking a lock apart": "grown-up or locksmith"
+ },
+ "lines": {
+  "lock": "A door makes trouble. Which part should somebody look at first?",
+  "lock.c": "the trouble is there with the door open too, or it is in the way it turns",
+  "lock.s": "the lock runs freely when the door is open, so the two halves do not meet",
+  "lock.x": "whatever else is wrong, people could be stuck inside",
+  "lock.w1": "the frame has nothing to do with it",
+  "lock.w2": "the long screws that hold both halves are loose",
+  "lock.w3": "worn pins or a worn copy",
+  "lock.w4": "the copy is not exact",
+  "lock.w5": "the link inside has come loose",
+  "lock.w6": "damp has got inside it",
+  "lock.w7": "dirt or old oil in the cylinder",
+  "lock.w8": "a part inside has broken or slipped",
+  "lock.w9": "a locksmith draws it out",
+  "lock.w10": "its spring is weak or dirty",
+  "lock.w11": "the bolt hits the metal plate",
+  "lock.w12": "the door has dropped",
+  "lock.w13": "the bolt hits there each time",
+  "lock.w14": "the wood swells and moves the bolt",
+  "lock.w15": "it does not reach into its hole",
+  "lock.w16": "the bolt sits too far out",
+  "lock.w17": "the hole is no longer where it was",
+  "lock.w18": "the seal holds the door too far out",
+  "lock.w19": "the hinge lets the door sink",
+  "lock.w20": "the hole behind the plate is not deep enough",
+  "lock.w21": "in smoke nobody finds it",
+  "lock.w22": "somebody could be shut in",
+  "lock.w23": "they could not get out alone",
+  "lock.w24": "that way out is gone",
+  "lock.w25": "they shut people in as well as out",
+  "lock.w26": "the way out is blocked until it is mended",
+  "lock.w27": "such locks need a small release on the outer side",
+  "lock.w28": "a way out must be free",
+  "lock.w29": "a sticking door can trap somebody",
+  "lock.w30": "there is no second way",
+  "proof.i1": "What is ruled out?",
+  "proof.i1.why": "the same lock runs well when it does not have to meet the frame",
+  "proof.i2": "What is the next cheap step?",
+  "proof.i2.why": "dirt or a dry cylinder is common; makers name different products, so the manual decides",
+  "proof.i3": "Which one do you follow?",
+  "proof.i3.why": "the maker knows what the cylinder stands; oil can catch dust",
+  "proof.i4": "What is the answer?",
+  "proof.i4.why": "a way out has to open at once, from the inside, with one move",
+  "proof.i5": "Why does the deadbolt not do that?",
+  "proof.i5.why": "only turning moves a deadbolt; a latch has a slanted end and a spring",
+  "proof.i6": "What is a fair request to the landlord?",
+  "proof.i6.why": "a locksmith can change the pins and keep the lock; that is called rekeying",
+  "proof.i7": "What do you check on the box?",
+  "proof.i7.why": "this distance is called the backset; many locks in US homes are made for 2 3/8 or 2 3/4 inches",
+  "proof.i8": "What should be done first?",
+  "proof.i8.why": "the door has sunk; when it is up again, the latch may meet its hole",
+  "proof.i9": "What is wise?",
+  "proof.i9.why": "metal snaps, and then half of it sits in the lock",
+  "proof.i10": "What do you do?",
+  "proof.i10.why": "broken glass and climbing hurt people; a phone number on paper in your bag helps",
+  "proof.i11": "What is weak here?",
+  "proof.i11.why": "a door gives way at its weakest part",
+  "proof.i12": "What is a good reply?",
+  "proof.i12.why": "a low first number with an open end is a known trick",
+  "proof.i13": "When is that repair due?",
+  "proof.i13.why": "it is a way out, and she could be alone at the door",
+  "proof.i14": "Why does that matter?",
+  "proof.i14.why": "one test saves a wrong part and a second trip",
+  "proof.i15": "What is it for?",
+  "proof.i15.why": "a grown-up should know where the small tool for it lies",
+  "proof.i16": "What makes the lock safe again?",
+  "proof.i16.why": "a code is a copy that spreads by talking",
+  "proof.i17": "What is the matter?",
+  "proof.i17.why": "a deadbolt holds only when it is all the way out",
+  "proof.i18": "Which question comes before the purchase?",
+  "proof.i18.why": "the way out may not depend on power or a phone",
+  "proof.i19": "What was the poor choice?",
+  "proof.i19.why": "start such a job early, with a photo of each step",
+  "proof.i20": "What is better?",
+  "proof.i20.why": "a flame can set fire to the door, and boiling water scalds and freezes again",
+  "proof.i21": "What do you want to know?",
+  "proof.i21.why": "9 − 5 = 4",
+  "proof.i22": "What is the difference?",
+  "proof.i22.why": "pins: 3 × 25 + 60 = 135; new locks: 3 × 45 + 60 = 195; 195 − 135 = 60",
+  "proof.i23": "Who does it?",
+  "proof.i23.why": "a chisel is a blade, and old paint may hold lead",
+  "proof.i24": "What must be true before a grown-up does that?",
+  "proof.i24.why": "a half-built lock can jam; the door stays open, with somebody on both sides",
+  "order1": "A bolt will not go home. How do you search?",
+  "order1.why": "the quick test comes early, because it halves the search",
+  "order2": "A grown-up changes a lock",
+  "order2.why": "measure before you buy; test open first, or somebody stands outside",
+  "order3": "A family checks its way out at bedtime",
+  "order3.why": "the test counts only if each person can do it alone"
+ },
+ "sources": [
+  "https://www.dhses.ny.gov/ (fire safety pages: bars and inside release)",
+  "https://www.usfa.fema.gov/ (two ways out of every room; from SAFETY-FACTS.md)",
+  "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam",
+  "Schlage's page on lubricants could not be opened: makers differ, so no game says that graphite is the only right one",
+  "from memory, please check: low first prices by phone as a trick",
+  "https://schlage-res.zendesk.com/hc/en-us/articles/44436008871188-What-is-the-Backset (opened: 2 3/8 to 2 3/4 inches is standard for its locks)"
+ ]
+}

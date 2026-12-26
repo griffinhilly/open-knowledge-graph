@@ -1,0 +1,164 @@
+{
+ "title": "Home security: four layers",
+ "intro": "You are learning how locks, light, notice and people protect a home. You check, plan and call; you never face a burglar.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": {
+  "four-layers": {
+   "title": "Which layer?",
+   "about": "This checks that you can name the layer to which a measure belongs."
+  },
+  "safe-choices": {
+   "title": "The safe choice",
+   "about": "This checks that you can choose the safe step and find the gap in a plan."
+  },
+  "look-from-inside": {
+   "title": "Look from inside",
+   "materials": "paper and pencil",
+   "setup": "Do this indoors, by day.\nStart with {start}.\nYour first question: {q}",
+   "say": "Draw a plan of the room or home. Mark each door and window: L shuts and locks, X does not, W is a way out.\nCheck each W. Does it open at once, by hand, without a key or tool? Ask a grown-up before you try a window.\nWhere do L and W fight each other?\nWrite three points for a grown-up, the cheapest first. Which of them is only a habit?",
+   "watch": [
+    {
+     "see": "If you want to see it at night from outside:",
+     "means": "Nobody walks around in the dark for this.",
+     "next": "Look by day from inside, where you find more."
+    },
+    {
+     "see": "If each window on your list gets a better lock:",
+     "means": "People have to get out too.",
+     "next": "Check the ways out first."
+    },
+    {
+     "see": "If you want to open a high window to test it:",
+     "means": "A fall from there can happen.",
+     "next": "Ask a grown-up, or write “ask” on the plan."
+    },
+    {
+     "see": "If you want to put your plan on the internet:",
+     "means": "It shows the weak points.",
+     "next": "Keep it at home."
+    }
+   ],
+   "safety": "Stay indoors and work by day. Nobody climbs, leans out or tests a real alarm. In a fire:\nSmoke or fire: Everybody gets out at once, takes nothing and shuts doors behind them. Feel a shut door with the back of your hand. If it is hot or has smoke behind it, it stays shut: use another way out. If there is no other way out, stay behind the shut door, call 911 and signal at the window. Crawl low under smoke only if that is the only way out. Go to the meeting place, call 911 from outside and never go back in."
+  },
+  "what-if": {
+   "title": "What would you do?",
+   "materials": "paper and pencil",
+   "setup": "Think this through, or play it with a partner.\nThe case: {case}.",
+   "say": "Write your first step in five words.\nWrite your call: where I am, what has happened, whether I am safe.\nThen compare: {go}.\nWhat do you not do, although it is tempting?\nWith your family, agree on a neighbor, a password and a place to meet.\nLast, write the numbers on a card for your wallet: 911 or your emergency number, and two adults.",
+   "watch": [
+    {
+     "see": "If your first step is to look inside:",
+     "means": "That is the most dangerous step.",
+     "next": "Get distance first, then call."
+    },
+    {
+     "see": "If your call begins with the story:",
+     "means": "The place is what helps most.",
+     "next": "Say the address first."
+    },
+    {
+     "see": "If you want to scare the person away:",
+     "means": "Nobody can know how they will react.",
+     "next": "Get away and make the call."
+    },
+    {
+     "see": "If it scares you to think of it:",
+     "means": "That is normal, and it is rare.",
+     "next": "Make a plan and talk about it with somebody."
+    }
+   ],
+   "safety": "Play it without tools and without real calls. Outside the US, use your own emergency number.",
+   "values": {
+    "do not go in; walk to a neighbor or a shop, call from there": "do not go in, walk to a neighbor or a shop, and call from there",
+    "door shut; call your parents; if they do not go away, call 911": "keep the door shut and call your parents, and if the person does not go away, call 911",
+    "tell your parents at once, stay with a neighbor until somebody comes": "tell your parents at once and stay with a neighbor until somebody comes",
+    "out if you can do it unseen, else lock the door, call 911, speak softly, stay on the line": "get out if you can do it unseen, or else lock the door, call 911, speak softly and stay on the line"
+   }
+  }
+ },
+ "lines": {
+  "home": "Which layer is this? Tap one. Then tap the check mark.",
+  "home.b": "It stands in the way, whether anybody watches or not.",
+  "home.d": "It makes the home look watched or lived in, before anybody tries.",
+  "home.t": "It tells that something is happening, but it does not stop it.",
+  "home.r": "A person does something after the notice.",
+  "home.w1": "An overfull box says: nobody is home.",
+  "home.q1": "What do you do? Tap one. Then tap the check mark.",
+  "home.q1.why": "Do not go in and do not shout. 911 or your emergency number, then your parents.",
+  "home.q2": "What comes first? Tap one. Then tap the check mark.",
+  "home.q2.why": "Leave if you can do it unseen. If not, lock a door, call 911, speak softly, stay on the line.",
+  "home.q3": "What do you do? Tap one. Then tap the check mark.",
+  "home.q3.why": "Things can be replaced. Go to a safe place and call. Write down what you saw while it is fresh.",
+  "home.q4": "Where is the plan weak? Tap one. Then tap the check mark.",
+  "home.q4.why": "A chain breaks at its weakest link. Shutting a window costs nothing.",
+  "home.q5": "How many of 100 is that together? Tap one. Then tap the check mark.",
+  "home.q5.why": "40 plus 17. The habit of shutting and locking would have mattered in more than half of these cases.",
+  "home.q6": "May you say “57 percent of all burglaries”? Tap one. Then tap the check mark.",
+  "home.q6.why": "A share belongs to its group. Always ask: percent of what?",
+  "home.q7": "What is the danger? Tap one. Then tap the check mark.",
+  "home.q7.why": "Each way out must open from inside at once, without a key or tool.",
+  "home.q8": "What must they have? Tap one. Then tap the check mark.",
+  "home.q8.why": "Two ways out of each room, and everybody has practiced it, also in the dark.",
+  "home.q9": "Why is it still wrong? Tap one. Then tap the check mark.",
+  "home.q9.why": "Fire is fast. A lock that opens by hand does both jobs.",
+  "home.q10": "What do you do? Tap one. Then tap the check mark.",
+  "home.q10.why": "A vest can be bought. Parents can call the company at its official number. You need not say that you are alone.",
+  "home.q11": "How can you help? Tap one. Then tap the check mark.",
+  "home.q11.why": "You can call 911 for them. That helps and keeps the door shut.",
+  "home.q12": "What is better? Tap one. Then tap the check mark.",
+  "home.q12.why": "Whoever looks for a key looks there first.",
+  "home.q13": "What now? Tap one. Then tap the check mark.",
+  "home.q13.why": "Whoever finds it knows the door. Tags carry a phone number at most, never an address.",
+  "home.q14": "When is a good time? Tap one. Then tap the check mark.",
+  "home.q14.why": "“We are away for two weeks” is news for the wrong people too.",
+  "home.q15": "Who may be watching? Tap one. Then tap the check mark.",
+  "home.q15.why": "A long password of its own, a second check at login, updates. Otherwise the guard opens the door.",
+  "home.q16": "What is the first question? Tap one. Then tap the check mark.",
+  "home.q16.why": "Indoor cameras watch the family. Bathrooms and bedrooms are private.",
+  "home.q17": "What is right? Tap one. Then tap the check mark.",
+  "home.q17.why": "In many countries this is the law, everywhere it is good manners.",
+  "home.q18": "What is the danger now? Tap one. Then tap the check mark.",
+  "home.q18.why": "Detection without a response is only noise. The cause of the false alarms has to be found.",
+  "home.q19": "What comes first? Tap one. Then tap the check mark.",
+  "home.q19.why": "The camera would film how somebody climbs in. First the barrier.",
+  "home.q20": "What is wrong? Tap one. Then tap the check mark.",
+  "home.q20.why": "One layer alone is thin. Locks, light, notice and neighbors back each other up.",
+  "home.q21": "What is a good question? Tap one. Then tap the check mark.",
+  "home.q21.why": "A large country has many homes. Numbers without a comparison are made to scare.",
+  "home.q22": "What share is that? Tap one. Then tap the check mark.",
+  "home.q22.why": "2 out of 200. Careful habits make sense, fear in each night does not.",
+  "home.q23": "What helps? Tap one. Then tap the check mark.",
+  "home.q23.why": "The owner has to mend it. Together, and in writing, it goes faster.",
+  "home.q24": "What is right? Tap one. Then tap the check mark.",
+  "home.q24.why": "Security is more than doors. In danger: 911 or your emergency number. In the US the Childhelp line is 1-800-422-4453."
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "title": "What a choice gives up",
+ "intro": "You are learning about opportunity cost: the best other thing you give up when you choose.",
+ "errors": {
+  "costofchoosing-as-y": {
+   "means": "You may call every loss an opportunity cost.",
+   "next": "Would the person have had it otherwise?"
+  },
+  "costofchoosing-as-s": {
+   "means": "You may think that the choice changes nothing here.",
+   "next": "Does it differ between the two ways?"
+  },
+  "costofchoosing-as-o": {
+   "means": "You may think that something else came first.",
+   "next": "Which one would the person have taken instead?"
+  },
+  "adds-all-the-others": {
+   "means": "You may think each lost chance counts.",
+   "next": "Only one of them could have been taken."
+  },
+  "takes-the-second-best": {
+   "means": "You may have missed the best one.",
+   "next": "Which of the others was worth most?"
+  },
+  "gives-the-chosen-one": {
+   "means": "You may mix up gain and cost.",
+   "next": "What was given up?"
+  },
+  "forgets-its-costs": {
+   "means": "You may have looked at the income only.",
+   "next": "Take off what it would have cost."
+  },
+  "takes-the-price-only": {
+   "means": "You may think that cost means price.",
+   "next": "What else would have come in?"
+  },
+  "wrong-year": {
+   "means": "You may have lost count.",
+   "next": "One year at a time."
+  },
+  "cost-makes-it-wrong": {
+   "means": "You may hear blame in the word cost.",
+   "next": "Every choice has one, a good choice too."
+  },
+  "counts-what-is-spent-anyway": {
+   "means": "You may not see that both ways share it.",
+   "next": "Strike what is the same on both sides."
+  }
+ },
+ "tasks": {
+  "cost-of-choosing-or-not": {
+   "title": "Cost of choosing, or not?",
+   "about": "This checks that you can find the opportunity cost in a scene."
+  },
+  "put-a-number-on-it": {
+   "title": "Put a number on it",
+   "about": "This checks that you can work out an opportunity cost in dollars."
+  },
+  "find-the-slip": {
+   "title": "Find the slip",
+   "about": "This checks that you can find the slip in an argument about cost."
+  },
+  "the-road-not-taken": {
+   "title": "The road not taken",
+   "materials": "Paper and pencil.",
+   "setup": "Invented:\n{c}\nWhat could be done:\n{o}",
+   "say": "1. Put the four into an order, as this person or group might. Say why.\n2. The first is chosen. Write its opportunity cost in one sentence.\n3. Now the second falls away. What is the cost now?\n4. Change the person. When would the order turn?\n5. Strike one cost that is the same in all four cases.\nWith a partner, each makes an order. Compare the costs.",
+   "watch": [
+    {
+     "see": "If you wrote down all three others:",
+     "means": "Only one of them would have been done.",
+     "next": "Keep the second in your order."
+    },
+    {
+     "see": "If your cost is a price:",
+     "means": "That is the plain cost. The chance given up is missing.",
+     "next": "Write: instead, ..."
+    },
+    {
+     "see": "If your partner has another order:",
+     "means": "Values differ, and so do the costs.",
+     "next": "Find the one point on which you differ."
+    },
+    {
+     "see": "If the cost seems so large that you change your choice:",
+     "means": "That is what the question is for.",
+     "next": "Good. Or stay with it, now knowing the price."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Hugo has 120 dollars from mowing lawns": "Hugo has 120 dollars from mowing lawns.",
+    "a skateboard, a day at the fair with friends, a course in cutting films, keeping it": "A skateboard, a day at the fair with friends, a course in cutting films, keeping it.",
+    "the club has one free evening a week in the hall": "The club has one free evening a week in the hall.",
+    "chess, theater, a repair workshop, renting it out for 40 dollars": "Chess, theater, a repair workshop, renting it out for 40 dollars.",
+    "a town has an empty piece of land": "A town has an empty piece of land.",
+    "a sports field, homes, a wood, a market": "A sports field, homes, a wood, a market.",
+    "Selin has one summer of ten weeks": "Selin has one summer of ten weeks.",
+    "a job for 3,000 dollars, a language course, helping an aunt, a long hike": "A job for 3,000 dollars, a language course, helping an aunt, a long hike."
+   }
+  }
+ },
+ "lines": {
+  "costofchoosing": "Does this belong to the opportunity cost of the choice? Tap one. Then tap the check mark.",
+  "costofchoosing.y": "It would have been taken if this had not been chosen.",
+  "costofchoosing.s": "The money is gone or due whichever way is chosen.",
+  "costofchoosing.o": "It could have been done, but another thing would have come first.",
+  "putanumberonit.i1": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i1.why": "The best of the others is washing cars with 80. Only one of them could have been done.",
+  "putanumberonit.i2": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i2.why": "3 times 12 is 36, less 9 is 27.\n27 plus the ticket for 18 is 45.",
+  "putanumberonit.i3": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i3.why": "1% of 600 is 6.\n6 times 4 is 24.",
+  "putanumberonit.i4": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i4.why": "The best of the others is walking dogs with 120. Only one of them could have been done.",
+  "putanumberonit.i5": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i5.why": "5 times 14 is 70, less 5 is 65.\n65 plus the ticket for 27 is 92.",
+  "putanumberonit.i6": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i6.why": "4% of 500 is 20.\n20 times 2 is 40.",
+  "putanumberonit.i7": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i7.why": "The best of the others is raking leaves with 105. Only one of them could have been done.",
+  "putanumberonit.i8": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i8.why": "8 times 16 is 128, less 3 is 125.\n125 plus the ticket for 19 is 144.",
+  "putanumberonit.i9": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i9.why": "4% of 1,400 is 56.\n56 times 3 is 168.",
+  "putanumberonit.i10": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i10.why": "The best of the others is painting a fence with 90. Only one of them could have been done.",
+  "putanumberonit.i11": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i11.why": "6 times 20 is 120, less 5 is 115.\n115 plus the ticket for 13 is 128.",
+  "putanumberonit.i12": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i12.why": "4% of 1,600 is 64.\n64 times 3 is 192.",
+  "putanumberonit.i13": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i13.why": "The best of the others is tuning bikes with 55. Only one of them could have been done.",
+  "putanumberonit.i14": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i14.why": "3 times 16 is 48, less 12 is 36.\n36 plus the ticket for 5 is 41.",
+  "putanumberonit.i15": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i15.why": "4% of 500 is 20.\n20 times 3 is 60.",
+  "putanumberonit.i16": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i16.why": "The best of the others is tuning bikes with 110. Only one of them could have been done.",
+  "putanumberonit.i17": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i17.why": "8 times 15 is 120, less 11 is 109.\n109 plus the ticket for 16 is 125.",
+  "putanumberonit.i18": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i18.why": "2% of 900 is 18.\n18 times 4 is 72.",
+  "putanumberonit.i19": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i19.why": "The best of the others is selling cakes with 100. Only one of them could have been done.",
+  "putanumberonit.i20": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i20.why": "7 times 20 is 140, less 3 is 137.\n137 plus the ticket for 20 is 157.",
+  "putanumberonit.i21": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i21.why": "1% of 1,200 is 12.\n12 times 4 is 48.",
+  "putanumberonit.i22": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i22.why": "The best of the others is tuning bikes with 120. Only one of them could have been done.",
+  "putanumberonit.i23": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i23.why": "3 times 11 is 33, less 4 is 29.\n29 plus the ticket for 21 is 50.",
+  "putanumberonit.i24": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i24.why": "2% of 1,800 is 36.\n36 times 4 is 144.",
+  "putanumberonit.i25": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i25.why": "The best of the others is selling cakes with 115. Only one of them could have been done.",
+  "putanumberonit.i26": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i26.why": "4 times 13 is 52, less 10 is 42.\n42 plus the ticket for 24 is 66.",
+  "putanumberonit.i27": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i27.why": "2% of 900 is 18.\n18 times 3 is 54.",
+  "putanumberonit.i28": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i28.why": "The best of the others is washing cars with 60. Only one of them could have been done.",
+  "putanumberonit.i29": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i29.why": "6 times 14 is 84, less 4 is 80.\n80 plus the ticket for 17 is 97.",
+  "putanumberonit.i30": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i30.why": "3% of 800 is 24.\n24 times 3 is 72.",
+  "putanumberonit.i31": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i31.why": "The best of the others is washing cars with 125. Only one of them could have been done.",
+  "putanumberonit.i32": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i32.why": "5 times 13 is 65, less 9 is 56.\n56 plus the ticket for 26 is 82.",
+  "putanumberonit.i33": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i33.why": "1% of 1,500 is 15.\n15 times 3 is 45.",
+  "putanumberonit.i34": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i34.why": "The best of the others is walking dogs with 115. Only one of them could have been done.",
+  "putanumberonit.i35": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i35.why": "3 times 13 is 39, less 6 is 33.\n33 plus the ticket for 14 is 47.",
+  "putanumberonit.i36": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i36.why": "3% of 200 is 6.\n6 times 2 is 12.",
+  "putanumberonit.i37": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i37.why": "The best of the others is mowing lawns with 65. Only one of them could have been done.",
+  "putanumberonit.i38": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i38.why": "7 times 14 is 98, less 6 is 92.\n92 plus the ticket for 21 is 113.",
+  "putanumberonit.i39": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i39.why": "3% of 1,100 is 33.\n33 times 4 is 132.",
+  "putanumberonit.i40": "How many dollars is the opportunity cost? Tap one. Then tap the check mark.",
+  "putanumberonit.i40.why": "The best of the others is washing cars with 125. Only one of them could have been done.",
+  "putanumberonit.i41": "What does the afternoon cost in all: the ticket and what is given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i41.why": "8 times 20 is 160, less 6 is 154.\n154 plus the ticket for 7 is 161.",
+  "putanumberonit.i42": "How many dollars of interest are given up? Tap one. Then tap the check mark.",
+  "putanumberonit.i42.why": "2% of 1,900 is 38.\n38 times 3 is 114.",
+  "findtheslip.i1": "What is the cost? Tap one. Then tap the check mark.",
+  "findtheslip.i1.why": "Time with friends was the best other thing.",
+  "findtheslip.i2": "What does the theater give up? Tap one. Then tap the check mark.",
+  "findtheslip.i2.why": "At that hour nobody else would have bought the seat.",
+  "findtheslip.i3": "What is given up? Tap one. Then tap the check mark.",
+  "findtheslip.i3.why": "What they cost is past. What they would bring now counts.",
+  "findtheslip.i4": "Which view is fairer? Tap one. Then tap the check mark.",
+  "findtheslip.i4.why": "Both sides belong on the scale.",
+  "findtheslip.i5": "What is the cost of the weekend? Tap one. Then tap the check mark.",
+  "findtheslip.i5.why": "Free things can use time that is worth something.",
+  "findtheslip.i6": "What is the slip? Tap one. Then tap the check mark.",
+  "findtheslip.i6.why": "The one she would have done is the cost.",
+  "findtheslip.i7": "What does the 40 count today? Tap one. Then tap the check mark.",
+  "findtheslip.i7.why": "Compare only the pool today with the book today.",
+  "findtheslip.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "findtheslip.i8.why": "Each choice gives something up. The question is whether it was worth it.",
+  "findtheslip.i9": "What did he leave out? Tap one. Then tap the check mark.",
+  "findtheslip.i9.why": "His year costs the fees and the lost pay. Whether it is worth it is another question.",
+  "findtheslip.i10": "What should she do with it? Tap one. Then tap the check mark.",
+  "findtheslip.i10.why": "What is the same both ways cannot decide.",
+  "findtheslip.i11": "What is the opportunity cost? Tap one. Then tap the check mark.",
+  "findtheslip.i11.why": "Their day could have mended a road.",
+  "findtheslip.i12": "What did she really give up the show for? Tap one. Then tap the check mark.",
+  "findtheslip.i12.why": "Money not spent on one thing is still used for another.",
+  "findtheslip.i13": "What is fairer to say? Tap one. Then tap the check mark.",
+  "findtheslip.i13.why": "Nothing came in. The 30 are free for the next best use.",
+  "findtheslip.i14": "What is a fair view? Tap one. Then tap the check mark.",
+  "findtheslip.i14.why": "The 10 are the cost. Having it at hand may be worth that to him.",
+  "findtheslip.i15": "Which question helps? Tap one. Then tap the check mark.",
+  "findtheslip.i15.why": "If she likes the line, it may be fine. The point is to ask.",
+  "findtheslip.i16": "What does corn cost him in chances? Tap one. Then tap the check mark.",
+  "findtheslip.i16.why": "One field, one crop. Wheat was the best of the others.",
+  "findtheslip.i17": "Is the cost the same? Tap one. Then tap the check mark.",
+  "findtheslip.i17.why": "The same hour is worth different things to different people.",
+  "findtheslip.i18": "What does keeping it cost him in a year? Tap one. Then tap the check mark.",
+  "findtheslip.i18.why": "20% of 300 is 60, less the 3 he gets.\nHaving a reserve may still be worth 57 to him.",
+  "findtheslip.i19": "What did it cost? Tap one. Then tap the check mark.",
+  "findtheslip.i19.why": "The console was paid before.",
+  "findtheslip.i20": "What is the cost of the roof? Tap one. Then tap the check mark.",
+  "findtheslip.i20.why": "A needed thing also has something that is given up.",
+  "findtheslip.i21": "What does this overlook? Tap one. Then tap the check mark.",
+  "findtheslip.i21.why": "That is why choosing has a cost.",
+  "findtheslip.i22": "Which statement is best? Tap one. Then tap the check mark.",
+  "findtheslip.i22.why": "The walk can be a cost for one and a joy for another.",
+  "findtheslip.i23": "What is the slip? Tap one. Then tap the check mark.",
+  "findtheslip.i23.why": "Only what comes next can be chosen.",
+  "findtheslip.i24": "When would renting have been ahead in dollars? Tap one. Then tap the check mark.",
+  "findtheslip.i24.why": "8 times 10 is 80.\nBut she would still own the guitar as well."
+ }
+}

@@ -19,60 +19,81 @@ status: validated
 # Tile Repair and Regrouting
 
 ## Core Idea
-Cracked or missing tiles and deteriorated grout allow water intrusion and create safety hazards. Tile repair involves removing damaged tile, preparing the substrate, and setting new tile with mortar; grouting fills joints with waterproof material. These tasks require patience and precise work but prevent costly water damage.
+Tile is hard armor for a wall or floor, and grout fills the joints between the tiles. Cement grout is not waterproof. In a shower, a waterproof layer behind the tiles stops the water. Cracked, hollow or loose tiles are signs, so find out why before anybody mends them. A joint that cracks again and again tells you that something moves. Grown-ups or a tile setter do the work, because the dust and the wet cement can harm you.
 
 ## How It's Best Learned
-Make a small tile field on a board with cardboard squares and equal gaps, fill the gaps with playdough, wipe off the rest, and check the spacing with a ruler. At home, look and listen only: tap tiles lightly with a knuckle, and mark hollow ones and cracked joints on a sketch. Old wall filler, bumpy ceilings, old floor tiles and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill or sweep it; a trained professional takes the sample.
+1. Build a small tile field: cardboard squares on a board, with equal gaps and playdough as grout. Check the gaps with a ruler.
+2. Bend the board a little. The stiff filling cracks first where the board bends, as it does in corners.
+3. At home, only look and listen. Tap tiles lightly with a knuckle. Mark hollow ones and cracked joints on a sketch.
+4. Ask of each mark: joint, bond or water?
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample. If a tile is loose or broken, keep your hands off and tell a grown-up.
+
+Stuck? Compare the sound with a tile that you know is firm.
 
 ## Common Misconceptions
-- 'Grouting is just filling cracks' (grout prevents water infiltration and requires proper material selection).
-- 'Damaged tile can be patched instead of replaced' (replacing damaged tile prevents water damage better than patching).
+- “Tile and grout keep water out by themselves.” Water gets through cement grout, and the layer behind stops it.
+- “New grout on top mends a crack.” The old filling below still fails.
+- “A corner needs harder grout.” It needs something that bends.
+- “A tile that looks good is sound.” Tap it, because looks do not show the bond.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner notices cracked grout in their shower but intact tiles. To save time, they apply fresh grout directly over the existing cracked grout. What is the most significant problem with this approach?"
+- question: "Grout in a shower has cracked, but the tiles are firm. Somebody spreads new grout over the old. What is the problem?"
   type: multiple-choice
   options:
-    - "New grout requires a primer coat before it can adhere to old grout"
-    - "Applying grout over failed grout only temporarily seals the surface — the underlying failure continues and the problem returns quickly"
-    - "This is acceptable for cosmetic cracks but not for structural grout failure"
-    - "New grout cannot be applied over old grout regardless of its condition"
+    - "The colors of the old and new grout will not match."
+    - "The old grout below still fails, so the crack comes back."
+    - "New grout needs a coat of paint before it can hold at all."
+    - "Two layers of grout make the joint too strong to clean."
   answer: 1
-  explanation: "Grouting over deteriorated grout only masks the problem. The underlying failure — cracking, crumbling, or poor bonding — continues to allow water infiltration. New grout cannot restore the waterproof seal when applied on top of failed old grout. The correct process requires fully removing old grout before applying new material: by hand on a wet joint, an adult with goggles and an N95 mask; with a power tool, only a tile setter. Skipping removal leads to recurrence within months."
+  explanation: "A thin skin has no hold on a crumbling joint. The old filling comes out first, by hand on a wet joint and only by a grown-up with goggles and mask, or by a tile setter. That is for a newer home. In a home built before 1978, or of unknown age, a trained professional first takes a sample for asbestos. In a corner a flexible sealant belongs there."
 
-- question: "A homeowner taps shower tiles and two produce a hollow sound. What does this most likely indicate?"
+- question: "You tap a wall. Two tiles sound hollow. What does that tell you?"
   type: multiple-choice
   options:
-    - "The tiles have internal cracks that have not yet broken through to the surface"
-    - "The grout around those tiles has failed and needs regrouting"
-    - "The adhesive bond between the tiles and substrate has failed — the tiles are unsupported"
-    - "The substrate behind the tiles is wet, causing a resonance effect when tapped"
-  answer: 2
-  explanation: "A hollow sound indicates the tile has lost its adhesive bond to the substrate — thinset has failed and a void exists beneath. The tile sits unsupported and will eventually crack under foot traffic or thermal expansion. This is distinct from grout failure (visible cracks in joints) and from internal tile cracks (which don't produce hollow resonance). Hollow tiles must be removed and re-set with fresh thinset adhesive."
+    - "They have a crack inside."
+    - "The joints beside them need new grout."
+    - "The wall behind them is certainly wet."
+    - "The glue behind them has let go."
+  answer: 3
+  explanation: "Air behind a tile sounds hollow. Whether the wall is wet is another question: look for soft board, stains and a musty smell."
 
-- question: "The primary purpose of grout between tiles is waterproofing — aesthetics are secondary."
-  type: true-false
-  answer: true
-  explanation: "Tile and grout form an armor system over moisture-sensitive substrates like drywall, wood, or concrete board. Grout seals joints against water infiltration and distributes load so tiles flex together rather than cracking. When grout fails, water intrudes toward the substrate and causes progressive damage that may be invisible until mold or structural failure appears. Proper material selection (e.g., epoxy grout in high-moisture areas) matters more than color matching."
-
-- question: "A tile can be safely grouted immediately after being pressed into thinset adhesive, as long as it is firmly seated."
+- question: "Cement grout is waterproof, so a tiled shower needs nothing behind the tiles."
   type: true-false
   answer: false
-  explanation: "Thinset must cure fully before grouting — typically 24 hours. Grouting immediately disturbs the bond before it has chemically set, producing weak attachment that can fail under use. The tile may feel solid when pressed in, but the curing process takes time. Setting tile and grouting in the same session is one of the most common beginner mistakes, producing unreliable bonds especially in high-stress areas like floors."
+  explanation: "Cement grout is porous and lets some water through, even when it is sealed. A waterproof layer behind or under the tiles does the main work."
 
-- question: "Why must old failed grout be fully removed before regrouting, rather than applying new grout on top of the existing material?"
+- question: "A tile feels firm an hour after it was set, so the joints can be filled."
+  type: true-false
+  answer: false
+  explanation: "The mortar is still soft inside. Pressing grout into the joints can shift the tile and weaken its hold. The bag says how long to wait, often a day."
+
+- question: "The grout in the corner of a shower has cracked three times. Each time it was filled with grout again. What went wrong, and what would be better?"
   type: short-answer
-  answer: "Applying new grout over old failed grout only temporarily seals the surface. The underlying failure continues to allow water infiltration and joint movement. New grout cannot bond to deteriorated old grout in a way that restores a durable waterproof seal — the repair recurs within months. Full removal creates a clean substrate that new grout can properly adhere to and seal. The same principle applies broadly: covering a structural failure delays and often worsens the underlying problem."
-  explanation: "Grout joints are the waterproof barrier in a tile installation, and that barrier is only as strong as the material at its base. Cosmetic coverage of a failed joint hides the failure while water continues to infiltrate behind the tile, potentially causing invisible damage to the substrate, framing, or adjacent materials long before the surface shows any sign of trouble."
+  answer: "Two walls meet there and move against each other. Grout is stiff, so it cracks each time. A flexible sealant belongs in the corner, after the old grout is out. Somebody should also check whether water got behind the tiles."
+  explanation: "The repair treated the crack and not the movement. If a repair fails twice in the same place, ask what the place is doing."
 ```
 
 ## Explainer
 
-Tile installations are essentially armor over vulnerable surfaces. In a bathroom, the wall behind the shower or the floor around the toilet is often moisture-sensitive material — drywall, wood substrate, or concrete board — that would quickly degrade if exposed to water. The tile and grout system's primary job is waterproofing; the aesthetic appeal is secondary. When grout cracks, discolors, or when a tile chips or loosens, the waterproof barrier has been breached, and water begins infiltrating toward the substrate behind. This is why your prerequisite on interior finish damage focuses on assessment: tile damage that looks minor on the surface often indicates ongoing water damage that's been happening invisibly behind the wall.
+A tiled wall is built in layers. In front are the tiles, with grout in the joints. Behind them is mortar or glue. In a wet place comes a waterproof layer, and then the board or the concrete.
 
-**Grout** is the mortar-like material that fills the joints between tiles. It serves two functions: sealing the gaps against water infiltration and distributing load so tiles flex together rather than cracking against each other. There are two main types. **Cement-based grout** (sanded for joints wider than 1/8 inch, unsanded for narrow joints) is traditional, porous, and requires sealing. **Epoxy grout** is far more water-resistant and stain-proof but is harder to work with, sets quickly, and is much harder to remove if you make a mistake. In high-moisture areas like showers, epoxy grout or well-sealed cement grout is important; in lower-risk areas like a backsplash, either works. Matching the existing grout color is the main challenge in repairs — bring a photo or a chip to the tile store.
+Each layer has a job. The tile is the hard face that takes the knocks. The grout fills the gaps. The mortar holds each tile. The waterproof layer stops the water. Tile and cement grout only slow water down.
 
-**Regrouting** means removing deteriorated grout without damaging the tiles and refilling the joints. First ask how old the tiles are: old floor tiles and their glue may hold asbestos. Then do not saw, break, sand or sweep them; a trained professional takes a sample. Tile, mortar and grout also hold silica: cutting or grinding them makes a fine dust that scars the lungs, and power tools make the most. So one rule: no power tool on tile, mortar or grout, except by a tile setter who has water or a vacuum on the tool and a respirator. With newer tile, an adult may scrape out a short joint with a manual grout saw: the joint kept wet the whole time, goggles, gloves and a snug N95 mask on, children out of the room, dust wiped up wet, never swept. Removing grout is tedious but important — applying new grout over old failed grout just seals the crack temporarily and the problem returns. After removal, clean the joints thoroughly, let them dry, and have an adult mix powder grout and mortar, without breathing the dust and with gloves (wet cement burns skin), then apply new grout according to the manufacturer's ratio (too much water weakens grout significantly). Work in sections — grout sets faster than beginners expect — and use a grout float to press the material firmly into the joints. The cleanup step involves wiping the tile surface with a damp sponge before the grout fully hardens, leaving a thin haze that polishes off when fully cured.
+Faults come in three kinds. In a joint fault, grout crumbles, cracks or stains, and the tiles stay firm. In a bond fault, a tile sounds hollow, clicks or wiggles. With water behind, you may find a soft wall, a stain on the other side or a smell.
 
-**Replacing a cracked or hollow tile** requires the same careful approach to the underlying system. Tap tiles gently with a knuckle — a hollow sound means the adhesive bond has failed and the tile is no longer supported. A hollow tile will eventually crack under foot traffic or thermal expansion. To replace it, remove the grout around the damaged tile first, but breaking out a tile is for a tile setter, or an adult who knows the tile holds no asbestos: sharp pieces fly (goggles, thick gloves, others out of the room); behind a wall tile there can be water pipes and cables; in a shower the seal behind the tile must be repaired too. The order is: grout out, tile out from the center, old mortar off (by hand and wet, never with a grinder), reset the new tile with fresh thinset adhesive. The tile must be pressed firmly into the adhesive and left to cure fully before grouting — setting tile and immediately grouting are a common beginner mistake that produces weak bonds.
+Stiff grout belongs on one flat surface. Where a wall meets a wall, a tub or a floor, a flexible sealant belongs.
+
+**A worked example.** A shower corner has cracked twice. You tap, and the tiles are firm. You press the wall with a thumb, and it is hard. The other side is dry. So the fault is in the joint, and the corner moves. In a newer home, a grown-up has the old grout taken out. A bathroom sealant goes in, and the crack does not come back. A third layer of grout would have cracked again.
+
+Tile, mortar, grout and concrete hold silica: cutting, grinding or drilling them makes a fine dust that scars the lungs for good and can cause cancer. No power tool on them, except by a trained worker who has water or a vacuum on the tool and a respirator.
+
+Wet cement, mortar and grout burn skin and eyes, and the pain can come hours later. A grown-up handles them, with gloves and goggles. On skin or in an eye: rinse at once under running water for at least 20 minutes, wet clothes come off meanwhile, then call Poison Help, 1-800-222-1222.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+Breaking out a tile is work for a tile setter. Pieces fly, and pipes and wires run behind walls.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

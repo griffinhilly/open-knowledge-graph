@@ -1,0 +1,167 @@
+{
+ "title": "Windows: gaps and glass",
+ "intro": "You are learning the two ways a window loses heat and how to tell them apart. You test from the floor; others do the sealing.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  }
+ },
+ "tasks": {
+  "gap-glass-or-hands-off": {
+   "title": "Gap, glass or hands off?",
+   "about": "This checks that you can tell air leaks, heat through glass and openings that stay open apart."
+  },
+  "draft-detective": {
+   "title": "Draft detective",
+   "about": "This checks that you can draw conclusions from tests and count whether a fix pays."
+  },
+  "tissue-map": {
+   "title": "The tissue map",
+   "materials": "a strip of thin tissue, paper, a pencil; a day with wind or cold",
+   "setup": "You test {win}.\nAfter that: {other}.",
+   "say": "Stand on the floor. The window is shut, and heater fan and room fan are off.\nDraw the window as a rectangle. Hold the tissue by one corner and move it slowly along each edge. Keep away from outlets, lamps and the stove.\nMark: strong, a little or still. Then feel the pane without a tissue.\nBeside each mark write strip, caulk, film or nothing, and who would do it.\nWhat would you expect after the repair?",
+   "watch": [
+    {
+     "see": "If your own breath moves the tissue:",
+     "means": "Then you measure yourself.",
+     "next": "Hold your arm out and breathe to the side."
+    },
+    {
+     "see": "If it flutters everywhere:",
+     "means": "A heater or fan is on.",
+     "next": "Ask a grown-up to switch it off, and wait two minutes."
+    },
+    {
+     "see": "If nothing moves but it feels cold:",
+     "means": "The glass cools the air.",
+     "next": "Note this as the second kind of loss."
+    },
+    {
+     "see": "If you want to climb on the sill for the top edge:",
+     "means": "Falls through windows kill.",
+     "next": "Write “not tested,” which is honest."
+    }
+   ],
+   "safety": "Use no candle, match, lighter or incense. Stay on the floor, and keep the window shut. Nobody leans out or leans on a screen.",
+   "values": {
+    "no window near? draw one: tissue flutters bottom left, hangs still elsewhere, pane icy": "a window you draw, if none is near, where the tissue flutters bottom left, hangs still elsewhere and the pane is icy"
+   }
+  },
+  "spend-100": {
+   "title": "Spend 100",
+   "materials": "paper and pencil",
+   "setup": "You may spend 100. These prices and savings are made up.\n{list}",
+   "say": "For each thing, divide the price by the saving in a year. Put them in order.\nRead the catch: {catch}. Does it change your order?\nChoose, add up and stay within 100.\nWrite three sentences for the family: what we buy, why, and what we leave for later.\nLast, which number on the list would you check first?",
+   "watch": [
+    {
+     "see": "If only the largest saving counts for you:",
+     "means": "The price stands beside it.",
+     "next": "Divide price by saving."
+    },
+    {
+     "see": "If you throw out what saves nothing:",
+     "means": "Safety is not on the bill.",
+     "next": "Ask what could happen without it."
+    },
+    {
+     "see": "If you count film once:",
+     "means": "It is bought anew each winter.",
+     "next": "Work out two winters."
+    }
+   ],
+   "safety": "Use numbers on paper. Grown-ups do the work on windows.",
+   "values": {
+    "strip for the living room, 10, saves 14 a year | film for three windows, 18 each winter, saves 15 | storm window for the bedroom, 90, saves 15 a year": "strip for the living room, 10, saves 14 a year\nfilm for three windows, 18 each winter, saves 15\nstorm window for the bedroom, 90, saves 15 a year",
+    "caulk for four frames, 20, saves 18 a year | thick curtain, 45, saves 9 a year | strip at the balcony door, 15, saves 12 a year": "caulk for four frames, 20, saves 18 a year\nthick curtain, 45, saves 9 a year\nstrip at the balcony door, 15, saves 12 a year",
+    "strips for all windows, 40, saves 30 a year | film, 25 each winter, saves 20 | carbon monoxide alarm, 25, saves nothing": "strips for all windows, 40, saves 30 a year\nfilm, 25 each winter, saves 20\ncarbon monoxide alarm, 25, saves nothing",
+    "test for lead at the old frame, 30, saves nothing | caulk, 10, saves 10 a year | strips, 35, saves 20 a year": "test for lead at the old frame, 30, saves nothing\ncaulk, 10, saves 10 a year\nstrips, 35, saves 20 a year",
+    "the bedroom window is the way out in a fire: the storm window has to open from inside": "the bedroom window is the way out in a fire, so the storm window has to open from inside",
+    "the curtain would hang above an electric heater: not there": "the curtain would hang above an electric heater, so not there"
+   }
+  }
+ },
+ "lines": {
+  "window": "What is going on here? Tap one. Then tap the check mark.",
+  "window.a": "Something moves, whistles or carries dust: that is air, so a strip or caulk fits.",
+  "window.g": "Nothing moves, but the glass itself is cold or hot: film, a storm window or a thick curtain fits.",
+  "window.o": "People need it for air or as a way out.",
+  "window.w1": "Your body sends its warmth to the cold pane.",
+  "window.w2": "They are called weep holes.",
+  "draft.q1": "What helps? Tap one. Then tap the check mark.",
+  "draft.q1.why": "No air comes in. The heat goes through the glass.",
+  "draft.q2": "What helps? Tap one. Then tap the check mark.",
+  "draft.q2.why": "The glass is fine. The air slips past the moving part.",
+  "draft.q3": "What helps? Tap one. Then tap the check mark.",
+  "draft.q3.why": "That joint does not move. Flexible caulk fills it for years.",
+  "draft.q4": "What is wrong? Tap one. Then tap the check mark.",
+  "draft.q4.why": "Parts that move get strips. A bedroom window has to open at once for a fire.",
+  "draft.q5": "What is better? Tap one. Then tap the check mark.",
+  "draft.q5.why": "Curtains, film and foam burn. A tissue shows moving air just as well.",
+  "draft.q6": "What do you know now? Tap one. Then tap the check mark.",
+  "draft.q6.why": "Without wind or a difference in temperature hardly any air flows.",
+  "draft.q7": "What is wrong with the test? Tap one. Then tap the check mark.",
+  "draft.q7.why": "Turn the blower off, wait, and test again. Only one thing may move the tissue.",
+  "draft.q8": "What is a cheaper first step? Tap one. Then tap the check mark.",
+  "draft.q8.why": "Strips cost little. New windows pay off mainly when the old ones are broken anyway.",
+  "draft.q9": "Which is paid back first? Tap one. Then tap the check mark.",
+  "draft.q9.why": "12 divided by 15 is less than one. 700 divided by 35 is 20 years.",
+  "draft.q10": "Does it pay by itself? Tap one. Then tap the check mark.",
+  "draft.q10.why": "20 minus 25 is minus 5. Comfort may still be worth it. Say both.",
+  "draft.q11": "Which thing works in the same way? Tap one. Then tap the check mark.",
+  "draft.q11.why": "Still air passes heat on slowly.",
+  "draft.q12": "What does that show? Tap one. Then tap the check mark.",
+  "draft.q12.why": "Glass and gap are two problems. The gap needs its own fix.",
+  "draft.q13": "What is the first cheap step? Tap one. Then tap the check mark.",
+  "draft.q13.why": "Less damp in the air means fewer drops. No film and no curtain near a stove.",
+  "draft.q14": "What has happened? Tap one. Then tap the check mark.",
+  "draft.q14.why": "It cannot be wiped away. A window firm can say whether only the glass is changed.",
+  "draft.q15": "Why not? Tap one. Then tap the check mark.",
+  "draft.q15.why": "These weep holes belong there. Filled, the water stays in the frame.",
+  "draft.q16": "What is the danger? Tap one. Then tap the check mark.",
+  "draft.q16.why": "The flame needs air. A technician checks it, and alarms hang on each floor.",
+  "draft.q17": "What comes before new caulk? Tap one. Then tap the check mark.",
+  "draft.q17.why": "Lead dust harms the brain, above all in small children. Nobody scrapes; trained people do it.",
+  "draft.q18": "Who fixes it? Tap one. Then tap the check mark.",
+  "draft.q18.why": "Nobody leans out of a window. Falls from the second floor kill.",
+  "draft.q19": "What is right? Tap one. Then tap the check mark.",
+  "draft.q19.why": "US safety officials advise moving furniture away and using window guards or stops. Grown-ups must be able to open them in a fire.",
+  "draft.q20": "What does the difference tell you? Tap one. Then tap the check mark.",
+  "draft.q20.why": "Cool air sinks at the pane. That can feel like a draft without any gap.",
+  "draft.q21": "Does sealing them save 30 percent? Tap one. Then tap the check mark.",
+  "draft.q21.why": "Some heat always goes through glass. The share is what goes there in all.",
+  "draft.q22": "What is a good order? Tap one. Then tap the check mark.",
+  "draft.q22.why": "Start where much air comes in and people sit.",
+  "draft.q23": "What may you do without asking? Tap one. Then tap the check mark.",
+  "draft.q23.why": "A rolled towel on the sill helps for tonight, away from any heater. Lasting changes are the owner's decision.",
+  "draft.q24": "What can you say? Tap one. Then tap the check mark.",
+  "draft.q24.why": "Compare months of equal cold, or test the draft again with a tissue."
+ },
+ "words": {
+  "Which window first? A: tissue flutters hard, living room. B: still, guest room. C: flutters a little, hall.": "Which window first?\nA: tissue flutters hard, living room.\nB: still, guest room.\nC: flutters a little, hall."
+ }
+}

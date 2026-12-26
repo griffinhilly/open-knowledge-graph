@@ -1,0 +1,1286 @@
+{
+ "topic": "behavioral-finance-and-cognitive-biases",
+ "learner": "self",
+ "understand": {
+  "bias": "a cognitive bias is a common slant in how people judge; it is no lack of brains",
+  "five": "present bias: now weighs more than later; loss aversion: a loss weighs more than an equal gain; anchoring: the first number pulls; herding: doing it because others do; sunk cost: holding on because of what is already spent",
+  "sunk": "what is spent and cannot come back is the same in both ways, so compare only what lies ahead",
+  "know": "knowing the name does not switch it off; a rule made on a calm day helps",
+  "size": "on average a loss weighs almost twice as much in studies (1.955 in 607 estimates), but it differs from person to person and is debated"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the bias in a thought"
+  },
+  "ahead": {
+   "claim": "produce",
+   "does": "compares only what lies ahead"
+  },
+  "unit": {
+   "claim": "produce",
+   "does": "works out the price for one instead of going by the first number"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "says what is left out in a thought"
+  },
+  "rule": {
+   "claim": "transfer",
+   "does": "makes a rule on a calm day"
+  }
+ },
+ "errors": {
+  "nametheslant-as-p": {
+   "looks": "puts something else under \"present bias\"",
+   "suggests": "may see each wish as present bias",
+   "next": "is it about now against later?"
+  },
+  "nametheslant-as-l": {
+   "looks": "puts something else under \"loss aversion\"",
+   "suggests": "may take each worry for it",
+   "next": "is an equal gain compared with a loss?"
+  },
+  "nametheslant-as-a": {
+   "looks": "puts something else under \"anchoring\"",
+   "suggests": "may take any number for an anchor",
+   "next": "which number came first, and does it matter?"
+  },
+  "nametheslant-as-h": {
+   "looks": "puts something else under \"herding\"",
+   "suggests": "may confuse asking for advice with following",
+   "next": "would the reason still stand if nobody else did it?"
+  },
+  "nametheslant-as-s": {
+   "looks": "puts something else under \"sunk cost\"",
+   "suggests": "may mix it up with loss aversion",
+   "next": "can what was spent come back?"
+  },
+  "counts-what-is-gone": {
+   "looks": "counts money that is spent in any case",
+   "suggests": "may feel that it would be lost otherwise",
+   "next": "it is gone both ways; strike it out on both sides"
+  },
+  "gives-one-way-only": {
+   "looks": "gives the cost of one way",
+   "suggests": "may have stopped early",
+   "next": "the question is about the difference"
+  },
+  "adds-both-ways": {
+   "looks": "adds the two ways",
+   "suggests": "may have read difference as sum",
+   "next": "you go only one way"
+  },
+  "looks-at-the-old-price": {
+   "looks": "uses the crossed-out price",
+   "suggests": "the first number pulls",
+   "next": "nobody pays the old price; strike it"
+  },
+  "slips-in-the-difference": {
+   "looks": "a little off",
+   "suggests": "may have slipped in taking away",
+   "next": "check by adding back"
+  },
+  "divides-the-wrong-way-around": {
+   "looks": "divides the whole by the part",
+   "suggests": "may take the larger number first",
+   "next": "the part goes on top"
+  },
+  "multiplies-instead-of-dividing": {
+   "looks": "multiplies",
+   "suggests": "may have read one for all",
+   "next": "one costs less than all"
+  },
+  "takes-the-pull-for-a-reason": {
+   "looks": "takes the pull itself for a reason",
+   "suggests": "the feeling is strong and near",
+   "next": "which fact about the thing is named?"
+  },
+  "blames-the-head": {
+   "looks": "thinks that only foolish people fall for it",
+   "suggests": "may look down on the person",
+   "next": "these slants are found in all kinds of people"
+  },
+  "knowing-is-enough": {
+   "looks": "thinks that knowing the name is protection",
+   "suggests": "may take knowing for doing",
+   "next": "what is settled beforehand?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "name-the-slant",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "nametheslant",
+    "groups": {
+     "p": "present bias",
+     "l": "loss aversion",
+     "a": "anchoring",
+     "h": "herding",
+     "s": "sunk cost"
+    },
+    "items": [
+     {
+      "t": "“I would rather have 10 dollars today than 15 next Friday.”",
+      "g": "p",
+      "e": {
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Saving can start next month. This month I want the game.” Last month it was the same.",
+      "g": "p",
+      "e": {
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“The larger prize takes a week? Then give me the small one now.”",
+      "g": "p",
+      "e": {
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“I know the late fee will cost me more. But paying today spoils my evening.”",
+      "g": "p",
+      "e": {
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Next year I will put money aside, for sure. Not today.”",
+      "g": "p",
+      "e": {
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“The cheap one breaks by summer, but summer is far away.”",
+      "g": "p",
+      "e": {
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“A fair coin: win 12 or lose 10? No, losing 10 would hurt too much.”",
+      "g": "l",
+      "e": {
+       "p": "nametheslant-as-p",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Finding 5 dollars was nice. Losing 5 dollars ruined my whole week.”",
+      "g": "l",
+      "e": {
+       "p": "nametheslant-as-p",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“They call it a fee, so I avoid it. Had they called the same thing a missed discount, I would not care.”",
+      "g": "l",
+      "e": {
+       "p": "nametheslant-as-p",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“I will not swap my mug for one worth more; I would have to give mine up.”",
+      "g": "l",
+      "e": {
+       "p": "nametheslant-as-p",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Winning the raffle would be fine. But please, not one single dollar down.”",
+      "g": "l",
+      "e": {
+       "p": "nametheslant-as-p",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Ten gained and ten lost on the same day: to me it was a bad day.”",
+      "g": "l",
+      "e": {
+       "p": "nametheslant-as-p",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“It was 90 and is 60 now, so it must be cheap.”",
+      "g": "a",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“He asked for 400 first. So 300 feels fair to me.”",
+      "g": "a",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“The first watch cost 2,000. After that, 200 looked like nothing.”",
+      "g": "a",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“The sign says: at most 12 per person. I wanted 2 and took 6.”",
+      "g": "a",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“My aunt guessed 50 dollars, so I said 55. Neither of us had looked it up.”",
+      "g": "a",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“The box said suggested price 80, and I stopped thinking there.”",
+      "g": "a",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "h": "nametheslant-as-h",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“There is a long line, so it must be good. I do not know what they sell.”",
+      "g": "h",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“All my friends bought these shoes, so I did too.”",
+      "g": "h",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Everybody in the group puts money into it. What it is? No idea.”",
+      "g": "h",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Ten thousand people liked it. That is enough for me.”",
+      "g": "h",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“They were all selling, so I sold as well, without reading why.”",
+      "g": "h",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“Nobody else asked about the price, so I kept quiet and paid.”",
+      "g": "h",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "s": "nametheslant-as-s"
+      }
+     },
+     {
+      "t": "“The film is awful, but I paid 12 dollars, so I will stay to the end.”",
+      "g": "s",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h"
+      }
+     },
+     {
+      "t": "“I have put 300 dollars into this old scooter. I cannot stop repairing it now.”",
+      "g": "s",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h"
+      }
+     },
+     {
+      "t": "“We have worked on this plan for a year. That is why we must go on.”",
+      "g": "s",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h"
+      }
+     },
+     {
+      "t": "“The all-you-can-eat ticket cost 20, so I eat on although I feel sick.”",
+      "g": "s",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h"
+      }
+     },
+     {
+      "t": "“I never liked the course, but half of it is paid, so I finish it.”",
+      "g": "s",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h"
+      }
+     },
+     {
+      "t": "“The coat never fit. But it was expensive, so it stays.”",
+      "g": "s",
+      "e": {
+       "p": "nametheslant-as-p",
+       "l": "nametheslant-as-l",
+       "a": "nametheslant-as-a",
+       "h": "nametheslant-as-h"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "only-what-lies-ahead",
+   "can": "ahead",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "onlywhatliesah",
+    "items": [
+     {
+      "id": "i1",
+      "show": "$50 has already gone into it. From here on, mending the old tent costs $115 more; a tent from a friend costs $30. Both would do the same job.",
+      "a": "$85",
+      "no": {
+       "$135": "counts-what-is-gone",
+       "$145": "adds-both-ways"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Shop A: “Was $110, now $50.” Shop B: $48, no sign. It is the same bag.",
+      "a": "$2",
+      "no": {
+       "$60": "looks-at-the-old-price",
+       "$1": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "$70 has already gone into it. From here on, mending the old tent costs $115 more; a tent from a friend costs $30. Both would do the same job.",
+      "a": "$85",
+      "no": {
+       "$90": "slips-in-the-difference",
+       "$80": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Shop A: “Was $80, now $30.” Shop B: $14, no sign. It is the same bag.",
+      "a": "$16",
+      "no": {
+       "$14": "gives-one-way-only",
+       "$15": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "$170 has already gone into it. From here on, finishing the kit costs $95 more; a finished one from the shop costs $35. Both would do the same job.",
+      "a": "$60",
+      "no": {
+       "$35": "gives-one-way-only",
+       "$55": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Shop A: “Was $140, now $90.” Shop B: $82, no sign. It is the same bag.",
+      "a": "$8",
+      "no": {
+       "$82": "gives-one-way-only",
+       "$10": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "$70 has already gone into it. From here on, finishing the kit costs $135 more; a finished one from the shop costs $95. Both would do the same job.",
+      "a": "$40",
+      "no": {
+       "$230": "adds-both-ways",
+       "$45": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Shop A: “Was $170, now $120.” Shop B: $118, no sign. It is the same bag.",
+      "a": "$2",
+      "no": {
+       "$118": "gives-one-way-only",
+       "$1": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "$190 has already gone into it. From here on, repairing the old radio costs $135 more; another radio costs $30. Both would do the same job.",
+      "a": "$105",
+      "no": {
+       "$295": "counts-what-is-gone",
+       "$110": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Shop A: “Was $90, now $30.” Shop B: $14, no sign. It is the same bag.",
+      "a": "$16",
+      "no": {
+       "$14": "gives-one-way-only",
+       "$15": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "$70 has already gone into it. From here on, finishing the kit costs $110 more; a finished one from the shop costs $15. Both would do the same job.",
+      "a": "$95",
+      "no": {
+       "$165": "counts-what-is-gone",
+       "$15": "gives-one-way-only"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Shop A: “Was $90, now $30.” Shop B: $28, no sign. It is the same bag.",
+      "a": "$2",
+      "no": {
+       "$62": "looks-at-the-old-price",
+       "$4": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "$130 has already gone into it. From here on, repairing the old radio costs $105 more; another radio costs $20. Both would do the same job.",
+      "a": "$85",
+      "no": {
+       "$215": "counts-what-is-gone",
+       "$90": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Shop A: “Was $160, now $120.” Shop B: $116, no sign. It is the same bag.",
+      "a": "$4",
+      "no": {
+       "$116": "gives-one-way-only",
+       "$3": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "$40 has already gone into it. From here on, finishing the kit costs $75 more; a finished one from the shop costs $60. Both would do the same job.",
+      "a": "$15",
+      "no": {
+       "$60": "gives-one-way-only",
+       "$10": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Shop A: “Was $180, now $130.” Shop B: $128, no sign. It is the same bag.",
+      "a": "$2",
+      "no": {
+       "$4": "slips-in-the-difference",
+       "$1": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "$80 has already gone into it. From here on, repairing the old radio costs $65 more; another radio costs $20. Both would do the same job.",
+      "a": "$45",
+      "no": {
+       "$20": "gives-one-way-only",
+       "$40": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Shop A: “Was $80, now $40.” Shop B: $38, no sign. It is the same bag.",
+      "a": "$2",
+      "no": {
+       "$40": "looks-at-the-old-price",
+       "$42": "looks-at-the-old-price"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "$170 has already gone into it. From here on, mending the old tent costs $145 more; a tent from a friend costs $50. Both would do the same job.",
+      "a": "$95",
+      "no": {
+       "$265": "counts-what-is-gone",
+       "$100": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Shop A: “Was $200, now $170.” Shop B: $156, no sign. It is the same bag.",
+      "a": "$14",
+      "no": {
+       "$44": "looks-at-the-old-price",
+       "$13": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "$30 has already gone into it. From here on, mending the old tent costs $150 more; a tent from a friend costs $70. Both would do the same job.",
+      "a": "$80",
+      "no": {
+       "$70": "gives-one-way-only",
+       "$220": "adds-both-ways"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Shop A: “Was $180, now $160.” Shop B: $148, no sign. It is the same bag.",
+      "a": "$12",
+      "no": {
+       "$32": "looks-at-the-old-price",
+       "$148": "gives-one-way-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "$80 has already gone into it. From here on, mending the old tent costs $150 more; a tent from a friend costs $85. Both would do the same job.",
+      "a": "$65",
+      "no": {
+       "$145": "counts-what-is-gone",
+       "$60": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Shop A: “Was $170, now $130.” Shop B: $116, no sign. It is the same bag.",
+      "a": "$14",
+      "no": {
+       "$116": "gives-one-way-only",
+       "$16": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "$100 has already gone into it. From here on, finishing the kit costs $135 more; a finished one from the shop costs $20. Both would do the same job.",
+      "a": "$115",
+      "no": {
+       "$215": "counts-what-is-gone",
+       "$155": "adds-both-ways"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Shop A: “Was $170, now $140.” Shop B: $126, no sign. It is the same bag.",
+      "a": "$14",
+      "no": {
+       "$126": "gives-one-way-only",
+       "$13": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "$130 has already gone into it. From here on, repairing the old bike costs $110 more; a used bike that runs costs $50. Both would do the same job.",
+      "a": "$60",
+      "no": {
+       "$190": "counts-what-is-gone",
+       "$50": "gives-one-way-only"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Shop A: “Was $150, now $120.” Shop B: $114, no sign. It is the same bag.",
+      "a": "$6",
+      "no": {
+       "$30": "looks-at-the-old-price",
+       "$5": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "$130 has already gone into it. From here on, mending the old tent costs $115 more; a tent from a friend costs $25. Both would do the same job.",
+      "a": "$90",
+      "no": {
+       "$25": "gives-one-way-only",
+       "$85": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Shop A: “Was $190, now $130.” Shop B: $126, no sign. It is the same bag.",
+      "a": "$4",
+      "no": {
+       "$60": "looks-at-the-old-price",
+       "$64": "looks-at-the-old-price"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "$140 has already gone into it. From here on, repairing the old bike costs $120 more; a used bike that runs costs $80. Both would do the same job.",
+      "a": "$40",
+      "no": {
+       "$180": "counts-what-is-gone",
+       "$45": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Shop A: “Was $180, now $120.” Shop B: $110, no sign. It is the same bag.",
+      "a": "$10",
+      "no": {
+       "$70": "looks-at-the-old-price",
+       "$9": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "$50 has already gone into it. From here on, finishing the kit costs $150 more; a finished one from the shop costs $110. Both would do the same job.",
+      "a": "$40",
+      "no": {
+       "$90": "counts-what-is-gone",
+       "$35": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Shop A: “Was $140, now $110.” Shop B: $102, no sign. It is the same bag.",
+      "a": "$8",
+      "no": {
+       "$10": "slips-in-the-difference",
+       "$7": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "$60 has already gone into it. From here on, repairing the old radio costs $145 more; another radio costs $110. Both would do the same job.",
+      "a": "$35",
+      "no": {
+       "$95": "counts-what-is-gone",
+       "$30": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Shop A: “Was $200, now $150.” Shop B: $148, no sign. It is the same bag.",
+      "a": "$2",
+      "no": {
+       "$52": "looks-at-the-old-price",
+       "$148": "gives-one-way-only"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "$100 has already gone into it. From here on, mending the old tent costs $135 more; a tent from a friend costs $15. Both would do the same job.",
+      "a": "$120",
+      "no": {
+       "$220": "counts-what-is-gone",
+       "$150": "adds-both-ways"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "Shop A: “Was $120, now $90.” Shop B: $86, no sign. It is the same bag.",
+      "a": "$4",
+      "no": {
+       "$30": "looks-at-the-old-price",
+       "$3": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "$70 has already gone into it. From here on, finishing the kit costs $100 more; a finished one from the shop costs $50. Both would do the same job.",
+      "a": "$50",
+      "no": {
+       "$120": "counts-what-is-gone",
+       "$150": "adds-both-ways"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "Shop A: “Was $160, now $100.” Shop B: $98, no sign. It is the same bag.",
+      "a": "$2",
+      "no": {
+       "$62": "looks-at-the-old-price",
+       "$1": "slips-in-the-difference"
+      }
+     },
+     {
+      "id": "i41",
+      "show": "$80 has already gone into it. From here on, finishing the kit costs $145 more; a finished one from the shop costs $25. Both would do the same job.",
+      "a": "$120",
+      "no": {
+       "$200": "counts-what-is-gone",
+       "$25": "gives-one-way-only"
+      }
+     },
+     {
+      "id": "i42",
+      "show": "Shop A: “Was $200, now $180.” Shop B: $176, no sign. It is the same bag.",
+      "a": "$4",
+      "no": {
+       "$176": "gives-one-way-only",
+       "$6": "slips-in-the-difference"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "price-for-one",
+   "can": "unit",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "price"
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-thought-leave-out",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "whatdoesthetho",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A shop lets people take a jacket home for a week, free. Few bring it back.",
+      "a": "Giving up a thing feels like a loss.",
+      "no": {
+       "Jackets become warmer after a week at home.": "takes-the-pull-for-a-reason",
+       "People forget where the shop is.": "blames-the-head"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Ben wants to sell his old phone for 200. Nobody offers more than 90. “But I paid 600.”",
+      "a": "90, what others would pay",
+      "no": {
+       "600, what the phone once cost him": "takes-the-pull-for-a-reason",
+       "345, the middle of both": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“I paid 12 dollars for this film, so I must see the end.”",
+      "a": "They are gone either way.",
+      "no": {
+       "They come back at the end.": "takes-the-pull-for-a-reason",
+       "They grow with each minute.": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“90 crossed out, now 60: I save 30.”",
+      "a": "what the bag costs elsewhere",
+      "no": {
+       "how the 90 is written on the sign": "takes-the-pull-for-a-reason",
+       "that 90 is more than 60": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“There is a long line, so the food is good.”",
+      "a": "Only one person is serving.",
+      "no": {
+       "Lines form only where it is good.": "takes-the-pull-for-a-reason",
+       "People in lines know all about food.": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“I know about anchoring, so signs cannot fool me.”",
+      "a": "The number still pulls a little.",
+      "no": {
+       "The number has no more power at all.": "knowing-is-enough",
+       "The sign will now tell the truth.": "knowing-is-enough"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Ada takes 10 dollars today, and not 12 next month. She has no food at home.",
+      "a": "that this is just present bias",
+      "no": {
+       "that she needs the money right now": "blames-the-head",
+       "that 12 are more than 10": "blames-the-head"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“My sister lost money because she is not clever.”",
+      "a": "Clever people have them too.",
+      "no": {
+       "Only a few people ever have them.": "blames-the-head",
+       "Schools have ended them.": "blames-the-head"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Losing 10 hurts more than finding 10 is nice.”",
+      "a": "No, it differs.",
+      "no": {
+       "Yes, by exactly two to one.": "knowing-is-enough",
+       "Yes, it is a law of nature.": "knowing-is-enough"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Teo writes: “Before I buy, I sleep one night on it.”",
+      "a": "a wish of the moment that will pass",
+      "no": {
+       "a price that is too high forever": "knowing-is-enough",
+       "money that is already spent": "knowing-is-enough"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“We have built half of the bridge, so we must finish it.” Nobody needs it any more.",
+      "a": "what finishing costs and what it brings",
+      "no": {
+       "what was spent so far, and by which people": "takes-the-pull-for-a-reason",
+       "how long the first half is, and the second": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A seller first shows a sofa for 5,000, then one for 1,400.",
+      "a": "to make 1,400 look small",
+      "no": {
+       "to be sold to every customer": "takes-the-pull-for-a-reason",
+       "to show that sofas are heavy": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“All my friends have a plan with that company.”",
+      "a": "if calls among them are free",
+      "no": {
+       "if they are many": "takes-the-pull-for-a-reason",
+       "if all of them have very nice phones": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Max keeps a broken drone because it cost 200.",
+      "a": "Would I take it if it were a gift?",
+      "no": {
+       "Did it cost 200 or a little more?": "takes-the-pull-for-a-reason",
+       "Who else has paid 200 for one?": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“I will start saving when I earn more.” He said it at 200, at 400 and at 600 a month.",
+      "a": "Each time, now wins against later, whatever the pay.",
+      "no": {
+       "His pay is too low each time by the same sum.": "takes-the-pull-for-a-reason",
+       "Saving is never possible for anybody at all.": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A gym says: “Do not lose your place!” and not: “Sign up here.”",
+      "a": "A loss moves people more than a gain does.",
+      "no": {
+       "The place is really theirs already.": "takes-the-pull-for-a-reason",
+       "It is shorter to print on a sign.": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two groups guess the price of the same lamp. One first hears “10,” the other “500.”",
+      "a": "The second group guesses higher.",
+      "no": {
+       "Both groups guess just the same.": "knowing-is-enough",
+       "The first group guesses higher.": "knowing-is-enough"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“It is a bias, so the choice is wrong.” Ola stayed with her old bank and pays no fees.",
+      "a": "A slant can end in a good choice.",
+      "no": {
+       "A slant always ends in a loss.": "blames-the-head",
+       "Old banks never have any fees.": "blames-the-head"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A crowd sells its shares in fear. Kim sells as well: she needs the money for a roof next week.",
+      "a": "No, she has a reason of her own.",
+      "no": {
+       "Yes, whoever sells with others follows.": "blames-the-head",
+       "Yes, roofs are never a reason.": "blames-the-head"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“I can stop at any time, I just do not want to today.”",
+      "a": "a day for it that is chosen in advance",
+      "no": {
+       "saying the same sentence again tomorrow": "knowing-is-enough",
+       "a friend who believes it": "knowing-is-enough"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The rule: “I will be stronger next Friday.”",
+      "a": "It needs strength just at the hard moment.",
+      "no": {
+       "Fridays are longer than the other days are.": "blames-the-head",
+       "Rules work only for very strong people.": "blames-the-head"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The coat cost a lot, so it must be warm.”",
+      "a": "a number, and not a test of warmth",
+      "no": {
+       "proof that it is warm": "takes-the-pull-for-a-reason",
+       "the name of the maker": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Five people in a room say 80 dollars. Then Lia is asked; she had thought 40.",
+      "a": "writing down 40 before the others speak",
+      "no": {
+       "speaking last, after hearing them all": "takes-the-pull-for-a-reason",
+       "asking the five to say it once more": "takes-the-pull-for-a-reason"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Noa gives up a course after two weeks. “But you have paid for it!”",
+      "a": "I would have paid in either case.",
+      "no": {
+       "Then I will go, though it is no use.": "takes-the-pull-for-a-reason",
+       "Then I will pay for it once more.": "takes-the-pull-for-a-reason"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-rule-for-a-calm-day",
+   "can": "rule",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "Remy wants to save for a drum, but each Friday the money is gone",
+      "b": "present bias: now weighs more than later",
+      "r": "the part for the drum goes into a jar on Friday before anything is bought"
+     },
+     {
+      "c": "Aiko buys what is in the sale because the crossed-out price is so high",
+      "b": "anchoring: the first number pulls",
+      "r": "cover the old price; write down what the thing is worth to you before you look"
+     },
+     {
+      "c": "a club keeps paying for a machine that never works, since it cost so much",
+      "b": "sunk cost",
+      "r": "before each repair answer: would we buy it today, as it is?"
+     },
+     {
+      "c": "Dev joins whatever his friends put money into",
+      "b": "herding",
+      "r": "one night of waiting, and one reason that has nothing to do with the friends"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an invented case: {c}",
+   "ask": "name the bias and say in one sentence how it shows | write a rule for a calm day: when ..., then ... | test it: how could the person get round the rule? mend it | write one case in which the rule would be wrong | compare: {b}; one rule: {r}",
+   "watch": [
+    {
+     "see": "your rule says: be stronger, or: think more",
+     "means": "that asks for strength just when it is lowest",
+     "next": "write what is done beforehand: a jar, a note, a waiting time"
+    },
+    {
+     "see": "your rule forbids everything",
+     "means": "such rules are soon given up",
+     "next": "leave a part that may be spent freely"
+    },
+    {
+     "see": "you think the person is foolish",
+     "means": "these slants are found in people of every kind",
+     "next": "find a case where you would do the same"
+    },
+    {
+     "see": "two biases fit",
+     "means": "they often come together",
+     "next": "say which one your rule works against"
+    }
+   ],
+   "safety": "invented people and amounts only | write down no real account number, password or identity number | nobody has to say anything about money at home"
+  }
+ ],
+ "left_out": {
+  "overconfidence, telling a sound reason from a slant, tricks of shops": "behavioral-biases-in-financial-decisions",
+  "when to sell shares": "investment advice is left out",
+  "whether taking 10 today is foolish": "not scored: somebody may need the 10 today"
+ },
+ "sources": [
+  "https://www.aeaweb.org/doi/10.1257/jel.20221698",
+  "https://en.wikipedia.org/wiki/Loss_aversion",
+  "https://www.stern.nyu.edu/experience-stern/faculty-research/adam-alter-exceptional-expense"
+ ],
+ "lines": {
+  "nametheslant": "which bias shows in this thought?",
+  "nametheslant.p": "something small now counts more than something larger later",
+  "nametheslant.l": "the fear of losing something weighs more than an equal gain",
+  "nametheslant.a": "the first number that was seen pulls the judgment",
+  "nametheslant.h": "the reason is only that others do it",
+  "nametheslant.s": "the reason is money or time that is gone in any case",
+  "onlywhatliesah.i1": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i1.why": "the 50 is gone either way; 115 less 30 is 85",
+  "onlywhatliesah.i2": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i2.why": "50 less 48 is 2; the 110 is paid by nobody",
+  "onlywhatliesah.i3": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i3.why": "the 70 is gone either way; 115 less 30 is 85",
+  "onlywhatliesah.i4": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i4.why": "30 less 14 is 16; the 80 is paid by nobody",
+  "onlywhatliesah.i5": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i5.why": "the 170 is gone either way; 95 less 35 is 60",
+  "onlywhatliesah.i6": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i6.why": "90 less 82 is 8; the 140 is paid by nobody",
+  "onlywhatliesah.i7": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i7.why": "the 70 is gone either way; 135 less 95 is 40",
+  "onlywhatliesah.i8": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i8.why": "120 less 118 is 2; the 170 is paid by nobody",
+  "onlywhatliesah.i9": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i9.why": "the 190 is gone either way; 135 less 30 is 105",
+  "onlywhatliesah.i10": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i10.why": "30 less 14 is 16; the 90 is paid by nobody",
+  "onlywhatliesah.i11": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i11.why": "the 70 is gone either way; 110 less 15 is 95",
+  "onlywhatliesah.i12": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i12.why": "30 less 28 is 2; the 90 is paid by nobody",
+  "onlywhatliesah.i13": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i13.why": "the 130 is gone either way; 105 less 20 is 85",
+  "onlywhatliesah.i14": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i14.why": "120 less 116 is 4; the 160 is paid by nobody",
+  "onlywhatliesah.i15": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i15.why": "the 40 is gone either way; 75 less 60 is 15",
+  "onlywhatliesah.i16": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i16.why": "130 less 128 is 2; the 180 is paid by nobody",
+  "onlywhatliesah.i17": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i17.why": "the 80 is gone either way; 65 less 20 is 45",
+  "onlywhatliesah.i18": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i18.why": "40 less 38 is 2; the 80 is paid by nobody",
+  "onlywhatliesah.i19": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i19.why": "the 170 is gone either way; 145 less 50 is 95",
+  "onlywhatliesah.i20": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i20.why": "170 less 156 is 14; the 200 is paid by nobody",
+  "onlywhatliesah.i21": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i21.why": "the 30 is gone either way; 150 less 70 is 80",
+  "onlywhatliesah.i22": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i22.why": "160 less 148 is 12; the 180 is paid by nobody",
+  "onlywhatliesah.i23": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i23.why": "the 80 is gone either way; 150 less 85 is 65",
+  "onlywhatliesah.i24": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i24.why": "130 less 116 is 14; the 170 is paid by nobody",
+  "onlywhatliesah.i25": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i25.why": "the 100 is gone either way; 135 less 20 is 115",
+  "onlywhatliesah.i26": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i26.why": "140 less 126 is 14; the 170 is paid by nobody",
+  "onlywhatliesah.i27": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i27.why": "the 130 is gone either way; 110 less 50 is 60",
+  "onlywhatliesah.i28": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i28.why": "120 less 114 is 6; the 150 is paid by nobody",
+  "onlywhatliesah.i29": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i29.why": "the 130 is gone either way; 115 less 25 is 90",
+  "onlywhatliesah.i30": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i30.why": "130 less 126 is 4; the 190 is paid by nobody",
+  "onlywhatliesah.i31": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i31.why": "the 140 is gone either way; 120 less 80 is 40",
+  "onlywhatliesah.i32": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i32.why": "120 less 110 is 10; the 180 is paid by nobody",
+  "onlywhatliesah.i33": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i33.why": "the 50 is gone either way; 150 less 110 is 40",
+  "onlywhatliesah.i34": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i34.why": "110 less 102 is 8; the 140 is paid by nobody",
+  "onlywhatliesah.i35": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i35.why": "the 60 is gone either way; 145 less 110 is 35",
+  "onlywhatliesah.i36": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i36.why": "150 less 148 is 2; the 200 is paid by nobody",
+  "onlywhatliesah.i37": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i37.why": "the 100 is gone either way; 135 less 15 is 120",
+  "onlywhatliesah.i38": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i38.why": "90 less 86 is 4; the 120 is paid by nobody",
+  "onlywhatliesah.i39": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i39.why": "the 70 is gone either way; 100 less 50 is 50",
+  "onlywhatliesah.i40": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i40.why": "100 less 98 is 2; the 160 is paid by nobody",
+  "onlywhatliesah.i41": "How much cheaper is the second way from here on?",
+  "onlywhatliesah.i41.why": "the 80 is gone either way; 145 less 25 is 120",
+  "onlywhatliesah.i42": "How many dollars does it save to buy at shop B and not at shop A?",
+  "onlywhatliesah.i42.why": "180 less 176 is 4; the 200 is paid by nobody",
+  "whatdoesthetho.i1": "Which pull helps the shop?",
+  "whatdoesthetho.i1.why": "once it hangs at home, bringing it back feels like losing it",
+  "whatdoesthetho.i2": "Which number tells what it is worth today?",
+  "whatdoesthetho.i2.why": "the 600 are gone; today's buyers set today's price",
+  "whatdoesthetho.i3": "What is true of the 12 dollars?",
+  "whatdoesthetho.i3.why": "only the next hour can still be chosen",
+  "whatdoesthetho.i4": "What does the thought leave out?",
+  "whatdoesthetho.i4.why": "whoever buys spends 60; nothing is put aside",
+  "whatdoesthetho.i5": "Which other reason could a line have?",
+  "whatdoesthetho.i5.why": "many people can have the same wrong reason",
+  "whatdoesthetho.i6": "What is more likely?",
+  "whatdoesthetho.i6.why": "a name does not switch the pull off; covering the number helps more",
+  "whatdoesthetho.i7": "What would be unfair to say?",
+  "whatdoesthetho.i7.why": "a real need today is a reason, not a slant",
+  "whatdoesthetho.i8": "What do studies of such slants suggest?",
+  "whatdoesthetho.i8.why": "they are common ways of judging, not a lack of brains",
+  "whatdoesthetho.i9": "Is that so for all people and all sums?",
+  "whatdoesthetho.i9.why": "on average losses weigh nearly twice as much in studies, but people and sums differ",
+  "whatdoesthetho.i10": "Against what does this help most?",
+  "whatdoesthetho.i10.why": "time takes the push out of now",
+  "whatdoesthetho.i11": "What should be compared?",
+  "whatdoesthetho.i11.why": "the first half is paid, whatever comes next",
+  "whatdoesthetho.i12": "What is the first sofa for?",
+  "whatdoesthetho.i12.why": "the first number stays in the head",
+  "whatdoesthetho.i13": "When would this be a sound reason?",
+  "whatdoesthetho.i13.why": "then their choice really changes what the plan is worth to you",
+  "whatdoesthetho.i14": "Which question sets him free?",
+  "whatdoesthetho.i14.why": "if not even as a gift, the 200 are all that holds him",
+  "whatdoesthetho.i15": "What repeats itself?",
+  "whatdoesthetho.i15.why": "a small part that moves by itself does not wait for the right moment",
+  "whatdoesthetho.i16": "Why these words?",
+  "whatdoesthetho.i16.why": "you cannot lose what you never had",
+  "whatdoesthetho.i17": "What is likely?",
+  "whatdoesthetho.i17.why": "each first number pulls the guesses its way, though it says nothing about the lamp",
+  "whatdoesthetho.i18": "What is right?",
+  "whatdoesthetho.i18.why": "a slant is about how one decided, not about how it turned out",
+  "whatdoesthetho.i19": "Is this herding?",
+  "whatdoesthetho.i19.why": "doing the same is not the same as doing it because of them",
+  "whatdoesthetho.i20": "What would test this?",
+  "whatdoesthetho.i20.why": "what is settled beforehand shows whether it holds",
+  "whatdoesthetho.i21": "Why does it seldom work?",
+  "whatdoesthetho.i21.why": "better: the part for saving leaves the wallet on Thursday",
+  "whatdoesthetho.i22": "What is the price here?",
+  "whatdoesthetho.i22.why": "try it on, or read what it is made of",
+  "whatdoesthetho.i23": "What would have helped her?",
+  "whatdoesthetho.i23.why": "then her own view stands on paper before the crowd pulls",
+  "whatdoesthetho.i24": "What is a fair answer?",
+  "whatdoesthetho.i24.why": "the question is what the coming weeks are good for"
+ }
+}

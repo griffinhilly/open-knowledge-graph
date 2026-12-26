@@ -19,61 +19,87 @@ status: validated
 # Steaming and Poaching
 
 ## Core Idea
-Steaming and poaching are gentle, moist-heat cooking methods that excel with delicate foods that would fall apart or dry out under high heat. Steaming suspends food above boiling water so that hot vapor (212°F/100°C) cooks it without direct water contact, preserving water-soluble vitamins, color, and texture better than boiling. Poaching submerges food in liquid held well below boiling — typically 160-180°F (71-82°C) — which cooks proteins evenly without making them tough. That is the heat of the liquid, not the test for done: on a food thermometer, chicken must reach 165°F (74°C) inside and fish 145°F (63°C). For chicken, keep the liquid at 175-180°F. Poaching liquids (court-bouillon, seasoned broth, wine, or even milk) infuse flavor into the food while cooking it, and can be reduced into a sauce afterward.
+Steaming cooks food above boiling water in a closed pot, so it never lies in the water. Poaching cooks food in liquid that hardly moves, about 160 to 180°F (71 to 82°C). Both keep soft food whole, and steamed vegetables often keep more vitamin C. The heat of the liquid is not the test for done. Chicken needs 165°F (74°C) inside and fish 145°F (63°C), on a food thermometer.
 
 ## How It's Best Learned
-Steam broccoli and boil broccoli side by side, then compare color, texture, and taste. Steam burns at once: turn the burner off, wear oven mitts, and tilt the lid so that it opens away from your face and arms. Check that the pot does not boil dry. Poach an egg to learn temperature control: water that is too hot tears the white apart, while gentle water keeps it whole. Cook it until white and yolk are firm; children, pregnant women, older adults and people with a weak immune system do not eat runny eggs. Poach a chicken breast in seasoned broth and compare it with a pan-seared one; both must read 165°F (74°C) in the thickest part on a food thermometer before anybody tastes.
+Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. You can learn everything on this page at a table with paper.
+
+1. Draw three pots from the side: steaming, poaching, boiling. Put in water, food and lid.
+2. Write under each: does the food touch the water? How much does the water move?
+3. Write a list of six foods and choose a pot for each, with a reason.
+4. Plan one of these dishes for a grown-up to cook, with the sign for done.
+5. Next time somebody steams vegetables, taste one cooled piece. Compare it with a boiled one.
+
+Steam burns at once. The grown-up turns the burner off, wears dry mitts and tilts the lid away from the face. You stay away from the stove until the lid is off and the burner is out.
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.
+
+If you are stuck, ask only two things: in or above the water? Still or moving?
 
 ## Common Misconceptions
-- Steaming produces bland food — steaming preserves the food's natural flavor rather than diluting it in water; the results depend on seasoning and sauces served alongside.
-- Poaching is only for eggs — poaching is a versatile technique used worldwide for fish (poached salmon), chicken (poached breast for salads), fruit (poached pears), and dumplings.
-- The liquid needs to be at a rolling boil for steaming — only the water below the steamer insert needs to boil; a gentle, steady simmer produces enough steam without boiling dry too quickly.
+- “Steam is gentle to skin.” It is as hot as boiling water and burns at once.
+- “Steamed food is bland.” It keeps its own taste, and seasoning comes afterward.
+- “Poaching is for eggs only.” Fish, chicken, pears and dumplings are poached too.
+- “The water must boil wildly for steam.” Steady bubbles are enough, and the pot lasts longer.
+- “Food is done because the liquid is hot enough.” Only the thermometer in the food shows it.
 
 ## Questions
 
 ```yaml
-- question: "A cook wants to prepare salmon with a silky, moist texture. Which method best achieves this, and why?"
+- question: "A grown-up wants salmon that stays soft and whole. Which liquid is best?"
   type: multiple-choice
   options:
-    - "Boil the salmon at 212°F to cook it quickly, then remove it promptly before it overcooks"
-    - "Poach the salmon at 160–180°F, where proteins denature slowly and gently without contracting and squeezing out moisture"
-    - "Steam the salmon, since cooler steam temperature prevents the proteins from tightening"
-    - "Sear it in a very hot pan to quickly lock in moisture by sealing the surface"
-  answer: 1
-  explanation: "Poaching at 160–180°F gives fish proteins time to set gently without the rapid, forceful contraction that occurs at higher temperatures. At a full boil (212°F), proteins tighten aggressively, squeezing out moisture and producing a dry, rubbery result. Option C contains a common misconception: steam is actually 212°F — the same temperature as boiling water. Steaming's advantage over boiling is not lower temperature but no direct water contact. Searing creates a crust via the Maillard reaction — a different goal entirely."
-
-- question: "Broccoli steamed for 3 minutes stays bright green and crisp, while the same broccoli boiled for 3 minutes turns dull and soft. What is the key reason for this difference?"
-  type: multiple-choice
-  options:
-    - "Steam is cooler than boiling water, so it applies gentler heat that preserves chlorophyll"
-    - "Boiling water dissolves oxygen that oxidizes the chlorophyll, while steam is oxygen-free"
-    - "Steaming keeps the broccoli out of direct water contact, preventing water-soluble vitamins and pigments from leaching out"
-    - "Turbulent boiling water physically damages cell walls, releasing the green pigment"
+    - "wildly bubbling water"
+    - "cold water, heated fast"
+    - "broth that hardly moves"
+    - "broth that boils for 30 minutes"
   answer: 2
-  explanation: "Steam and boiling water are both 212°F — temperature is not the difference. What changes is water contact: submerged broccoli loses water-soluble vitamins (C, B vitamins) and pigments into the cooking water, which degrades color and texture. Steamed broccoli is surrounded by vapor but never submerged, so these compounds stay inside the vegetable. Better color, texture, and nutritional value result not from lower temperature, but from no submersion."
+  explanation: "Big bubbles break fish, and strong heat squeezes the water out of it. It is done at 145°F (63°C) inside."
 
-- question: "Steaming is a gentler cooking method than poaching because steam is cooler than poaching liquid."
+- question: "Broccoli is steamed or boiled for the same time. Why can the steamed one keep more vitamin C?"
+  type: multiple-choice
+  options:
+    - "Steam is much cooler."
+    - "It does not lie in water."
+    - "It cooks without a lid on top."
+    - "It needs no heat."
+  answer: 1
+  explanation: "Vitamin C dissolves in water, so some of it can go into the pot. Steam from boiling water is just as hot as the water."
+
+- question: "Steam from boiling water is cooler than the water, so it cannot burn you."
   type: true-false
   answer: false
-  explanation: "Steam is 212°F — hotter than poaching liquid (160–180°F). What makes steaming 'gentle' for nutrient preservation is the absence of direct water contact, not lower temperature. What makes poaching 'gentle' for protein texture is its low temperature. The two methods are gentle in different ways and for different reasons: steaming protects water-soluble nutrients; poaching protects protein structure. Neither is universally 'gentler' than the other."
+  explanation: "It is as hot as the water. It also gives off extra heat when it turns to drops on your skin. A grown-up lifts the lid, away from the face."
 
-- question: "Poaching liquid should be discarded after cooking because it has absorbed impurities and off-flavors from the food."
+- question: "After poaching fish, the broth can become a sauce. It has to come to a full boil first."
   type: true-false
-  answer: false
-  explanation: "The poaching liquid is an opportunity, not waste. A court-bouillon or seasoned broth infuses the food with flavor during poaching, and afterward the liquid — now concentrated with the food's juices and aromatics — can be reduced into a sauce. This contrasts with boiling water, which dilutes flavors and is typically discarded. Using the poaching liquid as a sauce base is a fundamental advantage of the technique."
+  answer: true
+  explanation: "Raw fish lay in it. A full boil kills germs; then it can cook down and gain flavor."
 
-- question: "A poached egg white tears apart in vigorously simmering water but comes out tender and intact in barely-moving water just below a simmer. Explain the protein chemistry behind this difference."
+- question: "An egg white stays whole in still water and tears in bubbling water. Why?"
   type: short-answer
-  answer: "Egg white proteins denature (unfold and solidify) when heated. In turbulent, vigorously simmering water, the mechanical agitation pulls at the coagulating white before it has fully set into a cohesive mass, literally tearing it apart. Even if the temperature is similar, vigorous movement disrupts the protein network as it forms. In calm, barely-simmering water, proteins denature slowly and evenly, setting into a tender, cohesive structure without being disturbed. Successful poaching depends on both gentle temperature (below boiling, to prevent rapid protein contraction) and stillness (to let the protein network set undisturbed)."
-  explanation: "This question distinguishes between temperature effect and mechanical effect on proteins. Temperature determines how fast proteins contract; turbulence determines whether the forming network is physically disrupted while setting. Both matter for the final texture. This is why poaching requires attention to maintaining a calm liquid surface — not just hitting the right temperature number."
+  answer: "The bubbles pull at the white while it is still runny. In still water it has time to set in one piece."
+  explanation: "White and yolk should be firm before anybody eats it. A grown-up cooks it."
 ```
 
 ## Explainer
 
-You learned from boiling and simmering that water at a full boil (212°F/100°C) is vigorous and turbulent, while a simmer is gentler. Steaming and poaching take the logic of gentleness further — they are the methods you choose when the food is fragile, when you want to preserve nutrients and color, or when you need precise control over how proteins cook. Understanding these methods means understanding the relationship between temperature, protein chemistry, and physical force.
+Boiling, steaming and poaching all use a pot of water. How do they differ?
 
-**Steaming** works by suspending food above boiling water. The water boils, generating steam vapor that fills the covered pot and surrounds the food. That vapor condenses on the food's surface, releasing its heat energy and cooking the food from the outside in. Because the food never touches the water, **water-soluble vitamins** (especially vitamin C and B vitamins) that would leach into boiling water instead stay in the food. Green vegetables steamed briefly stay bright green and crisp; the same vegetables boiled for the same time turn dull and soft. The cooking temperature is still 212°F — steam is just as hot as boiling water — but the absence of turbulence and the no-submersion condition make the outcome different.
+Two questions tell them apart. Is the food in the water or above it? Is the water still or moving? In boiling, the food tumbles in water with big bubbles.
 
-**Poaching** is distinct from steaming: the food is submerged in liquid, but that liquid is held well below boiling, typically at 160–180°F (71–82°C). At this temperature, proteins cook gently. Egg whites, fish flesh, and chicken breast are all made of proteins that denature (unfold and solidify) when heated. Cook them too hot or too fast — as in boiling — and the proteins tighten and turn dry or rubbery. Gentle does not mean undercooked: a food thermometer must read 165°F (74°C) in chicken and 145°F (63°C) in fish. Poaching's low temperature gives proteins time to set without contracting violently, resulting in silky, moist textures. The classic test is a **poached egg**: the white sets into one tender piece, while at a boil it would tear apart. A runny yolk is not fully cooked and can carry Salmonella; for a safe egg, white and yolk are firm.
+In steaming, water boils below, and the food sits on a rack or in a basket. The lid is on, the pieces have gaps, and the water is checked so that it does not run out. Steamed vegetables often lose less vitamin C than vegetables in water. Green stays bright if the time is short.
 
-The cooking liquid in poaching is also an opportunity. A **court-bouillon** — water acidulated with wine or vinegar, with aromatics like onion, carrot, celery, bay leaf, and peppercorns — infuses the food with subtle flavor as it cooks, and the same liquid can be reduced afterward into a concentrated sauce. Raw meat or fish has been in it, so bring it to a full boil first. This contrasts with boiling, which dilutes flavor into the water and typically discards it. Choosing between steaming, poaching, simmering, and boiling is ultimately about asking: what does this food need? Sturdy starches need vigorous heat and time; delicate proteins need gentleness and precision; vegetables intended to stay bright and nutritious need minimal water contact. Each method is the right answer for a specific situation.
+In poaching, the liquid is at 160 to 180°F, and its top hardly moves. It suits fish, eggs, pears and chicken. Liquid and food trade flavors. After raw meat or fish, the liquid must boil before it becomes a sauce.
+
+Why does stillness matter? Moving water breaks soft food. Too much heat makes fish and egg tight and dry. Boiling suits sturdy foods such as pasta and potatoes better than a soft fillet of fish.
+
+**One example from start to end.** A grown-up poaches chicken, and you keep the plan. The broth goes to 175 to 180°F, with small shivers only. The chicken goes in. After 12 minutes the thermometer in the thickest part says 150°F. It is not done. The broth has been at 178°F all along, but that is not the test. Later the thermometer says 165°F, and it is done. Then the broth comes to a full boil and becomes soup.
+
+Notice the two numbers. One is the heat of the liquid, which keeps the meat soft. The other is the heat inside the food, which shows that it is safe. Only the second one is the test for done.
+
+To choose a way, ask what the food needs. Should it keep its shape? Is it soft, like fish? Should it take up the taste of a broth? Steaming keeps tastes apart, and poaching lets them mix.
+
+Eggs are done when white and yolk are firm. Fish needs 145°F (63°C) and chicken 165°F (74°C).
+
+Steam close to the lid cannot be seen. The grown-up opens the far edge first.

@@ -23,59 +23,81 @@ status: validated
 # Mise en Place: The French Prep System
 
 ## Core Idea
-Mise en place ("everything in its place") is preparing and organizing all ingredients and equipment before cooking begins. You measure, chop, mince, and arrange everything so when cooking starts, you can focus on technique, not scrambling for ingredients. This prevents mistakes, burns, and helps you time dishes so everything finishes at the same moment.
+Mise en place (say: meez on plahss) is French and means “put in place.” You read, measure, cut and line up everything before the heat goes on. Then nobody has to look for things while a pan is hot. Raw meat, fish and eggs stay apart, and cold food stays cold until its turn.
 
 ## How It's Best Learned
-Make a dish twice: once without prep (gathering ingredients as you go) and once with complete mise en place prepared before you start cooking. Compare the stress level, timing, and final result.
+You can do this alone or with any partner.
+
+1. Choose a recipe with five to eight ingredients.
+2. Read it twice. Underline waiting times and words such as “meanwhile.”
+3. Write each ingredient on a paper circle. Lay the circles in the order of use.
+4. Play it through with a timer. Call the steps aloud and reach for the next circle.
+5. Mix up the circles and play it again. Where do you get stuck?
+6. Use the plan the next time a grown-up cooks. You sit at the table and read out the next step.
+
+For a cut, put down what you hold, press a clean cloth on the cut and shout for a grown-up. If it bleeds heavily, call 911 at once, keep pressing, do not lift the cloth to look, and put more cloth on top.
+
+If you are stuck, ask: what does my hand need next?
 
 ## Common Misconceptions
-- Mise en place is only for professional chefs and fine dining. - Prep work doesn't matter; you can gather ingredients while cooking without affecting the result.
+- “It is only for restaurants.” At home it helps when the phone rings or a baby cries.
+- “It always saves time.” It moves work to a calmer moment.
+- “Everything must stand out early.” Raw meat, eggs and milk stay cold until they are needed.
+- “Nothing may be done while food cooks.” A stew that simmers leaves time for the salad, as long as somebody stays in the kitchen.
 
 ## Questions
 
 ```yaml
-- question: "A home cook is making a stir-fry. She heats the oil in the wok before finishing all her prep, then has to pause mid-cooking to slice remaining vegetables while the garlic in the pan starts to brown. What principle of mise en place did she violate?"
+- question: "The oil is in the pan and hot. The peppers are not cut yet. What was the slip?"
   type: multiple-choice
   options:
-    - "She used the wrong type of pan for a stir-fry"
-    - "The entire prep phase should be complete before any heat is applied — once execution begins, pausing for prep causes timing failures"
-    - "She should have cooked the vegetables first before adding aromatics"
-    - "Stir-fry is too fast a technique to require mise en place"
-  answer: 1
-  explanation: "Mise en place separates cooking into two phases: a calm prep phase (before heat) and a focused execution phase (during cooking). Stir-fry makes the stakes unusually clear — once the pan is hot, everything happens in seconds and there is no time to stop and chop. But the same principle applies to any recipe with multiple steps in quick succession: if you're still measuring or cutting during execution, you're making decisions under time pressure instead of ahead of it. The cook's error was starting the execution phase before the prep phase was complete."
+    - "The pan was too small."
+    - "The peppers were too fresh."
+    - "The heat went on too early."
+    - "The oil was the wrong kind of oil."
+  answer: 2
+  explanation: "Cutting takes minutes, and hot oil can smoke before that. First all is ready, then the heat goes on."
 
-- question: "A recipe says: add garlic (cooks in 30 seconds), then add chicken (needs 8 minutes), then add sauce. A cook practicing mise en place reads the whole recipe first and realizes the chicken must go in before the garlic, not after. What does this demonstrate?"
+- question: "Garlic burns after a minute. Chicken strips need about eight. In which order do the bowls stand?"
   type: multiple-choice
   options:
-    - "Memorizing every recipe step before starting to cook"
-    - "Reading ahead and thinking through the recipe as a sequence of timed events — the forward-thinking mental discipline at the core of mise en place"
-    - "Improvising beyond what the recipe specifies"
-    - "Following recipe instructions in strict written order"
+    - "garlic, chicken, sauce"
+    - "chicken, garlic, sauce"
+    - "sauce, garlic, chicken"
+    - "garlic, sauce, chicken"
   answer: 1
-  explanation: "The physical organization of mise en place (measuring, chopping, arranging) is the visible part, but the deeper discipline is mental: reading the recipe as a sequence of timed events rather than a series of individual steps to follow one at a time. The cook who notices the timing contradiction — garlic burns in 30 seconds but chicken needs 8 minutes — has thought through the recipe as a system. This forward-thinking prevents the cook from being surprised mid-execution and is what allows all components to finish at the same moment."
+  explanation: "What takes longest goes in first. Time is only a guide: the chicken is done at 165°F (74°C) inside."
 
-- question: "The primary benefit of mise en place is that it saves total cooking time by making chopping and measuring go faster."
+- question: "Mise en place always makes cooking faster."
   type: true-false
   answer: false
-  explanation: "Mise en place doesn't necessarily reduce total prep time — you do the same chopping and measuring either way. The benefit is what it enables during cooking: full attention on technique, precise timing, and no pauses for logistics once heat is applied. A cook who gathers ingredients mid-cooking may spend the same minutes chopping, but those minutes come during a phase that cannot be paused. Mise en place shifts prep to a phase where interruptions are costless, freeing execution for focused, uninterrupted technique."
+  explanation: "You cut and measure as much as before. But you do it while nothing can burn, and you can stop at any time."
 
-- question: "Completing mise en place before cooking begins allows the cook to focus entirely on technique during execution, rather than splitting attention between logistics and cooking."
+- question: "All ingredients, also raw chicken, should stand on the counter from the morning on."
   type: true-false
-  answer: true
-  explanation: "This is the core operational benefit. When every ingredient is measured, cut, and within arm's reach, each addition during cooking takes one second — reach, pour, continue. The cook's full attention can stay on what the food needs at each moment: the color of the onions, the sound of the sear, the consistency of the sauce. When prep is incomplete, the cook's attention is split between the food and logistics, leading to overcooking, missed timing cues, and scrambled sequencing."
+  answer: false
+  explanation: "Raw meat may be out of the cold for at most 2 hours. Above 90°F the limit is 1 hour. It comes out when its turn is near."
 
-- question: "Why is timing the benefit where mise en place 'pays off most dramatically'? Give an example of when timing would go wrong without it."
+- question: "Name a job outside the kitchen where mise en place helps. What goes wrong without it?"
   type: short-answer
-  answer: "Timing is where it pays off because many recipes require adding ingredients in quick, precise succession — and cooking cannot be paused to catch up on prep without burning or undercooking what's already in the pan. Example: a pan sauce requires adding aromatics, then deglazing with wine, then adding stock, all within a few minutes of each other. If the wine is not measured and the stock is not ready, the aromatics burn while you scramble to find them. With mise en place complete, each addition takes one second and the sequence executes cleanly."
-  explanation: "Timing failures — burnt garlic, overcooked proteins, sauces that break — are the most common sign that a cook is managing logistics during execution instead of before it. The fix is always the same: finish all prep before lighting the burner. Professional kitchens enforce this discipline because in a restaurant environment there is no option to start over, but the same logic applies at home. The cost of undisciplined prep is paid at exactly the moment when you have the least capacity to deal with it — when the food is actively cooking."
+  answer: "For example gluing a poster: the letters are cut before the glue goes on. Without that the glue dries while you are still cutting."
+  explanation: "Any job fits that has a part that cannot wait."
 ```
 
 ## Explainer
 
-The French phrase **mise en place** translates literally as "everything in its place," but the concept is better understood as a mode of operating in the kitchen. It is the separation of cooking into two distinct phases: a calm **preparation phase** before any heat is applied, and an **execution phase** where you cook with full attention to technique. Professional kitchens run on this principle because cooking under heat is time-sensitive — once a pan is hot and the food is in it, you cannot pause to hunt for a missing ingredient without burning what's already cooking. By finishing all prep work first, you turn cooking into assembly.
+Mise en place (say: meez on plahss) is French and means “put in place.” You get everything read, measured and at hand before the heat goes on. Cooking itself is something to do with a grown-up in the kitchen. The grown-up does the work at the stove, the oven and with sharp knives. You can learn everything on this page at a table with paper.
 
-What mise en place actually involves: reading the recipe completely before starting; gathering all ingredients and equipment onto your workspace; measuring dry and wet ingredients into small bowls or cups; completing all knife work (mincing garlic, dicing onions, slicing vegetables) to the sizes the recipe requires; and organizing everything by the order in which it will be used. Your cutting board, knives, and knife skills from earlier study make the prep phase possible — you can break down vegetables quickly and consistently because you've practiced those cuts. The result of completed mise en place is a workstation where every element is visible, measured, and within arm's reach.
+Cooking has two parts. The first is quiet, and you can stop it at any time. The second is hot, and you cannot.
 
-The practical benefit is more than just convenience. **Timing** is where mise en place pays off most dramatically. Many recipes require adding multiple ingredients in quick succession — aromatics go into hot oil, then liquid deglazes the pan, then proteins are added while liquid is still reducing. If you have to pause and measure or chop between each step, you either burn the earlier items or turn off the heat and lose momentum. With mise en place complete, each addition takes one second — you reach, pour, and continue. Dishes that require precise timing become achievable without stress, and the cook can focus entirely on what the food needs at each moment rather than on logistics.
+In the quiet part, read the recipe to the end and look for waiting times. Check that everything is there. Wash and measure, and let the grown-up cut. Line things up in the order of use. Things that go in together share a bowl.
 
-There is also a mental discipline aspect. Mise en place trains you to read ahead — to think through a recipe as a sequence of events rather than a series of individual instructions to follow one at a time. When you're prepping, you notice that garlic needs 30 seconds of cooking and the chicken needs 8 minutes, which means the chicken goes in before the garlic, not after. This kind of forward-thinking is what separates cooks who reliably produce good food from those who produce good food only by luck. The habit transfers beyond cooking: the practice of clarifying what you need, organizing it, and executing without interruption is a general problem-solving discipline.
+Raw meat, fish and eggs stay apart and cold. They get their own board, and hands are washed afterward. They may be out of the cold for at most 2 hours, or 1 hour above 90°F.
+
+**One example from start to end.** The dish is a vegetable stir-fry with rice. The rice takes 20 minutes, and the pan takes 5. You read the recipe and write the plan. The rice goes on first, and the grown-up stays in the kitchen. Meanwhile, broccoli and carrots are washed, dried and cut, and the sauce is mixed. The bowls stand in order: carrots, broccoli, garlic, sauce. Only now does the pan get hot. The grown-up reaches, pours and stirs. Nobody has to run. At the end, everything is hot at the same time.
+
+Why go to this trouble? Heat does not wait. Once the pan is hot, the minutes are short and both hands are busy. A missing bowl or an uncut pepper then means that something else burns. The quiet part is the place to find such gaps.
+
+This plan gives calm, fewer burns and better timing. It does not always give speed. A long, slow dish leaves time during the cooking, but a quick one does not.
+
+The same idea works in a science lab, when you paint, and when you pack a school bag.

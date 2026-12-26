@@ -1,0 +1,784 @@
+{
+ "topic": "home-maintenance-planning-budgeting-and-scheduling",
+ "learner": "self",
+ "understand": {
+  "calendar": "some jobs follow the season, some the count of months, some only what you see",
+  "fund": "a little set aside each month turns a shock into a bill that is already covered",
+  "rule": "one percent of the home's value a year is a rough guide, and an old home needs more",
+  "rank": "danger first, then water, then what gets dearer by waiting, then looks",
+  "surprise": "a calendar makes trouble rarer and never makes it zero",
+  "rent": "who rents plans too: alarms, filters, notes to the landlord, savings for a move",
+  "who": "you keep the calendar, the list and the sums; jobs with heat, height, power, gas or scalding water are for grown-ups or a professional"
+ },
+ "can": {
+  "when": {
+   "claim": "recognize",
+   "does": "decides if a job goes by season, by months or by a sign"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "defends an order of jobs or finds the hole in a budget"
+  },
+  "fund": {
+   "claim": "produce",
+   "does": "works out shares of a budget"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "makes a year plan with money and people"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-sets-the-date",
+   "can": "when",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "when",
+    "groups": {
+     "s": "the season",
+     "m": "the count of months",
+     "n": "a sign"
+    },
+    "items": [
+     {
+      "t": "shut off and drain the outdoor faucet",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "have the heating checked",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "have the gutters cleared of leaves",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "have the air conditioner checked",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "look at roof and walls from the ground after winter",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "buy sand or salt for the front steps",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "bring in the garden hose",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "trim small branches away from the walk before storm months",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "check the window screens before mosquito time",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "look for drafts at doors before the cold",
+      "g": "s",
+      "e": {
+       "m": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "press the test button of the smoke alarm",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "look at the filter of the heating or cooling",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "have the septic tank looked at",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "replace the smoke alarms",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "put new batteries in alarms that take them",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "check that the carbon monoxide alarm works",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "read the water meter and compare",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "look at the gauge of the fire extinguisher",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "have a professional flush the water heater",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "go through the home with the checklist",
+      "g": "m",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "n": "waits-too-long"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "mend the faucet",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "call a roofer",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "clear the slow sink with a plunger",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "replace the cracked glass",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "have the door set straight",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "get a plumber for the toilet",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "have a worn stair board changed",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "call a pest professional",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "repair the fence",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "have the dryer looked at today, and leave it off",
+      "g": "n",
+      "e": {
+       "s": "old-rule",
+       "m": "old-rule"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "defend-the-order",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "first",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Three jobs, money for one: a new shower curtain, a dead smoke alarm, a squeaky door.",
+      "a": "The smoke alarm",
+      "no": {
+       "The door, because it is the loudest of the three": "goes-by-the-look",
+       "The curtain": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two jobs: a slow roof leak and an ugly front door. The door costs less.",
+      "a": "Water makes the bill bigger each month",
+      "no": {
+       "Roofs are always more important than doors": "old-rule",
+       "It costs more": "goes-by-price"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A home is worth 240,000 dollars. The rough guide says 1 percent a year.",
+      "a": "200 dollars",
+      "no": {
+       "2,400 dollars": "wrong-number",
+       "20 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two homes are worth the same. One is 4 years old, one is 70.",
+      "a": "Hardly; the old one mostly needs more",
+      "no": {
+       "Yes, the guide depends on nothing but the value": "old-rule",
+       "The new one needs more": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The land under a small house got very costly. The value went from 200,000 to 400,000 dollars.",
+      "a": "Twice as much, but the house needs no more care",
+      "no": {
+       "Twice as much, and rightly so": "old-rule",
+       "The same as before": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A heating check costs 150 dollars a year. An emergency visit cost 900 last winter. “So the check always pays.”",
+      "a": "How often it fails with and without the check",
+      "no": {
+       "The color of the heater": "does-not-know-it-yet",
+       "Nothing, 900 is more": "goes-by-price"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The budget has 1,800 dollars for planned jobs and nothing else.",
+      "a": "Money for surprises",
+      "no": {
+       "A second list": "does-not-know-it-yet",
+       "Nothing": "waits-too-long"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The fund has 1,300 dollars. A pipe bursts: 950. The heater check costs 150.",
+      "a": "200 dollars",
+      "no": {
+       "350 dollars": "wrong-number",
+       "1,100 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The water heater is 11 years old. A new one costs 1,500 dollars. The family wants the money in 2 years.",
+      "a": "62.50 dollars",
+      "no": {
+       "750 dollars": "wrong-number",
+       "125 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The calendar says: “March to May: everything.”",
+      "a": "Too much at once will not get done",
+      "no": {
+       "March is a bad month for all repairs": "old-rule",
+       "Nothing, then it is over": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Flush the water heater” is on the list. You are 13.",
+      "a": "“For a professional: scalding water”",
+      "no": {
+       "Your own name, since it is only water": "does-too-much",
+       "“Skip it”": "waits-too-long"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Gutters are due. The ladder is in the shed, and the grown-ups are at work.",
+      "a": "Look from the ground and book it in the calendar",
+      "no": {
+       "Climb and clean one half, the other half tomorrow": "stays-in-danger",
+       "Ask a friend to hold the ladder": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The furnace filter was changed “some time ago”.",
+      "a": "Write the date on the new filter",
+      "no": {
+       "Buy ten at once": "more-is-better",
+       "Change it each day": "more-is-better"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A family rents. “So we need no plan.”",
+      "a": "Alarm tests, photos, notes to the landlord",
+      "no": {
+       "A new roof, saved up month by month by the family": "does-too-much",
+       "Nothing at all": "waits-too-long"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The list has 14 jobs. Three are dangers, four let water in, seven are looks.",
+      "a": "Half",
+      "no": {
+       "All 14, a list is a list": "too-careful",
+       "3 percent": "wrong-number"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A contractor offers 20 percent off if the work is done in January. The price is 850 dollars.",
+      "a": "680 dollars",
+      "no": {
+       "830 dollars": "wrong-number",
+       "170 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The paint job costs 600 dollars this year. Rot in the bare wood would cost 2,000 in three years.",
+      "a": "1,400 dollars more, and the painting too",
+      "no": {
+       "Nothing, because 3 years of waiting are free": "goes-by-price",
+       "600 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Dad says: “We did all jobs on the list, so nothing can break.”",
+      "a": "Less will break, but not nothing",
+      "no": {
+       "Right, that is what the list is for": "old-rule",
+       "Then we can throw the list away and stop saving": "waits-too-long"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two apps for reminders. One has 200 jobs built in. One is empty. Your home has no pool and no chimney.",
+      "a": "That the jobs fit your home",
+      "no": {
+       "That the app has the most stars and a nice picture": "goes-by-the-look",
+       "That it costs more": "goes-by-price"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A check of the dryer hose is due. The clothes stay damp since last week, and the machine gets hot.",
+      "a": "Today, and the dryer stays off",
+      "no": {
+       "The date in the calendar": "old-rule",
+       "The first day of spring, when all the cleaning is done": "waits-too-long"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The family puts 90 dollars a month aside.",
+      "a": "650 dollars",
+      "no": {
+       "1,080 dollars": "wrong-number",
+       "340 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Grandma wants the wobbly stair rail mended. It costs 120. The family had planned a garden bench for 120.",
+      "a": "Who can get hurt by waiting",
+      "no": {
+       "Who asked first": "old-rule",
+       "Which of the two things looks better on the photo": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Your plan has a job, a month and a price.",
+      "a": "Who does it",
+      "no": {
+       "How hard it is on a scale from 1 to 100": "does-not-know-it-yet",
+       "What color it is": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Last year's plan: 12 jobs, 9 done.",
+      "a": "Why were three left out?",
+      "no": {
+       "Who is to blame, and how do we punish them?": "does-not-know-it-yet",
+       "Can we plan 24?": "more-is-better"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "share-of-the-budget",
+   "can": "fund",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part"
+    ]
+   }
+  },
+  {
+   "id": "a-year-on-one-page",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "home": "a house, 60 years old; outdoor faucet, gutters, furnace; one ceiling ring",
+      "money": "200 dollars a month",
+      "key": "12 × 200 = 2,400. The ring comes first, in this month, by a roofer. Tap and furnace before the frost. At least a quarter, 600 dollars, stays for surprises"
+     },
+     {
+      "home": "a rented apartment with two alarms, a filter and a dripping faucet",
+      "money": "15 dollars a month",
+      "key": "12 × 15 = 180. Alarm test each month by you, from the floor. The filter as the lease says. The faucet goes to the landlord in writing this week and costs you nothing"
+     },
+     {
+      "home": "your own home, asked and not guessed",
+      "money": "ask a grown-up which sum you may use, or invent one",
+      "key": "the first box holds the alarm test and anything that is a danger. Each job has a person, and none of them gives you a ladder, a flame or hot water"
+     },
+     {
+      "home": "a small house, 5 years old, by the sea; storms in fall",
+      "money": "100 dollars a month",
+      "key": "12 × 100 = 1,200. All that wind can move is checked in late summer. The home is young, yet salt and storms wear it out faster than its age says"
+     }
+    ]
+   },
+   "materials": "a big sheet of paper, a pencil, a ruler; a calculator if you like",
+   "setup": "the home: {home} | the money: {money}",
+   "ask": "draw twelve boxes, one for each month | put in jobs by season, by months and what is already broken, not more than three in a box | write a person or a professional beside each job | add up the prices and compare with the money | write what you left out and why | compare: {key}",
+   "watch": [
+    {
+     "see": "If each job has a person",
+     "means": "Then somebody will miss it when it is not done.",
+     "next": "Hang the page where all can see it."
+    },
+    {
+     "see": "If spring is full and fall is empty",
+     "means": "Many first plans look like that.",
+     "next": "Move what does not need the season."
+    },
+    {
+     "see": "If the prices are guesses",
+     "means": "That is fine if it says so.",
+     "next": "Mark them and ask for one real price."
+    },
+    {
+     "see": "If all the money is planned",
+     "means": "A surprise finds nothing left.",
+     "next": "Take one job out and write why."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | jobs with ladders, power, gas, flames or hot water carry the name of a grown-up or a professional"
+  }
+ ],
+ "left_out": {
+  "doing the jobs": "on their own pages",
+  "doing it yourself or hiring": "in diy-vs-hire-professional"
+ },
+ "lines": {
+  "when": "A job in and around the home. What decides when it is done?",
+  "when.s": "it has to be ready before frost, heat, storms or falling leaves",
+  "when.m": "it comes around again after a fixed time, summer or winter",
+  "when.n": "nobody can know the date; it is due when you see, hear or smell something",
+  "when.w1": "before the first frost, or the pipe can burst",
+  "when.w2": "in fall, before everybody needs it",
+  "when.w3": "after the leaves are down and before the big rains",
+  "when.w4": "in spring, before the first hot week",
+  "when.w5": "frost has just done its work",
+  "when.w6": "before the first ice, while stores have it",
+  "when.w7": "frost splits a hose that is full",
+  "when.w8": "the wind has its season",
+  "when.w9": "bugs come with the warm nights",
+  "when.w10": "then the seal strips pay off for the whole winter",
+  "when.w11": "each month, from the floor with a broom handle; nobody climbs for it",
+  "when.w12": "each month, and change it when dirty or after about 3 months",
+  "when.w13": "about every 3 years, by a professional",
+  "when.w14": "after 10 years, by the date on the back; a grown-up does it",
+  "when.w15": "once a year, on a day you remember; a grown-up does it",
+  "when.w16": "each month",
+  "when.w17": "same day each month, and a leak shows",
+  "when.w18": "once a month, one glance",
+  "when.w19": "about once a year; the water can scald",
+  "when.w20": "once a year, on the same route",
+  "when.w21": "it drips",
+  "when.w22": "a ring has shown up on the ceiling",
+  "when.w23": "the water stands in it",
+  "when.w24": "the crack is there",
+  "when.w25": "it rubs at the top corner",
+  "when.w26": "dye from the tank shows up in the bowl",
+  "when.w27": "it gives under your foot",
+  "when.w28": "there are droppings behind the stove",
+  "when.w29": "a post leans after the storm",
+  "when.w30": "the clothes stay damp and it gets very hot; lint can burn",
+  "first.i1": "Which one comes first?",
+  "first.i1.why": "it can save lives tonight, and it is cheap",
+  "first.i2": "What speaks for the roof?",
+  "first.i2.why": "rank by what waiting does",
+  "first.i3": "How much is that for a month?",
+  "first.i3.why": "1 percent is 2,400 a year, and 2,400 / 12 = 200",
+  "first.i4": "Does the 1 percent guide fit both?",
+  "first.i4.why": "age, size and weather matter too; it is a start and no law",
+  "first.i5": "What does the 1 percent guide say now, and is that right?",
+  "first.i5.why": "the roof did not get bigger; so check the guide against your own list",
+  "first.i6": "What is missing?",
+  "first.i6.why": "six years of checks cost 900 as well; safety and comfort count too",
+  "first.i7": "What is missing?",
+  "first.i7.why": "a calendar makes trouble rarer, and it does not end it",
+  "first.i8": "What is left?",
+  "first.i8.why": "1,300 − 950 − 150 = 200",
+  "first.i9": "How much a month?",
+  "first.i9.why": "1,500 / 24 = 62.50",
+  "first.i10": "What is wrong?",
+  "first.i10.why": "spread what does not depend on spring",
+  "first.i11": "What do you write beside it?",
+  "first.i11.why": "water in the tank can burn skin in seconds",
+  "first.i12": "What do you do?",
+  "first.i12.why": "you can see from below if leaves hang over the edge",
+  "first.i13": "What one habit would help?",
+  "first.i13.why": "then anybody can see how old it is",
+  "first.i14": "What would still be on it?",
+  "first.i14.why": "the owner pays for the house, but you live in it",
+  "first.i15": "What share is urgent?",
+  "first.i15.why": "3 + 4 = 7, and 7 of 14 is half",
+  "first.i16": "What would you pay?",
+  "first.i16.why": "20 percent of 850 is 170, and 850 − 170 = 680",
+  "first.i17": "What does waiting cost, if the rot comes?",
+  "first.i17.why": "2,000 − 600 = 1,400; and the new wood wants paint as well",
+  "first.i18": "What is a fair answer?",
+  "first.i18.why": "storms and hidden faults are not on a list",
+  "first.i19": "What matters more than 200 jobs?",
+  "first.i19.why": "a list full of things you do not have gets ignored",
+  "first.i20": "Which date counts now?",
+  "first.i20.why": "a sign beats the calendar; lint can catch fire",
+  "first.i21": "How much is there after a year with a repair of 430?",
+  "first.i21.why": "12 × 90 = 1,080, and 1,080 − 430 = 650",
+  "first.i22": "What decides?",
+  "first.i22.why": "a rail holds a whole person, and a bench can wait",
+  "first.i23": "Which column makes it happen?",
+  "first.i23.why": "a job that belongs to all belongs to nobody",
+  "first.i24": "What is worth asking first?",
+  "first.i24.why": "too expensive, too hard, wrong month: the reason makes the next plan better"
+ },
+ "sources": [
+  "https://extension.usu.edu/ (1 percent a year as a rough guide)",
+  "https://nachi.org/life-expectancy.htm",
+  "https://www.usfa.fema.gov/ (alarms: test monthly, replace after 10 years; from SAFETY-FACTS.md)",
+  "https://www.epa.gov/septic (every 3 years; from memory, please check)",
+  "https://www.epa.gov/septic/how-care-your-septic-system (opened: inspected at least every three years)",
+  "https://www.syfire.gov.uk/smoke-alarms (summary only: broom handle for the test button)"
+ ]
+}

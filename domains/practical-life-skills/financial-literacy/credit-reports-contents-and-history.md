@@ -22,59 +22,90 @@ status: validated
 # Credit Reports: Contents, History, and Interpretation
 
 ## Core Idea
-Credit reports are detailed records of your borrowing and payment history compiled by credit bureaus. They contain account information (types, balances, payment status), payment history, inquiries, and public records. Understanding what's in your report helps you identify errors, recognize factors affecting creditworthiness, and plan credit-building strategies.
+A credit report is a list of how a person has borrowed and paid back. In the United States three companies, called credit bureaus, keep such lists. Lenders, landlords and some employers may look at it. It can hold mistakes, and each person may have them corrected for free. It shows payments, not what somebody is worth.
 
 ## How It's Best Learned
-Obtain and review your actual credit report from all three bureaus (Equifax, Experian, TransUnion). Identify each section and understand what information appears there.
+1. Draw an invented report: who, accounts, payments, who has looked.
+2. Fill it in for an invented person.
+3. Hide two errors: a closing date before the opening date, a loan listed twice.
+4. Let a partner find them. Alone, look again the next day.
+5. Sort looks: hard, if the person has asked for credit. Soft, if not.
+6. Write a short dispute with one proof.
+
+If you are stuck: Check each line for three things: is it this person? are the dates possible? do the sums fit?
+Use invented reports only; a real one is private.
 
 ## Common Misconceptions
-Credit reports show credit scores (they don't; scores are derived from report information). Checking your own report hurts your credit (soft inquiries have no impact).
+- “The report is the score.” The report is the list, the score a number made from it.
+- “Looking at your own report hurts.” It does not.
+- “All three bureaus say the same.” They can differ.
+- “Income stands in it.” It does not.
+- “A late payment shows a careless person.” It shows a date, not a reason.
+- “Somebody can erase true marks for money.” Nobody can.
 
 ## Questions
 
 ```yaml
-- question: "You log into a free credit monitoring site and pull up your credit report. What will you find there?"
+- question: "What stands in a US credit report?"
   type: multiple-choice
   options:
-    - "Your credit score, along with a detailed breakdown of the factors affecting it"
-    - "Your borrowing and repayment history, account details, and inquiries — but not your credit score"
-    - "A single consolidated report combining data from all three bureaus"
-    - "Only accounts currently open; closed accounts are removed when you pay them off"
+    - "the wage and the savings"
+    - "loans, cards and how they were paid"
+    - "what was bought in shops"
+    - "one score that all lenders must use"
   answer: 1
-  explanation: "Credit reports and credit scores are different products. A credit report is the raw data: account history, balances, payment status month by month, inquiries, and public records. A credit score is a number derived from that data by a separate algorithm (like FICO or VantageScore) — it does not appear on the report itself. Many monitoring sites show you both, but they are separate. Additionally, the three bureaus compile independent reports, so there is no single consolidated version, and closed accounts typically remain on reports for several years."
+  explanation: "It is a record of borrowing. Income, savings and shopping are not in it, and a score is worked out separately."
 
-- question: "A lender reviews your credit report when you apply for a car loan. A few months later, your employer checks your credit as part of a background check. Which of these will lower your credit score?"
+- question: "Raul asks for a car loan, and the lender looks. A year later his employer looks. What can lower his score a little?"
   type: multiple-choice
   options:
-    - "Both will lower your score — any third-party access to your report is a hard inquiry"
-    - "Only the lender's pull will lower your score — it is a hard inquiry; the employer's check is a soft inquiry with no score impact"
-    - "Only the employer's check will lower your score — employment checks are more invasive than lending checks"
-    - "Neither will lower your score — inquiries have been removed from credit scoring models"
-  answer: 1
-  explanation: "Hard inquiries (when a lender pulls your report to make a credit decision) can temporarily lower your score slightly because they signal potential new debt. Soft inquiries (when you check your own report, an employer does a background check, or a lender pre-screens you for an offer) are visible only on your own copy and have zero impact on your score. The distinction matters practically: you can freely check your own report without any credit cost."
+    - "both looks"
+    - "only the employer"
+    - "neither of them"
+    - "only the lender"
+  answer: 3
+  explanation: "He asked for credit, so it is a hard inquiry. The employer's look is a soft one."
 
-- question: "Checking your own credit report is a hard inquiry that temporarily lowers your credit score."
+- question: "Looking at your own credit report lowers your score."
   type: true-false
   answer: false
-  explanation: "Checking your own report is a soft inquiry — it has no impact on your credit score whatsoever. This misconception leads many people to avoid reviewing their reports, which is counterproductive. Regular review is recommended because reports frequently contain errors (wrong balances, accounts belonging to someone else, payments marked late incorrectly). Catching and disputing errors can actually improve your score, so there is no reason to avoid checking your own report."
+  explanation: "It is a soft inquiry. In the United States you can look for free every week at AnnualCreditReport.com (2026)."
 
-- question: "Your credit report at Equifax, Experian, and TransUnion may contain different information about the same accounts."
+- question: "The reports of the three bureaus can differ."
   type: true-false
   answer: true
-  explanation: "The three bureaus compile their reports independently and receive data from different (though often overlapping) sets of lenders. Not all lenders report to all three bureaus, timing of updates may differ, and data entry errors can vary. This is why it is recommended to check all three reports rather than just one — an error on one bureau's report won't appear on the others, and a missing account on one bureau won't show up in an aggregate."
+  explanation: "Each keeps its own list, and not each lender reports to all three."
 
-- question: "What is the difference between a credit report and a credit score, and why do people often confuse them?"
+- question: "What is the difference between a credit report and a credit score?"
   type: short-answer
-  answer: "A credit report is the underlying record: a detailed account of your borrowing and repayment history, compiled by the credit bureaus. A credit score is a number — typically 300 to 850 — calculated by applying a scoring algorithm (like FICO) to the data in your report. The report is the raw data; the score is a derived summary. They are confused because both relate to creditworthiness and are often discussed together, but they are produced by different organizations and serve different purposes: the report provides evidence, the score provides a quick decision-making shorthand."
-  explanation: "The practical implication: you can access your reports for free, dispute errors on them, and improve them directly. The score is a downstream consequence — improve the report data and the score follows. Focusing only on 'checking your score' without looking at the underlying report means missing errors and opportunities that directly affect what you can do about your credit."
+  answer: "The report is the list of loans and payments; the score is a number worked out from it."
+  explanation: "There are several scores, so two sites can show different numbers on one day."
 ```
 
 ## Explainer
 
-A **credit report** is a detailed financial biography compiled by **credit bureaus** — private companies (Equifax, Experian, and TransUnion) that collect and sell information about how people borrow and repay money. Lenders, landlords, and employers use these reports to judge how reliably you handle debt. Because the bureaus compile reports independently and receive data from different sources, your three reports are not always identical — the same account might appear on all three or only one, and the details can differ slightly.
+Vera wants to rent an apartment. The landlord asks to see a credit report. She wonders what is in it.
 
-The report is organized into five main sections. **Personal information** identifies you: your name, Social Security number, current and past addresses, and employment history — none of which directly affect lending decisions but matter for identity verification. **Account information** (also called "tradelines") is the most substantial section: every credit card, loan, and line of credit that has ever been reported on you, including the date opened, credit limit or original loan amount, current balance, and payment history month by month. **Credit inquiries** tracks who has pulled your report and when. **Public records** captures court-ordered financial events like bankruptcies. **Collections** lists debts that were sold to collection agencies after you stopped paying.
+A credit report is a list. It shows who you are and which cards and loans you have had. It shows each limit, what is owed, and whether payments came on time. It also shows who has asked to see it.
 
-The critical distinction is between **hard inquiries** and **soft inquiries**. When you apply for new credit and a lender pulls your report to make a lending decision, that is a hard inquiry — it appears on your report and can slightly lower your credit score for a short time because it signals you may be taking on new debt. When you check your own report, or when a lender pre-screens you for an offer, that is a soft inquiry — it appears only on your own copy of the report and has zero impact on your score. Checking your own credit is always safe and is actually recommended.
+In the United States three companies keep such lists: Equifax, Experian and TransUnion. They are called credit bureaus, and their lists can differ.
 
-Because credit reports contain errors — wrong balances, accounts that belong to someone else, payments incorrectly marked late — reviewing all three of your reports annually is important practical hygiene. You are entitled to one free report per bureau per year through the official government-authorized site. When you spot an error, you can formally dispute it with the bureau in writing, and they are legally required to investigate. Correcting errors can meaningfully improve your credit score, which affects the interest rates you qualify for on mortgages, car loans, and credit cards.
+Your wage is not there. Your savings are not there, and neither is what you buy. The score is not there either. A score is a number worked out from the list, and there are several.
+
+Vera is invented. Here is what she reads:
+
+- A card: limit 2,000, owed 300. That is 15%.
+- A loan for a bike: 900, paid off in 2025.
+- A payment for March 2026: 30 days late.
+
+The last line is a surprise. A bank statement shows that the money left on March 2 and arrived on time.
+
+So she writes to the bureau. The letter says which account, what is wrong and how she knows it. A copy of the statement goes with it. The bureau has to look into it, and this costs nothing.
+
+Had the mark been true, it could have stayed for up to seven years. A bankruptcy can stay up to ten years.
+
+May she look often? Yes. Your own look changes nothing. Only when you ask for new credit and a lender looks can the score fall a little.
+
+In the United States the reports are free once a week at AnnualCreditReport.com, as of 2026.
+
+Remember one thing when you read such a list. It shows dates and sums. It does not say why somebody paid late, and it says nothing about how good a person is.

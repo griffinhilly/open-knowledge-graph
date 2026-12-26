@@ -1,0 +1,807 @@
+{
+ "topic": "ingredient-selection-freshness",
+ "learner": "self",
+ "understand": {
+  "quality": "looks, feel and smell tell how fresh and tasty food is",
+  "safety": "they do not show whether food is safe: germs that make people ill often give no sign",
+  "cold": "for meat, fish, eggs, milk and cut food count: cold case, whole pack, date, time out of the cold, cooking to a safe temperature",
+  "signs": "leaf crisp, bean snaps, carrot firm, citrus heavy for its size, ripe melon or peach smells of itself",
+  "color": "color can fool: beef browns in air, some packs keep it red, and some fruit is ripe while green",
+  "small": "a small mark on whole fruit is cut away; mold on soft food, a bad smell or a broken pack means leave it",
+  "shop": "use eyes first; press gently or not at all; bag raw meat apart from food that is eaten raw"
+ },
+ "can": {
+  "sign": {
+   "claim": "explain",
+   "does": "says whether a sign tells about quality, safety or nothing"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "chooses in the shop and gives the reason"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "plans a way through the shop that keeps cold food cold"
+  },
+  "test": {
+   "claim": "produce",
+   "does": "compares two pieces of one food fairly"
+  }
+ },
+ "errors": {
+  "nose-as-safety-test": {
+   "looks": "takes a good look or smell as proof that food is safe",
+   "suggests": "bad food often smells, so the reverse seems true",
+   "next": "ask: what does the thermometer or the clock say?"
+  },
+  "color-tells-all": {
+   "looks": "decides by color alone",
+   "suggests": "color is what one sees first",
+   "next": "find a second sign"
+  },
+  "perfect-looks-only": {
+   "looks": "leaves food because of its shape or a small mark",
+   "suggests": "shops show even, shiny food",
+   "next": "ask: does it change the taste or only the looks?"
+  },
+  "date-only": {
+   "looks": "looks at the printed date and at nothing else",
+   "suggests": "a number looks exact",
+   "next": "ask: what kind of food, and how was it kept?"
+  },
+  "squeezes-it": {
+   "looks": "tests by pressing hard",
+   "suggests": "softness is a sign",
+   "next": "the next person finds the bruise; look and smell first"
+  },
+  "mixes-up-the-sign": {
+   "looks": "reads the sign the wrong way",
+   "suggests": "signs differ from food to food",
+   "next": "say what the plant has lost: water, or firmness"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-sign-tell",
+   "can": "sign",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sign",
+    "groups": {
+     "q": "how good it will be to eat",
+     "s": "whether it was kept or cooked safely",
+     "n": "little: it can mislead you"
+    },
+    "items": [
+     {
+      "t": "The lettuce leaves are crisp.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The green bean snaps cleanly.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The orange is heavy for its size.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The peach smells strongly of peach.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The carrot bends like rubber.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The mushrooms look wrinkled and dry.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The broccoli buds are tight and green.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The apple feels mealy when you bite it.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The corn silk is moist, not black and dry.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The herbs have started to flower and droop.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The avocado gives a little near the stem.",
+      "g": "q",
+      "e": {
+       "s": "nose-as-safety-test",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The chicken lies in a case at 38°F.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The milk stood on the counter for four hours.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The seal on the yogurt cup is broken.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The thermometer in the burger reads 160°F.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The eggs are sold from a warm shelf in the US.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The can bulges at the lid.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The cut melon lies on ice.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The fish pack leaks onto the salad beside it.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The frozen peas have been soft and wet on the way home for five hours.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The chicken reads 165°F in the thickest part.",
+      "g": "s",
+      "e": {
+       "q": "mixes-up-the-sign",
+       "n": "mixes-up-the-sign"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The beef is brown on the outside of the pack.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The raw chicken has no smell at all.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The cucumber is a little curved.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The apple shines.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The potato has soil on it.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The minced meat is bright red.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The orange has green patches on the skin.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The burger is brown all the way through.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The carrots come with their leaves on.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The pack says “farm fresh”.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The egg shell is brown, not white.",
+      "g": "n",
+      "e": {
+       "q": "color-tells-all",
+       "s": "nose-as-safety-test"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-the-shop",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shop",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two heads of lettuce. One is crisp. The other droops, but its date is three days later.",
+      "a": "the crisp one",
+      "no": {
+       "the one with the later date": "date-only",
+       "equal, lettuce is lettuce": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two packs of chicken look alike. One is a day past its date and the other is in date.",
+      "a": "the one in date",
+      "no": {
+       "the one that smells less": "nose-as-safety-test",
+       "the pinker one": "color-tells-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A cook says: “I sniffed the leftover rice. It is fine.” It stood out all night.",
+      "a": "smell cannot show the poison",
+      "no": {
+       "rice must be sniffed twice": "nose-as-safety-test",
+       "rice never goes bad": "nose-as-safety-test"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Three limes: one light, one heavy, one very shiny. All are the same size.",
+      "a": "the heavy one",
+      "no": {
+       "the shiny one": "color-tells-all",
+       "the light one": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Peaches for today. One is hard, one smells sweet and gives a little, one has a wet brown spot.",
+      "a": "the one that smells sweet",
+      "no": {
+       "the hard one": "mixes-up-the-sign",
+       "the one with the wet spot": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Peaches for a picnic in four days.",
+      "a": "firm ones, to ripen at home",
+      "no": {
+       "very soft ones": "mixes-up-the-sign",
+       "the reddest ones": "color-tells-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A shopper presses ten avocados hard with the thumb.",
+      "a": "each gets a bruise",
+      "no": {
+       "pressing makes them sour": "squeezes-it",
+       "none, it is the only test": "squeezes-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "An apple has a small scar on its skin. The rest is firm.",
+      "a": "take it; it is only skin deep",
+      "no": {
+       "leave it, marks mean germs": "perfect-looks-only",
+       "peel all the apples": "perfect-looks-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A box of strawberries. Two berries at the bottom wear gray fur.",
+      "a": "take another box",
+      "no": {
+       "take it and pick the two out": "mixes-up-the-sign",
+       "take it, mold is only outside": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Beef in an open tray is bright red. Beef in a tight pack is purple-brown.",
+      "a": "only how much air it got",
+      "no": {
+       "that the red one is safe": "color-tells-all",
+       "that the brown one is bad": "color-tells-all"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A shopper has cheese, frozen peas, rice and apples on the list. The bus home takes an hour.",
+      "a": "cheese and peas",
+      "no": {
+       "rice and apples": "mixes-up-the-sign",
+       "the heaviest things": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Raw chicken and salad go into one shopping bag.",
+      "a": "a bag of its own for the chicken",
+      "no": {
+       "the salad goes underneath": "mixes-up-the-sign",
+       "nothing, both are wrapped": "nose-as-safety-test"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two bags of spinach. One is dry inside, the other has a green puddle at the bottom.",
+      "a": "the dry one",
+      "no": {
+       "the one with the puddle": "mixes-up-the-sign",
+       "the one that is fuller": "perfect-looks-only"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A friend says: “This melon does not smell of anything, so it is fresh.”",
+      "a": "it may not be ripe yet",
+      "no": {
+       "it is safer than others": "nose-as-safety-test",
+       "it is too old": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Eggs: one shell in the box is cracked.",
+      "a": "take another box",
+      "no": {
+       "use the cracked one first": "mixes-up-the-sign",
+       "tape the crack": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Carrots, limp but clean, with no slime. Dinner is vegetable soup.",
+      "a": "fine in the soup",
+      "no": {
+       "throw them out": "perfect-looks-only",
+       "they are unsafe when limp": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Salad leaves with brown slime and a sour smell.",
+      "a": "throw them out",
+      "no": {
+       "wash them longer": "mixes-up-the-sign",
+       "cook them, then they are fine": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Fish at the counter. It smells sharp, like cleaning spray.",
+      "a": "choose something else",
+      "no": {
+       "ask for the inside piece": "mixes-up-the-sign",
+       "buy it and use lemon": "nose-as-safety-test"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The fish has no bad smell. Mom asks if it is safe to eat raw, then.",
+      "a": "no smell is no proof",
+      "no": {
+       "yes, fresh means safe": "nose-as-safety-test",
+       "yes, if the color is bright": "color-tells-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Potatoes: one has turned green, with long sprouts.",
+      "a": "throw it away",
+      "no": {
+       "it is a fresh, young one": "color-tells-all",
+       "boil it longer": "mixes-up-the-sign"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A cook has tasted a bit of the raw ground meat, “to check it”.",
+      "a": "pack, date and cold",
+      "no": {
+       "a smaller taste": "nose-as-safety-test",
+       "a long smell": "nose-as-safety-test"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Tomatoes for salad. One is pale and hard. One is red, smells of tomato and gives a little.",
+      "a": "the red one with the smell",
+      "no": {
+       "the pale one, it is newer": "mixes-up-the-sign",
+       "the one with the best shape": "perfect-looks-only"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Milk smells sour two days before its date.",
+      "a": "do not drink it",
+      "no": {
+       "drink it, the date is right": "date-only",
+       "drink it if it is cold now": "date-only"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A shopper cannot see well. How can they choose bell peppers?",
+      "a": "firm and heavy in the hand",
+      "no": {
+       "a stronger red": "color-tells-all",
+       "a deeper dent": "squeezes-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-food-two-pieces",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "food": "two carrots",
+      "look": "bend, tip, color, smell"
+     },
+     {
+      "food": "two apples",
+      "look": "weight in the hand, skin, stem, smell"
+     },
+     {
+      "food": "two onions",
+      "look": "firm all over, dry skin, no green shoot"
+     },
+     {
+      "food": "two lemons or oranges",
+      "look": "weight for the size, skin, smell"
+     }
+    ]
+   },
+   "materials": "{food} from home, whole; paper and pencil",
+   "setup": "nothing is cut and nothing is tasted | wash your hands first and afterward",
+   "ask": "write down four signs before you touch them: {look} | go through them one by one and give each piece a mark: fresher, older, cannot tell | which sign was the clearest? | which one could fool you? | what could the older piece still be good for? | then write one sentence that is about quality, and one about safety that your eyes cannot answer",
+   "watch": [
+    {
+     "see": "when both look the same",
+     "means": "that is a result too",
+     "next": "compare the weight for the size"
+    },
+    {
+     "see": "when you decide before you look",
+     "means": "the first glance pulls you",
+     "next": "fill in the four signs, then decide"
+    },
+    {
+     "see": "when you want to throw the older one out",
+     "means": "limp is not the same as bad",
+     "next": "think of soup"
+    },
+    {
+     "see": "when you write: it smells fine, so it is safe",
+     "means": "that is the most common trap",
+     "next": "ask what germs smell of"
+    }
+   ],
+   "safety": "whole vegetables and fruit only, no meat, fish, eggs or milk | no knife | wash them before anybody eats them"
+  },
+  {
+   "id": "the-way-through-the-shop",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "list": "milk, rice, chicken, bananas, frozen peas, bread",
+      "way": "rice, bread, bananas; then milk; then peas; chicken last, in its own bag"
+     },
+     {
+      "list": "eggs, potatoes, yogurt, canned beans, spinach",
+      "way": "canned beans and potatoes; spinach; then eggs and yogurt"
+     },
+     {
+      "list": "fish, apples, cheese, noodles, lettuce, ice cream",
+      "way": "noodles, apples, lettuce; cheese; ice cream; fish last, in its own bag"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the list: {list}",
+   "ask": "draw the shop with six stops and find the way | rules: dry things first, cold things late, heavy below soft, raw meat or fish apart | one good way: {way} | the bus is late: it will take 90 minutes and it is 95°F outside. What do you change? | write the rule for a friend in two sentences",
+   "watch": [
+    {
+     "see": "when bread lies under the potatoes",
+     "means": "weight was forgotten",
+     "next": "draw the bag as well as the way"
+    },
+    {
+     "see": "when the cold food waits for two buses",
+     "means": "above 90°F one hour is the limit",
+     "next": "a cool bag with ice packs, or buy it another day"
+    },
+    {
+     "see": "when your way is different but keeps the rules",
+     "means": "there are several good ways",
+     "next": "compare how many steps each needs"
+    }
+   ],
+   "safety": "a plan on paper"
+  }
+ ],
+ "left_out": {
+  "price, season, frozen or fresh": "ingredient-quality-selection",
+  "cold storage in full": "food-safety-storage-and-handling",
+  "signs for younger readers": "vegetables-fruits-freshness-and-selection"
+ },
+ "sources": [
+  "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling",
+  "https://www.cdc.gov/food-safety/prevention/index.html",
+  "https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-know-about-egg-safety",
+  "https://www.poison.org/articles/are-green-potatoes-safe-to-eat-191"
+ ],
+ "lines": {
+  "sign": "what does this sign tell you most about?",
+  "sign.q": "it shows how much water, crispness or ripeness is there",
+  "sign.s": "it is about cold, time, heat or a closed pack, which decide whether germs can grow",
+  "sign.n": "it says nothing sure about taste or safety",
+  "sign.r1": "they are full of water",
+  "sign.r2": "a limp one has lost water",
+  "sign.r3": "it is full of juice",
+  "sign.r4": "smell and flavor grow as it ripens",
+  "sign.r5": "it has dried out; it is dull raw, and fine in a soup",
+  "sign.r6": "they have lost water",
+  "sign.r7": "yellow, open buds taste stronger and older",
+  "sign.r8": "it has been stored for long",
+  "sign.r9": "it was picked not long ago",
+  "sign.r10": "the leaves are past their best",
+  "sign.r11": "it is soft enough to eat",
+  "sign.r12": "40°F or below slows germs down",
+  "sign.r13": "2 hours is the limit, 1 when it is hotter than 90°F",
+  "sign.r14": "nobody knows what got in",
+  "sign.r15": "that is the safe heat for ground beef",
+  "sign.r16": "there, buy eggs only from a cold case",
+  "sign.r17": "gas inside is a danger sign: never open or taste it",
+  "sign.r18": "cut fruit has to be kept cold",
+  "sign.r19": "raw juice carries germs to food that is eaten raw",
+  "sign.r20": "they were out of the cold too long",
+  "sign.r21": "that is the safe heat for poultry",
+  "sign.r22": "air browns beef; this alone does not show that it is spoiled",
+  "sign.r23": "germs often have no smell, so it proves nothing",
+  "sign.r24": "shape does not change the taste",
+  "sign.r25": "it may only be waxed or rubbed",
+  "sign.r26": "soil washes off",
+  "sign.r27": "some packs keep meat red",
+  "sign.r28": "the skin of ripe oranges can be green",
+  "sign.r29": "color does not show safe heat; a thermometer does",
+  "sign.r30": "pretty, but the root may be old or new",
+  "sign.r31": "an ad word with no fixed meaning",
+  "sign.r32": "the color depends on the kind of hen",
+  "shop.i1": "which will be better tonight?",
+  "shop.i1.why": "for whole raw leaves, crispness shows how fresh they are now",
+  "shop.i2": "which one?",
+  "shop.i2.why": "for raw meat, date and cold count; looks and smell do not show germs",
+  "shop.i3": "what is wrong?",
+  "shop.i3.why": "it was out far longer than 2 hours: throw it out",
+  "shop.i4": "which has the most juice?",
+  "shop.i4.why": "juice has weight",
+  "shop.i5": "which one?",
+  "shop.i5.why": "smell and a little give mean ripe; wet and brown means rot",
+  "shop.i6": "which are the better buy?",
+  "shop.i6.why": "peaches go on ripening after they are picked",
+  "shop.i7": "what is the trouble?",
+  "shop.i7.why": "a gentle touch near the stem is enough; or choose by the time you need it",
+  "shop.i8": "what do you do?",
+  "shop.i8.why": "a healed scar is part of growing outdoors",
+  "shop.i9": "what do you do?",
+  "shop.i9.why": "in soft fruit mold goes deeper than you see and spreads to its neighbors",
+  "shop.i10": "what does the color prove?",
+  "shop.i10.why": "air first reddens beef, and later browns it",
+  "shop.i11": "what goes into the cart last?",
+  "shop.i11.why": "cold food should be out of the cold for as short a time as possible",
+  "shop.i12": "what should change?",
+  "shop.i12.why": "raw juice can leak, and the salad is not cooked",
+  "shop.i13": "which one?",
+  "shop.i13.why": "the puddle is juice of leaves that have broken down",
+  "shop.i14": "what is the better reading?",
+  "shop.i14.why": "a ripe cantaloupe smells sweet at the stem end",
+  "shop.i15": "what do you do?",
+  "shop.i15.why": "germs can get in through a crack",
+  "shop.i16": "what about them?",
+  "shop.i16.why": "they have lost water; the soup gives it back",
+  "shop.i17": "what about them?",
+  "shop.i17.why": "they are rotting",
+  "shop.i18": "what do you do?",
+  "shop.i18.why": "a sharp smell means that it is breaking down",
+  "shop.i19": "what fits?",
+  "shop.i19.why": "cook it to 145°F; smell can show that fish is bad, never that it is safe",
+  "shop.i20": "what about it?",
+  "shop.i20.why": "green and sprouting potatoes hold a poison that cooking does not remove",
+  "shop.i21": "what is the better check?",
+  "shop.i21.why": "raw ground meat can carry germs without any taste",
+  "shop.i22": "which one?",
+  "shop.i22.why": "three signs together beat one",
+  "shop.i23": "what do you do?",
+  "shop.i23.why": "a bad smell always counts, whatever the date; it may have been warm on the way",
+  "shop.i24": "which sign helps?",
+  "shop.i24.why": "weight and firmness are signs for the hand"
+ }
+}

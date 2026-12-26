@@ -1,0 +1,1165 @@
+{
+ "topic": "verse-chorus-bridge-form",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: form, section, verse, chorus, bridge, pre-chorus, AABA",
+  "test": "two questions sort most sections: does the tune come back, do the words come back?",
+  "verse": "verse: same tune, new words",
+  "chorus": "chorus: same tune, mostly the same words",
+  "bridge": "bridge: a new tune, usually once, usually in the second half",
+  "free": "many songs have no bridge, or no chorus; AABA songs call their B part the bridge",
+  "dispute": "people sometimes label the same song differently; say what you go by"
+ },
+ "can": {
+  "map": {
+   "claim": "recognize",
+   "does": "reads a map of tunes and words and names the sections"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "decides from a clue, or says that it does not decide"
+  },
+  "count": {
+   "claim": "produce",
+   "does": "works out parts, bars and seconds"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes a bridge or maps a song"
+  }
+ },
+ "errors": {
+  "takes-any-late-part-for-a-bridge": {
+   "looks": "calls a late verse or chorus a bridge",
+   "suggests": "may think that the bridge is simply the part near the end",
+   "next": "a bridge has a tune that you have not met before"
+  },
+  "mixes-up-the-sections": {
+   "looks": "takes one section for another",
+   "suggests": "may go by the place in the song only",
+   "next": "ask: does the tune come back? do the words come back?"
+  },
+  "reads-too-much-into-it": {
+   "looks": "decides although the sentence fits several sections",
+   "suggests": "may think of one song",
+   "next": "find a second section that fits too"
+  },
+  "counts-one-section-wrong": {
+   "looks": "counts a section too many or too few",
+   "suggests": "may have skipped a repeat",
+   "next": "write the letters in a row and cross out each one as you add it"
+  },
+  "half-or-double": {
+   "looks": "is off by a factor of two",
+   "suggests": "may have counted a part twice, or only half of the song",
+   "next": "check with one section first, then with all"
+  },
+  "one-off": {
+   "looks": "is off by a small number",
+   "suggests": "may have lost count",
+   "next": "write the numbers down and work it out again"
+  },
+  "forgets-to-divide": {
+   "looks": "stops one step early and gives a number from the way there",
+   "suggests": "may have stopped one step early",
+   "next": "read again what is asked, then look for the step that is left"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-song-map",
+   "can": "map",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "map",
+    "items": [
+     {
+      "id": "i1",
+      "a": "red",
+      "no": {
+       "green": "mixes-up-the-sections",
+       "blue": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: red, text 1 / green, text 2 / red, text 3 / green, text 2 / blue, text 4 / green, text 2"
+     },
+     {
+      "id": "i2",
+      "a": "blue",
+      "no": {
+       "gold": "mixes-up-the-sections",
+       "green": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A deaf fan maps a song, one color for each tune: blue, text 1 / gold, text 2 / blue, text 3 / gold, text 2 / green, text 4 / gold, text 2"
+     },
+     {
+      "id": "i3",
+      "a": "pink",
+      "no": {
+       "gray": "mixes-up-the-sections",
+       "red": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: gray, text 1 / pink, text 2 / gray, text 3 / pink, text 2 / red, text 4 / pink, text 2"
+     },
+     {
+      "id": "i4",
+      "a": "pink",
+      "no": {
+       "blue": "mixes-up-the-sections",
+       "green": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: blue, text 1 / pink, text 2 / blue, text 3 / pink, text 2 / green, text 4 / pink, text 2"
+     },
+     {
+      "id": "i5",
+      "a": "red",
+      "no": {
+       "gray": "takes-any-late-part-for-a-bridge",
+       "gold": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: gray, text 1 / gold, text 2 / gray, text 3 / gold, text 2 / red, text 4 / gold, text 2"
+     },
+     {
+      "id": "i6",
+      "a": "gray",
+      "no": {
+       "red": "takes-any-late-part-for-a-bridge",
+       "pink": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A dancer maps a song, one color for each tune: red, text 1 / pink, text 2 / red, text 3 / pink, text 2 / gray, text 4 / pink, text 2"
+     },
+     {
+      "id": "i7",
+      "a": "gray",
+      "no": {
+       "blue": "mixes-up-the-sections",
+       "red": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: gray, text 1 / gray, text 2 / blue, text 3 / gray, text 4 / blue, text 3 / red, text 5 / blue, text 3"
+     },
+     {
+      "id": "i8",
+      "a": "gold",
+      "no": {
+       "pink": "mixes-up-the-sections",
+       "gray": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: gold, text 1 / gold, text 2 / pink, text 3 / gold, text 4 / pink, text 3 / gray, text 5 / pink, text 3"
+     },
+     {
+      "id": "i9",
+      "a": "pink",
+      "no": {
+       "gray": "mixes-up-the-sections",
+       "gold": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: gray, text 1 / gray, text 2 / pink, text 3 / gray, text 4 / pink, text 3 / gold, text 5 / pink, text 3"
+     },
+     {
+      "id": "i10",
+      "a": "green",
+      "no": {
+       "gray": "mixes-up-the-sections",
+       "red": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A drummer maps a song, one color for each tune: gray, text 1 / gray, text 2 / green, text 3 / gray, text 4 / green, text 3 / red, text 5 / green, text 3"
+     },
+     {
+      "id": "i11",
+      "a": "blue",
+      "no": {
+       "pink": "takes-any-late-part-for-a-bridge",
+       "green": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: pink, text 1 / pink, text 2 / green, text 3 / pink, text 4 / green, text 3 / blue, text 5 / green, text 3"
+     },
+     {
+      "id": "i12",
+      "a": "gold",
+      "no": {
+       "green": "takes-any-late-part-for-a-bridge",
+       "blue": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: green, text 1 / green, text 2 / blue, text 3 / green, text 4 / blue, text 3 / gold, text 5 / blue, text 3"
+     },
+     {
+      "id": "i13",
+      "a": "gold",
+      "no": {
+       "green": "mixes-up-the-sections",
+       "pink": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: green, text 1 / gold, text 2 / green, text 1 / gold, text 3 / pink, text 4 / green, text 1"
+     },
+     {
+      "id": "i14",
+      "a": "green",
+      "no": {
+       "red": "mixes-up-the-sections",
+       "gold": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A fan maps a song, one color for each tune: red, text 1 / green, text 2 / red, text 1 / green, text 3 / gold, text 4 / red, text 1"
+     },
+     {
+      "id": "i15",
+      "a": "pink",
+      "no": {
+       "gray": "mixes-up-the-sections",
+       "gold": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: pink, text 1 / gray, text 2 / pink, text 1 / gray, text 3 / gold, text 4 / pink, text 1"
+     },
+     {
+      "id": "i16",
+      "a": "gray",
+      "no": {
+       "pink": "mixes-up-the-sections",
+       "red": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: gray, text 1 / pink, text 2 / gray, text 1 / pink, text 3 / red, text 4 / gray, text 1"
+     },
+     {
+      "id": "i17",
+      "a": "gold",
+      "no": {
+       "gray": "takes-any-late-part-for-a-bridge",
+       "green": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: green, text 1 / gray, text 2 / green, text 1 / gray, text 3 / gold, text 4 / green, text 1"
+     },
+     {
+      "id": "i18",
+      "a": "red",
+      "no": {
+       "pink": "takes-any-late-part-for-a-bridge",
+       "gray": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A deaf musician maps a song, one color for each tune: gray, text 1 / pink, text 2 / gray, text 1 / pink, text 3 / red, text 4 / gray, text 1"
+     },
+     {
+      "id": "i19",
+      "a": "green",
+      "no": {
+       "red": "mixes-up-the-sections",
+       "pink": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: green, text 1 / red, text 2 / green, text 3 / red, text 2 / pink, text 4 / green, text 5 / red, text 2"
+     },
+     {
+      "id": "i20",
+      "a": "pink",
+      "no": {
+       "green": "mixes-up-the-sections",
+       "gold": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: pink, text 1 / green, text 2 / pink, text 3 / green, text 2 / gold, text 4 / pink, text 5 / green, text 2"
+     },
+     {
+      "id": "i21",
+      "a": "gray",
+      "no": {
+       "green": "mixes-up-the-sections",
+       "red": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: green, text 1 / gray, text 2 / green, text 3 / gray, text 2 / red, text 4 / green, text 5 / gray, text 2"
+     },
+     {
+      "id": "i22",
+      "a": "pink",
+      "no": {
+       "gold": "mixes-up-the-sections",
+       "red": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A film maker maps a song, one color for each tune: gold, text 1 / pink, text 2 / gold, text 3 / pink, text 2 / red, text 4 / gold, text 5 / pink, text 2"
+     },
+     {
+      "id": "i23",
+      "a": "gray",
+      "no": {
+       "blue": "takes-any-late-part-for-a-bridge",
+       "gold": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: blue, text 1 / gold, text 2 / blue, text 3 / gold, text 2 / gray, text 4 / blue, text 5 / gold, text 2"
+     },
+     {
+      "id": "i24",
+      "a": "gold",
+      "no": {
+       "pink": "takes-any-late-part-for-a-bridge",
+       "blue": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: pink, text 1 / blue, text 2 / pink, text 3 / blue, text 2 / gold, text 4 / pink, text 5 / blue, text 2"
+     },
+     {
+      "id": "i25",
+      "a": "red",
+      "no": {
+       "pink": "mixes-up-the-sections",
+       "gold": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: red, text 1 / pink, text 2 / gold, text 3 / red, text 4 / pink, text 2"
+     },
+     {
+      "id": "i26",
+      "a": "gold",
+      "no": {
+       "pink": "mixes-up-the-sections",
+       "red": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A teacher maps a song, one color for each tune: gold, text 1 / pink, text 2 / red, text 3 / gold, text 4 / pink, text 2"
+     },
+     {
+      "id": "i27",
+      "a": "gray",
+      "no": {
+       "pink": "mixes-up-the-sections",
+       "green": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: pink, text 1 / gray, text 2 / green, text 3 / pink, text 4 / gray, text 2"
+     },
+     {
+      "id": "i28",
+      "a": "blue",
+      "no": {
+       "pink": "mixes-up-the-sections",
+       "gray": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: pink, text 1 / blue, text 2 / gray, text 3 / pink, text 4 / blue, text 2"
+     },
+     {
+      "id": "i29",
+      "a": "green",
+      "no": {
+       "red": "takes-any-late-part-for-a-bridge",
+       "blue": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "Each color is one tune: red, text 1 / blue, text 2 / green, text 3 / red, text 4 / blue, text 2"
+     },
+     {
+      "id": "i30",
+      "a": "pink",
+      "no": {
+       "red": "takes-any-late-part-for-a-bridge",
+       "green": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A fan maps a song, one color for each tune: red, text 1 / green, text 2 / pink, text 3 / red, text 4 / green, text 2"
+     },
+     {
+      "id": "i31",
+      "a": "pink",
+      "no": {
+       "gold": "mixes-up-the-sections",
+       "blue": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "A light show gives every tune its own color: pink, text 1 / gold, text 2 / pink, text 3 / blue, text 4 / gold, text 2 / gold, text 2"
+     },
+     {
+      "id": "i32",
+      "a": "blue",
+      "no": {
+       "gray": "mixes-up-the-sections",
+       "pink": "takes-any-late-part-for-a-bridge"
+      },
+      "show": "On this lyric sheet the color shows the tune: blue, text 1 / gray, text 2 / blue, text 3 / pink, text 4 / gray, text 2 / gray, text 2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-section-is-it",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "clue",
+    "groups": {
+     "v": "a verse",
+     "c": "the chorus",
+     "b": "the bridge",
+     "q": "this clue does not decide"
+    },
+    "items": [
+     {
+      "t": "The tune is the one from the start; the story has moved on a year.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "Same notes as part 1, other words.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "You could hum along, but not sing along: you do not know these lines.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "Its three visits tell morning, noon and night, always to one tune.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "Only the names in it change; the melody is an old friend.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "It returns four times, each time with the next piece of the tale.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "On the lyric sheet its lines are new each time, over the same notes.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "Two texts, one tune: this is the second text.",
+      "g": "v",
+      "e": {
+       "c": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "On the lyric sheet it is written once, then only “repeat”.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "The title sits in it, and it comes back word for word.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "By its third visit the crowd sings tune and words.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "Nothing in it is new when it returns.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "It is sung after every piece of the story, unchanged.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "The song ends with it, sung twice in the same way.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "It is the only part you can sing by heart after one hearing: you met it four times.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "Its words and notes are the same at minute one and at minute three.",
+      "g": "c",
+      "e": {
+       "v": "mixes-up-the-sections",
+       "b": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "It comes once, after two rounds, with notes not used before.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "In an AABA song it is the B.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "You hear this melody a single time, and then the known parts return.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "New chords, new tune, eight bars, never again.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "It leads away from everything before and back to the last chorus.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "It is called “middle eight”.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Take it out, and every other tune in the song still appears at least twice.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "After it, nothing in the song is new any more, and nothing was like it before.",
+      "g": "b",
+      "e": {
+       "v": "takes-any-late-part-for-a-bridge",
+       "c": "mixes-up-the-sections",
+       "q": "mixes-up-the-sections"
+      }
+     },
+     {
+      "t": "It is eight bars long.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     },
+     {
+      "t": "It is loud.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     },
+     {
+      "t": "It comes in the middle of the song.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     },
+     {
+      "t": "It rhymes.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     },
+     {
+      "t": "A guitar plays in it.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     },
+     {
+      "t": "It is sung by two voices.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     },
+     {
+      "t": "Many listeners like it best.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     },
+     {
+      "t": "It is sad.",
+      "g": "q",
+      "e": {
+       "v": "reads-too-much-into-it",
+       "c": "reads-too-much-into-it",
+       "b": "reads-too-much-into-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "count-the-song",
+   "can": "count",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "len",
+    "items": [
+     {
+      "id": "i1",
+      "a": "3",
+      "no": {
+       "1": "counts-one-section-wrong",
+       "2": "counts-one-section-wrong"
+      },
+      "show": "V verse, C chorus, B bridge: V C V C B C"
+     },
+     {
+      "id": "i2",
+      "a": "3",
+      "no": {
+       "4": "counts-one-section-wrong",
+       "5": "counts-one-section-wrong"
+      },
+      "show": "V verse, C chorus, B bridge: V V C V C B C"
+     },
+     {
+      "id": "i3",
+      "a": "4",
+      "no": {
+       "3": "counts-one-section-wrong",
+       "5": "counts-one-section-wrong"
+      },
+      "show": "V verse, C chorus, B bridge: C V C V B C C"
+     },
+     {
+      "id": "i4",
+      "a": "3",
+      "no": {
+       "1": "counts-one-section-wrong",
+       "2": "counts-one-section-wrong"
+      },
+      "show": "V verse, C chorus, B bridge: V C V C B V C"
+     },
+     {
+      "id": "i5",
+      "a": "3",
+      "no": {
+       "4": "counts-one-section-wrong",
+       "5": "counts-one-section-wrong"
+      },
+      "show": "V verse, C chorus, B bridge: V V C V V C B C"
+     },
+     {
+      "id": "i6",
+      "a": "4",
+      "no": {
+       "3": "counts-one-section-wrong",
+       "5": "counts-one-section-wrong"
+      },
+      "show": "V verse, C chorus, B bridge: V C V C B C C"
+     },
+     {
+      "id": "i7",
+      "a": "44",
+      "no": {
+       "28": "counts-one-section-wrong",
+       "36": "counts-one-section-wrong"
+      },
+      "show": "A song goes V C V C B C. Each verse and chorus has 8 bars, the bridge 4."
+     },
+     {
+      "id": "i8",
+      "a": "64",
+      "no": {
+       "80": "counts-one-section-wrong",
+       "96": "counts-one-section-wrong"
+      },
+      "show": "A song goes V C V C. Each verse and chorus has 16 bars."
+     },
+     {
+      "id": "i9",
+      "a": "48",
+      "no": {
+       "40": "counts-one-section-wrong",
+       "56": "counts-one-section-wrong"
+      },
+      "show": "A song goes V C V C B C. Each verse and chorus has 8 bars, the bridge 8."
+     },
+     {
+      "id": "i10",
+      "a": "54",
+      "no": {
+       "38": "counts-one-section-wrong",
+       "46": "counts-one-section-wrong"
+      },
+      "show": "A song goes V V C V C B C. Each verse and chorus has 8 bars, the bridge 6."
+     },
+     {
+      "id": "i11",
+      "a": "68",
+      "no": {
+       "80": "counts-one-section-wrong",
+       "92": "counts-one-section-wrong"
+      },
+      "show": "A song goes C V C V B C. Each verse and chorus has 12 bars, the bridge 8."
+     },
+     {
+      "id": "i12",
+      "a": "26",
+      "no": {
+       "22": "counts-one-section-wrong",
+       "30": "counts-one-section-wrong"
+      },
+      "show": "A song goes V C V C B C C. Each verse and chorus has 4 bars, the bridge 2."
+     },
+     {
+      "id": "i13",
+      "a": "64",
+      "no": {
+       "32": "half-or-double",
+       "63": "one-off"
+      },
+      "show": "32 bars of four beats, at 120 beats a minute."
+     },
+     {
+      "id": "i14",
+      "a": "120",
+      "no": {
+       "192": "forgets-to-divide",
+       "240": "half-or-double"
+      },
+      "show": "A song of 48 bars in 4/4 plays at 96 beats a minute."
+     },
+     {
+      "id": "i15",
+      "a": "96",
+      "no": {
+       "48": "half-or-double",
+       "160": "forgets-to-divide"
+      },
+      "show": "40 bars of four beats, at 100 beats a minute."
+     },
+     {
+      "id": "i16",
+      "a": "120",
+      "no": {
+       "60": "half-or-double",
+       "64": "forgets-to-divide"
+      },
+      "show": "A song of 64 bars in 4/4 plays at 128 beats a minute."
+     },
+     {
+      "id": "i17",
+      "a": "60",
+      "no": {
+       "96": "forgets-to-divide",
+       "120": "half-or-double"
+      },
+      "show": "24 bars of four beats, at 96 beats a minute."
+     },
+     {
+      "id": "i18",
+      "a": "100",
+      "no": {
+       "50": "half-or-double",
+       "99": "one-off"
+      },
+      "show": "A song of 50 bars in 4/4 plays at 120 beats a minute."
+     },
+     {
+      "id": "i19",
+      "a": "8",
+      "no": {
+       "4": "half-or-double",
+       "7": "one-off"
+      },
+      "show": "An old show tune has 32 bars in 4 parts of the same length."
+     },
+     {
+      "id": "i20",
+      "a": "10",
+      "no": {
+       "9": "one-off",
+       "20": "half-or-double"
+      },
+      "show": "You fold a chart of 30 bars into 3 equal sections."
+     },
+     {
+      "id": "i21",
+      "a": "8",
+      "no": {
+       "4": "half-or-double",
+       "16": "half-or-double"
+      },
+      "show": "An old show tune has 48 bars in 6 parts of the same length."
+     },
+     {
+      "id": "i22",
+      "a": "9",
+      "no": {
+       "8": "one-off",
+       "10": "one-off"
+      },
+      "show": "You fold a chart of 45 bars into 5 equal sections."
+     },
+     {
+      "id": "i23",
+      "a": "7",
+      "no": {
+       "11": "one-off",
+       "14": "half-or-double"
+      },
+      "show": "An old show tune has 28 bars in 4 parts of the same length."
+     },
+     {
+      "id": "i24",
+      "a": "12",
+      "no": {
+       "6": "half-or-double",
+       "24": "half-or-double"
+      },
+      "show": "You fold a chart of 36 bars into 3 equal sections."
+     },
+     {
+      "id": "i25",
+      "a": "56",
+      "no": {
+       "48": "counts-one-section-wrong",
+       "64": "counts-one-section-wrong"
+      },
+      "show": "Each verse has 16 bars, each chorus 8. The song goes V C V C C."
+     },
+     {
+      "id": "i26",
+      "a": "64",
+      "no": {
+       "32": "half-or-double",
+       "72": "counts-one-section-wrong"
+      },
+      "show": "An old song goes A A B A, 8 bars for each letter. The band plays it all twice."
+     },
+     {
+      "id": "i27",
+      "a": "52",
+      "no": {
+       "44": "counts-one-section-wrong",
+       "40": "counts-one-section-wrong"
+      },
+      "show": "Verse 12 bars, chorus 8, bridge 4. The song goes V C V C B C."
+     },
+     {
+      "id": "i28",
+      "a": "16",
+      "no": {
+       "24": "forgets-to-divide",
+       "22": "counts-one-section-wrong"
+      },
+      "show": "A song has 40 bars. Its 4 verses have 6 bars each; the rest is chorus."
+     },
+     {
+      "id": "i29",
+      "a": "10",
+      "no": {
+       "16": "forgets-to-divide",
+       "9": "one-off"
+      },
+      "show": "A song has 36 bars. The bridge begins after bar 20 and lasts 6 bars."
+     },
+     {
+      "id": "i30",
+      "a": "34",
+      "no": {
+       "32": "forgets-to-divide",
+       "33": "one-off"
+      },
+      "show": "A chorus of 8 bars comes 4 times. The last time, its final 2 bars are played once more."
+     }
+    ]
+   }
+  },
+  {
+   "id": "build-the-bridge",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "“Keep the kettle warm, keep the kettle warm, I will be home before the rain.”",
+      "v": "a long walk home",
+      "b": "the one who waits speaks"
+     },
+     {
+      "c": "“Turn it over, turn it over, there is always one side more.”",
+      "v": "a box of old records",
+      "b": "the music stops for a moment"
+     },
+     {
+      "c": "“Not today, not today, ask me when the snow is gone.”",
+      "v": "somebody puts off a hard talk",
+      "b": "they finally say it"
+     }
+    ]
+   },
+   "materials": "paper; a tune is welcome but not needed",
+   "setup": "made-up chorus: {c} | the verses tell of {v}",
+   "ask": "write two verses of two lines: same rhythm, new words | write a bridge of two lines: {b}; change at least two things: the length of the lines, the rhythm, who speaks, the time | write out the whole song in order, with letters V, C and B | color the map, one color for each rhythm: does the bridge have a color of its own? | cover the bridge and read it all again: what is lost? | or map a song you know from its lyric sheet: mark what comes back",
+   "watch": [
+    {
+     "see": "the bridge sounds like a third verse",
+     "means": "it may keep the rhythm of the verses",
+     "next": "make its lines much shorter or longer"
+    },
+    {
+     "see": "the song works without a bridge",
+     "means": "many good songs have none",
+     "next": "say what the bridge adds, or leave it out"
+    },
+    {
+     "see": "the chorus changes one word at the end",
+     "means": "songs do that; it is still the chorus",
+     "next": "note what the new word does"
+    },
+    {
+     "see": "somebody labels a part differently",
+     "means": "labels can differ",
+     "next": "say which sign you go by: tune, words or place"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none; quote no more than a line of a song that belongs to someone"
+  }
+ ],
+ "left_out": {
+  "real hits as test items": "texts are under copyright, and labels are sometimes disputed"
+ },
+ "sources": [
+  "https://musictheory.pugetsound.edu/mt21c/VerseChorusForm.html",
+  "https://musictheory.pugetsound.edu/mt21c/AABAForm.html"
+ ],
+ "lines": {
+  "map.i1": "which tune is the verse?",
+  "map.i1.why": "it comes back with new words",
+  "map.i2": "which tune is the verse?",
+  "map.i2.why": "it comes back with new words",
+  "map.i3": "which tune is the chorus?",
+  "map.i3.why": "it comes back with the same words",
+  "map.i4": "which tune is the chorus?",
+  "map.i4.why": "it comes back with the same words",
+  "map.i5": "which tune is the bridge?",
+  "map.i5.why": "it comes only once",
+  "map.i6": "which tune is the bridge?",
+  "map.i6.why": "it comes only once",
+  "map.i7": "which tune is the verse?",
+  "map.i7.why": "it comes back with new words",
+  "map.i8": "which tune is the verse?",
+  "map.i8.why": "it comes back with new words",
+  "map.i9": "which tune is the chorus?",
+  "map.i9.why": "it comes back with the same words",
+  "map.i10": "which tune is the chorus?",
+  "map.i10.why": "it comes back with the same words",
+  "map.i11": "which tune is the bridge?",
+  "map.i11.why": "it comes only once",
+  "map.i12": "which tune is the bridge?",
+  "map.i12.why": "it comes only once",
+  "map.i13": "which tune is the verse?",
+  "map.i13.why": "it comes back with new words",
+  "map.i14": "which tune is the verse?",
+  "map.i14.why": "it comes back with new words",
+  "map.i15": "which tune is the chorus?",
+  "map.i15.why": "it comes back with the same words",
+  "map.i16": "which tune is the chorus?",
+  "map.i16.why": "it comes back with the same words",
+  "map.i17": "which tune is the bridge?",
+  "map.i17.why": "it comes only once",
+  "map.i18": "which tune is the bridge?",
+  "map.i18.why": "it comes only once",
+  "map.i19": "which tune is the verse?",
+  "map.i19.why": "it comes back with new words",
+  "map.i20": "which tune is the verse?",
+  "map.i20.why": "it comes back with new words",
+  "map.i21": "which tune is the chorus?",
+  "map.i21.why": "it comes back with the same words",
+  "map.i22": "which tune is the chorus?",
+  "map.i22.why": "it comes back with the same words",
+  "map.i23": "which tune is the bridge?",
+  "map.i23.why": "it comes only once",
+  "map.i24": "which tune is the bridge?",
+  "map.i24.why": "it comes only once",
+  "map.i25": "which tune is the verse?",
+  "map.i25.why": "it comes back with new words",
+  "map.i26": "which tune is the verse?",
+  "map.i26.why": "it comes back with new words",
+  "map.i27": "which tune is the chorus?",
+  "map.i27.why": "it comes back with the same words",
+  "map.i28": "which tune is the chorus?",
+  "map.i28.why": "it comes back with the same words",
+  "map.i29": "which tune is the bridge?",
+  "map.i29.why": "it comes only once",
+  "map.i30": "which tune is the bridge?",
+  "map.i30.why": "it comes only once",
+  "map.i31": "which tune is the verse?",
+  "map.i31.why": "it comes back with new words",
+  "map.i32": "which tune is the verse?",
+  "map.i32.why": "it comes back with new words",
+  "clue": "one clue about a part of a song: which part is it?",
+  "clue.v": "the tune has been there before, the words are new",
+  "clue.c": "tune and words both come back",
+  "clue.b": "the tune is new and stays a visitor",
+  "clue.q": "the clue fits more than one kind of section",
+  "clue.w1": "an old name for an eight-bar bridge",
+  "len.i1": "how often do you hear the chorus?",
+  "len.i1.why": "count the letter C: 3",
+  "len.i2": "how often do you hear the chorus?",
+  "len.i2.why": "count the letter C: 3",
+  "len.i3": "how often do you hear the chorus?",
+  "len.i3.why": "count the letter C: 4",
+  "len.i4": "how often do you hear the chorus?",
+  "len.i4.why": "count the letter C: 3",
+  "len.i5": "how often do you hear the chorus?",
+  "len.i5.why": "count the letter C: 3",
+  "len.i6": "how often do you hear the chorus?",
+  "len.i6.why": "count the letter C: 4",
+  "len.i7": "how many bars has the whole song?",
+  "len.i7.why": "5 × 8 + 4 = 44",
+  "len.i8": "how many bars has the whole song?",
+  "len.i8.why": "4 × 16 = 64",
+  "len.i9": "how many bars has the whole song?",
+  "len.i9.why": "5 × 8 + 8 = 48",
+  "len.i10": "how many bars has the whole song?",
+  "len.i10.why": "6 × 8 + 6 = 54",
+  "len.i11": "how many bars has the whole song?",
+  "len.i11.why": "5 × 12 + 8 = 68",
+  "len.i12": "how many bars has the whole song?",
+  "len.i12.why": "6 × 4 + 2 = 26",
+  "len.i13": "how many seconds does the song last?",
+  "len.i13.why": "32 × 4 = 128 beats; × 60 ÷ 120 = 64 seconds",
+  "len.i14": "after how many seconds is it over?",
+  "len.i14.why": "48 × 4 = 192 beats; × 60 ÷ 96 = 120 seconds",
+  "len.i15": "how many seconds does the song last?",
+  "len.i15.why": "40 × 4 = 160 beats; × 60 ÷ 100 = 96 seconds",
+  "len.i16": "after how many seconds is it over?",
+  "len.i16.why": "64 × 4 = 256 beats; × 60 ÷ 128 = 120 seconds",
+  "len.i17": "how many seconds does the song last?",
+  "len.i17.why": "24 × 4 = 96 beats; × 60 ÷ 96 = 60 seconds",
+  "len.i18": "after how many seconds is it over?",
+  "len.i18.why": "50 × 4 = 200 beats; × 60 ÷ 120 = 100 seconds",
+  "len.i19": "how many bars has each part?",
+  "len.i19.why": "32 ÷ 4 = 8",
+  "len.i20": "how long is one section, in bars?",
+  "len.i20.why": "30 ÷ 3 = 10",
+  "len.i21": "how many bars has each part?",
+  "len.i21.why": "48 ÷ 6 = 8",
+  "len.i22": "how long is one section, in bars?",
+  "len.i22.why": "45 ÷ 5 = 9",
+  "len.i23": "how many bars has each part?",
+  "len.i23.why": "28 ÷ 4 = 7",
+  "len.i24": "how long is one section, in bars?",
+  "len.i24.why": "36 ÷ 3 = 12",
+  "len.i25": "how many bars has the whole song?",
+  "len.i25.why": "2 × 16 + 3 × 8 = 56",
+  "len.i26": "how many bars does the band play?",
+  "len.i26.why": "4 × 8 = 32; 2 × 32 = 64",
+  "len.i27": "how many bars has the whole song?",
+  "len.i27.why": "2 × 12 + 3 × 8 + 4 = 52",
+  "len.i28": "how many bars of chorus are there?",
+  "len.i28.why": "4 × 6 = 24; 40 − 24 = 16",
+  "len.i29": "how many bars come after the bridge?",
+  "len.i29.why": "20 + 6 = 26; 36 − 26 = 10",
+  "len.i30": "how many bars of chorus do you hear?",
+  "len.i30.why": "4 × 8 = 32; + 2 = 34"
+ }
+}

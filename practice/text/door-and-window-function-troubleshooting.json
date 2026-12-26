@@ -1,0 +1,208 @@
+{
+ "title": "Sticking doors and windows",
+ "intro": "You are learning why a door or window sticks. You watch where, since when and in which weather.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose something close to the right one. Two names or two jobs may be blurred for you.",
+   "next": "Write both down and note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "This names a cause or a repair before the check. You may want to be done.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "waits-too-long": {
+   "means": "This puts off something that gets worse by itself. You may be looking at today only.",
+   "next": "Ask what water, weight or weather will do to this in a year."
+  },
+  "goes-by-price": {
+   "means": "Here the price decided alone. You may be seeing only the number at the bottom.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "goes-by-the-look": {
+   "means": "This goes by how it looks. What matters may not be visible.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "more-is-better": {
+   "means": "This takes more force, more product or a bigger size. More does not always help.",
+   "next": "Ask where the extra goes."
+  },
+  "does-too-much": {
+   "means": "This job belongs to a grown-up or a licensed professional. You may want to help or to save money.",
+   "next": "Ask what is the worst thing that could happen, and who is trained for it."
+  },
+  "treats-the-sign": {
+   "means": "This mends what can be seen and leaves the cause. The sign is not the fault.",
+   "next": "Ask why it happened, then ask why once more."
+  },
+  "wrong-number": {
+   "means": "This number does not fit. You may have used the wrong size, unit or step.",
+   "next": "Write each number with its unit, then do the sum again."
+  },
+  "does-not-know-it-yet": {
+   "means": "This answer does not fit. This may be new to you, or it was a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "too-careful": {
+   "means": "This hands on or puts off something safe and simple. Not every sign in a house is an emergency.",
+   "next": "Write down what was seen and what changed, and compare with last time."
+  },
+  "stays-in-danger": {
+   "means": "This step leaves somebody in danger. It may not be clear yet who could get hurt.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "starts-at-the-end": {
+   "means": "You tapped the steps from last to first. You may have read the task the other way around.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "Two steps changed places. You may know the steps but not what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "which-cause": {
+   "title": "What is the cause?",
+   "about": "This checks that you can tell the four causes apart."
+  },
+  "what-is-missing": {
+   "title": "What is missing?",
+   "about": "This checks that you can see what evidence is missing and what needs quick help."
+  },
+  "search-in-order": {
+   "title": "Search in order",
+   "about": "This checks that you can search from the free step to the costly one."
+  },
+  "read-the-diary": {
+   "title": "Read the diary",
+   "materials": "Paper and a pencil.",
+   "setup": "Somebody kept this diary:\n{diary}",
+   "say": "Mark what changes together. Name the likely cause and one other that is still possible. Write the next check: who does what, and when. Say if a way out or a small child is touched by it.\nThen compare:\n{key}",
+   "watch": [
+    {
+     "see": "If you named one other possible cause:",
+     "means": "That keeps you from stopping too soon.",
+     "next": "Write what would tell the two apart."
+    },
+    {
+     "see": "If you went by the last line only:",
+     "means": "One day is not a pattern.",
+     "next": "Count the wet and the dry days."
+    },
+    {
+     "see": "If your next check is cheap and quick:",
+     "means": "That is how good searches go.",
+     "next": "Say what you will do with each result."
+    },
+    {
+     "see": "If you noticed the way out:",
+     "means": "Safety can change the order.",
+     "next": "Look at your own bedroom window with a grown-up."
+    }
+   ],
+   "safety": "Paper only: no tool, no blade, no chemical, no ladder. At a real window: no leaning out, hands not under a raised sash, no scraping of paint.",
+   "values": {
+    "balcony door. Mon rain: tight. Tue rain: tight. Wed dry: tight. Thu dry: free. Fri dry: free. Sat rain: free. Sun rain: tight": "Balcony door.\nMonday, rain: tight.\nTuesday, rain: tight.\nWednesday, dry: tight.\nThursday, dry: free.\nFriday, dry: free.\nSaturday, rain: free.\nSunday, rain: tight.",
+    "it follows the rain about a day late, since wood needs time. Damp. Other: a loose hinge as well. Next: a grown-up looks at the bare edges in the dry season": "It follows the rain about a day late, since wood needs time. Damp. Other: a loose hinge as well. Next: a grown-up looks at the bare edges in the dry season.",
+    "bedroom window. Jan: opens. Feb: opens. March 3: room painted. March 4 to April 10: shut fast, wet or dry": "Bedroom window.\nJanuary: opens.\nFebruary: opens.\nMarch 3: room painted.\nMarch 4 to April 10: shut fast, wet or dry.",
+    "paint. It may be a way out, so it goes to the top. In an old home the paint is tested before anybody touches it": "Paint. It may be a way out, so it goes to the top. In an old home the paint is tested before anybody touches it.",
+    "front door: tight since April. Hall door: tight since April. Kitchen window: will not lock since May. Crack above the hall door: 1/16 inch in April, 1/8 in June": "Front door: tight since April.\nHall door: tight since April.\nKitchen window: will not lock since May.\nCrack above the hall door: 1/16 inch in April, 1/8 inch in June.",
+    "three openings and a growing crack: the house may move. An engineer looks now": "Three openings and a growing crack: the house may move. An engineer looks now.",
+    "patio door. Every day: bumps at the same spot, rain or sun. After cleaning the track: still bumps.": "Patio door.\nEvery day, rain or sun: bumps at the same spot.\nAfter cleaning the track: still bumps.",
+    "not damp, not dirt. A worn roller is likely. Other: a dent in the track. A professional lifts the heavy door": "Not damp, not dirt. A worn roller is likely. Other: a dent in the track. A professional lifts the heavy door."
+   }
+  }
+ },
+ "lines": {
+  "bind": "A door or window sticks. Which cause does the evidence point to? Tap one. Then tap the check mark.",
+  "bind.d": "It comes and goes with rain, steam or season.",
+  "bind.l": "It sags, wobbles or slides, and the weather does not matter.",
+  "bind.p": "It is glued or thick along a painted seam since somebody painted.",
+  "bind.m": "Several openings change together, or cracks grow beside them.",
+  "bind.w1": "The wood follows the season.",
+  "bind.w2": "Steam makes it wider for some hours.",
+  "bind.w3": "It dries and runs again.",
+  "bind.w4": "Bare wood drinks water.",
+  "bind.w5": "The air there is damp on those days.",
+  "bind.w6": "The same change each year.",
+  "bind.w7": "Rain side and wet season.",
+  "bind.w8": "Steam again.",
+  "bind.w9": "The wheel is worn.",
+  "bind.w10": "The gear inside is worn.",
+  "bind.w11": "The cord or spring that holds it has failed. Keep hands out from under it.",
+  "bind.w12": "Loose screws.",
+  "bind.w13": "The closer has lost its brake.",
+  "bind.w14": "Its screws are loose.",
+  "bind.w15": "The hinge holds on by one screw.",
+  "bind.w16": "A bent rail, whatever the weather.",
+  "bind.w17": "The paint has glued the seam.",
+  "bind.w18": "The paint runs across the gap.",
+  "bind.w19": "Each coat took a little of the gap.",
+  "bind.w20": "Nothing else changed on that day.",
+  "bind.w21": "Many layers.",
+  "bind.w22": "The inside was painted.",
+  "bind.w23": "They stop it like pebbles.",
+  "bind.w24": "The paint sits in the joint.",
+  "bind.w25": "Several at once, and cracks.",
+  "bind.w26": "The frame is leaning.",
+  "bind.w27": "The ground was changed.",
+  "bind.w28": "The wall moves.",
+  "bind.w29": "The ground below may have washed out.",
+  "bind.w30": "The frame of the house has shifted.",
+  "bind.w31": "Both follow the porch.",
+  "bind.w32": "The floors are no longer level.",
+  "clue.i1": "What is the most useful question back? Tap one. Then tap the check mark.",
+  "clue.i1.why": "Place and time rule out most causes.",
+  "clue.i2": "What do you say? Tap one. Then tap the check mark.",
+  "clue.i2.why": "Moving and cutting old painted windows makes lead dust.",
+  "clue.i3": "How urgent is that? Tap one. Then tap the check mark.",
+  "clue.i3.why": "Everybody needs two ways out of a bedroom; tell a grown-up or the landlord today.",
+  "clue.i4": "What makes it safer? Tap one. Then tap the check mark.",
+  "clue.i4.why": "A screen keeps out flies and does not hold a child; guards must open from inside in a fire.",
+  "clue.i5": "How much too wide is it? Tap one. Then tap the check mark.",
+  "clue.i5.why": "6 − 4 = 2; a small child can get through a wider gap.",
+  "clue.i6": "What is the first, free step? Tap one. Then tap the check mark.",
+  "clue.i6.why": "Dirt is the most common brake. At a ground-level door you can brush it out while the door stands still.",
+  "clue.i7": "Is the house sinking? Tap one. Then tap the check mark.",
+  "clue.i7.why": "A house that moves shows in several places.",
+  "clue.i8": "What is the risk? Tap one. Then tap the check mark.",
+  "clue.i8.why": "The cord or spring has failed. The window stays shut until a repair person mends it, if there is another way out.",
+  "clue.i9": "What was the mistake? Tap one. Then tap the check mark.",
+  "clue.i9.why": "Swollen wood shrinks again; seal the edges in the dry season instead.",
+  "clue.i10": "What is likely? Tap one. Then tap the check mark.",
+  "clue.i10.why": "Ask what changed last.",
+  "clue.i11": "What is worn? Tap one. Then tap the check mark.",
+  "clue.i11.why": "Forcing it breaks the arm; a repair person orders the part by the maker's name on the frame.",
+  "clue.i12": "What have you found? Tap one. Then tap the check mark.",
+  "clue.i12.why": "A cheap test that shows the place and not yet the cause.",
+  "clue.i13": "What does it show? Tap one. Then tap the check mark.",
+  "clue.i13.why": "Two wet spells, two tight spells; more days would make it surer.",
+  "clue.i14": "What is missing? Tap one. Then tap the check mark.",
+  "clue.i14.why": "CPSC asks for guards that adults and older children can open.",
+  "clue.i15": "What should happen today? Tap one. Then tap the check mark.",
+  "clue.i15.why": "A banging door breaks glass and fingers.",
+  "clue.i16": "What is your part? Tap one. Then tap the check mark.",
+  "clue.i16.why": "Tape holds splinters for a day; a glazier changes the pane.",
+  "clue.i17": "In which order do you check? Tap one. Then tap the check mark.",
+  "clue.i17.why": "Start with what is common, free and quick.",
+  "clue.i18": "What does the force do? Tap one. Then tap the check mark.",
+  "clue.i18.why": "A door that fits seals with a light push.",
+  "clue.i19": "Which line belongs in the note? Tap one. Then tap the check mark.",
+  "clue.i19.why": "Date and risk help the landlord to put it first.",
+  "clue.i20": "What is a fair reply? Tap one. Then tap the check mark.",
+  "clue.i20.why": "Six windows have no fault that anybody has named.",
+  "clue.i21": "What is that for each? Tap one. Then tap the check mark.",
+  "clue.i21.why": "6,400 / 8 = 800.",
+  "clue.i22": "What is right? Tap one. Then tap the check mark.",
+  "clue.i22.why": "A fall from a window can kill; the work is done from inside or by a professional.",
+  "clue.i23": "When do you know if damp played a part too? Tap one. Then tap the check mark.",
+  "clue.i23.why": "One good day does not test the wet season.",
+  "clue.i24": "What has failed? Tap one. Then tap the check mark.",
+  "clue.i24.why": "Damp air got in; a glazier changes the glass unit, and it is not urgent.",
+  "order1": "A door sticks. Search from free to costly. Tap them in order. Then tap the check mark.",
+  "order1.why": "The look costs nothing and points to the screw. The carpenter costs most and comes last.",
+  "order2": "You keep a window diary in a newer home. Tap them in order. Then tap the check mark.",
+  "order2.why": "First the table, then the days, then the pattern.",
+  "order3": "A painted-shut window in an old home. Tap them in order. Then tap the check mark.",
+  "order3.why": "The test comes before any blade, and the way out is the reason to hurry."
+ }
+}

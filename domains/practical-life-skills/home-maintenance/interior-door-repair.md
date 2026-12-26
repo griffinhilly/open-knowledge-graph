@@ -24,61 +24,86 @@ status: validated
 # Interior Door Repair
 
 ## Core Idea
-Interior doors develop a small set of recurring problems: squeaky hinges from dried-out lubricant, sticking or binding from seasonal wood expansion or shifted framing, loose hinge screws that cause the door to sag, and worn locksets that no longer latch properly. Most of these are 15-minute fixes. A squeaky hinge needs a drop of silicone lubricant or white lithium grease on the pin. A sagging door usually has one hinge with stripped screw holes — replacing the short screws with 3-inch screws that reach the structural stud behind the jamb pulls the door back into alignment. A door that sticks along its edge in humid months rarely needs re-hanging; a little wood may have to come off. First ask how old the house is. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+A shut door shows its fault in the gap between door and frame. An even gap of about 1/8 inch, as thick as two stacked pennies, is right for most doors. Wide at the top by the hinges and tight at the opposite top corner means a sunken door. Tight along a whole edge in damp months means swollen wood. You read the gap, and a grown-up does the repair.
 
 ## How It's Best Learned
-Close every interior door in your home and check for problems: does it latch cleanly, swing freely without rubbing, and sit evenly in its frame? Most issues are visible as uneven gaps between the door edge and the jamb. Fixing the most common problem — a sagging hinge — is adult work with a screwdriver and a single 3-inch screw. An adult does it: the door is held with a wedge under it, one screw at a time, never all screws of a hinge out: a door is heavy and falls. A child looks for the gap and names it, with fingers away from the hinge side. Stop when a screw or drill meets something hard or a cable or pipe may be in the wall beside the frame.
+1. Choose a door that opens easily, in a room with another way out. Shut it and look at the gap at the top and sides. If a door jams hard, leave it open and tell a grown-up.
+2. Slide a strip of paper around. Where does it stick?
+3. On smooth, whole paint, mark the place on masking tape. In a home built before 1978, or of unknown age, or where paint peels: no tape and no paper strip. Only look and draw.
+4. Draw a gap map and write the month.
+5. Ask since when, and if it changes with the weather.
+6. Show the map to a grown-up.
+
+A grown-up holds the door with a wedge under it and takes one screw at a time. Never all screws of a hinge come out: a door is heavy and falls. Keep your fingers away from the hinge side. The grown-up stops when a screw or drill meets something hard, since a cable or pipe may run beside the frame. In a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. If the test finds either, or nobody tests, a certified contractor does the job, and children and pregnant women stay away. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+
+Stuck? Compare with a door that shuts well.
 
 ## Common Misconceptions
-- A sticking door needs to be replaced — the vast majority of sticking doors need only a hinge adjustment, a longer screw, or, once the paint is known to hold no lead, a little wood taken off the binding edge; full replacement is rarely necessary.
-- WD-40 is the best lubricant for door hinges — WD-40 is a solvent and water displacer, not a long-term lubricant; it works temporarily but evaporates, leaving the hinge dry again; silicone spray or white lithium grease provides lasting lubrication.
-- Doors stick because they are warped — while warping does occur, the more common cause is hinge screws that have loosened over years of use, allowing the door to shift and rub against the frame.
+- “A tight door needs wood taken off.” First look at the hinge, since cut wood does not grow back.
+- “A door that sticks is warped.” Loose screws are more common.
+- “A thin water-repelling spray keeps a hinge quiet.” It dries up, and grease or silicone lasts longer.
+- “One summer of rubbing calls for a new door.” Look again in winter.
 
 ## Questions
 
 ```yaml
-- question: "Your interior door has a wide gap at the top of the hinge side and rubs against the frame on the latch side. What is the most likely cause and the correct first repair to try?"
+- question: "A door has a wide gap at the top by the hinges. The top corner on the other side rubs. What should a grown-up look at first?"
   type: multiple-choice
   options:
-    - "The door is warped and needs to be replaced"
-    - "The top hinge screws are loose or stripped — replace one with a 3-inch screw reaching the stud"
-    - "The door frame has shifted and needs to be re-plumbed"
-    - "Seasonal wood expansion — sand the latch-side edge"
-  answer: 1
-  explanation: "Uneven gap (wide at hinge top, rubbing at latch side) is the signature of a sagging door caused by loose or stripped hinge screws. One 3-inch screw driven through the jamb into the structural stud pulls the hinge and the top of the door back into alignment. This is a 15-minute fix. Replacement and re-plumbing are expensive, rarely necessary repairs — the vast majority of sagging doors have this simple cause."
+    - "The bottom edge along the floor"
+    - "The damp that is in the air"
+    - "The screws of the top hinge"
+    - "The paint on the door frame"
+  answer: 2
+  explanation: "The door has tipped toward the latch at the top. Loose or worn screws in the top hinge are the usual cause. A longer screw can reach the solid wood behind the frame."
 
-- question: "You spray WD-40 on a squeaky hinge and the squeak stops — but three months later it's squeaking again. Why?"
+- question: "A spray stops a squeak. Two months later the hinge squeaks again. Why?"
   type: multiple-choice
   options:
-    - "You didn't apply enough WD-40; a heavier coat is needed"
-    - "WD-40 is a solvent and water displacer that evaporates rather than a lasting lubricant"
-    - "The hinge pin is worn out and must be replaced"
-    - "WD-40 only works on exterior hinges exposed to weather"
-  answer: 1
-  explanation: "WD-40 stands for 'Water Displacement, 40th formula' — it is a solvent and penetrant, not a long-term lubricant. It temporarily reduces friction but evaporates, leaving the metal surfaces dry again within weeks or months. Silicone spray or white lithium grease applied to the hinge pin and barrel provides lasting lubrication that doesn't evaporate."
+    - "The spray dried up and left bare metal"
+    - "The door has got much heavier since then"
+    - "The hinge needs a much bigger dose each time"
+    - "All the damp has gone out of the air now"
+  answer: 0
+  explanation: "Thin water-repelling sprays dry up. Silicone or white grease on the pin lasts longer. A grown-up does it, one pin at a time."
 
-- question: "A door that sticks every summer almost certainly needs to be replaced or completely re-hung."
+- question: "A door that rubs each summer and runs freely each winter needs to be replaced."
   type: true-false
   answer: false
-  explanation: "Seasonal sticking is caused by wood expansion in humid months — wood is hygroscopic and swells when it absorbs moisture. The fix is to take a little wood off the binding edge. First ask how old the house is. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. The door will likely fit perfectly again in dry months when the wood contracts. Full replacement is unnecessary and wasteful for this problem."
+  explanation: "The wood takes up damp and gets wider. In dry air it shrinks again. Bare edges can be sealed in the dry season. In a home built before 1978, or of unknown age, a test comes before anybody cuts or scrapes."
 
-- question: "Replacing a short hinge screw with a 3-inch screw can fix a sagging door because the longer screw reaches through the jamb into the structural stud behind it."
+- question: "A longer screw in the top hinge can help a sunken door, because it reaches the solid wood behind the frame."
   type: true-false
   answer: true
-  explanation: "Standard short screws bite only into the thin door jamb casing — minimal holding strength that loosens over years of use. A 3-inch screw passes through the jamb and anchors in the framing stud, which is solid structural wood. This dramatically increases holding strength (the same principle as using proper wall anchors versus drywall screws alone) and pulls the tilted hinge back into correct alignment."
+  explanation: "The short screws hold only in the thin frame. A grown-up first makes sure that no wire or pipe runs there, wedges the door and changes one screw at a time."
 
-- question: "Before doing any repair, how should you diagnose what is wrong with an interior door, and what are you looking for?"
+- question: "Two doors rub. Door A rubs at the top corner all year. Door B rubs along its whole edge, but only in damp months. What is wrong with each, and why would one repair not suit both?"
   type: short-answer
-  answer: "Close the door fully and inspect the gap between the door edge and the door frame (the jamb) all the way around. A well-hung door has an even gap — roughly the width of a nickel — on all sides. Uneven gaps reveal the problem and its location: a wide gap at the top of the hinge side combined with rubbing at the latch side indicates sagging from loose hinges. Rubbing along the latch edge that worsens in summer suggests seasonal wood expansion. The gap pattern tells you both what is wrong and where to focus the repair."
-  explanation: "This diagnostic step is the key to efficient repair — it prevents guessing and applying the wrong fix. Once you can read the gap, most interior door problems become immediately obvious and the appropriate repair follows directly."
+  answer: "Door A has sunk at its top hinge, so its screws need care. Door B has swollen. A screw would not change B, and taking wood off A would leave a gap when the hinge is mended."
+  explanation: "Place and season together tell the cause. Start with the step that can be undone."
 ```
 
 ## Explainer
 
-Interior door problems cluster into a predictable set of failure modes, each with a signature symptom and a matched repair. The diagnostic step is always the same: close the door fully and inspect the gap between the door edge and the door frame (called the **jamb**). In a well-hung door, this gap is even all the way around — roughly the width of a nickel. Uneven gaps tell you exactly what is wrong and where.
+The gap around a shut door is a drawing of its fault. An even gap of about 1/8 inch, as thick as two stacked pennies, is right for most doors. By the hinges it may be a bit narrower. A sunken door is wide at the top by the hinges and tight at the top by the latch. A swollen door is tight along an edge. A floor that came up closes only the gap below.
 
-If the gap is wide at the top of the hinge side and narrow or rubbing at the latch side, the door has **sagged**. Sagging is almost always caused by loose hinge screws, not structural failure. A door hung on three standard ½-inch screws is supported by very little material — those screws bite only into the jamb's thin casing, not the structural framing behind it. Over years of use, the screws work loose, the hinge tilts slightly, and gravity pulls the door down and outward. The repair is counterintuitive in its simplicity: remove one of the hinge screws from the top hinge (the one bearing most of the door's weight), replace it with a 3-inch screw, and drive it all the way through the jamb into the stud behind it. That single screw reaches solid wood and pulls the hinge — and the top of the door — back into alignment. From your furniture assembly experience, you already know how dramatically anchor depth affects holding strength; this is the same principle.
+A door sinks because its weight pulls hardest at the top hinge. Short screws there sit in the thin wood of the frame. A longer screw reaches the stud, the solid post behind.
 
-If the door sticks along an edge seasonally — especially in humid summer months — wood expansion is the likely cause. Wood is hygroscopic: it absorbs moisture from the air and swells when humidity rises. A door that closed perfectly in February may drag against the frame in August. Taking a little wood off the binding edge (the side opposite the hinges) restores clearance. First ask how old the house is. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. If the paint is known to be newer, or tested free of lead: an adult takes the door off with a helper, works outdoors or with the room closed off, wears eye protection and a dust mask, and wipes up the dust with a damp cloth. Take off only the amount needed; the gap will return in dry months when the wood contracts.
+Wood swells when it takes up damp, and it gets wider. In dry air it shrinks again.
 
-Squeaky hinges are the simplest repair of all: the metal-on-metal friction of the hinge pin against the barrel needs lubrication. Silicone spray or **white lithium grease** applied to the pin and the barrel knuckles quiets the squeak immediately and lasts for years. An adult sprays: windows open, no flame, cigarette or pilot light near (spray cans are flammable), a rag below, and the floor wiped so nobody slips. Apply it while moving the door back and forth to work the lubricant into the joint. A worn **latch** that no longer catches the strike plate is usually a vertical alignment issue — the latch bolt misses the strike plate hole because the door has settled. Before replacing the latch, check whether an adult filing the hole a little resolves it; moving the plate needs a sharp chisel (both hands behind the edge, cut away from the body, eye protection) or a carpenter. For the frame's old paint, the same lead rule holds.
+You can read a door without any tool. Shut it and follow the gap across the top and down both sides. Mark a tight place on tape, and write the month.
+
+**A worked example.** The gaps are in sixteenths of an inch.
+Hinge side: top 4, bottom 1.
+Latch side: top 0, bottom 3.
+So the door leans to the latch at the top. It is January, so this is no swelling. The hinge moves when you open the door. A grown-up checks for wires and pipes, wedges the door and changes one screw. After that the gap is 2/16, or 1/8 inch, on all sides. Two stacked pennies just fit. Nothing was cut, and nothing was bought but one screw.
+
+For a noise, a grown-up puts grease on the pin.
+
+A grown-up holds the door with a wedge under it and takes one screw at a time. Never all screws of a hinge come out: a door is heavy and falls. Keep your fingers away from the hinge side.
+
+Write what you saw in plain words: which edge, how wide and in which month. Add what changed at home, such as new paint or a damp spell. In an old home, a test comes before anybody cuts.
+
+A bedroom door that jams is a blocked way out, so it is mended soon.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

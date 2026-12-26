@@ -1,0 +1,166 @@
+{
+ "title": "Damp: where does the water come in?",
+ "intro": "You are learning the four ways water gets into a home. You look, note and tell; you do not press, open or taste.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  }
+ },
+ "tasks": {
+  "which-way-in": {
+   "title": "Which way in?",
+   "about": "This checks that you can use time and place to name the way the water came."
+  },
+  "read-the-log": {
+   "title": "Read the log",
+   "about": "This checks that you can use notes on days and weather to rule causes in or out."
+  },
+  "drops-from-nowhere": {
+   "title": "Drops from nowhere",
+   "materials": "a closed can or a bag from the refrigerator, paper towels, a cup, cold water, a tray, a pencil, a cloth",
+   "setup": "Work on a table, away from anything electric.\n{do}",
+   "say": "First write what you expect, and why.\nThen look every two minutes and draw it. Likely result: {out}.\nWhere in a home does the same happen? Think of {home}.\nHow would you tell it from a leaking pipe? Name a day when one is wet and the other is not.\nLast, which single note in a log would have shown it?",
+   "watch": [
+    {
+     "see": "If nothing gets wet outside the can:",
+     "means": "The air is dry, or the can is not cold enough.",
+     "next": "Treat that as a result, and write how damp the air may be."
+    },
+    {
+     "see": "If you say the can leaks:",
+     "means": "It can look like that.",
+     "next": "Wipe it, and check whether it is still full."
+    },
+    {
+     "see": "If your match to a home is right but you name no test:",
+     "means": "A guess needs a day that could prove it wrong.",
+     "next": "Think of a dry week with frost."
+    }
+   ],
+   "safety": "Use cold water only and wipe the table. Do no experiments at a real damp wall.",
+   "values": {
+    "the cold one gets wet outside, the other stays dry; in very dry air both stay dry": "the cold one gets wet outside and the other stays dry, though in very dry air both stay dry",
+    "the water climbs up the strip, against its weight": "the water climbs up the strip, against its own weight"
+   }
+  },
+  "moisture-log": {
+   "title": "Two suspects, one log",
+   "materials": "paper, a ruler, a pencil",
+   "setup": "A made-up case: {spot}.\nTwo suspects: {two}.",
+   "say": "Make a table for 14 days: date, weather, water used, size of the spot, photo yes or no.\nWhich days would tell the two apart? Good ones: {key}.\nFill five made-up days so that the first suspect is guilty. Then fill five for the second.\nGive it to a partner, or read it tomorrow. Can the guilty one be found from the table alone?\nWrite the report: what we saw, what it points to, what we do not know.",
+   "watch": [
+    {
+     "see": "If each day has both of your suspects at work:",
+     "means": "Then nothing can be told apart.",
+     "next": "Put in days with only one of them."
+    },
+    {
+     "see": "If the size is written as big or small:",
+     "means": "Next week you will not know what big was.",
+     "next": "Measure against a door mat or a hand in a photo."
+    },
+    {
+     "see": "If you name the cause as sure:",
+     "means": "A log points, but it does not prove.",
+     "next": "Write “points to” instead."
+    },
+    {
+     "see": "If you want to touch or press the spot:",
+     "means": "Current, mold or a loose ceiling can be there.",
+     "next": "Look from the floor and take a photo."
+    }
+   ],
+   "safety": "Use made-up cases. A real damp wall is looked at from a step away and not touched."
+  }
+ },
+ "lines": {
+  "way": "Which way did the water most likely come? Tap one. Then tap the check mark.",
+  "way.r": "It comes with rain or melting snow, at the roof, a window or an outside wall.",
+  "way.p": "It goes with the use of water or stays the same in any weather, near pipes.",
+  "way.c": "Warm, damp air meets something cold and leaves drops there.",
+  "way.g": "Stone and concrete draw it up like a sponge, so it stays low on the wall.",
+  "way.w1": "Salts travel with the water and stay when it dries.",
+  "log.q1": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q1.why": "The spot follows the rain. A steady leak would be wet on Tuesday too.",
+  "log.q2": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q2.why": "It goes with showers and not with rain.",
+  "log.q3": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q3.why": "It comes with cold glass. In April it rains too, and the window is dry.",
+  "log.q4": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q4.why": "Many people take this for a leak. The rainy October speaks against it.",
+  "log.q5": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q5.why": "It is always there and always low.",
+  "log.q6": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q6.why": "With all taps shut the number must stand still.",
+  "log.q7": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q7.why": "It did not grow in two storms. Go on noting: it can still wake up with rain from another side.",
+  "log.q8": "What do the notes point to? Tap one. Then tap the check mark.",
+  "log.q8.why": "It grows without rain. Somebody has to look at the pipes above, soon.",
+  "log.q9": "What is a good first test? Tap one. Then tap the check mark.",
+  "log.q9.why": "Change one thing and watch. If it stays speckled, look for another cause.",
+  "log.q10": "What splits the two causes best? Tap one. Then tap the check mark.",
+  "log.q10.why": "Rain without showers, showers without rain: two such days tell you a lot.",
+  "log.q11": "What is wrong? Tap one. Then tap the check mark.",
+  "log.q11.why": "The wet place is the end of the way.",
+  "log.q12": "Which case breaks this? Tap one. Then tap the check mark.",
+  "log.q12.why": "Low is a clue, not proof. Ask when it is wet.",
+  "log.q13": "What else could it be? Tap one. Then tap the check mark.",
+  "log.q13.why": "Rain can enter on many ways. Wind direction is a good extra note.",
+  "log.q14": "What does that show? Tap one. Then tap the check mark.",
+  "log.q14.why": "A hole would go on leaking under the wrap. Here the warm air no longer meets the cold pipe.",
+  "log.q15": "What does that tell you? Tap one. Then tap the check mark.",
+  "log.q15.why": "Drying the air does not stop water that is drawn up from the ground.",
+  "log.q16": "What has failed? Tap one. Then tap the check mark.",
+  "log.q16.why": "Damp air has got in between. Wiping does not help.",
+  "log.q17": "What do you do? Tap one. Then tap the check mark.",
+  "log.q17.why": "Nobody touches wall, cord or switch. The power company cuts the power.",
+  "log.q18": "Why not? Tap one. Then tap the check mark.",
+  "log.q18.why": "Looking and noting are enough. A professional tests it with the right gear.",
+  "log.q19": "Which test is cheap and tells much? Tap one. Then tap the check mark.",
+  "log.q19.why": "A grown-up puts it on from the ground. If the wall stays wet, the crack is next.",
+  "log.q20": "What does the pattern say? Tap one. Then tap the check mark.",
+  "log.q20.why": "A shared pipe, wall or gutter is likely. The manager should hear from all three together.",
+  "log.q21": "Why? Tap one. Then tap the check mark.",
+  "log.q21.why": "No hole was closed. So it was damp air that had stood still there.",
+  "log.q22": "What is missing? Tap one. Then tap the check mark.",
+  "log.q22.why": "Feelings do not show a pattern. Three small facts do.",
+  "log.q23": "What does this prove? Tap one. Then tap the check mark.",
+  "log.q23.why": "A dry season hides a leak. It does not mend it.",
+  "log.q24": "What have both missed? Tap one. Then tap the check mark.",
+  "log.q24.why": "No leak is also a result. Cold weather and a cold surface point to the air in the room."
+ },
+ "words": {
+  "Mon rain, wet. Tue dry, dry. Wed rain, wet. Thu dry, dry.": "Mon: rain, spot wet\nTue: dry day, spot dry\nWed: rain, spot wet\nThu: dry day, spot dry",
+  "Mon rain, dry. Tue sun, wet: guests showered. Wed rain, dry. Thu sun, wet: bath day.": "Mon: rain, spot dry\nTue: sun, spot wet, guests showered\nWed: rain, spot dry\nThu: sun, spot wet, bath day",
+  "January, frost: the window drips. April, mild: dry. July, hot: dry.": "January, frost: the window drips.\nApril, mild: dry.\nJuly, hot: dry.",
+  "July, muggy: basement wall wet. October, rain: dry. January, frost: dry.": "July, muggy: basement wall wet.\nOctober, rain: dry.\nJanuary, frost: dry.",
+  "Meter at 10 p.m.: 4,512. Meter at 6 a.m.: 4,519. Nobody used water.": "Meter at 10 p.m.: 4,512\nMeter at 6 a.m.: 4,519\nNobody used water.",
+  "Ring on the ceiling: May 3 one hand wide, May 10 one hand wide, two storms between.": "Ring on the ceiling, two storms between:\nMay 3: one hand wide\nMay 10: one hand wide",
+  "Ring on the ceiling: June 1 one hand, June 8 two hands, June 15 three hands. No rain at all.": "Ring on the ceiling, no rain at all:\nJune 1: one hand\nJune 8: two hands\nJune 15: three hands"
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "title": "When life changes",
+ "intro": "You are learning to look at six places when a large change comes. What has a date comes first.",
+ "errors": {
+  "whichplacechan-as-c": {
+   "means": "You may see money in everything.",
+   "next": "Does the monthly sum change?"
+  },
+  "whichplacechan-as-i": {
+   "means": "You may think of protection with every change.",
+   "next": "Who or what is covered?"
+  },
+  "whichplacechan-as-f": {
+   "means": "You may think one change changes all papers.",
+   "next": "Which name or address stands there?"
+  },
+  "nowsoonorlater-as-a": {
+   "means": "You may feel that all of it is urgent.",
+   "next": "What happens if it waits two months?"
+  },
+  "nowsoonorlater-as-b": {
+   "means": "You may take a monthly thing for an emergency.",
+   "next": "Does it get worse each day, or only a little each month?"
+  },
+  "nowsoonorlater-as-c": {
+   "means": "You may think that all of it can wait.",
+   "next": "Would anybody be harmed if it waited half a year?"
+  },
+  "forgets-the-cost-side": {
+   "means": "A new wage may draw your eye.",
+   "next": "Which costs change too?"
+  },
+  "forgets-the-income-side": {
+   "means": "You may have read half of the change.",
+   "next": "What comes in now?"
+  },
+  "gives-the-old-month": {
+   "means": "You may have stopped early.",
+   "next": "Work out the new month."
+  },
+  "wrong-direction": {
+   "means": "You may have lost the direction.",
+   "next": "Which sums add, and which take away?"
+  },
+  "one-time-monthly": {
+   "means": "You may have read past the months.",
+   "next": "What comes once, and what comes each month?"
+  },
+  "sees-one-thing-only": {
+   "means": "You may have looked at one point only.",
+   "next": "Go through all six places."
+  },
+  "thinks-it-goes-by-itself": {
+   "means": "You may think offices know everything.",
+   "next": "Who would tell them?"
+  },
+  "waits-for-calm": {
+   "means": "A change is tiring.",
+   "next": "Which line has a date?"
+  }
+ },
+ "tasks": {
+  "which-place-changes": {
+   "title": "Which place changes?",
+   "about": "This checks that you can name the place in a plan that a sentence belongs to."
+  },
+  "now-soon-or-later": {
+   "title": "Now, soon or later?",
+   "about": "This checks that you can tell what has a date from what can wait."
+  },
+  "the-month-after": {
+   "title": "The month after",
+   "about": "This checks that you can work out the month before and after a change."
+  },
+  "what-was-overlooked": {
+   "title": "What was overlooked?",
+   "about": "This checks that you can find what was overlooked."
+  },
+  "one-change-six-places": {
+   "title": "One change, six places",
+   "materials": "Paper and pencil.",
+   "setup": "Invented:\n{w}",
+   "say": "1. Write six headings: income, costs, insurance, names on forms, taxes, papers.\n2. Write one question under each.\n3. Put a star on what has a date.\n4. Number the stars.\n5. Write who could help: a partner, a friend, an office.\n6. Compare:\n{k}",
+   "watch": [
+    {
+     "see": "If one heading stays empty:",
+     "means": "It may not change, or you passed over it.",
+     "next": "Ask: does somebody or something new stand here now?"
+    },
+    {
+     "see": "If everything has a star:",
+     "means": "Then the list does not help.",
+     "next": "Ask of each: what happens if it waits two months?"
+    },
+    {
+     "see": "If you planned only the money:",
+     "means": "The people are tired or sad or happy.",
+     "next": "Put one line on the list that makes the first week easier."
+    },
+    {
+     "see": "If you know such a change from home:",
+     "means": "Then you know more about it than this card.",
+     "next": "Work with the invented people. Nobody has to tell."
+    }
+   ],
+   "safety": "Invented people and amounts only. Write down no real account number, password or identity number. Nobody has to say anything about money at home.",
+   "values": {
+    "Yusuf and Ada have their first baby": "Yusuf and Ada have their first baby.",
+    "a date: add the baby to a health plan; then costs, less pay for a time, a will with a guardian, names on forms, taxes": "A date: add the baby to a health plan.\nThen costs, less pay for a time, a will with a guardian, names on forms, taxes.",
+    "Greta, 58, loses her job of twenty years": "Greta, 58, loses her job of twenty years.",
+    "a date: ask for unemployment pay and for health cover; then costs, the retirement plan stays hers": "A date: ask for unemployment pay and for health cover.\nThen costs, the retirement plan stays hers.",
+    "Milo, 19, moves out for his first job": "Milo, 19, moves out for his first job.",
+    "a date: notice, deposit, first rent; then budget, renters insurance, new address": "A date: notice, deposit, first rent.\nThen budget, renters insurance, new address.",
+    "the Ferreira family moves to another state": "The Ferreira family moves to another state.",
+    "a date: health plan, school, lease; then car papers, taxes of the new state, addresses": "A date: health plan, school, lease.\nThen car papers, taxes of the new state, addresses."
+   }
+  }
+ },
+ "lines": {
+  "whichplacechan": "Which place in the plan has to be looked at? Tap one. Then tap the check mark.",
+  "whichplacechan.c": "What comes in or goes out each month is different now.",
+  "whichplacechan.i": "What could be lost, or who is covered, is different now.",
+  "whichplacechan.f": "A form or a paper still names the old person, place or plan.",
+  "nowsoonorlater": "A family makes a list after a change; when is this due? Tap one. Then tap the check mark.",
+  "nowsoonorlater.a": "Waiting costs money or leaves somebody without protection.",
+  "nowsoonorlater.b": "It matters each month, but a week more does no harm.",
+  "nowsoonorlater.c": "Nothing is lost by waiting until things are calm.",
+  "themonthafter.i1": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i1.why": "2,850 less 1,550 is 1,300.",
+  "themonthafter.i2": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i2.why": "1,500 less 500 is 1,000.\n1,000 times 2 is 2,000.",
+  "themonthafter.i3": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i3.why": "330 shared by 3 is 110.\n110 plus 80 is 190.",
+  "themonthafter.i4": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i4.why": "2,550 less 1,800 is 750.",
+  "themonthafter.i5": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i5.why": "1,800 less 200 is 1,600.\n1,600 times 6 is 9,600.",
+  "themonthafter.i6": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i6.why": "810 shared by 6 is 135.\n135 plus 40 is 175.",
+  "themonthafter.i7": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i7.why": "2,150 less 1,500 is 650.",
+  "themonthafter.i8": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i8.why": "900 less 800 is 100.\n100 times 2 is 200.",
+  "themonthafter.i9": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i9.why": "270 shared by 6 is 45.\n45 plus 90 is 135.",
+  "themonthafter.i10": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i10.why": "2,700 less 1,650 is 1,050.",
+  "themonthafter.i11": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i11.why": "900 less 500 is 400.\n400 times 6 is 2,400.",
+  "themonthafter.i12": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i12.why": "870 shared by 3 is 290.\n290 plus 40 is 330.",
+  "themonthafter.i13": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i13.why": "2,600 less 1,800 is 800.",
+  "themonthafter.i14": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i14.why": "1,900 less 300 is 1,600.\n1,600 times 3 is 4,800.",
+  "themonthafter.i15": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i15.why": "660 shared by 10 is 66.\n66 plus 40 is 106.",
+  "themonthafter.i16": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i16.why": "2,450 less 2,000 is 450.",
+  "themonthafter.i17": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i17.why": "2,000 less 200 is 1,800.\n1,800 times 4 is 7,200.",
+  "themonthafter.i18": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i18.why": "390 shared by 6 is 65.\n65 plus 60 is 125.",
+  "themonthafter.i19": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i19.why": "2,650 less 2,050 is 600.",
+  "themonthafter.i20": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i20.why": "1,500 less 300 is 1,200.\n1,200 times 5 is 6,000.",
+  "themonthafter.i21": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i21.why": "900 shared by 6 is 150.\n150 plus 20 is 170.",
+  "themonthafter.i22": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i22.why": "2,150 less 1,800 is 350.",
+  "themonthafter.i23": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i23.why": "1,700 less 500 is 1,200.\n1,200 times 4 is 4,800.",
+  "themonthafter.i24": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i24.why": "870 shared by 5 is 174.\n174 plus 20 is 194.",
+  "themonthafter.i25": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i25.why": "2,450 less 1,750 is 700.",
+  "themonthafter.i26": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i26.why": "900 less 800 is 100.\n100 times 3 is 300.",
+  "themonthafter.i27": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i27.why": "420 shared by 6 is 70.\n70 plus 90 is 160.",
+  "themonthafter.i28": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i28.why": "2,350 less 2,200 is 150.",
+  "themonthafter.i29": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i29.why": "1,300 less 600 is 700.\n700 times 5 is 3,500.",
+  "themonthafter.i30": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i30.why": "180 shared by 5 is 36.\n36 plus 50 is 86.",
+  "themonthafter.i31": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i31.why": "2,600 less 2,050 is 550.",
+  "themonthafter.i32": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i32.why": "1,500 less 800 is 700.\n700 times 5 is 3,500.",
+  "themonthafter.i33": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i33.why": "210 shared by 5 is 42.\n42 plus 80 is 122.",
+  "themonthafter.i34": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i34.why": "3,350 less 2,100 is 1,250.",
+  "themonthafter.i35": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i35.why": "1,800 less 400 is 1,400.\n1,400 times 3 is 4,200.",
+  "themonthafter.i36": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i36.why": "510 shared by 5 is 102.\n102 plus 30 is 132.",
+  "themonthafter.i37": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i37.why": "2,700 less 1,900 is 800.",
+  "themonthafter.i38": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i38.why": "1,700 less 400 is 1,300.\n1,300 times 5 is 6,500.",
+  "themonthafter.i39": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i39.why": "780 shared by 5 is 156.\n156 plus 60 is 216.",
+  "themonthafter.i40": "How many dollars are left over each month now? Tap one. Then tap the check mark.",
+  "themonthafter.i40.why": "2,550 less 1,800 is 750.",
+  "themonthafter.i41": "How many dollars of savings does this take? Tap one. Then tap the check mark.",
+  "themonthafter.i41.why": "1,700 less 700 is 1,000.\n1,000 times 3 is 3,000.",
+  "themonthafter.i42": "How much more is needed in each of these months? Tap one. Then tap the check mark.",
+  "themonthafter.i42.why": "330 shared by 6 is 55.\n55 plus 50 is 105.",
+  "whatwasoverloo.i1": "What else changes each month? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i1.why": "Fees go out, and less comes in: both belong in the plan.",
+  "whatwasoverloo.i2": "What should be settled before the first bill? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i2.why": "Taxes, insurance and repairs come at once.",
+  "whatwasoverloo.i3": "What does that add to the plan? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i3.why": "Small regular costs hide in what a place does not have.",
+  "whatwasoverloo.i4": "What can be done before the move? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i4.why": "Contracts run on until somebody ends them in time.",
+  "whatwasoverloo.i5": "What is most likely missing? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i5.why": "A new place brings travel, a deposit and moving costs.",
+  "whatwasoverloo.i6": "What follows? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i6.why": "Each form has to be changed separately. In many job plans the law puts the husband or wife first, so ask the plan.",
+  "whatwasoverloo.i7": "What is the risk? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i7.why": "Job plans must give at least 30 days, not half a year.",
+  "whatwasoverloo.i8": "What is a good question? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i8.why": "No more way to work, but perhaps more for doctors and heating.",
+  "whatwasoverloo.i9": "What should they talk about? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i9.why": "Half of the rent can be easy for one and hard for the other.",
+  "whatwasoverloo.i10": "What belongs to the first week? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i10.why": "Such help often counts from the day it is asked for.",
+  "whatwasoverloo.i11": "What may have happened? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i11.why": "A missed bill brings fees. A stranger may read the mail.",
+  "whatwasoverloo.i12": "Why is less left over than before? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i12.why": "Rent, heating and internet are now paid twice. That is nobody's fault.",
+  "whatwasoverloo.i13": "What is new for her? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i13.why": "What she signs, she owes.",
+  "whatwasoverloo.i14": "What do they add? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i14.why": "Rare costs are the ones that are forgotten.",
+  "whatwasoverloo.i15": "What is missing? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i15.why": "Wages and bills go on while he is ill.",
+  "whatwasoverloo.i16": "What is true now? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i16.why": "200 more in and 250 more out: 50 less.",
+  "whatwasoverloo.i17": "Which question is easy to forget? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i17.why": "His things and what he might damage may not be covered.",
+  "whatwasoverloo.i18": "What needs a plan? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i18.why": "The month in between has costs and no income.",
+  "whatwasoverloo.i19": "What is a kind and wise order? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i19.why": "Large choices that have no date can wait.",
+  "whatwasoverloo.i20": "What can she stop paying? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i20.why": "As long as she owns the house, it needs cover.",
+  "whatwasoverloo.i21": "Which place in the plan is the most uncertain? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i21.why": "A policy from home may not count in another country.",
+  "whatwasoverloo.i22": "What do they still need? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i22.why": "The loan is only one part of what a home costs.",
+  "whatwasoverloo.i23": "What did he compare? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i23.why": "What counts for the month is what arrives.",
+  "whatwasoverloo.i24": "Why does the plan need a look all the same? Tap one. Then tap the check mark.",
+  "whatwasoverloo.i24.why": "Costs, cover and papers change with every new person."
+ }
+}

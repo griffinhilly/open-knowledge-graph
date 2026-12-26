@@ -1,0 +1,1267 @@
+{
+ "topic": "rhythm-in-poetry-and-music",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: stressed and unstressed syllable, meter, foot; iamb (da DUM), trochee (DUM da), anapest (da da DUM), dactyl (DUM da da)",
+  "share": "poems and songs both set strong against weak",
+  "differ": "a song also fixes how long each syllable lasts; a poem leaves that to the reader",
+  "fit": "in most English songs stressed syllables land on strong beats; a word on the wrong beat sounds odd, and some songs do it on purpose",
+  "langs": "not every language uses stress for verse: French counts syllables, Japanese haiku counts sound units, classical Arabic uses long and short",
+  "see": "stress can be seen and felt: a hand under the chin, a tap, larger letters"
+ },
+ "can": {
+  "foot": {
+   "claim": "recognize",
+   "does": "names the stress pattern of a word"
+  },
+  "beat": {
+   "claim": "produce",
+   "does": "puts the right syllable on the strong beat"
+  },
+  "line": {
+   "claim": "explain",
+   "does": "finds the line that keeps the beat and rules out those that break it"
+  },
+  "set": {
+   "claim": "transfer",
+   "does": "sets two lines of your own to a beat"
+  }
+ },
+ "errors": {
+  "puts-the-stress-elsewhere": {
+   "looks": "puts the stress on another syllable",
+   "suggests": "may read letter by letter",
+   "next": "say the word as if calling it across a street"
+  },
+  "keeps-another-beat": {
+   "looks": "chooses a line with another beat",
+   "suggests": "may go by the sense or by the length",
+   "next": "tap both lines: do the taps fall alike?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "pattern-of-a-word",
+   "can": "foot",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 10,
+   "params": {
+    "silent": true,
+    "ask": "foot",
+    "groups": {
+     "i": "da DUM",
+     "t": "DUM da",
+     "d": "DUM da da",
+     "a": "da da DUM"
+    },
+    "items": [
+     {
+      "t": "guitar",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "hotel",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "today",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "begin",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "return",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "balloon",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "alone",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "forget",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "below",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "machine",
+      "g": "i",
+      "e": {
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "table",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "window",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "music",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "river",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "yellow",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "pencil",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "open",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "under",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "mountain",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "sister",
+      "g": "t",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "elephant",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Saturday",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "hospital",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "animal",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "melody",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "bicycle",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "yesterday",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "energy",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "syllable",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "telephone",
+      "g": "d",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "a": "puts-the-stress-elsewhere"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "kangaroo",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "engineer",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "volunteer",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "understand",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "afternoon",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "disagree",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w36"
+     },
+     {
+      "t": "seventeen",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w37"
+     },
+     {
+      "t": "introduce",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w38"
+     },
+     {
+      "t": "recommend",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w39"
+     },
+     {
+      "t": "interrupt",
+      "g": "a",
+      "e": {
+       "i": "puts-the-stress-elsewhere",
+       "t": "puts-the-stress-elsewhere",
+       "d": "puts-the-stress-elsewhere"
+      },
+      "w": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "id": "on-the-strong-beat",
+   "can": "beat",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "beat",
+    "items": [
+     {
+      "id": "i1",
+      "a": "mor",
+      "no": {
+       "to": "puts-the-stress-elsewhere",
+       "row": "puts-the-stress-elsewhere"
+      },
+      "show": "Beat 1 of the bar is the strong one."
+     },
+     {
+      "id": "i2",
+      "a": "ja",
+      "no": {
+       "pa": "puts-the-stress-elsewhere",
+       "mas": "puts-the-stress-elsewhere"
+      },
+      "show": "A dancer stamps on the strongest syllable of “pajamas”."
+     },
+     {
+      "id": "i3",
+      "a": "riv",
+      "no": {
+       "the": "puts-the-stress-elsewhere",
+       "er": "puts-the-stress-elsewhere"
+      },
+      "show": "A deaf poet writes “the river” with the stressed part larger."
+     },
+     {
+      "id": "i4",
+      "a": "pu",
+      "no": {
+       "com": "puts-the-stress-elsewhere",
+       "ter": "puts-the-stress-elsewhere"
+      },
+      "show": "A rapper wants the drum to hit with “computer”."
+     },
+     {
+      "id": "i5",
+      "a": "el",
+      "no": {
+       "e": "puts-the-stress-elsewhere",
+       "phant": "puts-the-stress-elsewhere"
+      },
+      "show": "A song writer sets “elephant” to three notes, one of them on a strong beat."
+     },
+     {
+      "id": "i6",
+      "a": "win",
+      "no": {
+       "a": "puts-the-stress-elsewhere",
+       "dow": "puts-the-stress-elsewhere"
+      },
+      "show": "A reader taps the table once for “a window”."
+     },
+     {
+      "id": "i7",
+      "a": "roo",
+      "no": {
+       "kan": "puts-the-stress-elsewhere",
+       "ga": "puts-the-stress-elsewhere"
+      },
+      "show": "In a dictionary one syllable of “kangaroo” has the stress mark."
+     },
+     {
+      "id": "i8",
+      "a": "spring",
+      "no": {
+       "in": "puts-the-stress-elsewhere",
+       "the": "puts-the-stress-elsewhere"
+      },
+      "show": "On a poster “in the spring” is printed as it is spoken, the stressed part in bold."
+     },
+     {
+      "id": "i9",
+      "a": "sat",
+      "no": {
+       "ur": "puts-the-stress-elsewhere",
+       "day": "puts-the-stress-elsewhere"
+      },
+      "show": "“Saturday” has three syllables."
+     },
+     {
+      "id": "i10",
+      "a": "sis",
+      "no": {
+       "my": "puts-the-stress-elsewhere",
+       "ter": "puts-the-stress-elsewhere"
+      },
+      "show": "Someone calls “my sister” across the street."
+     },
+     {
+      "id": "i11",
+      "a": "ca",
+      "no": {
+       "va": "puts-the-stress-elsewhere",
+       "tion": "puts-the-stress-elsewhere"
+      },
+      "show": "Beat 1 of the bar is the strong one."
+     },
+     {
+      "id": "i12",
+      "a": "ta",
+      "no": {
+       "po": "puts-the-stress-elsewhere",
+       "to": "puts-the-stress-elsewhere"
+      },
+      "show": "A dancer stamps on the strongest syllable of “potato”."
+     },
+     {
+      "id": "i13",
+      "a": "or",
+      "no": {
+       "ches": "puts-the-stress-elsewhere",
+       "tra": "puts-the-stress-elsewhere"
+      },
+      "show": "A deaf poet writes “orchestra” with the stressed part larger."
+     },
+     {
+      "id": "i14",
+      "a": "in",
+      "no": {
+       "stru": "puts-the-stress-elsewhere",
+       "ments": "puts-the-stress-elsewhere"
+      },
+      "show": "A rapper wants the drum to hit with “instruments”."
+     },
+     {
+      "id": "i15",
+      "a": "tem",
+      "no": {
+       "sep": "puts-the-stress-elsewhere",
+       "ber": "puts-the-stress-elsewhere"
+      },
+      "show": "A song writer sets “September” to three notes, one of them on a strong beat."
+     },
+     {
+      "id": "i16",
+      "a": "end",
+      "no": {
+       "at": "puts-the-stress-elsewhere",
+       "the": "puts-the-stress-elsewhere"
+      },
+      "show": "A reader taps the table once for “at the end”."
+     },
+     {
+      "id": "i17",
+      "a": "bi",
+      "no": {
+       "cy": "puts-the-stress-elsewhere",
+       "cle": "puts-the-stress-elsewhere"
+      },
+      "show": "In a dictionary one syllable of “bicycle” has the stress mark."
+     },
+     {
+      "id": "i18",
+      "a": "dan",
+      "no": {
+       "ger": "puts-the-stress-elsewhere",
+       "ous": "puts-the-stress-elsewhere"
+      },
+      "show": "On a poster “dangerous” is printed as it is spoken, the stressed part in bold."
+     },
+     {
+      "id": "i19",
+      "a": "hos",
+      "no": {
+       "pi": "puts-the-stress-elsewhere",
+       "tal": "puts-the-stress-elsewhere"
+      },
+      "show": "“hospital” has three syllables."
+     },
+     {
+      "id": "i20",
+      "a": "gar",
+      "no": {
+       "the": "puts-the-stress-elsewhere",
+       "den": "puts-the-stress-elsewhere"
+      },
+      "show": "Someone calls “the garden” across the street."
+     },
+     {
+      "id": "i21",
+      "a": "for",
+      "no": {
+       "per": "puts-the-stress-elsewhere",
+       "mance": "puts-the-stress-elsewhere"
+      },
+      "show": "Beat 1 of the bar is the strong one."
+     },
+     {
+      "id": "i22",
+      "a": "street",
+      "no": {
+       "in": "puts-the-stress-elsewhere",
+       "the": "puts-the-stress-elsewhere"
+      },
+      "show": "A dancer stamps on the strongest syllable of “in the street”."
+     },
+     {
+      "id": "i23",
+      "a": "av",
+      "no": {
+       "a": "puts-the-stress-elsewhere",
+       "lanche": "puts-the-stress-elsewhere"
+      },
+      "show": "A deaf poet writes “avalanche” with the stressed part larger."
+     },
+     {
+      "id": "i24",
+      "a": "beach",
+      "no": {
+       "on": "puts-the-stress-elsewhere",
+       "the": "puts-the-stress-elsewhere"
+      },
+      "show": "A rapper wants the drum to hit with “on the beach”."
+     },
+     {
+      "id": "i25",
+      "a": "cal",
+      "no": {
+       "en": "puts-the-stress-elsewhere",
+       "dar": "puts-the-stress-elsewhere"
+      },
+      "show": "A song writer sets “calendar” to three notes, one of them on a strong beat."
+     },
+     {
+      "id": "i26",
+      "a": "yes",
+      "no": {
+       "ter": "puts-the-stress-elsewhere",
+       "day": "puts-the-stress-elsewhere"
+      },
+      "show": "A reader taps the table once for “yesterday”."
+     },
+     {
+      "id": "i27",
+      "a": "si",
+      "no": {
+       "mu": "puts-the-stress-elsewhere",
+       "cian": "puts-the-stress-elsewhere"
+      },
+      "show": "In a dictionary one syllable of “musician” has the stress mark."
+     },
+     {
+      "id": "i28",
+      "a": "sea",
+      "no": {
+       "by": "puts-the-stress-elsewhere",
+       "the": "puts-the-stress-elsewhere"
+      },
+      "show": "On a poster “by the sea” is printed as it is spoken, the stressed part in bold."
+     },
+     {
+      "id": "i29",
+      "a": "an",
+      "no": {
+       "i": "puts-the-stress-elsewhere",
+       "mal": "puts-the-stress-elsewhere"
+      },
+      "show": "“animal” has three syllables."
+     },
+     {
+      "id": "i30",
+      "a": "oc",
+      "no": {
+       "to": "puts-the-stress-elsewhere",
+       "pus": "puts-the-stress-elsewhere"
+      },
+      "show": "Someone calls “octopus” across the street."
+     }
+    ]
+   }
+  },
+  {
+   "id": "keep-the-beat",
+   "can": "line",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "line",
+    "items": [
+     {
+      "id": "i1",
+      "a": "“I heard a train go by at night”",
+      "no": {
+       "“Someone left the garden open”": "keeps-another-beat",
+       "“When the snow has all gone we will plant a new tree”": "keeps-another-beat"
+      },
+      "show": "“The kettle hums, the window sings”"
+     },
+     {
+      "id": "i2",
+      "a": "“Morning finds the harbor sleeping”",
+      "no": {
+       "“Tomorrow brings another ship”": "keeps-another-beat",
+       "“When the snow has all gone we will plant a new tree”": "keeps-another-beat"
+      },
+      "show": "“Seven sailors cross the water”"
+     },
+     {
+      "id": "i3",
+      "a": "“On the day of the fair we were up with the sun”",
+      "no": {
+       "“Nobody knows where the cat went this morning”": "keeps-another-beat",
+       "“Tomorrow brings another ship”": "keeps-another-beat"
+      },
+      "show": "“In the back of the bus there’s a man with a drum”"
+     },
+     {
+      "id": "i4",
+      "a": "“The baker sold his final loaf”",
+      "no": {
+       "“Paper lanterns over water”": "keeps-another-beat",
+       "“Like a leaf on the wind it was gone in a flash”": "keeps-another-beat"
+      },
+      "show": "“A yellow leaf is on the stair”"
+     },
+     {
+      "id": "i5",
+      "a": "“Copper kettles, wooden ladles”",
+      "no": {
+       "“She found a key inside a shoe”": "keeps-another-beat",
+       "“Like a leaf on the wind it was gone in a flash”": "keeps-another-beat"
+      },
+      "show": "“Turn the corner, find the market”"
+     },
+     {
+      "id": "i6",
+      "a": "“There’s a goat on the roof and a duck in the bath”",
+      "no": {
+       "“Yesterday evening the lamps were all golden”": "keeps-another-beat",
+       "“Silver needles, yellow ribbon”": "keeps-another-beat"
+      },
+      "show": "“At the end of the pier there’s a light in the fog”"
+     },
+     {
+      "id": "i7",
+      "a": "“Tomorrow brings another ship”",
+      "no": {
+       "“Every Monday Tom goes fishing”": "keeps-another-beat",
+       "“From the top of the hill you can look at the sea”": "keeps-another-beat"
+      },
+      "show": "“We took the road beside the lake”"
+     },
+     {
+      "id": "i8",
+      "a": "“Someone left the garden open”",
+      "no": {
+       "“My brother built a boat of wood”": "keeps-another-beat",
+       "“From the top of the hill you can look at the sea”": "keeps-another-beat"
+      },
+      "show": "“Under bridges run the rivers”"
+     },
+     {
+      "id": "i9",
+      "a": "“And the rain on the tent was as loud as a band”",
+      "no": {
+       "“Over the meadow the swallows are flying”": "keeps-another-beat",
+       "“My brother built a boat of wood”": "keeps-another-beat"
+      },
+      "show": "“With a hop and a skip she was over the wall”"
+     },
+     {
+      "id": "i10",
+      "a": "“She found a key inside a shoe”",
+      "no": {
+       "“Silver needles, yellow ribbon”": "keeps-another-beat",
+       "“In the back of the bus there’s a man with a drum”": "keeps-another-beat"
+      },
+      "show": "“I heard a train go by at night”"
+     },
+     {
+      "id": "i11",
+      "a": "“Paper lanterns over water”",
+      "no": {
+       "“The garden waits beneath the snow”": "keeps-another-beat",
+       "“In the back of the bus there’s a man with a drum”": "keeps-another-beat"
+      },
+      "show": "“Morning finds the harbor sleeping”"
+     },
+     {
+      "id": "i12",
+      "a": "“In the heat of the day not a leaf would have moved”",
+      "no": {
+       "“Carry the basket of plums to the kitchen”": "keeps-another-beat",
+       "“Seven sailors cross the water”": "keeps-another-beat"
+      },
+      "show": "“On the day of the fair we were up with the sun”"
+     },
+     {
+      "id": "i13",
+      "a": "“My brother built a boat of wood”",
+      "no": {
+       "“Winter whistles down the valley”": "keeps-another-beat",
+       "“At the end of the pier there’s a light in the fog”": "keeps-another-beat"
+      },
+      "show": "“The baker sold his final loaf”"
+     },
+     {
+      "id": "i14",
+      "a": "“Every Monday Tom goes fishing”",
+      "no": {
+       "“An empty chair, a cup of tea”": "keeps-another-beat",
+       "“At the end of the pier there’s a light in the fog”": "keeps-another-beat"
+      },
+      "show": "“Copper kettles, wooden ladles”"
+     },
+     {
+      "id": "i15",
+      "a": "“When the snow has all gone we will plant a new tree”",
+      "no": {
+       "“Somebody painted the fence in the summer”": "keeps-another-beat",
+       "“An empty chair, a cup of tea”": "keeps-another-beat"
+      },
+      "show": "“There’s a goat on the roof and a duck in the bath”"
+     },
+     {
+      "id": "i16",
+      "a": "“The garden waits beneath the snow”",
+      "no": {
+       "“Seven sailors cross the water”": "keeps-another-beat",
+       "“With a hop and a skip she was over the wall”": "keeps-another-beat"
+      },
+      "show": "“Tomorrow brings another ship”"
+     },
+     {
+      "id": "i17",
+      "a": "“Silver needles, yellow ribbon”",
+      "no": {
+       "“The kettle hums, the window sings”": "keeps-another-beat",
+       "“With a hop and a skip she was over the wall”": "keeps-another-beat"
+      },
+      "show": "“Someone left the garden open”"
+     },
+     {
+      "id": "i18",
+      "a": "“Like a leaf on the wind it was gone in a flash”",
+      "no": {
+       "“Nobody knows where the cat went this morning”": "keeps-another-beat",
+       "“Under bridges run the rivers”": "keeps-another-beat"
+      },
+      "show": "“And the rain on the tent was as loud as a band”"
+     },
+     {
+      "id": "i19",
+      "a": "“An empty chair, a cup of tea”",
+      "no": {
+       "“Turn the corner, find the market”": "keeps-another-beat",
+       "“On the day of the fair we were up with the sun”": "keeps-another-beat"
+      },
+      "show": "“She found a key inside a shoe”"
+     },
+     {
+      "id": "i20",
+      "a": "“Winter whistles down the valley”",
+      "no": {
+       "“A yellow leaf is on the stair”": "keeps-another-beat",
+       "“On the day of the fair we were up with the sun”": "keeps-another-beat"
+      },
+      "show": "“Paper lanterns over water”"
+     },
+     {
+      "id": "i21",
+      "a": "“From the top of the hill you can look at the sea”",
+      "no": {
+       "“Yesterday evening the lamps were all golden”": "keeps-another-beat",
+       "“A yellow leaf is on the stair”": "keeps-another-beat"
+      },
+      "show": "“In the heat of the day not a leaf would have moved”"
+     },
+     {
+      "id": "i22",
+      "a": "“The kettle hums, the window sings”",
+      "no": {
+       "“Under bridges run the rivers”": "keeps-another-beat",
+       "“There’s a goat on the roof and a duck in the bath”": "keeps-another-beat"
+      },
+      "show": "“My brother built a boat of wood”"
+     },
+     {
+      "id": "i23",
+      "a": "“Seven sailors cross the water”",
+      "no": {
+       "“We took the road beside the lake”": "keeps-another-beat",
+       "“There’s a goat on the roof and a duck in the bath”": "keeps-another-beat"
+      },
+      "show": "“Every Monday Tom goes fishing”"
+     },
+     {
+      "id": "i24",
+      "a": "“In the back of the bus there’s a man with a drum”",
+      "no": {
+       "“Over the meadow the swallows are flying”": "keeps-another-beat",
+       "“Copper kettles, wooden ladles”": "keeps-another-beat"
+      },
+      "show": "“When the snow has all gone we will plant a new tree”"
+     },
+     {
+      "id": "i25",
+      "a": "“A yellow leaf is on the stair”",
+      "no": {
+       "“Morning finds the harbor sleeping”": "keeps-another-beat",
+       "“And the rain on the tent was as loud as a band”": "keeps-another-beat"
+      },
+      "show": "“The garden waits beneath the snow”"
+     },
+     {
+      "id": "i26",
+      "a": "“Turn the corner, find the market”",
+      "no": {
+       "“I heard a train go by at night”": "keeps-another-beat",
+       "“And the rain on the tent was as loud as a band”": "keeps-another-beat"
+      },
+      "show": "“Silver needles, yellow ribbon”"
+     },
+     {
+      "id": "i27",
+      "a": "“At the end of the pier there’s a light in the fog”",
+      "no": {
+       "“Carry the basket of plums to the kitchen”": "keeps-another-beat",
+       "“I heard a train go by at night”": "keeps-another-beat"
+      },
+      "show": "“Like a leaf on the wind it was gone in a flash”"
+     },
+     {
+      "id": "i28",
+      "a": "“We took the road beside the lake”",
+      "no": {
+       "“Copper kettles, wooden ladles”": "keeps-another-beat",
+       "“In the heat of the day not a leaf would have moved”": "keeps-another-beat"
+      },
+      "show": "“An empty chair, a cup of tea”"
+     },
+     {
+      "id": "i29",
+      "a": "“Under bridges run the rivers”",
+      "no": {
+       "“The baker sold his final loaf”": "keeps-another-beat",
+       "“In the heat of the day not a leaf would have moved”": "keeps-another-beat"
+      },
+      "show": "“Winter whistles down the valley”"
+     },
+     {
+      "id": "i30",
+      "a": "“With a hop and a skip she was over the wall”",
+      "no": {
+       "“Somebody painted the fence in the summer”": "keeps-another-beat",
+       "“Paper lanterns over water”": "keeps-another-beat"
+      },
+      "show": "“From the top of the hill you can look at the sea”"
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lines-and-a-beat",
+   "can": "set",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "da DUM da DUM da DUM da DUM",
+      "e": "“The kettle hums, the window sings”",
+      "t": "a bus stop"
+     },
+     {
+      "p": "DUM da DUM da DUM da DUM da",
+      "e": "“Paper lanterns over water”",
+      "t": "a market"
+     },
+     {
+      "p": "da da DUM da da DUM da da DUM da da DUM",
+      "e": "“There’s a goat on the roof and a duck in the bath”",
+      "t": "a storm"
+     }
+    ]
+   },
+   "materials": "paper, pencil",
+   "setup": "pattern: {p} | example: {e}",
+   "ask": "write two lines with this pattern about {t} | mark every stressed syllable with a stroke | tap the strokes on the table and say or sign the words over them, evenly | now shift the words by one tap, so that light syllables fall on the strong beat: what does it do to the sense? | choose one place where breaking the pattern helps, and break it there | a partner marks the stresses of your lines without seeing yours; compare",
+   "watch": [
+    {
+     "see": "you say all syllables equally strong",
+     "means": "you may be reading letter by letter",
+     "next": "say it to somebody across the street"
+    },
+    {
+     "see": "a stroke falls on “the” or “of”",
+     "means": "a small word has taken the strong place",
+     "next": "turn the words round, or choose a longer one"
+    },
+    {
+     "see": "you and your partner mark a word differently",
+     "means": "some words are said in two ways, and dialects differ",
+     "next": "look it up, and note both"
+    },
+    {
+     "see": "the lines rhyme but limp",
+     "means": "rhyme and beat are two things",
+     "next": "forget the rhyme and mend the beat first"
+    }
+   ],
+   "safety": "tap softly; nothing loud close to an ear"
+  }
+ ],
+ "left_out": {
+  "whole poems by known authors": "the lines are our own",
+  "verse in languages without stress meter": "one line in the lesson"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Foot_(prosody)"
+ ],
+ "lines": {
+  "foot": "say the word aloud: which pattern does it have? (da is light, DUM is stressed)",
+  "foot.i": "light, then stressed: an iamb",
+  "foot.t": "stressed, then light: a trochee",
+  "foot.d": "stressed, then two light ones: a dactyl",
+  "foot.a": "the stress comes last: an anapest",
+  "foot.w1": "gui-TAR",
+  "foot.w2": "ho-TEL",
+  "foot.w3": "to-DAY",
+  "foot.w4": "be-GIN",
+  "foot.w5": "re-TURN",
+  "foot.w6": "bal-LOON",
+  "foot.w7": "a-LONE",
+  "foot.w8": "for-GET",
+  "foot.w9": "be-LOW",
+  "foot.w10": "ma-CHINE",
+  "foot.w11": "TA-ble",
+  "foot.w12": "WIN-dow",
+  "foot.w13": "MU-sic",
+  "foot.w14": "RIV-er",
+  "foot.w15": "YEL-low",
+  "foot.w16": "PEN-cil",
+  "foot.w17": "O-pen",
+  "foot.w18": "UN-der",
+  "foot.w19": "MOUN-tain",
+  "foot.w20": "SIS-ter",
+  "foot.w21": "EL-e-phant",
+  "foot.w22": "SAT-ur-day",
+  "foot.w23": "HOS-pi-tal",
+  "foot.w24": "AN-i-mal",
+  "foot.w25": "MEL-o-dy",
+  "foot.w26": "BI-cy-cle",
+  "foot.w27": "YES-ter-day",
+  "foot.w28": "EN-er-gy",
+  "foot.w29": "SYL-la-ble",
+  "foot.w30": "TEL-e-phone",
+  "foot.w31": "kan-ga-ROO",
+  "foot.w32": "en-gi-NEER",
+  "foot.w33": "vol-un-TEER",
+  "foot.w34": "un-der-STAND",
+  "foot.w35": "af-ter-NOON",
+  "foot.w36": "dis-a-GREE",
+  "foot.w37": "sev-en-TEEN",
+  "foot.w38": "in-tro-DUCE",
+  "foot.w39": "rec-om-MEND",
+  "foot.w40": "in-ter-RUPT",
+  "beat.i1": "which syllable of “tomorrow” belongs there?",
+  "beat.i1.why": "to MOR row",
+  "beat.i2": "where does the foot come down?",
+  "beat.i2.why": "pa JA mas",
+  "beat.i3": "which part?",
+  "beat.i3.why": "the RIV er",
+  "beat.i4": "which syllable meets the drum?",
+  "beat.i4.why": "com PU ter",
+  "beat.i5": "which syllable gets the strong beat?",
+  "beat.i5.why": "EL e phant",
+  "beat.i6": "on which syllable does the tap fall?",
+  "beat.i6.why": "a WIN dow",
+  "beat.i7": "which one?",
+  "beat.i7.why": "kan ga ROO",
+  "beat.i8": "what is in bold?",
+  "beat.i8.why": "in the SPRING",
+  "beat.i9": "which one is stressed?",
+  "beat.i9.why": "SAT ur day",
+  "beat.i10": "which syllable comes out strongest?",
+  "beat.i10.why": "my SIS ter",
+  "beat.i11": "which syllable of “vacation” belongs there?",
+  "beat.i11.why": "va CA tion",
+  "beat.i12": "where does the foot come down?",
+  "beat.i12.why": "po TA to",
+  "beat.i13": "which part?",
+  "beat.i13.why": "OR ches tra",
+  "beat.i14": "which syllable meets the drum?",
+  "beat.i14.why": "IN stru ments",
+  "beat.i15": "which syllable gets the strong beat?",
+  "beat.i15.why": "Sep TEM ber",
+  "beat.i16": "on which syllable does the tap fall?",
+  "beat.i16.why": "at the END",
+  "beat.i17": "which one?",
+  "beat.i17.why": "BI cy cle",
+  "beat.i18": "what is in bold?",
+  "beat.i18.why": "DAN ger ous",
+  "beat.i19": "which one is stressed?",
+  "beat.i19.why": "HOS pi tal",
+  "beat.i20": "which syllable comes out strongest?",
+  "beat.i20.why": "the GAR den",
+  "beat.i21": "which syllable of “performance” belongs there?",
+  "beat.i21.why": "per FOR mance",
+  "beat.i22": "where does the foot come down?",
+  "beat.i22.why": "in the STREET",
+  "beat.i23": "which part?",
+  "beat.i23.why": "AV a lanche",
+  "beat.i24": "which syllable meets the drum?",
+  "beat.i24.why": "on the BEACH",
+  "beat.i25": "which syllable gets the strong beat?",
+  "beat.i25.why": "CAL en dar",
+  "beat.i26": "on which syllable does the tap fall?",
+  "beat.i26.why": "YES ter day",
+  "beat.i27": "which one?",
+  "beat.i27.why": "mu SI cian",
+  "beat.i28": "what is in bold?",
+  "beat.i28.why": "by the SEA",
+  "beat.i29": "which one is stressed?",
+  "beat.i29.why": "AN i mal",
+  "beat.i30": "which syllable comes out strongest?",
+  "beat.i30.why": "OC to pus",
+  "line.i1": "which line has the same beat?",
+  "line.i1.why": "both go da DUM, four times",
+  "line.i2": "which line could follow and keep the beat?",
+  "line.i2.why": "both go DUM da, four times",
+  "line.i3": "a drum plays each syllable, the stressed ones harder: which other line fits the same drum part?",
+  "line.i3.why": "both go da da DUM, four times",
+  "line.i4": "which line can be sung to the same notes, syllable for syllable?",
+  "line.i4.why": "both go da DUM, four times",
+  "line.i5": "which other line marches in step with this one?",
+  "line.i5.why": "both go DUM da, four times",
+  "line.i6": "you write a poem that begins like this: what fits as line two?",
+  "line.i6.why": "both go da da DUM, four times",
+  "line.i7": "mark the stresses: which line has the same marks?",
+  "line.i7.why": "both go da DUM, four times",
+  "line.i8": "a friend taps each syllable, the stressed ones harder: which line has the same taps?",
+  "line.i8.why": "both go DUM da, four times",
+  "line.i9": "which line has the same beat?",
+  "line.i9.why": "both go da da DUM, four times",
+  "line.i10": "which line could follow and keep the beat?",
+  "line.i10.why": "both go da DUM, four times",
+  "line.i11": "a drum plays each syllable, the stressed ones harder: which other line fits the same drum part?",
+  "line.i11.why": "both go DUM da, four times",
+  "line.i12": "which line can be sung to the same notes, syllable for syllable?",
+  "line.i12.why": "both go da da DUM, four times",
+  "line.i13": "which other line marches in step with this one?",
+  "line.i13.why": "both go da DUM, four times",
+  "line.i14": "you write a poem that begins like this: what fits as line two?",
+  "line.i14.why": "both go DUM da, four times",
+  "line.i15": "mark the stresses: which line has the same marks?",
+  "line.i15.why": "both go da da DUM, four times",
+  "line.i16": "a friend taps each syllable, the stressed ones harder: which line has the same taps?",
+  "line.i16.why": "both go da DUM, four times",
+  "line.i17": "which line has the same beat?",
+  "line.i17.why": "both go DUM da, four times",
+  "line.i18": "which line could follow and keep the beat?",
+  "line.i18.why": "both go da da DUM, four times",
+  "line.i19": "a drum plays each syllable, the stressed ones harder: which other line fits the same drum part?",
+  "line.i19.why": "both go da DUM, four times",
+  "line.i20": "which line can be sung to the same notes, syllable for syllable?",
+  "line.i20.why": "both go DUM da, four times",
+  "line.i21": "which other line marches in step with this one?",
+  "line.i21.why": "both go da da DUM, four times",
+  "line.i22": "you write a poem that begins like this: what fits as line two?",
+  "line.i22.why": "both go da DUM, four times",
+  "line.i23": "mark the stresses: which line has the same marks?",
+  "line.i23.why": "both go DUM da, four times",
+  "line.i24": "a friend taps each syllable, the stressed ones harder: which line has the same taps?",
+  "line.i24.why": "both go da da DUM, four times",
+  "line.i25": "which line has the same beat?",
+  "line.i25.why": "both go da DUM, four times",
+  "line.i26": "which line could follow and keep the beat?",
+  "line.i26.why": "both go DUM da, four times",
+  "line.i27": "a drum plays each syllable, the stressed ones harder: which other line fits the same drum part?",
+  "line.i27.why": "both go da da DUM, four times",
+  "line.i28": "which line can be sung to the same notes, syllable for syllable?",
+  "line.i28.why": "both go da DUM, four times",
+  "line.i29": "which other line marches in step with this one?",
+  "line.i29.why": "both go DUM da, four times",
+  "line.i30": "you write a poem that begins like this: what fits as line two?",
+  "line.i30.why": "both go da da DUM, four times"
+ }
+}

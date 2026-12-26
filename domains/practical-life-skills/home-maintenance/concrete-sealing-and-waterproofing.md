@@ -24,53 +24,77 @@ status: validated
 # Concrete Sealing and Waterproofing
 
 ## Core Idea
-Concrete is porous and will absorb water, dust, and stains unless sealed. Sealing concrete driveways, patios, and basement floors protects them from moisture damage and weather while easing future cleaning and maintenance.
+Concrete looks solid, but it is full of tiny pores that take up water. In frost, that water can break the surface. A sealer keeps rain out: one kind works inside the pores, another makes a film on top. A sealer does not stop water that pushes in from wet soil. That water has to be led away first.
+
+## How It's Best Learned
+1. Choose dry concrete or stone outside, away from cars.
+2. Put three drops of water on it, far apart.
+3. Look after 1 minute and after 5. Is it a round bead, or a dark spot that soaked in?
+4. Write what each drop shows.
+5. Measure the surface with a tape and work out its area.
+6. Look where rain runs: away from the house or toward it?
+
+A grown-up or a professional does the washing, cleaning and sealing. Read the label together: fresh air, gloves, temperature and hours to dry. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+
+Stuck? Test a glazed tile and a brick. You will see both results side by side.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner pressure washes their patio and applies sealer the same day because the surface looks dry. Two weeks later the sealer peels off in sheets. What most likely went wrong?"
+- question: "A patio is washed in the morning and gets a film sealer the same day, because the top looks dry. Two weeks later the film peels. Why?"
   type: multiple-choice
   options:
-    - "They used a penetrating sealer instead of a topical sealer"
-    - "They applied sealer before the concrete had fully dried — concrete absorbs moisture from below even when the surface looks dry"
-    - "They pressure washed too aggressively and damaged the concrete surface"
-    - "They applied too many coats in a single session"
-  answer: 1
-  explanation: "Concrete moisture comes from below as well as the surface. The correct sequence requires 24–48 hours of drying time after washing before applying any sealer. Sealer applied over inadequately dried concrete traps moisture beneath it, causing adhesion failure and peeling. The surface appearing dry is not sufficient — the interior must dry too."
+    - "The concrete was still damp inside."
+    - "The patio had been washed too clean."
+    - "One coat of sealer is never enough."
+    - "The sealer was much too expensive."
+  answer: 0
+  explanation: "The top dries first. Damp from inside pushes the film off. The label gives the hours to wait, often a day or two."
 
-- question: "A homeowner wants to protect a heavily trafficked concrete driveway without changing its appearance. Which product is most appropriate?"
+- question: "Front steps need protection from frost. They must keep their look and their grip. What fits?"
   type: multiple-choice
   options:
-    - "An acrylic topical sealer — durable film coating for high-traffic surfaces"
-    - "A polyurethane topical sealer — maximum durability with a glossy finish"
-    - "A penetrating silane or siloxane sealer — reacts chemically with the concrete without altering surface appearance"
-    - "An elastomeric waterproofing membrane — designed for vertical surfaces under hydrostatic pressure"
+    - "A glossy film"
+    - "A coat of floor paint"
+    - "A penetrating sealer"
+    - "A rubber mat glued on"
   answer: 2
-  explanation: "Penetrating sealers (silane/siloxane) soak into the pores and react chemically, creating a hydrophobic barrier that leaves the surface appearance unchanged. Topical sealers (acrylic, polyurethane) form a visible film that adds gloss and changes the look. The elastomeric membrane is designed for basement walls resisting hydrostatic pressure — the wrong application for a driveway. Option C is the only one that meets both protection and appearance requirements."
+  explanation: "It works inside the pores, so nothing smooth lies on top. A film or paint changes the look and can be slippery when wet."
 
-- question: "Sealing concrete is primarily a cosmetic treatment that prevents staining and makes surfaces easier to clean."
+- question: "Puddles stand in a basement after each rain. Sealing the floor on the inside is the first thing to do."
   type: true-false
   answer: false
-  explanation: "Sealing is structural, not merely cosmetic. Concrete is porous, and water that enters its capillaries will expand when it freezes, cracking the concrete from within. In freeze-thaw climates, unsealed concrete degrades much faster because of this internal cracking — damage that is irreversible. Sealing prevents moisture intrusion before that damage occurs. Easier cleaning is a secondary benefit, but the primary function is preventing structural failure."
+  explanation: "The water comes from outside. First look at gutters, downspouts and the slope of the ground. A coat inside is often pushed off again."
 
-- question: "If water poured on a sealed concrete surface soaks in within a minute, this means the sealer is still curing and has not yet fully set."
+- question: "A drop of water soaks in within a minute on dry concrete. That shows that no sealer is working at that spot."
   type: true-false
-  answer: false
-  explanation: "Water soaking in quickly means the sealer is depleted and the surface needs to be resealed — not that it's still curing. The water bead test works the other way: if water beads up and rolls off, the sealer is working; if it soaks in, the sealer has worn out. Catching the 'soak-in' stage before visible cracking appears is how homeowners maintain concrete proactively rather than paying for repairs."
+  answer: true
+  explanation: "Open pores drink. A sealed spot keeps the drop round for a while. One drop speaks for one spot only, so test several."
 
-- question: "Why is surface preparation described as '80% of the job' when sealing concrete, and what happens if you skip or rush it?"
+- question: "Why do most sealer jobs fail before the can is even opened? Name three things that have to be right first."
   type: short-answer
-  answer: "Sealer bonds to the concrete surface — if that surface is dirty, oily, or previously sealed, the new sealer has nothing to adhere to and will fail by peeling or bubbling. Existing cracks must also be repaired so moisture cannot bypass the sealer. And the concrete must be fully dry (24–48 hours) because trapped moisture under the sealer causes adhesion failure. Skipping preparation produces a sealer that fails quickly, requiring the entire job to be stripped and redone — far more work than thorough prep would have required."
-  explanation: "Sealing failures are almost always due to surface preparation errors, not sealer quality. Cleaning removes contaminants that prevent bonding, crack repair closes pathways moisture could use to get under the sealer, and full drying ensures no moisture is trapped beneath. Each step removes a specific failure mode. The sealer itself is straightforward to apply — the skill and discipline is all in the preparation."
+  answer: "The surface must be clean, or the coat holds on to dirt. It must be dry inside, or damp pushes the film off. Cracks must be filled, or water gets under the coat."
+  explanation: "The sealer can only hold on to what is there. That is why most of the time goes into getting ready."
 ```
 
 ## Explainer
 
-Concrete looks solid, but at the microscopic level it is full of tiny pores and capillaries. Water enters these voids, and when it freezes, it expands — cracking the concrete from within. This is why unprotected concrete in freeze-thaw climates degrades so much faster than in warm ones, and why sealing is not cosmetic but structural. If you have already worked on concrete crack repair, you have seen the end result of moisture intrusion; sealing is how you prevent that damage from occurring in the first place.
+Concrete drinks water. It is full of tiny pores, and water goes into them. When it freezes, the water gets bigger and can break the surface.
 
-There are two fundamentally different types of protection: **sealers** and **waterproofing membranes**. Sealers penetrate the concrete or form a surface coating that repels water, oil, and stains. They are appropriate for horizontal surfaces exposed to weather — driveways, patios, and pool decks. Penetrating sealers (silane or siloxane-based) soak into the pores and react chemically with the concrete, creating a hydrophobic barrier that does not change the surface appearance. Topical sealers (acrylic, epoxy, or polyurethane) form a film on top that can add gloss and color but requires periodic reapplication as it wears. For basement floors, you often want both: a topical sealer on the floor surface and a **waterproofing membrane** (elastomeric coating applied to walls) to stop hydrostatic pressure — water being pushed inward by soil moisture.
+There are two kinds of sealer. A penetrating sealer works inside the pores. The look and the grip stay as they were, and there is no coat to wear off. A film lies on top. It gives shine or color and keeps spills off. It wears, and it can get slippery.
 
-Surface preparation is 80% of the job. Sealer applied over dirty, dusty, or previously sealed concrete will fail by peeling or bubbling. The correct sequence is: clean thoroughly (pressure wash for exterior surfaces, degrease any oil stains), repair any existing cracks (so moisture cannot bypass the sealer at those points), allow complete drying (at least 24–48 hours — concrete absorbs moisture from below even when the surface looks dry), and then apply sealer in thin, even coats. Temperature matters: most sealers should not be applied below 50°F or above 90°F, and rain within 24 hours of application will ruin the job.
+No sealer holds back water that pushes in from wet soil. So first look at gutters, downspouts and the slope of the ground.
 
-**Reapplication frequency** depends on the sealer type and traffic level. A penetrating sealer on a low-traffic patio might last 5–10 years. An acrylic topical sealer on a driveway might need reapplication every 2–3 years. The test is simple: pour a few drops of water on the surface. If they bead up and roll off, the sealer is still working. If they soak in within a minute, it is time to reseal. Catching this at the "soak-in" stage — before visible wear and cracking — is how you maintain the investment rather than pay for repairs.
+A drop test shows what the surface does now. Put a drop on dry concrete. If it stays round, the sealer works at that spot. If it soaks in, the pores there are open.
+
+Timing matters too. New concrete needs about 28 days before it is sealed. Washed concrete needs time to dry inside, although the top looks dry. A coat laid on damp concrete can peel off in sheets.
+
+**A worked example.** A patio is 15 by 12 feet. Three drops near the door soak in. Three at the edge stay round. So the sealer is worn where people walk. The area is 15 × 12 = 180 square feet. The label says 200 square feet for each gallon, so one gallon is enough. It asks for 50 to 90°F, 48 dry hours before and 24 after. The forecast is dry from Monday to Thursday. So the grown-up washes on Monday, lets it dry until Wednesday and seals that day. Then it dries until Thursday.
+
+You test, measure and plan. A grown-up or a professional washes and seals.
+
+A pressure washer is not for children. The jet cuts skin, and even a small wound from it needs a doctor at once. A gasoline washer never runs in or near the house.
+
+Sealers can give off fumes that burn and make people ill. They are for grown-ups only, with fresh air and no flame. Such a sealer does not go into a basement beside a gas heater. Acid cleaners are for trained people.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

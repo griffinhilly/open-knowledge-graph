@@ -1,0 +1,209 @@
+{
+ "title": "Singing in harmony",
+ "intro": "You are learning how voices sing different notes together, and how to find a second voice in a key.",
+ "errors": {
+  "counts-one-letter-too-many": {
+   "means": "You went one letter too far. You may have counted from zero.",
+   "next": "Count the first note as number one."
+  },
+  "counts-one-letter-too-few": {
+   "means": "You chose the very next note. You may have started counting after the first one.",
+   "next": "Count the first note as number one."
+  },
+  "forgets-the-key": {
+   "means": "You may be counting letters only.",
+   "next": "Look at the row of notes of the key."
+  },
+  "blames-a-right-note": {
+   "means": "You pointed to a note that fits. You may have looked for a note that seems odd.",
+   "next": "Count three letters up from each note of the tune, one by one."
+  },
+  "calls-any-singing-together-one-line": {
+   "means": "You may be thinking of the group, not of the notes.",
+   "next": "Ask: do they sing the same note at this moment?"
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups are not clear to you yet.",
+   "next": "Take two sentences together and say aloud why each belongs where it does."
+  },
+  "mixes-up-round-and-parts": {
+   "means": "Both have several notes at once, so they are easy to confuse.",
+   "next": "Ask: is it the same tune, only later?"
+  }
+ },
+ "tasks": {
+  "a-third-away": {
+   "title": "A third away",
+   "about": "This checks that you can find the note a third above or below."
+  },
+  "where-did-it-slip": {
+   "title": "Where did it slip?",
+   "about": "This checks that you can find where the second voice left the pattern."
+  },
+  "ways-to-sing-together": {
+   "title": "Ways to sing together",
+   "about": "This checks that you can tell the ways of singing together apart."
+  },
+  "hold-on-and-add": {
+   "title": "Hold on and add",
+   "materials": "a partner, or a phone that records you; paper",
+   "setup": "“{t}” starts {n}.\nThe drone is {d}, the home note.",
+   "say": "One voice holds the drone softly, the other sings the tune; then change roles. Write a line a third above the first notes: count three letters each time. Sing it alone first, then with the tune, both softly enough to hear the other. Alone: record one line, play it back at low volume and sing the other. Without sound: show both lines with two hands moving up and down, or feel the hum with a hand on your own chest.",
+   "watch": [
+    {
+     "see": "If you slide onto the tune:",
+     "means": "That happens to nearly everybody at first.",
+     "next": "Sing your line alone three times, then very softly with the other."
+    },
+    {
+     "see": "If one voice covers the other:",
+     "means": "Loud is not the same as sure.",
+     "next": "Both sing so that you can hear the other word for word."
+    },
+    {
+     "see": "If a third above sounds rough at one place:",
+     "means": "Plain thirds do not fit every chord.",
+     "next": "Try the next note of the key above or below, and write down which you like."
+    },
+    {
+     "see": "If your throat feels scratchy, or it hurts:",
+     "means": "The notes may be too high or too loud.",
+     "next": "Stop, drink some water, and start lower another time."
+    }
+   ],
+   "safety": "Sing, do not shout. Keep anything loud away from your ears. Play music at a volume you can talk over. Keep headphones low, or use none. Stop singing when it hurts."
+  }
+ },
+ "lines": {
+  "third.i1": "Which note of the key is a third above? Tap one. Then tap the check mark.",
+  "third.i1.why": "Count three letters, with C as the first: C, D, E.",
+  "third.i2": "You sing a third below: which note? Tap one. Then tap the check mark.",
+  "third.i2.why": "Count three letters, with C as the first: C, B, A.",
+  "third.i3": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i3.why": "Count three letters, with D as the first: D, C, B.",
+  "third.i4": "Which note of the key is a third above? Tap one. Then tap the check mark.",
+  "third.i4.why": "Count three letters, with E as the first: E, F, G.",
+  "third.i5": "You sing a third above: which note? Tap one. Then tap the check mark.",
+  "third.i5.why": "Count three letters, with F as the first: F, G, A.",
+  "third.i6": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i6.why": "Count three letters, with F as the first: F, E, D.",
+  "third.i7": "Which note of the key is a third below? Tap one. Then tap the check mark.",
+  "third.i7.why": "Count three letters, with G as the first: G, F, E.",
+  "third.i8": "You sing a third above: which note? Tap one. Then tap the check mark.",
+  "third.i8.why": "Count three letters, with A as the first: A, B, C.",
+  "third.i9": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i9.why": "Count three letters, with B as the first: B, C, D.",
+  "third.i10": "Which note of the key is a third below? Tap one. Then tap the check mark.",
+  "third.i10.why": "Count three letters, with B as the first: B, A, G.",
+  "third.i11": "You sing a third below: which note? Tap one. Then tap the check mark.",
+  "third.i11.why": "Count three letters, with G as the first: G, F♯, E.",
+  "third.i12": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i12.why": "Count three letters, with A as the first: A, B, C.",
+  "third.i13": "Which note of the key is a third above? Tap one. Then tap the check mark.",
+  "third.i13.why": "Count three letters, with B as the first: B, C, D.",
+  "third.i14": "You sing a third below: which note? Tap one. Then tap the check mark.",
+  "third.i14.why": "Count three letters, with B as the first: B, A, G.",
+  "third.i15": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i15.why": "Count three letters, with C as the first: C, B, A.",
+  "third.i16": "Which note of the key is a third above? Tap one. Then tap the check mark.",
+  "third.i16.why": "Count three letters, with D as the first: D, E, F♯.",
+  "third.i17": "You sing a third above: which note? Tap one. Then tap the check mark.",
+  "third.i17.why": "Count three letters, with E as the first: E, F♯, G.",
+  "third.i18": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i18.why": "Count three letters, with F♯ as the first: F♯, G, A.",
+  "third.i19": "Which note of the key is a third below? Tap one. Then tap the check mark.",
+  "third.i19.why": "Count three letters, with F♯ as the first: F♯, E, D.",
+  "third.i20": "You sing a third below: which note? Tap one. Then tap the check mark.",
+  "third.i20.why": "Count three letters, with F as the first: F, E, D.",
+  "third.i21": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i21.why": "Count three letters, with G as the first: G, A, B♭.",
+  "third.i22": "Which note of the key is a third above? Tap one. Then tap the check mark.",
+  "third.i22.why": "Count three letters, with A as the first: A, B♭, C.",
+  "third.i23": "You sing a third below: which note? Tap one. Then tap the check mark.",
+  "third.i23.why": "Count three letters, with A as the first: A, G, F.",
+  "third.i24": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i24.why": "Count three letters, with B♭ as the first: B♭, A, G.",
+  "third.i25": "Which note of the key is a third above? Tap one. Then tap the check mark.",
+  "third.i25.why": "Count three letters, with C as the first: C, D, E.",
+  "third.i26": "You sing a third above: which note? Tap one. Then tap the check mark.",
+  "third.i26.why": "Count three letters, with D as the first: D, E, F.",
+  "third.i27": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i27.why": "Count three letters, with D as the first: D, C, B♭.",
+  "third.i28": "Which note of the key is a third below? Tap one. Then tap the check mark.",
+  "third.i28.why": "Count three letters, with E as the first: E, D, C.",
+  "third.i29": "You sing a third above: which note? Tap one. Then tap the check mark.",
+  "third.i29.why": "Count three letters, with D as the first: D, E, F♯.",
+  "third.i30": "What does the second voice sing? Tap one. Then tap the check mark.",
+  "third.i30.why": "Count three letters, with F♯ as the first: F♯, G, A.",
+  "third.i31": "Which note of the key is a third above? Tap one. Then tap the check mark.",
+  "third.i31.why": "Count three letters, with G as the first: G, A, B.",
+  "third.i32": "You sing a third above: which note? Tap one. Then tap the check mark.",
+  "third.i32.why": "Count three letters, with B as the first: B, C♯, D.",
+  "slip.i1": "The upper voice should stay a third above: where does it slip? Tap one. Then tap the check mark.",
+  "slip.i1.why": "Over C the third is E, not D.",
+  "slip.i2": "They want thirds all the way: which note is wrong in the high part? Tap one. Then tap the check mark.",
+  "slip.i2.why": "Over D the third is F, not G.",
+  "slip.i3": "Which note of your line must be mended? Tap one. Then tap the check mark.",
+  "slip.i3.why": "Over C the third is E, not D.",
+  "slip.i4": "At which place is it not a third? Tap one. Then tap the check mark.",
+  "slip.i4.why": "Over E the third is G, not A.",
+  "slip.i5": "Where did it go wrong? Tap one. Then tap the check mark.",
+  "slip.i5.why": "Over F the third is A, not G.",
+  "slip.i6": "Guitar 2 should be a third higher: where is it not? Tap one. Then tap the check mark.",
+  "slip.i6.why": "Over D the third is F, not G.",
+  "slip.i7": "The upper voice should stay a third above: where does it slip? Tap one. Then tap the check mark.",
+  "slip.i7.why": "Over B the third is D, not E.",
+  "slip.i8": "They want thirds all the way: which note is wrong in the high part? Tap one. Then tap the check mark.",
+  "slip.i8.why": "Over A the third is C, not D.",
+  "slip.i9": "Which note of your line must be mended? Tap one. Then tap the check mark.",
+  "slip.i9.why": "Over B the third is D, not E.",
+  "slip.i10": "At which place is it not a third? Tap one. Then tap the check mark.",
+  "slip.i10.why": "Over D the third is F♯, not G.",
+  "slip.i11": "Where did it go wrong? Tap one. Then tap the check mark.",
+  "slip.i11.why": "Over D the third is F♯, not G.",
+  "slip.i12": "Guitar 2 should be a third higher: where is it not? Tap one. Then tap the check mark.",
+  "slip.i12.why": "Over B the third is D, not E.",
+  "slip.i13": "The upper voice should stay a third above: where does it slip? Tap one. Then tap the check mark.",
+  "slip.i13.why": "Over F the third is A, not B♭.",
+  "slip.i14": "They want thirds all the way: which note is wrong in the high part? Tap one. Then tap the check mark.",
+  "slip.i14.why": "Over G the third is B♭, not A.",
+  "slip.i15": "Which note of your line must be mended? Tap one. Then tap the check mark.",
+  "slip.i15.why": "Over F the third is A, not B♭.",
+  "slip.i16": "At which place is it not a third? Tap one. Then tap the check mark.",
+  "slip.i16.why": "Over A the third is C, not B♭.",
+  "slip.i17": "Where did it go wrong? Tap one. Then tap the check mark.",
+  "slip.i17.why": "Over B♭ the third is D, not E.",
+  "slip.i18": "Guitar 2 should be a third higher: where is it not? Tap one. Then tap the check mark.",
+  "slip.i18.why": "Over G the third is B♭, not A.",
+  "slip.i19": "The upper voice should stay a third above: where does it slip? Tap one. Then tap the check mark.",
+  "slip.i19.why": "Over F♯ the third is A, not G.",
+  "slip.i20": "They want thirds all the way: which note is wrong in the high part? Tap one. Then tap the check mark.",
+  "slip.i20.why": "Over E the third is G, not A.",
+  "slip.i21": "Which note of your line must be mended? Tap one. Then tap the check mark.",
+  "slip.i21.why": "Over F♯ the third is A, not G.",
+  "slip.i22": "At which place is it not a third? Tap one. Then tap the check mark.",
+  "slip.i22.why": "Over A the third is C♯, not D.",
+  "slip.i23": "Where did it go wrong? Tap one. Then tap the check mark.",
+  "slip.i23.why": "Over A the third is C♯, not B.",
+  "slip.i24": "Guitar 2 should be a third higher: where is it not? Tap one. Then tap the check mark.",
+  "slip.i24.why": "Over F♯ the third is A, not B.",
+  "kind": "How do these voices go together? Tap one. Then tap the check mark.",
+  "kind.u": "All sing the same tune at the same time, perhaps an octave apart.",
+  "kind.r": "Each group sings the same tune but starts later.",
+  "kind.d": "One voice holds a note while another moves.",
+  "kind.p": "Each voice has a line of its own; it is no round, and no voice only holds one note.",
+  "kind.w1": "They still sing the same notes at the same time.",
+  "slip.i25": "The upper voice should stay a third above: where does it slip? Tap one. Then tap the check mark.",
+  "slip.i25.why": "Over C the third is E♭, not F.",
+  "slip.i26": "They want thirds all the way: which note is wrong in the high part? Tap one. Then tap the check mark.",
+  "slip.i26.why": "Over D the third is F, not G.",
+  "slip.i27": "Where did it go wrong? Tap one. Then tap the check mark.",
+  "slip.i27.why": "Over D the third is F♯, not E.",
+  "slip.i28": "The upper voice should stay a third above: where does it slip? Tap one. Then tap the check mark.",
+  "slip.i28.why": "Over D the third is F♯, not E.",
+  "slip.i29": "They want thirds all the way: which note is wrong in the high part? Tap one. Then tap the check mark.",
+  "slip.i29.why": "Over B♭ the third is D, not C.",
+  "slip.i30": "Where did it go wrong? Tap one. Then tap the check mark.",
+  "slip.i30.why": "Over C♯ the third is E, not D."
+ }
+}

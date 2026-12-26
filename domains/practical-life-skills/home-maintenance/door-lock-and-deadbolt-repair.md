@@ -21,60 +21,83 @@ status: validated
 # Door Lock and Deadbolt Repair
 
 ## Core Idea
-Door locks and deadbolts sometimes stick, fail, or require replacement; these repairs are common DIY tasks that improve security and function. Most locks use simple mechanisms that homeowners can repair or replace with basic tools. Understanding lock types and installation procedures enables confident repairs without professional help.
+A door has a latch, which springs in when it shuts, and often a deadbolt, which only turns by hand. Trouble comes from the lock itself or from a door that no longer meets its frame. Open the door and turn the bolt to tell them apart. A lock must also let everybody out at once, without a key. You test and write, and a grown-up or a locksmith does the work.
 
 ## How It's Best Learned
-Practice on a non-critical door first; understand the mechanism before disassembly by studying the specific lock design.
+1. Choose a door that everybody can leave another way. Not a bathroom, and not a room with one door. A grown-up knows what you are doing. The door stays open.
+2. Turn the bolt with the door open: smooth or stiff?
+3. Bring the door almost shut, never all the way. Turn the bolt out just far enough to compare its height with the hole. Pull it back in before the door moves.
+4. Look for a shiny scratch on the plate.
+5. Measure from the door’s edge to the middle of the hole.
+6. Write what you found: open, shut and since when.
+
+Every door on the way out must open from the inside at once, without a key. Every bedroom needs a second way out. A grown-up takes a lock apart or cuts wood. In a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. If the test finds either, or nobody tests, a certified contractor does the job, and children and pregnant women stay away. If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.
+
+Stuck? Do the open-door test again.
 
 ## Common Misconceptions
-- 'Lock repair requires a locksmith' (many repairs are accessible to homeowners).
-- 'All locks are installed the same way' (lever handles, knob locks, and deadbolts have different procedures).
+- “A stiff bolt means a worn lock.” Often the door has sunk, and the bolt hits the plate.
+- “A key on both sides is safer.” In smoke it shuts people in.
+- “Any oil helps.” Oil can catch dust, so follow the maker’s manual.
+- “A new home comes with new copies.” Ask who still has one.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner's deadbolt has become noticeably stiff to operate. Which action should they try first?"
+- question: "A deadbolt is hard to turn when the door is shut. With the door open it glides. What does that show?"
   type: multiple-choice
   options:
-    - "Call a locksmith — stiff deadbolts indicate internal mechanism failure requiring professional tools"
-    - "Replace the entire lock assembly with a new deadbolt"
-    - "Apply an oil-based lubricant generously into the keyhole"
-    - "Apply graphite powder into the keyhole"
+    - "The lock needs new pins and a new spring inside"
+    - "The bolt does not meet its hole in the frame"
+    - "Somebody has used the wrong copy of the key"
+    - "The spring inside the lock is now too weak"
+  answer: 1
+  explanation: "The lock works, so the fault lies where bolt and frame meet. Look at loose hinge screws and at the plate."
+
+- question: "What must every lock on a front door allow?"
+  type: multiple-choice
+  options:
+    - "Opening it with a code that only one person knows"
+    - "Locking it only when you use both of your hands"
+    - "Opening by a timer that rings when time is up"
+    - "Getting out at once from inside, with no key"
   answer: 3
-  explanation: "Graphite powder is the correct first step for a stiff lock. Oil-based lubricants attract and trap dirt and grit, making the problem worse over time. Replacement and calling a locksmith are both premature — stiffness is most commonly resolved by lubrication alone and takes under a minute. This is a case where understanding the mechanism prevents unnecessary expense."
+  explanation: "In smoke nobody can search for a key. A thumbturn on the inside opens with one move. If your door needs a key from inside, tell a grown-up today."
 
-- question: "A homeowner buys a replacement deadbolt but isn't sure it will fit their door. Why do most replacement locks fit most residential exterior doors?"
-  type: multiple-choice
-  options:
-    - "Building codes legally require all residential doors to use identical hole patterns"
-    - "Licensed contractors always use the same manufacturer when installing original hardware"
-    - "Nearly all exterior doors have a backset of 2-3/8 or 2-3/4 inches, and most replacement locks are adjustable to fit both"
-    - "Deadbolts are manufactured to fit only one universal hole size, regardless of brand"
-  answer: 2
-  explanation: "Residential door hardware is highly standardized around two common backset measurements. Most replacement locks ship with an adjustable latch that handles both, which is why a homeowner can walk into a hardware store, buy almost any deadbolt, and have it fit without measuring. This standardization is what makes DIY lock replacement practical for most people."
-
-- question: "A door lock that was recently lubricated still sticks. The most likely remaining cause is misalignment between the bolt and the strike plate."
+- question: "If a bolt still sticks after the lock was cleaned, a bolt that no longer meets its hole is a likely cause."
   type: true-false
   answer: true
-  explanation: "After lubrication fails to resolve stiffness, the next most common culprit is a misaligned strike plate — the bolt no longer lines up cleanly with the opening in the door frame, often because the door or frame has settled over time. This is confirmed by watching where the bolt contacts the strike plate when the door is closed. Fixes range from tightening loose strike plate screws to chiseling the mortise slightly to match the bolt's actual path."
+  explanation: "Doors sink and wood swells. Look for a scratch on the plate. Tightening a hinge screw can be enough."
 
-- question: "Deadbolts can be forced open by sliding a flexible card along the door edge to push back the bolt — the same technique that works on spring latches."
+- question: "A deadbolt springs back when somebody pushes on its end, just as a latch does."
   type: true-false
   answer: false
-  explanation: "This is a common misconception. Spring latches have an angled bolt that retracts when pressure is applied from the side — which is why the card trick works on them. Deadbolts have a square-ended bolt that does not retract unless explicitly operated by a key or thumbturn. This is precisely what makes deadbolts the security-critical component: they cannot be bypassed by lateral pressure."
+  explanation: "A latch has a slanted end and a spring. A deadbolt is square and moves only when it is turned. It protects only when it is all the way out."
 
-- question: "Why is graphite powder recommended for lock lubrication instead of oil-based products like WD-40?"
+- question: "You move into a rented apartment, and nobody knows how many copies were made. What can be done without a new lock, and who decides?"
   type: short-answer
-  answer: "Graphite is a dry lubricant that reduces friction without leaving a sticky residue. Oil-based lubricants leave a film that attracts dust, dirt, and metal particles from the lock mechanism, which accumulate over time and eventually make the stiffness worse than before. Graphite provides lasting lubrication precisely because it doesn't trap contaminants."
-  explanation: "Understanding the reason — not just the rule — lets homeowners apply it to other situations. The same principle applies to bicycle chains exposed to grit: wet lubricants work initially but attract debris; dry lubricants are better in dirty environments. In a lock cylinder, where tolerances are tight and contamination compounds quickly, the difference between graphite and oil is often the difference between a durable repair and a recurring problem."
+  answer: "A locksmith can change the pins, so that the old copies no longer work. That is called rekeying. In a rented home the landlord decides and mostly has it done, so you ask in writing."
+  explanation: "A lock is as good as the list of people who can open it."
 ```
 
 ## Explainer
 
-A door lock is a mechanical system with relatively few moving parts, which is why homeowners who've worked with basic hand tools can handle most repairs without calling a locksmith. The key is understanding the mechanism before picking up a screwdriver — the right diagnosis makes the repair straightforward; the wrong diagnosis leads to unnecessary parts replacement.
+A door often has two parts that hold it shut. The latch has a slanted end and a spring. It slips in by itself when the door shuts. The deadbolt has a square end. It moves only when somebody turns it.
 
-Most residential locks fall into two categories. A **knob lock or lever handle** is the spring-loaded latch you use for everyday entry — the angled bolt that retracts when you turn the handle. A **deadbolt** is the square-ended bolt above or below the knob that provides real security; it doesn't move unless you turn a key or thumbturn, which means it can't be forced back with a credit card or by pushing. Both are commonly mounted in the same door, and both share a basic structure: an exterior trim piece, a cylinder containing the locking mechanism, and interior components that include the thumbturn or interior handle. The two halves are held together by long machine screws that run through the door.
+Is the fault in the lock or in the door? Open the door and turn the bolt. If it runs freely, the lock is fine and the door has moved.
 
-When a lock sticks or operates stiffly, the culprit is almost always one of three things: the cylinder needs **lubrication**, the door has **shifted** and the bolt no longer lines up cleanly with the strike plate on the door frame, or the strike plate itself has **loosened**. Graphite powder (not oil-based lubricants, which attract dirt) applied into the keyhole often resolves stiffness immediately. A misaligned strike plate can sometimes be fixed by just tightening two screws; more severe misalignment — common in older homes where doors have settled — requires chiseling the strike plate mortise up or down a fraction of an inch to match the bolt's actual path.
+Lock faults are dirt, a dry cylinder, loose screws or a bad copy. The maker’s manual names the right lubricant. Door faults are a loose hinge, swollen wood or a plate that has shifted.
 
-Replacing a lock entirely is straightforward because residential door hardware is highly standardized. Most exterior doors have a **backset** (the distance from the door edge to the center of the knob hole) of either 2-3/8 inches or 2-3/4 inches, and nearly all replacement locks are adjustable to fit both. Remove the old lock by unscrewing the interior trim and sliding the cylinder out, note the backset measurement, and purchase a replacement with the same or adjustable backset. Installation is the reverse: insert the new cylinder, align the tailpiece with the latch mechanism, and secure the interior trim. The whole job typically takes under 30 minutes with a single Phillips screwdriver. Working on a non-critical interior door first — a bedroom or closet — builds confidence with the mechanism before you tackle an exterior door where security matters.
+Your part is to test, listen, measure and write. A good note says if the door was open or shut. It also says since when, and whether everybody can get out.
+
+**A worked example.** Since June a bolt stops halfway. With the door open, it glides. So the lock is not the fault. You bring the door almost shut and see that the bolt sits below the hole. A scratch on the plate sits 1/8 inch low. The top hinge has one loose screw. A grown-up puts a wedge under the door and tightens it. The bolt goes home. Nobody had to buy a new lock.
+
+Every door on the way out must open from the inside at once, without a key. Every bedroom needs a second way out.
+
+Bars need a release on the inside. A second bolt must be in reach of the smallest person.
+
+Know who has copies and codes. A locksmith can change the pins so that old copies stop working. That is called rekeying.
+
+A chisel and taking a lock apart are for a grown-up or a locksmith. Nobody shuts a door while its lock is half built, since somebody could be locked in. If somebody is stuck behind a door, stay and talk with them and fetch a grown-up. Call 911 if there is smoke, somebody is hurt or ill, or no grown-up comes.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

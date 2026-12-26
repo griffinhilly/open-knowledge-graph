@@ -19,59 +19,91 @@ status: validated
 # Bill Negotiation and Rate Reduction
 
 ## Core Idea
-Many recurring bills (auto and home insurance, internet, utilities, subscriptions) can be negotiated down or eliminated through competitive comparison shopping, bundling options, loyalty discounts, or threatening to switch providers; negotiating even 2-3 major bills can save $50-200+/month.
+Some prices can be asked about: internet, phone, insurance, a mistake on a bill. A good request has facts and one clear question. Compare the whole year with all fees, and check that both offers cover the same. The person whose contract it is does the asking; the answer can be no.
 
 ## How It's Best Learned
-Pick your highest three bills. Get quotes from competitors for each. Call your current provider with a quote in hand and ask them to match it. Document your baseline and result. Repeat this process annually—competition is fierce and rates change seasonally.
+1. Invent a bill: what is paid, for what, until when.
+2. Invent a second offer with a set-up fee.
+3. Work out both for a whole year, fees included.
+4. List what each one covers. Strike the cheaper one if it leaves out something that is needed.
+5. Write three facts and one question.
+6. Play the call with a partner. The partner says no once.
+7. Write down the end: price, from when, until when.
+
+If you are stuck: Begin with “I pay ... for ..., and I would like to ask ...”
+Only invented bills: a real call is for the person who signed.
 
 ## Common Misconceptions
-Companies won't negotiate when they negotiate all the time to retain customers. Switching providers is complicated when most handle transfer logistics. You can't negotiate utilities or new customer rates when both are often negotiable.
+- “Every price can be bargained over.” A price set by a city or a law is the same for all.
+- “The lower monthly price is the cheaper offer.” Add the fees and look how long it holds.
+- “You must be loud.” Facts and a question do more.
+- “A made-up offer is clever.” It is untrue, and they may ask to see it.
+- “Whoever offers to lower your bill is a helper.” If they call you, end the call and use the number on the bill.
+- “You can end the old one first.” With insurance the new one must run before the old one ends.
 
 ## Questions
 
 ```yaml
-- question: "Your internet bill quietly increased after a promotional rate expired six months ago. You assume there's nothing you can do because the provider set the price. What is the most effective next step?"
+- question: "You want to ask for a lower price. Which sentence helps most?"
   type: multiple-choice
   options:
-    - "Accept the rate — internet providers set prices uniformly and don't negotiate"
-    - "Cancel immediately without calling"
-    - "Call the retention or loyalty department with a competitor quote in hand and ask them to match it"
-    - "Email general customer service to complain about the increase"
-  answer: 2
-  explanation: "Providers build negotiation into retention pricing. The key move is calling the *retention* department (not general customer service) with a real competing offer — retention agents have tools and authority that front-line agents do not. The misconception that companies won't negotiate is false: they negotiate constantly because retaining a customer costs far less than acquiring a new one."
-
-- question: "What is the primary source of leverage when negotiating a recurring bill with your current provider?"
-  type: multiple-choice
-  options:
-    - "Your years of loyalty as a customer"
-    - "A genuine competing offer or quote from a rival provider"
-    - "The volume of money you spend with the company annually"
-    - "The threat of leaving, stated forcefully enough"
+    - "Your company is a bunch of thieves."
+    - "New customers pay 45 for the same plan."
+    - "I have a feeling it was cheaper once."
+    - "My neighbor thinks this is too much."
   answer: 1
-  explanation: "Competitive leverage — a real quote from a competitor — is what makes negotiation credible. Loyalty and emotional arguments help at the margin, but they don't give the retention agent a business justification to discount your rate. A concrete competing offer does: it shows you've done the research and gives the agent a number to match."
+  explanation: "It is a fact that can be checked, with a number. The others are an insult, a feeling and an opinion."
 
-- question: "Retention departments at service providers typically have more authority to offer discounts than front-line customer service agents."
+- question: "Offer A is 40 a month. Offer B is 36 a month and 60 once. What is true for one year?"
+  type: multiple-choice
+  options:
+    - "A is cheaper by 12 dollars"
+    - "B is cheaper by 48 dollars"
+    - "B is cheaper by 4 dollars"
+    - "both cost the same over the whole year"
+  answer: 0
+  explanation: "A is 480. B is 432 plus 60, which is 492. Whoever says 48 has forgotten the fee."
+
+- question: "A price promised on the phone should also be asked for in writing."
   type: true-false
   answer: true
-  explanation: "Retention (or 'loyalty') departments exist specifically to keep customers from leaving. They are given tools — promotional pricing, rate matching, account credits — that general customer service agents cannot access. Asking to be transferred to retention, rather than staying with the first agent, is often the single most important tactical move in a negotiation call."
+  explanation: "What is written with date and price can be shown if the next bill is wrong."
 
-- question: "The best time to negotiate a bill is immediately after signing a new contract, when you have the most leverage as a new customer."
+- question: "If the monthly price is lower, the whole year is always cheaper."
   type: true-false
   answer: false
-  explanation: "New contracts often lock in a rate for a period, and you may face early termination fees. Leverage is highest when a promotional rate is expiring, at annual renewal, or when you have no contractual obligation and competitors are actively offering competing deals. Reviewing bills annually — timed around renewal dates — is when the negotiation window opens."
+  explanation: "Set-up fees, or a first price that ends after a few months, can turn it round."
 
-- question: "Why does the 'competitive leverage' approach to bill negotiation work even when you're not certain you would actually switch providers?"
+- question: "Somebody calls you and offers to halve the power bill if you read out the account number. What do you do, and why?"
   type: short-answer
-  answer: "Because the provider's retention department doesn't know whether you'll switch — they only know that losing you costs more than discounting your rate. A credible competing offer shifts the risk calculation: matching the quote costs the company revenue it was already collecting, but losing you to a competitor costs that revenue plus the future lifetime value of your account. Even mild intent to switch, backed by a real quote, triggers the same response as firm intent."
-  explanation: "This is why the technique works even for customers who are moderately satisfied. The retention system is designed to respond to the signal of a competing offer, not to read your internal certainty about leaving. The key is having a real quote — a fabricated threat without evidence is less effective because agents are trained to ask for specifics."
+  answer: "End the call and give nothing; the owner of the account uses the number on the bill."
+  explanation: "Whoever calls out of the blue can claim any name. An honest company already has the number."
 ```
 
 ## Explainer
 
-Your personal budget gives you a clear picture of where money is going — and recurring bills like insurance, internet, phone, and streaming subscriptions are a category where the price you pay is often not the price you have to pay. Unlike groceries or utilities where the price is fixed, retention-sensitive services are priced with negotiation built in. Companies know that acquiring a new customer costs significantly more than retaining an existing one, so they maintain **retention departments** with authority to offer discounts, rate matches, and promotional pricing to customers who call and ask.
+Some prices are the same for everybody, like a bus ticket or water from the city. Others can be asked about: internet, phone, insurance, or a mistake on a bill. The person who signed the contract does the asking. You can learn how it is done.
 
-The core mechanic is **competitive leverage**: you need a genuine competing offer, or at least knowledge of one, to negotiate credibly. Start by getting actual quotes from competitors for your insurance, internet, or phone plan. Then call your current provider and ask to speak to the retention or loyalty department (not general customer service). Say something simple and direct: "I've been a customer for X years, and I've received a quote from [competitor] for $Y/month. I'd like to stay with you, but I need you to match this rate." The retention agent's job is to keep you as a customer — they have tools that front-line agents do not.
+Here is one invented case. Mrs. Ortiz pays 65 dollars a month for internet. On the company website, new customers pay 45 for the same speed, for one year. Another company offers 42 a month, plus 60 once.
 
-**What is negotiable?** More than most people assume. Auto and homeowner insurance rates can often be reduced by bundling policies, raising deductibles, or simply asking for a loyalty discount review. Internet providers routinely offer promotional rates that expire without notice; calling to renew them or threatening to switch is often all it takes. Medical bills — especially from hospitals — are frequently negotiable, particularly for uninsured or underinsured patients; billing departments have significant discretion to reduce charges or set up payment plans. Even annual subscription fees for software or services are sometimes reduced if you ask.
+She works out one year:
 
-The annual nature of this practice is what makes it a budget skill rather than a one-time trick. **Promotional rates expire**, insurers adjust rates upward quietly at renewal, and competitors' prices shift constantly. A calendar reminder to review your top three bills each year, timed around renewal dates, is a simple system that can consistently return $500–$2,000 annually. The time investment per call is rarely more than 30 minutes — one of the highest hourly returns on any task in personal finance.
+- Stay as it is: 12 times 65 is 780.
+- The price for new customers: 12 times 45 is 540.
+- The other company: 12 times 42 is 504, and 504 plus 60 is 564.
+
+The other company looks cheapest by the month. Yet it is not cheapest in the first year.
+
+She checks that all three are alike: the speed, the box and the length of the contract.
+
+Then comes the call, with three facts and a question: “I pay 65. New customers pay 45 for the same. My contract ends on June 30. What can you offer me?”
+
+The first answer is no, because that price is only for new customers. She asks, “What could you offer instead?” The agent says 50 a month for twelve months.
+
+12 times 50 is 600.
+
+That is 180 less than now, and 36 more than the other company. She prefers to stay, and asks for the offer in writing.
+
+On another day the answer might have stayed no. Even then, she would still have a choice.
+
+Here are two warnings. With insurance, the new one must run before the old one ends. And if somebody calls you with such an offer, give no number and no login.

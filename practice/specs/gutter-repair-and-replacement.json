@@ -1,0 +1,750 @@
+{
+ "topic": "gutter-repair-and-replacement",
+ "learner": "self",
+ "understand": {
+  "cause": "find what made the fault before anybody mends it: a screw does not hold in rotten wood",
+  "three": "three answers: mend one spot, renew the run, or mend the wood first",
+  "signs": "one small hole or seam: patch; many holes, rust along the run: renew; soft or dark board: wood first",
+  "offer": "a fair offer names cause, work, length, price and who takes the old one away",
+  "who": "trained people or a careful grown-up on a low gutter; you read photos and offers"
+ },
+ "can": {
+  "choice": {
+   "claim": "recognize",
+   "does": "chooses the kind of repair from a photo described in words"
+  },
+  "cause": {
+   "claim": "explain",
+   "does": "finds the cause, and judges offers and repairs"
+  },
+  "offer": {
+   "claim": "produce",
+   "does": "reads two offers, finds the gap and writes the question that closes it"
+  },
+  "root": {
+   "claim": "transfer",
+   "does": "goes from a returning fault to its cause, also outside the gutter"
+  }
+ },
+ "errors": {
+  "sees-the-sign-not-the-cause": {
+   "looks": "treats the mark and leaves what made it",
+   "suggests": "may stop at the first thing that can be seen",
+   "next": "ask: and what caused that?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "bought-once-means-for-ever": {
+   "looks": "trusts a thing or a repair for ever",
+   "suggests": "may have heard that in an advertisement",
+   "next": "ask: what wears out, clogs or runs down here?"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "one-reason-for-all": {
+   "looks": "uses one explanation for every case",
+   "suggests": "may have learned that case first",
+   "next": "ask: which clue does not fit that explanation?"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  },
+  "more-is-better": {
+   "looks": "thinks that more of a good thing always helps",
+   "suggests": "may leave out what the extra does elsewhere",
+   "next": "ask: what does the extra block, cost or harm?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "patch-renew-or-wood",
+   "can": "choice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fix",
+    "groups": {
+     "p": "mend one spot",
+     "n": "renew the whole run",
+     "w": "mend the wood first"
+    },
+    "items": [
+     {
+      "t": "one seam drips; the metal around it is clean and hard",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a hole as big as a pea, made by a falling branch",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a single hook has come loose; the board behind it is firm",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the end cap fell off and lies whole on the lawn",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "one screw is missing at the pipe, everything else is tight",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a nail head sticks out at one place; the wood is sound",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a new gutter with one bad joint near the corner",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a small dent, and one drop a minute falls from it",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the outlet ring leaks; gutter and wood are three years old",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "one clip is bent, the ones on both sides hold well",
+      "g": "p",
+      "e": {
+       "n": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "rust has eaten holes along 20 feet",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "four patches in a row, and a new leak beside the last",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the plastic is brittle and has cracked in a dozen places",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a truck has crushed the front side from end to end",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "every seam drips, and the metal bends like foil",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "daylight shows through along the bottom in many spots",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "it was mended each spring for five years, always further left",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the metal is so thin that a new screw tears it open",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "ice has split it lengthwise over two whole pieces",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the coating peels everywhere, with brown dust below it",
+      "g": "n",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "w": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "new hooks went in last fall and hang loose again",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the board behind the gutter is dark and soft",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "screws turn round and round without gripping",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "mushrooms grow on the board under the roof edge",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the installer's screwdriver sinks into the board",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "a brand-new gutter has pulled out, with crumbs of wood on its screws",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "paint on the board bubbles, and the wood under it feels soft to the installer",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "three hooks came down together with a strip of rotten board",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "the board bends when the gutter is full of rain",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     },
+     {
+      "t": "water has run behind the gutter for years, and the board is black",
+      "g": "w",
+      "e": {
+       "p": "sees-the-sign-not-the-cause",
+       "n": "sees-the-sign-not-the-cause"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cause-before-repair",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "q1",
+      "show": "New hooks hold for three months, then the gutter sags again at the same place.",
+      "a": "The wood behind cannot hold a screw",
+      "no": {
+       "The hooks were put too close together": "does-not-know-it-yet",
+       "A new hook always gives a little": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "A patch from last year leaks beside its edge. The rest is rusty.",
+      "a": "The rust is spreading",
+      "no": {
+       "A thicker patch would hold for ever": "bought-once-means-for-ever",
+       "The patch needs a coat of paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "After a repair water stands in the gutter. No leak.",
+      "a": "The slope toward the pipe",
+      "no": {
+       "The color of the new piece": "does-not-know-it-yet",
+       "A second end cap on the pipe": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "Offer A: “Gutter work, 600.” Offer B: “Replace 20 feet, board checked, old metal taken away, 680.”",
+      "a": "Only B says what you get",
+      "no": {
+       "A is better, because 600 is less": "counts-it-wrong",
+       "B is worse, because it is longer": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "Offer B leaves out the board. A photo shows it dark and soft.",
+      "a": "What will the new screws hold on to?",
+      "no": {
+       "Can you do it for half the price?": "does-not-know-it-yet",
+       "Can you come when it is raining?": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "A patch costs 80 and lasts about 2 years. A new run costs 400 and lasts about 20.",
+      "a": "The new run, at 20 a year",
+      "no": {
+       "The patch, because 80 is less than 400": "counts-it-wrong",
+       "Both cost the same for each year": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "The same patch and run. The house is torn down in one year.",
+      "a": "The patch",
+      "no": {
+       "The new run, it is always cheaper": "one-reason-for-all",
+       "Neither, rain does not matter there": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "20 feet cost 9 dollars a foot, plus 60 for the trip.",
+      "a": "240",
+      "no": {
+       "180": "counts-it-wrong",
+       "1,380": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "10-foot pieces. The run is 34 feet.",
+      "a": "4",
+      "no": {
+       "3": "counts-it-wrong",
+       "34": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "A house from 1950. The gutter board has old, peeling paint.",
+      "a": "A test for lead",
+      "no": {
+       "A mask made of a scarf, and then off it goes": "takes-on-a-trained-job",
+       "A close look: gray paint has no lead": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "The gutter hangs beside the electric line to the house.",
+      "a": "Trained people, with the power company",
+      "no": {
+       "Any grown-up who has a wooden ladder": "takes-on-a-trained-job",
+       "A helper who holds the wire aside": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "“Patched is as good as new.”",
+      "a": "New holes appear beside old patches",
+      "no": {
+       "Patches have another color than the gutter": "does-not-know-it-yet",
+       "New gutters come in 10-foot pieces": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "“Each leak means a new gutter.”",
+      "a": "One loose seam in a sound gutter",
+      "no": {
+       "Rust from one end to the other": "does-not-know-it-yet",
+       "Twelve cracks in brittle plastic": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A seam leaks each winter and is tight in summer.",
+      "a": "Metal shrinks in the cold and the gap opens",
+      "no": {
+       "Winter rain is heavier than summer rain": "does-not-know-it-yet",
+       "Ice glues the seam shut in winter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "Sealer was put on during light rain. It fell off in a week.",
+      "a": "It needs a clean, dry surface",
+      "no": {
+       "The layer of sealer was too thin": "does-not-know-it-yet",
+       "Sealer never holds longer than a week": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A gutter sags in the middle. Two hooks are there, 6 feet apart. The wood is firm.",
+      "a": "More hooks between them",
+      "no": {
+       "A much heavier gutter on the same hooks": "more-is-better",
+       "A pipe in the middle of the sag": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "The report says “fascia rotten”.",
+      "a": "The board that carries the gutter",
+      "no": {
+       "The pipe that leads the water down": "does-not-know-it-yet",
+       "The ridge at the top of the roof": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The installer finds the rot only after taking the old gutter off. The price goes up by 150.",
+      "a": "They show it and ask before going on",
+      "no": {
+       "They add 150 and say nothing": "does-not-know-it-yet",
+       "They hang the new one on the rot": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "You see the gutter hang by one hook above the front path.",
+      "a": "Keep people off the path and tell a grown-up",
+      "no": {
+       "Pull it down before it falls by itself": "stays-in-danger",
+       "Prop it up with a broom": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A neighbor's 14-year-old offers to patch it from the garage roof.",
+      "a": "No, that is roof work for trained people",
+      "no": {
+       "Yes, garages are low enough": "takes-on-a-trained-job",
+       "Yes, if two of you go up": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "You rent. The landlord wants to patch the same place a fourth time.",
+      "a": "Send the dates of the first three",
+      "no": {
+       "Say that landlords never understand": "does-not-know-it-yet",
+       "Take it down yourself over the weekend": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A row of notes: 2023 left seam, 2024 left seam, 2025 left seam.",
+      "a": "What makes this seam open again?",
+      "no": {
+       "Why is it not the right one?": "does-not-know-it-yet",
+       "Who has the best sealer?": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "The old gutter is taken down.",
+      "a": "Whether the board is sound",
+      "no": {
+       "Whether the old gutter can be sold": "does-not-know-it-yet",
+       "Whether the neighbors are at home": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "After the work you get a bill and a photo.",
+      "a": "Water runs to the pipe, nothing drips",
+      "no": {
+       "The new gutter has kept its shine": "does-not-know-it-yet",
+       "The photo has the right size": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "second-opinion",
+   "can": "offer",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "New gutter, 30 feet, 540 dollars.",
+      "b": "New gutter, 30 feet, two pipes, board repaired where soft, old one removed, 780 dollars.",
+      "gap": "A says nothing about the board, the pipes or the waste"
+     },
+     {
+      "a": "Seal all seams, 150 dollars, holds for years.",
+      "b": "Renew 20 feet: metal is rusted through in nine places, photos attached, 420 dollars.",
+      "gap": "A does not mention the nine holes; how many years is for years?"
+     },
+     {
+      "a": "Everything new, front and back, 2,600 dollars, only today.",
+      "b": "One hook and one seam at the front, 130 dollars, back side is fine, photos attached.",
+      "gap": "A gives no reason for the back side, and pushes for today"
+     },
+     {
+      "a": "New hooks, 200 dollars.",
+      "b": "Board soft for 8 feet: replace it, then hang the old gutter again, 460 dollars.",
+      "gap": "A leaves the reason why the old hooks came out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two made-up offers for the same gutter | A: {a} | B: {b}",
+   "ask": "make a table: cause, work, length, waste, price, proof | fill it in for both and leave gaps empty | main gap: {gap} | write one polite question that would close it | then decide: which would you take if both answers are good? which if A does not answer? | last: write one sentence for the grown-up who pays",
+   "watch": [
+    {
+     "see": "you choose by price",
+     "means": "the prices are for different work",
+     "next": "put the same work beside each other first"
+    },
+    {
+     "see": "an empty box stays unnoticed",
+     "means": "people read what is there",
+     "next": "read the table column by column"
+    },
+    {
+     "see": "the question accuses",
+     "means": "the other one will defend and not explain",
+     "next": "begin with: could you tell us"
+    },
+    {
+     "see": "B is not always right either",
+     "means": "good",
+     "next": "ask what B could be selling too much of"
+    }
+   ],
+   "safety": "made-up offers; the work itself is for trained people"
+  },
+  {
+   "id": "case-file",
+   "can": "root",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "case": "A gutter hook has come loose three times.",
+      "why": "the hook pulls out | the screw does not grip | the board is rotten | water runs behind the gutter",
+      "root": "the way the water gets behind it"
+     },
+     {
+      "case": "A bike tire is flat every Monday.",
+      "why": "air gets out | there is a hole | it is always at the same spot | something sharp sits in the tire",
+      "root": "the splinter in the tire, not the tube"
+     },
+     {
+      "case": "A closet door jams each summer.",
+      "why": "it rubs at the top | the wood swells | the air is damp | the closet has no way for air",
+      "root": "the damp air"
+     },
+     {
+      "case": "The class plant wilts each month although somebody waters it after it wilts.",
+      "why": "it dries out | nobody waters on weekends and holidays | no one has the job | there is no list",
+      "root": "no plan for who waters"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a fault that keeps coming back | {case}",
+   "ask": "write the fault at the top | ask why, and write the answer below; ask why of that answer; go on until you reach something that somebody can change | one possible chain: {why} | the bottom: {root} | write the quick repair next to the top line and the lasting one next to the bottom line | what would you see after three months if you had the right cause? | now try it on something of your own that keeps breaking",
+   "watch": [
+    {
+     "see": "the chain ends with somebody is stupid",
+     "means": "that is blame, not a cause",
+     "next": "ask what made the mistake easy"
+    },
+    {
+     "see": "two answers fit at one step",
+     "means": "real faults can have two causes",
+     "next": "draw a fork and test each one"
+    },
+    {
+     "see": "you stop at the first why",
+     "means": "the quick repair sits there",
+     "next": "ask once more"
+    }
+   ],
+   "safety": "paper only"
+  }
+ ],
+ "left_out": {
+  "how to seal, cut and hang": "work on a ladder with sharp metal; the page may say what is done, not teach a reader of 11 to do it",
+  "why it spills though whole": "gutter-downspout-systems"
+ },
+ "sources": [
+  "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts (opened)",
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf (opened)",
+  "https://www.epa.gov/lead/lead-safe-renovations-diyers (from practice/SAFETY-FACTS.md, not opened again)",
+  "from the page and from memory: a patch is a short-term repair; hangers need sound wood"
+ ],
+ "lines": {
+  "fix": "a gutter service sends this note. What fits best?",
+  "fix.p": "the damage is small and in one place, and the rest is sound",
+  "fix.n": "the damage is spread, so a patch here only moves the leak to the next place",
+  "fix.w": "nothing holds in rotten wood, neither the old gutter nor a new one",
+  "why.q1": "what is likely?",
+  "why.q1.why": "The same fault at the same place points to a cause that was left there.",
+  "why.q2": "what does this tell you?",
+  "why.q2.why": "The patch is fine; the metal around it is going. Renewing the run is the better plan.",
+  "why.q3": "what was forgotten?",
+  "why.q3.why": "The hole is closed, but the water has no reason to move.",
+  "why.q4": "what can you judge?",
+  "why.q4.why": "Ask A for the same list. Then the prices can be compared.",
+  "why.q5": "what is the best question?",
+  "why.q5.why": "A new gutter on a rotten board will come down as the old one did.",
+  "why.q6": "which costs less for each year?",
+  "why.q6.why": "80 divided by 2 is 40 a year. 400 divided by 20 is 20.",
+  "why.q7": "which is wise now?",
+  "why.q7.why": "The price per year counts only if the years are used.",
+  "why.q8": "what is the total?",
+  "why.q8.why": "20 times 9 is 180, plus 60 is 240.",
+  "why.q9": "how many pieces are bought?",
+  "why.q9.why": "Three pieces are 30 feet, not enough. Four are 40, and 6 feet are left over.",
+  "why.q10": "what comes before scraping?",
+  "why.q10.why": "Before 1978 paint in the US could hold lead. Nobody scrapes until it is tested, and children stay away.",
+  "why.q11": "who works there?",
+  "why.q11.why": "The line can kill without being touched. The metal ladder and the gutter carry electricity.",
+  "why.q12": "which finding speaks against it?",
+  "why.q12.why": "A patch closes one hole. It does not make the metal younger.",
+  "why.q13": "which case speaks against it?",
+  "why.q13.why": "A small, local fault can be mended. The size of the damage decides.",
+  "why.q14": "what may explain it?",
+  "why.q14.why": "Metal grows and shrinks with heat. A seal must stay soft enough to follow.",
+  "why.q15": "what went wrong?",
+  "why.q15.why": "Water and dirt keep it from gripping. That is why repairers wait for dry days.",
+  "why.q16": "what fits?",
+  "why.q16.why": "The wood holds and the gap is wide. Closer hooks carry the weight.",
+  "why.q17": "what is meant?",
+  "why.q17.why": "Fascia is the trade word for the long board along the roof edge.",
+  "why.q18": "what is fair?",
+  "why.q18.why": "Hidden damage is real. A photo and a yes before the work keep both sides honest.",
+  "why.q19": "what comes first?",
+  "why.q19.why": "It can fall at any moment, and its edges are sharp. A wire near it: 35 feet away.",
+  "why.q20": "what do you say?",
+  "why.q20.why": "In the US even paid roof work is barred under 18. Low roofs kill too.",
+  "why.q21": "what is the most useful reply?",
+  "why.q21.why": "Three dates show that the patch does not solve it. That is an argument, not a complaint.",
+  "why.q22": "what do you ask?",
+  "why.q22.why": "A fault that returns has a cause: a loose hook, a sinking corner, ice.",
+  "why.q23": "what do the installers look at before the new one goes up?",
+  "why.q23.why": "This is the only moment when the board is easy to see.",
+  "why.q24": "what would you check after the first rain, from a window?",
+  "why.q24.why": "The rain is the real test of a gutter. Note the date."
+ }
+}

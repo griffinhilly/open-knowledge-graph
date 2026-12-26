@@ -1,0 +1,784 @@
+{
+ "topic": "caulk-selection-and-application",
+ "learner": "self",
+ "understand": {
+  "match": "three questions choose the tube: does it get wet, does it get paint, does the joint move?",
+  "kinds": "acrylic latex: dry, indoors, paint | silicone: wet places, no paint sticks | polyurethane: outside and moving joints, strong fumes, for grown-ups with gloves",
+  "label": "the label of the tube wins over any general rule",
+  "bead": "a bead works when it touches both sides, with no gap",
+  "cure": "dry to the touch is only a skin; cured is hard all through, and the label gives the hours",
+  "who": "you read labels, choose, measure joints and work out amounts; cutting tips, removing old caulk and laying real caulk is a grown-up's work"
+ },
+ "can": {
+  "choose": {
+   "claim": "recognize",
+   "does": "picks the kind of caulk for a joint from the three questions"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the reason why a caulk job failed"
+  },
+  "amount": {
+   "claim": "produce",
+   "does": "works out what part of a length or price is meant"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "reads a made-up label and defends a choice"
+  }
+ },
+ "errors": {
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed professional",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-tube",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tube",
+    "groups": {
+     "a": "acrylic latex: dry and painted",
+     "s": "silicone for baths and kitchens",
+     "n": "no caulk at all"
+    },
+    "items": [
+     {
+      "t": "thin gap between a baseboard and the wall, to be painted white",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "crack along a crown molding in a bedroom, painted next week",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "seam between a door frame and the hall wall, same paint on both",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "small gap where a wooden shelf meets a painted wall",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "line between window trim and wall inside a living room, freshly primed",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "gap between two strips of trim in a dry closet, to be painted",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "thin crack where the stairs' side board meets a wall that will be painted",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "joint around a painted wall panel in an office",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "gap above a painted mantel shelf on a wall with no fireplace",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "hairline gap behind a chair rail, painted together with the wall",
+      "g": "a",
+      "e": {
+       "s": "old-rule",
+       "n": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "seam where the bathtub meets the tile",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "edge between a shower tray and its tiled wall",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "rim of a kitchen sink on a stone counter",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "corner where two tiled shower walls meet",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "back edge of a bathroom sink against the tile",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "joint between a glass shower panel and tile",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "seam between a kitchen counter and a tile backsplash, behind the faucet",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "line where a laundry sink touches a tiled wall",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "joint between tub and tiled floor",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "edge of a stainless steel sink in a restaurant kitchen",
+      "g": "s",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "n": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "vent grille of the bathroom fan",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "metal exhaust pipe of a gas water heater where it leaves the room",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "gap between a door and its frame",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "small holes along the bottom of a window frame",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "two-inch hole around an old pipe",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "slot between two sliding window halves",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "joint that drips from a pipe right now",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "black, soft wall behind the tub joint",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "outlet hood where the dryer blows out",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "access door to the shutoff valve",
+      "g": "n",
+      "e": {
+       "a": "more-is-better",
+       "s": "more-is-better"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-did-it-fail",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fail",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Acrylic latex was used around a tub. After six months it is soft and cracked.",
+      "a": "The kind of caulk",
+      "no": {
+       "The color of the bead": "goes-by-the-look",
+       "Too little paint on top of it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "White silicone was put along a baseboard. The paint now beads up on it.",
+      "a": "Acrylic latex",
+      "no": {
+       "Three coats of paint": "more-is-better",
+       "A longer brush": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The bead was laid at noon and felt dry at one. The tub was filled at two.",
+      "a": "Dry skin and full cure",
+      "no": {
+       "Hot water and cold water": "does-not-know-it-yet",
+       "Silicone and acrylic latex": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The bead was laid over old, dirty caulk. It peels off in one long strip.",
+      "a": "The old caulk, which was loose",
+      "no": {
+       "The tile behind it": "does-not-know-it-yet",
+       "Nothing, new caulk never sticks on the first day": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A bead touches the tub all along, but the tile only here and there.",
+      "a": "Run in where it does not touch the tile",
+      "no": {
+       "Stay out, since one closed side is quite enough": "goes-by-the-look",
+       "Harden the bead": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A label says: “Interior. Paintable. Not for standing water.”",
+      "a": "The rim of a sink",
+      "no": {
+       "The edge of a door frame": "mixes-up-near-ones",
+       "A gap by a baseboard": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Tube A: “kitchen and bath, 50-year”. Tube B: “kitchen and bath, mold-resistant, wet after 12 hours”. The only shower is needed tomorrow evening. It is 6 in the evening now.",
+      "a": "The hours before it may get wet",
+      "no": {
+       "The number of years that the label promises": "goes-by-the-look",
+       "The bigger tube": "more-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Silicone is the best caulk. So I use it everywhere.”",
+      "a": "A painted trim joint",
+      "no": {
+       "A tub joint": "does-not-know-it-yet",
+       "A sink rim": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "One tube fills about 30 feet of narrow joint. The joints measure 12, 9 and 14 feet.",
+      "a": "2",
+      "no": {
+       "1": "wrong-number",
+       "3": "wrong-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A tub joint runs along two sides of 30 inches and one of 60 inches.",
+      "a": "10 feet",
+      "no": {
+       "120 feet": "wrong-number",
+       "7.5 feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The gap is 1/2 inch wide. The label says “joints up to 1/4 inch”.",
+      "a": "A filler goes in first, as the label shows",
+      "no": {
+       "Twice as much caulk": "more-is-better",
+       "Two beads of caulk laid side by side": "more-is-better"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A home from 1955. The old caulk around a window is cracked.",
+      "a": "A test for lead and asbestos",
+      "no": {
+       "A sharper scraper with a longer handle": "does-too-much",
+       "A heat gun": "does-too-much"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bathroom has no window. The label says “use with fresh air”.",
+      "a": "Runs the fan, opens the door, takes breaks",
+      "no": {
+       "Shuts the door so that the smell stays in": "stays-in-danger",
+       "Works fast, with the eyes nearly closed": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Mold grows on the caulk again one month after it was renewed. The fan is broken.",
+      "a": "Damp air that cannot leave",
+      "no": {
+       "The brand of the caulk": "goes-by-price",
+       "The width of the new bead": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A tester says: “The bead is smooth and white, so it is tight.”",
+      "a": "A look at both edges",
+      "no": {
+       "A second color on top": "does-not-know-it-yet",
+       "A coat of paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The label asks for 40°F or more. Tonight it will be 30°F at the window outside.",
+      "a": "Wait for a warmer day",
+      "no": {
+       "Use a thicker bead tonight": "more-is-better",
+       "Warm the frame with a heater first": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You are 14 and want to seal the tub.",
+      "a": "Measure, read labels, make the list",
+      "no": {
+       "Cut out the old bead with a blade": "does-too-much",
+       "Clean the whole joint with a solvent": "does-too-much"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Tube A costs 4 dollars and lasts about 5 years there. Tube B costs 9 dollars and lasts about 15.",
+      "a": "B, 60 cents a year",
+      "no": {
+       "A, 80 cents a year": "goes-by-price",
+       "They cost the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Siliconized acrylic latex” stands on a tube.",
+      "a": "Acrylic latex with a little silicone",
+      "no": {
+       "Pure silicone, only in another color": "mixes-up-near-ones",
+       "Glue for wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The bead has a hole as big as a pea near the faucet.",
+      "a": "Yes, water takes the one open place",
+      "no": {
+       "No, the rest is closed": "goes-by-the-look",
+       "Only if visitors can see the hole": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Caulk went over a small drip at a pipe joint. Two days later it bulges.",
+      "a": "Only the look of it",
+      "no": {
+       "The pipe": "treats-the-sign",
+       "The water pressure": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Ana says: “It took ten minutes to lay the bead and an hour to prepare. I did something wrong.”",
+      "a": "No, that is the usual share",
+      "no": {
+       "Yes, laying should take longest": "does-not-know-it-yet",
+       "Yes, cleaning can be skipped with good caulk": "old-rule"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You rent, and the seal at the shower is black and loose.",
+      "a": "A dated photo and a note to the landlord",
+      "no": {
+       "A bill for the tube that you bought and used": "does-too-much",
+       "Nothing, it is only looks": "waits-too-long"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two tubes have the same name. One says “gutter and flashing”, one says “bath”.",
+      "a": "The line about where to use it",
+      "no": {
+       "The picture on the front": "goes-by-the-look",
+       "The price tag": "goes-by-price"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-of-the-price",
+   "can": "amount",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part",
+     "down"
+    ]
+   }
+  },
+  {
+   "id": "defend-the-tube",
+   "can": "label",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "job": "a white baseboard in a dry hall, painted tomorrow",
+      "key": "A. It takes paint in 2 hours, and the hall is dry. Against it: it would not stand water"
+     },
+     {
+      "job": "the joint between tub and tile; the shower is needed in 30 hours",
+      "key": "B. It is made for water, and 24 hours are enough. Against it: nobody can paint it later"
+     },
+     {
+      "job": "the still joint between brick and window frame outside, 3/8 inch wide, painted in two weeks",
+      "key": "C. It bends, it fits 3/8 inch and takes paint after 7 days. Against it: strong smell, so a grown-up with gloves lays it"
+     },
+     {
+      "job": "around the hot exhaust pipe of a furnace",
+      "key": "none of them. That is work for a heating professional with material made for heat"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "write three made-up labels on paper. A: Interior, acrylic latex, paintable in 2 hours, not for standing water. B: Kitchen and bath, silicone, mold-resistant, not paintable, water after 24 hours. C: Exterior, stays flexible, joints up to 1/2 inch, paintable after 7 days, strong smell: gloves and fresh air",
+   "ask": "the job: {job} | choose a tube, or none | write two reasons from the label and one reason against your choice | compare: {key} | then change one fact of the job so that another tube wins",
+   "watch": [
+    {
+     "see": "If both of your reasons quote the label",
+     "means": "You choose by facts.",
+     "next": "Ask what the label leaves out."
+    },
+    {
+     "see": "If you found nothing against your choice",
+     "means": "Every tube has a weak side.",
+     "next": "Look at paint, water, time and smell."
+    },
+    {
+     "see": "If you took the strongest tube each time",
+     "means": "Strong is not the same as fitting.",
+     "next": "Ask the three questions: wet, painted, moving?"
+    },
+    {
+     "see": "If you changed the job so that another tube won",
+     "means": "You know what decides.",
+     "next": "Do it once more with only one word."
+    }
+   ],
+   "safety": "paper only: no tool, no blade, no chemical, no ladder | real caulk, blades and solvents are for a grown-up"
+  }
+ ],
+ "left_out": {
+  "laying real caulk": "blades, solvents, fumes: grown-up",
+  "beads of playdough": "in caulking-and-weatherstripping",
+  "outside joints and movement": "in exterior-caulking-and-sealant-maintenance; failure, removal and life span: in sealant-selection-and-application-basics"
+ },
+ "lines": {
+  "tube": "A joint in a newer home. Which kind of caulk fits best?",
+  "tube.a": "the place stays dry and gets paint, and paint sticks to acrylic latex",
+  "tube.s": "water stands or splashes there, and silicone does not mind water; paint would not stick, but none is planned",
+  "tube.n": "caulk is for a still, narrow, cool gap that is meant to be closed; this is something else",
+  "tube.w1": "dry and painted",
+  "tube.w2": "high up, dry and painted",
+  "tube.w3": "the frame stays still, and the paint must run across",
+  "tube.w4": "dry, and paint hides it",
+  "tube.w5": "primer is there for paint",
+  "tube.w6": "dry and painted",
+  "tube.w7": "the board is fixed, and paint goes over it",
+  "tube.w8": "dry, indoors, painted",
+  "tube.w9": "no heat here, only paint",
+  "tube.w10": "the rail gets the same paint as the wall",
+  "tube.w11": "water runs over it every day",
+  "tube.w12": "it is wet daily and moves a little",
+  "tube.w13": "splashes sit there, and nobody paints it",
+  "tube.w14": "two walls move, and water runs down",
+  "tube.w15": "wet hands and splashes, no paint",
+  "tube.w16": "glass and tile, wet, never painted",
+  "tube.w17": "wet work, no paint",
+  "tube.w18": "water splashes there each wash day",
+  "tube.w19": "puddles stand there after a bath",
+  "tube.w20": "steel, water and no paint",
+  "tube.w21": "damp air must leave here",
+  "tube.w22": "hot gas passes; only a heating professional seals there, with material made for heat",
+  "tube.w23": "a door moves; a strip of weatherstripping belongs there",
+  "tube.w24": "rain that got in runs out here",
+  "tube.w25": "far too wide; caulk would sag, so another filler comes first",
+  "tube.w26": "it must slide",
+  "tube.w27": "water pushes the bead off; the leak is mended first",
+  "tube.w28": "a cover hides the rot; the wall is mended first",
+  "tube.w29": "closed up, it traps damp air and lint, which can burn",
+  "tube.w30": "somebody must open it in a hurry",
+  "fail.i1": "What was the main mistake?",
+  "fail.i1.why": "plain acrylic latex is for dry places; the tub joint is wet every day",
+  "fail.i2": "What would have worked?",
+  "fail.i2.why": "paint does not stick to cured silicone, however many coats",
+  "fail.i3": "What was mixed up?",
+  "fail.i3.why": "the outside dries first; the label gives the hours until water, often 24",
+  "fail.i4": "What did the new bead hold on to?",
+  "fail.i4.why": "a bead is only as firm as what lies under it",
+  "fail.i5": "What will water do?",
+  "fail.i5.why": "a seal needs both sides; smoothing presses it on to both",
+  "fail.i6": "Which job does it rule out?",
+  "fail.i6.why": "water stands at a sink rim",
+  "fail.i7": "What decides here?",
+  "fail.i7.why": "from 6 tonight to 6 tomorrow is 24 hours, so B is ready; for A nobody has read the hours yet",
+  "fail.i8": "Which joint breaks this rule?",
+  "fail.i8.why": "best depends on the job; paint does not stick to silicone",
+  "fail.i9": "How many tubes?",
+  "fail.i9.why": "12 + 9 + 14 = 35 feet, more than one tube and less than two",
+  "fail.i10": "How long is it in feet?",
+  "fail.i10.why": "30 + 30 + 60 = 120 inches, and 120 / 12 = 10 feet",
+  "fail.i11": "What now?",
+  "fail.i11.why": "1/2 is wider than 1/4; a thick lump of caulk sags and cracks",
+  "fail.i12": "What comes before removing it?",
+  "fail.i12.why": "old paint and caulk may hold either, and nobody can tell by looking",
+  "fail.i13": "What does a careful grown-up do?",
+  "fail.i13.why": "many caulks give off fumes while they cure",
+  "fail.i14": "What is the cause to mend?",
+  "fail.i14.why": "mold needs damp; new caulk without a working fan molds again",
+  "fail.i15": "What is missing?",
+  "fail.i15.why": "a seal fails at its edges first, and a pretty top says nothing about them",
+  "fail.i16": "What is right?",
+  "fail.i16.why": "below its limit it does not stick or cure as it should",
+  "fail.i17": "What part of the job is yours?",
+  "fail.i17.why": "blades and solvents are for the grown-up; the plan decides whether the job works",
+  "fail.i18": "Which costs less for each year?",
+  "fail.i18.why": "4 / 5 = 0.80 and 9 / 15 = 0.60",
+  "fail.i19": "What is it closest to?",
+  "fail.i19.why": "it takes paint; it stands damp better than plain acrylic latex and less than pure silicone",
+  "fail.i20": "Does it matter?",
+  "fail.i20.why": "water needs only one way in, and it is there all day",
+  "fail.i21": "What was mended?",
+  "fail.i21.why": "caulk does not mend a pipe under pressure; a plumber does",
+  "fail.i22": "Is she right?",
+  "fail.i22.why": "old caulk out, clean and dry: that decides how long the bead lasts",
+  "fail.i23": "What do you send?",
+  "fail.i23.why": "water gets behind the wall, so the owner should know now",
+  "fail.i24": "What tells them apart?",
+  "fail.i24.why": "one brand sells many kinds; the use stands on the back"
+ },
+ "sources": [
+  "https://pubs.ext.vt.edu/2908/2908-9017/2908-9017.html",
+  "https://www.jlconline.com/how-to/interiors/caulk-or-grout-in-shower-corners_o",
+  "https://www.finehomebuilding.com/project-guides/painting/whats-the-difference-paintable-caulk (summary only)",
+  "https://nachi.org/life-expectancy.htm (caulking 5 to 10 years)"
+ ]
+}

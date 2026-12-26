@@ -1,0 +1,745 @@
+{
+ "topic": "ladder-safety-and-use",
+ "learner": "self",
+ "understand": {
+  "why": "a ladder stands only while the weight stays between its rails and its feet do not move",
+  "angle": "a leaning ladder: the foot one quarter of the working length from the wall, about 75 degrees; steeper tips back, flatter slides",
+  "three": "faults lie in the ladder, in the place, or in the way of climbing",
+  "load": "the duty rating counts the person with clothes, tools and materials together",
+  "who": "grown-ups climb; roofs and high gutters are for trained people; you read the label, check a drawing and stay clear of the ladder"
+ },
+ "can": {
+  "fault": {
+   "claim": "recognize",
+   "does": "says where the fault lies: in the ladder, the place or the way of climbing"
+  },
+  "numbers": {
+   "claim": "explain",
+   "does": "checks numbers and reasons for a setup made by a grown-up"
+  },
+  "draw": {
+   "claim": "produce",
+   "does": "draws a leaning ladder to scale and shows what a steeper or flatter one risks"
+  },
+  "inspect": {
+   "claim": "transfer",
+   "does": "finds the faults in a described scene and writes what must change first"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes one kind for another close to it",
+   "suggests": "may know both words, but not what divides them",
+   "next": "say in one line what divides the two"
+  },
+  "counts-it-wrong": {
+   "looks": "sets the numbers up in another way",
+   "suggests": "may multiply where dividing is needed, or leave a step out",
+   "next": "write what each number stands for, then do it again"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "read the reason, then say it in your own words"
+  },
+  "takes-on-a-trained-job": {
+   "looks": "gives a dangerous job to somebody who is not trained for it",
+   "suggests": "may not see yet what can go wrong",
+   "next": "ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves somebody in danger",
+   "suggests": "may think of the thing before the people",
+   "next": "ask: who could get hurt, and what gets them away from it?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks today",
+   "suggests": "may think that what cannot be seen is not there",
+   "next": "ask: what could be hidden here, and who can check it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "ladder-place-or-climber",
+   "can": "fault",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fault",
+    "groups": {
+     "l": "in the ladder itself",
+     "p": "in the place or setup",
+     "c": "in the way of climbing"
+    },
+    "items": [
+     {
+      "t": "a rung is cracked",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "one rubber foot is missing",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the label says 200 pounds; person and tools weigh 240",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "oil on two of the steps",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a bent side rail",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the lock of the spreader bars is broken",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "it is too short to reach the work from a safe step",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a home repair with wire holds a step",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a metal ladder for work near electric wires",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "the wood is split along the rail",
+      "g": "l",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it stands on a box to gain height",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "its feet are on wet leaves",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "it stands in front of a door that opens toward it",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "the foot is so close to the wall that it stands nearly straight up",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "the foot is far out, so the ladder lies flat",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "one foot stands on soft soil",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "an electric wire hangs just above it",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "a stepladder leans on the wall, folded shut",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "it is windy, and gusts shake the top",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "children play right beside it",
+      "g": "p",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "he leans out to the side to reach one more spot",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "she carries a paint can in one hand and a brush in the other",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "he stands on the very top step",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "she climbs down facing away from the ladder",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "he hops to shift the ladder while he stands on it",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "she wears loose sandals",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "he climbs although he feels dizzy",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "two people go up a ladder made for one",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "she reaches up with both hands and holds on to nothing",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     },
+     {
+      "t": "he skips rungs because he is in a hurry",
+      "g": "c",
+      "e": {
+       "l": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-the-setup",
+   "can": "numbers",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 8,
+   "params": {
+    "silent": true,
+    "ask": "set",
+    "items": [
+     {
+      "id": "q1",
+      "show": "A ladder leans on a wall. From foot to top support it measures 16 feet. The rule: one quarter of that length.",
+      "a": "4 feet",
+      "no": {
+       "8 feet": "counts-it-wrong",
+       "16 feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q2",
+      "show": "From foot to top support a ladder measures 20 feet. The rule: one quarter.",
+      "a": "5 feet",
+      "no": {
+       "4 feet": "counts-it-wrong",
+       "10 feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q3",
+      "show": "From foot to top support: 12 feet. The foot is 3 feet from the wall.",
+      "a": "Yes, 3 is a quarter of 12",
+      "no": {
+       "No, it should be 4 feet": "counts-it-wrong",
+       "No, it should be 6 feet": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q4",
+      "show": "From foot to top support: 6 meters. The rule: one quarter.",
+      "a": "1.5 meters",
+      "no": {
+       "2.4 meters": "counts-it-wrong",
+       "4 meters": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q5",
+      "show": "From foot to top support: 24 feet. The foot is 2 feet from the wall.",
+      "a": "It can tip over backward",
+      "no": {
+       "The foot can slide away": "mixes-up-near-ones",
+       "The rungs get slippery": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q6",
+      "show": "From foot to top support: 16 feet. The foot is 9 feet from the wall.",
+      "a": "The foot can slide away",
+      "no": {
+       "It can tip over backward": "mixes-up-near-ones",
+       "The wall can crack": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q7",
+      "show": "The label says 225 pounds. The person weighs 190, tools and materials 45.",
+      "a": "No, together they weigh 235",
+      "no": {
+       "Yes, 190 is less than 225": "counts-it-wrong",
+       "Yes, 45 is less than 225": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q8",
+      "show": "The label says 250 pounds. The person weighs 180, clothes and tools 30, a box of tiles 35.",
+      "a": "Yes, together they weigh 245",
+      "no": {
+       "No, together they weigh 265": "counts-it-wrong",
+       "Nobody can know without a scale": "counts-it-wrong"
+      }
+     },
+     {
+      "id": "q9",
+      "show": "A ladder is used to step onto a landing.",
+      "a": "At least 3 feet",
+      "no": {
+       "Exactly to the edge": "does-not-know-it-yet",
+       "At most 1 foot": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q10",
+      "show": "Somebody says: an extension ladder is safest straight up, close to the wall.",
+      "a": "The climber's weight can pull it over backward",
+      "no": {
+       "The wall gets too warm": "does-not-know-it-yet",
+       "The rungs are then too far apart": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q11",
+      "show": "“Three points of contact” is the rule for climbing.",
+      "a": "Two feet and one hand on the ladder",
+      "no": {
+       "One foot and one hand on the ladder": "does-not-know-it-yet",
+       "Two feet on it, both hands with tools": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q12",
+      "show": "A painter needs to reach a spot two feet to the right.",
+      "a": "Climb down and move the ladder",
+      "no": {
+       "Lean over, with one hand on the rail": "takes-on-a-trained-job",
+       "Ask somebody to push the ladder over": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q13",
+      "show": "A grown-up needs a saw at the top of a ladder.",
+      "a": "In a bucket on a rope, pulled up afterward",
+      "no": {
+       "Under one arm on the way up": "takes-on-a-trained-job",
+       "Thrown up by a helper": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q14",
+      "show": "A mat is put under the ladder on a smooth floor.",
+      "a": "The mat can slide too",
+      "no": {
+       "The mat gets dirty": "does-not-know-it-yet",
+       "The ladder becomes too tall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q15",
+      "show": "The top step of most stepladders says: not a step.",
+      "a": "There is nothing left to hold on to",
+      "no": {
+       "The paint there is too thin": "does-not-know-it-yet",
+       "It is made for people who are shorter than others": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q16",
+      "show": "A helper wants to stand under the ladder to look up.",
+      "a": "A tool or the person can fall on them",
+      "no": {
+       "They block the light that the climber needs up there": "does-not-know-it-yet",
+       "The ladder gets heavier": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q17",
+      "show": "Ladder A: a cracked rung, mended with tape. Ladder B: whole, two steps shorter, tall enough.",
+      "a": "B",
+      "no": {
+       "A, tape is strong": "goes-by-the-look",
+       "Either, both have been used before": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q18",
+      "show": "The wall is dry, the ground is level, an electric wire runs near the gutter.",
+      "a": "The wire: nobody puts a ladder up there",
+      "no": {
+       "The dry wall: all is well": "goes-by-the-look",
+       "The level ground: it stands firmly": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "q19",
+      "show": "Somebody says: I have used this ladder for years, so I need not check it.",
+      "a": "A crack can be new since last week",
+      "no": {
+       "Old ladders are always heavier": "does-not-know-it-yet",
+       "Checks are only for shops that lend ladders out": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q20",
+      "show": "A chair stands closer than the ladder. The lamp is high.",
+      "a": "It can tip, and it has nothing to hold",
+      "no": {
+       "It is too soft to stand on": "does-not-know-it-yet",
+       "It leaves marks on the floor of the living room": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q21",
+      "show": "Your ball lies in the gutter of a one-story house. The ladder is still up.",
+      "a": "Ask a grown-up, and leave the ladder alone",
+      "no": {
+       "Go up only four rungs": "takes-on-a-trained-job",
+       "Go up while a friend holds it": "takes-on-a-trained-job"
+      }
+     },
+     {
+      "id": "q22",
+      "show": "A ladder stands ready, and the grown-up has gone for a coffee.",
+      "a": "Laid it down, or locked it away",
+      "no": {
+       "Left it, since it stands well": "does-not-know-it-yet",
+       "Hung a towel on it as a flag": "stays-in-danger"
+      }
+     },
+     {
+      "id": "q23",
+      "show": "A list says: check ladder, set it up, climb, check for wires.",
+      "a": "Check for wires",
+      "no": {
+       "Check ladder": "does-not-know-it-yet",
+       "Set it up": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "q24",
+      "show": "Two rules: one quarter out, and firm ground. The ground is ice.",
+      "a": "No, on ice the foot slides anyway",
+      "no": {
+       "Yes, the angle replaces the ground": "does-not-know-it-yet",
+       "Yes, if the ladder is heavy": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ladder-on-paper",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "len": "16 feet",
+      "foot": "4 feet",
+      "scale": "one grid square for 1 foot"
+     },
+     {
+      "len": "20 feet",
+      "foot": "5 feet",
+      "scale": "one grid square for 1 foot"
+     },
+     {
+      "len": "12 feet",
+      "foot": "3 feet",
+      "scale": "two grid squares for 1 foot"
+     },
+     {
+      "len": "6 meters",
+      "foot": "1.5 meters",
+      "scale": "two grid squares for 1 meter"
+     }
+    ]
+   },
+   "materials": "grid paper, a ruler, a pencil, a strip of paper",
+   "setup": "a ladder, drawn from the side | working length from foot to top support: {len} | scale: {scale}",
+   "ask": "draw the ground and the wall | cut the paper strip as long as the ladder at your scale | first work out where the foot belongs (answer: {foot} from the wall), then lay the strip there and draw it | now slide the foot halfway to the wall and draw it again, then to twice the distance | under each drawing write what can happen: right, tips back, slides | last: explain with the strip why the rule is a share of the length and not one fixed number",
+   "watch": [
+    {
+     "see": "the foot stands a quarter of the wall height away",
+     "means": "close; the rule uses the length of the ladder up to its top support",
+     "next": "measure along the strip"
+    },
+    {
+     "see": "the steep one gets the word slides",
+     "means": "the two dangers have changed places",
+     "next": "put your finger where the person would hang: which side of the foot is it?"
+    },
+    {
+     "see": "you say why a share works for each length",
+     "means": "you may see that the angle stays the same",
+     "next": "check it: lay a second ladder of another length beside the first"
+    }
+   ],
+   "safety": "a drawing only: no real ladder is set up, climbed or held"
+  },
+  {
+   "id": "stop-the-climb",
+   "can": "inspect",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "scene": "A grown-up in sandals stands on the top step of a stepladder and changes a bulb. The ladder is half open. A toddler plays beside it.",
+      "faults": "sandals, top step, not locked open, a child beside it"
+     },
+     {
+      "scene": "A long metal ladder leans on a gutter. A wire runs to the house just above. The feet stand on two bricks. It is windy.",
+      "faults": "metal near a wire, bricks under the feet, wind"
+     },
+     {
+      "scene": "A painter holds a can in one hand and leans far to the left. The ladder stands on wet grass. A friend sits under it.",
+      "faults": "a hand full, leaning out, wet ground, a person under it"
+     },
+     {
+      "scene": "A ladder with a taped rung stands in front of a closed door. Its foot is so close to the wall that it is nearly upright.",
+      "faults": "damaged rung, a door that can open into it, too steep"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "read the scene, then cover it | {scene}",
+   "ask": "draw it from memory, then compare | mark each fault with a number | faults to find: {faults} | write the one that could kill first at the top | write one sentence for each: what a grown-up changes before anybody climbs | last: write what you would call out if you walked by, without going near",
+   "watch": [
+    {
+     "see": "one fault is missing",
+     "means": "one that is easy to overlook",
+     "next": "go through three questions: the ladder, the place, the climber"
+    },
+    {
+     "see": "the call sounds like blame",
+     "means": "people in a hurry do not listen to blame",
+     "next": "say what you see: the wire is right above you"
+    },
+    {
+     "see": "you put the wire first",
+     "means": "electricity kills at once",
+     "next": "next would be the high fall"
+    },
+    {
+     "see": "you want to go and hold it",
+     "means": "kind, but the danger is there",
+     "next": "call out from where you are and fetch another grown-up"
+    }
+   ],
+   "safety": "made-up scenes; you never walk up to a ladder in use"
+  }
+ ],
+ "left_out": {
+  "climbing, holding or setting up a ladder": "grown-ups; you do not climb, and you do not hold the foot either",
+  "falls as the first cause of deaths at home": "the old sentence had no source"
+ },
+ "sources": [
+  "https://www.osha.gov/sites/default/files/publications/portable_ladder_qc.pdf (opened)",
+  "https://dir.ca.gov/dosh/etools/08-001/selecting.htm (opened: duty ratings IAA 375, IA 300, I 250, II 225, III 200 pounds)",
+  "https://www.orthoinfo.org/laddersafety (from practice/SAFETY-FACTS.md, not opened again)",
+  "https://cityoftulsa.org/media/29399/926-appendix-c-draft-ladder-selection-guidelines.pdf (summary only: clothed person plus tools and materials)"
+ ],
+ "lines": {
+  "fault": "a grown-up wants to use a ladder. Where is the fault?",
+  "fault.l": "the ladder is damaged, dirty or the wrong one for this job: it is put aside or cleaned before anybody climbs",
+  "fault.p": "the ladder may be fine, but it does not stand where and how it should",
+  "fault.c": "ladder and place may be fine; the person on it shifts the weight or loses hold",
+  "fault.w1": "the rating counts person, clothes, tools and materials together",
+  "fault.w2": "without the lock a stepladder can fold up",
+  "fault.w3": "metal carries electricity; so does any wet ladder",
+  "fault.w4": "too steep: it can tip over backward",
+  "fault.w5": "too flat: the foot can slide away",
+  "fault.w6": "a stepladder is made to stand open and locked",
+  "fault.w7": "the weight leaves the space between the rails",
+  "set.q1": "how far from the wall does its foot belong?",
+  "set.q1.why": "16 divided by 4 is 4.",
+  "set.q2": "how far from the wall does its foot belong?",
+  "set.q2.why": "20 divided by 4 is 5. Four is the number you divide by, not the answer.",
+  "set.q3": "is that right?",
+  "set.q3.why": "12 divided by 4 is 3.",
+  "set.q4": "how far from the wall does its foot belong?",
+  "set.q4.why": "The rule works in any unit: 6 divided by 4 is 1.5.",
+  "set.q5": "what can happen?",
+  "set.q5.why": "A quarter would be 6 feet. At 2 feet it is far too steep.",
+  "set.q6": "what can happen?",
+  "set.q6.why": "A quarter would be 4 feet. At 9 feet it is far too flat.",
+  "set.q7": "is this ladder strong enough?",
+  "set.q7.why": "The rating counts everything on the ladder: 190 plus 45 is 235.",
+  "set.q8": "is this ladder strong enough?",
+  "set.q8.why": "180 plus 30 plus 35 is 245. It is close to the limit; one more box is too much.",
+  "set.q9": "how far must it reach above the edge?",
+  "set.q9.why": "The part above the edge gives the person something to hold while stepping over.",
+  "set.q10": "what is wrong with this?",
+  "set.q10.why": "Behind the climber there is only air. A little lean toward the wall keeps the ladder there.",
+  "set.q11": "which one keeps it?",
+  "set.q11.why": "Two feet and one hand, or two hands and one foot: three of the four always hold.",
+  "set.q12": "what is the safe way?",
+  "set.q12.why": "Leaning takes the weight outside the rails. Moving takes two minutes.",
+  "set.q13": "how does it get there?",
+  "set.q13.why": "Both hands are for the ladder. The bucket comes up when the person stands securely.",
+  "set.q14": "why is that a bad idea?",
+  "set.q14.why": "Now two things can slide. The ladder needs firm ground that is dry and level.",
+  "set.q15": "why?",
+  "set.q15.why": "On the top step the knees have no support, and a small sway is enough.",
+  "set.q16": "what is wrong?",
+  "set.q16.why": "Nobody stands under a ladder. A second grown-up who holds it stands clear of what may fall.",
+  "set.q17": "which one is used?",
+  "set.q17.why": "Tape holds no person. A damaged ladder is marked and taken away.",
+  "set.q18": "what decides here?",
+  "set.q18.why": "One bad point is enough. Work near wires is for the power company or trained people.",
+  "set.q19": "which fact breaks this argument?",
+  "set.q19.why": "Each use can be the one that bent or cracked it. That is why it is looked at each time.",
+  "set.q20": "why is the chair a poor choice?",
+  "set.q20.why": "A chair is made for sitting: its feet are close together and there is no rail.",
+  "set.q21": "what do you do?",
+  "set.q21.why": "A low fall can kill too. A ball is worth less than a broken neck.",
+  "set.q22": "what should the grown-up have done?",
+  "set.q22.why": "A ladder that stands alone invites small children, and wind can push it.",
+  "set.q23": "which step is in the wrong place?",
+  "set.q23.why": "Look up before the ladder goes up. Its top can touch a wire on the way.",
+  "set.q24": "is one quarter enough?",
+  "set.q24.why": "The angle lowers the push at the foot. It does not make ice hold."
+ }
+}

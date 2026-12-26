@@ -1,0 +1,176 @@
+{
+ "title": "Power tools: the three dangers",
+ "intro": "You are learning what makes a power tool dangerous and why each rule exists. Trained grown-ups run the tools, and you do not.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "bought-once-means-for-ever": {
+   "means": "You may think that one purchase settles the matter for good.",
+   "next": "Ask: what wears out, clogs or runs down here?"
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  }
+ },
+ "tasks": {
+  "what-could-go-wrong": {
+   "title": "What could go wrong?",
+   "about": "This checks that you can name the kind of danger in a short scene."
+  },
+  "find-the-weak-reason": {
+   "title": "Find the reason",
+   "about": "This checks that you can find the reason behind a rule, and where a plan goes wrong."
+  },
+  "the-one-page-manual": {
+   "title": "The one-page manual",
+   "materials": "paper and pencil; no tool, since this is desk work",
+   "setup": "Write one page that a trained grown-up could hang above the workbench.\nThe tool: {tool}.\nIts parts: {parts}.",
+   "say": "Draw the tool from its parts, with labels. Circle the part that moves.\nWrite six lines in the right order: before, during, after.\nBehind each line, write “because” and the reason.\nPut this danger in: {special}.\nLast, cover the reasons. Can a partner, or you tomorrow, guess them from the lines?",
+   "watch": [
+    {
+     "see": "If a line has no reason:",
+     "means": "It may be copied, not thought through.",
+     "next": "Ask what happens if somebody leaves it out."
+    },
+    {
+     "see": "If plug or battery comes first in your list:",
+     "means": "The order is easy to miss.",
+     "next": "Move it behind each change of bit or blade."
+    },
+    {
+     "see": "If your page says only be careful:",
+     "means": "Nobody can act on that.",
+     "next": "Write what a person does with hands, eyes or plug."
+    },
+    {
+     "see": "If the order and all reasons fit:",
+     "means": "You may see how the rules hang together.",
+     "next": "Find the one line that prevents the worst accident."
+    }
+   ],
+   "safety": "This is paper only. No tool is fetched, switched on or taken apart. Power tools are for trained grown-ups.",
+   "values": {
+    "trigger, chuck (the jaws that hold the bit), bit, battery": "trigger, chuck (the jaws that hold the bit), bit, battery",
+    "kickback: nobody stands behind the line of the cut": "kickback, so nobody stands behind the line of the cut"
+   }
+  },
+  "letter-to-the-uncle": {
+   "title": "Say no, and offer",
+   "materials": "paper and pencil",
+   "setup": "Somebody you like says this.\n{who}: “{line}”",
+   "say": "Write an answer of three sentences: no, the reason, another offer.\nOne offer that works is {other}.\nSay it aloud, calm and short.\nThen write what the other one could say next, and your second answer.\nLast, what do you do if they start the tool anyway? Leave the area and tell a grown-up.",
+   "watch": [
+    {
+     "see": "If your answer has no reason:",
+     "means": "A no is enough, though a reason helps the other one.",
+     "next": "Name what the tool can do, not what the person is."
+    },
+    {
+     "see": "If your answer is a long excuse:",
+     "means": "It invites a debate.",
+     "next": "Cut it to three sentences."
+    },
+    {
+     "see": "If your offer still puts a hand near the tool:",
+     "means": "The danger has only moved.",
+     "next": "Choose something with the tool off, or in another room."
+    },
+    {
+     "see": "If it feels rude:",
+     "means": "Saying no to somebody you like is hard.",
+     "next": "Start with a thank you."
+    }
+   ],
+   "safety": "This is a made-up scene. You do not have to tell about your own family.",
+   "values": {
+    "an uncle": "An uncle",
+    "a friend": "A friend",
+    "a neighbor": "A neighbor",
+    "an older cousin": "An older cousin"
+   }
+  }
+ },
+ "lines": {
+  "way": "The tool belongs to a grown-up. Which danger does the scene show? Tap one. Then tap the check mark.",
+  "way.c": "A turning part grips what is loose and winds it in faster than a hand can let go.",
+  "way.t": "A fast blade, bit or disc sends chips, dust or the work itself through the air.",
+  "way.s": "A tool that still has power can start; a moving part needs time to stop.",
+  "way.w1": "Gloves protect from splinters, but a turning bit can grip the cloth.",
+  "way.w2": "A ring can be gripped, and the finger goes with it.",
+  "way.w3": "The blade can grab a loose board and hurl it back.",
+  "way.w4": "In a kickback the saw or the wood comes back along the line of the cut.",
+  "way.w5": "A jammed blade can kick the saw back.",
+  "way.w6": "The tape leaves a live blade open; a touch on the switch is enough.",
+  "why.q1": "What is the best reason? Tap one. Then tap the check mark.",
+  "why.q1.why": "Gloves are good for carrying rough wood. Near a turning bit they are something to catch.",
+  "why.q2": "What is the best reason? Tap one. Then tap the check mark.",
+  "why.q2.why": "Without power the trigger can do nothing, whoever bumps it.",
+  "why.q3": "What is the best reason? Tap one. Then tap the check mark.",
+  "why.q3.why": "A clamp holds the wood still, so no hand has to come near.",
+  "why.q4": "What is the best reason? Tap one. Then tap the check mark.",
+  "why.q4.why": "When a blade jams, saw or wood jumps back along the cut. Beside it, you are not in the way.",
+  "why.q5": "What is the best reason? Tap one. Then tap the check mark.",
+  "why.q5.why": "A chip flies in any direction, and faster than a blink.",
+  "why.q6": "What is wrong with this plan? Tap one. Then tap the check mark.",
+  "why.q6.why": "Glasses go on before the tool starts. Waiting for a chip means one has already flown.",
+  "why.q7": "What is wrong with this plan? Tap one. Then tap the check mark.",
+  "why.q7.why": "Many blades run on for some seconds after the trigger is let go.",
+  "why.q8": "What is wrong with this plan? Tap one. Then tap the check mark.",
+  "why.q8.why": "The part that cuts has to be open. A guard lowers the danger and does not remove it.",
+  "why.q9": "What follows for people nearby? Tap one. Then tap the check mark.",
+  "why.q9.why": "Noise that you must shout over can harm hearing, and the harm does not heal.",
+  "why.q10": "What does that tell you? Tap one. Then tap the check mark.",
+  "why.q10.why": "The law looks at who gets hurt. A blade at home is the same blade.",
+  "why.q11": "What is the big difference? Tap one. Then tap the check mark.",
+  "why.q11.why": "The hand saw stops when your arm stops. The motor does not wait for you.",
+  "why.q12": "Which fact answers this best? Tap one. Then tap the check mark.",
+  "why.q12.why": "Being small does not make a turning part slow.",
+  "why.q13": "What do they find out first? Tap one. Then tap the check mark.",
+  "why.q13.why": "A bit can go into a live wire, a gas pipe or a water pipe that nobody sees.",
+  "why.q14": "What comes before any sanding? Tap one. Then tap the check mark.",
+  "why.q14.why": "US homes from before 1978 may have lead paint. Sanding makes dust that harms children most.",
+  "why.q15": "Which way is best? Tap one. Then tap the check mark.",
+  "why.q15.why": "Locked and without power, nobody can start it by accident or out of curiosity.",
+  "why.q16": "What does the video leave out? Tap one. Then tap the check mark.",
+  "why.q16.why": "One lucky cut is no proof. A knee does not hold wood still, and the leg lies in the way.",
+  "why.q17": "Which step is in the wrong place? Tap one. Then tap the check mark.",
+  "why.q17.why": "Changing a blade comes before any power. The plug goes in last.",
+  "why.q18": "Which step comes too late? Tap one. Then tap the check mark.",
+  "why.q18.why": "Hair is tied back before the tool has power, not just before the hole.",
+  "why.q19": "What does the trained user do first? Tap one. Then tap the check mark.",
+  "why.q19.why": "First the motion stops, then the power is taken away. Only then does anybody look at the bit.",
+  "why.q20": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "why.q20.why": "One clear counterexample is enough: at a turning part the glove itself is the danger.",
+  "why.q21": "What is right? Tap one. Then tap the check mark.",
+  "why.q21.why": "Bare copper can give a deadly shock. Tape is no repair for a power cord.",
+  "why.q22": "What is the honest answer? Tap one. Then tap the check mark.",
+  "why.q22.why": "Being allowed once does not change how fast a blade is. You can say no and stay out.",
+  "why.q23": "What do you do? Tap one. Then tap the check mark.",
+  "why.q23.why": "A startled user looks away from the tool. A message can wait.",
+  "why.q24": "What do you tell the grown-up who rents it? Tap one. Then tap the check mark.",
+  "why.q24.why": "Each model has its own switch, guard and limits. The manual names them."
+ },
+ "words": {
+  "A checklist reads: glasses on, plug in, change blade, clamp wood, cut.": "A checklist reads:\n1. Glasses on.\n2. Plug in.\n3. Change blade.\n4. Clamp wood.\n5. Cut.",
+  "A checklist reads: read manual, battery out, change bit, battery in, clamp wood, tie back hair, drill.": "A checklist reads:\n1. Read manual.\n2. Battery out.\n3. Change bit.\n4. Battery in.\n5. Clamp wood.\n6. Tie back hair.\n7. Drill."
+ }
+}

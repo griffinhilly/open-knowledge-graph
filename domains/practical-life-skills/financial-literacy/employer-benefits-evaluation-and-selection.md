@@ -21,59 +21,92 @@ status: validated
 # Employer Benefits Evaluation and Selection
 
 ## Core Idea
-Employer benefits packages—including health insurance options, 401k matching, flexible spending accounts, health savings accounts, and wellness programs—represent 30-40% of total compensation value and require strategic selection during annual enrollment windows.
+A job gives more than a wage; the rest is called benefits. They can be insurance, money for later, days off or training. To compare two jobs, turn what you can into dollars per year, and list the rest. Which offer is better depends on the person.
 
 ## How It's Best Learned
-During open enrollment, list all options with their costs and benefits. Calculate take-home value: employee and employer premiums, maximum employer match, tax savings from pre-tax accounts, and out-of-pocket limits. Compare to alternatives like spouse's plan.
+1. Make up two offer letters.
+2. Sort each line: money now, money for later, protection, time or learning.
+3. Work out one year in dollars: wage, less premiums, plus what the employer adds.
+4. List what has no price.
+5. Invent a person and choose for that person.
+6. Change the person and see whether the choice turns.
+7. Write three questions the letters leave open.
+
+If you are stuck: Begin with “What arrives each month, and what is taken off?”
+Use invented letters only.
 
 ## Common Misconceptions
-All health plans in an employer's offering are equal when they differ in deductible, copay, and network. You should maximize employer 401k match later when you get less match or lose free money. All employees should choose the same plan when choice depends on health needs and family status.
+- “The higher wage is the better job.” Premiums and days off can turn it round.
+- “A match is a gift to everybody.” It comes only if you put money in, and some of it may be lost if you leave early.
+- “The plan with the lowest premium is cheapest.” Look at the deductible.
+- “What your coworkers choose is right for you.” Their health and family differ.
+- “Each job gives insurance.” Many do not.
 
 ## Questions
 
 ```yaml
-- question: "You receive two job offers. Job A pays $64,000 with no 401k match and a standard PPO health plan. Job B pays $60,000 with a 100% employer match on contributions up to 4% of salary and an HDHP with HSA eligibility. Assuming you're young and healthy, which job likely offers higher total compensation?"
+- question: "Job A pays 42,000, insurance costs you 3,000 a year. Job B pays 40,000, the same insurance is free. Which is worth more?"
   type: multiple-choice
   options:
-    - "Job A, because the base salary is $4,000 higher and salary is the most important component of compensation"
-    - "Job B, because the 401k match alone adds $2,400 in free compensation, and the HSA provides a triple tax advantage that increases the real value of the lower-premium HDHP"
-    - "Job A, because PPO plans always provide better coverage than HDHPs"
-    - "Job B, because HDHP plans are always cheaper than PPO plans regardless of individual health needs"
-  answer: 1
-  explanation: "This question targets the core misconception: that salary is total compensation. The 401k match on Job B (100% of 4% of $60,000 = $2,400) is an instant 100% return on those dollars — no investment reliably beats that. The HDHP's lower premium, combined with the HSA's triple tax advantage (pre-tax contributions, tax-free growth, tax-free qualified withdrawals), means a young healthy person likely saves more overall with Job B despite the lower salary. Total compensation analysis must include benefits, not just the salary line."
+    - "A, by 2,000"
+    - "A, by 5,000"
+    - "both the same"
+    - "B, by 1,000"
+  answer: 3
+  explanation: "A less 3,000 is 39,000. B stays at 40,000."
 
-- question: "An employee is deciding how much to contribute to their 401k. They have competing financial priorities: paying down credit card debt, building an emergency fund, and investing. In what order should they prioritize 401k contributions relative to these goals?"
+- question: "The employer adds 50 cents for each dollar, for the first 1,000 dollars. Lea puts in 1,400. What is added?"
   type: multiple-choice
   options:
-    - "Contribute the maximum allowed to the 401k first, since retirement savings are the most important long-term goal"
-    - "Pay off all debt first before contributing anything to retirement accounts"
-    - "Contribute at least enough to capture the full employer match before allocating money elsewhere, since the match is an immediate 100% return that no other use of money can beat"
-    - "Skip the 401k entirely if you have high-interest debt, since the debt interest rate always exceeds investment returns"
-  answer: 2
-  explanation: "The employer match is as close to free money as exists in personal finance — it represents an instant 100% return on matched contributions. Even high-interest debt rarely charges more than 20-25%, so capturing the full match first almost always wins mathematically. After capturing the full match, then evaluate whether additional 401k contributions, debt paydown, or other savings takes priority. Failing to capture the full match is effectively forfeiting part of your compensation."
+    - "500 dollars"
+    - "700 dollars"
+    - "1,000 dollars"
+    - "1,400 dollars"
+  answer: 0
+  explanation: "Only the first 1,000 count, and half of that is 500. 700 forgets the limit."
 
-- question: "FSA (Flexible Spending Account) funds are a safe way to maximize pre-tax savings because any unused balance rolls over to the following year."
+- question: "Money left in a flexible spending account always carries over in full to the next year."
   type: true-false
   answer: false
-  explanation: "This is the critical FSA misconception. FSA funds are 'use it or lose it' — unspent balances typically expire at year end (some plans allow a small rollover or grace period, but the general rule is forfeiture). This means you should only contribute to an FSA what you are confident you will spend on qualified medical or dependent care expenses during the plan year. Contributing more than you can use means paying for tax savings with money you'll never see again. HSAs, by contrast, do roll over indefinitely — this is a key distinction between the two account types."
+  explanation: "In the United States a plan may let a limited part carry over or give some extra time. The rest can be lost."
 
-- question: "A job offer's total compensation value requires evaluating not just salary but also the monetary worth of health insurance, retirement matching, pre-tax savings accounts, and other benefits."
+- question: "To compare two jobs look at more than the wage: insurance, days off and money for later."
   type: true-false
   answer: true
-  explanation: "Employer benefits routinely represent 30-40% of total compensation value on top of base salary. A $65,000 job with no match and high-premium insurance may be worth less than a $60,000 job with full 401k matching, HSA eligibility, and employer-subsidized health coverage. Evaluating offers solely on salary is a common and costly mistake, especially early in a career when compound growth on matched retirement contributions over decades is enormous."
+  explanation: "They are part of what the work brings you."
 
-- question: "Why might a job with a lower salary actually represent better total compensation than a higher-paying offer?"
+- question: "Why can a job with a lower wage be the better one for somebody?"
   type: short-answer
-  answer: "Benefits add real economic value that salary alone doesn't capture. An employer that matches 401k contributions (free money with an immediate 100% return), offers an HDHP with HSA eligibility (triple tax advantage), and subsidizes health premiums may provide $10,000-$20,000 in additional compensation value that doesn't show up in the salary line. When comparing offers, you must calculate the full package: expected out-of-pocket healthcare costs, 401k match value, tax savings from pre-tax accounts, and any other benefits. The offer with the better package is the one with higher total economic value, not necessarily the higher salary."
-  explanation: "The key insight is that salary is a label, not a total. The same thinking applies inside a single job: choosing not to contribute enough to capture the full employer match is forfeiting compensation you've already earned. Benefits literacy — knowing how to calculate the real value of each benefit component — is a foundational financial skill."
+  answer: "Because of what comes with it: cheaper insurance, more days off, training, money added for later."
+  explanation: "Which of these counts depends on the person: someone who is often ill looks at insurance first."
 ```
 
 ## Explainer
 
-From your work on pay stubs, you know that your gross pay and net pay differ because of taxes and deductions. Employer benefits extend this picture: your total **compensation** is not just the salary printed in your offer letter. Health insurance premiums, retirement contributions, paid time off, and other perks are real economic value — often worth 30–40% on top of your base salary. A job paying $60,000 with strong benefits can be worth more than one paying $65,000 with bare-minimum offerings. Open enrollment — typically once a year — is when you lock in your choices, so the decisions deserve serious attention.
+Two letters lie on the table. One offers 41,000 dollars, the other 38,500. Is the first one better? You cannot tell yet.
 
-**Health insurance** is usually the most valuable and most complex piece. The core tradeoff is between premium (what you pay each month, regardless of use) and out-of-pocket costs (deductible, copays, coinsurance). A **High Deductible Health Plan (HDHP)** charges a lower premium but requires you to pay thousands before insurance kicks in. A traditional PPO has a higher premium but lower per-visit costs. If you're young and healthy with no regular prescriptions, an HDHP often wins — especially because HDHPs qualify you for a **Health Savings Account (HSA)**, where contributions are tax-free, growth is tax-free, and withdrawals for qualified medical expenses are tax-free. That triple tax advantage makes an HSA one of the best savings vehicles available. If you have chronic conditions or anticipate significant medical use, a lower-deductible plan may cost less overall despite the higher premium.
+The wage is only a part. The rest is called benefits: insurance, money for later, days off and training. Take private companies in the United States, in September 2026. Benefits made up 30.0% of the cost of an hour of work. That is an average, and many jobs give much less.
 
-The **401k match** is as close to free money as exists in personal finance. If your employer matches 100% of your contributions up to 3% of salary, that's an instant 100% return on those dollars — no investment can reliably beat that. Contribute at least enough to capture the full match before allocating money anywhere else. The match is typically forfeited if you leave before a vesting period (often 3–4 years), so factor that into job-change decisions. Your contribution goes in pre-tax, reducing your taxable income today; you pay taxes when you withdraw in retirement. A **Roth 401k**, if offered, flips this: contributions are post-tax but withdrawals are tax-free, which typically favors younger workers in lower tax brackets now who expect to be in higher brackets later.
+Letter A offers 41,000 dollars, with insurance at 150 a month. The employer adds 50 cents for each dollar you put into the retirement plan, up to 2,000 dollars. Letter B offers 38,500 dollars, with insurance at 60 a month, ten more days off and a paid course.
 
-**Flexible Spending Accounts (FSAs)** and **Dependent Care FSAs** let you set aside pre-tax dollars for predictable medical or childcare expenses — reducing your tax bill without any investment decision required. The catch is "use it or lose it": unspent FSA funds generally expire at year end, so only contribute what you're confident you'll spend. When evaluating your full benefits package, treat each component as a number: price in premiums, expected out-of-pocket costs, 401k match value, and tax savings from pre-tax accounts. The employer offering the best total package may not be the one with the highest salary line.
+A: 12 times 150 is 1,800.
+41,000 less 1,800 is 39,200.
+With 2,000 put in, the employer adds 1,000.
+39,200 and 1,000 are 40,200.
+
+B: 12 times 60 is 720.
+38,500 less 720 is 37,780.
+
+A is ahead by 2,420 dollars. Without money to put aside, it is ahead by 1,420.
+
+Against that stand ten days off and a course. They have no price tag, but ten days are two weeks of work.
+
+Then look at the deductible, the part you pay first when you are ill. With A it is 2,500, and with B it is 750. In a hard year, A costs 1,750 more.
+
+Kofi is healthy and has savings, and he takes B because of the course. Sol is 60 and he may prefer A. Both have good reasons.
+
+Look for two dates. From when does the insurance hold? How long must you stay until the part your employer added is yours? This is called vesting. Your own part is always yours.
+
+Choices are made once a year, or soon after a birth, a marriage or a move.
+
+And ask one question of each letter: what does it not say?

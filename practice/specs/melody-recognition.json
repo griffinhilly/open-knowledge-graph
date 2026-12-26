@@ -1,0 +1,1189 @@
+{
+ "topic": "melody-recognition",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: contour (the shape), interval (the gap), transposition (the same tune in another key)",
+  "pattern": "a tune is a pattern of gaps and time, not a list of fixed notes",
+  "shape": "the shape is the way it goes: up, down, the same",
+  "move": "start on another note and keep every gap: the same tune in another key",
+  "same": "another instrument, another speed, louder or softer: still the same tune",
+  "change": "change the gaps or the rhythm enough, and people no longer know it; there is no sharp line",
+  "learn": "you get better at it with practice; you can also see and feel a shape"
+ },
+ "can": {
+  "shape": {
+   "claim": "recognize",
+   "does": "reads the shape of a tune from numbers"
+  },
+  "move": {
+   "claim": "produce",
+   "does": "finds the same tune on another starting note"
+  },
+  "keep": {
+   "claim": "explain",
+   "does": "says what must stay for a tune to stay itself (counterexample job)"
+  },
+  "hear": {
+   "claim": "recognize",
+   "does": "hears which of two sounds is higher"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "draws a tune so that somebody else knows it"
+  }
+ },
+ "errors": {
+  "misreads-one-move": {
+   "looks": "gets one move wrong",
+   "suggests": "may have read the numbers too fast",
+   "next": "cover all but two numbers and move along"
+  },
+  "changes-a-gap": {
+   "looks": "chooses a row with one wrong gap",
+   "suggests": "may have checked only the start and the end",
+   "next": "check every gap"
+  },
+  "keeps-only-the-shape": {
+   "looks": "chooses a row that goes up and down alike, but with other gaps",
+   "suggests": "may follow the letters and leave out sharps and flats",
+   "next": "count the half steps of each move"
+  },
+  "overlooks-the-pattern": {
+   "looks": "says the tune is still there when its pattern is broken",
+   "suggests": "may think that the same notes are enough",
+   "next": "ask: could you still tap it and draw its shape?"
+  },
+  "says-more-than-it-can-know": {
+   "looks": "decides although the sentence does not say",
+   "suggests": "may fill in the gap from imagination",
+   "next": "ask: which word tells me so?"
+  },
+  "takes-the-sound-for-the-tune": {
+   "looks": "says the tune is gone because the sound changed",
+   "suggests": "may think that instrument, speed or loudness belong to the tune",
+   "next": "ask: did the gaps or the rhythm change?"
+  },
+  "mixed-up": {
+   "looks": "taps the other sound",
+   "suggests": "may have mixed up the words, or not heard the difference",
+   "next": "use the game with numbers instead; it teaches the same thing without sound"
+  },
+  "picks-lower-always": {
+   "looks": "always taps the lower sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again: higher or lower, faster or slower?"
+  },
+  "picks-higher-always": {
+   "looks": "always taps the higher sound",
+   "suggests": "may listen for one word only",
+   "next": "read the question again: higher or lower, faster or slower?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "up-down-or-same",
+   "can": "shape",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "shape",
+    "items": [
+     {
+      "id": "i1",
+      "a": "down, up, down",
+      "no": {
+       "up, up, down": "misreads-one-move",
+       "down, down, down": "misreads-one-move"
+      },
+      "show": "Four notes stand at 11, 4, 9, 0 half steps above C."
+     },
+     {
+      "id": "i2",
+      "a": "same, down, same",
+      "no": {
+       "same, up, same": "misreads-one-move",
+       "up, up, same": "misreads-one-move"
+      },
+      "show": "A light bar jumps to heights 12, 12, 9, 9."
+     },
+     {
+      "id": "i3",
+      "a": "up, down, same",
+      "no": {
+       "up, down, up": "misreads-one-move",
+       "up, same, up": "misreads-one-move"
+      },
+      "show": "A tuner app shows 0, 12, 4, 4, in half steps above C."
+     },
+     {
+      "id": "i4",
+      "a": "up, down, down",
+      "no": {
+       "down, down, down": "misreads-one-move",
+       "up, up, down": "misreads-one-move"
+      },
+      "show": "Frets on one guitar string: 9, 12, 9, 0."
+     },
+     {
+      "id": "i5",
+      "a": "up, down, down",
+      "no": {
+       "up, down, up": "misreads-one-move",
+       "down, down, up": "misreads-one-move"
+      },
+      "show": "Boxes in a music program, counted from the bottom row: 2, 12, 11, 2."
+     },
+     {
+      "id": "i6",
+      "a": "up, down, up",
+      "no": {
+       "down, down, up": "misreads-one-move",
+       "down, up, up": "misreads-one-move"
+      },
+      "show": "Someone lifts a hand to show each note: heights 2, 9, 4, 7."
+     },
+     {
+      "id": "i7",
+      "a": "down, up, down",
+      "no": {
+       "down, down, down": "misreads-one-move",
+       "down, up, up": "misreads-one-move"
+      },
+      "show": "Keys of a piano, numbered from C upward with the black ones: 7, 0, 5, 0."
+     },
+     {
+      "id": "i8",
+      "a": "same, up, down",
+      "no": {
+       "same, up, up": "misreads-one-move",
+       "down, up, up": "misreads-one-move"
+      },
+      "show": "A phone game plays four blocks at levels 0, 0, 12, 0."
+     },
+     {
+      "id": "i9",
+      "a": "up, up, down",
+      "no": {
+       "up, down, down": "misreads-one-move",
+       "down, down, down": "misreads-one-move"
+      },
+      "show": "Four notes stand at 5, 11, 12, 7 half steps above C."
+     },
+     {
+      "id": "i10",
+      "a": "down, up, down",
+      "no": {
+       "down, up, up": "misreads-one-move",
+       "up, up, down": "misreads-one-move"
+      },
+      "show": "A light bar jumps to heights 12, 0, 12, 2."
+     },
+     {
+      "id": "i11",
+      "a": "same, down, up",
+      "no": {
+       "up, down, up": "misreads-one-move",
+       "up, up, up": "misreads-one-move"
+      },
+      "show": "A tuner app shows 9, 9, 0, 2, in half steps above C."
+     },
+     {
+      "id": "i12",
+      "a": "down, up, down",
+      "no": {
+       "down, down, down": "misreads-one-move",
+       "down, down, up": "misreads-one-move"
+      },
+      "show": "Frets on one guitar string: 9, 4, 7, 2."
+     },
+     {
+      "id": "i13",
+      "a": "down, same, same",
+      "no": {
+       "up, same, same": "misreads-one-move",
+       "down, up, same": "misreads-one-move"
+      },
+      "show": "Boxes in a music program, counted from the bottom row: 12, 7, 7, 7."
+     },
+     {
+      "id": "i14",
+      "a": "down, same, same",
+      "no": {
+       "down, up, same": "misreads-one-move",
+       "down, up, down": "misreads-one-move"
+      },
+      "show": "Someone lifts a hand to show each note: heights 5, 4, 4, 4."
+     },
+     {
+      "id": "i15",
+      "a": "down, up, down",
+      "no": {
+       "down, up, up": "misreads-one-move",
+       "down, down, up": "misreads-one-move"
+      },
+      "show": "Keys of a piano, numbered from C upward with the black ones: 5, 2, 11, 2."
+     },
+     {
+      "id": "i16",
+      "a": "up, down, up",
+      "no": {
+       "down, down, up": "misreads-one-move",
+       "up, up, up": "misreads-one-move"
+      },
+      "show": "A phone game plays four blocks at levels 5, 12, 2, 12."
+     },
+     {
+      "id": "i17",
+      "a": "same, up, down",
+      "no": {
+       "same, up, up": "misreads-one-move",
+       "same, down, up": "misreads-one-move"
+      },
+      "show": "Four notes stand at 0, 0, 12, 5 half steps above C."
+     },
+     {
+      "id": "i18",
+      "a": "same, down, up",
+      "no": {
+       "up, down, up": "misreads-one-move",
+       "up, up, up": "misreads-one-move"
+      },
+      "show": "A light bar jumps to heights 11, 11, 9, 11."
+     },
+     {
+      "id": "i19",
+      "a": "down, up, down",
+      "no": {
+       "down, down, down": "misreads-one-move",
+       "down, up, up": "misreads-one-move"
+      },
+      "show": "A tuner app shows 7, 2, 9, 5, in half steps above C."
+     },
+     {
+      "id": "i20",
+      "a": "same, down, up",
+      "no": {
+       "same, down, down": "misreads-one-move",
+       "same, up, down": "misreads-one-move"
+      },
+      "show": "Frets on one guitar string: 12, 12, 0, 11."
+     },
+     {
+      "id": "i21",
+      "a": "down, up, down",
+      "no": {
+       "down, down, down": "misreads-one-move",
+       "down, down, same": "misreads-one-move"
+      },
+      "show": "Boxes in a music program, counted from the bottom row: 12, 2, 11, 7."
+     },
+     {
+      "id": "i22",
+      "a": "up, down, up",
+      "no": {
+       "up, down, down": "misreads-one-move",
+       "down, down, up": "misreads-one-move"
+      },
+      "show": "Someone lifts a hand to show each note: heights 2, 7, 4, 9."
+     },
+     {
+      "id": "i23",
+      "a": "up, down, up",
+      "no": {
+       "down, down, up": "misreads-one-move",
+       "down, down, down": "misreads-one-move"
+      },
+      "show": "Keys of a piano, numbered from C upward with the black ones: 7, 11, 5, 9."
+     },
+     {
+      "id": "i24",
+      "a": "down, up, up",
+      "no": {
+       "down, down, up": "misreads-one-move",
+       "down, down, down": "misreads-one-move"
+      },
+      "show": "A phone game plays four blocks at levels 9, 2, 9, 11."
+     },
+     {
+      "id": "i25",
+      "a": "down, up, up",
+      "no": {
+       "up, up, up": "misreads-one-move",
+       "down, down, up": "misreads-one-move"
+      },
+      "show": "Four notes stand at 4, 2, 9, 11 half steps above C."
+     },
+     {
+      "id": "i26",
+      "a": "same, down, up",
+      "no": {
+       "same, up, up": "misreads-one-move",
+       "same, up, down": "misreads-one-move"
+      },
+      "show": "A light bar jumps to heights 11, 11, 7, 12."
+     },
+     {
+      "id": "i27",
+      "a": "same, same, up",
+      "no": {
+       "same, same, down": "misreads-one-move",
+       "same, up, down": "misreads-one-move"
+      },
+      "show": "A tuner app shows 5, 5, 5, 12, in half steps above C."
+     },
+     {
+      "id": "i28",
+      "a": "up, up, down",
+      "no": {
+       "down, up, down": "misreads-one-move",
+       "up, down, down": "misreads-one-move"
+      },
+      "show": "Frets on one guitar string: 0, 9, 11, 9."
+     },
+     {
+      "id": "i29",
+      "a": "up, down, down",
+      "no": {
+       "up, down, up": "misreads-one-move",
+       "same, down, up": "misreads-one-move"
+      },
+      "show": "Boxes in a music program, counted from the bottom row: 5, 9, 7, 4."
+     },
+     {
+      "id": "i30",
+      "a": "up, down, down",
+      "no": {
+       "down, down, down": "misreads-one-move",
+       "down, down, up": "misreads-one-move"
+      },
+      "show": "Someone lifts a hand to show each note: heights 4, 12, 11, 2."
+     },
+     {
+      "id": "i31",
+      "a": "down, up, same",
+      "no": {
+       "down, down, same": "misreads-one-move",
+       "down, up, up": "misreads-one-move"
+      },
+      "show": "Keys of a piano, numbered from C upward with the black ones: 11, 0, 2, 2."
+     },
+     {
+      "id": "i32",
+      "a": "up, down, same",
+      "no": {
+       "up, down, up": "misreads-one-move",
+       "up, up, up": "misreads-one-move"
+      },
+      "show": "A phone game plays four blocks at levels 4, 12, 0, 0."
+     }
+    ]
+   }
+  },
+  {
+   "id": "same-tune-new-start",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "move",
+    "items": [
+     {
+      "id": "i1",
+      "a": "D – E – F♯ – D",
+      "no": {
+       "D – E – F – D": "keeps-only-the-shape",
+       "D – F♯ – F♯ – D": "changes-a-gap"
+      },
+      "show": "The tune: C – D – E – C. In half steps: up 2, up 2, down 4."
+     },
+     {
+      "id": "i2",
+      "a": "F – G – A – F",
+      "no": {
+       "F – A – A – F": "changes-a-gap",
+       "F – A – A – E": "changes-a-gap"
+      },
+      "show": "A singer needs another key for C – D – E – C (up 2, up 2, down 4 half steps)."
+     },
+     {
+      "id": "i3",
+      "a": "B♭ – B♭ – F – F – G",
+      "no": {
+       "B♭ – B♭ – E♭ – F – G": "changes-a-gap",
+       "B♭ – B – E♭ – F – G": "changes-a-gap"
+      },
+      "show": "You know C – C – G – G – A. The gaps are same, up 7, same, up 2 half steps."
+     },
+     {
+      "id": "i4",
+      "a": "E♭ – E♭ – B♭ – B♭ – C",
+      "no": {
+       "E♭ – E♭ – A♭ – B♭ – C": "changes-a-gap",
+       "E♭ – E♭ – B♭ – D – C": "changes-a-gap"
+      },
+      "show": "First version: C – C – G – G – A. Its moves: same, up 7, same, up 2 half steps."
+     },
+     {
+      "id": "i5",
+      "a": "C♯ – C♯ – D – E",
+      "no": {
+       "C♯ – C♯ – E – E": "changes-a-gap",
+       "C♯ – B – E – E": "changes-a-gap"
+      },
+      "show": "The tune: E – E – F – G. In half steps: same, up 1, up 2."
+     },
+     {
+      "id": "i6",
+      "a": "G – G – A♭ – B♭",
+      "no": {
+       "G – G – A♭ – A♭": "changes-a-gap",
+       "G – A – A♭ – A♭": "changes-a-gap"
+      },
+      "show": "A singer needs another key for E – E – F – G (same, up 1, up 2 half steps)."
+     },
+     {
+      "id": "i7",
+      "a": "E – F♯ – E – D – C♯",
+      "no": {
+       "E – F – E – D – C": "keeps-only-the-shape",
+       "E – F♯ – E – D – D": "changes-a-gap"
+      },
+      "show": "You know G – A – G – F – E. The gaps are up 2, down 2, down 2, down 1 half steps."
+     },
+     {
+      "id": "i8",
+      "a": "D – E – D – C – B",
+      "no": {
+       "D – E – D – C – C": "changes-a-gap",
+       "D – E – D – C♯ – C": "changes-a-gap"
+      },
+      "show": "First version: G – A – G – F – E. Its moves: up 2, down 2, down 2, down 1 half steps."
+     },
+     {
+      "id": "i9",
+      "a": "B – A – G – A – B",
+      "no": {
+       "B – B – G – A – B": "changes-a-gap",
+       "B – B – G – A – C": "changes-a-gap"
+      },
+      "show": "The tune: E – D – C – D – E. In half steps: down 2, down 2, up 2, up 2."
+     },
+     {
+      "id": "i10",
+      "a": "F♯ – E – D – E – F♯",
+      "no": {
+       "F♯ – E – C – E – F♯": "changes-a-gap",
+       "F♯ – F♯ – D – E – F♯": "changes-a-gap"
+      },
+      "show": "A singer needs another key for E – D – C – D – E (down 2, down 2, up 2, up 2 half steps)."
+     },
+     {
+      "id": "i11",
+      "a": "F – A – C – A",
+      "no": {
+       "F – A – C – B♭": "changes-a-gap",
+       "F – A – B♭ – B♭": "changes-a-gap"
+      },
+      "show": "You know C – E – G – E. The gaps are up 4, up 3, down 3 half steps."
+     },
+     {
+      "id": "i12",
+      "a": "E♭ – G – B♭ – G",
+      "no": {
+       "E♭ – G – B♭ – A♭": "changes-a-gap",
+       "E♭ – F – B♭ – A♭": "changes-a-gap"
+      },
+      "show": "First version: C – E – G – E. Its moves: up 4, up 3, down 3 half steps."
+     },
+     {
+      "id": "i13",
+      "a": "F – D – B♭ – C",
+      "no": {
+       "F – E♭ – B♭ – C": "changes-a-gap",
+       "F – D – D – C": "changes-a-gap"
+      },
+      "show": "The tune: G – E – C – D. In half steps: down 3, down 4, up 2."
+     },
+     {
+      "id": "i14",
+      "a": "E – C♯ – A – B",
+      "no": {
+       "E – C – A – B": "keeps-only-the-shape",
+       "E – C – A♭ – B": "changes-a-gap"
+      },
+      "show": "A singer needs another key for G – E – C – D (down 3, down 4, up 2 half steps)."
+     },
+     {
+      "id": "i15",
+      "a": "D – E – F♯ – A – F♯",
+      "no": {
+       "D – E – F – A – F": "keeps-only-the-shape",
+       "D – E – F – B♭ – F": "changes-a-gap"
+      },
+      "show": "You know C – D – E – G – E. The gaps are up 2, up 2, up 3, down 3 half steps."
+     },
+     {
+      "id": "i16",
+      "a": "A – B – C♯ – E – C♯",
+      "no": {
+       "A – B – C – E – C": "keeps-only-the-shape",
+       "A – B – C♯ – E – D": "changes-a-gap"
+      },
+      "show": "First version: C – D – E – G – E. Its moves: up 2, up 2, up 3, down 3 half steps."
+     },
+     {
+      "id": "i17",
+      "a": "C – B♭ – A – G – F",
+      "no": {
+       "C – B – A – G – F": "keeps-only-the-shape",
+       "C – B – A – G – F♯": "changes-a-gap"
+      },
+      "show": "The tune: G – F – E – D – C. In half steps: down 2, down 1, down 2, down 2."
+     },
+     {
+      "id": "i18",
+      "a": "G – B – A – C – B",
+      "no": {
+       "G – B – B – C – B": "changes-a-gap",
+       "G – A – B – C – B": "changes-a-gap"
+      },
+      "show": "A singer needs another key for C – E – D – F – E (up 4, down 2, up 3, down 1 half steps)."
+     },
+     {
+      "id": "i19",
+      "a": "E♭ – G – F – A♭ – G",
+      "no": {
+       "E♭ – G – G – A♭ – G": "changes-a-gap",
+       "E♭ – G – F – C – G": "changes-a-gap"
+      },
+      "show": "You know C – E – D – F – E. The gaps are up 4, down 2, up 3, down 1 half steps."
+     },
+     {
+      "id": "i20",
+      "a": "B♭ – F – E♭ – D",
+      "no": {
+       "B♭ – F – F – D": "changes-a-gap",
+       "B♭ – F – F – E♭": "changes-a-gap"
+      },
+      "show": "First version: C – G – F – E. Its moves: up 7, down 2, down 1 half steps."
+     },
+     {
+      "id": "i21",
+      "a": "D – A – G – F♯",
+      "no": {
+       "D – A – G – F": "keeps-only-the-shape",
+       "D – A – F♯ – F": "changes-a-gap"
+      },
+      "show": "The tune: C – G – F – E. In half steps: up 7, down 2, down 1."
+     },
+     {
+      "id": "i22",
+      "a": "C♯ – E – F♯ – E",
+      "no": {
+       "C♯ – E – A♭ – E": "changes-a-gap",
+       "C♯ – E – F♯ – D": "changes-a-gap"
+      },
+      "show": "A singer needs another key for E – G – A – G (up 3, up 2, down 2 half steps)."
+     },
+     {
+      "id": "i23",
+      "a": "F♯ – A – B – A",
+      "no": {
+       "F♯ – A – C♯ – A": "changes-a-gap",
+       "F♯ – B♭ – C♯ – A": "changes-a-gap"
+      },
+      "show": "You know E – G – A – G. The gaps are up 3, up 2, down 2 half steps."
+     },
+     {
+      "id": "i24",
+      "a": "G – C – B – A – G",
+      "no": {
+       "G – D – B – A – G": "changes-a-gap",
+       "G – D – B – A♭ – G": "changes-a-gap"
+      },
+      "show": "First version: C – F – E – D – C. Its moves: up 5, down 1, down 2, down 2 half steps."
+     },
+     {
+      "id": "i25",
+      "a": "E♭ – A♭ – G – F – E♭",
+      "no": {
+       "E♭ – B♭ – G – F – E♭": "changes-a-gap",
+       "E♭ – A♭ – B♭ – F – E♭": "changes-a-gap"
+      },
+      "show": "The tune: C – F – E – D – C. In half steps: up 5, down 1, down 2, down 2."
+     },
+     {
+      "id": "i26",
+      "a": "B♭ – D – C – B♭",
+      "no": {
+       "B♭ – D – B♭ – B♭": "changes-a-gap",
+       "B♭ – D – B♭ – C": "changes-a-gap"
+      },
+      "show": "A singer needs another key for G – B – A – G (up 4, down 2, down 2 half steps)."
+     },
+     {
+      "id": "i27",
+      "a": "C – E – D – C",
+      "no": {
+       "C – E – C – C": "changes-a-gap",
+       "C – E – C – C♯": "changes-a-gap"
+      },
+      "show": "You know G – B – A – G. The gaps are up 4, down 2, down 2 half steps."
+     },
+     {
+      "id": "i28",
+      "a": "F♯ – C♯ – A – B",
+      "no": {
+       "F♯ – C♯ – A – C": "changes-a-gap",
+       "F♯ – C♯ – A – A": "changes-a-gap"
+      },
+      "show": "First version: E – B – G – A. Its moves: up 7, down 4, up 2 half steps."
+     },
+     {
+      "id": "i29",
+      "a": "A – E – C – D",
+      "no": {
+       "A – E – C – C": "changes-a-gap",
+       "A – F♯ – C – C": "changes-a-gap"
+      },
+      "show": "The tune: E – B – G – A. In half steps: up 7, down 4, up 2."
+     },
+     {
+      "id": "i30",
+      "a": "G – E – D – B",
+      "no": {
+       "G – D – D – B": "changes-a-gap",
+       "G – D – D – A": "changes-a-gap"
+      },
+      "show": "A singer needs another key for C – A – G – E (up 9, down 2, down 3 half steps)."
+     },
+     {
+      "id": "i31",
+      "a": "A – F♯ – E – C♯",
+      "no": {
+       "A – F – E – C": "keeps-only-the-shape",
+       "A – E – E – C♯": "changes-a-gap"
+      },
+      "show": "You know C – A – G – E. The gaps are up 9, down 2, down 3 half steps."
+     },
+     {
+      "id": "i32",
+      "a": "G – F♯ – E – D",
+      "no": {
+       "G – F – E – D": "keeps-only-the-shape",
+       "G – F – E – C♯": "changes-a-gap"
+      },
+      "show": "First version: C – B – A – G. Its moves: up 11, down 2, down 2 half steps."
+     }
+    ]
+   }
+  },
+  {
+   "id": "still-the-same-tune",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "keep",
+    "groups": {
+     "s": "yes: gaps and rhythm stay",
+     "n": "no: the pattern itself is gone",
+     "c": "nobody can say from this"
+    },
+    "items": [
+     {
+      "t": "A tuba plays it instead of a flute.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      }
+     },
+     {
+      "t": "It is sung a little slower than usual.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      }
+     },
+     {
+      "t": "Every note is moved up by five half steps.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "It is hummed with no words.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      }
+     },
+     {
+      "t": "It is played very softly.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      }
+     },
+     {
+      "t": "Drums and a bass join in under it.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A whole choir sings it instead of one person.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      }
+     },
+     {
+      "t": "A phone plays it as a ringtone in a higher key.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      }
+     },
+     {
+      "t": "It gets new words that fit the same notes.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      }
+     },
+     {
+      "t": "Two flutes play it, one an octave above the other.",
+      "g": "s",
+      "e": {
+       "n": "takes-the-sound-for-the-tune",
+       "c": "takes-the-sound-for-the-tune"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "All its notes are put in order from low to high.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "It is played from the last note to the first.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "Each note is swapped for one picked by a die.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "All its notes are changed to the same pitch, each equally long.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Only every third note is left, all equally long.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "Every upward gap becomes a downward one, and the lengths are mixed.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "The notes are written on cards, and the cards are shuffled.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "The first two notes stay, and all the others are made up.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "The gaps and the lengths are both replaced by those of another song.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      }
+     },
+     {
+      "t": "Its notes are all played at one moment, as one big chord.",
+      "g": "n",
+      "e": {
+       "s": "overlooks-the-pattern",
+       "c": "overlooks-the-pattern"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It is played by somebody else.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The player changed something.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "It sounds different today.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "A band made its own version.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It was recorded in another country.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "Somebody in the room did not like it.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The singer had practiced for a week.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "It was written down from memory.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The new title is longer than the old one.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     },
+     {
+      "t": "The performance took place outdoors.",
+      "g": "c",
+      "e": {
+       "s": "says-more-than-it-can-know",
+       "n": "says-more-than-it-can-know"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hear-a-whole-step",
+   "can": "hear",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "soundPair",
+   "items": 8,
+   "params": {
+    "by": "pitch",
+    "semitones": 2
+   }
+  },
+  {
+   "id": "a-tune-in-one-line",
+   "can": "draw",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "Twinkle, Twinkle, Little Star",
+      "n": "C C G G A A G"
+     },
+     {
+      "t": "Frère Jacques (Are You Sleeping)",
+      "n": "C D E C, C D E C"
+     },
+     {
+      "t": "Mary Had a Little Lamb",
+      "n": "E D C D E E E"
+     },
+     {
+      "t": "Ode to Joy, by Beethoven",
+      "n": "E E F G G F E D"
+     },
+     {
+      "t": "London Bridge",
+      "n": "G A G F E F G"
+     }
+    ]
+   },
+   "materials": "paper, pencil; if you like: an instrument",
+   "setup": "a tune out of copyright: {t}; it starts {n}",
+   "ask": "draw each note as a short dash, higher or lower, longer or shorter | join nothing and write no letters | show it to any partner with three titles to choose from, or lay it away and try to name it yourself next day | then draw a false twin: the same ups and downs, but one jump too small; what is still right, and what is not? | you can also draw the shape in the air or on a palm: no ear is needed",
+   "watch": [
+    {
+     "see": "your dashes go up where the letters fall",
+     "means": "letter order is not everything: after G comes A, and it is higher",
+     "next": "number the half steps first, then draw"
+    },
+    {
+     "see": "your partner names the wrong tune",
+     "means": "many tunes share a shape",
+     "next": "add the lengths, or two more notes"
+    },
+    {
+     "see": "your partner knows it from the rhythm alone",
+     "means": "rhythm is a strong clue",
+     "next": "draw it again with all dashes equally long and ask someone else"
+    },
+    {
+     "see": "somebody does not know the tune at all",
+     "means": "nobody can recognize what they have never met",
+     "next": "let them pick a tune they grew up with and draw that"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "naming famous tunes on the screen": "the engine cannot play a tune, and not everybody grew up with the same ones",
+  "picking a tune out of a full band": "needs recordings; lesson text"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Timbre",
+  "https://musictheory.pugetsound.edu/mt21c/RulesOfMelody.html",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC2841133 (summary only)",
+  "https://labs.utdallas.edu/mpac/files/2021/03/1971-2.pdf (summary only)"
+ ],
+ "lines": {
+  "shape.i1": "a larger number is a higher note: which way does the tune go?",
+  "shape.i1.why": "compare each number with the next: 11 to 4, 4 to 9, 9 to 0",
+  "shape.i2": "how does its path go?",
+  "shape.i2.why": "compare each number with the next: 12 to 12, 12 to 9, 9 to 9",
+  "shape.i3": "what is the shape of the tune?",
+  "shape.i3.why": "compare each number with the next: 0 to 12, 12 to 4, 4 to 4",
+  "shape.i4": "a higher fret is a higher note: how does the tune move?",
+  "shape.i4.why": "compare each number with the next: 9 to 12, 12 to 9, 9 to 0",
+  "shape.i5": "which contour is that?",
+  "shape.i5.why": "compare each number with the next: 2 to 12, 12 to 11, 11 to 2",
+  "shape.i6": "which moves does the hand make?",
+  "shape.i6.why": "compare each number with the next: 2 to 9, 9 to 4, 4 to 7",
+  "shape.i7": "which way do you go from key to key?",
+  "shape.i7.why": "compare each number with the next: 7 to 0, 0 to 5, 5 to 0",
+  "shape.i8": "what does the melody do from block to block?",
+  "shape.i8.why": "compare each number with the next: 0 to 0, 0 to 12, 12 to 0",
+  "shape.i9": "a larger number is a higher note: which way does the tune go?",
+  "shape.i9.why": "compare each number with the next: 5 to 11, 11 to 12, 12 to 7",
+  "shape.i10": "how does its path go?",
+  "shape.i10.why": "compare each number with the next: 12 to 0, 0 to 12, 12 to 2",
+  "shape.i11": "what is the shape of the tune?",
+  "shape.i11.why": "compare each number with the next: 9 to 9, 9 to 0, 0 to 2",
+  "shape.i12": "a higher fret is a higher note: how does the tune move?",
+  "shape.i12.why": "compare each number with the next: 9 to 4, 4 to 7, 7 to 2",
+  "shape.i13": "which contour is that?",
+  "shape.i13.why": "compare each number with the next: 12 to 7, 7 to 7, 7 to 7",
+  "shape.i14": "which moves does the hand make?",
+  "shape.i14.why": "compare each number with the next: 5 to 4, 4 to 4, 4 to 4",
+  "shape.i15": "which way do you go from key to key?",
+  "shape.i15.why": "compare each number with the next: 5 to 2, 2 to 11, 11 to 2",
+  "shape.i16": "what does the melody do from block to block?",
+  "shape.i16.why": "compare each number with the next: 5 to 12, 12 to 2, 2 to 12",
+  "shape.i17": "a larger number is a higher note: which way does the tune go?",
+  "shape.i17.why": "compare each number with the next: 0 to 0, 0 to 12, 12 to 5",
+  "shape.i18": "how does its path go?",
+  "shape.i18.why": "compare each number with the next: 11 to 11, 11 to 9, 9 to 11",
+  "shape.i19": "what is the shape of the tune?",
+  "shape.i19.why": "compare each number with the next: 7 to 2, 2 to 9, 9 to 5",
+  "shape.i20": "a higher fret is a higher note: how does the tune move?",
+  "shape.i20.why": "compare each number with the next: 12 to 12, 12 to 0, 0 to 11",
+  "shape.i21": "which contour is that?",
+  "shape.i21.why": "compare each number with the next: 12 to 2, 2 to 11, 11 to 7",
+  "shape.i22": "which moves does the hand make?",
+  "shape.i22.why": "compare each number with the next: 2 to 7, 7 to 4, 4 to 9",
+  "shape.i23": "which way do you go from key to key?",
+  "shape.i23.why": "compare each number with the next: 7 to 11, 11 to 5, 5 to 9",
+  "shape.i24": "what does the melody do from block to block?",
+  "shape.i24.why": "compare each number with the next: 9 to 2, 2 to 9, 9 to 11",
+  "shape.i25": "a larger number is a higher note: which way does the tune go?",
+  "shape.i25.why": "compare each number with the next: 4 to 2, 2 to 9, 9 to 11",
+  "shape.i26": "how does its path go?",
+  "shape.i26.why": "compare each number with the next: 11 to 11, 11 to 7, 7 to 12",
+  "shape.i27": "what is the shape of the tune?",
+  "shape.i27.why": "compare each number with the next: 5 to 5, 5 to 5, 5 to 12",
+  "shape.i28": "a higher fret is a higher note: how does the tune move?",
+  "shape.i28.why": "compare each number with the next: 0 to 9, 9 to 11, 11 to 9",
+  "shape.i29": "which contour is that?",
+  "shape.i29.why": "compare each number with the next: 5 to 9, 9 to 7, 7 to 4",
+  "shape.i30": "which moves does the hand make?",
+  "shape.i30.why": "compare each number with the next: 4 to 12, 12 to 11, 11 to 2",
+  "shape.i31": "which way do you go from key to key?",
+  "shape.i31.why": "compare each number with the next: 11 to 0, 0 to 2, 2 to 2",
+  "shape.i32": "what does the melody do from block to block?",
+  "shape.i32.why": "compare each number with the next: 4 to 12, 12 to 0, 0 to 0",
+  "move.i1": "now it starts on D: which row keeps every gap?",
+  "move.i1.why": "up 2, up 2, down 4 from D gives D – E – F♯ – D",
+  "move.i2": "beginning on F, how does it go?",
+  "move.i2.why": "up 2, up 2, down 4 from F gives F – G – A – F",
+  "move.i3": "a friend starts on B♭: which notes are the same tune?",
+  "move.i3.why": "same, up 7, same, up 2 from B♭ gives B♭ – B♭ – F – F – G",
+  "move.i4": "which row is that tune, begun on E♭?",
+  "move.i4.why": "same, up 7, same, up 2 from E♭ gives E♭ – E♭ – B♭ – B♭ – C",
+  "move.i5": "now it starts on C♯: which row keeps every gap?",
+  "move.i5.why": "same, up 1, up 2 from C♯ gives C♯ – C♯ – D – E",
+  "move.i6": "beginning on G, how does it go?",
+  "move.i6.why": "same, up 1, up 2 from G gives G – G – A♭ – B♭",
+  "move.i7": "a friend starts on E: which notes are the same tune?",
+  "move.i7.why": "up 2, down 2, down 2, down 1 from E gives E – F♯ – E – D – C♯",
+  "move.i8": "which row is that tune, begun on D?",
+  "move.i8.why": "up 2, down 2, down 2, down 1 from D gives D – E – D – C – B",
+  "move.i9": "now it starts on B: which row keeps every gap?",
+  "move.i9.why": "down 2, down 2, up 2, up 2 from B gives B – A – G – A – B",
+  "move.i10": "beginning on F♯, how does it go?",
+  "move.i10.why": "down 2, down 2, up 2, up 2 from F♯ gives F♯ – E – D – E – F♯",
+  "move.i11": "a friend starts on F: which notes are the same tune?",
+  "move.i11.why": "up 4, up 3, down 3 from F gives F – A – C – A",
+  "move.i12": "which row is that tune, begun on E♭?",
+  "move.i12.why": "up 4, up 3, down 3 from E♭ gives E♭ – G – B♭ – G",
+  "move.i13": "now it starts on F: which row keeps every gap?",
+  "move.i13.why": "down 3, down 4, up 2 from F gives F – D – B♭ – C",
+  "move.i14": "beginning on E, how does it go?",
+  "move.i14.why": "down 3, down 4, up 2 from E gives E – C♯ – A – B",
+  "move.i15": "a friend starts on D: which notes are the same tune?",
+  "move.i15.why": "up 2, up 2, up 3, down 3 from D gives D – E – F♯ – A – F♯",
+  "move.i16": "which row is that tune, begun on A?",
+  "move.i16.why": "up 2, up 2, up 3, down 3 from A gives A – B – C♯ – E – C♯",
+  "move.i17": "now it starts on C: which row keeps every gap?",
+  "move.i17.why": "down 2, down 1, down 2, down 2 from C gives C – B♭ – A – G – F",
+  "move.i18": "beginning on G, how does it go?",
+  "move.i18.why": "up 4, down 2, up 3, down 1 from G gives G – B – A – C – B",
+  "move.i19": "a friend starts on E♭: which notes are the same tune?",
+  "move.i19.why": "up 4, down 2, up 3, down 1 from E♭ gives E♭ – G – F – A♭ – G",
+  "move.i20": "which row is that tune, begun on B♭?",
+  "move.i20.why": "up 7, down 2, down 1 from B♭ gives B♭ – F – E♭ – D",
+  "move.i21": "now it starts on D: which row keeps every gap?",
+  "move.i21.why": "up 7, down 2, down 1 from D gives D – A – G – F♯",
+  "move.i22": "beginning on C♯, how does it go?",
+  "move.i22.why": "up 3, up 2, down 2 from C♯ gives C♯ – E – F♯ – E",
+  "move.i23": "a friend starts on F♯: which notes are the same tune?",
+  "move.i23.why": "up 3, up 2, down 2 from F♯ gives F♯ – A – B – A",
+  "move.i24": "which row is that tune, begun on G?",
+  "move.i24.why": "up 5, down 1, down 2, down 2 from G gives G – C – B – A – G",
+  "move.i25": "now it starts on E♭: which row keeps every gap?",
+  "move.i25.why": "up 5, down 1, down 2, down 2 from E♭ gives E♭ – A♭ – G – F – E♭",
+  "move.i26": "beginning on B♭, how does it go?",
+  "move.i26.why": "up 4, down 2, down 2 from B♭ gives B♭ – D – C – B♭",
+  "move.i27": "a friend starts on C: which notes are the same tune?",
+  "move.i27.why": "up 4, down 2, down 2 from C gives C – E – D – C",
+  "move.i28": "which row is that tune, begun on F♯?",
+  "move.i28.why": "up 7, down 4, up 2 from F♯ gives F♯ – C♯ – A – B",
+  "move.i29": "now it starts on A: which row keeps every gap?",
+  "move.i29.why": "up 7, down 4, up 2 from A gives A – E – C – D",
+  "move.i30": "beginning on G, how does it go?",
+  "move.i30.why": "up 9, down 2, down 3 from G gives G – E – D – B",
+  "move.i31": "a friend starts on A: which notes are the same tune?",
+  "move.i31.why": "up 9, down 2, down 3 from A gives A – F♯ – E – C♯",
+  "move.i32": "which row is that tune, begun on G?",
+  "move.i32.why": "up 11, down 2, down 2 from G gives G – F♯ – E – D",
+  "keep": "somebody changes a tune that everybody in the room knows: is it still that tune?",
+  "keep.s": "only the sound around the pattern changes",
+  "keep.n": "the order, the gaps or the rhythm no longer fit",
+  "keep.c": "the sentence does not tell what happened to the pattern",
+  "keep.w1": "all gaps stay the same",
+  "keep.w2": "something is added; the tune itself stays",
+  "keep.w3": "the gaps inside each line stay",
+  "keep.w4": "same notes, but another order",
+  "keep.w5": "neither shape nor rhythm is left",
+  "keep.w6": "a tune needs notes one after another",
+  "keep.w7": "you do not know how they play it",
+  "keep.w8": "some versions keep the pattern, some drop it",
+  "keep.w9": "memory may be right or wrong"
+ }
+}

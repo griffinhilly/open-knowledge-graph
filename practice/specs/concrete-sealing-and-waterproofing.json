@@ -1,0 +1,808 @@
+{
+ "topic": "concrete-sealing-and-waterproofing",
+ "learner": "self",
+ "understand": {
+  "pores": "concrete is full of tiny pores; water gets in, and frost can break the surface",
+  "two": "a penetrating sealer works inside the pores and does not change the look; a film lies on top, shines and wears off",
+  "limits": "a sealer on the inside of a basement wall does not take away water that pushes from outside; gutters, slope and drains come first",
+  "drop": "the drop test: a drop that stays round shows that the sealer works; a drop that soaks in shows bare pores",
+  "new": "new concrete needs about 28 days, and washed concrete needs time to dry",
+  "who": "you test with drops, measure, read labels and work out amounts; washing under pressure, acid, sealer and basement work are for grown-ups or a professional"
+ },
+ "can": {
+  "which": {
+   "claim": "recognize",
+   "does": "matches a wish or a problem with a kind of protection"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds what went wrong before the sealer was laid"
+  },
+  "area": {
+   "claim": "produce",
+   "does": "works out areas for the amount of sealer"
+  },
+  "drop": {
+   "claim": "transfer",
+   "does": "does a fair drop test and reads it"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-around-instead": {
+   "looks": "adds the sides all around",
+   "suggests": "may mix up the edge and the surface",
+   "next": "ask: do we need a line around it or do we cover it?"
+  },
+  "adds-two-sides": {
+   "looks": "adds length and width",
+   "suggests": "may have taken plus for times",
+   "next": "draw one row of squares and count the rows"
+  },
+  "one-row-off": {
+   "looks": "is one row too high or too low",
+   "suggests": "may be a slip in the times table",
+   "next": "work it out again in two parts"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-protection",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "seal",
+    "groups": {
+     "p": "a penetrating sealer",
+     "f": "a film on top",
+     "w": "lead the water away first"
+    },
+    "items": [
+     {
+      "t": "Driveway in a town with long frost. It must look the same as before.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Front steps that must not get slippery in rain.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Gray patio, a little rain and frost each year. No shine, please.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Sidewalk where road salt lands each winter. The town wants it to look natural.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Rough ramp for a wheelchair. The wheels need the grip.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Outdoor slab that cars drive on all day. Nobody wants a coat that wears off in tracks.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Concrete bench in a park. It should breathe out damp but not soak up rain.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Old, dry patio. The owner wants the longest time until the next treatment and no new look.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Pale garden path. The owner dislikes shiny stone.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Bridge walkway in the snow. It must keep its rough feel.",
+      "g": "p",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Dry garage floor. The owner wants a gray, shiny coat that keeps oil drops on top.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Dry shop floor that should be bright red.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Patio with a pattern pressed in. The owner wants the wet look.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Dry workshop floor. Paint spills should wipe off.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Showroom floor, dry, that should mirror the lamps.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Dry laundry room. A coat with grit in it for grip, in light blue.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Concrete table top that should shine and take no coffee stains.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Dry hobby room. The floor should be smooth, so that dust wipes off.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Decorated floor in a dry hall. Its stain needs a clear, glossy cover.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Dry store room with white floor lines that must not rub off.",
+      "g": "f",
+      "e": {
+       "p": "mixes-up-near-ones",
+       "w": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Puddles on the basement floor after every heavy rain.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The downspout empties right beside the damp basement wall.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "White salts and flaking paint low on a basement wall, again and again.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The garden slopes toward the house, and the wall is wet below.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The coat on the basement floor comes up in blisters filled with water.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Water squirts through a wall crack while it rains.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The gutter runs over in the corner where the basement smells of mold.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The floor drain backs up into the basement.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The window well fills up like a tub in each storm.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The patio tilts toward the house, and rain stands at the wall.",
+      "g": "w",
+      "e": {
+       "p": "treats-the-sign",
+       "f": "treats-the-sign"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "before-the-coat",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "coat",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The patio was washed in the morning and sealed in the evening. After two weeks the coat peels in sheets.",
+      "a": "Time for the inside to dry",
+      "no": {
+       "A second coat": "more-is-better",
+       "A warmer color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A drop of water sits on the driveway as a round bead for ten minutes.",
+      "a": "The sealer still works at that spot",
+      "no": {
+       "The concrete is soaked": "does-not-know-it-yet",
+       "The driveway needs sealer today": "too-careful"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Three drops soak in within a minute, near the garage. Three stay round near the street.",
+      "a": "Worn near the garage, good near the street",
+      "no": {
+       "The whole driveway is worn, since half of the drops say so": "jumps-to-the-end",
+       "The test did not work": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "New concrete was poured on June 1. The label says 28 days before sealing.",
+      "a": "June 29",
+      "no": {
+       "June 8, since a week is enough in warm weather": "old-rule",
+       "July 28": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A driveway is 40 feet long and 18 feet wide. A gallon covers 200 square feet.",
+      "a": "4",
+      "no": {
+       "58": "wrong-number",
+       "3, because 720 is close to 600": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The label: “250 to 350 square feet for each gallon.” The concrete is rough and thirsty.",
+      "a": "250",
+      "no": {
+       "350, because it saves the most money": "goes-by-price",
+       "600, both together": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A basement has no window. The can says “solvent, flammable, use with fresh air”. A gas water heater stands there.",
+      "a": "Leave this product out of the basement",
+      "no": {
+       "Work quickly, door open": "stays-in-danger",
+       "Work with the light off": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Somebody cleans concrete with pool acid because “it is stronger”.",
+      "a": "It burns skin, eyes and lungs",
+      "no": {
+       "It is too weak": "more-is-better",
+       "It cleans too well": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A 12-year-old is offered the pressure washer: “You only have to aim.”",
+      "a": "No, the jet can cut through skin",
+      "no": {
+       "Yes, with a friend beside you": "stays-in-danger",
+       "Yes, if it is set to half": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The basement wall is damp. A salesperson offers a coat for the inside, 2,400 dollars, “today only”.",
+      "a": "Where does the water come from?",
+      "no": {
+       "Can we pay later?": "goes-by-price",
+       "Is there a lighter color?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Old sealer on the floor is flaking. New sealer goes right on top.",
+      "a": "Only the loose flakes",
+      "no": {
+       "The concrete, because sealer soaks through any old coat": "does-not-know-it-yet",
+       "The wall beside it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The garage floor got a smooth, shiny film. Rain drips from the car.",
+      "a": "The wet floor gets slippery",
+      "no": {
+       "The car gets heavier": "does-not-know-it-yet",
+       "The rain gets salty": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Crack first or sealer first? The driveway has one open, steady crack.",
+      "a": "The crack",
+      "no": {
+       "The sealer, because it fills all cracks by itself": "old-rule",
+       "Both on the same wet day": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Shade: 45°F. The label says 50 to 90°F. Tomorrow: 63°F and dry.",
+      "a": "Tomorrow",
+      "no": {
+       "Today, with a much thicker coat against the cold": "more-is-better",
+       "Next winter": "waits-too-long"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Sealed concrete is waterproof.”",
+      "a": "Water that pushes from outside",
+      "no": {
+       "Rain on a level patio": "does-not-know-it-yet",
+       "A glass that tips over": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The patio is 15 by 12 feet. The house wall takes up one long side.",
+      "a": "180 square feet",
+      "no": {
+       "54 square feet, the way around the edge": "wrong-number",
+       "27 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Drops on two patios: on one after a week of sun, on the other an hour after rain.",
+      "a": "One was wet already",
+      "no": {
+       "One patio belongs to somebody else": "does-not-know-it-yet",
+       "The drops had the same size": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Water comes in at one corner of the basement only when the gutter above runs over.",
+      "a": "Get the gutter cleaned",
+      "no": {
+       "Dig up the garden and coat the whole wall outside": "more-is-better",
+       "Paint the corner white": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A sealer lasts 3 years, costs 60 dollars. Another lasts 9 years, costs 135 dollars. Same work each time.",
+      "a": "The one for 135 dollars",
+      "no": {
+       "The one for 60, because 60 is less than 135": "goes-by-price",
+       "They cost the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A white powder lies on the basement wall. It wipes off and comes back.",
+      "a": "Water moves through the wall",
+      "no": {
+       "The wall is growing mold": "does-not-know-it-yet",
+       "Somebody spilled flour": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Sam seals the driveway every year, “to be safe”. The drops still stay round.",
+      "a": "Test first, seal when drops soak in",
+      "no": {
+       "Seal twice a year, because more protects more": "more-is-better",
+       "Never test again": "waits-too-long"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two workers bid. One writes: “wash, dry 48 hours, fill crack, one thin coat, dry 24 hours”. One writes: “seal driveway”.",
+      "a": "Only the price, until the second explains",
+      "no": {
+       "Nothing is missing, both do exactly the same work": "goes-by-price",
+       "The second is better, it is shorter": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The new coat needs 24 hours without rain. Rain is expected in 30 hours.",
+      "a": "Yes, with 6 hours to spare",
+      "no": {
+       "No, rain must be a whole week away": "too-careful",
+       "No, 30 is less than 24": "wrong-number"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You live in a basement apartment, and the wall is wet after rain.",
+      "a": "Dates of rain and of wet spots",
+      "no": {
+       "A list of paints that you would like to use": "treats-the-sign",
+       "Nothing, basements are always wet": "waits-too-long"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-many-square-feet",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rect",
+   "items": 8,
+   "params": {
+    "side": [
+     4,
+     14
+    ],
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "sides"
+    ]
+   }
+  },
+  {
+   "id": "the-drop-test",
+   "can": "drop",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "question": "is the whole surface the same?",
+      "spots": "three places: a corner, the middle and where people walk",
+      "key": "where people walk, sealer wears off first. If one place drinks and one does not, the answer is no"
+     },
+     {
+      "question": "does shade change the result?",
+      "spots": "two places in the shade and two in the sun",
+      "key": "in the sun a thin drop may dry up instead of soaking in. A dark spot means it went in, no spot means it dried"
+     },
+     {
+      "question": "does it matter if the surface was wet before?",
+      "spots": "one dry place, and one place that you wetted ten minutes ago",
+      "key": "wet pores are full, so the drop may stay longer there. A test counts only on dry concrete"
+     },
+     {
+      "question": "do two materials behave alike?",
+      "spots": "concrete, and brick or a glazed tile",
+      "key": "glaze has no open pores, so the drop stays. That does not mean that somebody sealed it"
+     }
+    ]
+   },
+   "materials": "a cup with a little clean water, a spoon or a straw, a clock, paper and a pencil",
+   "setup": "pick a dry concrete or stone surface outside that is not a road or driveway in use: a step, a patio, a wall | it has not rained for two days | today's question: {question}",
+   "ask": "write your guess | put drops of the same size on {spots} | look after 1 minute and after 5 minutes: round bead, flat and dark, or gone | write a result that says only what the drops show | compare: {key}",
+   "watch": [
+    {
+     "see": "If all drops had the same size",
+     "means": "The test is fair in that point.",
+     "next": "Name one more thing that you kept the same."
+    },
+    {
+     "see": "If you wrote “the patio is sealed” after one drop",
+     "means": "One drop speaks for one spot.",
+     "next": "Test two more places."
+    },
+    {
+     "see": "If the drop spread but left no dark spot",
+     "means": "It may lie flat on a dirty or dusty surface.",
+     "next": "Wipe the place, let it dry, try again."
+    },
+    {
+     "see": "If the result surprised you",
+     "means": "That is what a test is for.",
+     "next": "Write a reason and a way to check it."
+    }
+   ],
+   "safety": "away from cars; wipe up what makes a path slippery | water only: no cleaner, acid or sealer"
+  }
+ ],
+ "left_out": {
+  "washing under pressure, acid, sealers": "grown-up or a professional",
+  "reading cracks": "in concrete-crack-repair-basics"
+ },
+ "lines": {
+  "seal": "Somebody wants to protect concrete. What fits best?",
+  "seal.p": "it works inside the pores, keeps water out and leaves look and grip as they are",
+  "seal.f": "a coat on the surface gives shine or color or keeps spills off; it wears and can get slippery",
+  "seal.w": "water comes in from outside or below, and no coat takes that away",
+  "seal.w1": "frost protection with no change in looks",
+  "seal.w2": "no film, so the rough surface stays",
+  "seal.w3": "it does its work out of sight",
+  "seal.w4": "salt water stays out, and the look stays",
+  "seal.w5": "nothing smooth lies on top",
+  "seal.w6": "there is no coat to wear off",
+  "seal.w7": "damp can still leave through the pores",
+  "seal.w8": "sealers inside the pores often last longest",
+  "seal.w9": "no film means no shine",
+  "seal.w10": "the grip decides",
+  "seal.w11": "color, shine and oil that wipes off: that is a film",
+  "seal.w12": "color comes with a coat",
+  "seal.w13": "a film makes the color look deeper",
+  "seal.w14": "the coat keeps spills out of the pores",
+  "seal.w15": "only a film gives a mirror",
+  "seal.w16": "color plus grit in a film",
+  "seal.w17": "shine and a closed surface, from a product made for tables",
+  "seal.w18": "a closed film gives no more dust",
+  "seal.w19": "the film shields the color from shoes",
+  "seal.w20": "a clear coat over the lines takes the wear",
+  "seal.w21": "water comes in from the soil",
+  "seal.w22": "a longer pipe helps more than any paint",
+  "seal.w23": "water moves through the wall and pushes the coat off",
+  "seal.w24": "the ground leads the rain to the wall",
+  "seal.w25": "water pushes from below",
+  "seal.w26": "that is pressure from outside; a waterproofing company looks",
+  "seal.w27": "clean the gutter first; that is a grown-up's job",
+  "seal.w28": "that is a drain, not a wall; a plumber comes, and nobody steps in the water",
+  "seal.w29": "it needs a drain or a cover",
+  "seal.w30": "seal it as you like, the water still runs to the wall",
+  "coat.i1": "What was forgotten?",
+  "coat.i1.why": "the top dries first; damp inside pushes the film off; the label gives the wait",
+  "coat.i2": "What does it show?",
+  "coat.i2.why": "sealed pores do not drink",
+  "coat.i3": "What do you write?",
+  "coat.i3.why": "tires turn near the garage; the test says something about its own spot only",
+  "coat.i4": "What is the earliest date?",
+  "coat.i4.why": "1 + 28 = 29",
+  "coat.i5": "How many gallons for one coat?",
+  "coat.i5.why": "40 × 18 = 720, and 720 / 200 = 3.6, so 4 cans",
+  "coat.i6": "Which number do you plan with?",
+  "coat.i6.why": "rough concrete takes more, so each gallon covers less",
+  "coat.i7": "What is right?",
+  "coat.i7.why": "fumes can catch fire at the flame and make people ill; a professional knows other ways",
+  "coat.i8": "What is wrong?",
+  "coat.i8.why": "acid is for trained people; many stains go with soap and a brush",
+  "coat.i9": "What is the answer?",
+  "coat.i9.why": "CDC: children never use it; even a small wound from the jet needs a doctor at once",
+  "coat.i10": "What do you ask first?",
+  "coat.i10.why": "a coat may hide it; pressure to sign today is a warning sign",
+  "coat.i11": "What will hold the new coat?",
+  "coat.i11.why": "a coat is as firm as what lies under it",
+  "coat.i12": "What new problem may there be?",
+  "coat.i12.why": "grit in the coat or a mat gives grip",
+  "coat.i13": "What comes first?",
+  "coat.i13.why": "sealer is thin; water would run in at the crack and under the coat",
+  "coat.i14": "What do you plan?",
+  "coat.i14.why": "below its limit a sealer does not set well",
+  "coat.i15": "Where does this fall short?",
+  "coat.i15.why": "a sealer sheds rain; pressure from wet soil is another matter",
+  "coat.i16": "How much area gets sealer?",
+  "coat.i16.why": "15 × 12 = 180; the wall does not change the floor",
+  "coat.i17": "Why is this no fair test?",
+  "coat.i17.why": "full pores take up less, so the drop stays, sealer or not",
+  "coat.i18": "What is the cheapest thing to try first?",
+  "coat.i18.why": "the pattern shows where the water starts; a grown-up or a gutter service does it",
+  "coat.i19": "Which costs less for each year?",
+  "coat.i19.why": "60 / 3 = 20 dollars a year, 135 / 9 = 15",
+  "coat.i20": "What does it tell you?",
+  "coat.i20.why": "water carries salts to the surface and dries there",
+  "coat.i21": "What is your advice?",
+  "coat.i21.why": "layer on layer can peel, and money is wasted",
+  "coat.i22": "What can you compare?",
+  "coat.i22.why": "ask the second for the steps in writing",
+  "coat.i23": "Does it fit?",
+  "coat.i23.why": "30 − 24 = 6",
+  "coat.i24": "What do you write down for the landlord?",
+  "coat.i24.why": "the match between rain and damp shows that water comes from outside"
+ },
+ "sources": [
+  "https://www.concretenetwork.com/sealer/",
+  "https://cdc.gov/natural-disasters/safety/pressure-washer-safety.html",
+  "https://consumer.ftc.gov/articles/how-avoid-home-improvement-scam",
+  "no agency or extension page was found for the life span of sealers: the numbers in the games are part of the made-up jobs"
+ ]
+}

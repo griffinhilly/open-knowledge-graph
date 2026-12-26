@@ -1,0 +1,170 @@
+{
+ "title": "Attics: insulation, sealing and vents",
+ "intro": "You are learning the three jobs that keep a home warm and its roof dry. You judge offers and drawings; contractors do the attic work.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may know both words, but not what divides them.",
+   "next": "Say in one line what divides the two."
+  },
+  "goes-by-the-look": {
+   "means": "You may think that what cannot be seen is not there.",
+   "next": "Ask: what could be hidden here, and who can check it?"
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or you guessed.",
+   "next": "Read the reason. Then say it in your own words."
+  },
+  "more-is-better": {
+   "means": "You may be leaving out what the extra does elsewhere.",
+   "next": "Ask: what does the extra block, cost or harm?"
+  },
+  "takes-on-a-trained-job": {
+   "means": "You may not see yet what can go wrong.",
+   "next": "Ask: what is the worst that can happen, and who is trained for it?"
+  },
+  "counts-it-wrong": {
+   "means": "You may have multiplied where dividing is needed, or left a step out.",
+   "next": "Write what each number stands for. Then work it out again."
+  },
+  "stays-in-danger": {
+   "means": "You may have thought of the thing before the people.",
+   "next": "Ask: who could get hurt, and what gets them away from it?"
+  },
+  "one-reason-for-all": {
+   "means": "You may be using the reason you learned first for each case.",
+   "next": "Ask: which clue does not fit that explanation?"
+  }
+ },
+ "tasks": {
+  "slow-seal-or-air": {
+   "title": "Slow, seal or air?",
+   "about": "This checks that you can tell insulation, air sealing and vents apart."
+  },
+  "cold-attic-reasons": {
+   "title": "Why is the roof bare?",
+   "about": "This checks that you can reason from a sign to its cause, and count with R-values."
+  },
+  "sock-and-ice": {
+   "title": "The sock and the ice",
+   "materials": "2 ice cubes of the same size, 2 saucers, the wrap, a clock, a cloth",
+   "setup": "Put one ice cube bare on a saucer.\nPut the other on a second saucer, in this wrap: {wrap}.\nKeep both away from sun, heaters and anything electric.",
+   "say": "First write which cube will last longer, and why. Look after 10, 20 and 30 minutes and draw both.\nThen compare with this: {say}.\nDid the wrap make cold or heat? Explain in one sentence.\nNow the house: {home}. What does your test tell you about it?\nLast, change one thing for a second try. Leave all else the same.",
+   "watch": [
+    {
+     "see": "If you expect the sock to melt the ice because it is warm:",
+     "means": "A sock makes no heat. It slows the heat from the room.",
+     "next": "Ask where the heat comes from."
+    },
+    {
+     "see": "If the cubes had different sizes:",
+     "means": "The test then shows nothing.",
+     "next": "Start again with equal ones."
+    },
+    {
+     "see": "If both look the same after 10 minutes:",
+     "means": "The difference takes time to show.",
+     "next": "Wait until 30 minutes."
+    },
+    {
+     "see": "If you peel the wrap off for a long look each time:",
+     "means": "Room air gets in and changes the test.",
+     "next": "Take only a quick look."
+    }
+   ],
+   "safety": "Wipe up cold water on the floor at once. Keep ice away from small children’s mouths. This is not a real attic: you do not go up there."
+  },
+  "three-offers": {
+   "title": "Two offers, one choice",
+   "materials": "paper and pencil",
+   "setup": "Here are two made-up offers for one attic.\n{offer}",
+   "say": "Make a table with five rows: insulation, sealing, vents, old material, price.\nFill in what each offer says. Put a question mark where it says nothing.\nCheck this point: {key}.\nWrite three questions to both firms. Which offer would you take, and which answer would change your mind?\nLast, explain R-value to somebody in two sentences, or say it aloud.",
+   "watch": [
+    {
+     "see": "If the lowest price wins at once:",
+     "means": "It may leave out half of the work.",
+     "next": "Fill in the table first."
+    },
+    {
+     "see": "If the highest R wins:",
+     "means": "R says nothing about gaps.",
+     "next": "Look at the sealing row."
+    },
+    {
+     "see": "If a question mark stays as it is:",
+     "means": "The firm can answer it.",
+     "next": "Make it one of your three questions."
+    }
+   ],
+   "safety": "These offers are made up. Firms do the work; you read and ask.",
+   "values": {
+    "A: “Blown insulation to R60, 2,000, we can start tomorrow.” B: “Seal gaps, channels at the eaves, insulation to R49, 2,600.”": "A: “Blown insulation to R60, 2,000, we can start tomorrow.”\nB: “Seal gaps, channels at the eaves, insulation to R49, 2,600.”",
+    "A: “Two strong attic fans, 900.” B: “Seal the ceiling gaps and the hatch, 850.”": "A: “Two strong attic fans, 900.”\nB: “Seal the ceiling gaps and the hatch, 850.”",
+    "A: “We take out the old gray pebbles this afternoon, 500.” B: “We test the old material first, then we make an offer.”": "A: “We take out the old gray pebbles this afternoon, 500.”\nB: “We test the old material first, then we make an offer.”",
+    "A: “R30 to R60, saves 90 a year, 1,800.” B: “Hatch and gaps, saves 70 a year, 280.”": "A: “R30 to R60, saves 90 a year, 1,800.”\nB: “Hatch and gaps, saves 70 a year, 280.”",
+    "pebbly material can hold asbestos: only B is safe": "pebbly material can hold asbestos, so only B is safe",
+    "A is paid back after 20 years, B after 4; B first, A later": "A is paid back after 20 years and B after 4, so B comes first"
+   }
+  }
+ },
+ "lines": {
+  "attic": "Which job is this? Contractors do the work in the attic. Tap one. Then tap the check mark.",
+  "attic.i": "It is a thick layer full of still air, and heat gets through it slowly.",
+  "attic.s": "It stops warm air that would flow up through a hole.",
+  "attic.v": "It lets outdoor air pass through the attic under the roof.",
+  "attic.w1": "Near a chimney only material that does not burn, put in by a trained person.",
+  "attic.w2": "Air left its dust there on the way through.",
+  "attic.w3": "What is blocked here is the way out for damp air.",
+  "roof.q1": "Which loses more heat upward? Tap one. Then tap the check mark.",
+  "roof.q1.why": "Heat from below melts the snow. A white roof is a cold roof.",
+  "roof.q2": "What does that show? Tap one. Then tap the check mark.",
+  "roof.q2.why": "With insulation on its floor the attic should be nearly as cold as outdoors.",
+  "roof.q3": "What is the next suspect? Tap one. Then tap the check mark.",
+  "roof.q3.why": "Insulation slows heat, but air flows through gaps in it. Leaks are often the largest cause.",
+  "roof.q4": "What is wrong? Tap one. Then tap the check mark.",
+  "roof.q4.why": "Seal first, then insulate. Afterward nobody reaches the gaps.",
+  "roof.q5": "What is better? Tap one. Then tap the check mark.",
+  "roof.q5.why": "Falling ice and falls from ladders kill. In the long run the attic floor is sealed and insulated.",
+  "roof.q6": "What is right? Tap one. Then tap the check mark.",
+  "roof.q6.why": "Warm air rises. Heat itself goes to wherever it is colder: up, down and sideways.",
+  "roof.q7": "What is the sum? Tap one. Then tap the check mark.",
+  "roof.q7.why": "Layers of insulation add up.",
+  "roof.q8": "What R is that? Tap one. Then tap the check mark.",
+  "roof.q8.why": "10 times 3.5. In zones 4 to 8 R60 is advised for an attic with no insulation yet.",
+  "roof.q9": "What happens to the heat that goes through the layer? Tap one. Then tap the check mark.",
+  "roof.q9.why": "Twice the R, half the flow. It never becomes zero.",
+  "roof.q10": "Which saves more? Tap one. Then tap the check mark.",
+  "roof.q10.why": "The first cuts the flow to half. The second only from one fiftieth to one sixtieth.",
+  "roof.q11": "What went wrong? Tap one. Then tap the check mark.",
+  "roof.q11.why": "More insulation does not help if it shuts the vents. Channels keep a way free.",
+  "roof.q12": "What is wrong? Tap one. Then tap the check mark.",
+  "roof.q12.why": "The heat stays below the insulation. Vents carry off the damp.",
+  "roof.q13": "What follows? Tap one. Then tap the check mark.",
+  "roof.q13.why": "Drops form on the cold wood and mold grows. A contractor leads the pipe outdoors.",
+  "roof.q14": "What do you do? Tap one. Then tap the check mark.",
+  "roof.q14.why": "It may be vermiculite with asbestos. The EPA says: act as if it is, and do not disturb it.",
+  "roof.q15": "What do you say? Tap one. Then tap the check mark.",
+  "roof.q15.why": "Between the beams there is often only thin board. Contractors work there.",
+  "roof.q16": "What may be the reason? Tap one. Then tap the check mark.",
+  "roof.q16.why": "Through each gap in the ceiling the fan pulls air you have paid to heat. Seal the gaps first.",
+  "roof.q17": "How can the same insulation help? Tap one. Then tap the check mark.",
+  "roof.q17.why": "Heat goes from hot to cold. In July that is from the attic into the rooms.",
+  "roof.q18": "Does the rule “the attic must be cold” hold there? Tap one. Then tap the check mark.",
+  "roof.q18.why": "Ask where the warm part ends: that is where insulation and sealing belong.",
+  "roof.q19": "What is a good reply? Tap one. Then tap the check mark.",
+  "roof.q19.why": "Without a look nobody knows about gaps, blocked vents or asbestos.",
+  "roof.q20": "After how many years is it paid back? Tap one. Then tap the check mark.",
+  "roof.q20.why": "1,800 divided by 300.",
+  "roof.q21": "What does B leave out? Tap one. Then tap the check mark.",
+  "roof.q21.why": "The lower price buys less. After the insulation is in, sealing gets harder.",
+  "roof.q22": "Does the attic matter to you? Tap one. Then tap the check mark.",
+  "roof.q22.why": "Your outside walls and windows count more. For the top apartment it is the other way round.",
+  "roof.q23": "What is useful? Tap one. Then tap the check mark.",
+  "roof.q23.why": "Numbers with date and time are a good reason to have it checked.",
+  "roof.q24": "Why does the small hatch matter? Tap one. Then tap the check mark.",
+  "roof.q24.why": "Heat goes fastest where the layer is thin, and air slips past the edge."
+ },
+ "words": {
+  "An offer lists: 1 new insulation, 2 seal the gaps.": "An offer lists:\n1. New insulation.\n2. Seal the gaps.",
+  "Two offers. A: seal and insulate, 2,400. B: insulate only, 2,100.": "Two offers.\nA: seal and insulate, 2,400.\nB: insulate only, 2,100."
+ }
+}

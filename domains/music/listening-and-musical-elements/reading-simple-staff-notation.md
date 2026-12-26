@@ -28,52 +28,74 @@ status: draft
 # Reading Simple Staff Notation
 
 ## Core Idea
-Staff notation combines pitch and rhythm on a five-line staff, showing both which note to play and how long to hold it. Notes higher on the staff are higher in pitch, and the shape of the note head and stem tells you the duration. Reading staff notation lets you perform music written by anyone, anywhere, at any time in history.
+A staff has five lines and four spaces. The place of a note shows how high it is, and its form shows how long it lasts. The clef names the places: in treble, line 2 from below is G, and in bass, line 4 is F. Lines and spaces take turns. A sharp or flat moves a note a half step, and the time signature says what fills a bar. Staff notation is one way of writing music among several, beside tablature and number notation.
 
 ## How It's Best Learned
-Start by reading simple melodies that use only a few notes in the treble clef. Sight-read short exercises daily, gradually adding more notes and rhythm values. Use a keyboard or xylophone to play what you read so you connect the visual symbol to the sound immediately.
+You can do this alone or with any partner. No sound is needed for any step.
+
+1. Draw five lines. Number them from the bottom.
+2. Draw a treble clef. Put a dot on line 2 and write G.
+3. Go up place by place: space 2 is A, line 3 is B, space 3 is C.
+4. Go down: space 1 is F, line 1 is E.
+5. Write the word CABBAGE in notes. Check it with the table below.
+6. Give each note a length: whole 4, half 2, quarter 1, eighth one half. Fill bars of four beats.
+
+Table, counted from the bottom:
+Treble clef lines: E, G, B, D, F. Spaces: F, A, C, E.
+Bass clef lines: G, B, D, F, A. Spaces: A, C, E, G.
+
+If you are stuck, count from the G line. Never guess.
 
 ## Common Misconceptions
-- Thinking you must read music to be a musician; many great musicians play by ear, but reading notation opens up vast musical literature.
-- Believing reading music means instantly knowing how it sounds; sight-reading is a skill that develops over time.
-- Confusing the number of lines with difficulty; even simple melodies use all five lines and four spaces of the staff.
+- Count lines and spaces from the bottom, not from the top.
+- “4/4 means four bars.” It means four quarter notes in a bar.
+- “A sharp holds for the whole piece.” In front of a note it holds to the end of the bar. At the start of the line it holds all through.
+- “A real musician must read notes.” Many learn by ear, by watching or from tablature.
 
 ## Questions
 
 ```yaml
-- question: "On a staff, what does the treble clef indicate?"
+- question: "You see a treble clef. Which note stands on line 2, counted from the bottom?"
   type: multiple-choice
-  options: ["That all notes are very high", "That notes are played in the higher register; the clef symbol helps identify specific note names", "That the piece should be played loudly", "That the piece is in a major key"]
-  answer: 1
-  explanation: "Clefs help musicians quickly identify note names. Treble clef is used for higher-register instruments and voices."
+  options: ["E", "F", "G", "B"]
+  answer: 2
+  explanation: "The treble clef curls round line 2 and marks it as G. E is line 1, B is line 3. F stands in space 1."
 
 - question: "A whole note and four quarter notes have the same duration."
   type: true-false
   answer: true
-  explanation: "A whole note lasts for four beats in common time, and four quarter notes (each one beat) also last four beats total."
+  explanation: "A whole note lasts as long as 4 quarter notes. In 4/4 that is 4 beats."
 
-- question: "What does a sharp (#) symbol indicate?"
+- question: "What does a sharp in front of a note do?"
   type: multiple-choice
-  options: ["Play the note loudly", "Play the note higher than written (raise it by a half step or semitone)", "Play the note slowly", "Play the note on a different instrument"]
-  answer: 1
-  explanation: "A sharp raises a note by a semitone (half step). A flat lowers a note by a semitone."
+  options: ["Raises it by a half step", "Raises it by an octave", "Makes it a little louder", "Makes it a little longer"]
+  answer: 0
+  explanation: "A sharp makes the note one half step higher, until the bar line. Loudness and length have other signs."
 
 - question: "The time signature 4/4 means there are 4 measures in the piece."
   type: true-false
   answer: false
-  explanation: "Time signature indicates beats per measure (top number) and note value that gets the beat (bottom). 4/4 means 4 beats per measure, not 4 measures total."
+  explanation: "The top number says how many, and the bottom number says which note is counted. 4/4 means four quarter notes in each measure."
 
-- question: "Look at a simple piece of sheet music (or imagine one). Identify the time signature, the key signature, one note and its duration, and one articulation or dynamic marking. Explain what each tells the performer."
+- question: "A line in treble clef has F sharp and C sharp at the start and the signature 3/4. The first note is a quarter note in space 3. What do you know about it?"
   type: short-answer
-  answer: "Example: Time signature 3/4 (3 beats per measure, waltz-like), key signature 2 sharps (G major), a quarter note on line C (play middle register note for one beat), dynamic marking 'f' (play loudly/with force). Together these tell the performer the tempo feel, what key to play in, which notes to play and for how long, and with what volume."
-  explanation: "A good answer identifies specific notation elements and explains what each communicates to a performer about how to play the music."
+  answer: "Space 3 is C. The key signature makes it C sharp. A quarter note lasts one beat, and two more beats fill the bar. Two sharps belong to D major or B minor."
+  explanation: "Go in order: clef, key signature, time signature, then the note."
 
 ```
 
 ## Explainer
 
-**Staff notation** is the visual language musicians use to communicate what notes to play, for how long, at what tempo, and with what expression. A **staff** consists of five horizontal lines, with notes placed on the lines and in the spaces between. The **clef** symbol at the beginning of the staff helps identify which notes are which—treble clef is for higher notes, bass clef for lower notes.
+A staff is five lines with four spaces between them. A higher place means a higher sound. You read from left to right, and that is the order in time. Draw a staff now, so that you can follow along.
 
-**Note values** indicate duration: a whole note lasts four beats, a half note lasts two beats, a quarter note lasts one beat, and eighth notes are half a beat. A **dotted note** (a dot after a note) adds half the note's value, so a dotted quarter note lasts one and a half beats. **Rests** indicate silence for a specific duration, just like notes indicate sound for a specific duration. **Accidentals** (sharps and flats) raise or lower a note by a half step, temporarily or for the whole piece (if they appear in the key signature).
+A clef at the start says which place has which letter. The treble clef curls round line 2 and marks it as G. The bass clef has two dots, one above line 4 and one below it. It marks line 4 as F. Lines are counted from the bottom. When a treble staff stands above a bass staff, middle C lies between them, on a small extra line.
 
-The **time signature** at the beginning tells you how many beats are in each measure and which note value gets the beat. The **key signature** (sharps or flats after the clef) tells you what key the piece is in. **Dynamics** (p = soft, f = loud) and **articulation marks** (legato, staccato) tell you how to play the notes. Learning to read notation fluently connects what's written on the page to what you hear and play, making it easier to learn new music and communicate about music with other musicians.
+The form of a note shows its length. A whole note lasts 4 beats, a half note 2, a quarter note 1 and an eighth note one half. A dot adds half of the note. So a dotted half note lasts 3 beats, and a dotted quarter note one and a half. Rests count too.
+
+Here is one worked example. Take the treble clef with one sharp, on F, and the time signature 4/4. The first note is a half note on line 2. That is G, for 2 beats. Next comes a quarter note in space 1. That is F sharp, for 1 beat. Last comes a quarter note on line 1. That is E, for 1 beat. Together they make 4 beats, so the bar is full.
+
+A sharp, flat or natural in front of a note holds until the bar line. The signs at the start of the line, the key signature, hold all through.
+
+Names differ by country. A quarter note is also called a crotchet, and an eighth note a quaver.
+
+There are other ways of writing music. Guitar players use tablature. Number notation is used in China, and sargam syllables in India. Many musicians use no writing at all.

@@ -21,53 +21,82 @@ status: validated
 # Water Properties in Cooking
 
 ## Core Idea
-Water is a crucial ingredient in cooking that boils at 100°C (212°F), evaporates as food cooks, and affects texture and flavor. Understanding water properties—like how it carries heat and dissolves salt—is essential for controlling cooking outcomes. Quality of water matters too: filtered water may cook foods slightly differently than mineral-heavy tap water.
+By the sea, water in an open pot boils at about 212°F (100°C) and gets no hotter. High in the mountains it boils at less. When water turns to steam it takes heat along, so wet food does not brown. Salt, sugar and many tastes dissolve in it and spread through the food. For cooking, take cold water from the tap.
+
+## How It's Best Learned
+Use cold water only, and heat nothing. Nobody drinks a test.
+
+1. Stir a spoon of salt into cold water in a plastic cup. Where does it go?
+2. Put water and a little oil in a plastic bottle. Close it, shake it and wait. Then put the closed bottle in the trash.
+3. Put one ice cube in cold water and one on a plate. Which is gone first?
+4. Draw a pot of boiling water, and mark where the heat leaves.
+
+If you are stuck, ask: where did the heat go?
+
+## Common Misconceptions
+- “More fire makes boiling water hotter.” It makes more steam.
+- “Dissolved salt is gone.” It is spread through the water, and it stays when the water leaves.
+- “Shaking long enough dissolves oil in water.” The oil settles on top again.
+- “Boiling takes everything bad out of water.” It kills germs, but lead and salt stay.
+- “Boiling water gets hot food brown.” Wet food stays near 212°F (100°C), too cool to brown.
 
 ## Questions
 
 ```yaml
-- question: "A cook turns the burner down once water reaches a rolling boil before adding pasta. What is the scientific justification for this?"
+- question: "By the sea a pot of water is boiling. The cook turns the burner up. What happens to the water?"
   type: multiple-choice
   options:
-    - "High heat causes the water to exceed 100°C, overcooking the pasta"
-    - "Vigorous boiling wastes energy without raising the cooking temperature"
-    - "A full boil reduces water volume too quickly, concentrating the salt"
-    - "The churning motion of a rolling boil can break delicate pasta shapes"
-  answer: 1
-  explanation: "At standard pressure, boiling water stays at exactly 100°C regardless of heat input — extra heat only produces more steam, not higher temperature. Turning down the burner saves energy without slowing cooking. Option A is impossible; boiling water cannot exceed 100°C while it remains liquid. This is the central physics insight about boiling points."
+    - "It turns to steam faster."
+    - "It gets much hotter."
+    - "It boils at 250°F now."
+    - "It stops boiling for good."
+  answer: 0
+  explanation: "In an open pot, boiling water stays at about 212°F (100°C). The extra heat goes off with the steam."
 
-- question: "Why does patting meat dry before searing it in a hot pan produce better browning?"
+- question: "Why does wet food not brown in a hot pan?"
   type: multiple-choice
   options:
-    - "Dry surfaces absorb seasonings more effectively before cooking"
-    - "Water evaporating from a wet surface carries heat away, keeping the surface below browning temperatures"
-    - "Moisture reacts chemically with the pan's surface and prevents Maillard reactions"
-    - "Wet meat sticks to the pan and browns unevenly as a result"
-  answer: 1
-  explanation: "Browning (the Maillard reaction) requires surface temperatures above 150°C. When water is present on meat, evaporation carries substantial heat energy away from the surface, holding it near 100°C until all the moisture is gone. Patting dry removes this evaporative cooling effect, allowing the surface to reach browning temperatures quickly. Option D has some truth but misses the core thermodynamic mechanism."
+    - "Water is a kind of cooking oil."
+    - "Wet food has no flavor to brown."
+    - "The pan gets far too hot for it."
+    - "Heat leaves with the steam."
+  answer: 3
+  explanation: "As long as there is water, the surface stays near 212°F (100°C). Browning needs far more heat than that."
 
-- question: "Boiling water more vigorously cooks food faster because higher heat creates higher temperature."
+- question: "Boiling water in an open pot gets hotter if you turn the burner up."
   type: true-false
   answer: false
-  explanation: "Boiling water is locked at 100°C (at standard atmospheric pressure) as long as it remains liquid — this is a fixed physical property called the boiling point. Extra heat input only increases the rate of evaporation, not the temperature. A furious boil and a gentle simmer cook submerged food at exactly the same temperature; only heat transfer rate (e.g., convection) differs slightly."
+  explanation: "It only turns to steam faster. A simmer is a little cooler than a boil, so food can take longer in it."
 
-- question: "When you salt pasta water, the salt distributes throughout the pasta by diffusing into it as the pasta absorbs water during cooking."
+- question: "You boil soup for a long time with no lid. It gets saltier."
   type: true-false
   answer: true
-  explanation: "Water is the universal solvent in cooking — dissolved substances like salt travel with the water that gets absorbed into food. This is why salted pasta water seasons the pasta throughout, not just on the surface. The same principle explains why brining works: salt-water solution penetrates muscle fibers, seasoning meat from the inside."
+  explanation: "The water leaves as steam, and the salt stays behind. More unsalted soup makes it milder; more boiling does not."
 
-- question: "Why does water's evaporation matter for cooking outcomes? Give a specific example."
+- question: "Why should you fill the pot with cold water from the tap and not with hot?"
   type: short-answer
-  answer: "Evaporation carries substantial heat energy away from food surfaces, actively cooling them. This matters because browning reactions require surfaces above 150°C — if evaporation keeps a surface near 100°C, browning cannot occur. Example: wet meat in a hot pan evaporates moisture before browning, which is why patting meat dry enables a good sear."
-  explanation: "Evaporation is not passive — it actively removes heat. This connects to the concept of latent heat of vaporization: converting liquid water to steam requires substantial energy, which is drawn from the food surface. Understanding this principle explains many kitchen puzzles: why bread crusts form after the steam phase, why a wet wok cannot stir-fry properly, and why covering a pan slows browning."
+  answer: "Hot tap water can bring more lead and other metals from old pipes. Boiling kills germs but does not take metals out."
+  explanation: "This is the advice of the US Environmental Protection Agency."
 ```
 
 ## Explainer
 
-Water is the most ubiquitous ingredient in cooking, and understanding its physical behavior turns many kitchen mysteries into predictable, controllable outcomes. Its most important property is its fixed **boiling point**: at standard atmospheric pressure, liquid water always boils at 100°C (212°F) and holds that temperature as long as it remains liquid. A furiously boiling pot cooks food at exactly the same temperature as a gentle simmer — extra heat only creates more steam, not higher temperature. This means your cooking temperature in boiling water is fixed by physics; what you control is how quickly heat transfers to the food.
+Water is in soup, pasta and vegetables. Four of its properties, or ways of behaving, explain a lot of kitchen puzzles.
 
-Water's **specific heat capacity** — the amount of energy needed to change its temperature — is unusually high compared to most substances. This is why a pot of water takes a long time to reach a boil but then holds a stable cooking temperature, and why braising (slow cooking submerged in water-based liquid) produces uniformly cooked results. Conversely, when water **evaporates** from food during cooking, it carries substantial energy away with it, which actively cools the food surface. This is why a wet piece of meat browns slowly — evaporation keeps the surface below the 150°C+ temperatures needed for browning. Patting food dry before searing is practical application of this principle.
+First, boiling water in an open pot has one heat. It is 212°F (100°C) by the sea and about 203°F at 5,000 feet. A simmer, with a few small bubbles, is a little below. So more fire saves no time. A lid and smaller pieces do.
 
-Water is the universal **solvent** in cooking: salt, sugar, acids, and flavor compounds all dissolve in it and distribute evenly through whatever they contact. Salting pasta water doesn't just season the surface — the salt-water solution diffuses into the pasta as it absorbs water during cooking, seasoning it throughout. Brining meat works because a salt-water solution penetrates muscle fibers and alters protein structure, helping retain moisture during high-heat cooking. Marinating relies on water (and often acids) carrying flavor compounds into the outer layers of meat or vegetables. Understanding water as a carrier of dissolved substances explains why techniques that involve liquid — brining, braising, marinating — produce more thoroughly and evenly flavored results than surface-only seasoning.
+Second, steam takes heat along when water leaves. Wet food stays near 212°F, but browning needs far more heat. The same thing cools you when you sweat. Steam gives the heat back on your skin, so it burns. A grown-up lifts the lid.
 
-**Mineral content** in tap water affects cooking in subtle but real ways. Hard water (high in calcium and magnesium ions) can toughen bean and legume skins during long cooking, because these minerals interfere with the breakdown of pectin in cell walls. The same beans cooked in soft or filtered water become tender in significantly less time. Mineral content also affects bread dough strength, beer fermentation character, and the clarity of delicate stocks. These effects are minor in most everyday cooking but become relevant when a recipe is sensitive to water chemistry, or when you're trying to replicate results from a recipe developed in a region with very different tap water.
+Third, water dissolves salt, sugar and many tastes and carries them. To dissolve means to spread through the water until you cannot see it. Water does not dissolve oil.
+
+Fourth, it takes a lot of heat to warm water, and it holds that heat for a long time.
+
+So a big pot of water cools more slowly than a cup, and cold food changes its heat less.
+
+**One example from start to end.** A grown-up makes potatoes for four. Cold tap water goes in the pot, and salt goes in, where it dissolves. The potatoes are cubes and not whole, so the heat has a shorter way. The water boils. The grown-up turns the burner down until it just keeps bubbling. It is still 212°F. After the water is poured off, the cubes steam dry for a minute. Wet ones would not brown in a pan. One dish shows three properties.
+
+You can use the same four ideas elsewhere. Soup that boils with no lid gets saltier, because water leaves and salt stays. A lid on onions keeps water in, so they stay soft and pale. Oil and water shaken in a jar settle into two layers, with the oil on top.
+
+Which water? Take cold water from the tap. Hot tap water can bring lead from old pipes, and boiling does not take lead out. Hard water holds a lot of calcium, and it keeps dry beans firm for longer.
+
+For a burn, get away from the heat and shout for a grown-up. Hold the burn under cool running water at once, for 20 minutes. Use no ice, butter, oil or cream. Rings, watch and clothes near it come off, but what sticks stays on. Then cover it loosely with something clean, and open no blisters. A grown-up asks a doctor or nurse about any burn on a child. Call 911 if it is large or deep, on the face or private parts, from electricity or a chemical, or if smoke was breathed in.

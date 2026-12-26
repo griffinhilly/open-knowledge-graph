@@ -1,0 +1,1108 @@
+{
+ "topic": "melody-composition-basics",
+ "learner": "self",
+ "understand": {
+  "terms": "school terms: contour, climax (the highest place), tonic (home note, scale degree 1), antecedent (question phrase) and consequent (answer phrase)",
+  "parts": "a melody has steps, leaps, a highest place and an end",
+  "home": "in this style the first note of the scale, 1, feels like home",
+  "ask": "question phrase ends away from 1; answer phrase often begins alike and ends on 1",
+  "leap": "after a big leap many tunes turn back by step: a habit of the Bach-style rules, with exceptions everywhere",
+  "peak": "one highest note gives a goal; two thirds of the way is a rule of thumb, not a law",
+  "simple": "simple is not poor"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "counts leaps and finds the peak in a row of scale numbers"
+  },
+  "answer": {
+   "claim": "produce",
+   "does": "picks an answer that keeps the opening and comes home"
+  },
+  "rule": {
+   "claim": "explain",
+   "does": "tells a fact from the advice of one style and from taste (counterexample job)"
+  },
+  "write": {
+   "claim": "transfer",
+   "does": "writes a tune, changes one thing and compares"
+  }
+ },
+ "errors": {
+  "takes-a-step-for-a-leap": {
+   "looks": "counts too many leaps",
+   "suggests": "may count every change of direction",
+   "next": "only the size of the move counts"
+  },
+  "overlooks-a-leap": {
+   "looks": "counts too few leaps",
+   "suggests": "may take a move of two for a step",
+   "next": "a step goes to the neighbor number only"
+  },
+  "misses-the-peak": {
+   "looks": "points to another note",
+   "suggests": "may look for the last or the longest note",
+   "next": "find the largest number"
+  },
+  "drops-the-opening": {
+   "looks": "chooses a phrase that begins in another way",
+   "suggests": "may have looked at the end only",
+   "next": "compare the first three numbers"
+  },
+  "does-not-come-home": {
+   "looks": "chooses a phrase that ends away from 1",
+   "suggests": "may have looked at the beginning only",
+   "next": "read the last number"
+  },
+  "takes-a-rule-of-thumb-for-a-law": {
+   "looks": "accepts a rule that has clear exceptions",
+   "suggests": "may have heard it often",
+   "next": "look for one case that breaks it"
+  },
+  "takes-advice-for-taste": {
+   "looks": "takes an advice for a mere liking",
+   "suggests": "may not see that it tells you what to do",
+   "next": "an advice says do this; a taste says I like this"
+  },
+  "takes-taste-for-a-fact": {
+   "looks": "takes a liking for something you can check",
+   "suggests": "may share the taste",
+   "next": "ask: how would you measure it?"
+  },
+  "takes-a-fact-for-an-opinion": {
+   "looks": "treats something you can count as an opinion",
+   "suggests": "may think that nothing in music can be checked",
+   "next": "ask: could two people count it and agree?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "steps-leaps-and-the-peak",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "a": "1",
+      "no": {
+       "2": "takes-a-step-for-a-leap",
+       "3": "takes-a-step-for-a-leap"
+      },
+      "show": "5 6 7 4 3 2 1 2"
+     },
+     {
+      "id": "i2",
+      "a": "note 2",
+      "no": {
+       "note 1": "misses-the-peak",
+       "note 6": "misses-the-peak"
+      },
+      "show": "3 4 2 1 2 3 2 1"
+     },
+     {
+      "id": "i3",
+      "a": "2",
+      "no": {
+       "1": "overlooks-a-leap",
+       "3": "takes-a-step-for-a-leap"
+      },
+      "show": "A flute tune in scale numbers: 3 7 6 4 3 4 3 4"
+     },
+     {
+      "id": "i4",
+      "a": "note 5",
+      "no": {
+       "note 4": "misses-the-peak",
+       "note 8": "misses-the-peak"
+      },
+      "show": "Your tune: 3 4 5 7 8 6 5 4"
+     },
+     {
+      "id": "i5",
+      "a": "3",
+      "no": {
+       "2": "overlooks-a-leap",
+       "1": "overlooks-a-leap"
+      },
+      "show": "Steps of the scale: 1 4 3 1 5 6 5 4"
+     },
+     {
+      "id": "i6",
+      "a": "note 7",
+      "no": {
+       "note 2": "misses-the-peak",
+       "note 5": "misses-the-peak"
+      },
+      "show": "Scale numbers of a melody: 3 6 2 6 5 6 7 5"
+     },
+     {
+      "id": "i7",
+      "a": "4",
+      "no": {
+       "5": "takes-a-step-for-a-leap",
+       "6": "takes-a-step-for-a-leap"
+      },
+      "show": "A singer practices 3 5 2 4 2 3 4 3 and fears the leaps."
+     },
+     {
+      "id": "i8",
+      "a": "note 4",
+      "no": {
+       "note 5": "misses-the-peak",
+       "note 7": "misses-the-peak"
+      },
+      "show": "A listener lifts a hand at the top note of 1 2 6 8 7 3 5 3"
+     },
+     {
+      "id": "i9",
+      "a": "5",
+      "no": {
+       "4": "overlooks-a-leap",
+       "6": "takes-a-step-for-a-leap"
+      },
+      "show": "1 2 3 6 3 1 5 1"
+     },
+     {
+      "id": "i10",
+      "a": "note 1",
+      "no": {
+       "note 5": "misses-the-peak",
+       "note 3": "misses-the-peak"
+      },
+      "show": "5 1 3 2 4 3 2 3"
+     },
+     {
+      "id": "i11",
+      "a": "6",
+      "no": {
+       "5": "overlooks-a-leap",
+       "4": "overlooks-a-leap"
+      },
+      "show": "A flute tune in scale numbers: 5 3 1 4 3 7 4 6"
+     },
+     {
+      "id": "i12",
+      "a": "note 6",
+      "no": {
+       "note 3": "misses-the-peak",
+       "note 1": "misses-the-peak"
+      },
+      "show": "Your tune: 3 5 6 5 6 7 6 5"
+     },
+     {
+      "id": "i13",
+      "a": "2",
+      "no": {
+       "3": "takes-a-step-for-a-leap",
+       "4": "takes-a-step-for-a-leap"
+      },
+      "show": "Steps of the scale: 3 4 6 7 5 4 5 4"
+     },
+     {
+      "id": "i14",
+      "a": "note 8",
+      "no": {
+       "note 7": "misses-the-peak",
+       "note 6": "misses-the-peak"
+      },
+      "show": "Scale numbers of a melody: 1 4 3 5 2 6 7 8"
+     },
+     {
+      "id": "i15",
+      "a": "4",
+      "no": {
+       "3": "overlooks-a-leap",
+       "5": "takes-a-step-for-a-leap"
+      },
+      "show": "A singer practices 1 2 1 2 4 1 3 5 and fears the leaps."
+     },
+     {
+      "id": "i16",
+      "a": "note 3",
+      "no": {
+       "note 2": "misses-the-peak",
+       "note 5": "misses-the-peak"
+      },
+      "show": "A listener lifts a hand at the top note of 5 7 8 7 4 5 3 2"
+     },
+     {
+      "id": "i17",
+      "a": "3",
+      "no": {
+       "2": "overlooks-a-leap",
+       "1": "overlooks-a-leap"
+      },
+      "show": "1 5 6 5 7 8 5 4"
+     },
+     {
+      "id": "i18",
+      "a": "note 5",
+      "no": {
+       "note 7": "misses-the-peak",
+       "note 3": "misses-the-peak"
+      },
+      "show": "3 5 2 5 8 6 7 6"
+     },
+     {
+      "id": "i19",
+      "a": "5",
+      "no": {
+       "6": "takes-a-step-for-a-leap",
+       "7": "takes-a-step-for-a-leap"
+      },
+      "show": "A flute tune in scale numbers: 1 2 5 7 3 1 3 4"
+     },
+     {
+      "id": "i20",
+      "a": "note 2",
+      "no": {
+       "note 1": "misses-the-peak",
+       "note 5": "misses-the-peak"
+      },
+      "show": "Your tune: 5 6 4 1 2 3 4 3"
+     },
+     {
+      "id": "i21",
+      "a": "1",
+      "no": {
+       "2": "takes-a-step-for-a-leap",
+       "3": "takes-a-step-for-a-leap"
+      },
+      "show": "Steps of the scale: 1 2 5 4 5 4 5 6"
+     },
+     {
+      "id": "i22",
+      "a": "note 7",
+      "no": {
+       "note 3": "misses-the-peak",
+       "note 1": "misses-the-peak"
+      },
+      "show": "Scale numbers of a melody: 1 3 5 4 1 2 6 5"
+     },
+     {
+      "id": "i23",
+      "a": "6",
+      "no": {
+       "5": "overlooks-a-leap",
+       "4": "overlooks-a-leap"
+      },
+      "show": "A singer practices 5 1 5 7 3 6 5 3 and fears the leaps."
+     },
+     {
+      "id": "i24",
+      "a": "note 4",
+      "no": {
+       "note 5": "misses-the-peak",
+       "note 3": "misses-the-peak"
+      },
+      "show": "A listener lifts a hand at the top note of 3 1 3 7 6 5 2 1"
+     },
+     {
+      "id": "i25",
+      "a": "4",
+      "no": {
+       "5": "takes-a-step-for-a-leap",
+       "6": "takes-a-step-for-a-leap"
+      },
+      "show": "3 2 6 5 1 3 2 4"
+     },
+     {
+      "id": "i26",
+      "a": "note 6",
+      "no": {
+       "note 7": "misses-the-peak",
+       "note 1": "misses-the-peak"
+      },
+      "show": "5 4 5 6 5 8 7 6"
+     },
+     {
+      "id": "i27",
+      "a": "2",
+      "no": {
+       "1": "overlooks-a-leap",
+       "3": "takes-a-step-for-a-leap"
+      },
+      "show": "A flute tune in scale numbers: 1 2 3 4 6 7 6 4"
+     },
+     {
+      "id": "i28",
+      "a": "note 3",
+      "no": {
+       "note 2": "misses-the-peak",
+       "note 1": "misses-the-peak"
+      },
+      "show": "Your tune: 1 4 6 4 2 3 2 3"
+     },
+     {
+      "id": "i29",
+      "a": "5",
+      "no": {
+       "4": "overlooks-a-leap",
+       "3": "overlooks-a-leap"
+      },
+      "show": "Steps of the scale: 1 3 5 7 5 6 2 1"
+     },
+     {
+      "id": "i30",
+      "a": "note 1",
+      "no": {
+       "note 5": "misses-the-peak",
+       "note 4": "misses-the-peak"
+      },
+      "show": "Scale numbers of a melody: 5 1 2 1 3 1 2 3"
+     },
+     {
+      "id": "i31",
+      "a": "3",
+      "no": {
+       "4": "takes-a-step-for-a-leap",
+       "5": "takes-a-step-for-a-leap"
+      },
+      "show": "A singer practices 1 2 4 5 4 2 4 3 and fears the leaps."
+     },
+     {
+      "id": "i32",
+      "a": "note 5",
+      "no": {
+       "note 3": "misses-the-peak",
+       "note 2": "misses-the-peak"
+      },
+      "show": "A listener lifts a hand at the top note of 1 2 4 3 5 3 2 4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "question-and-answer",
+   "can": "answer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "phrase",
+    "items": [
+     {
+      "id": "i1",
+      "a": "5 5 3 3 1",
+      "no": {
+       "5 5 3 3 2": "does-not-come-home",
+       "3 4 3 3 1": "drops-the-opening"
+      },
+      "show": "Question phrase: 5 5 3 3 5"
+     },
+     {
+      "id": "i2",
+      "a": "5 3 5 3 1",
+      "no": {
+       "5 3 5 3 5": "does-not-come-home",
+       "3 6 5 3 5": "drops-the-opening"
+      },
+      "show": "A tune stops halfway: 5 3 5 5 5"
+     },
+     {
+      "id": "i3",
+      "a": "3 4 4 2 1",
+      "no": {
+       "5 6 4 2 1": "drops-the-opening",
+       "5 6 4 2 3": "drops-the-opening"
+      },
+      "show": "You sing 3 4 4 4 2, and a friend replies."
+     },
+     {
+      "id": "i4",
+      "a": "1 1 2 3 1",
+      "no": {
+       "1 1 2 3 2": "does-not-come-home",
+       "6 2 2 3 1": "drops-the-opening"
+      },
+      "show": "First half: 1 1 2 4 2"
+     },
+     {
+      "id": "i5",
+      "a": "5 2 2 2 1",
+      "no": {
+       "5 2 2 2 5": "does-not-come-home",
+       "3 1 2 2 5": "drops-the-opening"
+      },
+      "show": "A trumpet calls 5 2 2 3 5"
+     },
+     {
+      "id": "i6",
+      "a": "3 3 4 2 1",
+      "no": {
+       "5 4 4 2 1": "drops-the-opening",
+       "5 4 4 2 3": "drops-the-opening"
+      },
+      "show": "Scale numbers, question phrase (antecedent): 3 3 4 4 2"
+     },
+     {
+      "id": "i7",
+      "a": "3 2 6 2 1",
+      "no": {
+       "3 2 6 2 5": "does-not-come-home",
+       "6 1 6 2 1": "drops-the-opening"
+      },
+      "show": "You wrote 3 2 6 3 2 and want a matching close."
+     },
+     {
+      "id": "i8",
+      "a": "1 2 6 5 1",
+      "no": {
+       "1 2 6 5 3": "does-not-come-home",
+       "6 4 6 5 3": "drops-the-opening"
+      },
+      "show": "Question phrase: 1 2 6 5 2"
+     },
+     {
+      "id": "i9",
+      "a": "3 3 5 3 1",
+      "no": {
+       "6 4 5 3 1": "drops-the-opening",
+       "6 4 5 3 5": "drops-the-opening"
+      },
+      "show": "A tune stops halfway: 3 3 5 5 5"
+     },
+     {
+      "id": "i10",
+      "a": "5 5 4 2 1",
+      "no": {
+       "5 5 4 2 5": "does-not-come-home",
+       "6 2 4 2 1": "drops-the-opening"
+      },
+      "show": "You sing 5 5 4 4 2, and a friend replies."
+     },
+     {
+      "id": "i11",
+      "a": "1 5 2 5 1",
+      "no": {
+       "1 5 2 5 3": "does-not-come-home",
+       "6 4 2 5 3": "drops-the-opening"
+      },
+      "show": "First half: 1 5 2 3 2"
+     },
+     {
+      "id": "i12",
+      "a": "1 5 6 3 1",
+      "no": {
+       "5 1 6 3 1": "drops-the-opening",
+       "5 1 6 3 5": "drops-the-opening"
+      },
+      "show": "A trumpet calls 1 5 6 4 2"
+     },
+     {
+      "id": "i13",
+      "a": "1 3 4 2 1",
+      "no": {
+       "1 3 4 2 5": "does-not-come-home",
+       "5 1 4 2 1": "drops-the-opening"
+      },
+      "show": "Scale numbers, question phrase (antecedent): 1 3 4 4 2"
+     },
+     {
+      "id": "i14",
+      "a": "3 1 4 2 1",
+      "no": {
+       "3 1 4 2 5": "does-not-come-home",
+       "5 2 4 2 5": "drops-the-opening"
+      },
+      "show": "You wrote 3 1 4 3 5 and want a matching close."
+     },
+     {
+      "id": "i15",
+      "a": "5 1 6 5 1",
+      "no": {
+       "6 4 6 5 1": "drops-the-opening",
+       "6 4 6 5 2": "drops-the-opening"
+      },
+      "show": "Question phrase: 5 1 6 4 5"
+     },
+     {
+      "id": "i16",
+      "a": "3 3 2 5 1",
+      "no": {
+       "3 3 2 5 2": "does-not-come-home",
+       "1 4 2 5 1": "drops-the-opening"
+      },
+      "show": "A tune stops halfway: 3 3 2 5 5"
+     },
+     {
+      "id": "i17",
+      "a": "1 2 6 3 1",
+      "no": {
+       "1 2 6 3 5": "does-not-come-home",
+       "3 1 6 3 5": "drops-the-opening"
+      },
+      "show": "You sing 1 2 6 5 5, and a friend replies."
+     },
+     {
+      "id": "i18",
+      "a": "1 3 6 2 1",
+      "no": {
+       "6 4 6 2 1": "drops-the-opening",
+       "6 4 6 2 5": "drops-the-opening"
+      },
+      "show": "First half: 1 3 6 3 2"
+     },
+     {
+      "id": "i19",
+      "a": "3 3 6 2 1",
+      "no": {
+       "3 3 6 2 3": "does-not-come-home",
+       "5 2 6 2 1": "drops-the-opening"
+      },
+      "show": "A trumpet calls 3 3 6 4 5"
+     },
+     {
+      "id": "i20",
+      "a": "3 4 5 2 1",
+      "no": {
+       "3 4 5 2 3": "does-not-come-home",
+       "5 1 5 2 3": "drops-the-opening"
+      },
+      "show": "Scale numbers, question phrase (antecedent): 3 4 5 3 2"
+     },
+     {
+      "id": "i21",
+      "a": "3 3 5 2 1",
+      "no": {
+       "1 4 5 2 1": "drops-the-opening",
+       "1 4 5 2 5": "drops-the-opening"
+      },
+      "show": "You wrote 3 3 5 5 2 and want a matching close."
+     },
+     {
+      "id": "i22",
+      "a": "1 1 4 2 1",
+      "no": {
+       "1 1 4 2 5": "does-not-come-home",
+       "5 4 4 2 1": "drops-the-opening"
+      },
+      "show": "Question phrase: 1 1 4 4 5"
+     },
+     {
+      "id": "i23",
+      "a": "1 4 6 2 1",
+      "no": {
+       "1 4 6 2 3": "does-not-come-home",
+       "6 2 6 2 3": "drops-the-opening"
+      },
+      "show": "A tune stops halfway: 1 4 6 3 2"
+     },
+     {
+      "id": "i24",
+      "a": "1 2 5 2 1",
+      "no": {
+       "3 1 5 2 1": "drops-the-opening",
+       "3 1 5 2 3": "drops-the-opening"
+      },
+      "show": "You sing 1 2 5 5 2, and a friend replies."
+     },
+     {
+      "id": "i25",
+      "a": "5 2 3 3 1",
+      "no": {
+       "5 2 3 3 2": "does-not-come-home",
+       "3 4 3 3 1": "drops-the-opening"
+      },
+      "show": "First half: 5 2 3 5 2"
+     },
+     {
+      "id": "i26",
+      "a": "3 2 3 2 1",
+      "no": {
+       "3 2 3 2 3": "does-not-come-home",
+       "6 4 3 2 3": "drops-the-opening"
+      },
+      "show": "A trumpet calls 3 2 3 4 2"
+     },
+     {
+      "id": "i27",
+      "a": "1 2 4 5 1",
+      "no": {
+       "5 6 4 5 1": "drops-the-opening",
+       "5 6 4 5 3": "drops-the-opening"
+      },
+      "show": "Scale numbers, question phrase (antecedent): 1 2 4 4 2"
+     },
+     {
+      "id": "i28",
+      "a": "3 4 2 3 1",
+      "no": {
+       "3 4 2 3 5": "does-not-come-home",
+       "1 6 2 3 1": "drops-the-opening"
+      },
+      "show": "You wrote 3 4 2 4 5 and want a matching close."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fact-advice-or-taste",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "f": "a fact: check it in the notes",
+     "a": "advice from one style",
+     "t": "a matter of taste"
+    },
+    "items": [
+     {
+      "t": "Its highest note comes in bar 6.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "It ends on the note it began with.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "There are three leaps in the first phrase.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "The second phrase begins like the first.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "It uses only five different notes.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "The longest note is the last one.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "From the lowest to the highest note it is an octave.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "Bar 3 and bar 7 are the same.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "It moves only by steps until bar 5.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "The melody is eight bars long.",
+      "g": "f",
+      "e": {
+       "a": "takes-a-fact-for-an-opinion",
+       "t": "takes-a-fact-for-an-opinion"
+      }
+     },
+     {
+      "t": "After a big leap, turn back by step.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Put the highest note about two thirds of the way.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Finish on the home note if it should sound closed.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      }
+     },
+     {
+      "t": "Use mostly steps, so that a group can sing it easily.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      }
+     },
+     {
+      "t": "Repeat an idea before you bring a new one.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      }
+     },
+     {
+      "t": "Let the question phrase end away from home.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      }
+     },
+     {
+      "t": "Leave room for the singer to breathe after each phrase.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      }
+     },
+     {
+      "t": "Keep a song for a mixed crowd within about an octave.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      }
+     },
+     {
+      "t": "Avoid two big leaps in the same direction.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Have one peak rather than four.",
+      "g": "a",
+      "e": {
+       "f": "takes-a-rule-of-thumb-for-a-law",
+       "t": "takes-advice-for-taste"
+      }
+     },
+     {
+      "t": "The tune is prettier than the old one.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "Bar 5 is boring.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "The ending is moving.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "This leap is thrilling.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "It would be nicer a bit slower.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "I like tunes that go round in circles.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "It sounds like rain to me.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "The first phrase is better than the second.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "It is the best tune in the book.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     },
+     {
+      "t": "The low notes feel cozy.",
+      "g": "t",
+      "e": {
+       "f": "takes-taste-for-a-fact",
+       "a": "takes-taste-for-a-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "eight-bars-of-your-own",
+   "can": "write",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "five notes: 1 2 3 4 5",
+      "c": "move the highest note to the start"
+     },
+     {
+      "s": "five notes: 1 2 3 5 6",
+      "c": "end the last phrase on 2 instead of 1"
+     },
+     {
+      "s": "the notes 1 to 8",
+      "c": "turn every leap into steps"
+     },
+     {
+      "s": "the notes 1 to 8, with exactly two leaps",
+      "c": "say every phrase only once, with no repeat"
+     }
+    ]
+   },
+   "materials": "paper; if you like: an instrument, a free note program, or your voice",
+   "setup": "your notes: {s}",
+   "ask": "write a question phrase of about eight notes that does not end on 1 | write an answer that begins alike and ends on 1 | repeat both, and you have a small tune | write a line under it: where is the peak, where are the leaps? | now change one thing: {c} | compare: what does the change do? | draw both as curves; you can compare them by eye alone",
+   "watch": [
+    {
+     "see": "it wanders and never comes back",
+     "means": "nothing is repeated",
+     "next": "take your first three notes and use them again"
+    },
+    {
+     "see": "it feels finished after the question",
+     "means": "the question may already end on 1",
+     "next": "end it on 2 or 5"
+    },
+    {
+     "see": "it is hard to sing",
+     "means": "there may be many leaps in a row, or a wide range",
+     "next": "fill one leap with steps"
+    },
+    {
+     "see": "you broke the advice and like it",
+     "means": "fine: it is advice, not a law",
+     "next": "write down what the break does"
+    }
+   ],
+   "safety": "sing, do not shout; nothing loud close to an ear; music at a volume you can talk over; headphones low, or none"
+  }
+ ],
+ "left_out": {
+  "which tune is better": "taste",
+  "melody from chords": "page on accompaniment"
+ },
+ "sources": [
+  "https://musictheory.pugetsound.edu/mt21c/RulesOfMelody.html"
+ ],
+ "lines": {
+  "read.i1": "a move to a neighbor number is a step, a bigger move is a leap: how many leaps?",
+  "read.i1.why": "leaps: 7 to 4",
+  "read.i2": "the numbers are steps of the scale: which note is the highest, counted from the left?",
+  "read.i2.why": "4 is the largest number, at place 2",
+  "read.i3": "how often does it leap (move by more than one number)?",
+  "read.i3.why": "leaps: 3 to 7, 6 to 4",
+  "read.i4": "where is its climax, the highest place?",
+  "read.i4.why": "8 is the largest number, at place 5",
+  "read.i5": "count the moves that skip at least one number: how many?",
+  "read.i5.why": "leaps: 1 to 4, 3 to 1, 1 to 5",
+  "read.i6": "at which note does it reach its peak?",
+  "read.i6.why": "7 is the largest number, at place 7",
+  "read.i7": "how many are there?",
+  "read.i7.why": "leaps: 3 to 5, 5 to 2, 2 to 4, 4 to 2",
+  "read.i8": "at which note does the hand go up?",
+  "read.i8.why": "8 is the largest number, at place 4",
+  "read.i9": "a move to a neighbor number is a step, a bigger move is a leap: how many leaps?",
+  "read.i9.why": "leaps: 3 to 6, 6 to 3, 3 to 1, 1 to 5, 5 to 1",
+  "read.i10": "the numbers are steps of the scale: which note is the highest, counted from the left?",
+  "read.i10.why": "5 is the largest number, at place 1",
+  "read.i11": "how often does it leap (move by more than one number)?",
+  "read.i11.why": "leaps: 5 to 3, 3 to 1, 1 to 4, 3 to 7, 7 to 4, 4 to 6",
+  "read.i12": "where is its climax, the highest place?",
+  "read.i12.why": "7 is the largest number, at place 6",
+  "read.i13": "count the moves that skip at least one number: how many?",
+  "read.i13.why": "leaps: 4 to 6, 7 to 5",
+  "read.i14": "at which note does it reach its peak?",
+  "read.i14.why": "8 is the largest number, at place 8",
+  "read.i15": "how many are there?",
+  "read.i15.why": "leaps: 2 to 4, 4 to 1, 1 to 3, 3 to 5",
+  "read.i16": "at which note does the hand go up?",
+  "read.i16.why": "8 is the largest number, at place 3",
+  "read.i17": "a move to a neighbor number is a step, a bigger move is a leap: how many leaps?",
+  "read.i17.why": "leaps: 1 to 5, 5 to 7, 8 to 5",
+  "read.i18": "the numbers are steps of the scale: which note is the highest, counted from the left?",
+  "read.i18.why": "8 is the largest number, at place 5",
+  "read.i19": "how often does it leap (move by more than one number)?",
+  "read.i19.why": "leaps: 2 to 5, 5 to 7, 7 to 3, 3 to 1, 1 to 3",
+  "read.i20": "where is its climax, the highest place?",
+  "read.i20.why": "6 is the largest number, at place 2",
+  "read.i21": "count the moves that skip at least one number: how many?",
+  "read.i21.why": "leaps: 2 to 5",
+  "read.i22": "at which note does it reach its peak?",
+  "read.i22.why": "6 is the largest number, at place 7",
+  "read.i23": "how many are there?",
+  "read.i23.why": "leaps: 5 to 1, 1 to 5, 5 to 7, 7 to 3, 3 to 6, 5 to 3",
+  "read.i24": "at which note does the hand go up?",
+  "read.i24.why": "7 is the largest number, at place 4",
+  "read.i25": "a move to a neighbor number is a step, a bigger move is a leap: how many leaps?",
+  "read.i25.why": "leaps: 2 to 6, 5 to 1, 1 to 3, 2 to 4",
+  "read.i26": "the numbers are steps of the scale: which note is the highest, counted from the left?",
+  "read.i26.why": "8 is the largest number, at place 6",
+  "read.i27": "how often does it leap (move by more than one number)?",
+  "read.i27.why": "leaps: 4 to 6, 6 to 4",
+  "read.i28": "where is its climax, the highest place?",
+  "read.i28.why": "6 is the largest number, at place 3",
+  "read.i29": "count the moves that skip at least one number: how many?",
+  "read.i29.why": "leaps: 1 to 3, 3 to 5, 5 to 7, 7 to 5, 6 to 2",
+  "read.i30": "at which note does it reach its peak?",
+  "read.i30.why": "5 is the largest number, at place 1",
+  "read.i31": "how many are there?",
+  "read.i31.why": "leaps: 2 to 4, 4 to 2, 2 to 4",
+  "read.i32": "at which note does the hand go up?",
+  "read.i32.why": "5 is the largest number, at place 5",
+  "phrase.i1": "which answer begins like the question and comes home to 1?",
+  "phrase.i1.why": "5 5 3 comes back, and the last note is 1",
+  "phrase.i2": "which ending starts alike and lands on the home note?",
+  "phrase.i2.why": "5 3 5 comes back, and the last note is 1",
+  "phrase.i3": "which reply repeats the opening and closes on 1?",
+  "phrase.i3.why": "3 4 4 comes back, and the last note is 1",
+  "phrase.i4": "which second half has the same start and sounds finished in this style?",
+  "phrase.i4.why": "1 1 2 comes back, and the last note is 1",
+  "phrase.i5": "which answer copies its beginning and rests on the home note?",
+  "phrase.i5.why": "5 2 2 comes back, and the last note is 1",
+  "phrase.i6": "which row is a fitting answer (consequent), alike at first and ending on 1?",
+  "phrase.i6.why": "3 3 4 comes back, and the last note is 1",
+  "phrase.i7": "which line keeps your opening and ends at home?",
+  "phrase.i7.why": "3 2 6 comes back, and the last note is 1",
+  "phrase.i8": "which answer begins like the question and comes home to 1?",
+  "phrase.i8.why": "1 2 6 comes back, and the last note is 1",
+  "phrase.i9": "which ending starts alike and lands on the home note?",
+  "phrase.i9.why": "3 3 5 comes back, and the last note is 1",
+  "phrase.i10": "which reply repeats the opening and closes on 1?",
+  "phrase.i10.why": "5 5 4 comes back, and the last note is 1",
+  "phrase.i11": "which second half has the same start and sounds finished in this style?",
+  "phrase.i11.why": "1 5 2 comes back, and the last note is 1",
+  "phrase.i12": "which answer copies its beginning and rests on the home note?",
+  "phrase.i12.why": "1 5 6 comes back, and the last note is 1",
+  "phrase.i13": "which row is a fitting answer (consequent), alike at first and ending on 1?",
+  "phrase.i13.why": "1 3 4 comes back, and the last note is 1",
+  "phrase.i14": "which line keeps your opening and ends at home?",
+  "phrase.i14.why": "3 1 4 comes back, and the last note is 1",
+  "phrase.i15": "which answer begins like the question and comes home to 1?",
+  "phrase.i15.why": "5 1 6 comes back, and the last note is 1",
+  "phrase.i16": "which ending starts alike and lands on the home note?",
+  "phrase.i16.why": "3 3 2 comes back, and the last note is 1",
+  "phrase.i17": "which reply repeats the opening and closes on 1?",
+  "phrase.i17.why": "1 2 6 comes back, and the last note is 1",
+  "phrase.i18": "which second half has the same start and sounds finished in this style?",
+  "phrase.i18.why": "1 3 6 comes back, and the last note is 1",
+  "phrase.i19": "which answer copies its beginning and rests on the home note?",
+  "phrase.i19.why": "3 3 6 comes back, and the last note is 1",
+  "phrase.i20": "which row is a fitting answer (consequent), alike at first and ending on 1?",
+  "phrase.i20.why": "3 4 5 comes back, and the last note is 1",
+  "phrase.i21": "which line keeps your opening and ends at home?",
+  "phrase.i21.why": "3 3 5 comes back, and the last note is 1",
+  "phrase.i22": "which answer begins like the question and comes home to 1?",
+  "phrase.i22.why": "1 1 4 comes back, and the last note is 1",
+  "phrase.i23": "which ending starts alike and lands on the home note?",
+  "phrase.i23.why": "1 4 6 comes back, and the last note is 1",
+  "phrase.i24": "which reply repeats the opening and closes on 1?",
+  "phrase.i24.why": "1 2 5 comes back, and the last note is 1",
+  "phrase.i25": "which second half has the same start and sounds finished in this style?",
+  "phrase.i25.why": "5 2 3 comes back, and the last note is 1",
+  "phrase.i26": "which answer copies its beginning and rests on the home note?",
+  "phrase.i26.why": "3 2 3 comes back, and the last note is 1",
+  "phrase.i27": "which row is a fitting answer (consequent), alike at first and ending on 1?",
+  "phrase.i27.why": "1 2 4 comes back, and the last note is 1",
+  "phrase.i28": "which line keeps your opening and ends at home?",
+  "phrase.i28.why": "3 4 2 comes back, and the last note is 1",
+  "rule": "somebody talks about a melody: what kind of sentence is it?",
+  "rule.f": "you can count or read it",
+  "rule.a": "it helps with singable tunes in one tradition; good tunes break it",
+  "rule.t": "two careful listeners may disagree, and both be right",
+  "rule.w1": "rules after Bach’s chorales say so; many songs go on upward",
+  "rule.w2": "a rule of thumb; some fine tunes peak at the start",
+  "rule.w3": "fanfares and many songs do it on purpose"
+ }
+}
