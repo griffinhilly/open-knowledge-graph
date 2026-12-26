@@ -1,0 +1,209 @@
+{
+ "title": "Four ways to pay for art",
+ "intro": "You are learning how courts, religious houses, states and markets shaped art. You ask what the payer explains, and what not.",
+ "errors": {
+  "court-and-state": {
+   "means": "You may be mixing up a ruler’s court and the state or a city.",
+   "next": "Ask whether it is one ruler’s household, or public money for the public."
+  },
+  "market-and-order": {
+   "means": "You may be mixing up many small buyers and one patron.",
+   "next": "Ask how many people decide: one who orders, or many who buy."
+  },
+  "faith-by-subject": {
+   "means": "A holy subject does not tell you who paid.",
+   "next": "Leave the subject aside and ask whose money it is."
+  },
+  "payer-explains-all": {
+   "means": "The payer may not be the only reason.",
+   "next": "Compare two artists with the same payer."
+  },
+  "talent-explains-all": {
+   "means": "The rules of the system may explain what talent cannot.",
+   "next": "Ask who was allowed to learn, to join and to sell."
+  },
+  "kept-is-all-there-was": {
+   "means": "What has lasted is not all that was made.",
+   "next": "Ask what was thrown away, worn out or melted down."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case shows.",
+   "next": "Underline what the text gives."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Say in your own words what each group asks for, then try again."
+  }
+ },
+ "tasks": {
+  "which-system": {
+   "title": "Which system?",
+   "about": "This checks that you can tell which of four payers stands behind a work."
+  },
+  "what-does-the-system-do": {
+   "title": "What does the system do?",
+   "about": "This checks that you can say how a way of paying shapes art."
+  },
+  "one-subject-four-payers": {
+   "title": "One subject, four payers",
+   "materials": "one sheet folded into four fields; pencil",
+   "setup": "Your subject: {s}.",
+   "say": "Write one payer in each field: a king or queen, a religious house, a city, a market.\nFor each, decide the size, material, place and viewers.\nSketch all four in twenty minutes; stick figures will do.\nOnly then compare with these:\n{e}\nWhich would still exist in 400 years, and why? Which would you like to make, and what would you give up?",
+   "watch": [
+    {
+     "see": "If your four sketches show the same picture:",
+     "means": "Subject and payer are not the same thing.",
+     "next": "Ask what each payer wants others to think or feel."
+    },
+    {
+     "see": "If your market picture is the worst one:",
+     "means": "That may be a habit of thought.",
+     "next": "Think of something you bought or hung up because you liked it."
+    },
+    {
+     "see": "If your religious picture has no praying person in it:",
+     "means": "It does not need one.",
+     "next": "Name the use: to pray, to teach or to thank."
+    },
+    {
+     "see": "If your ideas differ from the examples:",
+     "means": "The examples are only one way.",
+     "next": "Keep yours if you can say what the payer gets."
+    }
+   ],
+   "values": {
+    "a king: his bridge, himself on it\na monastery: the river as a path to peace\na city: the new harbor, with people of all trades\na market: a sunset over water, 30 cm wide, fits every room": "A king: his bridge, himself on it\nA monastery: the river as a path to peace\nA city: the new harbor, with people of all trades\nA market: a sunset over water, 30 cm wide, fits every room",
+    "a king: rearing, under him\na monastery: the horse that carries a holy person\na city: the horses of the fire brigade\na market: a foal in a meadow": "A king: rearing, under him\nA monastery: the horse that carries a holy person\nA city: the horses of the fire brigade\nA market: a foal in a meadow",
+    "a king: a feast on gold plates\na monastery: bread for the poor at the gate\na city: a wall picture on the grain store\na market: a loaf and a knife, so real that you smell it": "A king: a feast on gold plates\nA monastery: bread for the poor at the gate\nA city: a wall picture on the grain store\nA market: a loaf and a knife, so real that you smell it"
+   }
+  },
+  "who-is-missing": {
+   "title": "Who is missing?",
+   "materials": "paper with four columns; pencil",
+   "setup": "Your collection: {c}.",
+   "say": "Make a table, one line per work: {q}\nA tip: {h}.\nCount the named makers, the women and those from outside Europe and North America. Write “not known” where it is not said.\nFind the largest gap. Give two possible reasons: one from when the works were made, one from when they were collected. Which could you check, and where?\nWrite one wall sentence: what this collection does not show.",
+   "watch": [
+    {
+     "see": "If you guess from a name whether somebody is a woman:",
+     "means": "Names can mislead.",
+     "next": "Write “not known” or look it up."
+    },
+    {
+     "see": "If you decide that the missing people made nothing:",
+     "means": "What was not kept cannot be seen.",
+     "next": "Think of cloth, songs, wood, food and dance."
+    },
+    {
+     "see": "If you blame only the museum:",
+     "means": "Part of the gap is older.",
+     "next": "Separate “not allowed to learn,” “not bought” and “not shown.”"
+    },
+    {
+     "see": "If you count and then stop:",
+     "means": "The numbers raise the question.",
+     "next": "Write one possible reason for each large gap."
+    }
+   ],
+   "safety": "Look at statues from the sidewalk. Type no name or address of your own into a website."
+  }
+ },
+ "lines": {
+  "sort": "Whose money and wishes stand behind this work? Tap one. Then tap the check mark.",
+  "sort.court": "One ruler’s household pays and is served.",
+  "sort.faith": "A temple, church or other religious house pays for its own use.",
+  "sort.state": "Public money pays for something that is meant for the public.",
+  "sort.market": "Many buyers decide, each with a small purchase.",
+  "sort.r1": "The Mughal emperor keeps a workshop in his household.",
+  "sort.r2": "Their guild serves the palace.",
+  "sort.r3": "The examiner and employer is the ruler himself.",
+  "sort.r4": "Sofonisba Anguissola had such a post beside the queen of Spain.",
+  "sort.r5": "Pay in kind and rooms belong to a post in a household.",
+  "sort.r6": "The splendor serves the prince at his own table.",
+  "sort.r7": "The content is prayer, but the prince pays and owns it.",
+  "sort.r8": "Workshop, cloth and rule all belong to the ruler.",
+  "sort.r9": "The monastery orders it for its own services.",
+  "sort.r10": "The money is given to the holy place and stays there.",
+  "sort.r11": "She orders for her convent and knows what it needs.",
+  "sort.r12": "Many give, but the temple community orders one thing for its own feast.",
+  "sort.r13": "The house of prayer is built and adorned for those who pray in it.",
+  "sort.r14": "They were made for the use of the monastery.",
+  "sort.r15": "It honors the scroll that the community reads from.",
+  "sort.r16": "The church as an institution outlives every single patron.",
+  "sort.r17": "So it began in Mexico in the 1920s, with public money.",
+  "sort.r18": "That was the Federal Art Project in the United States from 1935 on.",
+  "sort.r19": "The city pays, and all who come to court will see them.",
+  "sort.r20": "Public money brings a public debate.",
+  "sort.r21": "An office orders them for everybody’s good.",
+  "sort.r22": "The rule and the money come from the public side.",
+  "sort.r23": "The scene is holy, but a public office orders it.",
+  "sort.r24": "It is bought for the public collection.",
+  "sort.r25": "Cheap prints live from many buyers.",
+  "sort.r26": "Too few buyers, no more prints.",
+  "sort.r27": "The seller offers something for every taste.",
+  "sort.r28": "The subject is holy, but each household decides whether to buy.",
+  "sort.r29": "Many small payments carry her, not one patron.",
+  "sort.r30": "He reports what buyers want this year.",
+  "sort.r31": "Passing buyers shape what he makes.",
+  "sort.r32": "Rival buyers set the price, not an agreement in advance.",
+  "effect.i1": "Why could this book be made at a court, and hardly in a market? Tap one. Then tap the check mark.",
+  "effect.i1.why": "No buyer at a stall waits fifteen years. A treasury can.",
+  "effect.i2": "What does working as a team do to a picture? Tap one. Then tap the check mark.",
+  "effect.i2.why": "The court noted such shares at times: names stand in the margin.",
+  "effect.i3": "Why are prints from Edo small and many? Tap one. Then tap the check mark.",
+  "effect.i3.why": "Low price and large numbers go together. The size fits the block and the home.",
+  "effect.i4": "Who did what? Tap one. Then tap the check mark.",
+  "effect.i4.why": "The publisher took the risk and paid. Without the carver there would be no line at all.",
+  "effect.i5": "What does this rule explain? Tap one. Then tap the check mark.",
+  "effect.i5.why": "The door to one kind of painting was shut. She was outstanding at what was left.",
+  "effect.i6": "What went wrong with this portrait? Tap one. Then tap the check mark.",
+  "effect.i6.why": "Her post was that of a lady of the queen, not of a painter. Records did not list her work.",
+  "effect.i7": "What did this system change? Tap one. Then tap the check mark.",
+  "effect.i7.why": "A wage in place of single sales opened the field. Some of its art centers were still segregated.",
+  "effect.i8": "What is the weak step? Tap one. Then tap the check mark.",
+  "effect.i8.why": "Most people then lived from farming. A collection shows who paid.",
+  "effect.i9": "Why do we know the palace better than the hut? Tap one. Then tap the check mark.",
+  "effect.i9.why": "Material and care decide what reaches us.",
+  "effect.i10": "What happened to many statues of bronze? Tap one. Then tap the check mark.",
+  "effect.i10.why": "A costly material makes a work splendid and puts it in danger.",
+  "effect.i11": "Where does “who paid” stop explaining? Tap one. Then tap the check mark.",
+  "effect.i11.why": "The system sets the frame. What a person does in it is not fixed.",
+  "effect.i12": "Why did this mural look different from a palace ceiling? Tap one. Then tap the check mark.",
+  "effect.i12.why": "The place and the public asked for large, plain scenes.",
+  "effect.i13": "What did the state not control here? Tap one. Then tap the check mark.",
+  "effect.i13.why": "Same payer, same program, opposite views.",
+  "effect.i14": "What does the change of buyers explain? Tap one. Then tap the check mark.",
+  "effect.i14.why": "What hangs over a table differs from what stands behind an altar.",
+  "effect.i15": "What does the size of the works tell us? Tap one. Then tap the check mark.",
+  "effect.i15.why": "A page for one reader can cost as much as a wall.",
+  "effect.i16": "Why did rich bankers pay for chapels? Tap one. Then tap the check mark.",
+  "effect.i16.why": "Motives can be mixed: faith, duty, fame and power.",
+  "effect.i17": "What does a post at court give, and what does it take? Tap one. Then tap the check mark.",
+  "effect.i17.why": "In a market it is the other way round: free to choose, and never safe.",
+  "effect.i18": "Which question helps most? Tap one. Then tap the check mark.",
+  "effect.i18.why": "Guilds, academies and families held the door. Later buyers for museums passed over many who had come through.",
+  "effect.i19": "How did some women get in all the same? Tap one. Then tap the check mark.",
+  "effect.i19.why": "Artemisia Gentileschi learned from her father. Outside such a family the way was much harder. Sofonisba Anguissola is one who found it.",
+  "effect.i20": "What does this order tell about the state as patron? Tap one. Then tap the check mark.",
+  "effect.i20.why": "A duke would have asked nobody. The public asks for reasons.",
+  "effect.i21": "What is lost and what is won? Tap one. Then tap the check mark.",
+  "effect.i21.why": "Many small patrons have wishes too. They simply leave when they are bored.",
+  "effect.i22": "What is wrong with this rule? Tap one. Then tap the check mark.",
+  "effect.i22.why": "One counterexample breaks an “always”. The Sistine ceiling is one.",
+  "effect.i23": "What does the material tell about the system? Tap one. Then tap the check mark.",
+  "effect.i23.why": "A ruler who controls a material controls a language of honor.",
+  "effect.i24": "Why do these artists have no names? Tap one. Then tap the check mark.",
+  "effect.i24.why": "The system kept what it needed to know.",
+  "effect.i25": "Which find would speak against “the market made art cheap and bad”? Tap one. Then tap the check mark.",
+  "effect.i25.why": "The claim is about the market. So the counterexample must come from the market.",
+  "effect.i26": "What changed when the payer changed? Tap one. Then tap the check mark.",
+  "effect.i26.why": "The hands were trained alike. The buyers were others.",
+  "effect.i27": "How can a system help new ideas along? Tap one. Then tap the check mark.",
+  "effect.i27.why": "Oil paint could do it. The wish of the buyers and the skill of the painters pushed each other on.",
+  "effect.i28": "What does a gift to a museum tell us? Tap one. Then tap the check mark.",
+  "effect.i28.why": "The gift is of use to all. It also tells later visitors what Mr. H. thought was worth keeping.",
+  "effect.i29": "Which sentence is the most careful? Tap one. Then tap the check mark.",
+  "effect.i29.why": "It names one feature and says how sure it is.",
+  "effect.i30": "Why compare two systems at the same time and place? Tap one. Then tap the check mark.",
+  "effect.i30.why": "If time and place are the same, they cannot be the reason. It is like a fair test."
+ }
+}

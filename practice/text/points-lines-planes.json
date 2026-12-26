@@ -1,0 +1,292 @@
+{
+ "title": "Points, lines and planes",
+ "intro": "You are learning the three words that geometry starts with. You find out how points, lines and flat surfaces can lie.",
+ "errors": {
+  "thinks-lines-meet-because-they-cross-in-the-picture": {
+   "means": "The lines cross in a flat drawing, but perhaps not in space.",
+   "next": "Name the meeting point and check that it lies on both."
+  },
+  "takes-never-meeting-for-parallel": {
+   "means": "Never meeting means parallel only in one plane.",
+   "next": "Check whether they run in the same direction."
+  },
+  "overlooks-a-shared-surface": {
+   "means": "A plane can cut through the box, which makes it hard to see.",
+   "next": "Lay a sheet of paper on both lines."
+  },
+  "takes-an-example-for-a-rule": {
+   "means": "One case fits, but others do not.",
+   "next": "Look for a case that fails, in a room or a box."
+  },
+  "does-not-see-that-it-is-fixed": {
+   "means": "There is only one way this can turn out.",
+   "next": "Try to build the other case."
+  },
+  "does-not-find-the-example": {
+   "means": "One picture may not show the case that works.",
+   "next": "Use pencils and a sheet as lines and a plane."
+  },
+  "thinks-a-line-has-one-name": {
+   "means": "Any two points of a line can name it.",
+   "next": "List the points that lie on it."
+  },
+  "mixes-up-line-ray-and-segment": {
+   "means": "The three look alike on paper.",
+   "next": "Count the ends: none, one or two."
+  },
+  "counts-the-outside-only": {
+   "means": "You may have counted the outline only.",
+   "next": "Join each point with every other one."
+  },
+  "counts-each-line-twice": {
+   "means": "You counted some of them twice. The same points in another order give nothing new.",
+   "next": "Write down each set of points once, and cross out the doubles."
+  },
+  "mixes-up-line-and-plane": {
+   "means": "Straight and flat are not the same.",
+   "next": "Ask whether you can lay a sheet on it, or only a string."
+  },
+  "does-not-picture-it": {
+   "means": "The shape of this is hard to see without a model.",
+   "next": "Build it with a box, a sheet and two pencils."
+  },
+  "mixes-up-rocking-and-leaning": {
+   "means": "Rocking and leaning both feel unsteady, but they differ.",
+   "next": "Check whether each leg touches the floor."
+  },
+  "claims-too-much": {
+   "means": "Three legs stop the rocking, but they do not stop a fall.",
+   "next": "Read what the rule says about falling."
+  },
+  "mixes-up-two-planes-and-three": {
+   "means": "Two planes that meet share a whole line. A third plane may cut that line in one point, or go through it.",
+   "next": "Take two of them first. Then add the third, if there is one."
+  },
+  "does-not-see-the-circle": {
+   "means": "Those words lead around in a circle.",
+   "next": "Explain one word without using the others."
+  },
+  "takes-undefined-for-unknown": {
+   "means": "In daily life “undefined” often means unknown.",
+   "next": "Read it here as “used without a definition.”"
+  },
+  "takes-the-drawing-for-the-thing": {
+   "means": "The drawing has edges, width and an end. The real thing does not.",
+   "next": "Ask what would go on beyond the paper."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you named is right.",
+   "next": "Test it with a bridge and a road."
+  },
+  "forgets-the-condition": {
+   "means": "It matters whether the points are on one line.",
+   "next": "Read the first sentence again."
+  },
+  "thinks-a-line-has-a-middle": {
+   "means": "Only a segment has a middle.",
+   "next": "Ask where the two ends would be."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or one of the groups is not clear yet.",
+   "next": "Say your reason aloud before you tap."
+  }
+ },
+ "tasks": {
+  "two-lines-of-a-box": {
+   "title": "Two lines of a box",
+   "about": "This checks that you can tell whether two lines meet, are parallel or are skew."
+  },
+  "always-sometimes-never": {
+   "title": "Always or never?",
+   "about": "This checks that you can judge how often a claim is true."
+  },
+  "doors-stools-and-names": {
+   "title": "Doors, stools and names",
+   "about": "This checks that you can use the rules on things around you."
+  },
+  "pencils-and-paper": {
+   "title": "Pencils and paper",
+   "materials": "pencils, cardboard or thin books, and paper",
+   "setup": "You have {x}. They stand for lines or planes that go on without end.",
+   "say": "Build every way in which they can lie:\n{y}\nDraw each way in a few strokes and write its name under it.\nThen answer: {q}\nCompare with this:\n{r}\nFind each way once in the room you are in.\nWrite one sentence about what your model shows wrongly. What do cardboard and pencils have that planes and lines do not?",
+   "watch": [
+    {
+     "see": "If one way is missing:",
+     "means": "It is usually the one that needs space, not a table.",
+     "next": "Lift one piece off the table."
+    },
+    {
+     "see": "If you called skew pencils parallel:",
+     "means": "They never meet, but they point in different directions.",
+     "next": "Look at them from above."
+    },
+    {
+     "see": "If you noticed that the cardboard ends:",
+     "means": "Right, that is where the model is wrong.",
+     "next": "Let your hand go on in the same direction."
+    },
+    {
+     "see": "If your drawing does not show which piece is in front:",
+     "means": "The hidden line needs a break.",
+     "next": "Leave a small gap where one passes behind."
+    }
+   ],
+   "safety": "To cut a slot, sit at a table and use blunt scissors. Or lean the sheets together without cutting.",
+   "values": {
+    "parallel, or meeting in a line (cut a slot halfway into each and push them together)": "parallel, or meeting in a line. For that, cut a slot halfway into each and push them together.",
+    "meet, parallel, skew": "meeting, parallel and skew",
+    "the pencil beside it and parallel, piercing it in one point (show it with the tip), lying in it": "the pencil beside the sheet and parallel to it, piercing it in one point (show it with the tip), or lying in it",
+    "why is there no fourth way?": "Why is there no fourth way?",
+    "why can they not share one point only?": "Why can they not share one point only?",
+    "what if two points of the pencil touch the sheet?": "What if two points of the pencil touch the sheet?",
+    "where do you find each way in a room?": "Where do you find each way in a room?",
+    "they lie in one plane or not; in one plane they meet or are parallel": "They lie in one plane or not. In one plane they meet or are parallel.",
+    "at a corner of cardboard it looks so; but planes have no corners: go on past the edge and they share a line": "At a corner of cardboard it looks so. But planes have no corners: past the edge they share a line.",
+    "then the whole line lies in the plane": "Then the whole line lies in the plane.",
+    "all parallel, two parallel and one across, all through one line, meeting in one point, or in pairs along three parallel lines, like the two sides of a tent roof and its floor": "all parallel\ntwo parallel and one across\nall through one line\nmeeting in one point\nmeeting in pairs along three parallel lines, like the two sides of a tent roof and its floor",
+    "shelves; shelves and a wall; pages of a book; a corner; the last way is rare in a room: a tent or a roof has it": "Shelves; shelves and a wall; pages of a book; a corner. The last way is rare in a room: a tent or a roof has it."
+   }
+  }
+ },
+ "lines": {
+  "box": "A box has the corners A, B, C, D, going around the top. Right below them are E, F, G, H. Draw it if you like. How do these two lines lie? Tap one. Then tap the check mark.",
+  "box.m": "These two lines meet.",
+  "box.p": "These two lines are parallel.",
+  "box.s": "These two lines are skew: they never meet and are not parallel.",
+  "box.r1": "Both go through the corner A.",
+  "box.r2": "Both go through the corner B.",
+  "box.r3": "Both go through the corner E.",
+  "box.r4": "Both go through the corner A.",
+  "box.r5": "Both go through the corner D.",
+  "box.r6": "Both go through the corner G.",
+  "box.r7": "Both go through the corner F.",
+  "box.r8": "They are the two diagonals of the face DAEH and cross in its middle.",
+  "box.r9": "They are the two diagonals of the face CDHG and cross in its middle.",
+  "box.r10": "They are the two diagonals of the face ABCD and cross in its middle.",
+  "box.r11": "They are the two diagonals of the face ABFE and cross in its middle.",
+  "box.r12": "They are the two diagonals of the face EFGH and cross in its middle.",
+  "box.r13": "They are the two diagonals of the face BCGF and cross in its middle.",
+  "box.r14": "Both go through the corner A.",
+  "box.r15": "They run in the same direction, and one flat surface holds both.",
+  "box.r16": "They run in the same direction, and one flat surface holds both.",
+  "box.r17": "They run in the same direction, and one flat surface holds both.",
+  "box.r18": "They run in the same direction, and one flat surface holds both.",
+  "box.r19": "They run in the same direction, and one flat surface holds both.",
+  "box.r20": "They run in the same direction, and one flat surface holds both.",
+  "box.r21": "They run in the same direction, and one flat surface holds both.",
+  "box.r22": "They run in the same direction, and one flat surface holds both.",
+  "box.r23": "They run in the same direction, and one flat surface holds both.",
+  "box.r24": "They run in the same direction, and one flat surface holds both.",
+  "box.r25": "They run in the same direction, and one flat surface holds both.",
+  "box.r26": "They run in the same direction, and one flat surface holds both.",
+  "box.r27": "They run in the same direction, and one flat surface holds both.",
+  "box.r28": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r29": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r30": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r31": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r32": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r33": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r34": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r35": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r36": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r37": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r38": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r39": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r40": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r41": "They run in different directions and never meet. No flat surface holds both.",
+  "claim": "Think of points, lines and planes in space. How often is this true? Tap one. Then tap the check mark.",
+  "claim.a": "This is always true.",
+  "claim.s": "This is true sometimes.",
+  "claim.n": "This is never true.",
+  "claim.r1": "Two points fix a line. A second line through both would be the same one.",
+  "claim.r2": "That is why a stool with three legs does not rock.",
+  "claim.r3": "Think of two walls that meet in a corner: they share the whole upright edge.",
+  "claim.r4": "A line is straight, and a plane is flat in every direction.",
+  "claim.r5": "The meeting point and one more point on each line fix the plane.",
+  "claim.r6": "That is part of what parallel means for lines.",
+  "claim.r7": "Two points of the line and the point beside it are three points not on one line.",
+  "claim.r8": "Take the middle. You can go on like this without end.",
+  "claim.r9": "You can always lay a ruler through two points.",
+  "claim.r10": "It has no end, and even a tiny piece of it holds endlessly many points.",
+  "claim.r11": "Three marks on a ruler do, the corners of a triangle do not.",
+  "claim.r12": "The corners of a tabletop do. The tip of a pyramid and three corners of its base do not.",
+  "claim.r13": "In one plane yes. In space they can also pass each other in different directions: skew.",
+  "claim.r14": "A nail through a board does. A line can also lie in the plane or run beside it.",
+  "claim.r15": "Wall and floor do. Floor and ceiling of a room do not.",
+  "claim.r16": "Two walls in a corner and the floor do. Three pages of an open book share a whole line.",
+  "claim.r17": "Drawn on paper they do. The three edges at the corner of a box do not.",
+  "claim.r18": "The two sides of a ladder both cross a rung and are parallel. The sides of a triangle are not.",
+  "claim.r19": "They do unless they are parallel.",
+  "claim.r20": "It may hold the line, or the line may only pierce it there.",
+  "claim.r21": "Through two points goes only one line. So the two would be the same.",
+  "claim.r22": "A line goes on without end. What you measure is a segment.",
+  "claim.r23": "Beyond every point there are more. A segment has ends, a line has none.",
+  "claim.r24": "A point has no size at all. What you see is the dot that stands for it.",
+  "claim.r25": "As soon as they share one point, they share a line through it.",
+  "claim.r26": "The drawing has one, the plane has none. It goes on in every direction.",
+  "claim.r27": "With two points in the plane the whole line is in it.",
+  "claim.r28": "Lines have no width. Only pencil marks do.",
+  "claim.r29": "Skew means that no plane holds both.",
+  "claim.r30": "Parallel planes keep the same distance everywhere.",
+  "use.i1": "Which name does not fit this line? Tap one. Then tap the check mark.",
+  "use.i1.why": "Any two of its points name a line, in either order. D is not one of its points.",
+  "use.i2": "Which one has exactly one end? Tap one. Then tap the check mark.",
+  "use.i2.why": "A segment has two ends, a line none. A ray starts at a point and goes on.",
+  "use.i3": "How many lines go through two of them? Tap one. Then tap the check mark.",
+  "use.i3.why": "Each of the 4 points joins 3 others. That counts each line twice: 12 ÷ 2.",
+  "use.i4": "What does that tell you? Tap one. Then tap the check mark.",
+  "use.i4.why": "Three leg ends can always touch at once. The fourth then hangs above the floor.",
+  "use.i5": "What happens on a flat floor? Tap one. Then tap the check mark.",
+  "use.i5.why": "Three points fix a plane. That says nothing about falling over sideways.",
+  "use.i6": "What do all three have in common? Tap one. Then tap the check mark.",
+  "use.i6.why": "Two walls share an edge. The ceiling cuts it in one corner.",
+  "use.i7": "What do all pages share? Tap one. Then tap the check mark.",
+  "use.i7.why": "They all meet along the spine.",
+  "use.i8": "What does geometry do about that? Tap one. Then tap the check mark.",
+  "use.i8.why": "Every definition needs other words. Somewhere you have to start: point, line, plane.",
+  "use.i9": "What do you say? Tap one. Then tap the check mark.",
+  "use.i9.why": "A rule such as “two points fix a line” tells you how to use them.",
+  "use.i10": "How do the lines of bridge and road lie, if they run in different directions? Tap one. Then tap the check mark.",
+  "use.i10.why": "Seen from above they cross. In space they never meet, and they are not parallel.",
+  "use.i11": "Which line needs one more condition? Tap one. Then tap the check mark.",
+  "use.i11.why": "In space lines can miss each other in different directions. Line 3 does follow from line 2.",
+  "use.i12": "What does the cut show? Tap one. Then tap the check mark.",
+  "use.i12.why": "The cut is flat. It is a piece of a plane.",
+  "use.i13": "Why slanted? Tap one. Then tap the check mark.",
+  "use.i13.why": "The plane itself has no sides. The drawing shows a piece of it.",
+  "use.i14": "How many planes hold P and at least two of the other three? A, B, C are not on one line. Tap one. Then tap the check mark.",
+  "use.i14.why": "P with A and B, P with B and C, P with A and C: the sides of a pyramid.",
+  "use.i15": "What do you know about them? Tap one. Then tap the check mark.",
+  "use.i15.why": "A plane that holds two points holds their whole line.",
+  "use.i16": "How many planes hold all three? Tap one. Then tap the check mark.",
+  "use.i16.why": "A plane can turn around a line, like a door around its hinges.",
+  "use.i17": "Why does the lock hold the door still? Tap one. Then tap the check mark.",
+  "use.i17.why": "With the hinges alone the door can turn around the line through them.",
+  "use.i18": "How many different lines go through two of them? Tap one. Then tap the check mark.",
+  "use.i18.why": "Every pair gives the same line.",
+  "use.i19": "Which part shows a segment, not a line? Tap one. Then tap the check mark.",
+  "use.i19.why": "The fold ends at the edges of the sheet. The line would go on.",
+  "use.i20": "What is it called? Tap one. Then tap the check mark.",
+  "use.i20.why": "Lines have no ends and no middle. The shared point is where they cross.",
+  "use.i21": "Are they the same? Tap one. Then tap the check mark.",
+  "use.i21.why": "Ray AB starts at A, ray BA at B. For the line the order does not count.",
+  "use.i22": "Do the lines meet? Tap one. Then tap the check mark.",
+  "use.i22.why": "A line goes on past the edge of the paper.",
+  "use.i23": "Can three of them be on one line? Tap one. Then tap the check mark.",
+  "use.i23.why": "A line and a point beside it always lie in one plane.",
+  "use.i24": "How many points do the ray and the wall share? Tap one. Then tap the check mark.",
+  "use.i24.why": "The whole line would hit the wall behind the start, but the ray goes one way only.",
+  "use.i25": "How do the two cut lines lie? Tap one. Then tap the check mark.",
+  "use.i25.why": "Both lie in the wall. They never meet, since floor and shelf never meet.",
+  "use.i26": "How many planes go through three of them? Tap one. Then tap the check mark.",
+  "use.i26.why": "Leave out one point at a time: ABC, ABD, ACD and BCD. The number 6 counts the lines.",
+  "use.i27": "What do they make together? Tap one. Then tap the check mark.",
+  "use.i27.why": "One goes on without end one way, the other goes on the other way.",
+  "use.i28": "How long is segment BC? Tap one. Then tap the check mark.",
+  "use.i28.why": "AB and BC together make AC: 8 − 3 = 5.",
+  "use.i29": "Can they cross a second time farther on? Tap one. Then tap the check mark.",
+  "use.i29.why": "With two shared points they would be the same line.",
+  "use.i30": "What does that tell you? Tap one. Then tap the check mark.",
+  "use.i30.why": "In a plane, the line through two of its points lies in it all the way."
+ }
+}

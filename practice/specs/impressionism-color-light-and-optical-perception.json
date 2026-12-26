@@ -1,0 +1,896 @@
+{
+ "topic": "impressionism-color-light-and-optical-perception",
+ "learner": "self",
+ "understand": {
+  "light": "a thing has no single color in a picture from life: sun, sky, clouds and neighbors change what reaches the eye",
+  "shadow": "outdoors the blue sky still lights a shadow when the sun does not; so on snow or white cloth a shadow looks bluish; on a warm-colored ground it is darker and less warm, not simply blue",
+  "eye": "neighboring colors change each other: orange beside blue looks stronger (contrast); from afar small dabs run together (optical mixing)",
+  "limit": "optical mixing gives an average, not extra brightness; the Impressionists mostly worked with contrast and lightly mixed strokes, and mixed on the palette too; a strict system of dots came with Seurat",
+  "clock": "outdoor light changes within minutes: so quick strokes, wet paint into wet, several canvases in turn",
+  "tools": "paint in tin tubes (patent 1841), light grounds, portable easels made it easier; black was used little, Manet kept it",
+  "method": "Monet’s Haystacks, 25 canvases in 1890 to 1891, begun outdoors and finished in the studio"
+ },
+ "can": {
+  "reason": {
+   "claim": "recognize",
+   "does": "tells whether light, eye and paint, or time explains a choice"
+  },
+  "predict": {
+   "claim": "explain",
+   "does": "predicts how a color will look and says why; checks claims"
+  },
+  "shadow": {
+   "claim": "produce",
+   "does": "looks at a shadow at two times and mixes or names its colors"
+  },
+  "stripes": {
+   "claim": "transfer",
+   "does": "tries out contrast and mixing by distance"
+  }
+ },
+ "errors": {
+  "light-for-eye": {
+   "looks": "takes an effect of the eye for one of the light",
+   "suggests": "both change the color one sees",
+   "next": "ask: would a camera’s light meter show it too, or does it come from the neighbor or the distance?"
+  },
+  "clock-for-light": {
+   "looks": "takes hurry for color, or color for hurry",
+   "suggests": "fast light brings both about",
+   "next": "ask: is it about which color, or about how much time there is?"
+  },
+  "shadow-is-black": {
+   "looks": "thinks that a shadow is only darker or black",
+   "suggests": "one speaks of black shadows",
+   "next": "which light still reaches the shadow?"
+  },
+  "mixing-makes-brighter": {
+   "looks": "thinks that dots side by side add up to more light",
+   "suggests": "the pictures look bright",
+   "next": "an average cannot be brighter than its brightest part"
+  },
+  "one-true-color": {
+   "looks": "thinks that a thing has one true color everywhere",
+   "suggests": "we call the leaf green",
+   "next": "hold the leaf against the sky, then under a lamp"
+  },
+  "could-not-finish": {
+   "looks": "takes the open strokes for lack of skill or time",
+   "suggests": "the picture looks like a sketch",
+   "next": "what would be lost if it were smooth?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the case shows",
+   "suggests": "a guess fills a gap",
+   "next": "stay with what is told"
+  }
+ },
+ "tasks": [
+  {
+   "id": "light-eye-or-clock",
+   "can": "reason",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "reason",
+    "groups": {
+     "light": "the light on the scene",
+     "eye": "how paint and eye work together",
+     "clock": "time is short"
+    },
+    "items": [
+     {
+      "t": "The shadow of the tree on the snow is painted pale blue.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "In the evening the white wall is painted rose and orange.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The same haystack is gold on one canvas and violet-gray on another.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Green spots lie on the white dress of the woman under the tree.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Under a gray sky the shadows have soft edges and are hardly there.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The river is painted with strokes of sky color and house color.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The chin above the yellow scarf is painted a little yellow.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The cathedral front looks blue in the early morning. The sun is still behind it.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Fog turns the far bridge pale and nearly without color.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Indoors by lamplight the tablecloth is painted yellowish.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "At noon the shadows are short and lie close to the feet.",
+      "g": "light",
+      "e": {
+       "eye": "light-for-eye",
+       "clock": "clock-for-light"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A small orange boat is set into blue water, and it seems to glow.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "From up close one sees dabs, from five meters a field of poppies.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The gray road looks a little green beside the red wall.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The painter lays red next to green to make the red burn.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The same gray patch looks light on black and dark on white.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The canvas has a pale ground, so that thin paint above it shines.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Thin blue and yellow stripes look greenish from the far end of the room.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The sun is as light as the clouds round it. It stands out by its color alone.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Instead of mixing in black she darkens the green with a little red.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The wall seems to flicker, for short strokes of two colors alternate.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Thick ridges of paint catch the lamp of the museum.",
+      "g": "eye",
+      "e": {
+       "light": "light-for-eye",
+       "clock": "could-not-finish"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "He has seven canvases beside him and changes every half hour.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "She does not wait for the paint to dry and strokes wet into wet.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The people in the street will not stand still, so each gets one comma of paint.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "He comes back the next day at the same hour.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Clouds are coming, so she skips the outline and begins with the large patches.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "He is glad of ready-made paint in tubes: open, squeeze, begin.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The train will leave in ten minutes, so the steam is painted before the roof.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A small canvas is chosen for the sunset.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "He stops in mid-work, for his few minutes of this light are over.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The poplars are up for sale before he is done. He buys them, paints on and sells them again.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The wind keeps moving the leaves, so each gets a dab and no veins.",
+      "g": "clock",
+      "e": {
+       "light": "clock-for-light",
+       "eye": "clock-for-light"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-will-it-look-like",
+   "can": "predict",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "predict",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Clear winter noon. Fresh snow lies in the sun. A post throws a shadow on it.",
+      "a": "Bluish, since the sky still lights it",
+      "no": {
+       "Black, since no light gets there": "shadow-is-black",
+       "White, since snow is always white": "one-true-color"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The same snow and the same post, under thick, even clouds.",
+      "a": "Hardly any shadow, and grayish",
+      "no": {
+       "A blue one, for shadows on snow are blue": "shadow-is-black",
+       "A black one, for there is no sun at all": "shadow-is-black"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Clear noon again. The post now stands on orange sand.",
+      "a": "Darker and less orange, but not plain blue",
+      "no": {
+       "As blue as the shadow on the snow, or bluer": "shadow-is-black",
+       "Exactly the same orange as the sunny sand": "one-true-color"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A book says: “Impressionist shadows are always blue.”",
+      "a": "It depends on sky, ground and neighbors.",
+      "no": {
+       "They are always violet, which is not the same.": "one-true-color",
+       "Impressionists never painted any shadows.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two orange boats of the same paint. One lies on blue water, the other on yellow-orange sand.",
+      "a": "The one on the blue water",
+      "no": {
+       "The one on the sand, for like helps like": "light-for-eye",
+       "Both alike, since the paint is the same": "one-true-color"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You paint thin yellow and blue stripes side by side. From far away you see one single color.",
+      "a": "No, about halfway between the two",
+      "no": {
+       "Yes, for two colors give twice the light": "mixing-makes-brighter",
+       "Yes, brighter than the yellow stripes alone": "mixing-makes-brighter"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Many Impressionist pictures look lively, although the dabs do not add up to more light.",
+      "a": "Flicker, contrast, and pure bits of color",
+      "no": {
+       "More light than there was in the scene itself": "mixing-makes-brighter",
+       "A smoother surface than with mixed paint": "could-not-finish"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“From afar the dabs blend. So the Impressionists never mixed paint on the palette.”",
+      "a": "One can do both, and they did.",
+      "no": {
+       "Dabs can blend only when they are still wet.": "goes-too-far",
+       "Paint from tubes can no longer be mixed.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Monet, Impression, Sunrise: an orange disk in a gray-blue sky. In a black-and-white photo the disk almost vanishes.",
+      "a": "It differs from the sky in color, hardly in lightness.",
+      "no": {
+       "It is painted much brighter than all the rest of the picture.": "mixing-makes-brighter",
+       "It was painted with a metal that gives off light.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You think that a red spot and a green spot are equally light.",
+      "a": "Turn a photo of them into black and white",
+      "no": {
+       "Look at them for a longer time": "light-for-eye",
+       "Ask which of the two is prettier": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The stacks hardly change. Snow, evening, mist, noon change.",
+      "a": "To show what the light does to one thing",
+      "no": {
+       "To show 25 different farms in one county": "goes-too-far",
+       "To practice until one of them came out right": "could-not-finish"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Monet wrote that he worked terribly slowly. He began outdoors and changed canvases as the light changed. Then he worked on all of them side by side in the studio.",
+      "a": "No, the look of speed took months.",
+      "no": {
+       "Yes, each was finished in one short sitting.": "could-not-finish",
+       "No, he never took them out of the studio.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Before 1841 painters kept oil paint in pig bladders. These leaked and dried out. Then came the tube with a cap.",
+      "a": "Taking many colors outdoors became easy.",
+      "no": {
+       "Painting outdoors became possible for the first time.": "goes-too-far",
+       "Colors became brighter than the sun.": "mixing-makes-brighter"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Tubes were sold from the 1840s on. Many who used them painted smoothly and in the studio.",
+      "a": "It helped, but it was not enough alone.",
+      "no": {
+       "Yes, for whoever has tubes paints with dabs.": "goes-too-far",
+       "No, it had nothing to do with it at all.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One lemon lies by the window in the morning and under a candle in the evening.",
+      "a": "The light on it has another color.",
+      "no": {
+       "The lemon has ripened over the day.": "one-true-color",
+       "The eye sees no yellow in the evening.": "light-for-eye"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You ask ten people which color shadows on snow have. Most say gray.",
+      "a": "The brain corrects, and the name comes first.",
+      "no": {
+       "Only painters have eyes that can see blue.": "goes-too-far",
+       "The shadows turn blue only in photographs.": "shadow-is-black"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You look through a pea-sized hole at a white wall in the shade. It suddenly looks blue-gray.",
+      "a": "It cuts out the neighbors that sway the eye.",
+      "no": {
+       "It makes the wall itself colder and darker.": "light-for-eye",
+       "It works like a lens and mixes in blue.": "light-for-eye"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1874: “Wallpaper in its first stage is more finished than that seascape!”",
+      "a": "That an open surface can be the aim",
+      "no": {
+       "That the painter had run out of paint": "could-not-finish",
+       "That wallpaper is made by machines": "goes-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You smooth out all the strokes in a picture of sunlit water with a soft brush.",
+      "a": "The glitter",
+      "no": {
+       "The size of the picture": "goes-too-far",
+       "Nothing, it would only be finished at last": "could-not-finish"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You need the shady side of a bush.",
+      "a": "With some red or dark blue mixed in",
+      "no": {
+       "With white, until it looks cool": "goes-too-far",
+       "Not at all: without black nothing gets dark": "shadow-is-black"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Renoir is said to have called black the queen of colors. Manet used it all his life for coats, hats and ribbons.",
+      "a": "No, “they used it little” is as far as one can go.",
+      "no": {
+       "Yes, all of them threw it away in 1874 and never bought any again.": "goes-too-far",
+       "No, all of them used it as much as the painters before them.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Pictures of snow by Monet, Sisley and Pissarro show rose, yellow, blue and violet.",
+      "a": "White takes on the color of the light.",
+      "no": {
+       "Snow was dirtier in those days.": "one-true-color",
+       "White paint was too dear for them.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Two gray squares are cut from one sheet. One lies on red paper, the other on green paper.",
+      "a": "They seem to differ, though they are the same.",
+      "no": {
+       "The paper rubs off its color onto them.": "light-for-eye",
+       "They look alike, since they are the same.": "one-true-color"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "At sunset the sunlight has a long way through the air.",
+      "a": "On the way much of the blue is scattered out.",
+      "no": {
+       "The sun itself becomes redder every evening.": "goes-too-far",
+       "The ground sends up its warmth as red light.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You want to know whether morning light and evening light give a cup different colors.",
+      "a": "Same cup, same place, two times of day",
+      "no": {
+       "Two cups, two places, the same time": "light-for-eye",
+       "Same cup, two places, two times of day": "clock-for-light"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In 1839 the chemist Chevreul, who worked for a tapestry workshop, described how neighboring threads change each other’s look.",
+      "a": "A reason for what weavers and painters had seen",
+      "no": {
+       "A new dye that made all tapestries brighter": "mixing-makes-brighter",
+       "A law that all painters had to follow": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Chevreul’s book came out in 1839. Monet painted in the 1870s.",
+      "a": "That he could have known of it, not that he used it",
+      "no": {
+       "That he had learned it by heart": "goes-too-far",
+       "That he cannot have known of it at all": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cloud shadow moves across a field. You have a small canvas and ten minutes.",
+      "a": "The large patches: sky, light field, dark field",
+      "no": {
+       "The outlines of the fence, with a ruler": "clock-for-light",
+       "The nearest flower, with every petal": "clock-for-light"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In the picture they are just three blue-gray dabs.",
+      "a": "From far away you would not see more.",
+      "no": {
+       "The painter had never seen a window up close.": "could-not-finish",
+       "The house had no real windows, only paint.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You are to explain to a friend what these painters looked for.",
+      "a": "“How it looks now, in this light”",
+      "no": {
+       "“What it really is, at all times”": "one-true-color",
+       "“How to be done as soon as possible”": "could-not-finish"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-shadow-two-times",
+   "can": "shadow",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "in the late morning",
+      "b": "an hour before sunset",
+      "o": "a cup"
+     },
+     {
+      "a": "by daylight at the window",
+      "b": "in the evening under a lamp",
+      "o": "an egg, or a crumpled ball of white paper"
+     },
+     {
+      "a": "under a clear sky",
+      "b": "on a cloudy day",
+      "o": "a small box"
+     }
+    ]
+   },
+   "materials": "white paper; {o}; colored pencils, crayons or a box of watercolors; a second paper with a pea-sized hole",
+   "setup": "put {o} on the white paper near a window, so that it throws a shadow. Time 1: {a}. Time 2: {b}",
+   "ask": "time 1: guess first which color the shadow will have, and write it down | now look through the hole at the shadow only, then at the white paper only; which one is warmer, which one cooler? | color a patch for the lit paper, one for the shadow, one for the edge between them; no black and no gray pencil | mark the place of the paper, and do the same at time 2 | lay both sheets side by side: what has changed, though thing and paper are the same? | was your guess a color that you saw, or one that you knew?",
+   "watch": [
+    {
+     "see": "sees only gray",
+     "means": "the brain corrects",
+     "next": "compare through the hole with a pure gray, for example a pencil mark"
+    },
+    {
+     "see": "the patches are far too strong",
+     "means": "the differences are small",
+     "next": "use the lightest pressure; what counts is warmer or cooler"
+    },
+    {
+     "see": "the shadow is not bluish",
+     "means": "then another light has reached it, for example from a colored wall",
+     "next": "look for the thing that colors it: that is the find"
+    },
+    {
+     "see": "has only a lamp",
+     "means": "then the shadow gets light from the room",
+     "next": "switch on a second lamp and see how the shadow changes"
+    }
+   ],
+   "safety": "never look at the sun, not even when it is low, and not through the hole either: look only at the paper"
+  },
+  {
+   "id": "stripes-near-and-far",
+   "can": "stripes",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "blue and yellow",
+      "n": "orange",
+      "m": "blue"
+     },
+     {
+      "c": "red and blue",
+      "n": "red",
+      "m": "green"
+     },
+     {
+      "c": "red and yellow",
+      "n": "violet",
+      "m": "yellow"
+     }
+    ]
+   },
+   "materials": "white paper, felt pens or colored pencils, ruler, scissors, tape, a gray strip of paper",
+   "setup": "test 1 mixes by distance: {c}. Test 2 is about neighbors: {n} next to {m}",
+   "ask": "test 1: rule thin stripes, 2 millimeters wide, in turn {c}, over a patch as large as a playing card; guess what you will see from far away, and whether it will be brighter than the lighter stripe | tape it to the wall, walk backward with a free way behind you, and stop where the stripes run together; measure the distance | does the guess hold? the eye makes an average | test 2: color a {n} square and cut it in two; lay one half on a {m} patch, the other on a patch close to its own color; which one glows more? | lay the gray strip across both patches: is it still the same gray? | which of the two effects would you use for a field in the sun, and which for a tiny boat?",
+   "watch": [
+    {
+     "see": "the stripes never run together",
+     "means": "they are too wide",
+     "next": "make them thinner, go farther back or half close your eyes"
+    },
+    {
+     "see": "the mixed color looks dull",
+     "means": "that is right: an average is not extra light",
+     "next": "compare it with the lighter stripe up close"
+    },
+    {
+     "see": "the gray looks the same on both",
+     "means": "the patches are too pale",
+     "next": "make them stronger and leave no white edge"
+    },
+    {
+     "see": "thinks that the paint has changed",
+     "means": "it is the eye",
+     "next": "lay both halves next to each other again"
+    }
+   ],
+   "safety": "cut away from your hand; look behind you before you step back"
+  }
+ ],
+ "left_out": {
+  "who, when, shows, aims of the later painters": "impressionism-and-post-impressionism",
+  "Seurat’s system in detail": "the page on Pointillism",
+  "how the eye’s cells work": "the biology of vision",
+  "painting with oil colors": "some pigments and solvents harm; pencils and watercolors do"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Impressionism",
+  "https://en.wikipedia.org/wiki/Haystacks_(Monet_series)",
+  "https://en.wikipedia.org/wiki/Rouen_Cathedral_(Monet_series)",
+  "https://en.wikipedia.org/wiki/Divisionism",
+  "http://www.webexhibits.org/colorart/monet.html",
+  "https://en.wikipedia.org/wiki/Michel_Eug%C3%A8ne_Chevreul",
+  "https://en.wikipedia.org/wiki/Poplars_(Monet_series)"
+ ],
+ "lines": {
+  "reason": "which reason is behind it?",
+  "reason.light": "The scene itself receives other light.",
+  "reason.eye": "It happens between the paint and the person who looks.",
+  "reason.clock": "The moment passes, and the work must keep up.",
+  "reason.r1": "The sun does not reach it, but the blue sky does.",
+  "reason.r2": "Low sun has lost much of its blue on the long way through the air.",
+  "reason.r3": "Sun one day, mist the other: other light, other colors.",
+  "reason.r4": "Light comes through leaves and bounces off grass, and it tints the cloth.",
+  "reason.r5": "Clouds send light from all sides.",
+  "reason.r6": "Water mirrors what stands round it.",
+  "reason.r7": "The scarf throws its own light up onto the skin.",
+  "reason.r8": "Only the light of the sky falls on the front.",
+  "reason.r9": "The drops scatter light between us and the bridge.",
+  "reason.r10": "A lamp gives warmer light than the sky.",
+  "reason.r11": "The sun stands high.",
+  "reason.r12": "Orange and blue make each other stronger.",
+  "reason.r13": "At a distance the eye no longer parts the dabs.",
+  "reason.r14": "A strong color pushes its neighbor toward the opposite.",
+  "reason.r15": "Opposites side by side strengthen each other.",
+  "reason.r16": "The surroundings decide how light it seems.",
+  "reason.r17": "Light goes through the thin layer and comes back from the pale ground.",
+  "reason.r18": "They are too narrow to be seen one by one from there.",
+  "reason.r19": "In Monet’s sunrise the eye notices the orange, not more brightness.",
+  "reason.r20": "Opposite paints dull each other and keep the dark tone colorful.",
+  "reason.r21": "The strokes are neither quite apart nor quite one.",
+  "reason.r22": "The surface of the paint itself plays with light where it hangs.",
+  "reason.r23": "Each canvas is for one stage of the light.",
+  "reason.r24": "Drying takes days, and the cloud is gone in minutes.",
+  "reason.r25": "They walk on. The painter catches where they are and how they move.",
+  "reason.r26": "Only then does the light stand as it did.",
+  "reason.r27": "The patches will change soonest, so they come first.",
+  "reason.r28": "No grinding and no jars, and more of the morning is left.",
+  "reason.r29": "What leaves first is painted first.",
+  "reason.r30": "A large one could not be covered before dark.",
+  "reason.r31": "If he went on, two different hours would be mixed.",
+  "reason.r32": "Monet did this in 1891. The money bought him time.",
+  "reason.r33": "Wind and light would not hold still for the veins.",
+  "predict.i1": "Which color will the shadow have?",
+  "predict.i1.why": "Without any light you could not see the snow in it. The blue sky is the lamp that is left.",
+  "predict.i2": "And when the sky is covered?",
+  "predict.i2.why": "The blue came from the sky. Now the sky is gray and shines from all sides.",
+  "predict.i3": "What will the shadow on this ground look like?",
+  "predict.i3.why": "The sky sends bluish light, but the sand throws back mostly orange. Both have a say.",
+  "predict.i4": "Why is this rule wrong?",
+  "predict.i4.why": "The point was to look each time. A fixed recipe is just what they wanted to leave behind.",
+  "predict.i5": "Which boat will glow more?",
+  "predict.i5.why": "Blue and orange are opposites. Side by side they strengthen each other.",
+  "predict.i6": "Will the mix be brighter?",
+  "predict.i6.why": "The eye takes an average. It lies between light yellow and dark blue.",
+  "predict.i7": "What do the separate strokes give, then?",
+  "predict.i7.why": "Stirred together, the paints would dull each other. Side by side, each keeps its force.",
+  "predict.i8": "What is the weak step?",
+  "predict.i8.why": "They mixed many tones and set them side by side. Strict work with pure dots came later, with Seurat.",
+  "predict.i9": "Why does the sun in this picture seem to pulse?",
+  "predict.i9.why": "The gray photo proves it. The part of our sight that sees only light and dark hardly finds the sun.",
+  "predict.i10": "How can one check that?",
+  "predict.i10.why": "Without color only lightness is left. If both turn the same gray, you were right.",
+  "predict.i11": "What did Monet want with 25 canvases of haystacks?",
+  "predict.i11.why": "If the subject stays the same, the light becomes the subject. It is like a fair test.",
+  "predict.i12": "Were they painted outdoors from start to end?",
+  "predict.i12.why": "He wanted the series to fit together. Fresh-looking and quickly done are two things.",
+  "predict.i13": "What did the tin tube change?",
+  "predict.i13.why": "Some had sketched outdoors in oil before. The tube made it handy. It did not make the style.",
+  "predict.i14": "Is the tube the cause of Impressionism?",
+  "predict.i14.why": "If a tool were the cause, all its users would paint alike.",
+  "predict.i15": "Why does the lemon look different?",
+  "predict.i15.why": "We say “yellow” to both, since the brain corrects. A painter tries to see before the correction.",
+  "predict.i16": "Why do we rarely notice blue shadows?",
+  "predict.i16.why": "Look through a small hole in a piece of paper: without surroundings the blue shows.",
+  "predict.i17": "What does the hole in the paper do?",
+  "predict.i17.why": "Seen alone, a patch shows the color of the light that comes from it.",
+  "predict.i18": "What did this critic miss?",
+  "predict.i18.why": "To him finished meant smooth. The painter wanted the haze of one early hour.",
+  "predict.i19": "What would be lost if it were smooth?",
+  "predict.i19.why": "Hard, separate dabs are the glitter. Blended, the water looks like fog.",
+  "predict.i20": "How would you darken this green without black?",
+  "predict.i20.why": "Red dulls green, and blue draws it into shade. The dark tone stays a color.",
+  "predict.i21": "Did all of them give up black?",
+  "predict.i21.why": "A group is not a law. Manet, a friend of the group, kept his black.",
+  "predict.i22": "Which claim about snow holds?",
+  "predict.i22.why": "A white surface throws back all kinds of light. So it shows best what the light is like.",
+  "predict.i23": "What happens to the gray?",
+  "predict.i23.why": "On red the gray leans to green, on green to red. The neighbor does it, not the paint.",
+  "predict.i24": "Why is evening light warm?",
+  "predict.i24.why": "What is left over is yellow, orange and red. The haystacks glow in it.",
+  "predict.i25": "Which test is fair?",
+  "predict.i25.why": "Change only one thing, the time. Then the difference must come from it.",
+  "predict.i26": "What did scientists of the time add?",
+  "predict.i26.why": "Customers had complained about weak blacks. The dye was fine. The neighbors were to blame.",
+  "predict.i27": "How far does this proof go?",
+  "predict.i27.why": "Earlier in time is not yet a cause. One would need a letter or a note.",
+  "predict.i28": "What do you paint first?",
+  "predict.i28.why": "What passes first is painted first. The fence will still be there tomorrow.",
+  "predict.i29": "Why do the windows of the far house look like that?",
+  "predict.i29.why": "The painter gives what reaches the eye, and not what we know about windows.",
+  "predict.i30": "Which sentence sums it up best?",
+  "predict.i30.why": "The thing stays, the light goes. They painted the second."
+ }
+}

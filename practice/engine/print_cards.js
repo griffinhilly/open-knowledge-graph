@@ -8,7 +8,7 @@ const DIR = path.join(__dirname, '..'), load = (f) => JSON.parse(fs.readFileSync
 const args = process.argv.slice(2), opt = (n, d) => { const a = args.find((x) => x.startsWith(`--${n}=`)); return a ? a.split('=')[1] : d; };
 const draws = +opt('draws', 4), out = opt('out', ''), asked = args.filter((a) => !a.startsWith('--'));
 const ids = asked.length ? asked : fs.readdirSync(path.join(DIR, 'text')).filter((f) => f !== '_shared.json' && f.endsWith('.json')).map((f) => f.slice(0, -5));
-const fill = (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m)).replace(/(^|\.{3}\s+|[.?!]\s+["“]?)([a-z])/g, (m, a, b) => (a.startsWith('...') ? m : a + b.toUpperCase()));
+const fill = (s, v) => s.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m)).replace(/(^|\.{3}\s+|[.?!]\s+["“]?)([a-z])/g, (m, a, b, at, s) => (a.startsWith('...') || a[0] === '!' && /(\d|\b[nkr])$/.test(s.slice(0, at)) ? m : a + b.toUpperCase()));
 
 for (const id of ids) {
   const S = load(path.join(DIR, 'specs', id + '.json')), X = load(path.join(DIR, 'text', id + '.json')), L = [`# ${X.title}  (${id})`, X.intro || ''];

@@ -1,0 +1,938 @@
+{
+ "topic": "art-history-periodization",
+ "learner": "self",
+ "understand": {
+  "tool": "periods are drawers that people build to keep order; they help to compare",
+  "bars": "they overlap, and differ from place to place: think of bars, not walls",
+  "names": "names come from rulers, places, looks, materials or counts of years",
+  "own": "China, Japan, Egypt, Mexico and others have their own sets of names",
+  "question": "each cut follows a question",
+  "count": "the 17th century is 1601 to 1700; BC runs backward",
+  "rank": "later is not better",
+  "twin": "this page: building and reading time lines; who invents style names, and whom they leave out, is on art-history-style-and-period"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "says where a period name comes from"
+  },
+  "bars": {
+   "claim": "explain",
+   "does": "works with dates and overlaps; finds the sentence that treats a period as a wall or a rule"
+  },
+  "cut": {
+   "claim": "transfer",
+   "does": "divides the history of an everyday thing by two signs"
+  },
+  "case": {
+   "claim": "produce",
+   "does": "argues for a label in a border case"
+  }
+ },
+ "errors": {
+  "rule": {
+   "looks": "chooses the ruler or ruling family",
+   "suggests": "may take each capital letter for a king",
+   "next": "ask: does the name belong to a person or a family?"
+  },
+  "place": {
+   "looks": "chooses the place",
+   "suggests": "may know the name from a map",
+   "next": "ask: is it a town, a site or a country?"
+  },
+  "look": {
+   "looks": "chooses the look or idea",
+   "suggests": "may take any label for a style",
+   "next": "ask: does the name say what the works are like?"
+  },
+  "tool": {
+   "looks": "chooses the material or the count of years",
+   "suggests": "may look at the date in the text",
+   "next": "ask what the name itself says"
+  },
+  "wall": {
+   "looks": "treats a border year like a wall",
+   "suggests": "may think that everybody changed on one day",
+   "next": "draw the two periods as bars that overlap"
+  },
+  "world": {
+   "looks": "uses the periods of one region for all",
+   "suggests": "may know one set of names only",
+   "next": "ask: whose history is this set made for?"
+  },
+  "rank": {
+   "looks": "reads later as better",
+   "suggests": "may see history as a staircase",
+   "next": "ask what each time wanted"
+  },
+  "number": {
+   "looks": "makes a mistake with the years",
+   "suggests": "BC runs backward, and centuries are one ahead",
+   "next": "draw a line with the year 1 in the middle"
+  },
+  "all": {
+   "looks": "takes the trend for a rule",
+   "suggests": "may think that a period is a uniform",
+   "next": "look for one work of the time that does not fit"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-the-name-come-from",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "from",
+    "groups": {
+     "r": "a ruler or a ruling family",
+     "p": "a place",
+     "l": "a look or an idea about it",
+     "m": "a material or a count of years"
+    },
+    "items": [
+     {
+      "t": "Ming art: the Ming family ruled China from 1368 to 1644.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Tang art: made in China under the Tang emperors, 618 to 907.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Song painting: from the years of the Song emperors in China.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Tudor houses: from the time of Henry VIII and his family in England.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Victorian chairs: made while Queen Victoria reigned, 1837 to 1901.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Carolingian books: painted at the court of Charlemagne and his heirs.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Mughal painting: from the courts of the Mughal emperors in India.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Ptolemaic temples: built in Egypt when kings called Ptolemy ruled.",
+      "g": "r",
+      "e": {
+       "p": "place",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Edo art: when the shogun ruled from the town of Edo, now Tokyo.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Heian painting: from the time when the court of Japan sat in Heian, now Kyoto.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Amarna art: called after the place where Akhenaten's city was dug up.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Benin bronzes: made for the kings in Benin City, in today's Nigeria.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Byzantine art: called after Byzantium, the old name of Constantinople.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Teotihuacan style: from the years of a huge city in Mexico.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Nok figures: clay heads first found near the village of Nok in Nigeria.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Hallstatt jewelry: called after a village in Austria where graves were found.",
+      "g": "p",
+      "e": {
+       "r": "rule",
+       "l": "look",
+       "m": "tool"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Baroque: probably from a word for an odd-shaped pearl.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Impressionism: from a mocking remark about a sketchy painting.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Renaissance: French for rebirth.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Rococo: from a word for shell-like ornament.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Cubism: a painter was said to make little cubes.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Art Nouveau: French for new art.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Middle Ages: the time between two others that were thought greater.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Geometric vases: covered with triangles, zigzags and key patterns.",
+      "g": "l",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "m": "tool"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Bronze Age vessels: from the time when tools were cast from bronze.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Art of the 1920s: made between 1920 and 1929.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The Quattrocento: Italian for the four hundreds, short for the 1400s.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Iron Age jewelry: from the time when iron tools spread.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Nineteenth-century painting: made from 1801 to 1900.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Art of the Stone Age: from the time when blades were of stone.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Copper Age beads: from the time when the first metal tools were of copper.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Tenth-century ivories: carved between 901 and 1000.",
+      "g": "m",
+      "e": {
+       "r": "rule",
+       "p": "place",
+       "l": "look"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bars-not-walls",
+   "can": "bars",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "bars",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Gothic art in Europe: about 1100 to 1400. Italian Renaissance: from about 1300 to 1600.",
+      "a": "100 years",
+      "no": {
+       "300 years": "number",
+       "not at all": "wall"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Romanesque: about 1000 to 1200. Gothic: from about 1100. A church is dated 1150.",
+      "a": "either of the two",
+      "no": {
+       "only Gothic, since 1150 is after 1100": "wall",
+       "neither, since the bars overlap": "wall"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Baroque: 1600 to 1730. Rococo: 1720 to 1780. A room is from 1725.",
+      "a": "It could be Baroque or Rococo.",
+      "no": {
+       "It is Rococo, since that is newer.": "rank",
+       "It belongs to no period.": "wall"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A panel by Jan van Eyck, 1434. Some books call it Late Gothic, some Early Renaissance.",
+      "a": "It shares traits with each of them.",
+      "no": {
+       "One of the books has the wrong year.": "wall",
+       "The panel was painted twice.": "number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two artists work in one town in 1510. One paints balanced groups, the other old-fashioned gold grounds.",
+      "a": "A period name does not fit everyone.",
+      "no": {
+       "One of them has the wrong date.": "wall",
+       "The second one cannot paint.": "rank"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A book sets the beginning of the Renaissance at 1401, the year of a contest in Florence.",
+      "a": "as a handy mark on the line",
+      "no": {
+       "as the day when all artists changed": "wall",
+       "as proof that nothing happened before": "all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“In 1500 Mexico was in the Middle Ages.”",
+      "a": "That name was made for Europe.",
+      "no": {
+       "It was in the Renaissance.": "world",
+       "The year should be 1400.": "number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In China the Song dynasty (960 to 1279) is famous for great landscape paintings.",
+      "a": "none, they have their own",
+      "no": {
+       "Gothic, since the years fit": "world",
+       "Romantic, since they show nature": "world"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A museum hangs a mask of 1920 from West Africa under “Primitive Art”, beside Picasso of 1920 under “Modern Art”.",
+      "a": "Two works of one year get old and new.",
+      "no": {
+       "The mask should be much older.": "world",
+       "Picasso is not modern.": "number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You know: Edo period in Japan, 1603 to 1868.",
+      "a": "a printer in 1831",
+      "no": {
+       "a painter in 1580": "number",
+       "a photographer in 1890": "number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The 17th century is not the 1700s.",
+      "a": "1601 to 1700",
+      "no": {
+       "1701 to 1800": "number",
+       "1600 to 1750": "number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A statue is from the 5th century BC.",
+      "a": "440 BC",
+      "no": {
+       "540 BC": "number",
+       "440 AD": "number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A temple was begun in 30 BC and finished in AD 20. There is no year 0.",
+      "a": "about 49 years",
+      "no": {
+       "about 10 years": "number",
+       "about 60 years": "number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Akhenaten ruled from 1351 to 1334 BC.",
+      "a": "17 years",
+      "no": {
+       "2,685 years": "number",
+       "27 years": "number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Later periods are more advanced.”",
+      "a": "Advanced at what?",
+      "no": {
+       "How many periods are there?": "number",
+       "Who was the last artist?": "number"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“Everybody painted like that in the Baroque.”",
+      "a": "one work that does not fit",
+      "no": {
+       "one more work that fits": "all",
+       "the last year of the Baroque": "wall"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A label says “about 1480”.",
+      "a": "the year is an estimate",
+      "no": {
+       "the painter was undecided": "all",
+       "the painting took a long time": "number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A table by one scholar ends the Renaissance in 1520, by another in 1600.",
+      "a": "They use different signs of an end.",
+      "no": {
+       "One of them must be a bad scholar.": "wall",
+       "The Renaissance ended twice.": "number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Gothic churches were built in England long after Italy had turned to round arches again.",
+      "a": "the place",
+      "no": {
+       "the weather": "all",
+       "the name of the king": "all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A chart of world art has 12 pages on Europe and 1 page for all the rest.",
+      "a": "that little art was made elsewhere",
+      "no": {
+       "that Europe is a small place": "number",
+       "that charts are always wrong": "all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You want one timeline for prints from Japan, France and Mexico, 1800 to 1950.",
+      "a": "three bars side by side",
+      "no": {
+       "one bar with French names": "world",
+       "three separate years": "number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In 1868 the rule of the shogun ended in Japan. A printer worked before and after it in the same way.",
+      "a": "Politics and style need not turn together.",
+      "no": {
+       "The year 1868 is wrong.": "wall",
+       "He did not notice the change.": "all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone cuts the 20th century into: before television, with television, with the internet.",
+      "a": "how pictures reach people",
+      "no": {
+       "who ruled the country": "all",
+       "which colors were used": "all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A student sorts 40 posters by color, another by year, a third by country.",
+      "a": "It depends on the question.",
+      "no": {
+       "only the one with the years": "wall",
+       "only the one with the colors": "all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Petrarch in the 1300s called the centuries before him dark.",
+      "a": "He wanted his own time to shine.",
+      "no": {
+       "He had found no old writings.": "number",
+       "He had visited these centuries.": "number"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two bars: Impressionism 1860 to 1890, Japanese prints of the Edo period until 1868. French painters collected such prints.",
+      "a": "that one side could learn from the other",
+      "no": {
+       "that both are the same style": "world",
+       "that the French made the prints": "world"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A new find shows a “Renaissance” trick in a painting of 1290.",
+      "a": "think again about the border",
+      "no": {
+       "say that the painting does not exist": "wall",
+       "move the Renaissance to Egypt": "world"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A museum changes “Dark Ages” to “Early Middle Ages”.",
+      "a": "It judges instead of dating.",
+      "no": {
+       "It is too long for a sign.": "all",
+       "It names a king.": "all"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Your school was built in 1935, changed in 1975 and again in 2020.",
+      "a": "parts belong to different times",
+      "no": {
+       "only 1935, the first year counts": "wall",
+       "only 2020, the last year counts": "rank"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pyramid is about 4,600 years old. The Parthenon is about 2,450 years old.",
+      "a": "to the pyramid",
+      "no": {
+       "to us": "number",
+       "exactly in the middle": "number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-a-history-in-three",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "telephones",
+      "a": "shape and buttons",
+      "b": "what people did with them"
+     },
+     {
+      "t": "houses in one street you know",
+      "a": "roof, windows and walls",
+      "b": "who built them and for whom"
+     },
+     {
+      "t": "animated films",
+      "a": "how they look",
+      "b": "how they were made: by hand, by computer"
+     },
+     {
+      "t": "shoes for sport",
+      "a": "material",
+      "b": "who wore them, and where"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a book or a museum page with dated pictures",
+   "setup": "the history of {t}, from the oldest example you can find to today",
+   "ask": "draw a line and set at least six examples on it, each with a year | cut the line into three periods by {a}; give each a name | now cut the same line by {b}; do the cuts fall in the same places? | find one example that does not fit its period, and say so on the line | say in two sentences which cut you would use for which question | a partner may move one cut and must give a reason; alone: move one yourself",
+   "watch": [
+    {
+     "see": "the names are only old, middle and new",
+     "means": "they will not last: new gets old",
+     "next": "name what is typical"
+    },
+    {
+     "see": "the bars touch exactly",
+     "means": "things change slowly",
+     "next": "let them overlap by some years"
+    },
+    {
+     "see": "the example that does not fit is left out",
+     "means": "it is the most interesting one",
+     "next": "put it back with a question mark"
+    }
+   ],
+   "safety": "for houses: from your window, from memory or from photographs; write down no names and no house numbers"
+  },
+  {
+   "id": "the-border-case",
+   "can": "case",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "a panel of 1434: a couple in a room, painted in oil, every hair of the dog, a round mirror, no gold ground",
+      "a": "Late Gothic",
+      "b": "Early Renaissance",
+      "h": "pointed shoes and long folds; exact light and real space"
+     },
+     {
+      "w": "a church of 1140: thick walls below, pointed ribs and large windows in the choir",
+      "a": "Romanesque",
+      "b": "Gothic",
+      "h": "which parts are older? must one building have one name?"
+     },
+     {
+      "w": "a woodblock print of 1880 from Tokyo: a steam train under a snowy hill, flat colors, a new red from Europe",
+      "a": "Edo style",
+      "b": "Meiji period",
+      "h": "one name is about the look, the other about the years"
+     },
+     {
+      "w": "a poster of 1925: a ship seen from below, sharp lines, silver letters",
+      "a": "art",
+      "b": "advertising",
+      "h": "who decides in which chapter it goes?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the work: {w}; two labels: {a} or {b}",
+   "ask": "write two reasons for each label | think: {h} | decide, or write a third label | write the label in 25 words, with the words about or between where they belong | ask a partner to argue for the other one; alone: do it yourself in writing",
+   "watch": [
+    {
+     "see": "decides by the year alone",
+     "means": "the year gives the possible names, not the answer",
+     "next": "look at the work again"
+    },
+    {
+     "see": "says that labels are useless",
+     "means": "without them you could not find the shelf",
+     "next": "say what the label helps you to find"
+    },
+    {
+     "see": "the reasons are about taste",
+     "means": "a label needs something others can check",
+     "next": "name a line, a color, a tool"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "insults that became names, Wölfflin, who is left out": "art-history-style-and-period",
+  "periods in general history": "periodization",
+  "movements after 1850": "their own pages"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Periodization",
+  "https://en.wikipedia.org/wiki/Periods_in_Western_art_history",
+  "https://en.wikipedia.org/wiki/Chinese_art",
+  "https://en.wikipedia.org/wiki/Edo_period",
+  "https://en.wikipedia.org/wiki/Dark_Ages_(historiography)",
+  "https://en.wikipedia.org/wiki/Baroque",
+  "https://en.wikipedia.org/wiki/Impressionism",
+  "https://en.wikipedia.org/wiki/Amarna_art",
+  "https://en.wikipedia.org/wiki/Pottery_of_ancient_Greece",
+  "https://en.wikipedia.org/wiki/Cubism",
+  "from memory, please check: Nok, Hallstatt, Teotihuacan, Heian, Ptolemaic, Carolingian, Mughal, Tudor, Rococo, Cubism and Art Nouveau name origins; Florence contest of 1401; Parthenon about 2,450 years; French painters collecting Japanese prints; Qing from 1644; red dye from Europe in Meiji prints"
+ ],
+ "lines": {
+  "from": "what is this period named after?",
+  "from.r": "The name is that of a person or a family in power.",
+  "from.p": "The name is that of a town, a site or a country.",
+  "from.l": "The name says how the works seem or what they stand for.",
+  "from.m": "The name says what was used, or in which years.",
+  "from.w1": "China's past is mostly divided by ruling families.",
+  "from.w2": "Tang is the name of the family's rule.",
+  "from.w3": "The years are those of a ruling house.",
+  "from.w4": "Tudor was the family name.",
+  "from.w5": "The queen gave her name to the time.",
+  "from.w6": "Carolus is Latin for Charles.",
+  "from.w7": "The Mughals were a ruling house.",
+  "from.w8": "All these kings bore the same name.",
+  "from.w9": "The seat of power gave the name.",
+  "from.w10": "Heian was the name of the capital.",
+  "from.w11": "Amarna is the modern name of the site.",
+  "from.w12": "The works bear the name of the town.",
+  "from.w13": "Byzantium was a town, and later the capital.",
+  "from.w14": "The city gave its name to the art of its time.",
+  "from.w15": "The first place of finding gave the name.",
+  "from.w16": "One place of finding stands for a wide region.",
+  "from.w17": "It probably said that the works looked irregular.",
+  "from.w18": "It said that only an impression was painted.",
+  "from.w19": "It holds the idea that ancient learning was born again.",
+  "from.w20": "The curly shells are part of the look.",
+  "from.w21": "The name describes the forms.",
+  "from.w22": "The name makes a claim: this is new.",
+  "from.w23": "It is an idea about the order of history.",
+  "from.w24": "The name tells what you see on them.",
+  "from.w25": "The metal gave the name.",
+  "from.w26": "It is a plain count of years.",
+  "from.w27": "The name is a number.",
+  "from.w28": "The metal of the tools gave the name.",
+  "from.w29": "A century is counted, not described.",
+  "from.w30": "The material of the tools gave the name.",
+  "from.w31": "The metal gave the name.",
+  "from.w32": "The name counts hundreds of years.",
+  "bars.i1": "For about how long do the two overlap?",
+  "bars.i1.why": "From 1300 to 1400 both bars are there.",
+  "bars.i2": "What can its style be?",
+  "bars.i2.why": "In the overlap you must look at the building itself.",
+  "bars.i3": "What does the date alone tell us?",
+  "bars.i3.why": "The date narrows the choice. The curves on the wall must decide.",
+  "bars.i4": "Why can both be sensible?",
+  "bars.i4.why": "Gold, faith and folds link it to one, light and exact looking to the other.",
+  "bars.i5": "What does this show?",
+  "bars.i5.why": "A label names the trend. People choose their own way.",
+  "bars.i6": "What is such a year good for?",
+  "bars.i6.why": "One event stands for a slow change.",
+  "bars.i7": "What is wrong?",
+  "bars.i7.why": "The middle between which two times? The words fit one region only.",
+  "bars.i8": "Which European label would you put on them?",
+  "bars.i8.why": "The years are the same, the story is another.",
+  "bars.i9": "What is unfair?",
+  "bars.i9.why": "The names turn neighbors in time into steps on a ladder.",
+  "bars.i10": "Which of these lived in it?",
+  "bars.i10.why": "1831 lies between the two years.",
+  "bars.i11": "Which years does it cover?",
+  "bars.i11.why": "The first century began with the year 1, so the number of the century runs one ahead.",
+  "bars.i12": "Which year fits?",
+  "bars.i12.why": "The 5th century BC runs from 500 to 401 BC.",
+  "bars.i13": "How long did it take?",
+  "bars.i13.why": "30 + 20 − 1 = 49.",
+  "bars.i14": "For how long?",
+  "bars.i14.why": "Before Christ the numbers go down: 1351 − 1334 = 17.",
+  "bars.i15": "Which question breaks this sentence?",
+  "bars.i15.why": "Oil paint is newer than fresco. That does not make every oil painting better.",
+  "bars.i16": "What do you look for to test it?",
+  "bars.i16.why": "Many fitting cases prove no everybody. One other case breaks it.",
+  "bars.i17": "What does about tell the reader?",
+  "bars.i17.why": "Style, wood or a letter allow a guess with some years to each side.",
+  "bars.i18": "How can both be right?",
+  "bars.i18.why": "For one the balance ends, for the other the love of ancient models.",
+  "bars.i19": "What must you add to every period?",
+  "bars.i19.why": "The same year can belong to two styles in two countries.",
+  "bars.i20": "Which wrong idea may it give?",
+  "bars.i20.why": "The number of pages shows the interest of the makers.",
+  "bars.i21": "What works best?",
+  "bars.i21.why": "Side by side you see what happened at the same time and who could know whom.",
+  "bars.i22": "What does his work show?",
+  "bars.i22.why": "A border from politics is useful, but pictures do not always follow it.",
+  "bars.i23": "What did they choose as a sign of change?",
+  "bars.i23.why": "Every cut follows a question. Another question gives other cuts.",
+  "bars.i24": "Who is right?",
+  "bars.i24.why": "Color helps with taste, years with change, countries with exchange.",
+  "bars.i25": "What may we suspect?",
+  "bars.i25.why": "Names for the past are often made by people who want to be different.",
+  "bars.i26": "What does the overlap allow?",
+  "bars.i26.why": "Overlap makes contact possible. The collections show that it happened.",
+  "bars.i27": "What should scholars do?",
+  "bars.i27.why": "Borders are tools. If they stop helping, they are moved.",
+  "bars.i28": "What was the trouble with the first name?",
+  "bars.i28.why": "Books, jewels and buildings of that time do not look dark at all.",
+  "bars.i29": "Which period does it belong to?",
+  "bars.i29.why": "Many old churches are like that too: a new tower on an old wall.",
+  "bars.i30": "Is the Parthenon closer in time to us or to the pyramid?",
+  "bars.i30.why": "From the pyramid to the Parthenon: 2,150 years. From there to us: 2,450. So it is closer to the pyramid."
+ }
+}

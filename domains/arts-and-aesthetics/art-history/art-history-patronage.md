@@ -27,49 +27,70 @@ status: validated
 # Patronage, Commissions, and the Social Function of Art
 
 ## Core Idea
-Art is never made in a vacuum: patrons — the Church, secular rulers, merchant families, and eventually the open market — determine what gets made, for whom, and under what constraints. Understanding patronage explains many 'artistic' choices that seem puzzling when treated as pure aesthetic decisions: contract terms specified materials, subject matter, figure count, and even the amount of expensive ultramarine blue. The shift from church and court patronage to a bourgeois art market (most visible in 17th-century Holland) fundamentally changed which subjects were painted and how artists built careers. The 19th-century avant-garde's rebellion was partly a rebellion against patron expectations, making the history of patronage inseparable from the history of artistic autonomy.
+For much of history, works of art were ordered. A patron, the person ordering, chose, paid and signed a contract. It often fixed subject, size, material, price and date, and sometimes how costly the colors had to be. Inside those terms artists had room, and the best knew how to use it. Other artists painted first and looked for a buyer later, which is the open market.
 
 ## How It's Best Learned
-Read an actual Renaissance commission contract alongside the finished work to see how binding the terms were. Then trace what changed when Impressionist painters tried to bypass the Salon system and sell directly.
+1. Read the terms of a real order. In 1485 a hospital in Florence ordered an Adoration of the Magi from Domenico Ghirlandaio. The terms were: his own hand, an approved drawing, a costly blue and 30 months. The price was 115 florins, which are gold coins.
+2. Look at the finished picture on the web.
+3. Tick each term that you can see.
+4. List what the contract does not mention: faces, light, a town in the distance.
+5. Do the same with a thing of today: a book cover, a mural or a coin.
+
+If you get stuck, pick any detail and ask: who would have complained if it were missing?
 
 ## Common Misconceptions
-- Patronage did not simply constrain artists — it also enabled extraordinary ambition and provided resources that self-directed artists rarely had.
-- The 'Romantic genius' model of the artist as autonomous creator is a 19th-century ideology, not a timeless truth about how art gets made.
+- “Patrons only got in the way.” They also paid for walls, scaffolds, gold and years of work.
+- “Artists always made what they felt like.” Most worked to order, and the lonely genius is mostly an idea of the 19th century.
+- “A contract left no room.” It seldom said anything about light or mood.
+- “In a market the artist is free.” Nobody gives orders, but unsold pictures pay no rent.
+- “Work for money cannot be great.” The Sistine ceiling was paid work.
 
 ## Questions
 
 ```yaml
-- question: "Renaissance commission contracts often specified which of the following?"
+- question: "In 1485 a hospital in Florence ordered an altar painting. What did the contract say about the painter’s workshop?"
   type: multiple-choice
   options:
-    - "The artist's working hours and studio location"
-    - "Materials, subject matter, figure count, and pigment quality"
-    - "The price the patron could charge to resell the work"
-    - "The number of apprentices allowed to assist"
+    - "The helpers had to paint all the faces."
+    - "The master had to paint it all himself."
+    - "The workshop had to move to the hospital."
+    - "Only two helpers were allowed in the room."
   answer: 1
-  explanation: "Surviving Renaissance contracts (such as those for Ghirlandaio or Perugino) routinely stipulated pigment quality (e.g., how much ultramarine blue), the number and identity of figures, and compositional requirements. These were legal documents enforceable by the guilds."
+  explanation: "Ghirlandaio often left work to helpers, and this buyer paid for his own hand. Drawing, colors, price and date were fixed too."
 
-- question: "Patronage primarily constrained artists, preventing them from realizing their creative visions."
+- question: "If a contract says “a landscape in the background” and nothing more, the painter may choose which landscape it is."
   type: true-false
-  answer: false
-  explanation: "A common misconception. Patronage both constrained and enabled: patrons funded materials, labor, and ambitious scales of work that self-directed artists could rarely afford. The Sistine Chapel ceiling exists because of papal patronage. The constraint/enablement relationship was always two-directional."
+  answer: true
+  explanation: "What the terms leave open is room for the artist. Many of the details we love come from such gaps."
 
-- question: "Why did the shift from church and court patronage to a bourgeois art market in 17th-century Holland change what subjects were painted?"
+- question: "A painter in Haarlem around 1650 paints a winter scene without an order. Name one freedom and one risk that this gives him."
   type: short-answer
-  answer: "Bourgeois buyers — merchants, professionals, and prosperous households — wanted subjects that reflected their own lives and values: still lifes, domestic interiors, landscapes, and portraits. Without a patron commissioning religious or dynastic subjects, the market rewarded what middle-class buyers would hang in their homes."
-  explanation: "Subject matter follows who is paying. Church patrons wanted altarpieces and devotional images; courts wanted dynastic portraiture and mythological glorification. The Dutch art market, driven by broad middle-class demand, rewarded genre painting and secular subjects — a shift visible in Vermeer, de Hooch, and the Haarlem landscape tradition."
+  answer: "Freedom: he can choose subject, size and manner himself. Risk: nobody has promised to buy, so he may be left with the picture and without income."
+  explanation: "With an order it is the other way round: pay is more certain, and the choice is smaller."
 ```
 
 ## Explainer
 
-Art history courses often present works as expressions of individual genius — Michelangelo's vision, Rembrandt's insight — but this framing obscures the economic and social machinery behind almost every major work. Patronage is that machinery: the system by which wealthy or powerful individuals and institutions funded, directed, and owned artistic production. Understanding it requires reading artworks not just as aesthetic objects but as social transactions.
+Who chose the colors in an old painting? Sometimes it was the buyer.
 
-In the medieval and Renaissance periods, the Church and aristocratic courts were the dominant patrons. An artist received a commission — a legal contract — specifying what would be made, in what materials, at what cost, and by when. A surviving contract for Domenico Ghirlandaio specifies figures, pigments, and quality standards in painstaking detail. The patron owned the work; the artist provided skilled labor. Within those constraints, artists exercised enormous craft and occasional negotiation — Michelangelo famously pushed back against patron directives — but the fundamental power relationship placed authority with the funder.
+A patron is a person or group that orders a work and pays for it. The order is a commission. The paper that fixes the deal is a contract.
 
-What did this mean for the art itself? Iconographic programs (the symbolic content of religious images), compositional conventions, the use of expensive lapis lazuli blue: all were patron decisions as much as artistic ones. When you encounter a lavishly gilded altarpiece or a dynastic portrait cycle, you are reading not just aesthetic choices but assertions of wealth, piety, and social position by the person who paid for it.
+Here is one order, from Florence in 1485. The prior, the head of a hospital for abandoned children, orders a picture for the high altar. He asks Domenico Ghirlandaio for an Adoration of the Magi, the wise men bowing before the child Jesus.
 
-The 17th-century Dutch Republic offers the sharpest contrast. Without a dominant church commissioning devotional art, and with a prosperous merchant class as the primary buyers, the art market fragmented into small-scale, commercially sold works: domestic interiors, still lifes, portraits, landscapes. Artists like Vermeer worked speculatively, making paintings for open sale rather than specific commissions. This is the origin of the modern art market — and it created the conditions under which painters could develop highly personal styles for broad rather than single-patron audiences.
+The terms are clear. Ghirlandaio must paint it with his own hand. He must follow the drawing that was approved. The blue must be a costly one, at about four florins an ounce. Florins are gold coins. He must finish within 30 months, and he gets 115 florins.
 
-By the 19th century, the Romantic ideology of the artist as autonomous creative genius emerged partly as a reaction against these patron structures. The Impressionists' attempt to bypass the official Salon (the state-sponsored exhibition system that was the primary route to commissions and sales) was both an aesthetic and an economic rebellion. Understanding this history makes clear that debates about artistic freedom, commercial pressure, and who art is "for" are not new — they are structural features of how art gets made and circulated.
+Why ask for such terms? His own hand, because he often used helpers. The drawing, so that both know what was agreed.
+
+What stayed open? The faces, the light and the city by the water in the distance. The picture still hangs in that house. Both the buyer and the painter speak in it.
+
+Artists could bargain. The pope wanted twelve figures on the ceiling of the Sistine Chapel. Michelangelo talked him into another plan with more than 300 figures. The pope paid for four years.
+
+So a patron does two things. A patron sets limits, and also makes possible what no artist could pay for alone.
+
+There was another way. In the Dutch Republic of the 1600s, many painters worked without orders. They sold at fairs and through dealers, people who buy and sell art. In 1640 an English traveler wrote that even blacksmiths owned pictures. Painters had more choice but no sure pay. After the war of 1672, the market broke down.
+
+Real lives mixed both ways. Vermeer had one couple who bought from him again and again, and he was a dealer too.
+
+Today we say client, brief and deadline. The pattern is old.
 
 

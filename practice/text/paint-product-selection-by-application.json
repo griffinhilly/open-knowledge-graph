@@ -1,0 +1,182 @@
+{
+ "title": "Choosing the right paint",
+ "intro": "You are learning to choose a paint, a sheen and a primer that fit the job. You also work out the order. The label and its data sheet decide.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  }
+ },
+ "tasks": {
+  "which-product": {
+   "title": "Which product?",
+   "about": "This checks that you can name what a painting job asks for first."
+  },
+  "check-the-label": {
+   "title": "Check the label",
+   "about": "This checks that you can use labels and sums to judge a paint choice."
+  },
+  "price-for-one": {
+   "title": "Price for one",
+   "about": "This checks that you can work out a price for one unit."
+  },
+  "write-the-order": {
+   "title": "Write the paint order",
+   "materials": "Paper, pencil and a calculator. If you like, the website of a paint maker for a real label.",
+   "setup": "The job:\n{r}",
+   "say": "Ask: inside or outside, what surface, how much wear, what lies below?\nChoose product, sheen and primer.\nWork out area, coats and cans, without doors and windows.\nCompare:\n{k}\nWrite the order for a clerk.",
+   "watch": [
+    {
+     "see": "If you worked out the floor:",
+     "means": "Walls are the distance around times the height.",
+     "next": "Draw the room unfolded: four walls in a row."
+    },
+    {
+     "see": "If the coats are missing:",
+     "means": "One can may be only half of what you need.",
+     "next": "Multiply the area by the number of coats."
+    },
+    {
+     "see": "If your sheen is the same in each job:",
+     "means": "It may fit, but give the reason.",
+     "next": "Ask who touches the surface and how often it is wiped."
+    },
+    {
+     "see": "If you ordered for a wall with flaking old paint:",
+     "means": "The age of the paint comes before the color.",
+     "next": "Write “lead test” on top."
+    }
+   ],
+   "safety": "Paper only: you open no can, and you do not scrape or test a wall. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.",
+   "values": {
+    "a bathroom from 2010, 6 by 8 feet, 8 feet high; one door of 20 square feet; walls sound and pale; two coats; a gallon covers 350": "A bathroom from 2010 is 6 by 8 feet and 8 feet high.\nIt has one door of 20 square feet. The walls are sound and pale.\nIt needs two coats. A gallon covers 350 square feet.",
+    "a new room from 2025, bare drywall, 9 by 12 feet, 8 feet high; one door of 20, one window of 15 square feet; primer covers 250, paint 350, two coats of paint": "A new room from 2025 has bare drywall.\nIt is 9 by 12 feet and 8 feet high.\nThe door is 20 square feet, and the window is 15.\nA gallon of primer covers 250 square feet, and a gallon of paint 350.\nIt gets two coats of paint.",
+    "a bedroom ceiling from 2005, 11 by 13 feet, clean brown stain, leak mended and dry; one coat of flat paint; a gallon covers 350": "A bedroom ceiling from 2005 is 11 by 13 feet.\nIt has a clean brown stain. The leak is mended and dry.\nIt gets one coat of flat paint. A gallon covers 350 square feet.",
+    "a hall from 1968, 4 by 15 feet, 8 feet high, paint is flaking; two coats; a gallon covers 400": "A hall from 1968 is 4 by 15 feet and 8 feet high.\nThe paint is flaking. The plan is two coats.\nA gallon covers 400 square feet.",
+    "42 times 8 is 336, minus 35 is 301. Primer: 301 divided by 250 is 1.2: 2 gallons. Paint: 602 divided by 350 is 1.7: 2 gallons. Eggshell or satin": "42 times 8 is 336. Minus 35 is 301.\nPrimer: 301 divided by 250 is about 1.2, so 2 gallons.\nPaint: 602 divided by 350 is about 1.7, so 2 gallons.\nChoose eggshell or satin.",
+    "143 square feet. A stain-blocking primer on the stain, then flat ceiling paint: 143 by 350 is 0.4, so 2 quarts of 87 square feet each hold 174": "The area is 143 square feet.\nA stain-blocking primer goes on the stain, then flat ceiling paint.\n143 divided by 350 is about 0.4 of a gallon.\nSo 2 quarts are enough, since each covers about 87 square feet, together 174.",
+    "stop before the order: a lead test comes first. The sum for later: 38 times 8 is 304, two coats are 608: 2 gallons, washable": "Stop before the order: a lead test comes first.\nThe sum for later: 38 times 8 is 304, and two coats are 608.\nThat is 2 gallons of washable paint.",
+    "28 feet around, times 8 is 224, minus 20 is 204. Two coats are 408: 2 gallons, or 1 gallon and 1 quart, since a quart covers about 87. Satin. No primer on a sound wall": "28 feet around, times 8, is 224. Minus 20 is 204.\nTwo coats are 408 square feet.\nYou need 2 gallons, or 1 gallon and 1 quart, since a quart covers about 87.\nChoose satin. A sound wall needs no primer."
+   }
+  }
+ },
+ "lines": {
+  "prod": "The old paint is known to be new enough and safe. Which product does this job ask for first? Tap one. Then tap the check mark.",
+  "prod.a": "The surface below has to be sealed or gripped.",
+  "prod.b": "A dull film that hides flaws, for places that are hardly touched.",
+  "prod.c": "A tighter film that stands wiping and steam.",
+  "prod.d": "A film made for sun, rain and frost.",
+  "prod.w1": "Board and filler drink paint in different ways.",
+  "prod.w2": "The stain would come through ordinary paint.",
+  "prod.w3": "Gloss needs a coat that grips.",
+  "prod.w4": "The patches would dry dull.",
+  "prod.w5": "The dark color would shine through many coats.",
+  "prod.w6": "Resin would stain the paint.",
+  "prod.w7": "Yellow marks come through ordinary paint.",
+  "prod.w8": "The thirsty surface has to be sealed.",
+  "prod.w9": "Nobody touches it, and dull paint hides small waves.",
+  "prod.w10": "A dull film shows them least.",
+  "prod.w11": "Shine would show every ridge.",
+  "prod.w12": "There is no wear, and the bumps should not show.",
+  "prod.w13": "No hands reach it.",
+  "prod.w14": "Dull paint sends light in all directions.",
+  "prod.w15": "Wear is low, and the look decides.",
+  "prod.w16": "It is never wiped.",
+  "prod.w17": "The film must stand steam and wiping.",
+  "prod.w18": "Marks have to come off.",
+  "prod.w19": "Fingers leave grease that must be washed off.",
+  "prod.w20": "Sauce splashes need wiping.",
+  "prod.w21": "Water drops are wiped off again and again.",
+  "prod.w22": "The mop hits them.",
+  "prod.w23": "Crayons and hands meet it daily.",
+  "prod.w24": "Steam and fingers call for a tight film.",
+  "prod.w25": "Sun and rain work on it all year.",
+  "prod.w26": "The film must move with the wood.",
+  "prod.w27": "Rain hits it directly.",
+  "prod.w28": "Road splash and sunlight reach it.",
+  "prod.w29": "Fog and frost reach it, though the rain does not.",
+  "prod.w30": "It stands in the weather; the inside stays bare.",
+  "prod.w31": "Frost and sun make them swell and shrink.",
+  "prod.w32": "Only a film for the weather will last there.",
+  "can.i1": "What will happen to it outside? Tap one. Then tap the check mark.",
+  "can.i1.why": "It holds less protection against sun and mildew.",
+  "can.i2": "Why not? Tap one. Then tap the check mark.",
+  "can.i2.why": "It holds substances against mildew that nobody needs to breathe.",
+  "can.i3": "What will the gloss do? Tap one. Then tap the check mark.",
+  "can.i3.why": "A mirror-like film makes every hollow visible.",
+  "can.i4": "Which is cheaper for the wall? Tap one. Then tap the check mark.",
+  "can.i4.why": "2 times 60 is 120, 4 times 35 is 140.",
+  "can.i5": "How many gallons, rounded up? Tap one. Then tap the check mark.",
+  "can.i5.why": "840 divided by 350 is 2.4.",
+  "can.i6": "How large are all four walls together, doors included? Tap one. Then tap the check mark.",
+  "can.i6.why": "50 feet around, times 8.",
+  "can.i7": "What is left? Tap one. Then tap the check mark.",
+  "can.i7.why": "20 and 30 are 50, and 400 minus 50 is 350.",
+  "can.i8": "What will you probably see? Tap one. Then tap the check mark.",
+  "can.i8.why": "Filler drinks the liquid from any paint; unless the label is tested for it, prime.",
+  "can.i9": "What does that mean for the room? Tap one. Then tap the check mark.",
+  "can.i9.why": "VOC are vapors from the paint; low is not zero, and color added in the store can raise it.",
+  "can.i10": "What does it not say? Tap one. Then tap the check mark.",
+  "can.i10.why": "Look for “recoat after”, that is another time.",
+  "can.i11": "What speaks for the water-based one? Tap one. Then tap the check mark.",
+  "can.i11.why": "Today's water-based enamels also dry hard.",
+  "can.i12": "What do you do? Tap one. Then tap the check mark.",
+  "can.i12.why": "Nobody knows what is in it or how old it is.",
+  "can.i13": "What does the paint not do? Tap one. Then tap the check mark.",
+  "can.i13.why": "Mold is cleaned off and the damp stopped first. You stay away.",
+  "can.i14": "Why does the clerk need to know? Tap one. Then tap the check mark.",
+  "can.i14.why": "Paint on gloss, on bare board and on old oil paint behaves differently.",
+  "can.i15": "What will annoy them after a month? Tap one. Then tap the check mark.",
+  "can.i15.why": "Scrubbing leaves shiny spots on flat paint.",
+  "can.i16": "What helps to judge the color? Tap one. Then tap the check mark.",
+  "can.i16.why": "Light and neighbors change a color; a painted sheet of cardboard shows it without touching the wall.",
+  "can.i17": "What does this show? Tap one. Then tap the check mark.",
+  "can.i17.why": "Makers draw the lines in different places.",
+  "can.i18": "What can still be harmful? Tap one. Then tap the check mark.",
+  "can.i18.why": "Old layers may hold lead; test before anybody sands or scrapes.",
+  "can.i19": "Which costs less per square foot? Tap one. Then tap the check mark.",
+  "can.i19.why": "20 dollars divided by 100 is 20 cents. 50 dollars divided by 400 is 12.5 cents.",
+  "can.i20": "Which size do you order? Tap one. Then tap the check mark.",
+  "can.i20.why": "A quart covers about 90 to 100; leftovers have to be stored and brought to a collection.",
+  "can.i21": "What does the label have to name? Tap one. Then tap the check mark.",
+  "can.i21.why": "There are primers and paints made for that.",
+  "can.i22": "Which case breaks this? Tap one. Then tap the check mark.",
+  "can.i22.why": "A good product in the wrong place is a bad choice.",
+  "can.i23": "What do you order? Tap one. Then tap the check mark.",
+  "can.i23.why": "500 divided by 250 is 2 gallons of primer. 500 divided by 400 is 1.25, so 2 of paint.",
+  "can.i24": "Where does it go? Tap one. Then tap the check mark.",
+  "can.i24.why": "Both can burn and poison water. A grown-up takes them there."
+ }
+}

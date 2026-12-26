@@ -1,0 +1,197 @@
+{
+ "title": "Who pays for art?",
+ "intro": "You are learning how patrons, contracts and markets shaped works of art. You find out who decided what.",
+ "errors": {
+  "patron-decides-all": {
+   "means": "You may be giving every decision to the one who paid.",
+   "next": "Look for something that the order does not mention."
+  },
+  "artist-is-free": {
+   "means": "The artist may not have been free to choose this.",
+   "next": "Ask who would complain if it were done in another way."
+  },
+  "market-is-a-patron": {
+   "means": "You may be taking a guess at buyers for an order.",
+   "next": "Ask whether anybody had agreed to pay before the work began."
+  },
+  "misses-the-term": {
+   "means": "A term in the text may have slipped past you.",
+   "next": "Go through it with a finger: what, who, when, how much and with what."
+  },
+  "reads-in-too-much": {
+   "means": "You may be filling a gap with what is usual.",
+   "next": "Put a finger on the words that say so."
+  },
+  "money-kills-art": {
+   "means": "Paid work can be great work.",
+   "next": "Ask who paid for the ceiling of the Sistine Chapel."
+  }
+ },
+ "tasks": {
+  "who-decided": {
+   "title": "Who decided?",
+   "about": "This checks that you can tell what the patron, the artist or the market decided."
+  },
+  "read-the-contract": {
+   "title": "Read the contract",
+   "about": "This checks that you can read the terms of an order and say what follows."
+  },
+  "make-a-deal": {
+   "title": "Make a deal",
+   "materials": "paper and pencil",
+   "setup": "The patron is {p}. The wish is {w}. You are the artist: {o}. Play both sides, or share them.",
+   "say": "Write seven contract lines: what, size, material, whose hand and by when. Add price and payment, then quarrels.\nMark lines P (patron insists) or A (artist gained it).\nEach side wins one thing and gives up one.\nSign, then sketch: keep every term and use the room between them.\nShow both to somebody. Which term is hardest to see?",
+   "watch": [
+    {
+     "see": "If the artist gives in on everything:",
+     "means": "The patron needs the artist too.",
+     "next": "Find out what only this artist can do, and use it."
+    },
+    {
+     "see": "If the contract says “nice” or “modern”:",
+     "means": "Two people will read that in two ways.",
+     "next": "Say how one could check it."
+    },
+    {
+     "see": "If no line covers an unhappy side:",
+     "means": "That is where many quarrels begin.",
+     "next": "Add who decides, and what is paid then."
+    },
+    {
+     "see": "If the sketch keeps the terms and still surprises you:",
+     "means": "That is the art of working to order.",
+     "next": "Write down which gap in the contract made it possible."
+    }
+   ],
+   "safety": "Use paper money only. Do not offer or sell anything for real."
+  },
+  "the-brief-behind-it": {
+   "title": "Find the order",
+   "materials": "one thing of this kind to look at; paper and pencil",
+   "setup": "Choose {t}.",
+   "say": "Somebody ordered this. Write the order that the maker may have got, in five lines. Begin with: {l}.\nUnder it, write what was left open.\nFind where the maker used that room best, and draw it.\nGuess who had the last word, and say what speaks for it.\nLook for the maker’s name. Is it there, and how large is it beside the payer’s name?\nWhat would the same artist have made with no order?",
+   "watch": [
+    {
+     "see": "If you wrote only “make it look good”:",
+     "means": "An order has terms that one can check.",
+     "next": "Add one number and one “must.”"
+    },
+    {
+     "see": "If you find no maker’s name:",
+     "means": "That is common in design.",
+     "next": "Note where you looked: back, edge, last page or website."
+    },
+    {
+     "see": "If you think that an order spoils art:",
+     "means": "Many great works were ordered.",
+     "next": "Find one line in this thing that nobody had to draw."
+    },
+    {
+     "see": "If you cannot tell who chose what:",
+     "means": "Nobody outside can be sure.",
+     "next": "Write “perhaps” and give a reason."
+    }
+   ],
+   "safety": "If the piece is on a street, stay on the sidewalk."
+  }
+ },
+ "lines": {
+  "who": "Who decided here? Tap one. Then tap the check mark.",
+  "who.pat": "Somebody who had ordered the work fixed it.",
+  "who.art": "It was left open, and the maker chose.",
+  "who.mar": "Nobody had ordered it. The maker looked at what sells.",
+  "who.r1": "Price means quality here: he wants no cheap blue. The painter only buys it.",
+  "who.r2": "The guild pays, and it wants to see its own saint honored.",
+  "who.r3": "The buyer pays for a certain hand and puts it on paper.",
+  "who.r4": "She ordered the tomb and can ask for a change.",
+  "who.r5": "The date comes from the one who gave the order.",
+  "who.r6": "The size follows the room of the one who pays.",
+  "who.r7": "Pose and horse were her wish.",
+  "who.r8": "The client may add it, whatever the painter thinks.",
+  "who.r9": "The painter had put it in, but the last word lay with the abbot.",
+  "who.r10": "A contract line fixes the material.",
+  "who.r11": "Whoever buys the stone has chosen it.",
+  "who.r12": "Any landscape would have met the terms. The mill is her idea.",
+  "who.r13": "Where the paper is silent, the painter can play.",
+  "who.r14": "Michelangelo won this change in the plan for the Sistine ceiling.",
+  "who.r15": "How the light falls was his own choice.",
+  "who.r16": "To say no is a decision too.",
+  "who.r17": "The care went beyond what the terms required.",
+  "who.r18": "It harms no term, and it was his joke.",
+  "who.r19": "No client and no sale: it was made for its own sake.",
+  "who.r20": "The story was given, the moment was not.",
+  "who.r21": "Only the sitter was fixed, not the mood.",
+  "who.r22": "The paper asked for a crowd and named nobody.",
+  "who.r23": "He goes by what is bought, not by an order.",
+  "who.r24": "Sales of one kind lead many to make more of it.",
+  "who.r25": "He pays in advance and hopes for buyers.",
+  "who.r26": "They were made without an order, at the maker’s own risk.",
+  "who.r27": "Taste spreads among buyers who never meet the painter.",
+  "who.r28": "Demand from many strangers decides what she repeats.",
+  "who.r29": "There are no buyers, and the work stops. That happened in Holland after 1672.",
+  "who.r30": "He speaks for customers who are not yet known.",
+  "who.r31": "A wide public buys what lies ready on the stall.",
+  "who.r32": "Many small purchases keep it going.",
+  "who.r33": "The buyers decide by paying or passing by.",
+  "read.i1": "What is left open in this order? Tap one. Then tap the check mark.",
+  "read.i1.why": "The paper says nothing about a frame. Hand, drawing and blue are fixed.",
+  "read.i2": "The painter lets his best pupil do it all. Is that a breach? Tap one. Then tap the check mark.",
+  "read.i2.why": "Workshops did share the work. This buyer had ruled it out in writing.",
+  "read.i3": "What protects the hospital from a careless job? Tap one. Then tap the check mark.",
+  "read.i3.why": "The last line does it: less money if it is found to be worth less.",
+  "read.i4": "Why does the hospital keep a signed drawing? Tap one. Then tap the check mark.",
+  "read.i4.why": "A drawing says more than words. In a quarrel one can lay it beside the picture.",
+  "read.i5": "The painter wants to add a mountain that is not in the drawing. What should he do first? Tap one. Then tap the check mark.",
+  "read.i5.why": "The signed drawing binds both sides. Both sides can also change it together.",
+  "read.i6": "Which term costs the painter the most money before he is paid? Tap one. Then tap the check mark.",
+  "read.i6.why": "Ultramarine came from Afghanistan. A painter had to buy it first or ask for an advance.",
+  "read.i7": "What is fixed here? Tap one. Then tap the check mark.",
+  "read.i7.why": "The faces must be known. Who stands where is not said, and that may lead to quarrels.",
+  "read.i8": "One councillor wants to stand in front, for he paid more. What does the paper say? Tap one. Then tap the check mark.",
+  "read.i8.why": "A silent contract settles no quarrel. Next time they will write it in.",
+  "read.i9": "Why half now and half at the end? Tap one. Then tap the check mark.",
+  "read.i9.why": "The first half helps the one side, the second half protects the other.",
+  "read.i10": "How many portraits does he have to paint at least? Tap one. Then tap the check mark.",
+  "read.i10.why": "Eleven councillors and the mayor. The two assistants paint, and are not painted.",
+  "read.i11": "What does such a picture do for the town? Tap one. Then tap the check mark.",
+  "read.i11.why": "A picture for a hall is made to be seen by those who come with a request.",
+  "read.i12": "What may the two assistants do? Tap one. Then tap the check mark.",
+  "read.i12.why": "The paper names their share. The rest is the master’s job.",
+  "read.i13": "What is fixed here? Tap one. Then tap the check mark.",
+  "read.i13.why": "Even a friendly letter has terms. “The rest” begins only after them.",
+  "read.i14": "What is the danger for the painter? Tap one. Then tap the check mark.",
+  "read.i14.why": "“I pay when I like it” leaves the risk with him.",
+  "read.i15": "Which question should he ask before he starts? Tap one. Then tap the check mark.",
+  "read.i15.why": "Price and date are missing. The color of the sea is his own affair.",
+  "read.i16": "He paints a shipwreck in a storm. Has he kept the terms? Tap one. Then tap the check mark.",
+  "read.i16.why": "Two wishes were named: ships, and cheerful. One of them is broken.",
+  "read.i17": "What is fixed here? Tap one. Then tap the check mark.",
+  "read.i17.why": "The animals are free. All else is on the card or in the order.",
+  "read.i18": "The designer puts a fish on one sign and nothing on another. What is wrong? Tap one. Then tap the check mark.",
+  "read.i18.why": "Each sign needs one. Which one it is stays the designer’s choice.",
+  "read.i19": "Why does the bus company fix so much? Tap one. Then tap the check mark.",
+  "read.i19.why": "A sign does a job. The order follows from the job.",
+  "read.i20": "Where can the designer still show skill? Tap one. Then tap the check mark.",
+  "read.i20.why": "A heron at the pond, a mole at the tunnel: small room can be used well.",
+  "read.i21": "What does this show about bargaining? Tap one. Then tap the check mark.",
+  "read.i21.why": "The pope agreed to the new plan and paid for four years of work.",
+  "read.i22": "What made this work possible? Tap one. Then tap the check mark.",
+  "read.i22.why": "No painter could have carried the cost alone. A patron limits, and a patron makes possible.",
+  "read.i23": "What is the weak step? Tap one. Then tap the check mark.",
+  "read.i23.why": "Most painters we admire lived from their work. Pay and care do not shut each other out.",
+  "read.i24": "Order or open market? Tap one. Then tap the check mark.",
+  "read.i24.why": "More than elsewhere, Dutch painters worked in this way.",
+  "read.i25": "What is true of Vermeer? Tap one. Then tap the check mark.",
+  "read.i25.why": "Real lives mix the systems. A steady buyer is not quite a patron and not quite the market.",
+  "read.i26": "What does the price tell us? Tap one. Then tap the check mark.",
+  "read.i26.why": "Gold and carving cost much. What people honored can be read in the bill.",
+  "read.i27": "Why did buyers name the blue so exactly? Tap one. Then tap the check mark.",
+  "read.i27.why": "From a distance the two look alike when new. The buyer wanted what he paid for.",
+  "read.i28": "What does a portrait on the edge of an altar painting tell us? Tap one. Then tap the check mark.",
+  "read.i28.why": "Such figures are called donors. They wished to be remembered in prayers.",
+  "read.i29": "What did the artist risk by saying no? Tap one. Then tap the check mark.",
+  "read.i29.why": "A post at court was safe as long as the duke was pleased.",
+  "read.i30": "What has not changed since then? Tap one. Then tap the check mark.",
+  "read.i30.why": "The words are new: client, brief, deadline. The pattern is old."
+ }
+}

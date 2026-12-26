@@ -21,62 +21,86 @@ status: validated
 # Introduction to Operating Systems
 
 ## Core Idea
-An operating system is system software that manages hardware resources and provides services to applications. It handles resource allocation, execution control, and protection to enable multiple programs to run concurrently and safely share hardware. Modern operating systems are essential intermediaries between applications and physical hardware.
+The operating system, or OS, is the software between your apps and the machine. It shares the machine among the programs and gives them simple orders for complicated devices. It also keeps the programs apart. Windows, macOS, Linux, Android and iOS are operating systems. An app does not work the disk or the camera itself; it asks the OS.
 
 ## How It's Best Learned
-Pick one everyday action, such as saving a file in a text editor, and list every point where the OS is involved: the system call, the file system finding free space, the driver talking to the disk, and the scheduler running other programs while the write waits. Label each item as resource management, abstraction or protection. Then repeat the exercise for a second action, such as playing a video.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Choose one tap, such as saving a note.
+2. Write what you see. Then write what must happen in between.
+3. Go through three questions. What is shared? What is made simple? What is guarded?
+4. Play the part that hands out turns, called the scheduler, on squared paper. Three programs share one core, one box each in turn.
+5. Compare this with another rule, where each program runs to its end.
+6. Take a second tap and see which steps come back.
+
+If you are stuck, ask who owns the thing that is needed: the disk, the screen or the memory. That is where the OS comes in.
 
 ## Common Misconceptions
-- The operating system is the desktop, windows and icons on the screen. (The graphical shell is an ordinary program running on top of the OS. The core of the OS is the kernel, which manages hardware and serves system calls.)
-- Applications talk to the hardware directly, and the OS only supervises. (Applications normally reach hardware through system calls. In user mode, the CPU blocks privileged instructions and direct device access.)
-- The kernel is a program that runs constantly in the background. (Much of the kernel's work happens in response to events: system calls, interrupts and exceptions. Between those events, the CPU runs application code.)
-- Multitasking means the CPU runs all programs at the same instant. (Each core runs one thread at a time, or a few with simultaneous multithreading, and the OS switches between programs quickly enough to look simultaneous. Real parallelism is limited by the number of cores and hardware threads.)
+- “The OS is the desktop with its icons.” That is the part you see. The kernel below does the work, also in devices with no screen.
+- “Apps work the hardware themselves.” They ask the OS by a system call.
+- “One core runs all my programs at the same moment.” It switches between them very quickly. With several cores, several really run together.
+- “If one app crashes, all is lost.” Each has its own memory. Only what that app had not saved may be gone.
+- “The OS makes every app safe.” It keeps apps apart. It cannot tell whether an app does its job well or honestly.
 
 ## Questions
 
 ```yaml
-- question: "A program compiled on macOS runs without modification on a new Mac that uses a completely different SSD controller and storage architecture. Which fundamental role of the operating system makes this possible?"
+- question: "A text program saves to a built-in disk and to a USB stick with the same order. Why does that work?"
   type: multiple-choice
   options:
-    - "Resource management — the OS schedules the program's disk requests efficiently"
-    - "Protection — the OS prevents the program from overwriting the SSD controller firmware"
-    - "Abstraction — the OS presents a uniform interface (like a file system) that hides hardware differences"
-    - "Scheduling — the OS gives the program CPU time regardless of hardware generation"
-  answer: 2
-  explanation: "The program doesn't need to know about the SSD controller because the OS provides an abstraction layer — a uniform system call interface for file operations like `open()`, `read()`, and `write()`. The same call works whether the underlying storage is a spinning disk, NVMe SSD, or network filesystem. This is abstraction: hiding hardware complexity behind a consistent interface. Resource management and scheduling are real OS roles, but they don't explain hardware portability — abstraction does."
+    - "Both devices are built alike inside"
+    - "The program itself knows every kind of device"
+    - "The stick copies itself onto the disk"
+    - "The OS hides the difference between them"
+  answer: 3
+  explanation: "The program says write. The OS and the driver for each device do the rest. The two devices are built quite differently inside."
 
-- question: "Without OS memory protection, what would happen when multiple programs run simultaneously on the same computer?"
+- question: "What could happen if nothing kept the memory of programs apart?"
   type: multiple-choice
   options:
-    - "Programs would run more slowly because they must negotiate access to shared memory"
-    - "Programs could accidentally or maliciously read and overwrite each other's memory, corrupting data and potentially crashing each other"
-    - "The computer would only allow one program to run at a time until protection was re-enabled"
-    - "Programs would be unable to access the network or disk without kernel permission"
+    - "All programs would run at only half their speed"
+    - "A bug in one could spoil another’s data"
+    - "The screen could show only one color"
+    - "Programs would refuse to start at all"
   answer: 1
-  explanation: "Memory protection is what makes multitasking safe. Without it, any program could read or write any address in physical memory — including addresses belonging to other programs or the OS itself. A bug in one program could overwrite another's data; a malicious program could steal passwords from a browser's memory; a crash in one program could corrupt the OS. The OS uses hardware mechanisms (memory management units, privilege levels) to give each program its own protected address space, invisible to others."
+  explanation: "A program could write anywhere, by mistake or on purpose. Speed and color have nothing to do with it."
 
-- question: "The system call interface is the boundary between user-level programs and the privileged OS kernel, allowing programs to request hardware services without directly accessing hardware."
+- question: "An app normally asks the OS to save a file and does not work the disk itself."
   type: true-false
   answer: true
-  explanation: "System calls are the mechanism by which user-space programs (running with limited privileges) request services from the OS kernel (which runs with full hardware access). When a program calls `write()` to save a file, it doesn't write directly to the disk — it invokes a system call that crosses the privilege boundary into the kernel, which validates the request and performs the hardware operation. This boundary is fundamental to both abstraction and protection: programs can use hardware capabilities they don't understand and can't directly access."
+  explanation: "Such a request is called a system call. The OS checks it, finds a place, and lets the driver do the writing."
 
-- question: "Without an operating system, well-written programs that are carefully designed to avoid conflicts could safely share hardware resources simultaneously."
+- question: "One processor core can run three programs in exactly the same moment, if they are small."
   type: true-false
   answer: false
-  explanation: "Even perfectly written programs cannot safely share hardware without an OS mediator. Hardware resources like CPU time, physical memory addresses, and I/O device registers have no built-in sharing mechanisms — they simply do whatever the last instruction told them to do. Two programs both writing to physical memory address X will simply overwrite each other, regardless of intent. Safe sharing requires arbitration (deciding who goes next), isolation (enforcing boundaries), and abstraction (presenting virtual resources) — all of which require the OS as an active intermediary, not just good intentions from program authors."
+  explanation: "A core gives them turns, so quickly that it looks like the same moment. Size does not matter. With more cores, several programs can really run together."
 
-- question: "Why can't application programs simply manage hardware themselves, and what problem does the OS solve that software discipline alone cannot?"
+- question: "Why is it not enough that every programmer promises to share the machine fairly?"
   type: short-answer
-  answer: "Hardware resources are shared and have no inherent concurrency control. Without an OS, two programs writing to the same memory address, or two programs sending data to a printer simultaneously, produce corrupted results regardless of how carefully each program was written. The OS solves this by acting as an exclusive hardware manager: only the OS kernel directly accesses hardware, and it serializes and arbitrates all requests. Programs interact with virtual abstractions (virtual memory, files, virtual CPUs) that the OS manages, preventing conflicts by construction."
-  explanation: "The core issue is that hardware is fundamentally shared and non-concurrent: a CPU can only execute one instruction at a time, a memory address can only hold one value, a disk head is in one position. The OS creates the illusion of exclusive, concurrent access through virtualization — each program thinks it has the whole machine, but the OS is actually time-slicing, memory-mapping, and buffering to create that illusion safely. This isn't something programs can do for each other; it requires a privileged mediator with direct hardware control."
+  answer: "Programs have bugs, and some are written to do harm. One that never hands on the processor, or writes into the memory of others, would stop or spoil everything. The OS can take the processor back and close off the memory."
+  explanation: "Some early systems did rely on programs handing on the processor by themselves. One stuck program could then stop the whole machine."
 ```
 
 ## Explainer
 
-Without an operating system, every program would need to manage hardware directly — writing bytes to specific disk controller registers to save a file, programming the network card to send a packet, managing which region of physical RAM it can use without overwriting another program. An **operating system** (OS) is the layer of software that sits between application programs and the bare hardware, handling all of this complexity so that programs can focus on their actual purpose.
+Picture a kitchen with one stove and many cooks. Somebody has to say who cooks when. Somebody has to keep the cupboards apart. In a computer, that somebody is the operating system, or OS. It is only a picture, though: a core changes programs many times a second.
 
-The OS plays three fundamental roles. First, it is a **resource manager**. A computer has finite CPU time, memory, disk space, and I/O bandwidth, and multiple programs want to use all of them simultaneously. The OS decides which program gets the CPU next (scheduling), which memory regions each program can access (memory management), and how disk and network bandwidth are shared (I/O management). Without this arbitration, programs would conflict — one might overwrite another's data in memory, or two programs might send interleaved bytes to the printer producing gibberish.
+The OS has three jobs. It shares the machine: music plays while you type, because both get turns. It makes things simple: the same Save works on a disk and on a USB stick. It keeps programs apart: one app crashes, and the others go on.
 
-Second, the OS provides **abstraction**. Rather than requiring programs to understand the specific hardware they run on, the OS presents uniform interfaces. A program calls `write()` to save data to a file without knowing whether the underlying storage is a spinning hard drive, an SSD, or a network-mounted filesystem. This abstraction means the same program runs on vastly different hardware configurations without modification. The set of functions the OS exposes to programs is called the **system call interface**, and it is the boundary between user-level code and the privileged kernel.
+The kernel is the central part of the OS, and it does the work below the icons. A driver is the part that knows one device. A system call is how a program asks the OS for something.
 
-Third, the OS enforces **protection and isolation**. Each program runs in its own protected environment where it cannot accidentally (or maliciously) access another program's memory, corrupt the OS itself, or monopolize hardware resources. This is what makes multitasking safe: dozens of programs run simultaneously, each believing it has the machine to itself, while the OS quietly ensures they cannot interfere with one another. This protection is enforced by hardware mechanisms (like privilege levels and memory management units) that the OS configures and manages — a theme you will encounter repeatedly as you study processes, memory management, and file systems.
+Now follow the turns from start to end. There is one core. Program A needs 3 turns, B needs 1 and C needs 2. They take one turn each, in the order A, B, C, and a finished program drops out:
+
+```
+A B C A C A
+```
+
+B is done after 2 turns, C after 5 and A after 6. If each ran to its end, A would finish after 3, B after 4 and C after 6. So B, the short one, gains, and A waits longer.
+
+Now you save a note. The app asks the OS. The OS checks that the app has the right and finds space. The driver writes. Then the app hears that it is done.
+
+The OS cannot do everything. It does not know whether an app adds correctly, or whether it is honest.
+
+Phones, game consoles and many cars have an OS. A very simple device may do without one.
+
+Try the turns on squared paper. Draw one box for each turn a program needs. Cross out a box each time it gets the core. A program with no boxes left leaves the line. Then ask who gained and who waited. Change the numbers and do it again. You are doing by hand what the OS does many times a second.

@@ -1,0 +1,198 @@
+{
+ "title": "Periods of art history",
+ "intro": "You are learning to read time lines of art. You also learn who drew the borders between periods, and why.",
+ "errors": {
+  "rule": {
+   "means": "You may take each capital letter for a king.",
+   "next": "Ask: does the name belong to a person or a family?"
+  },
+  "place": {
+   "means": "You may know the name from a map and stop there.",
+   "next": "Ask: is it a town, a site or a country?"
+  },
+  "look": {
+   "means": "You may take any label for a style.",
+   "next": "Ask: does the name say what the works are like?"
+  },
+  "tool": {
+   "means": "You may be looking at the date in the text.",
+   "next": "Ask what the name itself says."
+  },
+  "wall": {
+   "means": "You may think that everybody changed on one day.",
+   "next": "Draw the two periods as bars that overlap."
+  },
+  "world": {
+   "means": "You may know one set of names only.",
+   "next": "Ask: whose history is this set made for?"
+  },
+  "rank": {
+   "means": "You may see history as a staircase.",
+   "next": "Ask what each time wanted."
+  },
+  "number": {
+   "means": "BC runs backward, and the number of a century is one ahead.",
+   "next": "Draw a line with the year 1 in the middle."
+  },
+  "all": {
+   "means": "You may think that a period is a uniform.",
+   "next": "Look for one work of the time that does not fit."
+  }
+ },
+ "tasks": {
+  "where-does-the-name-come-from": {
+   "title": "Where is the name from?",
+   "about": "This checks that you can tell what kind of name a period has."
+  },
+  "bars-not-walls": {
+   "title": "Bars, not walls",
+   "about": "This checks that you can reason about borders, overlaps and years."
+  },
+  "cut-a-history-in-three": {
+   "title": "Cut a history in three",
+   "materials": "Paper, pencil, a book or a museum page with dated pictures",
+   "setup": "Choose the history of {t}.\nStart with the oldest example you can find and go up to today.",
+   "say": "Draw a line and set at least six examples on it, each with a year. Cut the line into three periods by {a}. Give each a name. Now cut the same line by {b}. Do the cuts fall in the same places? Find one example that does not fit its period, and say so on the line. Say in two sentences which cut you would use for which question. Move one cut and give a reason. A partner may move it instead.",
+   "watch": [
+    {
+     "see": "If your names are only old, middle and new:",
+     "means": "They will not last, because new gets old.",
+     "next": "Name what is typical."
+    },
+    {
+     "see": "If your bars touch exactly:",
+     "means": "Things change slowly.",
+     "next": "Let them overlap by some years."
+    },
+    {
+     "see": "If you left out the example that does not fit:",
+     "means": "It is the most interesting one.",
+     "next": "Put it back with a question mark."
+    }
+   ],
+   "safety": "Study houses from your window, from memory or from photographs. Write down no names and no house numbers."
+  },
+  "the-border-case": {
+   "title": "The border case",
+   "materials": "Paper and pencil",
+   "setup": "The work:\n{w}\nThe two labels: {a} or {b}.",
+   "say": "Write two reasons for each label. Think about this: {h}\nDecide, or write a third label. Write your label in 25 words, with “about” or “between” where they belong. Ask a partner to argue for the other label. Alone, do it yourself in writing.",
+   "watch": [
+    {
+     "see": "If you decide by the year alone:",
+     "means": "The year gives the possible names, not the answer.",
+     "next": "Look at the work again."
+    },
+    {
+     "see": "If you say that labels are useless:",
+     "means": "Without them you could not find the shelf.",
+     "next": "Say what the label helps you to find."
+    },
+    {
+     "see": "If your reasons are about taste:",
+     "means": "A label needs something others can check.",
+     "next": "Name a line, a color or a tool."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "from": "What is this period named after? Tap one. Then tap the check mark.",
+  "from.r": "The name is that of a person or a family in power.",
+  "from.p": "The name is that of a town, a site or a country.",
+  "from.l": "The name says how the works seem or what they stand for.",
+  "from.m": "The name says what was used, or in which years.",
+  "from.w1": "China's past is mostly divided by ruling families.",
+  "from.w2": "Tang is the name of the family's rule.",
+  "from.w3": "The years are those of a ruling house.",
+  "from.w4": "Tudor was the family name.",
+  "from.w5": "The queen gave her name to the time.",
+  "from.w6": "Carolus is Latin for Charles.",
+  "from.w7": "The Mughals were a ruling house.",
+  "from.w8": "All these kings bore the same name.",
+  "from.w9": "The seat of power gave the name.",
+  "from.w10": "Heian was the name of the capital.",
+  "from.w11": "Amarna is the modern name of the site.",
+  "from.w12": "The works bear the name of the town.",
+  "from.w13": "Byzantium was a town, and later the capital.",
+  "from.w14": "The city gave its name to the art of its time.",
+  "from.w15": "The first place of finding gave the name.",
+  "from.w16": "One place of finding stands for a wide region.",
+  "from.w17": "It probably said that the works looked irregular.",
+  "from.w18": "It said that only an impression was painted.",
+  "from.w19": "It holds the idea that ancient learning was born again.",
+  "from.w20": "The curly shells are part of the look.",
+  "from.w21": "The name describes the forms.",
+  "from.w22": "The name makes a claim: this is new.",
+  "from.w23": "It is an idea about the order of history.",
+  "from.w24": "The name tells what you see on them.",
+  "from.w25": "The metal gave the name.",
+  "from.w26": "It is a plain count of years.",
+  "from.w27": "The name is a number.",
+  "from.w28": "The metal of the tools gave the name.",
+  "from.w29": "A century is counted, not described.",
+  "from.w30": "The material of the tools gave the name.",
+  "from.w31": "The metal gave the name.",
+  "from.w32": "The name counts hundreds of years.",
+  "bars.i1": "For about how long do the two overlap?",
+  "bars.i1.why": "From 1300 to 1400 both bars are there.",
+  "bars.i2": "What can its style be?",
+  "bars.i2.why": "In the overlap you must look at the building itself.",
+  "bars.i3": "What does the date alone tell us?",
+  "bars.i3.why": "The date narrows the choice. The curves on the wall must decide.",
+  "bars.i4": "Why can both be sensible?",
+  "bars.i4.why": "Gold, faith and folds link it to one, light and exact looking to the other.",
+  "bars.i5": "What does this show?",
+  "bars.i5.why": "A label names the trend. People choose their own way.",
+  "bars.i6": "What is such a year good for?",
+  "bars.i6.why": "One event stands for a slow change.",
+  "bars.i7": "What is wrong?",
+  "bars.i7.why": "The middle between which two times? The words fit one region only.",
+  "bars.i8": "Which European label would you put on them?",
+  "bars.i8.why": "The years are the same, the story is another.",
+  "bars.i9": "What is unfair?",
+  "bars.i9.why": "The names turn neighbors in time into steps on a ladder.",
+  "bars.i10": "Which of these lived in it?",
+  "bars.i10.why": "1831 lies between the two years.",
+  "bars.i11": "Which years does it cover?",
+  "bars.i11.why": "The first century began with the year 1, so the number of the century runs one ahead.",
+  "bars.i12": "Which year fits?",
+  "bars.i12.why": "The 5th century BC runs from 500 to 401 BC.",
+  "bars.i13": "How long did it take?",
+  "bars.i13.why": "30 + 20 − 1 = 49.",
+  "bars.i14": "For how long?",
+  "bars.i14.why": "Before Christ the numbers go down: 1351 − 1334 = 17.",
+  "bars.i15": "Which question breaks this sentence?",
+  "bars.i15.why": "Oil paint is newer than fresco. That does not make every oil painting better.",
+  "bars.i16": "What do you look for to test it?",
+  "bars.i16.why": "Many fitting cases prove no everybody. One other case breaks it.",
+  "bars.i17": "What does about tell the reader?",
+  "bars.i17.why": "Style, wood or a letter allow a guess with some years to each side.",
+  "bars.i18": "How can both be right?",
+  "bars.i18.why": "For one the balance ends, for the other the love of ancient models.",
+  "bars.i19": "What must you add to every period?",
+  "bars.i19.why": "The same year can belong to two styles in two countries.",
+  "bars.i20": "Which wrong idea may it give?",
+  "bars.i20.why": "The number of pages shows the interest of the makers.",
+  "bars.i21": "What works best?",
+  "bars.i21.why": "Side by side you see what happened at the same time and who could know whom.",
+  "bars.i22": "What does his work show?",
+  "bars.i22.why": "A border from politics is useful, but pictures do not always follow it.",
+  "bars.i23": "What did they choose as a sign of change?",
+  "bars.i23.why": "Every cut follows a question. Another question gives other cuts.",
+  "bars.i24": "Who is right?",
+  "bars.i24.why": "Color helps with taste, years with change, countries with exchange.",
+  "bars.i25": "What may we suspect?",
+  "bars.i25.why": "Names for the past are often made by people who want to be different.",
+  "bars.i26": "What does the overlap allow?",
+  "bars.i26.why": "Overlap makes contact possible. The collections show that it happened.",
+  "bars.i27": "What should scholars do?",
+  "bars.i27.why": "Borders are tools. If they stop helping, they are moved.",
+  "bars.i28": "What was the trouble with the first name?",
+  "bars.i28.why": "Books, jewels and buildings of that time do not look dark at all.",
+  "bars.i29": "Which period does it belong to?",
+  "bars.i29.why": "Many old churches are like that too: a new tower on an old wall.",
+  "bars.i30": "Is the Parthenon closer in time to us or to the pyramid?",
+  "bars.i30.why": "From the pyramid to the Parthenon: 2,150 years. From there to us: 2,450. So it is closer to the pyramid."
+ }
+}

@@ -1,0 +1,839 @@
+{
+ "topic": "hardwood-floor-care-and-refinishing",
+ "learner": "self",
+ "understand": {
+  "two": "the finish is a thin shield on the wood; you care for the shield, not for the wood",
+  "drop": "a drop of water tells how the shield is: it stands, or it soaks in",
+  "coat": "a dull finish that is still whole can get a new coat; bare or gray wood needs sanding by a professional",
+  "limit": "each sanding takes wood away: a solid floor stands several, a thin top layer one or none",
+  "danger": "sanding dust from old finish may hold lead; finish vapor can burn; oily cloths can catch fire by themselves"
+ },
+ "can": {
+  "level": {
+   "claim": "recognize",
+   "does": "decides from a sign whether care, a new coat or full sanding is the subject"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak point in a plan or an estimate for a wood floor"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the work of a floor professional in order"
+  },
+  "compare": {
+   "claim": "transfer",
+   "does": "reads two estimates for one floor and writes the questions that decide"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed trade",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way round",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "care-coat-or-sand",
+   "can": "level",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "hard",
+    "groups": {
+     "a": "daily care is enough",
+     "b": "a new coat on the old finish",
+     "d": "full sanding by a professional"
+    },
+    "items": [
+     {
+      "t": "Crumbs and sand lie by the door. The shine is even.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A drop of water stands on the boards for ten minutes and leaves no mark.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Dusty footprints show in the sunlight, and they wipe off.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Juice was spilled a minute ago. The finish is whole.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Thin gaps open in the heating season and close again by June.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The chairs have lost their felt pads. No marks yet.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A rubber heel left a black line that rubs off.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The floor was coated last year and looks as it did then.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "One board is darker than its neighbors, and it always was.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The dog's bowl dripped. The drops are still round.",
+      "g": "a",
+      "e": {
+       "b": "too-careful",
+       "d": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The hallway looks dull, but drops still stand on it.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Fine scratches can be seen from the side. None of them reaches the wood.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The shine is gone on the path from bed to door, and the color is the same everywhere.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A flooring worker says: “Worn, not worn through.”",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Five years of feet have made the finish thin, with no gray or dark place.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Light scuffs cover the dining corner. A fingernail feels nothing.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The finish has a dull ring from a wet glass, and the wood below is unchanged.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Satin finish has gone cloudy in front of the sofa. Water still beads there.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A test patch of new finish held well on the old one.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The owner wants to act before bare wood shows. The film is thin all over.",
+      "g": "b",
+      "e": {
+       "a": "waits-too-long",
+       "d": "more-is-better"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "By the back door the boards are gray, and drops soak in.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Black stains have gone deep into the boards near a plant pot.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The edges of many boards stand higher than their middles, months after a leak was fixed.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Deep scratches cross the room. They show pale, bare wood.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Old finish comes off in flakes all over the room.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Large bare patches have opened from the kitchen to the hall.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Paint from old times covers the oak, and a test found no lead.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A fire left burn marks that go into the wood in many places.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A machine left waves across the floor that you can feel in socks.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Pet stains have turned a whole corner dark right through the finish.",
+      "g": "d",
+      "e": {
+       "a": "waits-too-long",
+       "b": "treats-the-sign"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weigh-the-plan",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wood",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Plan: “Mop wet, then dry it fast.”",
+      "a": "Water slips into the gaps first",
+      "no": {
+       "Drying makes the shine too strong": "does-not-know-it-yet",
+       "The mop gets dirty too soon": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A floor looks perfect. A drop by the sink soaks in at once.",
+      "a": "A worn place that you cannot see",
+      "no": {
+       "A floor that is too dry": "does-not-know-it-yet",
+       "A leak in the pipe below the kitchen": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A board has a top layer of oak only 1 mm thick. A salesman offers full sanding.",
+      "a": "He sands through to the plywood",
+      "no": {
+       "The oak turns to pine": "does-not-know-it-yet",
+       "The room gets higher": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A solid floor has been sanded five times since 1920.",
+      "a": "A professional who measures the wood",
+      "no": {
+       "The person who likes it shiny": "goes-by-the-look",
+       "The first owner, who chose the floor back then": "old-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two offers. A: 800 dollars, new coat. B: 2,900 dollars, full sanding. Drops still stand everywhere.",
+      "a": "Why is a coat not enough here?",
+      "no": {
+       "Can you start at six in the morning?": "mixes-up-near-ones",
+       "Do you also paint?": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The home is from 1948. An uncle has rented a sander.",
+      "a": "A lead test of the old finish",
+      "no": {
+       "A longer cord for the machine": "jumps-to-the-end",
+       "A trial run in the hall": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Finish is drying. The water heater in the next room has a pilot light.",
+      "a": "Vapor can catch fire",
+      "no": {
+       "The heater gets sticky": "goes-by-the-look",
+       "The finish dries too slowly": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The dust bag of a sander stands full in the hall overnight.",
+      "a": "It can heat up and burn",
+      "no": {
+       "It can attract moths": "does-not-know-it-yet",
+       "It can lose its smell": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Vinegar makes my wood floor shine, says a video.”",
+      "a": "The care sheet of the finish maker",
+      "no": {
+       "The number of likes": "goes-by-the-look",
+       "The age of the video": "old-rule"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A mat with a rubber back lies on the oak floor. A yellow patch shows under it.",
+      "a": "A pad made for wood floors",
+      "no": {
+       "A heavier mat": "more-is-better",
+       "A wet cloth below the mat": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The hall is swept once a month. The path is worn dull.",
+      "a": "Grit under shoes",
+      "no": {
+       "Sunlight at night": "does-not-know-it-yet",
+       "Too much sweeping": "old-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Test: one drop by the door, one under the bed. Only the first soaks in.",
+      "a": "How the floor was once protected",
+      "no": {
+       "That beds make floors wet": "does-not-know-it-yet",
+       "That the test is useless on wood floors": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A worker stops, and the drum keeps turning on one spot.",
+      "a": "A hollow in the wood",
+      "no": {
+       "A shiny circle of finish": "goes-by-the-look",
+       "Nothing, wood springs back": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The estimate says: “three coats of polyurethane”. No word on drying.",
+      "a": "When can we walk, and when move furniture?",
+      "no": {
+       "How heavy is the can?": "mixes-up-near-ones",
+       "Which country is the brush from?": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A floor is swollen after a leak last week. Someone wants to sand the high edges now.",
+      "a": "It may flatten as it dries",
+      "no": {
+       "Sanding is not allowed in spring": "old-rule",
+       "Wet wood is too soft to scratch": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Steam mop: “99 percent of germs”.",
+      "a": "It harms finish and wood",
+      "no": {
+       "It is best on oak": "old-rule",
+       "It replaces a new coat for some years": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "New coat on a waxed floor.",
+      "a": "It will not hold",
+      "no": {
+       "It will shine twice as long": "more-is-better",
+       "It will turn into wax": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cloth with oil finish is on the windowsill, crumpled.",
+      "a": "Under water, metal can, lid on",
+      "no": {
+       "Into the trash bag, tied well, and outside": "stays-in-danger",
+       "Into the washing machine": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A family with a baby plans to sleep upstairs while the finish dries.",
+      "a": "Sleep somewhere else",
+      "no": {
+       "Sleep with the door shut": "stays-in-danger",
+       "Sleep with a fan at the bed": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You find a video: “Sand your floor in one afternoon!” The drum has no guard, and nobody wears a mask.",
+      "a": "Dust, lead, noise and the risk of fire",
+      "no": {
+       "The name of the wood": "goes-by-the-look",
+       "The music credits": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Plan: a coat every 5 years, or sanding every 15. A coat costs 700, a sanding 2,800 dollars.",
+      "a": "2,100 dollars",
+      "no": {
+       "2,800 dollars": "wrong-number",
+       "700 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A shoe rack stands at the door, and pads are under the chairs.",
+      "a": "The finish",
+      "no": {
+       "The nails in the boards": "does-not-know-it-yet",
+       "The heating bill": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Bare gray boards at the patio door get a new coat without sanding.",
+      "a": "Gray wood under a shiny film",
+      "no": {
+       "New golden boards": "goes-by-the-look",
+       "A film that turns gray boards into wood dust": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You rent, and water has got under the boards.",
+      "a": "Send the landlord a dated photo",
+      "no": {
+       "Lift a board to look": "does-too-much",
+       "Wait until the smell goes": "waits-too-long"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "professional-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "The old finish is tested for lead.",
+       "The room is emptied and sealed off.",
+       "Coarse paper takes off the old finish.",
+       "Fine paper removes the scratches.",
+       "All dust is vacuumed and wiped up.",
+       "Thin coats of finish go on.",
+       "The room airs until the finish is dry."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "You sweep the two test places.",
+       "You set a drop in the worn path and one under the bed.",
+       "You watch both drops for a minute, then wipe them up.",
+       "You write down what each one did.",
+       "You show the note to a grown-up."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "You see the spill.",
+       "You press a dry cloth on it.",
+       "You wipe along the boards with a second cloth.",
+       "You check the gaps between the boards.",
+       "You let the place dry with nothing on it."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-estimates",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "solid oak from 1935, gray and bare at two doors",
+      "a": "A: “sand, 3 coats, 2,400 dollars, start tomorrow”",
+      "b": "B: “lead test, sand with dust collection, 3 coats water-based, 3,100 dollars”",
+      "k": "B names the lead test and the dust. Ask A: is the old finish tested, and who holds the lead-safe certificate?"
+     },
+     {
+      "f": "solid maple from 1999, dull in the hall, drops still stand",
+      "a": "A: “new coat, 650 dollars”",
+      "b": "B: “full sanding, 2,600 dollars”",
+      "k": "A fits: the wood is still covered. Ask B: why sanding? Ask A: will the new coat hold on the old one, and how do you test that?"
+     },
+     {
+      "f": "engineered oak with a 2 mm top layer, scratches down to pale wood",
+      "a": "A: “full sanding, 2,000 dollars”",
+      "b": "B: “I measure the top layer first, visit 80 dollars”",
+      "k": "B asks the right thing. A 2 mm layer may stand one light sanding or none. Ask A: how much wood do you take off?"
+     },
+     {
+      "f": "pine boards from 1970, black stains by a plant",
+      "a": "A: “finish with solvent, cheaper, 1,900 dollars”",
+      "b": "B: “water-based finish, 2,200 dollars, away for two days”",
+      "k": "The difference buys less vapor and less risk of fire. Ask both: a lead test first, since the floor is from 1970; pilot light, airing, and will the black stains go or stay?"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the floor: {f} | estimate {a} | estimate {b}",
+   "ask": "mark in each estimate what it says and what it leaves out | write two questions for A and two for B | say which question decides most, and why | compare: {k} | write a message of 60 words that asks both the same questions",
+   "watch": [
+    {
+     "see": "If you chose the lower price at once",
+     "means": "The two may not offer the same work.",
+     "next": "Write under each price what is in it."
+    },
+    {
+     "see": "If both estimates seem equal",
+     "means": "One of them may be silent about dust, vapor or lead.",
+     "next": "Look for the word that is missing."
+    },
+    {
+     "see": "If you chose the most work",
+     "means": "More sanding also means less wood.",
+     "next": "Ask whether a new coat would do."
+    },
+    {
+     "see": "If your questions can be answered with yes",
+     "means": "A yes tells you little.",
+     "next": "Begin with how, who or when."
+    }
+   ],
+   "safety": "paper only: nobody sands, strips or coats a floor in this task | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. | Oil-based paint, stain and finish, solvents and strippers give off vapor that harms and can burn: grown-ups only, with the gloves and eye protection the label names, windows open, no flame, cigarette, heater or pilot light near, children out until it is dry."
+  }
+ ],
+ "left_out": {
+  "telling floors apart": "floor-types-and-maintenance",
+  "stain and finish on furniture": "wood-stain-and-finish-basics",
+  "sanding and coating": "a flooring professional"
+ },
+ "lines": {
+  "hard": "A wood floor. What does this sign call for?",
+  "hard.a": "the finish is whole; keep grit and water away",
+  "hard.b": "the finish is thin or dull, but it still covers the wood",
+  "hard.d": "the wood itself is bare, stained or uneven",
+  "hard.w1": "a broom takes away what would scratch",
+  "hard.w2": "the shield is closed",
+  "hard.w3": "dirt on top is no damage",
+  "hard.w4": "a cloth at once is all it takes",
+  "hard.w5": "wood shrinks in dry air",
+  "hard.w6": "new pads prevent the scratches",
+  "hard.w7": "the mark lies on the finish",
+  "hard.w8": "nothing has worn off yet",
+  "hard.w9": "no two trees have the same color",
+  "hard.w10": "they are wiped up before they find a gap",
+  "hard.w11": "the finish is thinner there, and not yet through",
+  "hard.w12": "they lie in the finish only",
+  "hard.w13": "the color shows that no wood is bare",
+  "hard.w14": "this is the moment for a coat",
+  "hard.w15": "a fresh coat now saves the sanding later",
+  "hard.w16": "marks this shallow stay in the finish",
+  "hard.w17": "the mark is in the film",
+  "hard.w18": "the film is rubbed, not broken",
+  "hard.w19": "the old film can carry a new one",
+  "hard.w20": "a thin film is renewed before it breaks",
+  "hard.w21": "water and sun have reached bare wood",
+  "hard.w22": "the color sits in the wood, not on it",
+  "hard.w23": "the wood has changed its shape",
+  "hard.w24": "the film is cut through",
+  "hard.w25": "a new coat would come off with them. If the floor is old, a lead test comes before any sanding",
+  "hard.w26": "a coat alone would leave dark and light patches",
+  "hard.w27": "the layers must come off before any finish",
+  "hard.w28": "burned fibers have to be taken away",
+  "hard.w29": "the surface has to be made level",
+  "hard.w30": "the wood itself has changed color",
+  "wood.i1": "Why is that not good enough?",
+  "wood.i1.why": "between the boards the wood has no finish, and it swells there",
+  "wood.i2": "What has the drop found?",
+  "wood.i2.why": "the shield is gone there, although the color has not changed yet",
+  "wood.i3": "What is the risk?",
+  "wood.i3.why": "a sanding takes away part of a millimeter or more",
+  "wood.i4": "Who can say whether a sixth is possible?",
+  "wood.i4.why": "above the tongue there must be enough wood left",
+  "wood.i5": "What is the best question for B?",
+  "wood.i5.why": "as long as the film covers the wood, a coat may do",
+  "wood.i6": "What must happen first?",
+  "wood.i6.why": "old finish and stain may hold lead, and the machine turns it into dust",
+  "wood.i7": "What is the danger?",
+  "wood.i7.why": "vapor travels along the floor to a flame. Three floor workers in Massachusetts died in two fires with lacquer sealer",
+  "wood.i8": "What can happen?",
+  "wood.i8.why": "a full dust bag can heat up and burn, so a worker takes it outdoors",
+  "wood.i9": "Which source counts more?",
+  "wood.i9.why": "makers know which cleaner their finish stands",
+  "wood.i10": "What could have helped?",
+  "wood.i10.why": "some backings stain finishes or keep damp in",
+  "wood.i11": "What wore it?",
+  "wood.i11.why": "sand grains are harder than the finish",
+  "wood.i12": "What does the drop under the bed show?",
+  "wood.i12.why": "a place that nobody walks on is your comparison",
+  "wood.i13": "What stays?",
+  "wood.i13.why": "the drum takes wood away as long as it turns",
+  "wood.i14": "What do you ask?",
+  "wood.i14.why": "walking, rugs and heavy furniture each have their own day",
+  "wood.i15": "Why wait?",
+  "wood.i15.why": "if it is sanded while swollen, the edges end up too low later",
+  "wood.i16": "What does the wood floor association say about steam?",
+  "wood.i16.why": "heat and moisture work their way in",
+  "wood.i17": "What will happen?",
+  "wood.i17.why": "wax keeps the new film from gripping",
+  "wood.i18": "What does the professional do with cloths instead?",
+  "wood.i18.why": "crumpled oily cloths heat up by themselves",
+  "wood.i19": "What is wiser?",
+  "wood.i19.why": "vapor spreads through the house",
+  "wood.i20": "What does the video leave out?",
+  "wood.i20.why": "a good source shows protection and says who should not do it",
+  "wood.i21": "What do 3 coats cost?",
+  "wood.i21.why": "3 times 700 is 2,100, and the wood keeps its thickness",
+  "wood.i22": "What do both save?",
+  "wood.i22.why": "less grit and less scraping mean fewer coats",
+  "wood.i23": "What will you see?",
+  "wood.i23.why": "a clear film hides nothing",
+  "wood.i24": "What do you do first after wiping?",
+  "wood.i24.why": "the owner decides about the floor, and time matters with water",
+  "order1": "A professional renews a worn-out wood floor",
+  "order1.why": "coarse comes before fine, and all dust is gone before stain or finish",
+  "order2": "You find out how the finish is",
+  "order2.why": "the hidden place is your comparison, and no drop stays on the wood",
+  "order3": "A spill on a wood floor",
+  "order3.why": "the gaps are the weak spot, so water must not lie there"
+ },
+ "sources": [
+  "https://woodfloors.org/maintenance/ (opened: no wet or steam mops; recoat when dull)",
+  "https://www.thisoldhouse.com/flooring/all-about-engineered-wood-floors (summary only: thickness of the top layer and sandings)",
+  "practice/SAFETY-FACTS.md: old paint, oily rags",
+  "from the present page, not opened again: three floor workers in Massachusetts, dust in a metal can with water",
+  "from memory, please check: cupped boards may flatten as they dry; prices are made up",
+  "https://archive.cdc.gov/www_cdc_gov/niosh/docs/2011-181/default.html (opened by the first checker: three workers, two fires, 2004 and 2005, lacquer sealer)"
+ ]
+}

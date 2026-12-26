@@ -21,60 +21,86 @@ status: validated
 # Anatomical Terminology and Body Compartments
 
 ## Core Idea
-Anatomical terminology (anterior, posterior, superior, inferior, medial, lateral, etc.) provides precise language for describing body location and movement. The body is organized into cavities (cranial, thoracic, abdominal, pelvic) that contain and protect organs. Understanding these reference systems is essential for communicating about anatomy.
+Words such as “above” or “in front” change when somebody lies down. So people who describe bodies agreed on one posture: standing, facing forward, palms forward. The words come in pairs: superior and inferior, anterior and posterior, medial and lateral, proximal and distal, superficial and deep. Organs lie in cavities: cranial, vertebral, thoracic, abdominal and pelvic. The words fit every body, whatever its shape.
 
 ## How It's Best Learned
-Use 3D models or virtual anatomy software. Have students practice describing locations and movements using proper terminology until it becomes automatic.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Draw a figure from the front, palms forward. Write R on its own right hand and L on its left.
+2. Learn the words in pairs and draw an arrow for each pair.
+3. Make sentences, such as: the nose is medial to the ears.
+4. Use proximal and distal only along a limb.
+5. Lay the figure on its back. No sentence changes.
+6. Draw four cavities as simple boxes and put the organs in.
+
+If you are stuck, ask first which pair is meant: up and down, front and back, middle and side, along a limb, or depth.
 
 ## Common Misconceptions
-- Confusing superior with anterior; remember superior means toward the head.
-- Not realizing that anatomical directions assume the body is in anatomical position (palms forward).
+- “Superior means in front.” Superior is toward the head. In front is anterior.
+- “When somebody lies down, the words change.” They belong to the agreed posture.
+- “The left hand is on the left of the picture.” A figure that faces you has its left on your right.
+- “Distal means below.” It means farther along the limb, also when the arm is raised.
+- “The words fit only a body with two arms and two legs.” They fit limbs of every length, and artificial ones too.
 
 ## Questions
 
 ```yaml
-- question: "A patient is lying on their back on a hospital bed. A physician says the patient's nose is 'anterior' to their ears. Is this correct?"
+- question: "A drawn figure lies on its back. Which sentence about nose and ears is true?"
   type: multiple-choice
   options:
-    - "No — anterior means 'above,' and lying down changes which direction is anterior"
-    - "Yes — anatomical directions are always defined relative to anatomical position, not the patient's current orientation"
-    - "No — when lying down, anterior becomes inferior"
-    - "It depends on whether the patient is face-up or face-down"
+    - "The nose is inferior to the ears because it is lying"
+    - "The nose is anterior to the ears"
+    - "The nose is posterior to the ears"
+    - "No sentence is true until it stands up"
   answer: 1
-  explanation: "Anatomical terminology is always defined relative to anatomical position (body standing upright, facing forward, palms forward), regardless of how the patient is actually positioned. Anterior means 'toward the front of the body in anatomical position' — so the nose is always anterior to the ears whether the patient is standing, lying, or inverted. This fixed reference is precisely what makes anatomical communication unambiguous in clinical settings."
+  explanation: "The words belong to the agreed posture. The nose lies on the front of the head, however the figure lies."
 
-- question: "Which body cavity contains both the heart and the lungs?"
+- question: "Which cavity holds the heart and the lungs?"
   type: multiple-choice
   options:
-    - "The dorsal cavity"
-    - "The abdominal cavity"
-    - "The thoracic cavity"
     - "The cranial cavity"
-  answer: 2
-  explanation: "The thoracic cavity is the superior portion of the ventral cavity (above the diaphragm) and contains the lungs and the heart (enclosed within the mediastinum). The dorsal cavity contains the brain (cranial) and spinal cord (vertebral canal). The abdominal cavity contains the stomach, intestines, liver, and kidneys — it is inferior to the diaphragm. The cranial cavity contains only the brain."
+    - "The abdominal cavity"
+    - "The pelvic cavity"
+    - "The thoracic cavity"
+  answer: 3
+  explanation: "It lies in the chest, above the diaphragm. The brain lies in the cranial cavity, the stomach in the abdominal and the bladder in the pelvic cavity."
 
-- question: "In anatomical terminology, 'superior' and 'anterior' describe the same direction — toward the top of the body."
+- question: "Superior and anterior mean the same direction."
   type: true-false
   answer: false
-  explanation: "These describe entirely different axes. Superior means toward the head along the head-to-toe axis; anterior means toward the front of the body along the front-to-back axis. The two axes are perpendicular to each other, so superior and anterior cannot be equated. The confusion arises from everyday language where 'above' can describe either dimension depending on context — anatomical terminology eliminates this ambiguity by assigning each term to one specific axis."
+  explanation: "Superior is toward the head, anterior toward the front. The forehead is superior to the chin; the breastbone is anterior to the spine."
 
-- question: "Anatomical directional terms only apply when the subject is physically standing upright in anatomical position."
+- question: "On an arm that ends below the elbow, the word distal can still be used."
   type: true-false
-  answer: false
-  explanation: "Anatomical terms are defined relative to anatomical position as a fixed conceptual reference — they apply regardless of the subject's actual orientation. Saying the elbow is 'proximal' to the wrist means the elbow is closer to the shoulder attachment point, whether the person is standing, lying, or seated. The reference system is fixed; the patient's actual position is irrelevant. This is the entire purpose of establishing a standard reference: it removes orientation-dependence from clinical description."
+  answer: true
+  explanation: "Distal means farther from where the limb joins the trunk. The end of the arm is distal to the elbow, whatever its length."
 
-- question: "Why do anatomists use a standard anatomical position rather than simply describing locations relative to how the body is currently oriented?"
+- question: "Why do people who describe bodies use one agreed posture?"
   type: short-answer
-  answer: "Without a fixed reference, the same description changes meaning as the body moves. 'Above the knee' means something different if the patient is standing, lying down, or inverted. Anatomical position (standing upright, facing forward, palms forward) provides a universal reference frame so that terms like 'superior,' 'anterior,' and 'medial' have the same meaning regardless of how the patient is positioned, making clinical communication consistent and unambiguous."
-  explanation: "The analogy is a map's north arrow: maps work because north is a fixed direction, not relative to which way you're holding the map. Anatomical position is the 'north arrow' of the human body. Every directional term is defined once relative to that standard, making the system interpretable across all clinical contexts — imaging, surgery, documentation, and patient handoffs."
+  answer: "Without it, above or in front would mean something else each time a person lies down or turns. With it, one description leads everybody to the same place."
+  explanation: "It is like north on a map: north stays north, even when you turn the page. Nobody has to stand in that posture."
 ```
 
 ## Explainer
 
-Anatomy needs a shared coordinate system for the same reason that maps need a north arrow: without it, "above the knee" means something different depending on whether the patient is standing, lying down, or upside-down. **Anatomical position** solves this by fixing a reference: the body stands upright, facing forward, with arms at the sides and palms facing anteriorly. All anatomical directions are defined relative to this standard posture, regardless of how the patient or specimen is actually oriented.
+Somebody says, “There is a mark above the elbow.” On which side? And what if the arm is raised? Words such as “above” are not enough.
 
-The directional terms come in opposing pairs. **Superior** (toward the head) and **inferior** (toward the feet) describe position along the head-to-toe axis. **Anterior** (toward the front) and **posterior** (toward the back) describe the front-to-back axis. **Medial** (toward the midline) and **lateral** (away from the midline) describe how close a structure is to the body's central axis. Two more pairs describe position on a limb: **proximal** (closer to the point of attachment) versus **distal** (farther from attachment), and **superficial** versus **deep** for structures near versus far from the body surface. Learning these as pairs rather than isolated words is key — if you know "superior," you automatically know "inferior" is its opposite.
+So people who describe bodies agreed on one posture: standing, facing forward, palms forward. It is called the anatomical position. Picture a drawn figure that faces you. Its right hand is on your left.
 
-The body is also divided by three reference **planes**. The **sagittal plane** divides the body into left and right halves; the exact midline is the *midsagittal* plane. The **frontal (coronal) plane** divides the body into anterior and posterior sections. The **transverse (horizontal) plane** divides the body into superior and inferior sections — this is the plane of a CT scan "slice." Medical imaging, surgical planning, and anatomical description all rely on consistent use of these planes to communicate which cross-section or view is being described.
+The words come in pairs:
 
-**Body cavities** are the enclosed spaces that house and protect organs. The **dorsal cavity** includes the cranial cavity (brain) and vertebral canal (spinal cord). The **ventral cavity** is subdivided by the diaphragm into the **thoracic cavity** (containing the lungs and heart in the mediastinum) and the **abdominopelvic cavity**. The abdominopelvic cavity is further divided into the abdominal region (stomach, intestines, liver, kidneys) and the pelvic region (bladder, reproductive organs, rectum). Knowing which cavity an organ occupies tells you immediately what structures it neighbors and which body wall or membrane protects it — a foundation for understanding referred pain, organ displacement, and surgical access routes.
+- Superior is toward the head, inferior toward the feet: the nose is superior to the chin.
+- Anterior is front, posterior is back: the nose is anterior to the ears.
+- Medial is toward the midline, lateral away from it: the nose is medial to the ears.
+- Proximal and distal are used on limbs: the wrist is distal to the elbow.
+- Superficial is near the surface, deep is farther in: the skin is superficial to the bones.
+
+Now follow one description from start to end. A cross is drawn on the front of the figure’s right forearm, near the wrist. Which limb? The right arm, meaning the figure’s right. Which face? The palms face forward, so the front: anterior. Where along the limb? Distal to the elbow and proximal to the wrist. How near? 3 centimeters from the wrist.
+
+The whole line reads: anterior side of the right forearm, 3 centimeters proximal to the wrist. Now let the figure raise its arm. The words still lead to the cross.
+
+A plane is a flat cut. Picture a clay figure. A sagittal plane parts left from right. A frontal plane parts front from back. A transverse plane parts upper from lower.
+
+Organs lie in cavities. The cranial cavity holds the brain, and the vertebral cavity holds the spinal cord. The thoracic cavity holds the heart and lungs. The abdominal cavity holds the stomach and liver. The pelvic cavity holds the bladder and rectum. Other organs there differ from body to body. No wall parts the abdominal cavity from the pelvic one.
+
+The words fit every body: with one arm, in a wheelchair or with an artificial leg. Doctors and nurses say left or right each time, since a mix-up can do harm.

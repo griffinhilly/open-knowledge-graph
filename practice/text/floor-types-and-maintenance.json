@@ -1,0 +1,196 @@
+{
+ "title": "Knowing floors and how to clean them",
+ "intro": "You are learning to tell floors apart and to clean each one in a way that does not harm it. First name the material, then choose the cleaner.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "which-floor-is-it": {
+   "title": "Which floor is it?",
+   "about": "This checks that you can name a floor from what you see and feel."
+  },
+  "cleaning-plan": {
+   "title": "Check the cleaning plan",
+   "about": "This checks that you can find what would harm a floor."
+  },
+  "care-in-order": {
+   "title": "Care in order",
+   "about": "This checks that you know the order of cleaning steps."
+  },
+  "care-sheet": {
+   "title": "Write a care sheet",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "A made-up home:\n{h}",
+   "say": "Make a care sheet for guests who stay for a week.\nFor each room, write how to clean, one thing never to do, and the reason in half a sentence.\nThe whole sheet fits on one page and can be read in one minute.\nCompare:\n{k}\nLet a partner find the rule for a juice spill in ten seconds, or time yourself the next day.",
+   "watch": [
+    {
+     "see": "If two rooms have the same rule:",
+     "means": "That may be right, or a copy.",
+     "next": "Check the material of each room again."
+    },
+    {
+     "see": "If a rule has no reason:",
+     "means": "Guests will skip it.",
+     "next": "Add what would happen to the floor."
+    },
+    {
+     "see": "If you wrote “use a mild cleaner”:",
+     "means": "Nobody knows which one that is.",
+     "next": "Write: a cleaner that the floor maker allows."
+    },
+    {
+     "see": "If the old tiles got a cleaning rule:",
+     "means": "Rubbing or sweeping broken ones can set fibers free.",
+     "next": "Write: do not touch, tell the owner."
+    }
+   ],
+   "safety": "Paper only. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample. Never mix bleach with any other cleaner: with ammonia or an acid such as vinegar it makes poison gas.",
+   "values": {
+    "kitchen: vinyl planks; hall: solid oak; bathroom: ceramic tile": "Kitchen: vinyl planks.\nHall: solid oak.\nBathroom: ceramic tile.",
+    "living room: laminate; entrance: marble; kitchen: ceramic tile": "Living room: laminate.\nEntrance: marble.\nKitchen: ceramic tile.",
+    "bedroom: carpet; hall: laminate; basement: small old tiles from 1958 with a loose corner": "Bedroom: carpet.\nHall: laminate.\nBasement: small old tiles from 1958 with a loose corner.",
+    "kitchen: slate; bedrooms: engineered oak; playroom: vinyl sheet": "Kitchen: slate.\nBedrooms: engineered oak.\nPlayroom: vinyl sheet.",
+    "vinyl: damp mop, puddles up at once, no rubber mats; oak: sweep, barely damp, no steam; tile: mop, look after the joints": "Vinyl: damp mop, puddles up at once, no rubber mats.\nOak: sweep, barely damp mop, no steam.\nTile: mop, and look after the joints.",
+    "laminate: dry or barely damp, seams dry; marble: a cleaner for stone, no vinegar; tile: mop, look after the joints": "Laminate: dry or barely damp, and keep seams dry.\nMarble: a cleaner for stone, no vinegar.\nTile: mop, and look after the joints.",
+    "carpet: vacuum, blot spills; laminate: no puddles; old tiles: nobody touches, sweeps or lifts them, a trained person takes a sample": "Carpet: vacuum, and blot spills.\nLaminate: no puddles.\nOld tiles: nobody touches, sweeps or lifts them. A trained person takes a sample.",
+    "slate: a cleaner for stone, by its label; oak: barely damp, spills up at once; vinyl: pads under heavy feet, no rubber mats": "Slate: a cleaner for stone, used by its label.\nOak: barely damp, and spills up at once.\nVinyl: pads under heavy feet, no rubber mats."
+   }
+  }
+ },
+ "lines": {
+  "floor": "Which floor does this describe? Tap one. Then tap the check mark.",
+  "floor.h": "A floor of real wood, or with a real wood layer on top.",
+  "floor.l": "A picture of wood under a hard clear layer, on a core of pressed fiber.",
+  "floor.y": "A soft plastic floor with a printed pattern.",
+  "floor.c": "Fired clay plates with filled joints between them.",
+  "floor.w1": "Every piece comes from a different part of a tree.",
+  "floor.w2": "The pattern goes through the material and is not printed on.",
+  "floor.w3": "Only a real wood layer can be sanded.",
+  "floor.w4": "Bare wood fibers drink the water.",
+  "floor.w5": "Wood shrinks in dry air and swells in damp air.",
+  "floor.w6": "There is wood below the surface too.",
+  "floor.w7": "This is engineered wood: a real wood layer on a plywood base.",
+  "floor.w8": "Pressed-fiber floors and plastic planks did not exist then.",
+  "floor.w9": "The picture lies on a fiber core.",
+  "floor.w10": "The fiber core swells and does not shrink back.",
+  "floor.w11": "A printed photo repeats, and the fiber core swells.",
+  "floor.w12": "HDF means high-density fiberboard.",
+  "floor.w13": "Stiff boards that float on foam make that click.",
+  "floor.w14": "Sanding would remove the picture.",
+  "floor.w15": "The core is made of pressed wood fiber.",
+  "floor.w16": "Pressed fiber snaps, plastic bends.",
+  "floor.w17": "Vinyl is a flexible plastic.",
+  "floor.w18": "Plastic feels warmer than real stone.",
+  "floor.w19": "Plastic gives way under a small, heavy load.",
+  "floor.w20": "Something in the rubber stains plastic floors.",
+  "floor.w21": "Only a plastic sheet comes that wide.",
+  "floor.w22": "LVP is short for luxury vinyl plank.",
+  "floor.w23": "Heat softens plastic.",
+  "floor.w24": "There is no fiber and no wood in it.",
+  "floor.w25": "The body of the plate is fired clay.",
+  "floor.w26": "Clay leads heat away, and the joints hold grout.",
+  "floor.w27": "A hollow sound tells that the glue below has let go.",
+  "floor.w28": "The glaze takes no stain, the porous joints do.",
+  "floor.w29": "Fired clay does not bend, it breaks.",
+  "floor.w30": "The ridges help the plate hold on.",
+  "floor.w31": "A glazed surface takes up almost no water.",
+  "floor.w32": "Porcelain is a dense kind of fired clay.",
+  "clean.i1": "What is at risk? Tap one. Then tap the check mark.",
+  "clean.i1.why": "Water enters at the seams, and pressed fiber does not shrink back.",
+  "clean.i2": "What does vinegar do? Tap one. Then tap the check mark.",
+  "clean.i2.why": "Marble is made of a mineral that acids dissolve.",
+  "clean.i3": "What does the wood floor association say? Tap one. Then tap the check mark.",
+  "clean.i3.why": "Heat and moisture damage the finish and the wood over time.",
+  "clean.i4": "What is missing in this thought? Tap one. Then tap the check mark.",
+  "clean.i4.why": "The plank takes no water, but the seams and edges let it through to the floor below.",
+  "clean.i5": "What do you do? Tap one. Then tap the check mark.",
+  "clean.i5.why": "The label has already answered.",
+  "clean.i6": "Which place is best? Tap one. Then tap the check mark.",
+  "clean.i6.why": "A test spot shows damage where nobody looks.",
+  "clean.i7": "What is the danger? Tap one. Then tap the check mark.",
+  "clean.i7.why": "Bleach and an acid must never meet.",
+  "clean.i8": "What do you do with the pieces? Tap one. Then tap the check mark.",
+  "clean.i8.why": "Old floor tiles and their glue may hold asbestos.",
+  "clean.i9": "Why is it swept up before mopping? Tap one. Then tap the check mark.",
+  "clean.i9.why": "A wet mop would rub the grains over the finish.",
+  "clean.i10": "Which part needs the care? Tap one. Then tap the check mark.",
+  "clean.i10.why": "Cement grout is porous and takes up stains.",
+  "clean.i11": "Which rule holds for your floor? Tap one. Then tap the check mark.",
+  "clean.i11.why": "Products of the same kind differ.",
+  "clean.i12": "What happens? Tap one. Then tap the check mark.",
+  "clean.i12.why": "There is only a printed sheet, no wood to renew.",
+  "clean.i13": "What prevents dents? Tap one. Then tap the check mark.",
+  "clean.i13.why": "A wide pad spreads the load; rubber can stain vinyl.",
+  "clean.i14": "Which case breaks this rule? Tap one. Then tap the check mark.",
+  "clean.i14.why": "Vinegar and limestone are both natural, and the acid still eats the stone.",
+  "clean.i15": "Which look tells them apart? Tap one. Then tap the check mark.",
+  "clean.i15.why": "The edge shows grain or pressed fiber.",
+  "clean.i16": "When is it wiped up? Tap one. Then tap the check mark.",
+  "clean.i16.why": "Liquid creeps into the gaps between the boards.",
+  "clean.i17": "What is the problem? Tap one. Then tap the check mark.",
+  "clean.i17.why": "The glaze takes nothing up, so the wax stays on top as a slick film.",
+  "clean.i18": "For which floor is this right if its maker allows mopping at all? Tap one. Then tap the check mark.",
+  "clean.i18.why": "Wood gets a barely damp mop, never a wet one.",
+  "clean.i19": "What should have been read first? Tap one. Then tap the check mark.",
+  "clean.i19.why": "Some vinyl floors take steam and many do not.",
+  "clean.i20": "What is the honest answer? Tap one. Then tap the check mark.",
+  "clean.i20.why": "A cleaner that suits one material can ruin another.",
+  "clean.i21": "What is the right step? Tap one. Then tap the check mark.",
+  "clean.i21.why": "Nobody can see whether it holds asbestos, so nobody disturbs it.",
+  "clean.i22": "Is that true? Tap one. Then tap the check mark.",
+  "clean.i22.why": "Marble, limestone and travertine are made of calcium carbonate. Slate and granite mostly are not.",
+  "clean.i23": "Why did nobody notice earlier? Tap one. Then tap the check mark.",
+  "clean.i23.why": "Small doses of heat and moisture add up.",
+  "clean.i24": "What has to go? Tap one. Then tap the check mark.",
+  "clean.i24.why": "The label rules out water; dry cleaning stays.",
+  "order1": "A new home, an unknown floor, a dirty spot. Tap them in order. Then tap the check mark.",
+  "order1.why": "The material decides the cleaner, and the hidden test comes before the open floor.",
+  "order2": "A wood floor in the hall is cleaned. Tap them in order. Then tap the check mark.",
+  "order2.why": "Grit goes before moisture, and no moisture stays.",
+  "order3": "Juice runs over a laminate floor. Tap them in order. Then tap the check mark.",
+  "order3.why": "The liquid goes first, because every minute at a seam counts."
+ }
+}

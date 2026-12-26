@@ -1,0 +1,927 @@
+{
+ "topic": "impressionism-and-post-impressionism",
+ "learner": "self",
+ "understand": {
+  "group": "the Impressionists were a group: they rented rooms and hung eight shows of their own from 1874 to 1886; the name began as mockery",
+  "label": "Post-Impressionism is a label put on later: Roger Fry chose it for a London show in 1910; Cézanne, Van Gogh, Gauguin and Seurat were no group and had no common program",
+  "aims": "four aims to tell apart: the light of a moment (Monet, Morisot); lasting build (Cézanne); color for feeling or idea (Van Gogh, Gauguin); a system of dots and contrasts (Seurat)",
+  "from": "all four began from the Impressionists’ bright color and then wanted something that they missed in it",
+  "who": "Berthe Morisot showed in seven of the eight shows, Mary Cassatt in four; Pissarro in all eight; Kuroda Seiki took bright open-air color to Japan",
+  "dark": "Gauguin’s Tahiti was a dream picture painted in a French colony; the people there did not live in that paradise",
+  "ladder": "not a ladder: Monet went on painting for decades after 1886"
+ },
+ "can": {
+  "aims": {
+   "claim": "recognize",
+   "does": "tells from a description or a remark which aim is at work"
+  },
+  "history": {
+   "claim": "explain",
+   "does": "explains shows, labels and limits, and checks claims"
+  },
+  "four": {
+   "claim": "produce",
+   "does": "shows one thing with four aims"
+  },
+  "review": {
+   "claim": "transfer",
+   "does": "writes a mocking review and a fair answer to it"
+  }
+ },
+ "errors": {
+  "moment-or-build": {
+   "looks": "mixes up the moment and the lasting build",
+   "suggests": "both paint outdoors, in patches of color",
+   "next": "ask: would it be another picture an hour later?"
+  },
+  "feeling-or-seeing": {
+   "looks": "takes a color chosen for feeling for one that was seen",
+   "suggests": "both are strong",
+   "next": "could the thing really have looked so in any light?"
+  },
+  "dots-or-dabs": {
+   "looks": "takes every separate stroke for Seurat’s system",
+   "suggests": "dabs and dots look alike from afar",
+   "next": "are they even, planned and laid by rule?"
+  },
+  "label-is-a-group": {
+   "looks": "thinks that the later four were a club",
+   "suggests": "the name sounds like one",
+   "next": "who gave the name, and when?"
+  },
+  "later-is-better": {
+   "looks": "takes the later for the better or more advanced",
+   "suggests": "the word post sounds like progress",
+   "next": "what did Monet do after 1886?"
+  },
+  "laughed-at-so-great": {
+   "looks": "takes mockery for a proof, of bad or of good",
+   "suggests": "the story of the mocked genius is well known",
+   "next": "how many who were mocked are forgotten?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the case gives",
+   "suggests": "a guess fills a gap",
+   "next": "stay with what is told"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "say in your own words what each group asks for, then try the item again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-aim",
+   "can": "aims",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "aims",
+    "groups": {
+     "light": "to catch the light of a moment",
+     "build": "to show a lasting build",
+     "feel": "to let color speak for a feeling or an idea",
+     "dots": "to follow a system of dots and contrasts"
+    },
+    "items": [
+     {
+      "t": "“Hurry, the sun is coming through, in ten minutes it will be another river!”",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The same church front is painted again and again, at dawn, at noon, in fog.",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A woman hangs up the wash. Her face is three strokes, and the wind is in all of it.",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Steam fills the station. For a second the roof is blue.",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Spots of sun jump over jackets and hats at the open-air dance.",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The snow on the road is just beginning to melt and turns rosy.",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The boulevard from above, in the rain, lamps just lit.",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The child fidgets on the blue armchair. In a moment she will have slid off.",
+      "g": "light",
+      "e": {
+       "build": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "dots-or-dabs"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "He looks at an apple until it sits on the table as firmly as a stone.",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The mountain is built of slanting patches, like a wall of colored bricks.",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "“I want to make something solid, like the art in the museums.”",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The table is tilted a little, so that jug and fruit hold each other in balance.",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The model has to keep still like an apple, for more than a hundred sittings.",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "He looks for cone, ball and cylinder in trees, heads and roofs.",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Houses and hills lock together as if they had been there forever.",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Shade is made by turning from warm to cool, until the pear is round.",
+      "g": "build",
+      "e": {
+       "light": "moment-or-build",
+       "feel": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The bar has blood-red walls and a green ceiling, for it is meant to feel like a place of ruin.",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The field is painted red, though it was green, since a struggle takes place on it.",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The stars whirl like wheels of fire over a sleeping village.",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The dog is orange. “It was brown, but it felt orange to me.”",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "He paints his friend and gives him a deep blue behind his head, for the endless.",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The trees are blue, for the picture tells of a dream.",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Large flat areas, dark outlines, a yellow figure: a vision and not a view.",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "He makes the wheat yellower than it was, because joy was to shout from it.",
+      "g": "feel",
+      "e": {
+       "light": "feeling-or-seeing",
+       "build": "feeling-or-seeing",
+       "dots": "wrong-group"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "For two years he sets point beside point on a canvas three meters wide.",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Before he starts he reads books on color theory and draws a color circle.",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Around each figure runs a thin rim of the opposite color, worked out beforehand.",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "“They see poetry in what I do. No, I apply my method.”",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Every point is as large as the next, in the sky as well as in the grass.",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Paul Signac writes a book that explains the technique step by step.",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "He makes some sixty studies, then he works at night by lamplight, point by point.",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Orange points among the green, so that the lawn vibrates by the law of contrast.",
+      "g": "dots",
+      "e": {
+       "light": "dots-or-dabs",
+       "build": "dots-or-dabs",
+       "feel": "wrong-group"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "group-label-legend",
+   "can": "history",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "history",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Paris, April 1874: thirty artists show their work in the rooms of the photographer Nadar. Many had been turned down by the Salon.",
+      "a": "To be seen without a jury",
+      "no": {
+       "To be laughed at by the newspapers": "laughed-at-so-great",
+       "To honor the photographer Nadar": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A critic took the title of one picture, Impression, Sunrise, and made fun of “the Impressionists”.",
+      "a": "A mocking word that they later took on",
+      "no": {
+       "A program that all thirty had signed": "label-is-a-group",
+       "A prize that Monet had won": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Seurat died in 1891, Van Gogh in 1890, Gauguin in 1903, Cézanne in 1906. The word Post-Impressionists was coined in 1910.",
+      "a": "No, the name came when all were dead.",
+      "no": {
+       "Yes, a common name means a common club.": "label-is-a-group",
+       "No, for they never heard of each other in their lives.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Roger Fry needed a title for his London show. He took the vaguest name that he could find: after the Impressionists.",
+      "a": "Only that they came later",
+      "no": {
+       "That they did it better": "later-is-better",
+       "That they hated the Impressionists": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“First Impressionism, then came something more advanced, and Impressionism was over.”",
+      "a": "Monet painted on until 1926.",
+      "no": {
+       "Monet had already died by 1886.": "goes-too-far",
+       "Nothing new came after 1886.": "later-is-better"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Shows from 1874 to 1886: Berthe Morisot took part in seven of eight, Mary Cassatt in four, Marie Bracquemond in three.",
+      "a": "Three who belonged to the core or near it",
+      "no": {
+       "Three guests who were let in once, out of politeness": "goes-too-far",
+       "None who was taken seriously by the others": "goes-too-far"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A lady of good family could not sit alone in a café or go backstage at the opera. Degas and Manet could.",
+      "a": "She painted the places that were open to her.",
+      "no": {
+       "She thought that cafés were a dull subject.": "goes-too-far",
+       "She could not paint any larger spaces.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "He had shown with the Impressionists. Then he looked at one mountain for twenty years.",
+      "a": "Firmness, amid all that shimmer",
+      "no": {
+       "Speed, since his light was too slow": "moment-or-build",
+       "Color, since theirs was too gray": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a still life by Cézanne the left edge of the table does not meet the right edge behind the cloth.",
+      "a": "He bends things so that the whole holds.",
+      "no": {
+       "He had never learned to draw a straight line.": "goes-too-far",
+       "He had been in a hurry, since the light was fading.": "moment-or-build"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "About his Night Café he wrote that he had tried to express the terrible passions of people through red and green.",
+      "a": "The colors should press on us.",
+      "no": {
+       "The café should look as it does by day.": "feeling-or-seeing",
+       "The colors should mix to gray in the eye.": "dots-or-dabs"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Van Gogh wrote over 800 letters. In them he plans pictures, compares colors and orders paint exactly.",
+      "a": "Illness and careful work existed side by side.",
+      "no": {
+       "The illness painted the pictures for him.": "laughed-at-so-great",
+       "He had made up his illness in the letters.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Gauguin painted Tahiti as a garden without worries. He had expected that. He found a French colony with officials, churches and diseases from Europe.",
+      "a": "That he painted his dream and not their life",
+      "no": {
+       "That he had never been to Tahiti at all": "goes-too-far",
+       "That Tahiti had been empty before he came": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Gauguin’s use of color opened doors for others. He also used his power as a colonizer, above all toward girls and very young women.",
+      "a": "One that names both, the work and the harm",
+      "no": {
+       "One that shows the work and is silent on the rest": "goes-too-far",
+       "One that calls the colors bad after all": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two meadows. In A the strokes lie every which way, long and short. In B there are even points, and beside each green a few orange ones.",
+      "a": "B follows a system, A follows the grass.",
+      "no": {
+       "A follows a system, B follows the wind.": "dots-or-dabs",
+       "Both follow the same system of dots.": "dots-or-dabs"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "For La Grande Jatte he used a new yellow. Within a few years it turned brownish.",
+      "a": "The paint did not keep to his plan.",
+      "no": {
+       "He had confused yellow with brown.": "goes-too-far",
+       "The dots had been set too close together.": "dots-or-dabs"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "La Grande Jatte is about two by three meters. It shows people on a day off by the river, stiff as in an old temple frieze.",
+      "a": "A free afternoon gets the dignity of old art.",
+      "no": {
+       "It must have been ordered for a temple.": "goes-too-far",
+       "He wanted to catch one quick moment of light.": "moment-or-build"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Van Gogh copied woodblock prints by Hiroshige. In 1884 Kuroda Seiki came from Japan to France, and he took open-air painting back home with him.",
+      "a": "Ideas went in both directions.",
+      "no": {
+       "Only Japan learned from France.": "goes-too-far",
+       "Both came upon the same thing by pure chance.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“People laughed at them in 1874. So they were geniuses.”",
+      "a": "Nothing, for bad work is laughed at too.",
+      "no": {
+       "That laughter is a sign of great art": "laughed-at-so-great",
+       "That critics are always wrong": "laughed-at-so-great"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Some papers of 1874 mocked. Others praised the freshness and the light.",
+      "a": "No, there were both voices.",
+      "no": {
+       "Yes, no one had a kind word.": "laughed-at-so-great",
+       "No, all of them cheered.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The dealer Durand-Ruel bought their pictures in hard times and came close to ruin. In 1886 he showed them in New York. Later he said that America had saved him.",
+      "a": "A dealer took a risk and found a new public.",
+      "no": {
+       "The Salon had asked all visitors to buy them.": "goes-too-far",
+       "The pictures had been repainted for New York.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A camera could give a face exactly, but without color.",
+      "a": "It left color and personal view to painting.",
+      "no": {
+       "It proved that painting was no longer needed.": "goes-too-far",
+       "It taught painters to use only gray.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Three remarks from an imagined studio.",
+      "a": "“Quick, the mist is lifting!”",
+      "no": {
+       "“The hill still needs weight.”": "moment-or-build",
+       "“Come back in a hundred days.”": "moment-or-build"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You ask three painters why the grass is red.",
+      "a": "“Because the dream was red.”",
+      "no": {
+       "“Because the sun was setting.”": "feeling-or-seeing",
+       "“Because red strengthens the green points beside it.”": "dots-or-dabs"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Monet, Morisot, Cézanne, Van Gogh, Gauguin, Seurat",
+      "a": "Brighter color, and strokes that may be seen",
+      "no": {
+       "A smooth surface like that of porcelain": "goes-too-far",
+       "The wish to look as much like a photo as they could": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You are to write a wall text for a room with these four painters.",
+      "a": "As a name for a time, with four different aims",
+      "no": {
+       "As a name for a club with a common program": "label-is-a-group",
+       "As a name for those who had overcome Monet": "later-is-better"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "“Modern painting was made by a few men in Paris.”",
+      "a": "Women in the group, and artists elsewhere",
+      "no": {
+       "Only a few more men from Paris": "goes-too-far",
+       "Nobody, for the rest just copied": "later-is-better"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "She shows a tired mother at the washbowl, seen from above, with a striped dress and a patterned floor.",
+      "a": "Care as real work, cut like a Japanese print",
+      "no": {
+       "A holy mother with a ring of light": "goes-too-far",
+       "A queen who has her child washed by others": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You are looking for a counterexample among those who showed with the Impressionists.",
+      "a": "Degas, who worked in the studio on dancers",
+      "no": {
+       "Monet, who had a boat to paint from": "moment-or-build",
+       "Pissarro, who painted roads and fields": "moment-or-build"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In the hospital Van Gogh had only black-and-white prints of works by Millet. He painted them anew, in colors of his own.",
+      "a": "He worked like a musician who plays another’s piece.",
+      "no": {
+       "He had run out of ideas and passed them off as his own.": "goes-too-far",
+       "He wanted to find the colors that Millet had used.": "feeling-or-seeing"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You know four works, one each by Cézanne, Van Gogh, Gauguin and Seurat.",
+      "a": "“These four works go four different ways.”",
+      "no": {
+       "“All painters after 1886 went one of four ways.”": "goes-too-far",
+       "“These four had agreed on who should do what.”": "label-is-a-group"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-thing-four-aims",
+   "can": "four",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "an apple or an onion"
+     },
+     {
+      "t": "your shoe"
+     },
+     {
+      "t": "a cup by the window"
+     },
+     {
+      "t": "a tree or a house that you see from your window"
+     }
+    ]
+   },
+   "materials": "a sheet folded into four fields; colored pencils, crayons or felt pens; a clock",
+   "setup": "your subject: {t}",
+   "ask": "field 1, the moment: three minutes, no outline, only the light and the colors that are there right now | field 2, the build: ten minutes; which simple solids are in it? place patches so that it stands firm; look from two sides if you like | field 3, the feeling: first choose a word, such as lonely, proud, furious; then pick colors that say it, even if nobody could see them there | field 4, the system: make a rule first, for example: only dots, beside each color its opposite; keep to it on an area as large as a matchbox | write one word under each field: what does it give, and what does it leave out? | cover the notes and ask somebody which field belongs to which aim",
+   "watch": [
+    {
+     "see": "fields 1 and 3 look alike",
+     "means": "seen color and felt color are mixed up",
+     "next": "ask in field 3: which color would nobody expect here?"
+    },
+    {
+     "see": "field 2 is only an outline",
+     "means": "the build has to come from areas",
+     "next": "color light, middle and dark patches side by side"
+    },
+    {
+     "see": "the dots are boring",
+     "means": "yes, a system asks for patience",
+     "next": "stop at the matchbox size and look at it from three meters"
+    },
+    {
+     "see": "asks which field is the right one",
+     "means": "each answers another question",
+     "next": "say which question you like best"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mocking-review-fair-answer",
+   "can": "review",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "Monet’s Impression, Sunrise",
+      "d": "gray-blue harbor, an orange sun, boats like three dashes of a pen"
+     },
+     {
+      "w": "Seurat’s Sunday on La Grande Jatte",
+      "d": "some forty stiff people on a lawn by the river, all made of points"
+     },
+     {
+      "w": "Van Gogh’s Bedroom",
+      "d": "a bed, two chairs, a slanting floor, blue doors, a red blanket, no shadows"
+     },
+     {
+      "w": "Cézanne’s Mont Sainte-Victoire",
+      "d": "a gray-blue mountain made of patches, some of the paper or canvas left bare"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the picture: {w}. What is to be seen: {d}. If you can, look it up on a museum website",
+   "ask": "write a mocking review in three sentences, as a critic of those days who loves smooth pictures; mock the picture, not the person | underline what is true in it: what does the critic see correctly? | now answer in four sentences: 1 you are right that ... 2 it was done because ... 3 look at ... 4 if it were smooth, we would lose ... | read both aloud; which one is easier to write, and why? | last: write one honest objection that remains even after your answer",
+   "watch": [
+    {
+     "see": "the answer only says: the critic is stupid",
+     "means": "then he has won",
+     "next": "begin with what he saw correctly"
+    },
+    {
+     "see": "the answer says: it is famous today",
+     "means": "fame is no reason",
+     "next": "name something that one can see in the picture"
+    },
+    {
+     "see": "the mockery is about the painter’s illness or looks",
+     "means": "that says nothing about the picture",
+     "next": "cross it out, find something on the canvas"
+    },
+    {
+     "see": "no objection remains",
+     "means": "then the answer was too smooth",
+     "next": "what would you miss if this hung in your room?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "why shadows look blue, contrast, mixing by distance": "impressionism-color-light-and-optical-perception",
+  "Van Gogh’s self-harm and death": "not told; “illness” is enough here",
+  "Gauguin’s life in Tahiti in detail": "said in one sentence, no details",
+  "dots as a technique": "the page on Pointillism"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Impressionism",
+  "https://en.wikipedia.org/wiki/Post-Impressionism",
+  "https://en.wikipedia.org/wiki/Berthe_Morisot",
+  "https://en.wikipedia.org/wiki/Mary_Cassatt",
+  "https://en.wikipedia.org/wiki/A_Sunday_Afternoon_on_the_Island_of_La_Grande_Jatte",
+  "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+  "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne",
+  "https://en.wikipedia.org/wiki/Paul_Gauguin",
+  "https://en.wikipedia.org/wiki/Kuroda_Seiki",
+  "https://en.wikipedia.org/wiki/Paul_Durand-Ruel",
+  "https://en.wikipedia.org/wiki/Paul_Signac"
+ ],
+ "lines": {
+  "aims": "which aim is at work here?",
+  "aims.light": "It is about how something looks right now.",
+  "aims.build": "It is about what holds the thing together, in every light.",
+  "aims.feel": "The color says something that the eye did not see there.",
+  "aims.dots": "Rule and plan lead the brush, point by point.",
+  "aims.r1": "Ten minutes later the picture would be a different one.",
+  "aims.r2": "Monet did so in Rouen. Each canvas holds one hour.",
+  "aims.r3": "Berthe Morisot’s open strokes catch something passing.",
+  "aims.r4": "The next train will change it all.",
+  "aims.r5": "Light falls through moving leaves, and Renoir catches the moment.",
+  "aims.r6": "It is about one short state.",
+  "aims.r7": "Hour and weather are the subject, as in Pissarro’s views of Paris.",
+  "aims.r8": "Mary Cassatt catches a pose that does not last.",
+  "aims.r9": "Weight and form count, not a quick gleam.",
+  "aims.r10": "Cézanne painted Mont Sainte-Victoire this way more than thirty times.",
+  "aims.r11": "Lasting order is the wish. Cézanne is said to have put it like that.",
+  "aims.r12": "He bends the view for the sake of the whole.",
+  "aims.r13": "Nobody needs a hundred sittings for a passing moment.",
+  "aims.r14": "Simple solids are the frame behind the look. Cézanne advised it in a letter.",
+  "aims.r15": "No hour of the day can be read from it.",
+  "aims.r16": "Color is there to shape a solid thing.",
+  "aims.r17": "Van Gogh wrote so about his Night Café.",
+  "aims.r18": "Gauguin’s wrestling scene of 1888. The red is an idea.",
+  "aims.r19": "No sky looks so. It tells of awe and unrest.",
+  "aims.r20": "The painter says it: it was felt, not seen.",
+  "aims.r21": "Van Gogh planned a portrait this way: in place of a plain wall, infinity.",
+  "aims.r22": "The dream decides the color.",
+  "aims.r23": "It is to be read like a sign.",
+  "aims.r24": "The feeling turns up the color.",
+  "aims.r25": "Seurat worked so on A Sunday on La Grande Jatte.",
+  "aims.r26": "The rule comes before the brush.",
+  "aims.r27": "A contrast is laid on by plan.",
+  "aims.r28": "This saying is handed down from Seurat.",
+  "aims.r29": "Even points are a rule. A free dab follows the thing.",
+  "aims.r30": "One can only write down a system.",
+  "aims.r31": "What was seen outdoors is now carried out by plan.",
+  "aims.r32": "The law is named, and the points obey it.",
+  "history.i1": "Why did they hang a show of their own?",
+  "history.i1.why": "They shared the costs and hung what they wished.",
+  "history.i2": "Where does the name come from?",
+  "history.i2.why": "Names of styles are often insults at first. Gothic is another.",
+  "history.i3": "Were these four a group?",
+  "history.i3.why": "Some did know each other: Van Gogh and Gauguin shared a house for nine weeks. A group with a program they were not.",
+  "history.i4": "What does the name tell us?",
+  "history.i4.why": "A label for a poster became a chapter in every textbook.",
+  "history.i5": "What is wrong with this ladder?",
+  "history.i5.why": "His large water lilies are later than all that Van Gogh and Seurat made. Styles live side by side.",
+  "history.i6": "What part did these three women have in the shows?",
+  "history.i6.why": "Morisot was in from the start. Only Pissarro was in all eight shows.",
+  "history.i7": "Why are there so many gardens and rooms by Morisot?",
+  "history.i7.why": "What someone paints also depends on where that person may go.",
+  "history.i8": "What did Cézanne miss?",
+  "history.i8.why": "He kept their bright color and built with it.",
+  "history.i9": "Why is his table crooked?",
+  "history.i9.why": "He took weeks over such pictures, so haste is out. He also looked from more than one point.",
+  "history.i10": "What did Van Gogh want with red and green?",
+  "history.i10.why": "He says himself that it is not the true color of the place, but one that suggests a mood.",
+  "history.i11": "What does this tell about the legend of the mad genius?",
+  "history.i11.why": "He could hardly paint during his worst times. The pictures come from work.",
+  "history.i12": "What do we leave out if we only say “paradise”?",
+  "history.i12.why": "People there had names, work and a history of their own. Museums now say so beside the pictures.",
+  "history.i13": "Which account of Gauguin is fair and complete?",
+  "history.i13.why": "One does not cancel the other. People argue over how museums should do it, not over whether it happened.",
+  "history.i14": "Dab or system?",
+  "history.i14.why": "Evenness and planned opposites are the signs.",
+  "history.i15": "What went wrong with Seurat’s science?",
+  "history.i15.why": "The theory was on paper, and the chemistry was in the tube. Today we see a duller lawn than he did.",
+  "history.i16": "What does the size say?",
+  "history.i16.why": "With the light of a moment it shares the place and not the aim.",
+  "history.i17": "What did Japan have to do with it?",
+  "history.i17.why": "Flat color and bold cuts went west, bright outdoor light went east.",
+  "history.i18": "What does the mockery prove?",
+  "history.i18.why": "We remember the mocked who became famous. The others we do not count.",
+  "history.i19": "Was all the press against them?",
+  "history.i19.why": "A good story likes to leave out the friendly reviews.",
+  "history.i20": "Why did buyers come in the end?",
+  "history.i20.why": "Fame needs work, and also people who show and pay.",
+  "history.i21": "What did photography do to painting then?",
+  "history.i21.why": "It is one reason among several. Painters also learned bold cuts from photos.",
+  "history.i22": "Which remark fits Monet rather than Cézanne?",
+  "history.i22.why": "Mist lasts minutes. Weight and a hundred sittings belong to lasting build.",
+  "history.i23": "Which remark fits Gauguin?",
+  "history.i23.why": "The first is an idea, the second an observation, the third a rule.",
+  "history.i24": "What do all of them share?",
+  "history.i24.why": "That is the common ground. What each did with it differs.",
+  "history.i25": "What is the best use of the label “Post-Impressionism”?",
+  "history.i25.why": "Labels help one to find things. They do not explain them.",
+  "history.i26": "Who is missing in this story?",
+  "history.i26.why": "Morisot, Cassatt and Bracquemond belonged to it. Kuroda in Tokyo and others made their own thing of it.",
+  "history.i27": "What makes Mary Cassatt’s mothers and children new?",
+  "history.i27.why": "She studied Japanese prints closely. And she took a daily task as seriously as others took battles.",
+  "history.i28": "What would speak against “they all painted outdoors”?",
+  "history.i28.why": "Degas made fun of open-air painters. He still helped to organize the shows.",
+  "history.i29": "What does the copy show?",
+  "history.i29.why": "He compared it with music himself. He did not hide whose pictures they were.",
+  "history.i30": "Which sentence is safe?",
+  "history.i30.why": "It says what one can see in four works. The rest would need many more."
+ }
+}

@@ -1,0 +1,1487 @@
+{
+ "topic": "logic-gates-fundamentals",
+ "learner": "self",
+ "understand": {
+  "gate": "a gate takes one or two bits in and gives one bit out by a fixed rule",
+  "rules": "AND: 1 only if all inputs are 1; OR: 1 if at least one input is 1, both too; NOT: turns 0 into 1 and 1 into 0; XOR: 1 if the two differ; NAND: the opposite of AND; NOR: the opposite of OR",
+  "table": "a truth table lists every possible input; two inputs make 4 rows, three make 8",
+  "compare": "two circuits do the same job only if every row agrees; one row that differs is enough to show that they do not",
+  "build": "AND, OR and NOT are enough to build every table; so is NAND alone"
+ },
+ "can": {
+  "row": {
+   "claim": "produce",
+   "does": "works out a small circuit row by row"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "finds the gate behind an everyday rule"
+  },
+  "same": {
+   "claim": "explain",
+   "does": "finds the row that breaks a claim, or sees that none does"
+  },
+  "people": {
+   "claim": "explain",
+   "does": "builds a circuit that adds two bits on paper"
+  },
+  "nand": {
+   "claim": "produce",
+   "does": "builds gates out of NAND alone and proves it by a table"
+  }
+ },
+ "errors": {
+  "takes-or-for-one-only": {
+   "looks": "leaves out the case where both are 1",
+   "suggests": "in daily speech “or” often means one of the two",
+   "next": "in logic, OR is 1 when both are 1 as well; one but not both is XOR"
+  },
+  "takes-any-for-all": {
+   "looks": "takes one 1 as enough for AND, or asks for all in OR",
+   "suggests": "the two rules may be swapped",
+   "next": "AND: all; OR: at least one"
+  },
+  "forgets-the-not": {
+   "looks": "works the circuit out without the NOT",
+   "suggests": "NOT is a small word",
+   "next": "underline each NOT and turn that value first"
+  },
+  "turns-the-wrong-part": {
+   "looks": "turns the inputs where the result should be turned, or the other way around",
+   "suggests": "the parentheses may be read past",
+   "next": "work out the parentheses first"
+  },
+  "misses-a-row": {
+   "looks": "says that they always agree",
+   "suggests": "may have tried one or two rows only",
+   "next": "write all four rows"
+  },
+  "finds-a-false-break": {
+   "looks": "names a row in which both agree",
+   "suggests": "may have worked out one side only",
+   "next": "write both results side by side"
+  },
+  "wrong-group": {
+   "looks": "chooses another gate",
+   "suggests": "the case with both, or with none, may not have been tried",
+   "next": "ask: what happens if both are true? what if none is?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "one-row-fits",
+   "can": "row",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "row",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A AND (B OR C)",
+      "a": "A = 1, B = 1, C = 1",
+      "no": {
+       "A = 0, B = 1, C = 0": "takes-any-for-all",
+       "A = 1, B = 0, C = 0": "takes-any-for-all",
+       "A = 0, B = 1, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "(A AND B) OR C",
+      "a": "A = 1, B = 1, C = 1",
+      "no": {
+       "A = 0, B = 0, C = 0": "takes-any-for-all",
+       "A = 0, B = 1, C = 0": "takes-any-for-all",
+       "A = 1, B = 0, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A OR (B AND C)",
+      "a": "A = 0, B = 1, C = 1",
+      "no": {
+       "A = 0, B = 0, C = 0": "takes-any-for-all",
+       "A = 0, B = 1, C = 0": "takes-any-for-all",
+       "A = 0, B = 0, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "(A OR B) AND C",
+      "a": "A = 1, B = 0, C = 1",
+      "no": {
+       "A = 0, B = 0, C = 1": "takes-any-for-all",
+       "A = 1, B = 0, C = 0": "takes-any-for-all",
+       "A = 0, B = 1, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A AND B AND C",
+      "a": "A = 1, B = 1, C = 1",
+      "no": {
+       "A = 1, B = 0, C = 0": "takes-any-for-all",
+       "A = 0, B = 0, C = 1": "takes-any-for-all",
+       "A = 0, B = 0, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A XOR (B AND C)",
+      "a": "A = 1, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 1, C = 1": "takes-any-for-all",
+       "A = 0, B = 0, C = 1": "takes-any-for-all",
+       "A = 0, B = 0, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "(A XOR B) AND C",
+      "a": "A = 1, B = 0, C = 1",
+      "no": {
+       "A = 0, B = 0, C = 1": "takes-any-for-all",
+       "A = 0, B = 0, C = 0": "takes-any-for-all",
+       "A = 1, B = 1, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "(A XOR B) OR C",
+      "a": "A = 1, B = 0, C = 1",
+      "no": {
+       "A = 1, B = 1, C = 0": "takes-any-for-all",
+       "A = 0, B = 0, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "NOT A AND (B OR C)",
+      "a": "A = 0, B = 0, C = 1",
+      "no": {
+       "A = 0, B = 0, C = 0": "forgets-the-not",
+       "A = 1, B = 1, C = 1": "forgets-the-not",
+       "A = 1, B = 1, C = 0": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A AND NOT (B OR C)",
+      "a": "A = 1, B = 0, C = 0",
+      "no": {
+       "A = 0, B = 0, C = 1": "turns-the-wrong-part",
+       "A = 1, B = 1, C = 1": "turns-the-wrong-part",
+       "A = 0, B = 1, C = 0": "turns-the-wrong-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "NOT (A AND B) AND C",
+      "a": "A = 0, B = 1, C = 1",
+      "no": {
+       "A = 0, B = 1, C = 0": "turns-the-wrong-part",
+       "A = 1, B = 1, C = 1": "turns-the-wrong-part",
+       "A = 0, B = 0, C = 0": "turns-the-wrong-part"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "(A OR B) AND NOT C",
+      "a": "A = 1, B = 1, C = 0",
+      "no": {
+       "A = 0, B = 0, C = 1": "forgets-the-not",
+       "A = 1, B = 0, C = 1": "forgets-the-not",
+       "A = 1, B = 1, C = 1": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "NOT (A OR B) OR C",
+      "a": "A = 0, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 0, C = 0": "turns-the-wrong-part",
+       "A = 1, B = 1, C = 0": "turns-the-wrong-part",
+       "A = 0, B = 1, C = 0": "turns-the-wrong-part"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A AND (B XOR C)",
+      "a": "A = 1, B = 0, C = 1",
+      "no": {
+       "A = 0, B = 1, C = 0": "takes-any-for-all",
+       "A = 0, B = 0, C = 0": "takes-any-for-all",
+       "A = 1, B = 1, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "(A AND NOT B) OR C",
+      "a": "A = 1, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 1, C = 0": "forgets-the-not",
+       "A = 0, B = 0, C = 0": "forgets-the-not",
+       "A = 0, B = 1, C = 0": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "(A NOR B) AND C",
+      "a": "A = 0, B = 0, C = 1",
+      "no": {
+       "A = 0, B = 1, C = 1": "forgets-the-not",
+       "A = 1, B = 1, C = 1": "forgets-the-not",
+       "A = 1, B = 1, C = 0": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "(A NAND B) AND C",
+      "a": "A = 0, B = 1, C = 1",
+      "no": {
+       "A = 1, B = 0, C = 0": "forgets-the-not",
+       "A = 0, B = 1, C = 0": "forgets-the-not",
+       "A = 1, B = 1, C = 0": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "(A NOR B) OR C",
+      "a": "A = 1, B = 0, C = 1",
+      "no": {
+       "A = 1, B = 1, C = 0": "forgets-the-not",
+       "A = 0, B = 1, C = 0": "forgets-the-not",
+       "A = 1, B = 0, C = 0": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A AND (B OR C)",
+      "a": "A = 0, B = 1, C = 0",
+      "no": {
+       "A = 1, B = 0, C = 1": "takes-any-for-all",
+       "A = 1, B = 1, C = 0": "takes-any-for-all",
+       "A = 1, B = 1, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(A AND B) OR C",
+      "a": "A = 0, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 1, C = 1": "takes-any-for-all",
+       "A = 1, B = 1, C = 0": "takes-any-for-all",
+       "A = 0, B = 1, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A OR (B AND C)",
+      "a": "A = 0, B = 0, C = 1",
+      "no": {
+       "A = 1, B = 1, C = 1": "takes-any-for-all",
+       "A = 0, B = 1, C = 1": "takes-any-for-all",
+       "A = 1, B = 0, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "(A OR B) AND C",
+      "a": "A = 0, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 1, C = 1": "takes-any-for-all",
+       "A = 0, B = 1, C = 1": "takes-any-for-all",
+       "A = 1, B = 0, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A XOR (B AND C)",
+      "a": "A = 0, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 0, C = 0": "takes-any-for-all",
+       "A = 1, B = 1, C = 0": "takes-any-for-all",
+       "A = 1, B = 0, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "(A XOR B) AND C",
+      "a": "A = 1, B = 1, C = 0",
+      "no": {
+       "A = 1, B = 0, C = 1": "takes-any-for-all",
+       "A = 0, B = 1, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "(A XOR B) OR C",
+      "a": "A = 1, B = 1, C = 0",
+      "no": {
+       "A = 0, B = 0, C = 1": "takes-any-for-all",
+       "A = 1, B = 0, C = 1": "takes-any-for-all",
+       "A = 0, B = 1, C = 1": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "NOT A AND (B OR C)",
+      "a": "A = 1, B = 0, C = 1",
+      "no": {
+       "A = 0, B = 0, C = 1": "forgets-the-not",
+       "A = 0, B = 1, C = 0": "forgets-the-not",
+       "A = 0, B = 1, C = 1": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "NOT (A AND B) AND C",
+      "a": "A = 0, B = 1, C = 0",
+      "no": {
+       "A = 0, B = 1, C = 1": "turns-the-wrong-part",
+       "A = 1, B = 0, C = 1": "turns-the-wrong-part",
+       "A = 0, B = 0, C = 1": "turns-the-wrong-part"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "(A OR B) AND NOT C",
+      "a": "A = 0, B = 1, C = 1",
+      "no": {
+       "A = 1, B = 0, C = 0": "forgets-the-not",
+       "A = 0, B = 1, C = 0": "forgets-the-not",
+       "A = 1, B = 1, C = 0": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "NOT (A OR B) OR C",
+      "a": "A = 1, B = 1, C = 0",
+      "no": {
+       "A = 0, B = 1, C = 1": "turns-the-wrong-part",
+       "A = 1, B = 1, C = 1": "turns-the-wrong-part",
+       "A = 0, B = 0, C = 0": "turns-the-wrong-part"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A AND (B XOR C)",
+      "a": "A = 0, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 0, C = 1": "takes-any-for-all",
+       "A = 1, B = 1, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "(A AND NOT B) OR C",
+      "a": "A = 0, B = 1, C = 0",
+      "no": {
+       "A = 0, B = 1, C = 1": "forgets-the-not",
+       "A = 0, B = 0, C = 1": "forgets-the-not",
+       "A = 1, B = 0, C = 1": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "NOT (A AND B AND C)",
+      "a": "A = 1, B = 1, C = 1",
+      "no": {
+       "A = 0, B = 0, C = 0": "turns-the-wrong-part",
+       "A = 0, B = 0, C = 1": "turns-the-wrong-part",
+       "A = 1, B = 0, C = 0": "turns-the-wrong-part"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A OR B OR C",
+      "a": "A = 0, B = 0, C = 0",
+      "no": {
+       "A = 1, B = 1, C = 1": "takes-any-for-all",
+       "A = 0, B = 1, C = 1": "takes-any-for-all",
+       "A = 1, B = 0, C = 0": "takes-any-for-all"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "(A NAND B) AND C",
+      "a": "A = 1, B = 1, C = 0",
+      "no": {
+       "A = 0, B = 0, C = 1": "forgets-the-not",
+       "A = 1, B = 0, C = 1": "forgets-the-not",
+       "A = 0, B = 1, C = 1": "forgets-the-not"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "(A NOR B) OR C",
+      "a": "A = 1, B = 0, C = 0",
+      "no": {
+       "A = 0, B = 1, C = 1": "forgets-the-not",
+       "A = 0, B = 0, C = 1": "forgets-the-not",
+       "A = 0, B = 0, C = 0": "forgets-the-not"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rule-behind-the-gate",
+   "can": "story",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "story",
+    "groups": {
+     "and": "AND",
+     "or": "OR",
+     "xor": "XOR",
+     "nor": "NOR"
+    },
+    "items": [
+     {
+      "t": "The vault opens only when both keys are turned.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The press moves only while the left and the right button are held down.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A ticket is valid if it is paid and stamped. Light on: valid.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The rocket countdown goes on only if crew and weather team both say yes.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The lamp lights only if it is dark and somebody moves.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The file is deleted only if you click Delete and then confirm.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The gate lifts if the car has a pass and the space behind is free.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The mill runs only if the lid is shut and the switch is on.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The team goes on if it wins this match and the next one.",
+      "g": "and",
+      "e": {
+       "or": "takes-any-for-all",
+       "xor": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The alarm rings if the door is open, the window is open, or both.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The bus stops if at least one of two buttons was pressed.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Entry is free if you are under 12 or live in town. Both is fine.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The pump starts if one of two sensors, or each of them, reports water.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The screen wakes up if a key or the mouse is touched, or both at once.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The warning light comes on if at least one of two tires is low.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The door opens from inside or outside; two people pressing together open it too.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A page is printed if it has text or a picture, also if it has both.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Practice is off if it storms or the coach is ill. Both on one day: off too.",
+      "g": "or",
+      "e": {
+       "and": "takes-any-for-all",
+       "xor": "takes-or-for-one-only",
+       "nor": "wrong-group"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Two switches on one stair lamp: it is on when the switches stand differently.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "You may pick soup or salad, one of them and not both. Light on: order accepted.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two scouts guess heads or tails. The bell rings if their guesses differ.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The checker beeps if two copies of a bit are not the same.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In a quiz show the lamp glows if exactly one of the two teams has pressed.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A game point counts if one player answers right and the other wrong.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A light shows when exactly one of two doors of an airlock is open.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The total of two whole numbers is odd if exactly one of them is odd. Light on: odd.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A robot turns if just one of its two wheels moves forward.",
+      "g": "xor",
+      "e": {
+       "or": "takes-or-for-one-only",
+       "and": "wrong-group",
+       "nor": "wrong-group"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The room counts as empty only if neither sensor sees anybody.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Lamp or sun: each of them alone keeps the night light off. Output 1: the night light shines.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Talking or a ringing phone, each alone, keeps the quiet sign dark. Output 1: the sign glows.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The oven door unlocks, except when it is hot, running, or both.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The board shows 0 to 0 only as long as neither side has scored.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A seat is free if it is neither taken nor reserved.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "The box may be stacked, except when it is wet, open, or both.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "The all-clear light stays dark if there is smoke, gas, or both. Output 1: the light is on.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "The road is open only if there is neither ice nor flood.",
+      "g": "nor",
+      "e": {
+       "and": "forgets-the-not",
+       "or": "forgets-the-not",
+       "xor": "wrong-group"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "break-the-claim",
+   "can": "same",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "same",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Claim: A always gives the same as A OR (A AND B).",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Claim: B OR A always gives the same as A OR B.",
+      "a": "no row does it",
+      "no": {
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 1, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Claim: A NOR B always gives the same as NOT A AND B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 1, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Claim: A NAND B always gives the same as A OR NOT B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Claim: A XOR B always gives the same as A AND NOT B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Claim: A AND NOT B always gives the same as NOT A AND B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Claim: A OR NOT B always gives the same as NOT A OR B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Claim: A always gives the same as A AND (A OR B).",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 1, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Claim: NOT (A AND B) always gives the same as NOT A OR NOT B.",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Claim: NOT B always gives the same as A NOR B.",
+      "a": "A = 1, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Claim: NOT A AND B always gives the same as B.",
+      "a": "A = 1, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 1, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Claim: A OR NOT B always gives the same as A.",
+      "a": "A = 0, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Claim: A AND B always gives the same as NOT (A NAND B).",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Claim: A always gives the same as A OR B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Claim: A AND NOT B always gives the same as A XOR B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Claim: A NAND B always gives the same as NOT A OR B.",
+      "a": "A = 1, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Claim: A OR B always gives the same as A AND B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Claim: A XOR B always gives the same as (A AND NOT B) OR (NOT A AND B).",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Claim: A XOR B always gives the same as NOT A AND B.",
+      "a": "A = 1, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Claim: NOT (A AND B) always gives the same as NOT A AND NOT B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Claim: NOT A always gives the same as A NAND B.",
+      "a": "A = 1, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Claim: A OR B always gives the same as A OR (NOT A AND B).",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: NOT (A OR B) always gives the same as NOT A AND NOT B.",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Claim: A NAND B always gives the same as A NOR B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Claim: A AND B always gives the same as NOT (NOT A OR NOT B).",
+      "a": "no row does it",
+      "no": {
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Claim: A XOR B always gives the same as A NAND B.",
+      "a": "A = 0, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Claim: A AND B always gives the same as A XOR B.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Claim: A OR B always gives the same as A XOR B.",
+      "a": "A = 1, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Claim: NOT A always gives the same as A NAND A.",
+      "a": "no row does it",
+      "no": {
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 0, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Claim: A NOR B always gives the same as NOT A.",
+      "a": "A = 0, B = 1",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Claim: A OR B always gives the same as NOT A NAND NOT B.",
+      "a": "no row does it",
+      "no": {
+       "A = 0, B = 1": "finds-a-false-break",
+       "A = 1, B = 0": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Claim: A always gives the same as A AND B.",
+      "a": "A = 1, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Claim: A NOR B always gives the same as A XOR B.",
+      "a": "A = 1, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Claim: NOT (A OR B) always gives the same as NOT A OR NOT B.",
+      "a": "A = 1, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 0, B = 0": "finds-a-false-break",
+       "A = 1, B = 1": "finds-a-false-break"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Claim: A OR B always gives the same as B.",
+      "a": "A = 1, B = 0",
+      "no": {
+       "no row does it": "misses-a-row",
+       "A = 1, B = 1": "finds-a-false-break",
+       "A = 0, B = 0": "finds-a-false-break"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-bits-added-on-paper",
+   "can": "people",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "0",
+      "b": "1",
+      "s": "1",
+      "c": "0",
+      "v": "01, one"
+     },
+     {
+      "a": "1",
+      "b": "1",
+      "s": "0",
+      "c": "1",
+      "v": "10, two"
+     },
+     {
+      "a": "1",
+      "b": "0",
+      "s": "1",
+      "c": "0",
+      "v": "01, one"
+     },
+     {
+      "a": "0",
+      "b": "0",
+      "s": "0",
+      "c": "0",
+      "v": "00, zero"
+     }
+    ]
+   },
+   "materials": "paper and pencil, two slips marked 0 on one side and 1 on the other",
+   "setup": "draw two boxes side by side and write XOR in one and AND in the other; draw a line from input A to both boxes, and a line from input B to both boxes; begin with A = {a} and B = {b}",
+   "ask": "push the slips along the lines and write the output under each box (XOR gives {s}, AND gives {c}) | write the AND output first and the XOR output second: which number is that in binary? ({v}) | fill in all four rows | say why XOR gives the right-hand digit and AND the carry | why would OR in place of XOR fail? name the one row | with partners, each person can be one gate",
+   "watch": [
+    {
+     "see": "OR seems to work as well",
+     "means": "it agrees in three rows of four",
+     "next": "try 1 and 1"
+    },
+    {
+     "see": "you write the two outputs the other way around",
+     "means": "the carry is worth 2 and stands at the left",
+     "next": "read 1 and 0 as a binary number"
+    },
+    {
+     "see": "you explain it with odd and even",
+     "means": "right: XOR is 1 when the sum is odd",
+     "next": "say the same for the carry"
+    }
+   ],
+   "safety": "this is a drawing game; no wires and no batteries are needed"
+  },
+  {
+   "id": "everything-from-one-gate",
+   "can": "nand",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "NOT A",
+      "h": "give A to both inputs of one NAND",
+      "k": "one"
+     },
+     {
+      "g": "A AND B",
+      "h": "one NAND, then turn its output with a second NAND used as NOT",
+      "k": "two"
+     },
+     {
+      "g": "A OR B",
+      "h": "turn A, turn B, then put both into a third NAND",
+      "k": "three"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "NAND gives 0 only when both inputs are 1; your job: build {g} from NAND gates alone; {k} will do",
+   "ask": "write the table of NAND: 1, 1, 1, 0 | draw your circuit; you may join one line to both inputs of a gate | write the value on every line for each row of the table | compare with the table you wanted: all rows, not only one | a hint if you need it: {h} | why can AND gates alone never build NOT? look at the row where all inputs are 1",
+   "watch": [
+    {
+     "see": "one row is wrong",
+     "means": "most often the row with both inputs 1",
+     "next": "follow that row gate by gate"
+    },
+    {
+     "see": "you use more gates than needed",
+     "means": "it is still right if every row fits",
+     "next": "look for two NOT gates in a row: they cancel"
+    },
+    {
+     "see": "you say: AND of ones is always 1",
+     "means": "that is the proof",
+     "next": "NOT must give 0 there, and no chain of ANDs can"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "real wiring": "not needed, and not for learning alone; drawings do the job",
+  "voltage levels and transistors": "later topics",
+  "typed truth tables": "needs a generator (truthTable); named in the report"
+ },
+ "sources": [
+  "https://experts.illinois.edu/en/publications/how-do-students-misunderstand-number-representations/ (summary only)",
+  "https://ideals.illinois.edu/items/101400 (Boolean Blunders, summary only)",
+  "all truth tables computed by script"
+ ],
+ "lines": {
+  "row.i1": "which inputs make the output 1?",
+  "row.i1.why": "With A = 1, B = 1, C = 1: B OR C gives 1; the whole gives 1.",
+  "row.i2": "which inputs make the output 1?",
+  "row.i2.why": "With A = 1, B = 1, C = 1: A AND B gives 1; the whole gives 1.",
+  "row.i3": "which inputs make the output 1?",
+  "row.i3.why": "With A = 0, B = 1, C = 1: B AND C gives 1; the whole gives 1.",
+  "row.i4": "which inputs make the output 1?",
+  "row.i4.why": "With A = 1, B = 0, C = 1: A OR B gives 1; the whole gives 1.",
+  "row.i5": "which inputs make the output 1?",
+  "row.i5.why": "With A = 1, B = 1, C = 1: A AND B AND C gives 1.",
+  "row.i6": "which inputs make the output 1?",
+  "row.i6.why": "With A = 1, B = 0, C = 0: B AND C gives 0; the whole gives 1.",
+  "row.i7": "which inputs make the output 1?",
+  "row.i7.why": "With A = 1, B = 0, C = 1: A XOR B gives 1; the whole gives 1.",
+  "row.i8": "which inputs make the output 1?",
+  "row.i8.why": "With A = 1, B = 0, C = 1: A XOR B gives 1; the whole gives 1.",
+  "row.i9": "which inputs make the output 1?",
+  "row.i9.why": "With A = 0, B = 0, C = 1: B OR C gives 1; the whole gives 1.",
+  "row.i10": "which inputs make the output 1?",
+  "row.i10.why": "With A = 1, B = 0, C = 0: B OR C gives 0; the whole gives 1.",
+  "row.i11": "which inputs make the output 1?",
+  "row.i11.why": "With A = 0, B = 1, C = 1: A AND B gives 0; the whole gives 1.",
+  "row.i12": "which inputs make the output 1?",
+  "row.i12.why": "With A = 1, B = 1, C = 0: A OR B gives 1; the whole gives 1.",
+  "row.i13": "which inputs make the output 1?",
+  "row.i13.why": "With A = 0, B = 0, C = 0: A OR B gives 0; the whole gives 1.",
+  "row.i14": "which inputs make the output 1?",
+  "row.i14.why": "With A = 1, B = 0, C = 1: B XOR C gives 1; the whole gives 1.",
+  "row.i15": "which inputs make the output 1?",
+  "row.i15.why": "With A = 1, B = 0, C = 0: A AND NOT B gives 1; the whole gives 1.",
+  "row.i16": "which inputs make the output 1?",
+  "row.i16.why": "With A = 0, B = 0, C = 1: A NOR B gives 1; the whole gives 1.",
+  "row.i17": "which inputs make the output 1?",
+  "row.i17.why": "With A = 0, B = 1, C = 1: A NAND B gives 1; the whole gives 1.",
+  "row.i18": "which inputs make the output 1?",
+  "row.i18.why": "With A = 1, B = 0, C = 1: A NOR B gives 0; the whole gives 1.",
+  "row.i19": "which inputs make the output 0?",
+  "row.i19.why": "With A = 0, B = 1, C = 0: B OR C gives 1; the whole gives 0.",
+  "row.i20": "which inputs make the output 0?",
+  "row.i20.why": "With A = 0, B = 0, C = 0: A AND B gives 0; the whole gives 0.",
+  "row.i21": "which inputs make the output 0?",
+  "row.i21.why": "With A = 0, B = 0, C = 1: B AND C gives 0; the whole gives 0.",
+  "row.i22": "which inputs make the output 0?",
+  "row.i22.why": "With A = 0, B = 0, C = 0: A OR B gives 0; the whole gives 0.",
+  "row.i23": "which inputs make the output 0?",
+  "row.i23.why": "With A = 0, B = 0, C = 0: B AND C gives 0; the whole gives 0.",
+  "row.i24": "which inputs make the output 0?",
+  "row.i24.why": "With A = 1, B = 1, C = 0: A XOR B gives 0; the whole gives 0.",
+  "row.i25": "which inputs make the output 0?",
+  "row.i25.why": "With A = 1, B = 1, C = 0: A XOR B gives 0; the whole gives 0.",
+  "row.i26": "which inputs make the output 0?",
+  "row.i26.why": "With A = 1, B = 0, C = 1: B OR C gives 1; the whole gives 0.",
+  "row.i27": "which inputs make the output 0?",
+  "row.i27.why": "With A = 0, B = 1, C = 0: A AND B gives 0; the whole gives 0.",
+  "row.i28": "which inputs make the output 0?",
+  "row.i28.why": "With A = 0, B = 1, C = 1: A OR B gives 1; the whole gives 0.",
+  "row.i29": "which inputs make the output 0?",
+  "row.i29.why": "With A = 1, B = 1, C = 0: A OR B gives 1; the whole gives 0.",
+  "row.i30": "which inputs make the output 0?",
+  "row.i30.why": "With A = 0, B = 0, C = 0: B XOR C gives 0; the whole gives 0.",
+  "row.i31": "which inputs make the output 0?",
+  "row.i31.why": "With A = 0, B = 1, C = 0: A AND NOT B gives 0; the whole gives 0.",
+  "row.i32": "which inputs make the output 0?",
+  "row.i32.why": "With A = 1, B = 1, C = 1: A AND B AND C gives 1; the whole gives 0.",
+  "row.i33": "which inputs make the output 0?",
+  "row.i33.why": "With A = 0, B = 0, C = 0: A OR B OR C gives 0.",
+  "row.i34": "which inputs make the output 0?",
+  "row.i34.why": "With A = 1, B = 1, C = 0: A NAND B gives 0; the whole gives 0.",
+  "row.i35": "which inputs make the output 0?",
+  "row.i35.why": "With A = 1, B = 0, C = 0: A NOR B gives 0; the whole gives 0.",
+  "story": "each sentence hides a rule with two inputs; which gate gives 1 exactly when the thing happens?",
+  "story.and": "both must be true, so it is AND",
+  "story.or": "one is enough, and both are fine too, so it is OR",
+  "story.xor": "exactly one of the two, so it is XOR",
+  "story.nor": "only if neither is true, so it is NOR",
+  "story.r1": "One key alone does nothing. All inputs must be 1.",
+  "story.r2": "Each button alone leaves the press still.",
+  "story.r3": "Paid without a stamp fails, and so does a stamp without pay.",
+  "story.r4": "A single no stops it.",
+  "story.r5": "Dark with no movement leaves it off. So does movement by day.",
+  "story.r6": "Without the second step nothing happens.",
+  "story.r7": "A pass alone is not enough.",
+  "story.r8": "An open lid keeps it still, whatever the switch says.",
+  "story.r9": "One win of two is not enough.",
+  "story.r10": "Any opening is enough, and two openings ring it too.",
+  "story.r11": "At least one: one press or two, it stops.",
+  "story.r12": "One reason is enough. Two reasons do no harm.",
+  "story.r13": "It stays off only if both are dry.",
+  "story.r14": "Any touch wakes it.",
+  "story.r15": "One low tire is enough, two as well.",
+  "story.r16": "Pressing on both sides also gives 1.",
+  "story.r17": "Only an empty page is left out.",
+  "story.r18": "One reason is enough, and two reasons give the same result.",
+  "story.r19": "Different: on. Alike: off.",
+  "story.r20": "None is refused and both are refused.",
+  "story.r21": "The same guess twice gives no bell.",
+  "story.r22": "0 and 1 differ, so it beeps. Equal bits keep it quiet.",
+  "story.r23": "Both teams or no team: the lamp is dark.",
+  "story.r24": "Both right or both wrong gives no point.",
+  "story.r25": "Both shut or both open: no light.",
+  "story.r26": "Odd plus odd is even, and so is even plus even.",
+  "story.r27": "Both wheels: straight ahead. None: it stands.",
+  "story.r28": "One report of a person is enough to make it 0.",
+  "story.r29": "Any other light turns it off.",
+  "story.r30": "A voice or a ring makes it dark.",
+  "story.r31": "Hot keeps it locked, running keeps it locked.",
+  "story.r32": "A single goal on either side changes that.",
+  "story.r33": "One of the two is enough to block it.",
+  "story.r34": "Wet or open: the answer turns to 0.",
+  "story.r35": "Smoke or gas alone keeps the light off.",
+  "story.r36": "Either one closes it.",
+  "same.i1": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i1.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 1, 1 and the second 0, 0, 1, 1.",
+  "same.i2": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i2.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 1 and the second 0, 1, 1, 1.",
+  "same.i3": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i3.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 0, 0 and the second 0, 1, 0, 0.",
+  "same.i4": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i4.why": "For the rows 00, 01, 10, 11 the first gives 1, 1, 1, 0 and the second 1, 0, 1, 1.",
+  "same.i5": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i5.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 0 and the second 0, 0, 1, 0.",
+  "same.i6": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i6.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 1, 0 and the second 0, 1, 0, 0.",
+  "same.i7": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i7.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 1, 1 and the second 1, 1, 0, 1.",
+  "same.i8": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i8.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 1, 1 and the second 0, 0, 1, 1.",
+  "same.i9": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i9.why": "For the rows 00, 01, 10, 11 the first gives 1, 1, 1, 0 and the second 1, 1, 1, 0.",
+  "same.i10": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i10.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 1, 0 and the second 1, 0, 0, 0.",
+  "same.i11": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i11.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 0, 0 and the second 0, 1, 0, 1.",
+  "same.i12": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i12.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 1, 1 and the second 0, 0, 1, 1.",
+  "same.i13": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i13.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 0, 1 and the second 0, 0, 0, 1.",
+  "same.i14": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i14.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 1, 1 and the second 0, 1, 1, 1.",
+  "same.i15": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i15.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 1, 0 and the second 0, 1, 1, 0.",
+  "same.i16": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i16.why": "For the rows 00, 01, 10, 11 the first gives 1, 1, 1, 0 and the second 1, 1, 0, 1.",
+  "same.i17": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i17.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 1 and the second 0, 0, 0, 1.",
+  "same.i18": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i18.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 0 and the second 0, 1, 1, 0.",
+  "same.i19": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i19.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 0 and the second 0, 1, 0, 0.",
+  "same.i20": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i20.why": "For the rows 00, 01, 10, 11 the first gives 1, 1, 1, 0 and the second 1, 0, 0, 0.",
+  "same.i21": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i21.why": "For the rows 00, 01, 10, 11 the first gives 1, 1, 0, 0 and the second 1, 1, 1, 0.",
+  "same.i22": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i22.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 1 and the second 0, 1, 1, 1.",
+  "same.i23": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i23.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 0, 0 and the second 1, 0, 0, 0.",
+  "same.i24": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i24.why": "For the rows 00, 01, 10, 11 the first gives 1, 1, 1, 0 and the second 1, 0, 0, 0.",
+  "same.i25": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i25.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 0, 1 and the second 0, 0, 0, 1.",
+  "same.i26": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i26.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 0 and the second 1, 1, 1, 0.",
+  "same.i27": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i27.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 0, 1 and the second 0, 1, 1, 0.",
+  "same.i28": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i28.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 1 and the second 0, 1, 1, 0.",
+  "same.i29": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i29.why": "For the rows 00, 01, 10, 11 the first gives 1, 1, 0, 0 and the second 1, 1, 0, 0.",
+  "same.i30": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i30.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 0, 0 and the second 1, 1, 0, 0.",
+  "same.i31": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i31.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 1 and the second 0, 1, 1, 1.",
+  "same.i32": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i32.why": "For the rows 00, 01, 10, 11 the first gives 0, 0, 1, 1 and the second 0, 0, 0, 1.",
+  "same.i33": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i33.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 0, 0 and the second 0, 1, 1, 0.",
+  "same.i34": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i34.why": "For the rows 00, 01, 10, 11 the first gives 1, 0, 0, 0 and the second 1, 1, 1, 0.",
+  "same.i35": "which row breaks the claim? (NOT belongs only to what comes right after it)",
+  "same.i35.why": "For the rows 00, 01, 10, 11 the first gives 0, 1, 1, 1 and the second 0, 1, 0, 1."
+ }
+}

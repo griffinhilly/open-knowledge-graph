@@ -1,0 +1,190 @@
+{
+ "title": "Stem-and-leaf plots",
+ "intro": "You are learning to sort numbers into rows of stems and leaves. You see their shape and can still read each one.",
+ "errors": {
+  "does-not-use-the-legend": {
+   "means": "You may expect tens and ones every time.",
+   "next": "Read the key first, then one number aloud."
+  },
+  "overlooks-the-empty-row": {
+   "means": "An empty row looks like nothing, but it shows a gap.",
+   "next": "Treat the rows as a scale, like the marks on a ruler."
+  },
+  "takes-an-empty-row-for-zero": {
+   "means": "No leaf and the leaf 0 are not the same.",
+   "next": "Look for a written 0 among the leaves. Only that stands for a number."
+  },
+  "reads-one-row-only": {
+   "means": "The other rows count too.",
+   "next": "Find every row that fits the question."
+  },
+  "looks-at-one-row-only": {
+   "means": "Another number may occur more often.",
+   "next": "Compare the longest runs in all rows."
+  },
+  "joins-the-wrong-leaf": {
+   "means": "You joined a leaf from another row.",
+   "next": "Stay in one row."
+  },
+  "swaps-stem-and-leaf": {
+   "means": "The same two digits make two numbers.",
+   "next": "Take the leaf as the last digit."
+  },
+  "writes-the-whole-number": {
+   "means": "The stem already gives the first digits.",
+   "next": "Write one digit for each leaf."
+  },
+  "leaves-the-leaves-unsorted": {
+   "means": "The middle cannot be counted when the leaves are unsorted.",
+   "next": "Sort each row from small to large."
+  },
+  "drops-repeats": {
+   "means": "A row looks too short when repeats are dropped.",
+   "next": "Write one leaf for each number."
+  },
+  "splits-in-the-wrong-place": {
+   "means": "That split works for two digits only.",
+   "next": "Cut just before the last digit."
+  },
+  "takes-the-middle-row": {
+   "means": "The middle row is not the middle of the data.",
+   "next": "Count leaves from the top."
+  },
+  "does-not-count-from-the-ends": {
+   "means": "You need the count of leaves to find the row.",
+   "next": "Add up the leaves row by row."
+  },
+  "reads-the-plot-the-wrong-way": {
+   "means": "A long row means many numbers, not large ones.",
+   "next": "Find the stem of the long row."
+  },
+  "does-not-look-at-the-length": {
+   "means": "The length of a row shows how many numbers it holds.",
+   "next": "Compare the longest and the shortest row."
+  },
+  "thinks-a-row-has-ten-places": {
+   "means": "There are ten digits, but each can come again.",
+   "next": "Write the number 23 five times."
+  },
+  "does-not-know-the-histogram": {
+   "means": "The bars of a histogram show only counts.",
+   "next": "Recall what each bar stands for."
+  },
+  "reads-the-wrong-side": {
+   "means": "Both sides share the stems, so it is easy to cross over.",
+   "next": "Cover one side with your hand."
+  },
+  "does-not-compare-with-the-data": {
+   "means": "The leaves may not have been counted.",
+   "next": "Count the data, then count the leaves."
+  },
+  "adds-to-the-wrong-end": {
+   "means": "The range goes from the least number to the greatest.",
+   "next": "Find the least number first."
+  }
+ },
+ "tasks": {
+  "median-in-the-plot": {
+   "title": "Find the median",
+   "about": "This checks that you can find the middle number in a plot."
+  },
+  "range-in-the-plot": {
+   "title": "Find the range",
+   "about": "This checks that you can find the range from a plot."
+  },
+  "keys-gaps-and-slips": {
+   "title": "Keys, gaps and slips",
+   "about": "This checks that you can read a key, see gaps and spot mistakes."
+  },
+  "your-own-plot": {
+   "title": "Your own plot",
+   "materials": "paper, a pencil, a ruler, and a book or a store flyer",
+   "setup": "Collect {d}. Write the numbers down as they come.",
+   "say": "Bet where most of them will lie.\nWrite the stems in a column, also those that may stay empty. Add the leaves. Then write the plot again with each row sorted.\nWrite the key. Here {k}.\nFind the median, the range and the longest row.\nWrite two sentences about the shape: a heap, a gap, one number far away.\nWhat would somebody who sees only the median not know?\nChange one number so that the range doubles and the median stays. Which one?",
+   "watch": [
+    {
+     "see": "If there are fewer than 15 leaves:",
+     "means": "A number got lost, or a repeat was written once.",
+     "next": "Tick off each number in your list."
+    },
+    {
+     "see": "If a stem is missing because no number has it:",
+     "means": "The gap cannot be seen then.",
+     "next": "Write the stem and leave the row empty."
+    },
+    {
+     "see": "If there is only one stem:",
+     "means": "The numbers lie close together.",
+     "next": "Choose other data."
+    },
+    {
+     "see": "If you read the median as one digit:",
+     "means": "The stem was left out.",
+     "next": "Say the whole number with its unit."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "plot.i1": "The key says: 3 | 4 means 34. How many numbers are 20 or more? Tap one. Then tap the check mark.",
+  "plot.i1.why": "Row 2 has five leaves, row 3 has two.",
+  "plot.i2": "The key says: 3 | 4 means 34. What is the mode, the most frequent number? Tap one. Then tap the check mark.",
+  "plot.i2.why": "The leaf 3 stands three times in row 2. With its stem it is 23.",
+  "plot.i3": "The key says: 3 | 4 means 34. What is the median? Tap one. Then tap the check mark.",
+  "plot.i3.why": "There are 11 numbers, so the 6th is in the middle: 12, 15, 15, 18, 20, 23.",
+  "plot.i4": "The key says: 3 | 4 means 0.34. What is the smallest number? Tap one. Then tap the check mark.",
+  "plot.i4.why": "The key tells what the digits are worth: 1 | 2 means 0.12.",
+  "plot.i5": "What does the empty row 3 tell you? Tap one. Then tap the check mark.",
+  "plot.i5.why": "An empty row shows a gap. If the leaf were 0, a 0 would stand there.",
+  "plot.i6": "Sam leaves out row 3, because it is empty. What gets lost? Tap one. Then tap the check mark.",
+  "plot.i6.why": "The rows work like a scale. Every step has to be there.",
+  "plot.i7": "4 | 2 means 42. What is the median? Tap one. Then tap the check mark.",
+  "plot.i7.why": "Six numbers: 21, 26, 40, 42, 47, 55. Halfway between 40 and 42 is 41.",
+  "plot.i8": "12 | 4 means 124. What is the largest number? Tap one. Then tap the check mark.",
+  "plot.i8.why": "The last row holds one leaf: 14 | 2 is 142.",
+  "plot.i9": "12 | 4 means 12.4. What is the smallest number? Tap one. Then tap the check mark.",
+  "plot.i9.why": "Here the leaf counts tenths.",
+  "plot.i10": "4 | 6 means 46. What is the range? Tap one. Then tap the check mark.",
+  "plot.i10.why": "58 − 32 = 26.",
+  "plot.i11": "4 | 6 means 46. You add the number 49. Which row changes? Tap one. Then tap the check mark.",
+  "plot.i11.why": "49 has the stem 4 and the leaf 9.",
+  "plot.i12": "1 | 6 means 16. What stands in row 0? Tap one. Then tap the check mark.",
+  "plot.i12.why": "The stem 0 means no tens.",
+  "plot.i13": "1 | 6 means 16. What is the median? Tap one. Then tap the check mark.",
+  "plot.i13.why": "Seven numbers: the 4th is the first 11.",
+  "plot.i14": "Which row 2 is right? Tap one. Then tap the check mark.",
+  "plot.i14.why": "Only the last digit is a leaf, and leaves go from small to large.",
+  "plot.i15": "Which numbers stand in row 7? Tap one. Then tap the check mark.",
+  "plot.i15.why": "The stem is the first digit here.",
+  "plot.i16": "Where does the 5 go? Tap one. Then tap the check mark.",
+  "plot.i16.why": "5 has no tens, so its stem is 0.",
+  "plot.i17": "How are the three 15s written in the plot? Tap one. Then tap the check mark.",
+  "plot.i17.why": "Each number gets its own leaf. Only so does the length of the row count right.",
+  "plot.i18": "What are the stems? Tap one. Then tap the check mark.",
+  "plot.i18.why": "The leaf is the last digit. All that stands before it is the stem.",
+  "plot.i19": "What is different? Tap one. Then tap the check mark.",
+  "plot.i19.why": "The shape is the same. The numbers behind it are not.",
+  "plot.i20": "In which row is the median? Tap one. Then tap the check mark.",
+  "plot.i20.why": "There are 20 numbers. The 10th and the 11th are both in row 8, since rows 6 and 7 hold only 7.",
+  "plot.i21": "What do you see about the data? Tap one. Then tap the check mark.",
+  "plot.i21.why": "The longest row holds the most numbers, and it is the row with the smallest stem.",
+  "plot.i22": "Is a stem-and-leaf plot a good choice? Tap one. Then tap the check mark.",
+  "plot.i22.why": "Rows with 200 leaves are too long. Nothing limits a row to ten leaves, but nobody can read them.",
+  "plot.i23": "What can you read from a stem-and-leaf plot, but not from a histogram? Tap one. Then tap the check mark.",
+  "plot.i23.why": "A histogram shows only how many fall into each group.",
+  "plot.i24": "What can you no longer tell from a finished plot? Tap one. Then tap the check mark.",
+  "plot.i24.why": "The leaves were sorted. Everything else is still there.",
+  "plot.i25": "What is missing? Tap one. Then tap the check mark.",
+  "plot.i25.why": "With 12 numbers two stand in the middle: the 6th and the 7th.",
+  "plot.i26": "The key says: 7 | 05 means 7:05. When does the last bus leave? Tap one. Then tap the check mark.",
+  "plot.i26.why": "A timetable is a cousin of this plot: the hour is the stem, the minutes are the leaves.",
+  "plot.i27": "The key says: 2 | 6 | 1 means Ben 62, Ada 61. What is Ben’s highest number? Tap one. Then tap the check mark.",
+  "plot.i27.why": "On the left you read outward from the stem: 73, then 79.",
+  "plot.i28": "The key says: 2 | 6 | 1 means Ben 62, Ada 61. What is Ada’s median? Tap one. Then tap the check mark.",
+  "plot.i28.why": "Ada has 61, 68 and 74.",
+  "plot.i29": "What is the mistake? Tap one. Then tap the check mark.",
+  "plot.i29.why": "Four numbers need four leaves. The plot has five.",
+  "plot.i30": "Which number can be missing? Tap one. Then tap the check mark.",
+  "plot.i30.why": "44 − 24 = 20. The range goes from the least number to the greatest."
+ }
+}

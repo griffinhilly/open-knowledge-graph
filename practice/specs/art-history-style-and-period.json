@@ -1,0 +1,921 @@
+{
+ "topic": "art-history-style-and-period",
+ "learner": "self",
+ "understand": {
+  "style": "a style is a way of making that several works share",
+  "who": "many names were given later, some as insults: Gothic, Baroque; the Impressionists took theirs over, and some groups named themselves",
+  "pairs": "Heinrich Wölfflin, 1915, compared pictures in pairs of words: linear or painterly, closed or open, flat or deep",
+  "limit": "the pairs tell how it looks, not why; for that you need the time: buyers, beliefs, tools",
+  "out": "who picks the examples decides who is left out: women, artists outside Europe, makers without a name",
+  "tool": "labels are tools: use them, and look for the work that does not fit",
+  "twin": "this page: names, look and power; building and reading time lines is on art-history-periodization"
+ },
+ "can": {
+  "form": {
+   "claim": "recognize",
+   "does": "finds the word for the look of a described picture"
+  },
+  "who": {
+   "claim": "explain",
+   "does": "says who made a label, what it hides, and which case breaks it"
+  },
+  "twice": {
+   "claim": "transfer",
+   "does": "describes one work by its look and by its time"
+  },
+  "today": {
+   "claim": "produce",
+   "does": "names the style of today and sees who is missing"
+  }
+ },
+ "errors": {
+  "lin": {
+   "looks": "chooses clear outlines",
+   "suggests": "may look at the subject and not at the edges",
+   "next": "ask: could you trace each form with a finger?"
+  },
+  "pai": {
+   "looks": "chooses soft patches",
+   "suggests": "may take every painting for painterly",
+   "next": "ask: where does one form end and the next begin?"
+  },
+  "clo": {
+   "looks": "chooses the closed picture",
+   "suggests": "may think of a closed room",
+   "next": "ask: does everything find its place inside the frame?"
+  },
+  "opn": {
+   "looks": "chooses the open picture",
+   "suggests": "may think of open air",
+   "next": "ask: does something go on beyond the edge?"
+  },
+  "self": {
+   "looks": "thinks that the artists gave the name",
+   "suggests": "today groups often name themselves",
+   "next": "ask: who used the word first, and when?"
+  },
+  "neutral": {
+   "looks": "takes the name for a plain description",
+   "suggests": "old insults lose their sting",
+   "next": "look up what the word meant at first"
+  },
+  "form": {
+   "looks": "explains everything by the look",
+   "suggests": "the look is what is in front of us",
+   "next": "ask who paid, who was allowed to learn, what was believed"
+  },
+  "context": {
+   "looks": "explains everything by the times",
+   "suggests": "may forget to look",
+   "next": "ask what in the picture shows it"
+  },
+  "absent": {
+   "looks": "takes missing in the book for missing in life",
+   "suggests": "may trust the list",
+   "next": "ask who made the list, and from what"
+  }
+ },
+ "tasks": [
+  {
+   "id": "edges-and-frames",
+   "can": "form",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "form",
+    "groups": {
+     "l": "linear: clear outlines",
+     "p": "painterly: soft patches",
+     "c": "closed: held by the frame",
+     "o": "open: it goes on beyond the frame"
+    },
+    "items": [
+     {
+      "t": "A cloak is drawn with sharp folds, like bent tin.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The face has a firm contour, as on a coin.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Leaves are painted one by one, each with its own border.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "You could cut the figures out with scissors and lose nothing.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A comic page: black lines, flat color inside them.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The shadow on the wall has an edge as clean as the figure itself.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Each finger stands clear of the next, with a thin dark line between.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "From near or far the outlines stay equally clear.",
+      "g": "l",
+      "e": {
+       "p": "pai",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A sleeve is a storm of brushstrokes; from afar it becomes silk.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The dark side of the head sinks into the dark behind it.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A crowd in the distance is made of dabs, without any drawn person.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Water and sky shimmer, and the shore is only a warm smear.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A hand is suggested by three strokes of light.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Smoke, fur and hair seem to be one soft mass.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "An ink cloud has no edge: it fades into the bare paper.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "You cannot say where the coat ends and the shadow begins.",
+      "g": "p",
+      "e": {
+       "l": "lin",
+       "c": "clo",
+       "o": "opn"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A triangle of three people sits firmly in the middle.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Two trees at the sides stand like curtains and hold the view.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Everything is balanced round one upright line in the center.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A round picture whose figures bend along its edge.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "All people look toward the person in the middle.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A gate is shown whole, with equal space on all four sides.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The horizon, the table and the frame run side by side.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A stamp: one flower, whole, in the center.",
+      "g": "c",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "o": "opn"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A horse runs out of the picture; its hind legs are already cut off.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A beam of light enters from a window that we cannot see.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A slanting road comes from the corner and leaves at the other side.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Someone looks past us at something behind our back.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A dancer stands at the very edge, half hidden, and the middle is empty floor.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Clouds and angels spill over the painted frame of a ceiling.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A photograph cuts a bus and three walkers in half.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A wave rises at the left and seems to come from far outside.",
+      "g": "o",
+      "e": {
+       "l": "lin",
+       "p": "pai",
+       "c": "clo"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-made-the-label",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "who",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In 1874 the critic Louis Leroy mocked a painting called Impression, Sunrise. The painters later used the word for their own shows.",
+      "a": "They turned it into their name.",
+      "no": {
+       "They took the critic to court for it.": "self",
+       "It had been praise from the start.": "neutral"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Vasari, in Italy around 1550, called the old northern way of building barbarous, after the Goths.",
+      "a": "not Gothic: “French work”, for example",
+      "no": {
+       "Gothic, with great pride": "self",
+       "nothing, since they could not write": "absent"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Baroque probably comes from a word for an irregular pearl. In the 1700s critics used it for buildings they found overdone.",
+      "a": "It blamed the look of a building.",
+      "no": {
+       "It measured the age of a building.": "neutral",
+       "It named the jeweler.": "neutral"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "In 1915 Heinrich Wölfflin wrote a book that compared Renaissance and Baroque without calling Baroque a decline.",
+      "a": "Two ways of seeing got equal rights.",
+      "no": {
+       "He was the first to see a Baroque church.": "neutral",
+       "He proved that Baroque was better.": "neutral"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Wölfflin used pairs such as linear and painterly.",
+      "a": "putting into words what one sees on the surface",
+      "no": {
+       "finding out who paid for a picture": "context",
+       "proving which picture is better": "neutral"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A critic of Wölfflin asks: “Why did the look change just then?”",
+      "a": "the world outside",
+      "no": {
+       "a third color in each pair": "form",
+       "a sharper photograph": "form"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Picture A: sharp outlines, Florence, 1480. Picture B: soft patches, Amsterdam, 1660.",
+      "a": "A is linear, B is painterly.",
+      "no": {
+       "A was paid for by a banker in the town.": "context",
+       "B was made in a rich port.": "context"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Painting became dark because the church wanted strong feeling.”",
+      "a": "by the world around it",
+      "no": {
+       "by the look alone": "form",
+       "by the name of the style": "neutral"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“The brush got looser because rough canvas took the place of smooth boards.”",
+      "a": "a reason from the material",
+      "no": {
+       "a judgment of taste": "neutral",
+       "a rule for all painters": "neutral"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In 1666 nobody in Delft had heard the word Baroque used for painting.",
+      "a": "Later writers called him Baroque.",
+      "no": {
+       "He called himself a Baroque painter.": "self",
+       "He left the Baroque group.": "self"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In 1909 the poet Marinetti printed a manifesto for a new movement in Italy. He called it Futurism, and painters who joined used the name.",
+      "a": "Some groups do name themselves.",
+      "no": {
+       "All style names come from the artists.": "self",
+       "Futurism is an insult.": "neutral"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A well-known history of art, first printed in 1950, runs from the earliest times to its own day. The first edition names no woman artist.",
+      "a": "The author did not name any.",
+      "no": {
+       "There were no women artists.": "absent",
+       "Women were not allowed to look at art.": "absent"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Artemisia Gentileschi was a member of the academy in Florence and sold to kings. Around 1900 hardly any book spoke of her.",
+      "a": "what books found worth telling",
+      "no": {
+       "the quality of her paintings": "form",
+       "the year of her birth": "absent"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Some of her paintings had been given to her father.",
+      "a": "It mixes two hands.",
+      "no": {
+       "It makes him a better father.": "context",
+       "It has no effect.": "form"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Few women in Europe before 1800 were allowed to study in an academy.",
+      "a": "why we know fewer works by women",
+      "no": {
+       "why women painted badly": "absent",
+       "why academies were empty": "absent"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A teacher picks five pictures to show the Baroque: all from Rome.",
+      "a": "that it was only Roman",
+      "no": {
+       "that Rome had no painters": "absent",
+       "that five is a large number": "form"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Churches of the 1700s in Peru and Mexico have twisted columns, local birds and fruit.",
+      "a": "It makes it too small.",
+      "no": {
+       "It proves it.": "absent",
+       "It shows that Peru had no art before.": "absent"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A museum orders its rooms: Egypt, Greece, Rome, Europe, modern art. Africa, Asia and America are in a side building.",
+      "a": "Europe is the main road.",
+      "no": {
+       "Africa had no art.": "absent",
+       "Asia is smaller than Europe.": "absent"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Asian art influenced Van Gogh.” In this sentence Asia has only one job.",
+      "a": "to help a European",
+      "no": {
+       "to be copied by him line by line": "neutral",
+       "to be older than he was": "neutral"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A style name in your phone's photo filter: “Vintage”.",
+      "a": "a few marks of the look",
+      "no": {
+       "the life of those years": "context",
+       "the opinions of those years": "context"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two pictures look the same: soft light, loose strokes. One is from 1660, one from 1880.",
+      "a": "A similar look can return after centuries.",
+      "no": {
+       "Both must be from one year.": "form",
+       "One of the two is a fake.": "form"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Someone writes: “This artist is late Baroque, early Rococo and partly classical.”",
+      "a": "The drawers are too tight.",
+      "no": {
+       "The artist could not decide.": "self",
+       "The writer does not know the dates.": "form"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In 1905 a critic called a group of painters wild beasts, in French fauves.",
+      "a": "the mocking word Impressionism",
+      "no": {
+       "the count of years in 1920s": "neutral",
+       "the family name in Ming": "neutral"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You sort 20 paintings only by look. A friend sorts them only by who paid.",
+      "a": "when you lay them side by side",
+      "no": {
+       "when one of them is thrown away": "form",
+       "when both are exactly equal": "context"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A book says: “typical woman's painting: small and gentle.” Judith Leyster painted laughing drinkers and wild music.",
+      "a": "a counterexample",
+      "no": {
+       "a proof of the sentence": "absent",
+       "a painter of a later time": "neutral"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A label from 1930 says “unknown native artist”. The museum has the letter with his name in its files.",
+      "a": "to leave out his name",
+      "no": {
+       "to protect a secret of the artist": "absent",
+       "to describe the look only": "form"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You want to test whether a style name is helpful.",
+      "a": "let strangers sort with it",
+      "no": {
+       "ask if the name sounds good to artists": "neutral",
+       "ask if the artist is famous": "absent"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A poster of 2024 uses gold leaf, flat figures and a front view, like an old icon.",
+      "a": "Byzantine, 6th century",
+      "no": {
+       "made in 2024, recalls icons": "form",
+       "digital print": "context"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Renaissance” is a word that praises. “Middle Ages” is a word that waits.",
+      "a": "They judge while they name.",
+      "no": {
+       "They count the years exactly.": "neutral",
+       "They come from the artists.": "self"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A scholar says: “Forget all labels.” Another says: “Labels are facts.”",
+      "a": "“They are tools to be tested.”",
+      "no": {
+       "“They are facts; the artists chose them.”": "self",
+       "“They are lies; nothing can be compared.”": "neutral"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "twice-the-same-picture",
+   "can": "twice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "A small room. A woman stands at a table and pours milk. Light from a window on the left. The wall is bare and has nail holes. Each bread crust is a cluster of tiny dots of light.",
+      "x": "painted about 1658 in Delft, for a buyer in the town; bread and milk were daily food; the name of the maid is not known"
+     },
+     {
+      "w": "A stormy hillside. A tiny person with a stick stands on a bridge. Mountains rise in washes of gray ink, their feet lost in mist. Half of the silk is empty.",
+      "x": "painted in China about 1200; scholars and officials collected such pictures; empty space was part of the subject"
+     },
+     {
+      "w": "A brass plate. A king in the middle, twice as large as the two men who hold up his arms. Straight front view, clear outlines, a ground of small flowers.",
+      "x": "made in the 1500s or 1600s in Benin City by the guild of casters for the palace of the king; taken by British soldiers in 1897; Nigeria asks for such works back, and some museums have returned them, while others point to laws that forbid it"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the picture in words: {w}",
+   "ask": "describe it only by its look: linear or painterly, closed or open, flat or deep | now read what is known: {x} | describe it again, only by its time: who made it, for whom, why | underline what each text cannot say | join the two in five sentences | which of your words would the people who made it understand?",
+   "watch": [
+    {
+     "see": "the first text explains why",
+     "means": "then the time has slipped in",
+     "next": "cross out because"
+    },
+    {
+     "see": "the second text could fit any picture",
+     "means": "the look has got lost",
+     "next": "tie each fact to something you can see"
+    },
+    {
+     "see": "one of the pairs does not fit",
+     "means": "the pairs were made for European painting",
+     "next": "say so; that is a finding"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "name-your-own-time",
+   "can": "today",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "a critic who does not like what is made today",
+      "q": "which mocking name would stick?"
+     },
+     {
+      "v": "the artists themselves",
+      "q": "which name would they print on a poster?"
+     },
+     {
+      "v": "a historian in the year 2125",
+      "q": "which look will strike people then that we do not notice?"
+     },
+     {
+      "v": "somebody whose music, clothes or films are never in the big museums",
+      "q": "who would be missing in the other three names?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you give our time a style name, in the voice of {v}",
+   "ask": "collect six things made in the last years: a poster, a game, a chair, a song cover, a building, a shoe | describe what at least four of them share | find the name: {q} | write three sentences for a schoolbook of the future | then ask: which of the six does not fit? what happens to it in the book?",
+   "watch": [
+    {
+     "see": "the name fits everything",
+     "means": "then it sorts nothing",
+     "next": "name something from today that it shuts out"
+    },
+    {
+     "see": "the six things are all from one shop",
+     "means": "the sample makes the style",
+     "next": "swap two of them"
+    },
+    {
+     "see": "the name makes fun of people",
+     "means": "many names did",
+     "next": "mock the look, not a group of people"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "computing with dates, overlaps": "art-history-periodization",
+  "the pair multiplicity and unity, and clearness": "two of the five pairs; too fine for a game in words",
+  "returning the Benin works": "both positions are told in the card; not scored",
+  "which style is better": "never asked"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Heinrich_W%C3%B6lfflin",
+  "https://en.wikipedia.org/wiki/Baroque",
+  "https://en.wikipedia.org/wiki/Gothic_architecture",
+  "https://en.wikipedia.org/wiki/Impressionism",
+  "https://en.wikipedia.org/wiki/Artemisia_Gentileschi",
+  "https://en.wikipedia.org/wiki/Judith_Leyster",
+  "https://en.wikipedia.org/wiki/Benin_Bronzes",
+  "https://en.wikipedia.org/wiki/Periodization",
+  "https://en.wikipedia.org/wiki/The_Story_of_Art",
+  "from memory, please check: Futurists 1909 and Fauves 1905; Principles of 1915; critics of Wölfflin and social history; Baroque in Peru and Mexico with local birds and fruit; Vermeer picture about 1658; museums rearranging their rooms; a history of 1950 without women is Gombrich"
+ ],
+ "lines": {
+  "form": "which of these four words fits the description best?",
+  "form.l": "You could trace each form with a finger.",
+  "form.p": "Light and color run into one another, and edges get lost.",
+  "form.c": "The picture rests in itself.",
+  "form.o": "The frame cuts something or a line leads out.",
+  "form.w1": "Each fold has an edge.",
+  "form.w2": "The outline alone would tell who it is.",
+  "form.w3": "Nothing melts into its neighbor.",
+  "form.w4": "Their edges are complete.",
+  "form.w5": "Lines make the forms, and color fills them.",
+  "form.w6": "Even the dark parts are bounded.",
+  "form.w7": "The parts are told apart by lines.",
+  "form.w8": "The forms do not depend on distance.",
+  "form.w9": "Patches of paint, not lines, make the cloth.",
+  "form.w10": "The edge is lost on purpose.",
+  "form.w11": "You see a crowd, though no figure is outlined.",
+  "form.w12": "Tones flow into one another.",
+  "form.w13": "The eye completes what is not drawn.",
+  "form.w14": "Surfaces melt together.",
+  "form.w15": "It is built from wet tones.",
+  "form.w16": "Light and dark count more than contour.",
+  "form.w17": "Their lines lead back to one another.",
+  "form.w18": "The sides close the picture.",
+  "form.w19": "Nothing pulls out of the frame.",
+  "form.w20": "The figures answer the shape of the frame.",
+  "form.w21": "The looks stay inside.",
+  "form.w22": "Nothing is cut off.",
+  "form.w23": "Level lines repeat the frame and calm it.",
+  "form.w24": "The flower rests within its border.",
+  "form.w25": "We think of what lies outside.",
+  "form.w26": "The cause lies beyond the frame.",
+  "form.w27": "The road does not end where the picture ends.",
+  "form.w28": "The look leads out into our space.",
+  "form.w29": "It looks like a chance view of something larger.",
+  "form.w30": "The border is crossed on purpose.",
+  "form.w31": "The street goes on, and the picture took a slice.",
+  "form.w32": "Its force does not begin in the picture.",
+  "who.i1": "What happened to the insult?",
+  "who.i1.why": "A name can change its sense when the people it was meant to hurt take it over.",
+  "who.i2": "What did the builders of those churches call it, as far as we know?",
+  "who.i2.why": "The Goths had nothing to do with it. The name came centuries later, from someone who disliked the style.",
+  "who.i3": "What did the word do then?",
+  "who.i3.why": "Only later did scholars use it without blame.",
+  "who.i4": "What was new in this?",
+  "who.i4.why": "Many writers before him had treated Baroque as a decline.",
+  "who.i5": "What are such pairs good for?",
+  "who.i5.why": "They sharpen the eye. They do not tell causes or worth.",
+  "who.i6": "What does the critic miss in the pairs?",
+  "who.i6.why": "Buyers, churches, wars and tools are not in the pairs.",
+  "who.i7": "Which sentence stays with the look?",
+  "who.i7.why": "The other two may be true, but they are about the world outside the picture.",
+  "who.i8": "What kind of explanation is this?",
+  "who.i8.why": "It gives a reason from the time. It must still be shown for each work.",
+  "who.i9": "What kind of reason is this?",
+  "who.i9.why": "Tools and supports belong to the world around a picture too.",
+  "who.i10": "Which sentence about Vermeer is right?",
+  "who.i10.why": "The label came after his death.",
+  "who.i11": "What does this show?",
+  "who.i11.why": "So always given later is false. Look at each case.",
+  "who.i12": "What follows?",
+  "who.i12.why": "A list shows the choice of its maker.",
+  "who.i13": "What changed in between?",
+  "who.i13.why": "The paintings stayed the same. Interest in her came back in the 20th century.",
+  "who.i14": "What does this do to a study of his style?",
+  "who.i14.why": "If the pile is wrong, the description of the style is wrong as well.",
+  "who.i15": "What does this explain?",
+  "who.i15.why": "A closed door is not a lack of talent.",
+  "who.i16": "What will the class think?",
+  "who.i16.why": "Examples make the picture of a style. Spain, Flanders, Mexico and Peru had their own Baroque.",
+  "who.i17": "What does this do to the idea “Baroque is European”?",
+  "who.i17.why": "Local artists, many of them Indigenous, made something of their own out of it.",
+  "who.i18": "What does the plan of the rooms say without words?",
+  "who.i18.why": "The plan is an opinion made of walls. Several museums have begun to change theirs.",
+  "who.i19": "Which one?",
+  "who.i19.why": "Japanese prints have a history of their own, with makers, buyers and disputes.",
+  "who.i20": "What does the filter copy?",
+  "who.i20.why": "Yellow tones and scratches are quickly copied. The time itself is not.",
+  "who.i21": "What does this teach?",
+  "who.i21.why": "Describing the look is the first step. The reasons lie elsewhere.",
+  "who.i22": "What does the sentence show?",
+  "who.i22.why": "People work, labels sort. If three labels are needed, talk about the work.",
+  "who.i23": "Which is the same kind of event?",
+  "who.i23.why": "Both names began as mockery and stayed.",
+  "who.i24": "When do the two heaps teach most?",
+  "who.i24.why": "Where the heaps differ, a question begins.",
+  "who.i25": "What is she here?",
+  "who.i25.why": "One case breaks the word typical, if it means all. The sentence tells more about its writer.",
+  "who.i26": "What had been the choice?",
+  "who.i26.why": "The name was there. Leaving it out was a decision.",
+  "who.i27": "What do you do?",
+  "who.i27.why": "If others can use it without you, the name says something.",
+  "who.i28": "Which label would mislead?",
+  "who.i28.why": "The look is borrowed. The date and the purpose are new.",
+  "who.i29": "What do both do?",
+  "who.i29.why": "Rebirth sounds like morning, middle sounds like a gap.",
+  "who.i30": "What would a good user of labels say?",
+  "who.i30.why": "A map is not the land either, and still you take it along."
+ }
+}

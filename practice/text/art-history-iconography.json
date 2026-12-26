@@ -1,0 +1,193 @@
+{
+ "title": "Reading signs in pictures",
+ "intro": "You are learning to read a picture in three steps. Then somebody else can check how you got to your reading.",
+ "errors": {
+  "see": {
+   "means": "You may think that a description needs no knowledge at all.",
+   "next": "Ask: would a visitor from another planet know this?"
+  },
+  "mean": {
+   "means": "You may be calling every meaning a symbol.",
+   "next": "Ask: could it stand in a list of signs?"
+  },
+  "time": {
+   "means": "A big word may make a reading feel deep.",
+   "next": "Ask: does it speak of one sign, or of the people who used it?"
+  },
+  "over": {
+   "means": "You may think that everything in an old picture is a code.",
+   "next": "Ask which text or other picture supports it."
+  },
+  "under": {
+   "means": "You may trust only what can be seen.",
+   "next": "Ask what people of that time would have said."
+  },
+  "skip": {
+   "means": "You may have had the end in mind already.",
+   "next": "Do the three steps in order, aloud."
+  },
+  "transfer": {
+   "means": "You may think that signs travel unchanged.",
+   "next": "Ask when and where the work was made."
+  }
+ },
+ "tasks": {
+  "see-know-ask": {
+   "title": "See, know, ask",
+   "about": "This checks that you can tell which of the three steps a sentence belongs to."
+  },
+  "does-the-picture-say-that": {
+   "title": "Does it say that?",
+   "about": "This checks that you can judge how far a reading is supported."
+  },
+  "three-steps-with-things-at-hand": {
+   "title": "Three steps at home",
+   "materials": "The object, paper and pencil",
+   "setup": "Look at {o}.",
+   "say": "Step 1: write five sentences about what is there, with no meaning in them. Step 2: which of these things are signs that you have learned? Say what each one means, and to whom. Step 3: {q}\nMark one detail that is probably only a detail. Give a partner your first step. Can they draw it? Alone, draw it from your words.",
+   "watch": [
+    {
+     "see": "If step 1 holds words like “holy”, “happy” or “powerful”:",
+     "means": "These are already readings.",
+     "next": "Replace each by what you see, such as raised corners of the mouth."
+    },
+    {
+     "see": "If step 3 only repeats step 2:",
+     "means": "It needs a question about people.",
+     "next": "Begin with “They chose this because”."
+    },
+    {
+     "see": "If no detail is left without a meaning:",
+     "means": "That is reading too much.",
+     "next": "Look for something that is there for beauty, use or space."
+    }
+   ],
+   "safety": "Keep names, numbers and addresses on letters and cards out of what you write."
+  },
+  "the-sceptic-and-the-reader": {
+   "title": "Sceptic and reader",
+   "materials": "Paper and pencil, or two chairs",
+   "setup": "The detail:\n{d}",
+   "say": "Play the reader: {r}\nPlay the sceptic, who doubts it: {s}\nLet each speak for one minute. Alone, change the chair. For each side, write down which find would help it. Think of a letter, a household list or similar pictures. Write one sentence for a museum label that both could sign.",
+   "watch": [
+    {
+     "see": "If one side sounds foolish:",
+     "means": "It did not get its best reason.",
+     "next": "Give it one more fact."
+    },
+    {
+     "see": "If you say that nobody can know anything:",
+     "means": "Some readings are better supported than others.",
+     "next": "Name the find that would settle it."
+    },
+    {
+     "see": "If your label takes one side:",
+     "means": "A label may lean, if it says so.",
+     "next": "Add “may” or “according to”."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "step": "Which step of reading a picture is this? Tap one. Then tap the check mark.",
+  "step.s": "No knowledge of signs is needed, only of everyday things.",
+  "step.k": "You must have learned the sign or the story.",
+  "step.t": "It asks why these people wanted this picture.",
+  "step.w1": "Woman, wheel and spikes are named, nothing more.",
+  "step.w2": "You can count them without knowing who they are.",
+  "step.w3": "It says what the dog does, not what it stands for.",
+  "step.w4": "Both facts are in the picture. What they mean comes later.",
+  "step.w5": "Shape and place can be seen.",
+  "step.w6": "The kind of thing is named, not the state it speaks for.",
+  "step.w7": "A movement is described. That it is a greeting is the next step.",
+  "step.w8": "Flower, jug and place are named.",
+  "step.w9": "Light and dark can be seen by anybody.",
+  "step.w10": "The hands and the flag are there. Who agrees with whom is not said.",
+  "step.w11": "Mary and Jesus are not named yet.",
+  "step.w12": "It is only the time on the clock so far.",
+  "step.w13": "Keys as the sign of Peter have to be learned.",
+  "step.w14": "You need the story to name the scene.",
+  "step.w15": "It is an agreed sign in Christian painting.",
+  "step.w16": "The custom comes from one part of the world and has to be known.",
+  "step.w17": "In European pictures of the 1600s this was common knowledge.",
+  "step.w18": "The eagle is the sign on its coat of arms.",
+  "step.w19": "It is a saying, not a clock reading.",
+  "step.w20": "The sign goes back to a story in the Gospels.",
+  "step.w21": "A person who stands for an idea has fixed signs.",
+  "step.w22": "The sign was agreed on in 1864.",
+  "step.w23": "The wreath was a prize in ancient Greece.",
+  "step.w24": "The figure and its tool belong together by custom.",
+  "step.w25": "It links many pictures with a worry of their owners.",
+  "step.w26": "The size is read as a sign of a change in society.",
+  "step.w27": "It asks what the coin was meant to do to people.",
+  "step.w28": "It speaks about the beliefs of those who made the poster.",
+  "step.w29": "It explains the choice by the values of the family.",
+  "step.w30": "It asks why the city wanted this figure there.",
+  "step.w31": "It reads a habit as a sign of how people believed.",
+  "step.w32": "Many films together tell something about their public.",
+  "step.w33": "The place in the middle is read as a view of the world.",
+  "step.w34": "The book is read as a witness of its time.",
+  "step.w35": "The custom is read as a sign of a whole society.",
+  "step.w36": "It links a rise in one subject with an event.",
+  "test.i1": "What is missing?",
+  "test.i1.why": "The dog may be a sign, a pet or both. A text of the time or similar portraits would help.",
+  "test.i2": "Which object speaks against it?",
+  "test.i2.why": "Some things are there because the scene needs them.",
+  "test.i3": "Which finding speaks against it?",
+  "test.i3.why": "When a sign returns with the same name again and again, it is a custom and not chance.",
+  "test.i4": "Which find would support it best?",
+  "test.i4.why": "The support must come from the time and place of the picture.",
+  "test.i5": "What is wrong with using this book?",
+  "test.i5.why": "A sign has the meaning that its own people gave it.",
+  "test.i6": "What should have come first?",
+  "test.i6.why": "Without a description nobody can check the reading.",
+  "test.i7": "What has happened?",
+  "test.i7.why": "Oath is already a meaning. It could also be a greeting.",
+  "test.i8": "What follows?",
+  "test.i8.why": "Compare what each reading can explain and what it leaves out.",
+  "test.i9": "What makes the reading weaker?",
+  "test.i9.why": "If the usual names are right, the wedding came thirteen years after the painting. So scholars look for other explanations.",
+  "test.i10": "What is the honest label?",
+  "test.i10.why": "A label should show how sure we are.",
+  "test.i11": "What can the visitor know without help?",
+  "test.i11.why": "The movement can be seen. The greeting has to be learned.",
+  "test.i12": "Which question belongs to the third step?",
+  "test.i12.why": "The third step asks about the people behind the sign.",
+  "test.i13": "Which reading is best supported?",
+  "test.i13.why": "One sign may deceive. Three that belong together seldom do.",
+  "test.i14": "When is this worth a reading?",
+  "test.i14.why": "A sign needs a rule and a difference: these wear it, those do not.",
+  "test.i15": "What should the writer have checked?",
+  "test.i15.why": "Sometimes the reason lies in the shop, not in a symbol.",
+  "test.i16": "What does step two tell you?",
+  "test.i16.why": "Small kneeling figures at the edge were a known form for donors.",
+  "test.i17": "Which lesson from art history fits?",
+  "test.i17.why": "Ask who sends it to whom.",
+  "test.i18": "Which is step three?",
+  "test.i18.why": "The first two steps say what is there and who he is. The third says what the poster asks of people.",
+  "test.i19": "Which is step two?",
+  "test.i19.why": "The dove with a branch goes back to the story of Noah and became a sign of peace.",
+  "test.i20": "Before you say “a funeral”, what do you check?",
+  "test.i20.why": "In some places and times black was the color for feasts.",
+  "test.i21": "Can such a reading make sense?",
+  "test.i21.why": "We also speak with an accent that we do not hear. But the claim still needs evidence.",
+  "test.i22": "Which one do you trust more, and why?",
+  "test.i22.why": "Many cases and texts together are hard to explain by accident.",
+  "test.i23": "What would make the meaning likely here?",
+  "test.i23.why": "A sign gets its strength from its neighbors.",
+  "test.i24": "Which mistake is this?",
+  "test.i24.why": "Each tradition has its own signs.",
+  "test.i25": "What should you do?",
+  "test.i25.why": "In Dutch sayings of that time the owl could stand for foolishness.",
+  "test.i26": "What is the weak link?",
+  "test.i26.why": "It may be weather, custom or a wish of the buyer.",
+  "test.i27": "Which order do they follow?",
+  "test.i27.why": "First what is there, then what it means, then why these people chose it.",
+  "test.i28": "What is your best question?",
+  "test.i28.why": "A good guide has an answer: a letter, a contract, a similar picture.",
+  "test.i29": "What does this do to a reading that rests on the dog?",
+  "test.i29.why": "Late does not mean unimportant. But the reading must now explain the change.",
+  "test.i30": "What may you write?",
+  "test.i30.why": "Your own thought is welcome, if you mark it as your own."
+ }
+}

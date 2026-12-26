@@ -1,0 +1,207 @@
+{
+ "title": "Filling small holes so they vanish",
+ "intro": "You are learning why a mended nail hole can still show, and how to check a repair. You practice on cardboard and judge with a lamp; a real wall is for a grown-up.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "counts-the-missing-parts": {
+   "means": "You may have counted the missing parts and forgotten that parts differ in size.",
+   "next": "Compare both fractions with a half."
+  },
+  "bigger-bottom-is-bigger": {
+   "means": "You may think that a bigger bottom number means a bigger fraction.",
+   "next": "Cut one strip into 8 and one into 16. Look at a single part."
+  },
+  "looks-at-one-number": {
+   "means": "You may have looked at only one of the two numbers.",
+   "next": "Ask whether each fraction is more or less than a half."
+  }
+ },
+ "tasks": {
+  "why-can-you-see-it": {
+   "title": "Why can you see it?",
+   "about": "This checks that you can name why a mended hole still shows."
+  },
+  "small-repair-check": {
+   "title": "Check the repair",
+   "about": "This checks that you can judge choices about filling, smoothing and painting."
+  },
+  "which-is-larger": {
+   "title": "Which is larger?",
+   "about": "This checks that you can compare fractions, as you do with hole sizes."
+  },
+  "patch-test": {
+   "title": "Test a patch",
+   "materials": "Thick cardboard with two equal dents pressed in with the end of a pencil.\nA paste of 2 spoons of cornstarch and 1 spoon of white school glue.\nAn old plastic card and a flashlight.",
+   "setup": "Your question: {q}\nWay A: {a}\nWay B: {b}",
+   "say": "Write down what you expect.\nDo both ways, and let them dry until the next day.\nShut your eyes and feel, then look with the flashlight low at the side.\nWrite three lines: what you changed, what you saw, and what you would tell a painter.\nCompare:\n{k}",
+   "watch": [
+    {
+     "see": "If both patches look the same:",
+     "means": "The dents may be too shallow.",
+     "next": "Press deeper dents and try again."
+    },
+    {
+     "see": "If the paste still feels cool:",
+     "means": "It is damp inside.",
+     "next": "Give it another day before you judge."
+    },
+    {
+     "see": "If the cardboard has bent:",
+     "means": "The water in the paste did that.",
+     "next": "Put a book beside it, not on it, and use thicker card."
+    },
+    {
+     "see": "If you would do the same at home:",
+     "means": "A real wall may have old paint.",
+     "next": "Ask a grown-up when it was painted; the work on it is theirs."
+    }
+   ],
+   "safety": "Cardboard and paste only, no real filler and no wall. The paste is not for eating; wash your hands and the table. Use a flashlight, since a hot lamp can set paper on fire. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.",
+   "values": {
+    "does a second layer help?": "Does a second layer help?",
+    "does a thin edge hide a patch?": "Does a thin edge hide a patch?",
+    "does the light change what you see?": "Does the light change what you see?",
+    "does the dent have to be filled above the top?": "Does the dent have to be filled above the top?",
+    "fill the dent once, to the top": "Fill the dent once, to the top.",
+    "fill it halfway, let it dry, fill it again": "Fill it halfway, let it dry, and fill it again.",
+    "fill the dent and leave a steep edge": "Fill the dent and leave a steep edge.",
+    "fill it and spread the edge two fingers wide": "Fill it and spread the edge two fingers wide.",
+    "look at a filled dent with the flashlight in front": "Look at a filled dent with the flashlight in front.",
+    "look at the same dent with the flashlight low at the side": "Look at the same dent with the flashlight low at the side.",
+    "fill it exactly level": "Fill it exactly level.",
+    "fill it a little higher, and smooth it with a damp cloth when dry": "Fill it a little higher, and smooth it with a damp cloth when dry.",
+    "A may sink in the middle or crack; B may stay closer to level": "Way A may sink in the middle or crack. Way B may stay closer to level.",
+    "A shows a shadow line in light from the side; B fades out": "Way A shows a shadow line in light from the side. Way B fades out.",
+    "From the side small ridges throw shadows. For this question both looks go to one dent": "From the side, small ridges throw shadows. For this question, both looks go to one dent.",
+    "A may dry to a dip; B can be brought down to level": "Way A may dry to a dip. Way B can be brought down to level."
+   }
+  }
+ },
+ "lines": {
+  "see": "A mended nail hole can still be seen. What is the reason? Tap one. Then tap the check mark.",
+  "see.n": "The shape of the surface gives it away.",
+  "see.r": "No primer went on, so the paint dried dull there.",
+  "see.m": "The paint on the patch is another one.",
+  "see.w1": "The filler shrank, and no second layer was added.",
+  "see.w2": "Too much filler was left standing.",
+  "see.w3": "The edge was not spread thin.",
+  "see.w4": "Ridges were not smoothed.",
+  "see.w5": "A thick plug shrank away from the wall.",
+  "see.w6": "Water left the filler, and it got smaller.",
+  "see.w7": "The groove needs another thin layer.",
+  "see.w8": "Loose edges lift the filler.",
+  "see.w9": "The filler ends too steeply.",
+  "see.w10": "The sponge was too wet and rubbed too hard.",
+  "see.w11": "The wall was sealed, and the filler was not.",
+  "see.w12": "Dry filler is thirsty.",
+  "see.w13": "The first coat did the work of a primer, only badly.",
+  "see.w14": "Every bare patch drank its share.",
+  "see.w15": "Sealing is the job of the primer.",
+  "see.w16": "The filler took the binder out of the paint.",
+  "see.w17": "The only difference is the primer.",
+  "see.w18": "The liquid is sucked into the filler.",
+  "see.w19": "The thirsty place leaves too little paint on top.",
+  "see.w20": "Same paint, same day, another base below.",
+  "see.w21": "The sheen is different.",
+  "see.w22": "Two kinds of sheen meet.",
+  "see.w23": "The same name does not mean the same color.",
+  "see.w24": "The wall changed, the paint in the can did not.",
+  "see.w25": "The sample came from the wrong place.",
+  "see.w26": "Two mixtures can match in one light and not in another.",
+  "see.w27": "Another number is another color.",
+  "see.w28": "The pigment lay on the bottom.",
+  "see.w29": "Fewer coats give a weaker color.",
+  "see.w30": "The wall has a film on it that the new paint lacks.",
+  "fill.i1": "What now? Tap one. Then tap the check mark.",
+  "fill.i1.why": "Filler gets smaller as it dries; the second layer fills what is missing.",
+  "fill.i2": "What is the first question? Tap one. Then tap the check mark.",
+  "fill.i2.why": "Sandpaper takes off old paint around the hole too.",
+  "fill.i3": "What did the sponge avoid? Tap one. Then tap the check mark.",
+  "fill.i3.why": "Drywall filler dust can hold silica.",
+  "fill.i4": "What will the hour bring? Tap one. Then tap the check mark.",
+  "fill.i4.why": "The outside dries first, and the thick middle shrinks later.",
+  "fill.i5": "What do you say? Tap one. Then tap the check mark.",
+  "fill.i5.why": "Water and metal do not belong near live parts.",
+  "fill.i6": "Does the tube fit? Tap one. Then tap the check mark.",
+  "fill.i6.why": "1/2 is the same as 4/8, and 3/8 is less than that.",
+  "fill.i7": "What follows? Tap one. Then tap the check mark.",
+  "fill.i7.why": "3/4 is more than 2/4, which is the same as 1/2.",
+  "fill.i8": "What do you compare next? Tap one. Then tap the check mark.",
+  "fill.i8.why": "A flat spot on a satin wall sends the light back in another way.",
+  "fill.i9": "Why is that a weak test? Tap one. Then tap the check mark.",
+  "fill.i9.why": "Light from the side makes shadows.",
+  "fill.i10": "What will you see later? Tap one. Then tap the check mark.",
+  "fill.i10.why": "The anchor's rim stands out; a grown-up deals with it first.",
+  "fill.i11": "What is the honest test? Tap one. Then tap the check mark.",
+  "fill.i11.why": "A side-by-side test shows whether it holds for this wall.",
+  "fill.i12": "What do you do? Tap one. Then tap the check mark.",
+  "fill.i12.why": "The powder is dust that should not be breathed in.",
+  "fill.i13": "Which one is deeper? Tap one. Then tap the check mark.",
+  "fill.i13.why": "The more parts an inch is cut into, the smaller each part.",
+  "fill.i14": "What is unfair? Tap one. Then tap the check mark.",
+  "fill.i14.why": "Sun and number of layers changed together.",
+  "fill.i15": "What did it save? Tap one. Then tap the check mark.",
+  "fill.i15.why": "The spot would have drunk the paint.",
+  "fill.i16": "What does that say? Tap one. Then tap the check mark.",
+  "fill.i16.why": "Find the water first.",
+  "fill.i17": "Why does nobody smooth it? Tap one. Then tap the check mark.",
+  "fill.i17.why": "No scraping and no sanding there; a trained person tests.",
+  "fill.i18": "What is missing? Tap one. Then tap the check mark.",
+  "fill.i18.why": "Rolled paint has tiny dots, brushed paint has not.",
+  "fill.i19": "What is wise first? Tap one. Then tap the check mark.",
+  "fill.i19.why": "Many leases say who mends and how.",
+  "fill.i20": "Is A always better? Tap one. Then tap the check mark.",
+  "fill.i20.why": "Small holes like A; wide, thin layers give more time with B.",
+  "fill.i21": "How would it show less? Tap one. Then tap the check mark.",
+  "fill.i21.why": "A change at a corner is hard to see.",
+  "fill.i22": "What is the next step for the grown-up? Tap one. Then tap the check mark.",
+  "fill.i22.why": "Dry sweeping throws dust into the air again.",
+  "fill.i23": "Which half of the job is not small? Tap one. Then tap the check mark.",
+  "fill.i23.why": "A test for lead comes before scraping and sanding.",
+  "fill.i24": "What do you ask for? Tap one. Then tap the check mark.",
+  "fill.i24.why": "A flash from the front wipes out all shadows."
+ }
+}

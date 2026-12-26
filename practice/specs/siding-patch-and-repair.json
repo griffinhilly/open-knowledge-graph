@@ -1,0 +1,789 @@
+{
+ "topic": "siding-patch-and-repair",
+ "learner": "self",
+ "understand": {
+  "kind": "first name the siding: vinyl, wood or cement board; each is mended in its own way",
+  "water": "siding sheds water like shingles; behind it a second layer stops what gets through",
+  "cause": "mend the cause before the board, or the damage returns",
+  "old": "hard gray cement siding on an old house may hold asbestos; old paint may hold lead",
+  "who": "you look from the ground, name, measure and write; siding work belongs to grown-ups who know it, or to a siding worker"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names the siding from described signs"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak point in a repair of siding and gives the reason"
+  },
+  "area": {
+   "claim": "produce",
+   "does": "works out the area of gable triangles and other shapes"
+  },
+  "brief": {
+   "claim": "transfer",
+   "does": "writes a brief for two siding workers and compares what they offer"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed trade",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-siding",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "side",
+    "groups": {
+     "p": "vinyl: thin plastic",
+     "b": "wood",
+     "q": "cement board"
+    },
+    "items": [
+     {
+      "t": "A hailstone broke a corner off. The edge is thin as a coin and sharp.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The wall behind the grill has gone wavy.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "On a hot day the long panels creak as they grow.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A scratch shows the same color all the way through.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A storm lifted one sheet, and now it flaps on its hook.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Sunlight from a neighbor's window melted a line into it.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It rattles a little when the wind blows along the wall.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "It was never painted, and it has faded evenly for 15 years.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Its wood grain is the same on each sheet, and it bends under a thumb.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A lawn mower threw a stone through it and left a hole as neat as a coin slot. Behind it is a gap of air.",
+      "g": "p",
+      "e": {
+       "b": "goes-by-the-look",
+       "q": "goes-by-the-look"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A woodpecker has made a row of holes in it.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The lowest board has gone soft and dark near the soil.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Each shingle has its own lines, and some have knots.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A long split follows the grain from a nail.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Ants have carried fine sawdust out of a hole.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Where the paint has peeled, the boards are gray and furry.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Boards swelled in the wet fall and pressed against each other.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A carpenter replaced one board with cedar and painted its cut ends.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Resin has pushed through the paint at a dark round spot.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The house from 1890 still has its first clapboards.",
+      "g": "b",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "q": "goes-by-the-look"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A dropped board broke with a clean, gray edge, like a thick plate.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The worker's saw has a vacuum hose, and he wears a respirator.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The label reads: “Prime all cut edges. Contains silica.”",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Two people carry one long, thin plank, because it is heavy and snaps when it bends.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Fire tests on the label say that it does not burn.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A chipped corner shows gray, stony stuff under factory paint.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A ball bounced off and left no dent, but a hammer cracked it.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The box says: “cement, sand and wood pulp”.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The house is from 1940. Its hard, gray, wavy-edged shingles are as brittle as slate.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A nail driven too close to the end broke the corner off like a cracker.",
+      "g": "q",
+      "e": {
+       "p": "does-not-know-it-yet",
+       "b": "goes-by-the-look"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weak-repair",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rep",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A cracked vinyl sheet was closed with caulk. It opened again in the first heat.",
+      "a": "The sheet grows and shrinks",
+      "no": {
+       "The caulk was the wrong color": "goes-by-the-look",
+       "Vinyl gets thinner with heat": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A rotten board was replaced and painted. After three years it is rotten again.",
+      "a": "Where does the water come from?",
+      "no": {
+       "Which paint was the cheapest?": "goes-by-price",
+       "Which side of the house counts as the front?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A worker nails a vinyl sheet as tightly as he can.",
+      "a": "Buckle, since it cannot slide",
+      "no": {
+       "Hold better than others": "more-is-better",
+       "Sink into the wall behind it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A saw cuts cement board on the driveway. A gray cloud drifts to the swing set.",
+      "a": "Silica dust with no hose and no mask",
+      "no": {
+       "The noise at noon": "goes-by-the-look",
+       "The board is not painted yet": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The gray shingles of a house from 1948 are dirty. An uncle brings a pressure washer.",
+      "a": "Stop, they may hold asbestos",
+      "no": {
+       "Use warm water": "stays-in-danger",
+       "Begin at the bottom and go slowly": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A loose board hangs over the front door.",
+      "a": "Nobody walks under it",
+      "no": {
+       "A nicer door color": "goes-by-the-look",
+       "A photo contest": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A new vinyl sheet looks darker than its neighbors.",
+      "a": "No, the old ones have faded",
+      "no": {
+       "Yes, it was hung upside down": "jumps-to-the-end",
+       "Yes, vinyl gets darker with rain": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Behind the broken siding you see torn paper.",
+      "a": "It is the second shield",
+      "no": {
+       "It looks untidy": "goes-by-the-look",
+       "It holds the paint of the siding": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The lower sheet was hung over the upper one.",
+      "a": "Behind the siding",
+      "no": {
+       "Into the gutter": "does-not-know-it-yet",
+       "Back up to the roof": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Cut ends of cement board were left bare.",
+      "a": "They drink water, and the paint fails",
+      "no": {
+       "They get harder each year": "old-rule",
+       "They close by themselves after the first few rains": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A dent in vinyl is filled and sanded flat.",
+      "a": "A new sheet hooked in",
+      "no": {
+       "Two layers of filler": "more-is-better",
+       "A nail in the dent": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A small hole in vinyl, as wide as a pencil, in the shade.",
+      "a": "A color-matched patch or plug",
+      "no": {
+       "A new wall": "more-is-better",
+       "Nothing, water does no harm": "waits-too-long"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Two estimates. A: “new board, 200.” B: “find the leak, new board, prime cuts, 380.”",
+      "a": "It looks for the cause",
+      "no": {
+       "It takes longer to drive there": "goes-by-price",
+       "It uses two boards": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A siding worker says: “All of it must go, today, cash.” There is one cracked sheet.",
+      "a": "A second estimate",
+      "no": {
+       "A quick yes": "goes-by-price",
+       "A smaller tip for the worker": "goes-by-price"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The house is from 1960. The painted wood siding has to be scraped.",
+      "a": "A lead-safe certified worker",
+      "no": {
+       "Whoever has the longest ladder": "stays-in-danger",
+       "You, if you wet it first": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A gable is a triangle, 30 feet wide and 8 feet high.",
+      "a": "120 square feet",
+      "no": {
+       "240 square feet": "wrong-number",
+       "38 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A damaged strip is 12 feet long and 2 feet high. There is a window of 3 by 2 feet in it.",
+      "a": "18 square feet",
+      "no": {
+       "24 square feet": "wrong-number",
+       "30 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A grill stands one foot from the vinyl wall.",
+      "a": "Move the grill well away",
+      "no": {
+       "A thicker sheet": "more-is-better",
+       "A darker sheet": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A squirrel hole in the siding is closed at noon.",
+      "a": "Whether an animal is still inside",
+      "no": {
+       "Whether squirrels like gray": "does-not-know-it-yet",
+       "Whether the hole is round or has corners": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Caulk was put along the bottom edge of each lap, “so that nothing gets in”.",
+      "a": "Water",
+      "no": {
+       "Light": "does-not-know-it-yet",
+       "Paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In January a sheet cracks when the worker bends it.",
+      "a": "Cold vinyl is brittle",
+      "no": {
+       "Nails freeze": "does-not-know-it-yet",
+       "Paint is thinner in winter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You rent and find a sheet on the lawn after a storm.",
+      "a": "Photo, date, message to the landlord",
+      "no": {
+       "Hook it in from a ladder": "does-too-much",
+       "Put it into the trash": "waits-too-long"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A note says: “Hole in the wall. Please come.”",
+      "a": "Material, size, height and a photo",
+      "no": {
+       "The owner's favorite color": "goes-by-the-look",
+       "The number of rooms": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The wall behind the hole is wet and smells musty.",
+      "a": "It dries, and someone looks for mold",
+      "no": {
+       "It gets a coat of paint": "treats-the-sign",
+       "It is closed quickly to keep the smell in": "treats-the-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "area-of-a-gable",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "triangle",
+     "trapezoid"
+    ]
+   }
+  },
+  {
+   "id": "brief-for-two-workers",
+   "can": "brief",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "vinyl from 2009; one sheet of 12 feet cracked by hail, 5 feet above the ground",
+      "a": "A: “new sheet, color may differ, 180 dollars”; B: “new front wall, 4,200 dollars”",
+      "k": "A fits. Ask A whether a sheet from a hidden wall can go to the front. Ask B why one crack needs a wall"
+     },
+     {
+      "c": "painted wood from 1955; two soft boards under a gutter that spills over",
+      "a": "A: “2 boards, paint, 450 dollars”; B: “lead test, gutter, 2 boards, cuts primed, 900 dollars”",
+      "k": "B names lead and the cause. Ask A: who tests the paint, and what happens to the water?"
+     },
+     {
+      "c": "cement board from 2015; one corner broken by a ladder",
+      "a": "A: “cut on site, 300 dollars”; B: “cut with vacuum saw, edges primed, 360 dollars”",
+      "k": "B answers the two important points: dust and bare edges. Ask A about both"
+     },
+     {
+      "c": "hard gray shingles from 1938; three are cracked",
+      "a": "A: “pull off, throw away, 250 dollars”; B: “take a sample first, 90 dollars, then decide”",
+      "k": "B. The shingles may hold asbestos, and pulling them off breaks them. Nobody touches them until the result is there"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the case: {c} | the answers: {a}",
+   "ask": "write the brief that both workers should get, in five lines: material, age, size, height, what you saw | mark in each answer what is missing | write one question to each | compare: {k} | write the sentence with which you would explain the choice to the person who pays",
+   "watch": [
+    {
+     "see": "If the material is missing in your brief",
+     "means": "It decides about tool, dust and price.",
+     "next": "Put it in the first line."
+    },
+    {
+     "see": "If you chose by price alone",
+     "means": "The cheaper answer may leave out the cause.",
+     "next": "Write what each price covers."
+    },
+    {
+     "see": "If the age is missing",
+     "means": "Lead and asbestos depend on it.",
+     "next": "Write “built in ...” or “age not known”."
+    },
+    {
+     "see": "If you asked “Is it good?”",
+     "means": "Everyone says yes to that.",
+     "next": "Ask how the dust, the water or the edges are dealt with."
+    }
+   ],
+   "safety": "paper only | at a real wall: Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. | Hard gray cement siding on an older house may hold asbestos. Nobody can tell by looking. Do not cut, break, drill, sand or wash it with pressure; a trained professional takes a sample."
+  }
+ ],
+ "left_out": {
+  "signs of weather damage in general": "exterior-finish-damage-types-and-assessment",
+  "rot and wet wood": "exterior-wood-assessment-and-preservation",
+  "caulk": "exterior-caulking-and-sealant-maintenance"
+ },
+ "lines": {
+  "side": "What is this siding made of?",
+  "side.p": "thin plastic sheets that hook into one another",
+  "side.b": "boards or shingles cut from trees",
+  "side.q": "hard boards of cement and fibers",
+  "side.w1": "cold plastic breaks into thin, sharp bits",
+  "side.w2": "heat softened the plastic",
+  "side.w3": "plastic grows a lot when it warms up",
+  "side.w4": "the color is mixed into the plastic",
+  "side.w5": "the sheets only hook together",
+  "side.w6": "some windows focus the sun like a mirror",
+  "side.w7": "thin sheets hang loosely on their nails",
+  "side.w8": "plastic needs no paint and loses color in the sun",
+  "side.w9": "the grain is pressed into thin plastic",
+  "side.w10": "it is thin and hollow behind",
+  "side.w11": "birds look for insects in wood",
+  "side.w12": "this material rots when it stays wet",
+  "side.w13": "they were cut from trees",
+  "side.w14": "it splits along its fibers",
+  "side.w15": "they tunnel in soft, damp boards",
+  "side.w16": "sun and rain loosen the fibers",
+  "side.w17": "the fibers take up water from the air",
+  "side.w18": "cedar is a tree",
+  "side.w19": "there is a knot below",
+  "side.w20": "the other two materials did not exist then",
+  "side.w21": "cement is stiff and brittle",
+  "side.w22": "cutting makes silica dust",
+  "side.w23": "cement and sand hold silica",
+  "side.w24": "it weighs far more than plastic",
+  "side.w25": "there is mostly cement and sand in it",
+  "side.w26": "the body is cement",
+  "side.w27": "it is hard and brittle",
+  "side.w28": "that is the usual mixture",
+  "side.w29": "old cement shingles may hold asbestos, so nobody touches or breaks them",
+  "side.w30": "the material does not give way",
+  "rep.i1": "Why?",
+  "rep.i1.why": "long plastic sheets move with the temperature",
+  "rep.i2": "What is the first question?",
+  "rep.i2.why": "the new board stands in the same wet place",
+  "rep.i3": "What will it do in summer?",
+  "rep.i3.why": "the slots in the sheet are there so that it can move",
+  "rep.i4": "What is wrong?",
+  "rep.i4.why": "the dust scars the lungs; the worker's saw needs a vacuum, and others stay away",
+  "rep.i5": "What do you say?",
+  "rep.i5.why": "the jet breaks fibers loose; a trained person takes a sample first",
+  "rep.i6": "What comes before the repair?",
+  "rep.i6.why": "falling boards hurt people; use another door until it is fixed",
+  "rep.i7": "Is that a mistake by the worker?",
+  "rep.i7.why": "a worker may take a sheet from a hidden wall for the front",
+  "rep.i8": "Why does the worker mend it first?",
+  "rep.i8.why": "some water always gets behind siding, and the layer below leads it out",
+  "rep.i9": "Where does the rain go?",
+  "rep.i9.why": "each piece has to cover the top of the one below",
+  "rep.i10": "What happens there?",
+  "rep.i10.why": "the factory coat covers faces, not fresh cuts",
+  "rep.i11": "What does the maker's way look like?",
+  "rep.i11.why": "a hooked tool opens the lock, and the sheet is changed",
+  "rep.i12": "What may be enough for some years?",
+  "rep.i12.why": "small damage does not need a big repair, but it has to be closed",
+  "rep.i13": "What does B do that A does not?",
+  "rep.i13.why": "without the cause the 200 dollars may be spent twice",
+  "rep.i14": "What is wise?",
+  "rep.i14.why": "one sheet can usually be changed alone",
+  "rep.i15": "Who may do it?",
+  "rep.i15.why": "before 1978 the paint may hold lead",
+  "rep.i16": "How large is it?",
+  "rep.i16.why": "30 times 8 is 240, and a triangle is half of that",
+  "rep.i17": "How much siding is needed, without waste?",
+  "rep.i17.why": "24 minus 6 is 18",
+  "rep.i18": "What is the cheapest repair for next time?",
+  "rep.i18.why": "heat bends plastic; the maker's sheet and the grill's manual name the distance",
+  "rep.i19": "What has to be known first?",
+  "rep.i19.why": "a wildlife worker checks; you keep away from the hole",
+  "rep.i20": "What can no longer get out?",
+  "rep.i20.why": "the open lower edge lets the wall drain and dry",
+  "rep.i21": "Why wait for a warmer day?",
+  "rep.i21.why": "warm plastic gives way, cold plastic snaps",
+  "rep.i22": "What do you do?",
+  "rep.i22.why": "rain gets in where the sheet is missing",
+  "rep.i23": "What does the worker still need?",
+  "rep.i23.why": "with these facts the right tool and piece come along",
+  "rep.i24": "What has to happen before new siding?",
+  "rep.i24.why": "a wall that is closed while wet goes on rotting"
+ },
+ "sources": [
+  "https://www.thisoldhouse.com/siding/how-to-replace-damaged-vinyl-siding (summary only: hooked tool under the panel above, nails not tight)",
+  "https://inspectapedia.com/exterior/Vinyl_Siding_Removal_Tool.php (summary only)",
+  "https://www.epa.gov/asbestos/how-do-i-know-if-i-have-asbestos-my-home-floor-tile-ceiling-tile-shingles-siding-etc (summary only: only a laboratory can tell)",
+  "https://www.osha.gov/silica-crystalline (from the tile batch)",
+  "prices are made up",
+  "https://polymericexteriors.org/installation/installation-manual/getting-started/ (opened by the first checker: nails about 1/32 inch loose; tight nailing makes the sheet buckle)"
+ ]
+}

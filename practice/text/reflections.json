@@ -1,0 +1,167 @@
+{
+ "title": "Reflections",
+ "intro": "You are learning to flip points and shapes across a mirror line. Each point lands just as far away on the other side.",
+ "errors": {
+  "gives-unequal-distances": {
+   "means": "The image is not as far from the line as the point is.",
+   "next": "Measure from the point to the line, then the same again."
+  },
+  "slides-instead-of-flipping": {
+   "means": "The shape moved, but it was not turned over.",
+   "next": "Check that left becomes right."
+  },
+  "uses-the-axis-instead-of-the-line": {
+   "means": "The axes are the usual mirrors, but this line is another one.",
+   "next": "Draw the line that is given."
+  },
+  "stops-at-the-mirror": {
+   "means": "You did half of the way.",
+   "next": "Go on just as far past the line."
+  },
+  "forgets-the-points-on-the-line": {
+   "means": "Not every point has to move.",
+   "next": "Ask how far a point on the line is from the line."
+  },
+  "does-not-test-the-claim": {
+   "means": "One drawing would settle this.",
+   "next": "Draw what the question describes, and test it."
+  },
+  "thinks-of-a-half-turn": {
+   "means": "A flip and a half turn both turn things around, but they differ.",
+   "next": "Ask whether a letter F can be read after a half turn of the page."
+  },
+  "thinks-two-flips-cancel": {
+   "means": "Two flips cancel only across the same line.",
+   "next": "Write down the point after the first step."
+  },
+  "does-one-of-two-steps": {
+   "means": "The second step is missing.",
+   "next": "Take the image and go on."
+  },
+  "mixes-up-the-mirror-line": {
+   "means": "Some letters have one kind of mirror line and not the other.",
+   "next": "Fold the letter in your mind."
+  },
+  "forgets-the-right-angle": {
+   "means": "The middle alone does not fix the line.",
+   "next": "Think how many lines go through the middle."
+  },
+  "thinks-a-flip-changes-size": {
+   "means": "The image looks different, but its size is the same.",
+   "next": "Fold the paper: both lie on top of each other."
+  },
+  "misses-the-other-diagonal": {
+   "means": "The line y = −x runs the other way.",
+   "next": "See where (1, 0) goes."
+  },
+  "does-not-see-the-reason": {
+   "means": "It matters who looks at the writing.",
+   "next": "Ask who sees it in a mirror."
+  }
+ },
+ "tasks": {
+  "across-an-axis": {
+   "title": "Across an axis",
+   "about": "This checks that you can flip a point across the x-axis or the y-axis."
+  },
+  "axis-or-diagonal": {
+   "title": "Axis or diagonal",
+   "about": "This checks that you can tell the three mirror lines apart."
+  },
+  "where-is-the-mirror": {
+   "title": "Where is the mirror?",
+   "about": "This checks that you can find a mirror line and use what a reflection keeps."
+  },
+  "fold-and-press": {
+   "title": "Fold and press",
+   "materials": "thin paper, a soft pencil and a ruler",
+   "setup": "Draw {l} across the middle of the sheet. Draw {x} with strong lines, beside the line unless the line cuts through it. Name its corners A, B, C.",
+   "say": "First sketch lightly where you expect the image.\nFold along the line, drawing outside. Hold it against a shut window in daylight, not toward the sun. Trace what shines through, or rub the back.\nOpen it. Join A and B to their images. How do these lines meet the fold? Measure both halves.\nGo around the corners of both shapes in order. What differs?\nWhere is the image of a point on the fold?\nExplain why folding gives equal distances and a right angle.",
+   "watch": [
+    {
+     "see": "If your sketch is a slid copy:",
+     "means": "The image faces the other way.",
+     "next": "Find which corner is nearest to the line in both shapes."
+    },
+    {
+     "see": "If the joining lines are not at a right angle:",
+     "means": "The fold missed the line a little.",
+     "next": "Fold again exactly on the line."
+    },
+    {
+     "see": "If the image is on the wrong side of the sheet:",
+     "means": "The pencil lines were on the other side of the fold.",
+     "next": "Trace it once more on the front."
+    },
+    {
+     "see": "If your reason is “equal because the paper is the same”:",
+     "means": "You are nearly there.",
+     "next": "Name the two lengths that lie on top of each other when folded."
+    }
+   ],
+   "safety": "Use a shut window you can reach from the floor. Do not look toward the sun."
+  }
+ },
+ "lines": {
+  "mirror.i1": "Which line is the mirror? Tap one. Then tap the check mark.",
+  "mirror.i1.why": "The x stays, the height changes sides. So the mirror is the horizontal axis.",
+  "mirror.i2": "Which line is the mirror? Tap one. Then tap the check mark.",
+  "mirror.i2.why": "The two numbers trade places.",
+  "mirror.i3": "Where is A′? Tap one. Then tap the check mark.",
+  "mirror.i3.why": "A is 2 left of the line. The image is 2 right of it.",
+  "mirror.i4": "Where is A′? Tap one. Then tap the check mark.",
+  "mirror.i4.why": "A is 3 below the line. The image is 3 above it.",
+  "mirror.i5": "Where is the mirror? Tap one. Then tap the check mark.",
+  "mirror.i5.why": "The mirror runs through the middle between 2 and 8.",
+  "mirror.i6": "Where does it land? Tap one. Then tap the check mark.",
+  "mirror.i6.why": "It lies on the mirror, so it stays.",
+  "mirror.i7": "Which points stay where they are in a reflection? Tap one. Then tap the check mark.",
+  "mirror.i7.why": "Their distance from the line is zero, on both sides.",
+  "mirror.i8": "What do you get? Tap one. Then tap the check mark.",
+  "mirror.i8.why": "Each point goes across and back again.",
+  "mirror.i9": "Where does (3, 2) end? Tap one. Then tap the check mark.",
+  "mirror.i9.why": "First (3, −2), then (−3, −2). Together that is a half turn.",
+  "mirror.i10": "How do A′, B′, C′ run after a reflection? Tap one. Then tap the check mark.",
+  "mirror.i10.why": "A mirror always reverses the direction, whatever the line.",
+  "mirror.i11": "Which word looks the same in the mirror? Tap one. Then tap the check mark.",
+  "mirror.i11.why": "T and O have an upright mirror line, and the word reads the same from both ends.",
+  "mirror.i12": "Which word looks the same in it? Tap one. Then tap the check mark.",
+  "mirror.i12.why": "C, O, D and E each have a level mirror line.",
+  "mirror.i13": "How far apart are the point and its image? Tap one. Then tap the check mark.",
+  "mirror.i13.why": "The line runs through the middle: 4 cm on each side.",
+  "mirror.i14": "How does the joining line meet the mirror line? Tap one. Then tap the check mark.",
+  "mirror.i14.why": "Straight across, and equally far on both sides. The mirror is the perpendicular bisector.",
+  "mirror.i15": "What went wrong? Tap one. Then tap the check mark.",
+  "mirror.i15.why": "Across the y-axis left and right change: (4, 2).",
+  "mirror.i16": "What does she forget? Tap one. Then tap the check mark.",
+  "mirror.i16.why": "Changing the sign turns −4 into 4.",
+  "mirror.i17": "What do you see? Tap one. Then tap the check mark.",
+  "mirror.i17.why": "Trading x and y sends each corner to a corner.",
+  "mirror.i18": "Which rule is a reflection? Tap one. Then tap the check mark.",
+  "mirror.i18.why": "It keeps x and flips the height. The others slide or make a half turn.",
+  "mirror.i19": "How long are the sides of the image? Tap one. Then tap the check mark.",
+  "mirror.i19.why": "A reflection keeps every length, whatever the line.",
+  "mirror.i20": "Can it be reflected? Tap one. Then tap the check mark.",
+  "mirror.i20.why": "The rule works point by point.",
+  "mirror.i21": "Can it cover its mirror image? Tap one. Then tap the check mark.",
+  "mirror.i21.why": "Slides and turns keep the direction, a mirror reverses it.",
+  "mirror.i22": "Can it cover its mirror image? Tap one. Then tap the check mark.",
+  "mirror.i22.why": "H has a mirror line, so nothing changes when it is flipped.",
+  "mirror.i23": "Where do you aim? Tap one. Then tap the check mark.",
+  "mirror.i23.why": "The way to the image is straight. Fold it at the wall and it leads to T.",
+  "mirror.i24": "What do you know? Tap one. Then tap the check mark.",
+  "mirror.i24.why": "Only points on the mirror stay, and on the x-axis the height is 0.",
+  "mirror.i25": "Where does it land? Tap one. Then tap the check mark.",
+  "mirror.i25.why": "This diagonal goes down to the right. The numbers trade places, and both change sign.",
+  "mirror.i26": "What time is it? Tap one. Then tap the check mark.",
+  "mirror.i26.why": "Left and right are changed: the short hand points to the 9.",
+  "mirror.i27": "Why? Tap one. Then tap the check mark.",
+  "mirror.i27.why": "A mirror flips it once more, and twice flipped reads right.",
+  "mirror.i28": "What does a reflection change? Tap one. Then tap the check mark.",
+  "mirror.i28.why": "Lengths, angles and area stay. Clockwise becomes counterclockwise.",
+  "mirror.i29": "What is missing? Tap one. Then tap the check mark.",
+  "mirror.i29.why": "Equal distance and opposite sides belong together.",
+  "mirror.i30": "Where does it land? Tap one. Then tap the check mark.",
+  "mirror.i30.why": "It lies on the x-axis, and that is the mirror."
+ }
+}

@@ -26,43 +26,63 @@ status: validated
 # Style, Period, and the Problem of Art Historical Categorization
 
 ## Core Idea
-Art history organizes the past into periods and styles (Baroque, Romantic, Modernist) but these categories are retrospective constructs, not natural facts about history. Heinrich Wölfflin's formal polarities (linear/painterly, closed/open, flat/deep) provided a systematic method for describing stylistic difference, while later scholars critiqued such formalism for ignoring social context. Periodization privileges some artists as representative and marginalizes others, raising questions about whose art counts as definitive of an era. Understanding that period labels are scholarly tools — useful but invented — allows more nuanced historical thinking and attention to works that don't fit neatly.
+A style is a way of making things that many works share. Most style names were given later, and some began as insults. You can describe the look of a work with pairs of words, such as linear or painterly. The look alone does not tell why it was made; for that you need its time and its people. Whoever chooses the examples also decides who is left out.
 
 ## How It's Best Learned
-Take any 'period' label (e.g., Baroque) and find three artists who confound it — who were working simultaneously but stylistically different. This exercise reveals that the category describes a tendency, not a law.
+1. Choose two paintings from a museum page, far apart in time.
+2. For each, ask: are the edges clear or soft? Does the frame hold everything, or cut something off?
+3. Write the words linear, painterly, closed and open where they fit. One may not fit at all.
+4. Now read who ordered each work, and for which place.
+5. Look up where the style name comes from. Who said it first, and was it kind?
+6. Find an artist of the same years who is not in your book. Search, for example, with the words “woman painter” and the century.
+
+If you cannot decide about an edge, half close your eyes. What melts together?
 
 ## Common Misconceptions
-- Period labels are not neutral descriptions — they encode value judgments (e.g., calling a period 'Dark Ages' implies cultural inferiority).
-- Artists did not think of themselves as members of named periods; those names were applied later, often by people with their own agendas.
+- “The artists chose these names.” Some did, most did not. Nobody in 1660 called a painting Baroque.
+- “A style name is a plain fact.” Gothic and Baroque began as blame. Renaissance began as praise.
+- “Painterly means well painted.” It means that patches of light and color count more than outlines.
+- “Who is not in the book was not good enough.” Somebody chose. Artemisia Gentileschi was famous, then forgotten, then found again.
+- “If labels are invented, they are useless.” A map is invented too, and it helps.
 
 ## Questions
 
 ```yaml
-- question: "Heinrich Wölfflin proposed a set of formal polarities (e.g., linear vs. painterly) to describe stylistic difference between periods. What is the primary limitation of this approach that later scholars identified?"
+- question: "Wölfflin described pictures with pairs of words such as linear and painterly. What do these pairs leave out?"
   type: multiple-choice
-  options: ["The polarities are too vague to apply consistently to specific artworks", "The method ignores social, political, and economic context in favor of purely visual categories", "Wölfflin only applied the method to Italian Renaissance art, limiting its generalizability", "Formal polarities cannot distinguish between artists within the same period"]
+  options:
+    - "Whether the outlines are clear or soft"
+    - "Who ordered the picture, and why"
+    - "How the parts are placed within the frame"
+    - "Whether the space looks flat or deep"
   answer: 1
-  explanation: "Wölfflin's formalism was criticized for treating style as an autonomous visual phenomenon while bracketing out the social conditions — patronage, religion, politics, class — that shape why art looks the way it does. Later art historians insisted that visual form is inseparable from its historical context, making pure formal analysis insufficient as an explanatory framework."
+  explanation: "Outlines, frame and depth are just what his pairs are about. Buyers, beliefs and money have to come from somewhere else."
 
-- question: "Artists working in a given historical period typically identified themselves as members of a named style or movement (e.g., 'I am a Baroque painter') during their own lifetimes."
+- question: "In 1660 Vermeer would have called himself a Baroque painter."
   type: true-false
   answer: false
-  explanation: "Period and style labels are almost always retrospective constructs applied by later historians, critics, and scholars — not self-descriptions used by artists themselves. Vermeer did not call himself a Baroque painter; that category was invented after his death to organize a body of work into a teachable history. Recognizing this is essential to understanding that periodization reflects the concerns of the scholars doing the classifying as much as the art being classified."
+  explanation: "The word was used for art only later. Labels of this kind mostly come from critics and historians."
 
-- question: "Why does the act of selecting certain artists as 'representative' of a period raise questions of power and exclusion in art history?"
+- question: "Why does it matter who chooses the examples for a style?"
   type: short-answer
-  answer: "Choosing which artists define a period inevitably elevates some voices — typically those already centered by existing institutions, markets, and canons — while marginalizing others whose work doesn't fit the chosen model. Women, non-Western artists, and lower-class practitioners have historically been excluded from period definitions not because their work was absent but because the scholars defining the period privileged certain types of work. This means period categories encode social hierarchies, not just aesthetic tendencies."
-  explanation: "Art historical periodization is not merely a descriptive exercise; it is a form of cultural authority. The choice of who counts as 'representative' shapes museum collections, syllabi, and the entire apparatus of art education — which is why feminist, postcolonial, and social art historians have spent decades challenging canonical period definitions."
+  answer: "The examples make the picture of the style. Whoever is not chosen, for example women or artists outside Europe, seems not to have existed."
+  explanation: "Books, museums and exams repeat the choice. So ask who chose, and look for one more name."
 ```
 
 ## Explainer
 
-When you study movements like Impressionism or Romanticism, it is easy to assume these categories are simply the names for what was happening in art at a given time — natural descriptions of historical reality. But period labels and style categories are tools that historians invented after the fact, and understanding that distinction transforms how you read art history.
+In 1874 a critic laughed at a painting called “Impression, Sunrise”. The painters took the word “impression” and used it for their own shows.
 
-Consider how the label "Baroque" came to be applied to seventeenth-century European art. No artist in 1640 described themselves as Baroque — the term was coined later, initially as a pejorative meaning "bizarre" or "irregular," and was only rehabilitated into a neutral scholarly category in the nineteenth and twentieth centuries. The same is true across the canon: "Gothic," "Mannerism," "Impressionism" (which Monet hated), and "Renaissance" are all retrospective constructs. Once you know this, you can ask a more productive question than "what is Baroque?" — you can ask: who invented this category, when, why, and what work does the category do?
+Many names have a past. “Gothic” came from Vasari, an Italian writer, who disliked what he thought was the work of the Goths. “Baroque” probably comes from a word for an irregular pearl. “Renaissance” means rebirth, so it is praise. Some groups named themselves, such as the Futurists in Italy.
 
-Wölfflin's formalist method attempted to put style analysis on a scientific footing by identifying polar opposites — linear versus painterly, closed versus open form, flat versus deep space — that distinguish one period from another in purely visual terms. This was a genuine intellectual achievement: it gave art historians a systematic vocabulary for describing what they saw. The problem, as later scholars argued, is that it treats visual form as though it exists independently of everything else. Why did painting become "painterly" in the seventeenth century? Wölfflin's framework cannot answer that without reference to social context — the Counter-Reformation, the rise of the merchant class, changes in the economics of patronage. Form and context are inseparable.
+A style is a way of making that several works share. To describe one, look. In 1915 Heinrich Wölfflin, a Swiss historian, used pairs of words. Linear means clear outlines; painterly means soft patches. Closed means held by the frame; open means going on beyond it. Flat stands against deep.
 
-The political implications of periodization become visible when you look at who gets included and who gets left out. Every period label was defined by selecting certain artists as canonical representatives — and those selections were not neutral. They reflected the biases of the defining scholars: typically white, European, male academics who organized world art history around a Western European core with other traditions as marginal "influences." This is why feminist art historians worked to recover women artists from the margins of periods they actually participated in, and why postcolonial scholars have challenged the assumption that European movements define global artistic development.
+Try two pictures of a mother with an infant, told in words. Picture one has firm outlines, a triangle in the middle and an untouched frame. In picture two, the dark side of her shawl melts into the wall. A lamp outside the frame gives the light, and the edge cuts off the cradle.
 
-None of this means period labels are useless — they are powerful pedagogical tools that create genuine insight into shared visual tendencies across time and place. But using them well requires holding two thoughts simultaneously: the label helps you see real patterns, and the label also constructs those patterns according to a particular scholarly agenda. The most sophisticated art historical thinking uses period categories as searchlights, not cages, and remains alert to the artists and traditions that any given category leaves in the dark.
+First, the edges: one is linear, two is painterly. Second, the frame: one is closed, two is open. Third, names that fit are Renaissance and Baroque. Fourth, we still do not know who ordered them, for a church or a home, or what the lamp meant. So look and time are two questions.
+
+The pairs were made for European painting. Try them on a brass plate from Benin or a Chinese ink landscape, and see where they fail.
+
+Who is left out? Artemisia Gentileschi belonged to the academy in Florence. Later she was hardly named, and in the 20th century she was found again. Some works by Judith Leyster passed under the name of Frans Hals. Many museums never wrote down the names of makers.
+
+Use a label as a searchlight, not a cage.

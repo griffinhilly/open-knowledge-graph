@@ -1,0 +1,897 @@
+{
+ "topic": "art-history-patronage",
+ "learner": "self",
+ "understand": {
+  "patron": "a patron orders a work, pays for it, and has a say in it; the order is a commission; the paper is the contract",
+  "terms": "old contracts fixed subject, size, drawing, materials (gold, ultramarine), price, deadline and whose hand should paint",
+  "room": "within the terms there was room: pose, faces, light, landscape; famous artists could bargain, as Michelangelo did over the Sistine ceiling",
+  "market": "in an open market the artist makes a work first and looks for a buyer: many Dutch painters of the 17th century, printmakers in Edo; nobody orders, and nobody is sure to pay",
+  "both": "a patron limits and makes possible at once: wall, scaffold, pigment, years of pay",
+  "mix": "most careers mix both: Vermeer sold to one couple again and again and also dealt in pictures"
+ },
+ "can": {
+  "who": {
+   "claim": "recognize",
+   "does": "says who decided: patron, artist or the market"
+  },
+  "read": {
+   "claim": "explain",
+   "does": "reads terms closely: what is fixed, what is open, what can go wrong"
+  },
+  "deal": {
+   "claim": "produce",
+   "does": "writes and bargains a contract"
+  },
+  "today": {
+   "claim": "transfer",
+   "does": "finds patron, terms and room to move in a work of today"
+  }
+ },
+ "errors": {
+  "patron-decides-all": {
+   "looks": "gives every decision to the patron",
+   "suggests": "the one with the money seems to own every line",
+   "next": "look for what the paper does not mention"
+  },
+  "artist-is-free": {
+   "looks": "gives the decision to the artist though it was fixed",
+   "suggests": "thinks of artists as working by themselves",
+   "next": "who would complain if it were done otherwise?"
+  },
+  "market-is-a-patron": {
+   "looks": "takes a guess at buyers for an order",
+   "suggests": "in both cases money plays a part",
+   "next": "had anybody agreed to pay before the work was begun?"
+  },
+  "misses-the-term": {
+   "looks": "overlooks a term in the text",
+   "suggests": "the terms are short and stand close together",
+   "next": "go through it with a finger: what, who, when, how much, with what?"
+  },
+  "reads-in-too-much": {
+   "looks": "reads something into the text that is not there",
+   "suggests": "fills a gap with what is usual",
+   "next": "put a finger on the words that say so"
+  },
+  "money-kills-art": {
+   "looks": "thinks that paid work cannot be good",
+   "suggests": "a common picture of the lonely genius",
+   "next": "who paid for the ceiling of the Sistine Chapel?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-decided",
+   "can": "who",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "who",
+    "groups": {
+     "pat": "the patron who ordered it",
+     "art": "the artist",
+     "mar": "the market: buyers not yet known"
+    },
+    "items": [
+     {
+      "t": "The prior writes down what an ounce of the blue must cost.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The guild wants its saint in the middle, larger than the others.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A clause says that the master himself must paint all the faces.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The widow sends the first sketch back: her husband never wore a beard.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The council wants the wall finished before the fair in May.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Because the chapel is narrow, the bishop orders a tall panel.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The queen asks for herself on horseback, and so it is done.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The bank has its emblem painted into the sky at the last minute.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The abbot rejects the dog under the table, and it is painted over.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "“Gold leaf, no yellow paint,” stands in the third line of the paper.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The city buys the marble itself and sends it to the sculptor.",
+      "g": "pat",
+      "e": {
+       "art": "artist-is-free",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The contract says “a landscape”. She puts in a mill she had seen as a child.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Nothing is said about the servants. He gives one of them his own face.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The pope wanted twelve figures. The painter talks him into more than three hundred.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "He lets the light fall from the left, since it calms the scene.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "She turns down the rich offer, for she does not want to paint battles.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The angel’s hand took him forty tries. Nobody had asked for that.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Between the ordered saints the carver hides a snail in the leaves.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "He paints his old mother for himself and never sells the picture.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "She chooses to show the hero before the fight, not after it.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The poet’s portrait was ordered. That he looks tired was the painter’s idea.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "For the crowd in the back he takes faces from the street outside.",
+      "g": "art",
+      "e": {
+       "pat": "patron-decides-all",
+       "mar": "market-is-a-patron"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Small pictures go faster than large ones, so he makes small ones.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "After a good fair, three workshops in town begin to paint winter scenes.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The publisher in Edo prints 200 sheets of the famous actor and waits.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Ten flower pieces stand in the shop. Eight are still there in spring.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Tulips are the fashion, and soon tulips stand in every picture.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "She copies her own best-selling view of the harbor eleven times.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Since the war nobody buys paintings, and he opens an inn.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The dealer says: “Less black, people want it bright over the sofa.”",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Cheap frames, cheap pictures: at the fair even a blacksmith takes one home.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A singer’s poster is printed again and again, as long as fans ask for it.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "He tries dogs, he tries cats. Cats sell, so cats it is.",
+      "g": "mar",
+      "e": {
+       "pat": "market-is-a-patron",
+       "art": "artist-is-free"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-contract",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Order: a painting for a hospital chapel. “The master paints it with his own hand, after the drawing that we have signed. Blue of the best kind. Done in 30 months. 115 gold coins, less if judges find it worth less.”",
+      "a": "What the frame round the picture looks like",
+      "no": {
+       "Who has to hold the brush for the picture": "misses-the-term",
+       "How the scene is to be laid out": "misses-the-term"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Order: a painting for a hospital chapel. “The master paints it with his own hand, after the drawing that we have signed. Blue of the best kind. Done in 30 months. 115 gold coins, less if judges find it worth less.”",
+      "a": "Yes, the paper asks for his own hand.",
+      "no": {
+       "No, a pupil belongs to the workshop anyway.": "reads-in-too-much",
+       "No, as long as the blue is of the best kind.": "misses-the-term"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Order: a painting for a hospital chapel. “The master paints it with his own hand, after the drawing that we have signed. Blue of the best kind. Done in 30 months. 115 gold coins, less if judges find it worth less.”",
+      "a": "Judges can lower the price if the work is poor.",
+      "no": {
+       "The painter goes to prison if it is late.": "reads-in-too-much",
+       "Another painter must stand ready all the time.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Order: a painting for a hospital chapel. “The master paints it with his own hand, after the drawing that we have signed. Blue of the best kind. Done in 30 months. 115 gold coins, less if judges find it worth less.”",
+      "a": "So that both know what was agreed",
+      "no": {
+       "So that it can sell the drawing": "reads-in-too-much",
+       "So that the painter need not paint": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Order: a painting for a hospital chapel. “The master paints it with his own hand, after the drawing that we have signed. Blue of the best kind. Done in 30 months. 115 gold coins, less if judges find it worth less.”",
+      "a": "Ask the hospital and get it in writing",
+      "no": {
+       "Paint it, for landscape is always free": "artist-is-free",
+       "Give it up, for no order may ever change": "patron-decides-all"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Order: a painting for a hospital chapel. “The master paints it with his own hand, after the drawing that we have signed. Blue of the best kind. Done in 30 months. 115 gold coins, less if judges find it worth less.”",
+      "a": "The best blue",
+      "no": {
+       "The deadline of 30 months": "misses-the-term",
+       "The drawing that was signed": "misses-the-term"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Order: a wall painting for a town hall. “The feast of our founding, with the mayor and all eleven councillors, each to be known by his face. Two assistants may paint the background. Half the money now, half at the end.”",
+      "a": "That each councillor can be recognized",
+      "no": {
+       "Where in the hall every person has to stand in the picture": "reads-in-too-much",
+       "That the master must do the whole background by himself": "misses-the-term"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Order: a wall painting for a town hall. “The feast of our founding, with the mayor and all eleven councillors, each to be known by his face. Two assistants may paint the background. Half the money now, half at the end.”",
+      "a": "Nothing: it gives no order of places for anybody.",
+      "no": {
+       "He may, since more money buys a better place.": "reads-in-too-much",
+       "He may not, since the mayor stands in front.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Order: a wall painting for a town hall. “The feast of our founding, with the mayor and all eleven councillors, each to be known by his face. Two assistants may paint the background. Half the money now, half at the end.”",
+      "a": "The painter can buy paint, and the town keeps a hold.",
+      "no": {
+       "The town has only half of the money it needs.": "reads-in-too-much",
+       "Half of the councillors do not want a picture.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Order: a wall painting for a town hall. “The feast of our founding, with the mayor and all eleven councillors, each to be known by his face. Two assistants may paint the background. Half the money now, half at the end.”",
+      "a": "Twelve",
+      "no": {
+       "Eleven": "misses-the-term",
+       "Fourteen": "misses-the-term"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Order: a wall painting for a town hall. “The feast of our founding, with the mayor and all eleven councillors, each to be known by his face. Two assistants may paint the background. Half the money now, half at the end.”",
+      "a": "It shows who leads the town, and that it is proud.",
+      "no": {
+       "It proves that the town had no poor people at that time.": "reads-in-too-much",
+       "It teaches the children of the town how to paint a face.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Order: a wall painting for a town hall. “The feast of our founding, with the mayor and all eleven councillors, each to be known by his face. Two assistants may paint the background. Half the money now, half at the end.”",
+      "a": "Paint parts of the background",
+      "no": {
+       "Paint the eleven faces": "misses-the-term",
+       "Choose the feast to be shown": "misses-the-term"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Letter from a merchant: “Paint something for the wall over my desk, about an arm wide. Something with ships, cheerful. The rest I leave to you. I pay when I like it.”",
+      "a": "The width, ships, and a cheerful mood",
+      "no": {
+       "The price, the day and the kind of blue to be used": "reads-in-too-much",
+       "Nothing at all, for he leaves it to the painter": "misses-the-term"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Letter from a merchant: “Paint something for the wall over my desk, about an arm wide. Something with ships, cheerful. The rest I leave to you. I pay when I like it.”",
+      "a": "He may work for weeks, and at the end the merchant pays nothing.",
+      "no": {
+       "He may have to paint a second picture for the same price.": "reads-in-too-much",
+       "He may not choose the colors of the ships by himself.": "patron-decides-all"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Letter from a merchant: “Paint something for the wall over my desk, about an arm wide. Something with ships, cheerful. The rest I leave to you. I pay when I like it.”",
+      "a": "What exactly will you pay me, and by what day?",
+      "no": {
+       "May I use blue for the sea in the picture?": "patron-decides-all",
+       "Do you own a ship, and what is its name?": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Letter from a merchant: “Paint something for the wall over my desk, about an arm wide. Something with ships, cheerful. The rest I leave to you. I pay when I like it.”",
+      "a": "No, it is hardly cheerful.",
+      "no": {
+       "Yes, there are ships in it.": "misses-the-term",
+       "Yes, all the rest was left to him.": "misses-the-term"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Order: 60 painted signs for bus stops. “Same size, same letters. The colors are on the enclosed card. Each sign has one animal; the choice of the animals is free.”",
+      "a": "Size, letters and colors",
+      "no": {
+       "Size, letters and which animals": "misses-the-term",
+       "Only the number of the signs": "misses-the-term"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Order: 60 painted signs for bus stops. “Same size, same letters. The colors are on the enclosed card. Each sign has one animal; the choice of the animals is free.”",
+      "a": "One sign has no animal, though each one needs one.",
+      "no": {
+       "A fish does not count as an animal for a bus stop.": "reads-in-too-much",
+       "All sixty signs have to show the very same animal.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Order: 60 painted signs for bus stops. “Same size, same letters. The colors are on the enclosed card. Each sign has one animal; the choice of the animals is free.”",
+      "a": "Riders should know the signs at a glance, wherever they are.",
+      "no": {
+       "It does not trust designers to draw animals well.": "reads-in-too-much",
+       "It wants to keep the signs out of an art museum.": "money-kills-art"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Order: 60 painted signs for bus stops. “Same size, same letters. The colors are on the enclosed card. Each sign has one animal; the choice of the animals is free.”",
+      "a": "In the animals, and how they fit each stop",
+      "no": {
+       "In new letters for each of the sixty signs": "misses-the-term",
+       "Nowhere, for with so many terms it is not art": "money-kills-art"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Pope Julius II wanted twelve apostles on the ceiling of the Sistine Chapel. Michelangelo found that poor. In the end he painted more than 300 figures.",
+      "a": "A strong artist could change the order.",
+      "no": {
+       "The pope had no say in his own chapel.": "artist-is-free",
+       "Orders were only a matter of form at that time.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The ceiling lies 20 meters up. It took a scaffold, helpers, plaster, paint and four years.",
+      "a": "A patron who could pay for all that",
+      "no": {
+       "A painter who needed no help from anybody": "artist-is-free",
+       "A market where ceilings were for sale": "market-is-a-patron"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“He painted it for money. So it does not come from the heart.”",
+      "a": "Work can be paid for and still be deeply meant.",
+      "no": {
+       "He may have been paid in silver and not in gold.": "reads-in-too-much",
+       "The heart has no place in a painting anyway.": "money-kills-art"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A painter in Haarlem, 1650, finishes a view of the dunes. He hopes to sell it at the fair in summer.",
+      "a": "Open market: he paints first and sells later.",
+      "no": {
+       "An order: the fair has asked him for dunes.": "market-is-a-patron",
+       "Neither: he paints it only for himself.": "artist-is-free"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "One couple in Delft bought many of his pictures over the years. He also earned money as a dealer in other people’s art.",
+      "a": "He had steady buyers and a trade beside it.",
+      "no": {
+       "He sold only to strangers at the fair.": "market-is-a-patron",
+       "He lived at a court on a fixed salary.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A contract names 100 coins for the frame with its carving and gold, and 40 for the painting.",
+      "a": "The frame was worth more to them than we would guess.",
+      "no": {
+       "The painting must have been a very bad one.": "reads-in-too-much",
+       "The painter had to make the frame for free.": "misses-the-term"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "There were two blues: ultramarine, as dear as gold, and a cheap one that could turn green with time.",
+      "a": "To make sure that no one saved on it",
+      "no": {
+       "To help the painter mix a warm red": "reads-in-too-much",
+       "To forbid the use of any other color": "patron-decides-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Left and right of the saints, a man and a woman kneel, smaller, in the dress of their time.",
+      "a": "These two probably paid for it.",
+      "no": {
+       "These two were the painter’s parents.": "reads-in-too-much",
+       "These two came to clean the church.": "reads-in-too-much"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A court painter refuses to paint the duke’s new horse for the third time.",
+      "a": "His salary and his room at court",
+      "no": {
+       "His talent for painting horses": "reads-in-too-much",
+       "Nothing, for artists were free to choose": "artist-is-free"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Today: a studio draws a game for a company. The company fixes hero, colors and date. The studio invents the forest.",
+      "a": "Who pays sets terms, and makers use the room left.",
+      "no": {
+       "Makers of today are free of all terms.": "artist-is-free",
+       "With terms like these no good game can be made.": "money-kills-art"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "make-a-deal",
+   "can": "deal",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a bakery that turns 100",
+      "w": "a picture for the wall behind the counter; the first baker must be on it",
+      "o": "you find the first baker’s photo dull and would love to paint the night, when the ovens glow"
+     },
+     {
+      "p": "a football club",
+      "w": "a mural by the gate; club colors only; done before the first game",
+      "o": "you want a third color and six weeks more"
+     },
+     {
+      "p": "a family who lost a dog",
+      "w": "a portrait after three blurred photos; it has to look like him",
+      "o": "you need to know what he was like, and you want to choose the pose"
+     },
+     {
+      "p": "a library",
+      "w": "a sign for the reading corner; quiet; no words",
+      "o": "you want to use the ceiling as well"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the patron: {p}. The wish: {w}. You are the artist: {o}. Play both sides yourself, or one each with a partner",
+   "ask": "write a contract in seven lines: what, how large, with which material, whose hand, by when, how much and when it is paid, what happens if one side is not content | mark each line: P if the patron insists, A if the artist gained it, blank if nobody thought about it | bargain: each side must win one thing and give up one thing | sign it, then make a small sketch that keeps all terms and uses the room between them | show it to somebody with the contract beside it: which term is hardest to see in the sketch?",
+   "watch": [
+    {
+     "see": "the artist gives in on everything",
+     "means": "the patron needs the artist too",
+     "next": "find out what only this artist can do, and use it"
+    },
+    {
+     "see": "the contract says “nice” or “modern”",
+     "means": "two people will read that in two ways",
+     "next": "say how one could check it"
+    },
+    {
+     "see": "a line is missing: what if somebody is unhappy?",
+     "means": "that is where most quarrels begin",
+     "next": "add who decides, and what is paid then"
+    },
+    {
+     "see": "the sketch keeps the terms and is still a surprise",
+     "means": "that is the art of the commission",
+     "next": "write down which gap in the contract made it possible"
+    }
+   ],
+   "safety": "paper money only; do not offer or sell anything for real"
+  },
+  {
+   "id": "the-brief-behind-it",
+   "can": "today",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "the cover of a book or an album",
+      "l": "title, name, size; it must still be clear when it is as small as a stamp"
+     },
+     {
+      "t": "a cereal box or a bottle label",
+      "l": "the brand, a list of contents that the law asks for, a picture for quick eyes"
+     },
+     {
+      "t": "a coin or a stamp",
+      "l": "a number, a country, a head or a building; very little room"
+     },
+     {
+      "t": "a statue or a mural in your town",
+      "l": "a place, a person or an event; it must stand rain and touch"
+     }
+    ]
+   },
+   "materials": "one thing of this kind to look at; paper and pencil",
+   "setup": "choose {t}",
+   "ask": "somebody ordered this. Write the order that the artist may have got, in five lines; begin with: {l} | under it write what was left open | find the spot where the artist used that room best, and draw it | guess: who had the last word? what speaks for it? | look for the name of the maker: is it there, and how large is it beside the name of the payer? | what would the same artist have made without any order?",
+   "watch": [
+    {
+     "see": "writes only “make it look good”",
+     "means": "an order has terms that one can check",
+     "next": "add one number and one must"
+    },
+    {
+     "see": "no maker’s name is found",
+     "means": "common in design",
+     "next": "note where you looked: the back, the edge, the last page, the website"
+    },
+    {
+     "see": "thinks that an order spoils art",
+     "means": "many great works were orders",
+     "next": "find one line in this thing that nobody had to draw"
+    },
+    {
+     "see": "cannot decide who chose what",
+     "means": "nobody outside can be sure",
+     "next": "write perhaps, and give a reason"
+    }
+   ],
+   "safety": "at a street piece, stay on the sidewalk"
+  }
+ ],
+ "left_out": {
+  "how whole systems differ: court, church, state, market": "patronage-systems-and-artistic-production",
+  "the Salon and its jury": "academic-art-tradition",
+  "the rise of worldly subjects": "secular-art-movements-history",
+  "signs in religious pictures": "religious-iconography-in-art-history"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Adoration_of_the_Magi_(Ospedale_degli_Innocenti)",
+  "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+  "https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting",
+  "https://en.wikipedia.org/wiki/Johannes_Vermeer",
+  "https://en.wikipedia.org/wiki/Ultramarine",
+  "https://en.wikipedia.org/wiki/Ukiyo-e",
+  "https://en.wikipedia.org/wiki/Patronage",
+  "https://www.oneonta.edu/faculty/farberas/arth/arth200/artist/artist_contracts.htm (summary only)"
+ ],
+ "lines": {
+  "who": "who decided here?",
+  "who.pat": "Somebody who had ordered the work fixed it.",
+  "who.art": "It was left open, and the maker chose.",
+  "who.mar": "Nobody had ordered it. The maker looked at what sells.",
+  "who.r1": "Price means quality here: he wants no cheap blue. The painter only buys it.",
+  "who.r2": "The guild pays, and it wants to see its own saint honored.",
+  "who.r3": "The buyer pays for a certain hand and puts it on paper.",
+  "who.r4": "She ordered the tomb and can ask for a change.",
+  "who.r5": "The date comes from the one who gave the order.",
+  "who.r6": "The size follows the room of the one who pays.",
+  "who.r7": "Pose and horse were her wish.",
+  "who.r8": "The client may add it, whatever the painter thinks.",
+  "who.r9": "The painter had put it in, but the last word lay with the abbot.",
+  "who.r10": "A contract line fixes the material.",
+  "who.r11": "Whoever buys the stone has chosen it.",
+  "who.r12": "Any landscape would have met the terms. The mill is her idea.",
+  "who.r13": "Where the paper is silent, the painter can play.",
+  "who.r14": "Michelangelo won this change in the plan for the Sistine ceiling.",
+  "who.r15": "How the light falls was his own choice.",
+  "who.r16": "To say no is a decision too.",
+  "who.r17": "The care went beyond what the terms required.",
+  "who.r18": "It harms no term, and it was his joke.",
+  "who.r19": "No client and no sale: it was made for its own sake.",
+  "who.r20": "The story was given, the moment was not.",
+  "who.r21": "Only the sitter was fixed, not the mood.",
+  "who.r22": "The paper asked for a crowd and named nobody.",
+  "who.r23": "He goes by what is bought, not by an order.",
+  "who.r24": "Sales of one kind lead many to make more of it.",
+  "who.r25": "He pays in advance and hopes for buyers.",
+  "who.r26": "They were made without an order, at the maker’s own risk.",
+  "who.r27": "Taste spreads among buyers who never meet the painter.",
+  "who.r28": "Demand from many strangers decides what she repeats.",
+  "who.r29": "There are no buyers, and the work stops. That happened in Holland after 1672.",
+  "who.r30": "He speaks for customers who are not yet known.",
+  "who.r31": "A wide public buys what lies ready on the stall.",
+  "who.r32": "Many small purchases keep it going.",
+  "who.r33": "The buyers decide by paying or passing by.",
+  "read.i1": "What is left open in this order?",
+  "read.i1.why": "The paper says nothing about a frame. Hand, drawing and blue are fixed.",
+  "read.i2": "The painter lets his best pupil do it all. Is that a breach?",
+  "read.i2.why": "Workshops did share the work. This buyer had ruled it out in writing.",
+  "read.i3": "What protects the hospital from a careless job?",
+  "read.i3.why": "The last line does it: less money if it is found to be worth less.",
+  "read.i4": "Why does the hospital keep a signed drawing?",
+  "read.i4.why": "A drawing says more than words. In a quarrel one can lay it beside the picture.",
+  "read.i5": "The painter wants to add a mountain that is not in the drawing. What should he do first?",
+  "read.i5.why": "The signed drawing binds both sides. Both sides can also change it together.",
+  "read.i6": "Which term costs the painter the most money before he is paid?",
+  "read.i6.why": "Ultramarine came from Afghanistan. A painter had to buy it first or ask for an advance.",
+  "read.i7": "What is fixed here?",
+  "read.i7.why": "The faces must be known. Who stands where is not said, and that may lead to quarrels.",
+  "read.i8": "One councillor wants to stand in front, for he paid more. What does the paper say?",
+  "read.i8.why": "A silent contract settles no quarrel. Next time they will write it in.",
+  "read.i9": "Why half now and half at the end?",
+  "read.i9.why": "The first half helps the one side, the second half protects the other.",
+  "read.i10": "How many portraits does he have to paint at least?",
+  "read.i10.why": "Eleven councillors and the mayor. The two assistants paint, and are not painted.",
+  "read.i11": "What does such a picture do for the town?",
+  "read.i11.why": "A picture for a hall is made to be seen by those who come with a request.",
+  "read.i12": "What may the two assistants do?",
+  "read.i12.why": "The paper names their share. The rest is the master’s job.",
+  "read.i13": "What is fixed here?",
+  "read.i13.why": "Even a friendly letter has terms. “The rest” begins only after them.",
+  "read.i14": "What is the danger for the painter?",
+  "read.i14.why": "“I pay when I like it” leaves the risk with him.",
+  "read.i15": "Which question should he ask before he starts?",
+  "read.i15.why": "Price and date are missing. The color of the sea is his own affair.",
+  "read.i16": "He paints a shipwreck in a storm. Has he kept the terms?",
+  "read.i16.why": "Two wishes were named: ships, and cheerful. One of them is broken.",
+  "read.i17": "What is fixed here?",
+  "read.i17.why": "The animals are free. All else is on the card or in the order.",
+  "read.i18": "The designer puts a fish on one sign and nothing on another. What is wrong?",
+  "read.i18.why": "Each sign needs one. Which one it is stays the designer’s choice.",
+  "read.i19": "Why does the bus company fix so much?",
+  "read.i19.why": "A sign does a job. The order follows from the job.",
+  "read.i20": "Where can the designer still show skill?",
+  "read.i20.why": "A heron at the pond, a mole at the tunnel: small room can be used well.",
+  "read.i21": "What does this show about bargaining?",
+  "read.i21.why": "The pope agreed to the new plan and paid for four years of work.",
+  "read.i22": "What made this work possible?",
+  "read.i22.why": "No painter could have carried the cost alone. A patron limits, and a patron makes possible.",
+  "read.i23": "What is the weak step?",
+  "read.i23.why": "Most painters we admire lived from their work. Pay and care do not shut each other out.",
+  "read.i24": "Order or open market?",
+  "read.i24.why": "More than elsewhere, Dutch painters worked in this way.",
+  "read.i25": "What is true of Vermeer?",
+  "read.i25.why": "Real lives mix the systems. A steady buyer is not quite a patron and not quite the market.",
+  "read.i26": "What does the price tell us?",
+  "read.i26.why": "Gold and carving cost much. What people honored can be read in the bill.",
+  "read.i27": "Why did buyers name the blue so exactly?",
+  "read.i27.why": "From a distance the two look alike when new. The buyer wanted what he paid for.",
+  "read.i28": "What does a portrait on the edge of an altar painting tell us?",
+  "read.i28.why": "Such figures are called donors. They wished to be remembered in prayers.",
+  "read.i29": "What did the artist risk by saying no?",
+  "read.i29.why": "A post at court was safe as long as the duke was pleased.",
+  "read.i30": "What has not changed since then?",
+  "read.i30.why": "The words are new: client, brief, deadline. The pattern is old."
+ }
+}

@@ -20,61 +20,94 @@ status: validated
 # System Causality and Realizability Constraints
 
 ## Core Idea
-A causal system's output depends only on present and past inputs, not future inputs—a fundamental physical requirement. Realizability requires the impulse response to be zero for t<0. For frequency-domain systems, causality imposes a relationship between magnitude and phase (Kramers-Kronig relations) that constrains the achievable performance.
+A system is a rule that turns incoming values into outgoing ones. It is causal if each answer uses only values that have come in already. A live system has to be causal, because it cannot use what has not happened yet. A rule that looks a little ahead can run live if its answer may come late. Later courses say the same with impulse responses and transfer functions.
 
 ## How It's Best Learned
-Compare a non-causal filter (symmetric FIR with center tap) to a causal version; observe the required delay. Examine how pole-zero locations must satisfy causality constraints.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Write seven numbers in a row and cover them.
+2. Uncover one at a time. Work out the mean of this value and the two before it. It is ready at once.
+3. Do it again with the mean of this value, the one before and the one after. Each answer has to wait one step.
+4. Uncover everything. Now both rules are easy, and this is the case of a recording.
+5. Look for the letter n. In “n − 1” the step is over, and “n + 1” is still to come.
+
+If you are stuck, put n = 10 and ask of each value: is it there at step 10?
 
 ## Common Misconceptions
-- Thinking stable systems are automatically causal.
-- Assuming any transfer function can be realized causally.
-- Misunderstanding that causality limits achievable magnitude response slopes.
+- “A calm system is causal.” The mean of yesterday, today and tomorrow is calm and needs tomorrow.
+- “One value from the future does no harm.” One is enough, because it is not there when it is needed.
+- “A fast computer can do without the delay.” It cannot work with a value that has not come.
+- “A forecast uses the future.” It uses the past and may be wrong.
+- “Rules that look ahead are worthless.” With a recording they work well, for all values are there.
 
 ## Questions
 
 ```yaml
-- question: "A signal processing system produces its output at time t = 5 s using input values sampled at t = 3 s, t = 5 s, and t = 8 s. What can be said about this system?"
+- question: "The answer for second 5 uses the values of seconds 3, 5 and 8. What can you say?"
   type: multiple-choice
   options:
-    - "It is causal — it uses two past values and only one future value, so it is mostly causal"
-    - "It is non-causal — using input at t = 8 s to produce output at t = 5 s requires knowledge of a future input"
-    - "It is stable — averaging multiple samples prevents unbounded output"
-    - "It is realizable — it uses a finite number of input samples, so it can be implemented"
-  answer: 1
-  explanation: "Causality is a strict requirement: the output at any time t may only depend on inputs at times ≤ t. Using even one future input value (t = 8 > t = 5) makes the system non-causal. There is no such thing as 'mostly causal.' Realizability (option D) is related but distinct — a system can use a finite number of inputs and still be non-causal if any input is in the future. Stability (option C) is a separate property entirely and cannot be inferred from the number of input samples."
-
-- question: "An ideal low-pass filter has a perfectly flat passband magnitude and perfectly linear phase. What does causality theory imply about implementing it in real time?"
-  type: multiple-choice
-  options:
-    - "It is realizable in real time because it has finite passband gain"
-    - "It is realizable in real time because linear phase is easier to implement than nonlinear phase"
-    - "It cannot be implemented causally in real time — it requires access to future input samples and must introduce delay"
-    - "It violates stability constraints, making any implementation impossible"
+    - "It can run live: most values are known"
+    - "It can run live if it remembers second 3"
+    - "It cannot answer live at second 5"
+    - "It can never be worked out at all"
   answer: 2
-  explanation: "An ideal low-pass filter has a symmetric impulse response centered at t = 0, meaning it requires samples from both before and after the current moment — it is non-causal. To run it in real time, you must introduce a delay equal to half the filter length, buffering 'future' samples so they are available when needed. This is exactly why audio and communication processing systems have latency: they are buffering future input to enable non-causal filtering. The filter is not unstable (option D) — it is perfectly stable; it is simply non-causal."
+  explanation: "Second 8 has not come yet at second 5. One such value is enough. At second 8, or with a recording, the answer can be worked out."
 
-- question: "A stable system is always causal, because any system that responds to inputs indefinitely in time must eventually incorporate future input knowledge."
+- question: "A rule needs values up to 4 steps ahead. One step lasts 10 milliseconds. How can it run live?"
+  type: multiple-choice
+  options:
+    - "With an answer that comes 40 milliseconds late"
+    - "With a computer that is 4 times as fast"
+    - "With a memory that keeps the last 4 values in it"
+    - "Not at all, however long it waits"
+  answer: 0
+  explanation: "After 4 steps, 4 × 10 = 40 milliseconds, the last value needed has come. Speed and memory do not bring it any sooner."
+
+- question: "A system whose answers never grow beyond a limit must be causal."
   type: true-false
   answer: false
-  explanation: "Stability and causality are independent properties. An ideal low-pass filter is stable (bounded input produces bounded output) but non-causal (its symmetric impulse response extends into negative time). Conversely, a system with a right-half-plane pole is causal (h(t) = 0 for t < 0) but unstable (its output grows without bound). You can have any combination of the two properties: stable-causal, stable-non-causal, unstable-causal, and unstable-non-causal all exist."
+  explanation: "The mean of yesterday, today and tomorrow never leaves the range of its values, yet it needs tomorrow. Calm and causal are two different things."
 
-- question: "For a causal system, the magnitude and phase of the frequency response are not independently choosable — specifying the magnitude constrains the achievable phase, and vice versa."
+- question: "A rule that cannot run live can still be worked out for a finished recording."
   type: true-false
   answer: true
-  explanation: "This follows from the Kramers-Kronig relations: the real and imaginary parts of the frequency response of a causal system are Hilbert transform pairs of each other. In filter design terms, you cannot have both a perfectly flat passband and perfectly linear phase in a causal filter — the two goals are in tension. Minimum-phase filters achieve the sharpest magnitude roll-off but with highly nonlinear phase. Linear-phase FIR filters have excellent phase but require a delay to be made causal. Engineers must choose which degradation to accept."
+  explanation: "In a recording the later values are there already. So smoothing a stored sound may look both ways."
 
-- question: "Why does audio processing software often add latency, and what does this have to do with causality?"
+- question: "Why does a program that cleans up sound on a live call often add a small delay?"
   type: short-answer
-  answer: "Many desirable audio filters (such as linear-phase FIR filters) are non-causal — their impulse response is symmetric around t = 0, meaning they need to 'see' both past and future samples to compute the output. To run a non-causal filter on a live audio stream, the software buffers incoming audio, introducing a delay equal to the 'look-ahead' needed (half the filter length for a symmetric FIR). This delay is the latency. It is the engineering price of using non-causal filter designs that would otherwise require future input knowledge."
-  explanation: "This trade-off appears throughout real-time signal processing: more filter sophistication (flatter magnitude, more linear phase, sharper cutoffs) generally requires more look-ahead, which means more buffer and more latency. Low-latency applications like phone calls tolerate less processing; offline applications like music mastering can use arbitrarily non-causal filters because the entire recording is already available."
+  answer: "To clean a moment well, it wants to know what comes shortly before and shortly after. The part after has not come yet. So the program waits a little and gives the cleaned sound late."
+  explanation: "A faster computer cannot take this part of the delay away. With a stored recording no one has to wait."
 ```
 
 ## Explainer
 
-**Causality** is the principle that a system's present output cannot depend on inputs that haven't happened yet. This is not a mathematical convenience — it is a physical necessity for any system that must operate in real time. A recording played back through a filter can be non-causal (you can look ahead in the stored waveform), but a live microphone feeding a speaker cannot: you cannot process a sound before it arrives. Mathematically, this means the system's **impulse response** h(t) must satisfy h(t) = 0 for all t < 0. The output at time t is a weighted sum only of past and present inputs, never future ones.
+Picture a speaker at a microphone. Now picture the same talk as a file. The first is live, and the second is stored. That makes a big difference.
 
-The relationship between causality and stability is an easy place to stumble. A system can be stable but non-causal (ideal low-pass filter with a symmetric h(t)), or causal but unstable (a pole in the right half-plane). These are independent properties. Realizability is the engineering version of causality: a transfer function H(s) is realizable if it corresponds to a causal, finite-order system — meaning the degree of the numerator polynomial cannot exceed that of the denominator, because a higher-numerator degree implies derivatives of the input, which anticipate future input behavior.
+A system is a rule that turns incoming values into outgoing ones. We write in(n) for what comes in at step n. We write out(n) for the answer for step n. Then n − 1 is over, and n + 1 is still to come.
 
-The deeper consequence of causality lives in the frequency domain. For a causal system, the real and imaginary parts of the frequency response H(jω) are not independent — they are related through the **Kramers-Kronig relations**, which are Hilbert transform pairs. In practice this means: you cannot freely choose both the magnitude and phase of a transfer function. If you specify the magnitude response |H(jω)|, the phase response ∠H(jω) is largely determined (and vice versa for minimum-phase systems). This constrains filter design: a perfectly flat passband magnitude with a perfectly linear phase requires a non-causal filter. Real causal filters trade off sharpness of cutoff against phase distortion, and designers choose which degradation to accept.
+Here are three small rules:
 
-Non-causal filters can still be useful offline. A symmetric finite-impulse-response (FIR) filter with coefficients centered at index zero has perfect linear phase but requires knowing future samples. To run it causally, you introduce a **delay** equal to half the filter length, shifting the center tap to the present moment. This is why audio software adds latency: it is buffering "future" input so the non-causal filter has access to it. Understanding this delay is essential for designing real-time audio, control, and communications systems where latency budgets are tight.
+- out(n) = 2 × in(n) uses only now.
+- out(n) = in(n) − in(n − 1) uses the past.
+- The mean of in(n) and in(n + 1) uses the future.
+
+A system is causal if each answer uses only values that have come in already. A live system has to be causal.
+
+Now follow one rule from start to end. These are the values:
+
+```
+step:  1  2  3  4  5
+value: 4  8  6  2  10
+```
+
+The rule is the mean of the one before, this one and the one after. For step 2 that is (4 + 8 + 6) ÷ 3 = 6. Live, the 6 at step 3 has to come first. So the answer for step 2 is ready at step 3, one step late.
+
+For step 3 it is (8 + 6 + 2) ÷ 3 = 16 ÷ 3, about 5.3. It is ready at step 4.
+
+Now take the mean of this value and the two before. At step 3 it gives (4 + 8 + 6) ÷ 3 = 6 at once. It is the same 6, given to a later step.
+
+So waiting turns a rule that looks ahead into one that can run live. But waiting does not help with every rule. The mean of a signal that never ends never has all its values.
+
+Causal is not the same as good or calm. A causal rule may still be wrong or grow without end.
+
+Later courses say this with impulse responses and transfer functions. They also link how much a filter changes a tone to how much it shifts it.

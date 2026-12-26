@@ -24,61 +24,103 @@ status: validated
 # Debugging Basics
 
 ## Core Idea
-Debugging is the systematic process of identifying and fixing errors (bugs) in code. Syntax errors prevent the program from running and are reported by the interpreter or compiler with a location. Runtime errors occur during execution (e.g., division by zero, index out of bounds). Logic errors produce wrong output without crashing. Effective debugging strategies include reading error messages carefully, adding print statements to inspect values, tracing execution by hand, and using a debugger with breakpoints.
+A bug is a place where a program does something other than you meant. There are three kinds: the text cannot be read, it stops while running, or it ends wrong with no message. To find a bug, compare what you expect with what is there, step by step. It lies between the last thing that is right and the first that is wrong. Change one thing at a time.
 
 ## How It's Best Learned
-Deliberately introduce errors into working programs and practice diagnosing them. Use a debugger to step through code line by line. Practice reading stack traces to locate the source of runtime errors.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Trace a program of four lines in a table with one column for each name.
+2. Before each line, say what you expect.
+3. Mark the first row that is wrong. The cause is there or just before.
+4. Make one guess: “I think ..., and then this should happen ...”
+5. Change one thing and trace again.
+6. Practice on programs that are right. Plant one bug and write what it does.
+7. With a computer, read the whole message. Put a print in the middle and see which half is right.
+
+If you are stuck, explain the program aloud, line by line, to a partner or to a chair.
 
 ## Common Misconceptions
-- Reading only the last line of an error traceback — often the most useful context is earlier in the stack.
-- Randomly changing code hoping to fix a bug rather than forming a hypothesis and testing it.
-- Assuming the line the interpreter reports as an error is always where the logical mistake is.
+- “It ran to the end, so it is right.” A wrong result comes with no message.
+- “The line in the message is the line to mend.” It is where the trouble showed, and the cause may stand earlier.
+- “If I change enough, it will work.” Then you do not know what helped. Make one guess, one change and one test.
+- “The last line of the message is all I need.” It says what happened. The lines above say where and how it got there.
+- “One right test is enough.” 2 + 2 and 2 × 2 are both 4. Choose numbers that would show a mistake.
 
 ## Questions
 
 ```yaml
-- question: "A Python program crashes with 'IndexError: list index out of range' on line 47. A student goes directly to line 47 and fixes the index access, but the bug persists. What is the most likely explanation?"
+- question: "A program stops at line 47: a place in a list does not exist. You mend line 47, and it stops again elsewhere. What is most likely?"
   type: multiple-choice
   options:
-    - "The student forgot to save the file before re-running"
-    - "IndexError cannot be fixed by changing the index — a different data structure is needed"
-    - "The error message is unreliable and the real crash site is elsewhere"
-    - "Line 47 is where bad data arrived and crashed, but the bug that created the bad data is earlier in the code"
-  answer: 3
-  explanation: "Runtime error messages point to where the program crashed, not necessarily where the bug originated. Bad data can be created many lines or function calls earlier and only cause a crash when it's finally used in an incompatible way. Reading the full stack trace — which shows the chain of calls leading to the crash — and forming a hypothesis about where the corrupted value was first produced is more effective than patching only the crash site."
+    - "The list was filled wrongly earlier"
+    - "The message is wrong"
+    - "Python has a bug"
+    - "Line 47 has to be deleted from the program"
+  answer: 0
+  explanation: "The message shows where the trouble came out. A wrong list can be made long before it is used. Trace the list from the start."
 
-- question: "A programmer's function produces wrong output. She adds a print statement just before the function returns and sees the value looks correct at that point. What should she conclude?"
+- question: "Just before a function gives back its result, you print it, and it is right. The screen shows a wrong result at the end. Where do you look?"
   type: multiple-choice
   options:
-    - "The function's algorithm is definitely wrong and needs to be rewritten"
-    - "The print confirms the bug is in this function; she should add more prints inside it"
-    - "The function appears correct; the bug is likely in how the return value is used downstream"
-    - "Print debugging is unreliable and she should switch to a debugger immediately"
+    - "In the first line of the function"
+    - "In the lines before the function"
+    - "In the lines after the function"
+    - "In the value you printed"
   answer: 2
-  explanation: "Print debugging works by narrowing down where the discrepancy first appears. If the value is correct at the return point, the function is not corrupting it — the bug is downstream, in whoever calls this function and uses its result. The print has successfully ruled out this function as the source. The next step is to check how the return value is handled by the calling code."
+  explanation: "The value was right when it left the function. So everything up to there is cleared, and something later spoils it."
 
-- question: "When reading a Python stack trace, the most useful information about the root cause is usually found on the last line printed."
-  type: true-false
-  answer: false
-  explanation: "The last line shows the error type and the crash site — what went wrong and where execution stopped. But the earlier lines in the traceback show the chain of function calls that led there. The real bug is often several calls back, where bad data was first created and then passed along until it eventually caused a crash. Reading only the last line is one of the most common beginner debugging mistakes: it addresses the symptom but misses the cause."
-
-- question: "A logic error is harder to detect than a syntax error because the program runs to completion and only reveals itself through wrong output, not a crash."
+- question: "The last line of a Python error message says what kind of error happened."
   type: true-false
   answer: true
-  explanation: "Syntax errors are caught before the program even runs — the interpreter refuses to execute. Runtime errors crash the program and produce an error message pointing to the failure. Logic errors are the sneakiest: the program executes successfully from start to finish and produces output, but the output is wrong. There is no error message, no crash, and no obvious indicator of where the reasoning went astray. Detecting them requires knowing what the correct output should be and systematically tracing where the program's actual behavior diverges from expected behavior."
+  explanation: "It names the kind and gives a detail. The lines above it show where, and which calls led there. Read both."
 
-- question: "Why is forming a hypothesis before changing code the habit that separates effective debugging from ineffective debugging?"
+- question: "A program that ends without any message has given the right result."
+  type: true-false
+  answer: false
+  explanation: "With a logic error the program runs to the end and gives a wrong result. Only a check by hand or a second way shows it."
+
+- question: "Why should you make a guess before you change a line?"
   type: short-answer
-  answer: "Without a hypothesis, code changes are random guesses — they might accidentally fix a symptom while leaving the root cause intact, or introduce new bugs. A hypothesis ('I think the loop runs one extra iteration because the condition should be < not <=') is a testable prediction: if it's correct, I'd expect the variable to equal X at this breakpoint. When confirmed, you've found the bug and understand why the fix works. When refuted, you've learned something and can form a better hypothesis. Random changes teach you nothing about your program and often make things worse."
-  explanation: "The scientific method — observe, hypothesize, test, revise — maps directly onto debugging. Good debuggers form explicit predictions and then design tests (print statements, breakpoints, edge-case inputs) that would confirm or disprove them. This systematic approach converts an intimidating problem ('my program is wrong somewhere') into a series of focused, answerable questions about specific variables at specific points in execution."
+  answer: "A guess says what should happen if it is true. Then one test can support it or rule it out, and you learn something either way. With changes at random you do not know what helped."
+  explanation: "Example: I think the loop runs once too often. Say you wanted five rounds. Then a print in the loop should appear six times, not five. Count and see."
 ```
 
 ## Explainer
 
-Every programmer spends significant time debugging, and the difference between a frustrating hour and a productive five minutes usually comes down to approach. Debugging is not random guessing — it is a systematic process that resembles the scientific method. You observe a symptom (wrong output, a crash, unexpected behavior), form a **hypothesis** about what is causing it, design a test to confirm or refute that hypothesis, and repeat until you find the root cause. The worst debugging habit is changing code at random hoping something will work. The best habit is asking: "What do I *expect* to happen at this line, and what is *actually* happening?"
+A bug is a place where a program does something other than you meant. There are three kinds.
 
-The first skill is **reading error messages carefully**. A syntax error message tells you what the interpreter expected and where it got confused. A runtime error like `IndexError: list index out of range` tells you both the type of problem (you accessed a position that does not exist) and the exact line it occurred on. A **stack trace** shows you the chain of function calls that led to the error — read it from bottom to top. The bottom line shows *what* went wrong; the lines above show *how the program got there*. Often the real bug is not at the crash site but several function calls earlier, where bad data was created and then passed along.
+First, the text cannot be read. In `print("Hi"` the closing parenthesis is missing, so nothing runs.
 
-**Print debugging** is the simplest and most universally available technique. When you do not understand what your code is doing, add print statements to display variable values at key points: before and after a loop, at the start of a function, right before the line that crashes. Compare what the variables *actually contain* to what you *expected*. This narrows the problem from "somewhere in my program" to "between line 14 and line 22, the variable `total` becomes negative when it should not." Once you have found the mismatch between expectation and reality, the fix is usually clear.
+Second, the program stops while running. `print(10 / 0)` can be read, but nothing can be divided by 0.
 
-For more complex programs, a **debugger** is far more powerful than print statements. A debugger lets you set **breakpoints** — lines where execution pauses so you can inspect every variable in scope, step through code one line at a time, and watch how state changes. Most IDEs have built-in debuggers with graphical interfaces. Learning to set a breakpoint and step through a loop iteration by iteration transforms your understanding of how code executes. Combined with the habit of forming hypotheses ("I think the loop runs one extra time"), the debugger lets you verify or disprove your theory in seconds rather than peppering your code with print statements and re-running it repeatedly.
+Third, it ends with a wrong result and no message. You want the average of 8 and 6. You write `print(8 + 6 / 2)`, and the screen shows `11.0`.
+
+Now follow one bug from start to end. You want the sum of the numbers 1 to 4, which is 10.
+
+```python
+total = 0
+for n in range(1, 4):
+    total = total + n
+print(total)
+```
+
+The screen shows `6`. Make a table of the values.
+
+| n | total |
+|---|---|
+| start | 0 |
+| 1 | 1 |
+| 2 | 3 |
+| 3 | 6 |
+
+Then the loop ends. The 4 never came. Here is a guess: `range` leaves out its end.
+
+The test is to change one thing and write `range(1, 5)`. Trace again: the total becomes 1, 3, 6, 10. That is right. One guess, one change, one test.
+
+In a long program, halve the search. Print the value in the middle. If it is right there, the bug is later. If it is wrong, the bug is earlier. Each print rules out about half.
+
+Python also helps with its message. The last line says what happened, and the lines above say where. The cause may stand before that place, so trace back to where the first wrong value was made.
+
+A tool called a debugger can stop a program at a line you choose. That line is called a breakpoint. The debugger then shows all the values. It is your table again, made by a machine.
+
+You can practice all of this on paper. Compare what you expect with what is there, step by step. The bug lies between the last thing that is right and the first that is wrong. Change one thing, then look again.

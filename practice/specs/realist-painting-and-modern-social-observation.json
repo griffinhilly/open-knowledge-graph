@@ -1,0 +1,899 @@
+{
+ "topic": "realist-painting-and-modern-social-observation",
+ "learner": "self",
+ "understand": {
+  "movement": "Realism with a capital R: a movement, mostly from the 1840s on in France, that showed ordinary people of its own time without making them nobler or prettier; Courbet, Millet, Daumier, Bonheur; Repin in Russia, Eakins and Tanner in America",
+  "not_style": "not the same as “lifelike”: an angel can be painted as sharp as a photo and is no Realism; a rough sketch of road workers can be",
+  "three": "three ways to show people: observed (as they are), idealized (nobler than life), satire (sharpened so as to mock)",
+  "size": "the scandal was often the size: a village funeral 6.6 meters wide, a size kept for kings and saints",
+  "choice": "observing is also choosing: whom, how large, from where, what is left out; so no picture is without a point of view",
+  "medium": "a print for a few cents reaches the street; a huge canvas reaches the Salon; so a cartoon could bring its maker to prison"
+ },
+ "can": {
+  "three": {
+   "claim": "recognize",
+   "does": "tells observed, idealized and mocking pictures apart"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what subject, size and medium did, and checks a claim"
+  },
+  "watch": {
+   "claim": "produce",
+   "does": "observes a place for ten minutes and reports without prettifying"
+  },
+  "size": {
+   "claim": "transfer",
+   "does": "gives a small thing of today the large format"
+  }
+ },
+ "errors": {
+  "lifelike-is-realism": {
+   "looks": "takes sharp detail for Realism",
+   "suggests": "the word realistic means that in daily talk",
+   "next": "ask what is shown, not how finely"
+  },
+  "poor-is-realism": {
+   "looks": "takes every poor person in a picture for Realism",
+   "suggests": "many well-known works show the poor",
+   "next": "is the poor person cleaned up, or mocked?"
+  },
+  "misses-the-polish": {
+   "looks": "does not see that the scene has been made prettier",
+   "suggests": "it looks pleasant and natural",
+   "next": "look at feet, hands, clothes and weather"
+  },
+  "misses-the-mockery": {
+   "looks": "takes a mocking picture for a plain report",
+   "suggests": "it shows real people",
+   "next": "what is too large, too fat, too small?"
+  },
+  "no-point-of-view": {
+   "looks": "thinks that observing means having no view",
+   "suggests": "the painter says nothing aloud",
+   "next": "what did he leave out? whom did he put in the middle?"
+  },
+  "only-the-skill": {
+   "looks": "looks for the reason in the painting skill",
+   "suggests": "a scandal seems to need a fault",
+   "next": "ask: who was shown, and how large?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the case shows",
+   "suggests": "a guess fills a gap",
+   "next": "underline what the text gives"
+  }
+ },
+ "tasks": [
+  {
+   "id": "seen-polished-or-mocked",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "three",
+    "groups": {
+     "obs": "observed: as they are",
+     "ide": "idealized: nobler or prettier than life",
+     "sat": "satire: sharpened to mock"
+    },
+    "items": [
+     {
+      "t": "Two men break stones by the road. Shirts torn, faces turned away.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Three women pick up left-over wheat. Backs bent, hands red, a rich harvest far behind.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Village funeral: a dog looks away, a man blows his nose, the grave is a plain hole.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Eleven men drag a ship upstream by a strap across the chest. One boy pulls at his strap.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Third class on the train: a mother nurses, a boy sleeps, an old woman stares ahead.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "An old man and a boy bend over a banjo. The room is bare, the light is soft.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The surgeon turns to his students, blood on his fingers. A relative covers her eyes.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Iron workers eat from tin pots behind a screen while the furnace glares.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The laundress stretches, yawns and presses her hand into her back.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A kitchen at noon: peelings on the floor, the baby cries, nobody looks at us.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Horses at the market rear and kick. The dealers sweat and curse.",
+      "g": "obs",
+      "e": {
+       "ide": "poor-is-realism",
+       "sat": "misses-the-mockery"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A shepherdess in silk sits on clean grass. Her sheep have been washed white.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The harvesters dance home, singing, with flowers in their hair and not a drop of sweat.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The beggar child has rosy cheeks, large wet eyes and clean bare feet.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The general is taller than all his men, and the smoke forms a ring of light round him.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The worker has a jaw of stone and shoulders like a door. The sun rises behind him.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The poor family has little, but the pot shines and all smile at the bread.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The queen is sixty. In her portrait she has the skin of a girl.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The fisherman looks to sea like a Greek god in a wet shirt.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The slums are painted at sunset, from afar, all gold and violet.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The mother at the loom is lit like a saint. No thread is ever tangled.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The dying hero lies as if asleep, and his wound is a small red dot.",
+      "g": "ide",
+      "e": {
+       "obs": "misses-the-polish",
+       "sat": "misses-the-polish"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The king sits as a giant and swallows baskets of coins that the poor carry up a plank.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The lawyers bow so low to each other that their noses touch. The client is still in chains.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Members of parliament: thirty clay heads, each with a chin or a nose too large.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The art expert admires the picture. It hangs upside down.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The doctor counts his money while the patient grows thinner from frame to frame.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The rich lady weeps over a novel about hunger and steps over a hungry man.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The judge has the head of an owl that sleeps with open eyes.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The statesman balances on a pear, and the pear is rotting.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Crowds at the Salon wear one and the same face with one and the same yawn.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The landlord measures the attic for a third family, to be hung from the beams.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A banker feeds the word “tomorrow” to a line of people with empty bowls.",
+      "g": "sat",
+      "e": {
+       "obs": "misses-the-mockery",
+       "ide": "misses-the-mockery"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-the-uproar",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Courbet painted a funeral in his village. The canvas is 6.6 meters wide. The people are life-size and plain, and nobody famous is buried.",
+      "a": "Ordinary people got the size of kings.",
+      "no": {
+       "A funeral was painted without leave of the church.": "goes-too-far",
+       "The painter could not draw people properly.": "only-the-skill"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "An angel with wings. Each feather is so fine that you want to touch it.",
+      "a": "No, nobody has seen an angel stand there.",
+      "no": {
+       "Yes, since each feather can be counted.": "lifelike-is-realism",
+       "Yes, since feathers are common things.": "lifelike-is-realism"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A quick, rough drawing of four people asleep on a night bus.",
+      "a": "Yes, it shows people of today as they are.",
+      "no": {
+       "No, it is too rough to be called real.": "lifelike-is-realism",
+       "No, since there were no buses in Courbet’s time.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Show me an angel, and I will paint one,” Courbet is said to have answered.",
+      "a": "I paint what I can see.",
+      "no": {
+       "I would like to be asked for angels.": "goes-too-far",
+       "Nobody can paint wings well enough.": "only-the-skill"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Millet, The Gleaners, 1857. Nine years before there had been a revolution in Paris. Now three field workers fill the front of a large picture.",
+      "a": "They saw in them the many who might rise again.",
+      "no": {
+       "They thought that the wheat had been stolen from them.": "goes-too-far",
+       "They had never heard that wheat is cut by hand.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In front, three women pick up single ears. Far behind, in the sun, wagons are piled high, and a man on horseback keeps watch.",
+      "a": "It shows who has much, without a word.",
+      "no": {
+       "It shows that the women own the wagons as well.": "goes-too-far",
+       "It is only there because the canvas was too large.": "no-point-of-view"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The painter only shows what is there. So the picture has no opinion.”",
+      "a": "Somebody chose what to show, and how.",
+      "no": {
+       "Some things are not there in the picture.": "goes-too-far",
+       "All painters have the same opinion.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Daumier’s print of the greedy king was sold in shops. He got six months. Courbet’s huge canvas hung at the Salon and was scolded.",
+      "a": "A cheap print reaches the street.",
+      "no": {
+       "Prints are always cruder than paintings.": "only-the-skill",
+       "A king may not be shown on paper.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "He modeled the heads of politicians in clay from memory and then drew them, noses and all.",
+      "a": "He made faults visible by overdoing them.",
+      "no": {
+       "He copied each face as exactly as a camera.": "misses-the-mockery",
+       "He made them all more handsome than they were.": "misses-the-polish"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Eleven men pull a ship up the Volga. Ten look down or straight ahead. A fair boy in the middle lifts his head and grips the strap.",
+      "a": "A question: must it stay like this?",
+      "no": {
+       "A joke, since he pulls the wrong way": "misses-the-mockery",
+       "A rest, since he has stopped working for the day": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Another Russian painter objected to Repin’s picture: one ship was pulled by hundreds of men, and not by eleven.",
+      "a": "Even a Realist arranges things.",
+      "no": {
+       "The other painter had not seen the picture.": "goes-too-far",
+       "Repin had never been at the Volga.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The picture of the poor ship haulers was bought by a son of the tsar.",
+      "a": "Those in power may like a picture that accuses.",
+      "no": {
+       "Then it cannot have been about poor people.": "goes-too-far",
+       "Then the haulers must have been well paid.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "For The Horse Fair she went to the horse market for months. She wore trousers for it, and for that a woman needed a permit from the police.",
+      "a": "She put up with trouble to see for herself.",
+      "no": {
+       "She painted the horses from an old book.": "goes-too-far",
+       "She wanted to sell horses at the market.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Around 1890 many pictures in America mocked Black musicians. Henry Ossawa Tanner painted an old man who teaches a boy the banjo, both lost in the work.",
+      "a": "Dignity, by simply looking closely",
+      "no": {
+       "Another joke, only better painted": "misses-the-mockery",
+       "A saint, floating above the floor": "misses-the-polish"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A painting for a rich house: farm hands at noon. All are young, their shirts are white, nobody has dirty nails.",
+      "a": "Clean white shirts in the middle of the harvest",
+      "no": {
+       "That it is noon and that they are resting": "goes-too-far",
+       "That farm hands are shown at all": "poor-is-realism"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "You paint a school gate in the morning.",
+      "a": "A trash can that has fallen over",
+      "no": {
+       "A rainbow that ends at the gate": "misses-the-polish",
+       "A teacher with the head of a crow": "misses-the-mockery"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In 1856 Flaubert describes a farm fair, with prizes for pigs and dull speeches. Courbet paints a funeral with a bored dog.",
+      "a": "Both leave in what others would have cut.",
+      "no": {
+       "Both would rather have written about kings.": "goes-too-far",
+       "Both make their village into a paradise.": "misses-the-polish"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In Courbet’s funeral some forty people stand in a long row. The eye finds no hero.",
+      "a": "All of them count alike.",
+      "no": {
+       "He had forgotten who had died.": "only-the-skill",
+       "The hero had been cut off by mistake.": "only-the-skill"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "From 1839 on there was photography. A painter of 1850 can no longer be proud of exactness alone.",
+      "a": "The question becomes what one wants to show.",
+      "no": {
+       "Painters gave up showing people altogether.": "goes-too-far",
+       "Photos have no point of view, but paintings do.": "no-point-of-view"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The Gleaners shows three women at work after the harvest.",
+      "a": "“Millet wanted to start a revolution with it.”",
+      "no": {
+       "“Millet shows that this work was hard.”": "no-point-of-view",
+       "“Millet gives the women a lot of room.”": "no-point-of-view"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“A great Realist! You can see every button!”",
+      "a": "Whose buttons they are, and why they are shown",
+      "no": {
+       "How long he had to paint at each of them": "only-the-skill",
+       "That buttons are too small for a painting": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A lady orders her portrait. The painter leaves in her tired eyes and the worn arm of the chair.",
+      "a": "By not hiding what is there",
+      "no": {
+       "By choosing a lady who is poor": "poor-is-realism",
+       "By using very thin brushes": "lifelike-is-realism"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The Stone Breakers: one man is turned away, the other has his hat over his eyes.",
+      "a": "It is about the work and not about two persons.",
+      "no": {
+       "Faces were too difficult for him to paint.": "only-the-skill",
+       "The two had asked for money for their faces.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The large version of The Stone Breakers was lost in the Second World War, near Dresden. We know it from photos and from a smaller version.",
+      "a": "We judge size and color only at second hand.",
+      "no": {
+       "We cannot know that it ever existed.": "goes-too-far",
+       "We know it better than people did then.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You are to choose among three drawings of a mayor who opens a bridge.",
+      "a": "He cuts the ribbon, and the bridge ends in mid-air.",
+      "no": {
+       "He cuts the ribbon while a child is looking at a duck.": "misses-the-mockery",
+       "He cuts the ribbon with his hat and coat on.": "misses-the-mockery"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A drawing: tax money runs through a pipe with twelve holes.",
+      "a": "Show at one glance how somebody sees the matter",
+      "no": {
+       "Prove to a court how much money is missing": "misses-the-mockery",
+       "Give the exact number of all the pipes in town": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Russia, Germany, the United States: from the 1860s on painters there turned to workers, students, trains and hospitals.",
+      "a": "Their lands were changing just as fast.",
+      "no": {
+       "Courbet had ordered them to do it.": "goes-too-far",
+       "There were no more saints to paint.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A woman carries two heavy bags up the stairs, since the elevator is out of order again.",
+      "a": "“Fourth floor, Tuesday”",
+      "no": {
+       "“Queen of the Staircase”": "misses-the-polish",
+       "“Hooray for Our Elevator!”": "misses-the-mockery"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A painter sells a picture of a homeless man for a high price. The man never hears of it.",
+      "a": "At least the question whether he agrees",
+      "no": {
+       "Nothing, for whoever is in the street belongs to all": "no-point-of-view",
+       "Half of the city, for his face is so famous": "goes-too-far"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have seen one picture by Courbet, one by Repin and one by Tanner.",
+      "a": "“These three gave ordinary people a lot of room.”",
+      "no": {
+       "“All painters of the 19th century gave ordinary people room.”": "goes-too-far",
+       "“They showed the world without any view of their own.”": "no-point-of-view"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "ten-minutes-as-it-is",
+   "can": "watch",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the kitchen after a meal",
+      "f": "what is left lying about"
+     },
+     {
+      "p": "a waiting place: a hallway, a bus stop, a waiting room",
+      "f": "what people do with their hands"
+     },
+     {
+      "p": "your own desk or table",
+      "f": "three things that tell of yesterday"
+     },
+     {
+      "p": "the view from one window",
+      "f": "who works out there, and at what"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "stay ten minutes at one place: {p}",
+   "ask": "minutes 1 to 5: only write down what you see, in short lines, with no word such as nice, ugly, sad; look above all for {f} | minutes 6 to 10: draw one corner, with the thing that does not fit | now write two more versions, three sentences each: one that makes the place prettier, one that mocks it gently | put all three side by side: which facts have gone missing in which version? | decide what stands in the middle of your drawing. What do you say with that?",
+   "watch": [
+    {
+     "see": "the list is full of judgments",
+     "means": "the eye goes to “nice” and “ugly” first",
+     "next": "replace each with what one could photograph"
+    },
+    {
+     "see": "finds that nothing is happening",
+     "means": "then the small things begin",
+     "next": "write what is worn, bent, patched or left over"
+    },
+    {
+     "see": "the mocking version hurts somebody",
+     "means": "satire should aim at the strong, or at yourself",
+     "next": "choose the thing that thinks too much of itself"
+    },
+    {
+     "see": "says: I only drew what was there",
+     "means": "you chose the corner",
+     "next": "name one thing that you left out, and why"
+    }
+   ],
+   "safety": "write no names, draw no recognizable strangers and take no pictures of them; stay in places where you usually are"
+  },
+  {
+   "id": "the-big-size",
+   "can": "size",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "somebody ties a shoe",
+      "h": "a hero receives his sword"
+     },
+     {
+      "t": "three people wait for a bus in the rain",
+      "h": "three kings on their way"
+     },
+     {
+      "t": "somebody cleans the board after class",
+      "h": "a general looks over the field after the battle"
+     },
+     {
+      "t": "a cook has a break behind the kitchen door",
+      "h": "a queen on her throne"
+     }
+    ]
+   },
+   "materials": "the largest paper you have, or several sheets taped together; pencil or crayon",
+   "setup": "the small moment: {t}",
+   "ask": "think how the old painters would have shown {h}: place in the middle, view a little from below, plenty of room | give your small moment the same room, but add nothing noble: no crown, no ray of light, no smile | leave in two things that do not fit the grand size | sketch in twenty minutes; stick figures with clear poses are enough | hang it up and step back three meters: what does the size alone do? | write a title of the kind that Courbet used: who, what, where, no praise",
+   "watch": [
+    {
+     "see": "the person looks like a statue",
+     "means": "that is the way back to the ideal",
+     "next": "let a shoulder hang or a bag slip"
+    },
+    {
+     "see": "it looks like a joke",
+     "means": "large and small rub against each other",
+     "next": "take the joke out and see whether respect is left"
+    },
+    {
+     "see": "the paper is large and the figure tiny",
+     "means": "then the room is large and not the person",
+     "next": "let the figure fill three quarters of the height"
+    },
+    {
+     "see": "asks what is so special about it",
+     "means": "so did visitors in 1850",
+     "next": "answer with one sentence on who does this every day"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Impressionists and light": "the two Impressionism pages",
+  "the ranking of subjects and the Salon": "academic-art-tradition",
+  "official Soviet “Socialist Realism”": "political-propaganda-art-history: it idealizes",
+  "operation scene by Eakins": "one line in a game, no details"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/A_Burial_At_Ornans",
+  "https://en.wikipedia.org/wiki/The_Stone_Breakers",
+  "https://en.wikipedia.org/wiki/The_Gleaners",
+  "https://en.wikipedia.org/wiki/Honor%C3%A9_Daumier",
+  "https://en.wikipedia.org/wiki/Barge_Haulers_on_the_Volga",
+  "https://en.wikipedia.org/wiki/Realism_(art_movement)",
+  "https://en.wikipedia.org/wiki/Rosa_Bonheur",
+  "https://en.wikipedia.org/wiki/Henry_Ossawa_Tanner",
+  "https://en.wikipedia.org/wiki/The_Third-Class_Carriage"
+ ],
+ "lines": {
+  "three": "how are the people shown in this picture?",
+  "three.obs": "Nothing is made nicer, and nobody is laughed at.",
+  "three.ide": "Something is smoothed or lifted, so that it pleases or impresses.",
+  "three.sat": "Something is twisted or blown up, so that we laugh and think.",
+  "three.r1": "Courbet hides the faces and shows the work. Nothing is softened.",
+  "three.r2": "Millet shows strain and weight, and a distance between rich and poor.",
+  "three.r3": "Small, unfitting things are left in, as they happen in life.",
+  "three.r4": "Repin drew such men on the Volga before he painted them.",
+  "three.r5": "Tired people on a hard bench. Daumier could also be gentle.",
+  "three.r6": "Tanner shows patience and teaching where others drew jokes about Black musicians.",
+  "three.r7": "Eakins painted a real operation hall, with all that belongs to it.",
+  "three.r8": "Work and break stand side by side, as in a real mill.",
+  "three.r9": "A pose that nobody would choose for a portrait.",
+  "three.r10": "The room has not been cleaned up for the painter.",
+  "three.r11": "Rosa Bonheur went to the market again and again to see just this.",
+  "three.r12": "Nobody herds sheep in silk. Country life is a costume here.",
+  "three.r13": "The toil has been left out.",
+  "three.r14": "Poverty is made sweet, so that it can hang over the sofa.",
+  "three.r15": "He is lifted above the human measure.",
+  "three.r16": "He is a monument, not a certain person on a certain day.",
+  "three.r17": "Want turns into comfort for the viewer.",
+  "three.r18": "Age has been painted away.",
+  "three.r19": "A model from ancient art has been put into a boat.",
+  "three.r20": "Distance and light turn misery into mood.",
+  "three.r21": "Work becomes a holy picture.",
+  "three.r22": "Death is made neat.",
+  "three.r23": "Daumier’s Gargantua, 1831. It cost him six months of prison.",
+  "three.r24": "Politeness is blown up, and need stands beside it.",
+  "three.r25": "Overdoing the features is the tool of caricature.",
+  "three.r26": "The joke hits the one who pretends to know.",
+  "three.r27": "The series sharpens a charge: he cares for his fee.",
+  "three.r28": "The contrast is built up in order to bite.",
+  "three.r29": "A person is given an animal’s trait, so that we see a fault.",
+  "three.r30": "The pear was a well-known mocking sign for King Louis-Philippe.",
+  "three.r31": "Nobody looks like that. The sameness is the joke.",
+  "three.r32": "A bad custom is pushed one step further, until it is absurd.",
+  "three.r33": "Words as food: an invented picture that hits a real promise.",
+  "why.i1": "What was the scandal?",
+  "why.i1.why": "Such a size was kept for saints, heroes and battles. Size says: this matters.",
+  "why.i2": "Is this Realism, as the movement meant it?",
+  "why.i2.why": "Finely painted is one thing. The Realists asked for subjects from life around them.",
+  "why.i3": "Is this in the spirit of Realism?",
+  "why.i3.why": "What counts is the look at one’s own time. Smoothness does not matter.",
+  "why.i4": "What does Courbet’s saying mean?",
+  "why.i4.why": "It is a polite no. The words are handed down, but whether he said them so is not certain.",
+  "why.i5": "Why did three poor women frighten rich visitors?",
+  "why.i5.why": "Nothing in the picture threatens. The fear came along with the viewers.",
+  "why.i6": "What does the background do?",
+  "why.i6.why": "The distance between front and back is the message.",
+  "why.i7": "What is the weak step?",
+  "why.i7.why": "Whom to put in the middle, how large, from which side: each of these is a statement.",
+  "why.i8": "Why did a drawing bring prison, and a painting did not?",
+  "why.i8.why": "It also hit the king himself. What thousands can buy worries a government more.",
+  "why.i9": "What did Daumier do with real persons?",
+  "why.i9.why": "A caricature lies about the nose and may tell the truth about the man.",
+  "why.i10": "What does Repin’s boy add to the picture?",
+  "why.i10.why": "One different pose is enough. The painter does not give an answer.",
+  "why.i11": "What does this objection show?",
+  "why.i11.why": "He had been there and had drawn the men. For the picture he chose eleven whom we can get to know.",
+  "why.i12": "What does this sale show?",
+  "why.i12.why": "What a picture says and who hangs it on the wall are two questions.",
+  "why.i13": "How did Rosa Bonheur observe?",
+  "why.i13.why": "In trousers she was less stared at. Good observing begins with a place to stand.",
+  "why.i14": "What did Tanner set against the usual pictures?",
+  "why.i14.why": "He needed no speech. The care in the picture answers the mockery.",
+  "why.i15": "What tells you that this scene was polished?",
+  "why.i15.why": "Showing workers is not yet Realism. Ask how they are shown.",
+  "why.i16": "Which detail would a Realist leave in?",
+  "why.i16.why": "It is really there and flatters nobody. The rainbow polishes, the crow mocks.",
+  "why.i17": "What do painter and novelist have in common here?",
+  "why.i17.why": "The small, dull, unfitting things make us believe them.",
+  "why.i18": "Why is there no clear center?",
+  "why.i18.why": "Critics called it badly arranged. It can also be read as a decision.",
+  "why.i19": "What does the photo change?",
+  "why.i19.why": "Photographers choose too: moment, frame, distance.",
+  "why.i20": "Which claim goes too far?",
+  "why.i20.why": "The picture shows hard work and gives it room. His plans are not in it.",
+  "why.i21": "What is missing in this praise?",
+  "why.i21.why": "The skill is praised, and the look at society is passed over.",
+  "why.i22": "How can a portrait be Realist?",
+  "why.i22.why": "Realism is not tied to poor people. It is a way of not looking away.",
+  "why.i23": "Why did Courbet hide the faces?",
+  "why.i23.why": "Too old the one, too young the other for such work: so he described them. They stand for many.",
+  "why.i24": "What happened to that picture?",
+  "why.i24.why": "A photo gives the scene. It does not give the 2.6 meters before which one stood.",
+  "why.i25": "Which case is satire and not a plain report?",
+  "why.i25.why": "The missing half is invented and makes a point. The duck may well have been there.",
+  "why.i26": "What can satire do that a report cannot?",
+  "why.i26.why": "It sharpens, and so it also leaves out. For the sums you need a report.",
+  "why.i27": "Why did many follow this example?",
+  "why.i27.why": "Factories, cities and railways raised the same question everywhere: who are we now?",
+  "why.i28": "What would be the Realist title?",
+  "why.i28.why": "It names what is there. One of the others lifts her up, the other mocks the landlord.",
+  "why.i29": "What is the least that most people would say the painter owes him?",
+  "why.i29.why": "People argue about how much is owed. That one should ask hardly anybody will deny.",
+  "why.i30": "Which sentence is the most careful?",
+  "why.i30.why": "It says what you have seen and claims no more."
+ }
+}

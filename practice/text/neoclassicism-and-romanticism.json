@@ -1,0 +1,199 @@
+{
+ "title": "Calm order or storm",
+ "intro": "You are learning two ways of making art around 1800: Neoclassicism and Romanticism. You learn to tell them apart by what you see.",
+ "errors": {
+  "common-sign": {
+   "means": "This sign may be found in both kinds of art.",
+   "next": "Think of a work of the other kind that has it too."
+  },
+  "order-for-storm": {
+   "means": "You may be mixing up calm order with storm and feeling.",
+   "next": "Ask whether it wants you to think clearly, or to be swept away."
+  },
+  "misses-the-sign": {
+   "means": "A quiet sign can still decide.",
+   "next": "Look at the line, the light and the place of the people."
+  },
+  "romantic-is-love": {
+   "means": "In art, “Romantic” does not mean lovely or in love.",
+   "next": "Remember that storm, ruin and shipwreck are Romantic too."
+  },
+  "one-after-the-other": {
+   "means": "One may not have ended before the other began.",
+   "next": "Compare the dates of the works."
+  },
+  "meaning-is-fixed": {
+   "means": "You may be taking a later meaning for the first one.",
+   "next": "Ask who ordered it, when, and who read it that way."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the picture shows.",
+   "next": "Point to the spot in the picture."
+  }
+ },
+ "tasks": {
+  "which-way-does-it-point": {
+   "title": "Which way does it point?",
+   "about": "This checks that you can tell which signs point to order, which to storm and which to neither."
+  },
+  "what-does-the-choice-do": {
+   "title": "What does the choice do?",
+   "about": "This checks that you can say what a painter’s choice makes you see or feel."
+  },
+  "one-event-two-ways": {
+   "title": "One event, two ways",
+   "materials": "two sheets of paper, a pencil or charcoal pencil",
+   "setup": "The event: {e}. Draw simple figures, ten minutes each.",
+   "say": "Sheet 1, order: use straight lines and purposeful curves; leave out the rest. One way: {a}.\nSheet 2, storm: decide what one should feel, then place light and dark. One way: {b}.\nGive each a three-word title. Hide the titles and ask somebody, or yourself tomorrow: what do I feel and think? Which would persuade people to act? Which would they dream of?",
+   "watch": [
+    {
+     "see": "If both sheets look alike:",
+     "means": "You may have changed the event, not the way of showing it.",
+     "next": "Keep the event and change only light, line and size."
+    },
+    {
+     "see": "If the calm sheet looks dull:",
+     "means": "Calm needs one strong gesture.",
+     "next": "Let one arm say everything."
+    },
+    {
+     "see": "If the stormy sheet is only scribbles:",
+     "means": "A storm needs one still point.",
+     "next": "Leave one spot light and empty."
+    },
+    {
+     "see": "If your own idea differs from the example:",
+     "means": "The examples are only one way.",
+     "next": "Keep yours."
+    }
+   ]
+  },
+  "reason-and-storm-talk": {
+   "title": "Two voices",
+   "materials": "paper; two chairs if you like",
+   "setup": "{q}\nVoice A, a friend of clear order, says: {a}.\nVoice B, a friend of strong feeling, says: {b}.",
+   "say": "Speak for A for one minute, with a reason and an example. Change seats. B answers what A really said. Each names one danger of their own side: only order, or only feeling. Write one sentence that both would sign. Which voice do you hear more in ads, at school or in songs? Which do you need now, and for what?",
+   "watch": [
+    {
+     "see": "If one voice looks foolish:",
+     "means": "Both have led to great art and to harm.",
+     "next": "Find its best example first."
+    },
+    {
+     "see": "If B only shouts:",
+     "means": "Feeling can have reasons too.",
+     "next": "Let B begin with “When I stood there.”"
+    },
+    {
+     "see": "If your shared sentence is empty:",
+     "means": "Both would sign it because it says nothing.",
+     "next": "Put one concrete thing into it."
+    },
+    {
+     "see": "If you think only one side lives today:",
+     "means": "Both live on.",
+     "next": "Find one building or film for each."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "signs": "What does this sign alone tell you? Tap one. Then tap the check mark.",
+  "signs.neo": "Order, clear form and ancient models are at work.",
+  "signs.rom": "Strong feeling, wild nature or the single self is at work.",
+  "signs.both": "Works of both kinds have this.",
+  "signs.r1": "The scene is ordered like a sum. David built the Oath of the Horatii so.",
+  "signs.r2": "A relief has little depth and a clear order. That was the model.",
+  "signs.r3": "Pain is held back. Calm grandeur was the aim.",
+  "signs.r4": "Clear line stood above rich color.",
+  "signs.r5": "Josiah Wedgwood took the forms from ancient vases and gems.",
+  "signs.r6": "It borrows the front of a Greek temple.",
+  "signs.r7": "Duty before feeling is a favorite theme, taken from Roman history.",
+  "signs.r8": "The finds at Pompeii set a fashion for ancient furniture.",
+  "signs.r9": "Simplicity is meant to make the idea clear.",
+  "signs.r10": "The ideal comes from ancient art and not from the first look.",
+  "signs.r11": "The picture is to be read like a clear sentence.",
+  "signs.r12": "One person alone before endless nature: Friedrich’s wanderer.",
+  "signs.r13": "Turner dissolves the forms, so that you feel the force.",
+  "signs.r14": "Goya’s light makes fear and courage leap at you.",
+  "signs.r15": "Ruin, winter and death set the mood.",
+  "signs.r16": "The rule comes from inside. Friedrich said much the same.",
+  "signs.r17": "Dream and fear take the stage, as in Fuseli’s nightmare of 1781.",
+  "signs.r18": "Nature is overwhelming, and people are tiny.",
+  "signs.r19": "The slanting build makes you uneasy. So it is on Géricault’s raft.",
+  "signs.r20": "Feeling is carried by color more than by line.",
+  "signs.r21": "Loneliness, nature and strong mood belong together here.",
+  "signs.r22": "This is the sublime: fear and wonder at once.",
+  "signs.r23": "David’s Oath and Géricault’s Raft are both huge.",
+  "signs.r24": "It is true of the Oath, of the Raft and of Goya’s execution scene.",
+  "signs.r25": "In that year both kinds were being made.",
+  "signs.r26": "One side chose Rome, the other often knights and old legends.",
+  "signs.r27": "The Salon had room for both.",
+  "signs.r28": "Géricault prepared as thoroughly as David.",
+  "signs.r29": "The material was common to all.",
+  "signs.r30": "Kauffman, Benoist and others worked in these years. It says nothing about style.",
+  "signs.r31": "Both show death: calm in one, terrible in the other. How is the question.",
+  "signs.r32": "One has to ask what it does there.",
+  "signs.r33": "Géricault’s castaways have muscles like ancient statues.",
+  "choice.i1": "What does the build of the scene say? Tap one. Then tap the check mark.",
+  "choice.i1.why": "Straight lines for the men, curves for the women: the build itself takes sides.",
+  "choice.i2": "Who ordered it, and how was it read? Tap one. Then tap the check mark.",
+  "choice.i2.why": "A picture can keep its lines and change its message.",
+  "choice.i3": "Why do the people on the raft form a slope? Tap one. Then tap the check mark.",
+  "choice.i3.why": "The build carries the story. Whether the ship sees them, nobody can tell yet.",
+  "choice.i4": "Who stands at the highest point, and what may that mean? Tap one. Then tap the check mark.",
+  "choice.i4.why": "Scholars take it as a sign that Géricault was against slavery. That is a reading, with good reasons.",
+  "choice.i5": "What is unusual about the subject? Tap one. Then tap the check mark.",
+  "choice.i5.why": "Large canvases were meant for heroes of old. Here they hold victims of a mistake.",
+  "choice.i6": "How did he prepare? Tap one. Then tap the check mark.",
+  "choice.i6.why": "Strong feeling and careful work do not shut each other out.",
+  "choice.i7": "Why do we see him from behind? Tap one. Then tap the check mark.",
+  "choice.i7.why": "A face would draw us to the man. The back sends us on into the fog.",
+  "choice.i8": "Was this place real? Tap one. Then tap the check mark.",
+  "choice.i8.why": "He wanted the truth of a feeling, not a map.",
+  "choice.i9": "What does “sublime” fit best? Tap one. Then tap the check mark.",
+  "choice.i9.why": "Fear alone would be danger. Pleasure alone would be prettiness.",
+  "choice.i10": "What does the lantern do? Tap one. Then tap the check mark.",
+  "choice.i10.why": "Light takes sides. The row of soldiers looks like one machine.",
+  "choice.i11": "How is this different from the Oath? Tap one. Then tap the check mark.",
+  "choice.i11.why": "The gesture is alike. One picture makes dying look noble, the other makes it look like murder.",
+  "choice.i12": "Why is Goya hard to file? Tap one. Then tap the check mark.",
+  "choice.i12.why": "Labels sort works, and people live longer than labels.",
+  "choice.i13": "What is the weak step? Tap one. Then tap the check mark.",
+  "choice.i13.why": "Fuseli’s nightmare dates from 1781, David’s Oath from 1784 to 1785. Ingres worked on until the 1860s.",
+  "choice.i14": "What is the weak step? Tap one. Then tap the check mark.",
+  "choice.i14.why": "In art the word stands for strong feeling of every kind, also horror.",
+  "choice.i15": "What did the finds at Pompeii change? Tap one. Then tap the check mark.",
+  "choice.i15.why": "Walls, chairs and lamps became models for rooms from London to St. Petersburg.",
+  "choice.i16": "Why does a parliament look like a temple? Tap one. Then tap the check mark.",
+  "choice.i16.why": "The form makes a claim: we follow that example. Greece and Rome, too, kept slaves, and so did Washington then.",
+  "choice.i17": "What can the title tell us? Tap one. Then tap the check mark.",
+  "choice.i17.why": "France had ended slavery in 1794 and brought it back in 1802. The picture stands between.",
+  "choice.i18": "Which signs of Neoclassicism are in this portrait? Tap one. Then tap the check mark.",
+  "choice.i18.why": "She had learned in David’s studio.",
+  "choice.i19": "What does the sculptor do with the style? Tap one. Then tap the check mark.",
+  "choice.i19.why": "The noble pose had been kept for gods and heroes. She gave it to freed people.",
+  "choice.i20": "What does this comparison show? Tap one. Then tap the check mark.",
+  "choice.i20.why": "The same event, two aims. Neither is a mistake.",
+  "choice.i21": "Which question tells the two apart best? Tap one. Then tap the check mark.",
+  "choice.i21.why": "Size, age and frame are alike. The aim shows in line, light and build.",
+  "choice.i22": "What do both sides agree on? Tap one. Then tap the check mark.",
+  "choice.i22.why": "They fight over the way: by clear example, or by shaking the heart.",
+  "choice.i23": "Why was calm thought to be so great? Tap one. Then tap the check mark.",
+  "choice.i23.why": "The feeling is there, in the depth. It is held.",
+  "choice.i24": "What does this help to explain? Tap one. Then tap the check mark.",
+  "choice.i24.why": "That is one reason for the turn to feeling, night and doubt. It is not the only one.",
+  "choice.i25": "Is this one Romantic or Neoclassical? Tap one. Then tap the check mark.",
+  "choice.i25.why": "One should name the signs and not force a label.",
+  "choice.i26": "Which claim can the picture itself prove? Tap one. Then tap the check mark.",
+  "choice.i26.why": "That it may be Friedrich is a guess of some writers. The rock and the turned back are there to see.",
+  "choice.i27": "What did this artist risk? Tap one. Then tap the check mark.",
+  "choice.i27.why": "The captain had got his post through favor. All in Paris knew the story.",
+  "choice.i28": "Why did it do well in London? Tap one. Then tap the check mark.",
+  "choice.i28.why": "It is a likely reason and not a proven one: distance makes some truths easier.",
+  "choice.i29": "What does the word “simple” praise here? Tap one. Then tap the check mark.",
+  "choice.i29.why": "To make something simple can take longer than to fill it.",
+  "choice.i30": "What did the white marble hide? Tap one. Then tap the check mark.",
+  "choice.i30.why": "The paint had worn off over the centuries. The dream of a white Greece was a new invention."
+ }
+}

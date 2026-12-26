@@ -1,0 +1,201 @@
+{
+ "title": "Taping and finishing drywall seams",
+ "intro": "You are learning why a joint between two boards gets tape and three thin coats. You also find faults. You practice on cardboard; real seams, sanding and ceilings are for professionals or trained grown-ups.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "which-stage-went-wrong": {
+   "title": "Which stage went wrong?",
+   "about": "This checks that you can trace a fault in a seam back to where it began."
+  },
+  "seam-sense": {
+   "title": "Seam sense",
+   "about": "This checks that you can judge choices about tape, coats and drying."
+  },
+  "coats-in-order": {
+   "title": "Coats in order",
+   "about": "This checks that you know the order of the work on a seam."
+  },
+  "slope-on-paper": {
+   "title": "Draw the slope",
+   "materials": "Paper, pencil and ruler. To test it: a book, a strip of stiff paper and a flashlight.",
+   "setup": "A seam stands {h} above the wall.\nThe coats are {w} wide, with the seam in the middle.",
+   "say": "How far does the widest coat reach on each side?\nHow often does the height fit into that length? Write it as “rises 1 in ...”.\nDraw the slope with the height made ten times larger.\nCompare:\n{k}\nFinish the rule: “The higher the seam, the ...”.\nTest it: lay stiff paper from a thin book to the table, short and long. Look with a flashlight from the side.",
+   "watch": [
+    {
+     "see": "If you used the full width as the slope:",
+     "means": "The seam sits in the middle.",
+     "next": "Take half of the width."
+    },
+    {
+     "see": "If the fractions got mixed up:",
+     "means": "Eighths are larger than sixteenths.",
+     "next": "Count how many of them fit into one inch."
+    },
+    {
+     "see": "If your drawing looks almost flat:",
+     "means": "That is the idea of the wide coats.",
+     "next": "Write how much larger you drew the height."
+    },
+    {
+     "see": "If your rule names only the number of coats:",
+     "means": "Width does the hiding.",
+     "next": "Say what width does to the slope."
+    }
+   ],
+   "safety": "Paper, book and flashlight only, since a hot lamp can set paper on fire. No compound, no knife and no wall in this task.",
+   "values": {
+    "the last slope is 7 inches long on each side. Seven inches are 112 sixteenths, so it rises 1 in 112": "The last slope is 7 inches long on each side.\nSeven inches are 112 sixteenths, so it rises 1 in 112.",
+    "the slope is 6 inches long, and 6 inches are 48 eighths: it rises 1 in 48, twice as steep as for a seam of 1/16": "The slope is 6 inches long, and 6 inches are 48 eighths.\nIt rises 1 in 48, twice as steep as for a seam of 1/16 inch.",
+    "the slope is only 4 inches long. Four inches are 64 sixteenths: it rises 1 in 64": "The slope is only 4 inches long.\nFour inches are 64 sixteenths, so it rises 1 in 64.",
+    "the slope is 12 inches long, and 12 inches are 96 eighths: it rises 1 in 96. A higher seam needs wider coats": "The slope is 12 inches long, and 12 inches are 96 eighths.\nIt rises 1 in 96. A higher seam needs wider coats."
+   }
+  }
+ },
+ "lines": {
+  "seam": "A fault in a finished drywall seam. Where did it begin? Tap one. Then tap the check mark.",
+  "seam.t": "The tape was placed badly, or it does not hold.",
+  "seam.h": "The next step came while the compound was still damp.",
+  "seam.w": "The shape was not spread wide and flat.",
+  "seam.w1": "There is no compound behind the paper there.",
+  "seam.w2": "It never bonded with the first coat.",
+  "seam.w3": "Nothing bridges the two boards.",
+  "seam.w4": "It was not folded and pressed into the corner.",
+  "seam.w5": "It was not smoothed flat at the start.",
+  "seam.w6": "The last inch was left without a bridge.",
+  "seam.w7": "Overlapping strips add height.",
+  "seam.w8": "It covers board and not the joint.",
+  "seam.w9": "Too little compound was under the edge.",
+  "seam.w10": "Mesh and compound have to fit together.",
+  "seam.w11": "Damp compound tears.",
+  "seam.w12": "The coats went on shrinking below.",
+  "seam.w13": "White outside does not mean dry inside.",
+  "seam.w14": "Cold compound needs much more time.",
+  "seam.w15": "The first coat was still soft.",
+  "seam.w16": "Water was still coming out of the compound.",
+  "seam.w17": "It was firm on top only.",
+  "seam.w18": "The dry skin locked the water in.",
+  "seam.w19": "The dark patches were damp.",
+  "seam.w20": "It was put on wet compound.",
+  "seam.w21": "All coats stop at the same place.",
+  "seam.w22": "The edge was not drawn out thin.",
+  "seam.w23": "The slope stays short and steep.",
+  "seam.w24": "The knife left lines at its ends.",
+  "seam.w25": "Too little was left on top.",
+  "seam.w26": "The knife was held at changing angles.",
+  "seam.w27": "The last coat should be the thinnest.",
+  "seam.w28": "The short side makes a step.",
+  "seam.w29": "Nobody checked the shape with light from the side.",
+  "seam.w30": "A wide coat needs a wide knife.",
+  "tap.i1": "What was missing each time? Tap one. Then tap the check mark.",
+  "tap.i1.why": "The two boards move, and filler alone cannot hold them together.",
+  "tap.i2": "What speaks for paper tape? Tap one. Then tap the check mark.",
+  "tap.i2.why": "Paper stretches less, so the joint resists cracks better. Mesh needs the setting kind of compound.",
+  "tap.i3": "How far does the last one reach on each side of the seam? Tap one. Then tap the check mark.",
+  "tap.i3.why": "Half of 12 lies on each side.",
+  "tap.i4": "Which one is harder to see? Tap one. Then tap the check mark.",
+  "tap.i4.why": "The same height over twice the length.",
+  "tap.i5": "What does the worker do? Tap one. Then tap the check mark.",
+  "tap.i5.why": "Dry on top is not dry inside.",
+  "tap.i6": "Why is that the expensive order? Tap one. Then tap the check mark.",
+  "tap.i6.why": "Before the primer, one thin layer would have done.",
+  "tap.i7": "What does the tape lack? Tap one. Then tap the check mark.",
+  "tap.i7.why": "Tape joins boards, it does not replace them.",
+  "tap.i8": "What should have come first? Tap one. Then tap the check mark.",
+  "tap.i8.why": "Old compound may hold asbestos, and a lead test does not show it.",
+  "tap.i9": "What was not done? Tap one. Then tap the check mark.",
+  "tap.i9.why": "Dust from compound can hold silica and travels far.",
+  "tap.i10": "Why not one coat, thin and wide, right away? Tap one. Then tap the check mark.",
+  "tap.i10.why": "The layers build a low slope step by step.",
+  "tap.i11": "What is the fold for? Tap one. Then tap the check mark.",
+  "tap.i11.why": "A flat strip would round off the corner.",
+  "tap.i12": "How should the lamp be held? Tap one. Then tap the check mark.",
+  "tap.i12.why": "Light that skims the surface makes shadows.",
+  "tap.i13": "What does that hint at? Tap one. Then tap the check mark.",
+  "tap.i13.why": "A professional looks at the frame and at damp.",
+  "tap.i14": "What makes the setting kind hard? Tap one. Then tap the check mark.",
+  "tap.i14.why": "It hardens like plaster, even in damp air. The dry powder is dust, and a grown-up mixes it.",
+  "tap.i15": "What is a good first wall? Tap one. Then tap the check mark.",
+  "tap.i15.why": "No dust, no height, no old paint.",
+  "tap.i16": "What follows? Tap one. Then tap the check mark.",
+  "tap.i16.why": "Paper needs a wet bed all over.",
+  "tap.i17": "What is likely? Tap one. Then tap the check mark.",
+  "tap.i17.why": "Tape and one coat are only the beginning, so ask about the other coats.",
+  "tap.i18": "What does the gray tell you? Tap one. Then tap the check mark.",
+  "tap.i18.why": "Most compound gets lighter as it dries.",
+  "tap.i19": "Why not a dripping one? Tap one. Then tap the check mark.",
+  "tap.i19.why": "Too much water softens the compound and the paper.",
+  "tap.i20": "Who should look? Tap one. Then tap the check mark.",
+  "tap.i20.why": "The house may be moving there.",
+  "tap.i21": "Why do many workers wait with B until A is dry? Tap one. Then tap the check mark.",
+  "tap.i21.why": "One dry side guides the knife.",
+  "tap.i22": "What does the worker do? Tap one. Then tap the check mark.",
+  "tap.i22.why": "The tape stands higher there, so the slope has to be longer.",
+  "tap.i23": "What would you ask for? Tap one. Then tap the check mark.",
+  "tap.i23.why": "Only side light shows whether the trick works.",
+  "tap.i24": "What is the last step before color? Tap one. Then tap the check mark.",
+  "tap.i24.why": "Bare compound drinks paint and would dry dull.",
+  "order1": "A professional finishes a seam between two new boards. Tap them in order. Then tap the check mark.",
+  "order1.why": "Tape lies in a wet bed, and each coat dries before a wider one follows.",
+  "order2": "An old seam has cracked, home from 1966. Tap them in order. Then tap the check mark.",
+  "order2.why": "No dust before the tests.",
+  "order3": "You make a practice seam on a table. Tap them in order. Then tap the check mark.",
+  "order3.why": "The model follows the order of the real work."
+ }
+}

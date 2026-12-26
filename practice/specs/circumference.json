@@ -1,0 +1,558 @@
+{
+ "topic": "circumference",
+ "learner": "self",
+ "understand": {
+  "pi": "around divided by across is the same for every circle: pi, 3.14159..., a little more than 3",
+  "rule": "C = π × d = 2 × π × r, since d = 2 × r",
+  "exact": "an answer such as 12π is exact; with 3.14 it is an estimate",
+  "back": "across = around ÷ π",
+  "grow": "twice as wide, twice as far around"
+ },
+ "can": {
+  "keep": {
+   "claim": "produce",
+   "does": "finds the circumference from a drawing and keeps pi"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses 3.14 in stories, works backward, finds slips, tests claims"
+  },
+  "measure": {
+   "claim": "explain",
+   "does": "finds pi by measuring round things"
+  },
+  "reason": {
+   "claim": "explain",
+   "does": "explains the rope puzzle"
+  }
+ },
+ "errors": {
+  "gives-the-radius": {
+   "looks": "gives the radius",
+   "suggests": "went one step too far",
+   "next": "across is the diameter"
+  },
+  "gives-the-diameter": {
+   "looks": "gives the diameter",
+   "suggests": "one step is missing",
+   "next": "the radius is half of it"
+  },
+  "forgets-pi": {
+   "looks": "leaves out pi",
+   "suggests": "may have used the distance across only",
+   "next": "around is a little more than 3 times across"
+  },
+  "uses-pi-where-it-is-not-needed": {
+   "looks": "uses pi though the way around is given",
+   "suggests": "may expect pi in every question here",
+   "next": "what is given: across or around?"
+  },
+  "thinks-pi-changes": {
+   "looks": "thinks that the ratio depends on the size",
+   "suggests": "a larger circle has a larger rim, but also a larger diameter",
+   "next": "divide around by across for two circles"
+  },
+  "takes-3.14-for-pi": {
+   "looks": "takes 3.14 as exact",
+   "suggests": "many problems use it",
+   "next": "pi goes on: 3.14159...; write π when the answer must be exact"
+  },
+  "takes-an-estimate-for-the-value": {
+   "looks": "takes a close number as exact",
+   "suggests": "may not know that pi has no end and no fraction",
+   "next": "compare more decimals: 3.1428 and 3.1415"
+  },
+  "leaves-out-the-straight-side": {
+   "looks": "counts only the round part",
+   "suggests": "may follow the circle only",
+   "next": "run a finger around the whole shape"
+  },
+  "takes-the-full-circle": {
+   "looks": "counts one whole circle too many or for a half",
+   "suggests": "may have used the rule without the drawing",
+   "next": "how many half circles are there?"
+  },
+  "adds-in-the-wrong-place": {
+   "looks": "adds before multiplying",
+   "suggests": "the overlap got multiplied, too",
+   "next": "around first, then the extra"
+  },
+  "goes-by-the-look": {
+   "looks": "judges by the look",
+   "suggests": "round shapes can look larger than they are",
+   "next": "work out both numbers"
+  },
+  "does-not-see-the-reason": {
+   "looks": "gives a reason that is false",
+   "suggests": "may be guessing",
+   "next": "write 2 × r in the place of d"
+  }
+ },
+ "tasks": [
+  {
+   "id": "around-from-a-drawing",
+   "can": "keep",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "circumference"
+    ]
+   }
+  },
+  {
+   "id": "around-and-across",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "round",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A plate is 25 cm across.",
+      "a": "78.5 cm",
+      "no": {
+       "157 cm": "takes-the-diameter-for-the-radius",
+       "490.6 cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "From the center of a round pool to its edge it is 4 meters.",
+      "a": "25.12 m",
+      "no": {
+       "12.56 m": "takes-the-radius-for-the-diameter",
+       "50.24 m": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A tree trunk measures 94.2 cm around.",
+      "a": "30 cm",
+      "no": {
+       "15 cm": "gives-the-radius",
+       "295.8 cm": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A wheel is 70 cm across. It rolls along for one full turn.",
+      "a": "219.8 cm",
+      "no": {
+       "439.6 cm": "takes-the-diameter-for-the-radius",
+       "70 cm": "forgets-pi"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A wheel goes 2 meters in one turn.",
+      "a": "250",
+      "no": {
+       "1,000": "multiplies-instead-of-dividing",
+       "1,570": "uses-pi-where-it-is-not-needed"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A coin and a bicycle wheel: for each you divide around by across.",
+      "a": "about 3.14 for both",
+      "no": {
+       "more for the wheel": "thinks-pi-changes",
+       "more for the coin": "thinks-pi-changes"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lin measures a can: 23.6 cm around, 7.5 cm across. She gets 3.147.",
+      "a": "No, no measurement is exact.",
+      "no": {
+       "Yes, it must be exactly 3.14.": "takes-3.14-for-pi",
+       "Yes, cans have another ratio.": "thinks-pi-changes"
+      }
+     },
+     {
+      "id": "i8",
+      "a": "10π",
+      "no": {
+       "31.4": "takes-3.14-for-pi",
+       "25π": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Radius 6. Omar writes: C = π × 6 = 6π.",
+      "a": "He used the radius where the diameter belongs.",
+      "no": {
+       "He should have squared the 6 to get 36π.": "mixes-up-area-and-circumference",
+       "He should have written 18.84 at the end.": "takes-3.14-for-pi"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Radius 3. Eva writes: C = π × 3 × 3 = 9π.",
+      "a": "the area",
+      "no": {
+       "the diameter": "mixes-up-area-and-circumference",
+       "half the circumference": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You double the radius of a circle.",
+      "a": "It doubles.",
+      "no": {
+       "It gets four times as long.": "mixes-up-area-and-circumference",
+       "It grows by 2.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A circle gets a diameter that is 1 meter longer.",
+      "a": "by about 3.14 meters",
+      "no": {
+       "by about 1 meter": "forgets-pi",
+       "It depends on the size of the circle.": "thinks-pi-changes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A string lies tightly around a ball. You make it 1 meter longer and let it stand off evenly.",
+      "a": "about 16 cm, for a ball of any size",
+      "no": {
+       "less than 1 cm for a very large ball": "thinks-pi-changes",
+       "about 1 meter, for a ball of any size": "forgets-pi"
+      }
+     },
+     {
+      "id": "i14",
+      "a": "how many diameters fit around the circle",
+      "no": {
+       "how many times the radius fits around it": "takes-the-radius-for-the-diameter",
+       "how many small squares fit into the circle": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A half circle is 10 cm across the flat side.",
+      "a": "25.7 cm",
+      "no": {
+       "15.7 cm": "leaves-out-the-straight-side",
+       "31.4 cm": "takes-the-full-circle"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A running track has two straight parts of 80 meters and two half circles, each 50 meters across.",
+      "a": "317 m",
+      "no": {
+       "210 m": "forgets-pi",
+       "157 m": "leaves-out-the-straight-side"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A square has sides of 10 cm. A circle is 10 cm across.",
+      "a": "the square",
+      "no": {
+       "the circle": "goes-by-the-look",
+       "neither of them": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A hexagon with six sides of length 1 stands inside a circle with radius 1. Its corners touch the circle.",
+      "a": "It is more than 3.",
+      "no": {
+       "It is exactly 3.": "takes-an-estimate-for-the-value",
+       "It is less than 3.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The circumference of a circle is 18π.",
+      "a": "9",
+      "no": {
+       "18": "gives-the-diameter",
+       "324": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A round table should give 4 people 60 cm of edge each.",
+      "a": "about 77 cm",
+      "no": {
+       "about 38 cm": "gives-the-radius",
+       "about 754 cm": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A jar lid is 8 cm across. A ribbon goes around it once, with 2 cm to overlap.",
+      "a": "27.12 cm",
+      "no": {
+       "52.24 cm": "takes-the-diameter-for-the-radius",
+       "31.4 cm": "adds-in-the-wrong-place"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two circles have diameters 3 and 7. A third one has the diameter 10.",
+      "a": "The two small ones together equal the large one.",
+      "no": {
+       "The large one is longer than the two together.": "mixes-up-area-and-circumference",
+       "The two small ones together are longer.": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The minute hand of a clock is 10 cm long.",
+      "a": "62.8 cm",
+      "no": {
+       "31.4 cm": "takes-the-radius-for-the-diameter",
+       "20 cm": "forgets-pi"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "in cm",
+      "no": {
+       "in square cm": "mixes-up-area-and-circumference",
+       "in cubic cm": "mixes-up-area-and-circumference"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Noor: Pi is 22/7.",
+      "a": "That is close, but not exact.",
+      "no": {
+       "Right: 22/7 is exactly pi.": "takes-an-estimate-for-the-value",
+       "Wrong: pi is exactly 3.14.": "takes-3.14-for-pi"
+      }
+     },
+     {
+      "id": "i26",
+      "a": "a little over 27 meters",
+      "no": {
+       "a little over 18 meters": "forgets-pi",
+       "a little over 54 meters": "takes-the-diameter-for-the-radius"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A circle has the radius r.",
+      "a": "because d is the same as 2 × r",
+      "no": {
+       "because π is the same as 2": "does-not-see-the-reason",
+       "because r and d are the same": "takes-the-radius-for-the-diameter"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A cake pan has a rim 75.36 cm long.",
+      "a": "Yes, it is about 24 cm across.",
+      "no": {
+       "No, it is about 48 cm across.": "takes-the-diameter-for-the-radius",
+       "No, 75 is more than 25.": "forgets-pi"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two wheels roll 100 meters. One is 50 cm across, the other 25 cm.",
+      "a": "the small one, twice as often",
+      "no": {
+       "the large one, twice as often": "goes-by-the-look",
+       "neither, the way is the same": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The circumference of a circle is 20 cm. There is no π in that number.",
+      "a": "20 ÷ π cm",
+      "no": {
+       "20 cm": "forgets-pi",
+       "20 × π cm": "multiplies-instead-of-dividing"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-and-a-bit",
+   "can": "measure",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a cup, a plate and a can"
+     },
+     {
+      "x": "a roll of tape, a lid and a bowl"
+     },
+     {
+      "x": "a plastic jar, a bucket and a pot that is cold and empty"
+     }
+    ]
+   },
+   "materials": "three round things: {x}; a long strip of paper, a pencil, a ruler, a calculator if you like",
+   "setup": "lay the strip once around each thing at its rim and mark where it meets; keep it tight and straight",
+   "ask": "before you measure: how many times will the distance across fit into the strip? write your bet | measure the strip, then the distance across at its widest | divide around by across for each: what do the three results have in common? | which result is farthest from 3.14? what may have gone wrong? | make one good estimate from all three: add all ways around, add all distances across, divide | what would you get for a circle as large as a town?",
+   "watch": [
+    {
+     "see": "results between 3 and 3.3",
+     "means": "good for paper and pencil",
+     "next": "measure the largest thing again: a small slip matters less there"
+    },
+    {
+     "see": "a result near 6",
+     "means": "the radius was measured, not the diameter",
+     "next": "measure through the center to the other side"
+    },
+    {
+     "see": "a result under 3",
+     "means": "the distance across was not the widest, or the strip was too short",
+     "next": "turn the ruler until the distance is largest, at the center"
+    },
+    {
+     "see": "somebody expects a larger number for the larger thing",
+     "means": "both lengths grow together",
+     "next": "compare the results side by side"
+    }
+   ],
+   "safety": "use unbroken plastic, paper or metal things, no glass; nothing hot"
+  },
+  {
+   "id": "rope-around-the-world",
+   "can": "reason",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "1 meter",
+      "g": "0.16 meter",
+      "w": "a hand is long"
+     },
+     {
+      "n": "2 meters",
+      "g": "0.32 meter",
+      "w": "a large ruler is long"
+     },
+     {
+      "n": "10 meters",
+      "g": "1.6 meters",
+      "w": "many people are tall"
+     }
+    ]
+   },
+   "materials": "paper, pencil, calculator",
+   "setup": "only in your mind: a rope lies tightly around the equator, about 40,000 kilometers; somebody makes it longer by {n} and it stands off evenly everywhere",
+   "ask": "bet first: could an ant pass under it? a cat? | work with letters: the old length is 2 × π × r, the new one 2 × π × (r + g); what is the difference? | so 2 × π × g = {n}, and g is about {g}, as much as {w} | where did the size of the earth go? | try it with a ball of radius 10 cm: is g the same? | explain it to somebody who does not believe you",
+   "watch": [
+    {
+     "see": "the bet was “a hair at most”",
+     "means": "most people think so: {n} is very little beside 40,000 kilometers",
+     "next": "compare what is added to the radius, not to the whole"
+    },
+    {
+     "see": "the radius of the earth is worked out first",
+     "means": "it works, but it is not needed",
+     "next": "write the difference with letters"
+    },
+    {
+     "see": "g comes out twice as large",
+     "means": "that is the growth of the diameter",
+     "next": "the rope stands off on both sides"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "fresh numbers with 3.14": "no form yet; the list has them",
+  "area of a circle": "own topic",
+  "arc length": "own topic"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/geometry/circumference-of-a-circle"
+ ],
+ "lines": {
+  "round.i1": "About how long is its rim? Use 3.14 for pi.",
+  "round.i1.why": "3.14 × 25 = 78.5. The distance across is the diameter.",
+  "round.i2": "About how far is it around the pool? Use 3.14 for pi.",
+  "round.i2.why": "The diameter is 8 meters: 3.14 × 8 = 25.12.",
+  "round.i3": "About how thick is it straight through? Use 3.14 for pi.",
+  "round.i3.why": "Around divided by pi gives across: 94.2 ÷ 3.14 = 30.",
+  "round.i4": "About how far does it go? Use 3.14 for pi.",
+  "round.i4.why": "One turn lays the whole rim on the ground: 3.14 × 70 = 219.8.",
+  "round.i5": "How many turns does it make on 500 meters?",
+  "round.i5.why": "The rim is already given: 500 ÷ 2. Pi is not needed.",
+  "round.i6": "What do you find?",
+  "round.i6.why": "The ratio is the same for every circle. That ratio is pi.",
+  "round.i7": "Did she do something wrong?",
+  "round.i7.why": "Pi is 3.14159... A paper strip is off by a little, so the result is too.",
+  "round.i8": "Which of these is exactly the circumference of a circle with radius 5?",
+  "round.i8.why": "2 × 5 × π. The number 31.4 is close, since pi is a little more than 3.14.",
+  "round.i9": "What went wrong?",
+  "round.i9.why": "Pi times the diameter: the diameter is 12, so C = 12π.",
+  "round.i10": "What did she find?",
+  "round.i10.why": "π × r × r counts squares inside. Around the circle it is 2 × π × 3 = 6π.",
+  "round.i11": "What happens to the circumference?",
+  "round.i11.why": "2 × π × (2r) is twice 2 × π × r. The area is what gets four times as large.",
+  "round.i12": "By how much does its circumference grow?",
+  "round.i12.why": "π × (d + 1) = π × d + π. So it is the same for a coin and for a planet.",
+  "round.i13": "How far does it stand off? (1 ÷ 6.28)",
+  "round.i13.why": "The radius grows by 1 ÷ (2 × 3.14), or about 0.16 meter.",
+  "round.i14": "What does pi tell you?",
+  "round.i14.why": "A little more than three diameters go around. That makes about 6.28 radii.",
+  "round.i15": "What is the distance around the whole shape? Use 3.14 for pi.",
+  "round.i15.why": "Half of 31.4 is 15.7. The straight side adds 10.",
+  "round.i16": "How long is one lap? Use 3.14 for pi.",
+  "round.i16.why": "The two halves make one circle: 3.14 × 50 = 157. Add 80 + 80.",
+  "round.i17": "Which has the longer way around?",
+  "round.i17.why": "The square has 40 cm, the circle about 31.4. It fits inside the square.",
+  "round.i18": "What does that show about pi?",
+  "round.i18.why": "The hexagon is 6 long. The circle goes a longer way, and its diameter is 2: so more than 6 ÷ 2.",
+  "round.i19": "What is the radius?",
+  "round.i19.why": "The diameter is 18, and half of it is 9.",
+  "round.i20": "How far across must it be at least? Use 3.14 for pi.",
+  "round.i20.why": "4 × 60 = 240 cm of edge, and 240 ÷ 3.14 is about 76.4. So 77 is enough.",
+  "round.i21": "How long must the ribbon be? Use 3.14 for pi.",
+  "round.i21.why": "Around: 3.14 × 8 = 25.12. Then add 2.",
+  "round.i22": "Compare the ways around.",
+  "round.i22.why": "3π + 7π = 10π. For the areas that would not hold.",
+  "round.i23": "How far does its tip travel in one hour? Use 3.14 for pi.",
+  "round.i23.why": "The hand is the radius. Twice 10 times 3.14 is 62.8.",
+  "round.i24": "In which unit do you give a circumference?",
+  "round.i24.why": "It is a length: you could lay it out as a straight line.",
+  "round.i25": "What do you say?",
+  "round.i25.why": "22/7 = 3.1428..., 3.14 is a bit too small. No fraction gives pi exactly.",
+  "round.i26": "A quick estimate: a round garden is 9 meters across. About how much fence goes around it?",
+  "round.i26.why": "Three times across is 27, and pi is a little more than 3.",
+  "round.i27": "Why do C = 2 × π × r and C = π × d give the same?",
+  "round.i27.why": "Put 2 × r in the place of d: π × 2 × r.",
+  "round.i28": "Does it fit into a box that is 25 cm wide inside? Use 3.14 for pi.",
+  "round.i28.why": "75.36 ÷ 3.14 = 24.",
+  "round.i29": "Which one turns more often?",
+  "round.i29.why": "Its rim is half as long, so it needs twice as many turns.",
+  "round.i30": "What is the exact diameter?",
+  "round.i30.why": "Across is around divided by pi. 20 ÷ π is about 6.4 cm."
+ }
+}

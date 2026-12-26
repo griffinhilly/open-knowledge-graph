@@ -30,60 +30,80 @@ status: validated
 # Neoclassicism and Romanticism
 
 ## Core Idea
-Neoclassicism (c. 1760–1850) responded to Baroque excess by returning to the clarity, restraint, and moral seriousness of ancient Greece and Rome, reflecting Enlightenment values of reason and civic virtue. Jacques-Louis David's austere history paintings were explicitly political: art in the service of republican ideology. Romanticism rejected Enlightenment rationalism in favor of emotion, the sublime power of nature, individual genius, and the irrational. These are not simply aesthetic preferences but philosophical oppositions about human nature and the sources of meaning. Goya bridges both: beginning as a court painter and ending in apocalyptic personal visions, his career traces the full Romantic crisis of faith in reason.
+Around 1800 two ways of making art lived side by side. Neoclassicism took ancient Greece and Rome as its model, with clear lines, calm and duty. Romanticism trusted strong feeling: storm, night and the single person before huge nature. Both could be grand and political, so look at line, light and build to tell them apart. Some artists, such as Goya, do not fit one label.
 
 ## How It's Best Learned
-Compare David's Oath of the Horatii with Géricault's Raft of the Medusa — both are large-format paintings with political content, but their formal and emotional strategies are diametrically opposed.
+1. Look up David’s Oath of the Horatii and Géricault’s Raft of the Medusa. Use the website of the Louvre or an encyclopedia.
+2. Trace the main lines with a finger. Are they straight or slanting?
+3. Where does the light fall, and is all of it easy to read?
+4. Write for each: “It wants me to ...”
+5. List what both share: size, politics and strong bodies. These do not decide.
+6. Try a third work, such as Friedrich’s Wanderer or Benoist’s Portrait of Madeleine.
+
+If you get stuck, squint until the details are gone. Is what remains a clear order or a movement?
 
 ## Common Misconceptions
-- Neoclassicism and Romanticism are not simply about Greek columns vs. stormy weather — they represent opposing philosophical worldviews embedded in stylistic choices.
-- Romanticism is not necessarily sentimental; at its most serious it confronts chaos, death, and the limits of human reason.
+- “Romantic means love.” In art it means strong feeling of every kind, also terror.
+- “One came after the other.” They overlapped for decades.
+- “Large and political: that must be Neoclassical.” The Raft of the Medusa is both, and Romantic.
+- “David painted the Oath for the Revolution.” It was ordered for the king in 1784, and the republican reading came in later years.
+- “Ancient statues were white.” Many had been painted, and the color wore off.
 
 ## Questions
 
 ```yaml
-- question: "Jacques-Louis David's Oath of the Horatii (1784) depicts Roman soldiers with rigid bodies, geometric precision, and a restrained emotional palette. What does this formal language primarily signal?"
+- question: "In David’s Oath of the Horatii three men stand stiffly with raised arms before three plain arches. What is this strict order meant to make us see?"
   type: multiple-choice
   options:
-    - "A Romantic celebration of individual heroism and personal sacrifice"
-    - "Neoclassical alignment of aesthetic order with Enlightenment values of reason, civic duty, and republican virtue"
-    - "Baroque theatrical drama applied to ancient subject matter"
-    - "A rejection of political content in favor of purely decorative ancient forms"
-  answer: 1
-  explanation: "The rigid composition, geometric clarity, and emotional restraint of the Oath of the Horatii are not accidental stylistic preferences — they are philosophical statements. Neoclassicism's formal order embodied Enlightenment values: reason over emotion, civic duty over personal feeling, public virtue over private sensation. David chose the austere visual language precisely because it matched the ideological content, making the painting an explicit political argument for republican values on the eve of the French Revolution."
-
-- question: "A student claims: 'Romanticism was primarily a reaction against Baroque excess, replacing its melodrama with sentiment and emotion.' What is most mistaken about this interpretation?"
-  type: multiple-choice
-  options:
-    - "Romanticism actually preceded the Baroque, not the other way around"
-    - "The Baroque was not dramatic — it was restrained and geometric"
-    - "Romanticism reacted against Enlightenment rationalism, not Baroque drama; and it is not inherently sentimental — at its most serious it confronts chaos, death, and the limits of reason"
-    - "Romanticism had no philosophical content — it was purely an aesthetic movement"
+    - "How very rich the family is"
+    - "How lonely man is in nature"
+    - "That duty is clear and firm"
+    - "That the painter was in a hurry"
   answer: 2
-  explanation: "Romanticism's true antagonist was the Enlightenment faith in reason, not the Baroque. Romanticism emerged alongside Neoclassicism, in direct philosophical opposition to it. And Romanticism is emphatically not sentimental in its serious forms: Géricault's Raft of the Medusa depicts dying shipwreck survivors; Goya's Black Paintings confront violence and madness. The sublime involves terror as much as beauty. Sentimentality is a vulgarization of Romantic ideas, not their core."
+  explanation: "The build says it: straight lines, a bare wall and one gesture. Nothing shows wealth or nature, and such order takes long planning."
 
-- question: "Neoclassicism and Romanticism are primarily stylistic preferences — one favoring ancient forms, the other favoring dramatic nature — rather than opposing philosophical positions."
+- question: "Which fact does not help to tell Neoclassicism from Romanticism?"
+  type: multiple-choice
+  options:
+    - "The canvas of the picture is six meters wide."
+    - "A man stands alone before endless fog."
+    - "The outlines are as firm as on a Greek vase."
+    - "Ship and waves melt into one great whirl."
+  answer: 0
+  explanation: "Both kinds of painters worked on huge canvases. Fog and whirl point to Romanticism, and the firm outline to Neoclassicism."
+
+- question: "Romanticism began only after Neoclassicism had ended."
   type: true-false
   answer: false
-  explanation: "This is exactly the misconception the topic warns against. The stylistic choices are expressions of opposing worldviews: Neoclassicism embeds Enlightenment rationalism (reason, civic virtue, order) in its formal restraint; Romanticism embeds anti-rationalist convictions (emotion, individual genius, the irrational sublime) in its turbulent compositions. The style is the philosophy made visible. Treating them as mere aesthetic preferences strips away their meaning."
+  explanation: "Fuseli painted his nightmare in 1781, a few years before David’s Oath. For decades both kinds were made at the same time."
 
-- question: "Goya's career arc — from elegant court portraits to the nightmare imagery of the Black Paintings — illustrates the broader cultural crisis of faith in Enlightenment reason."
+- question: "A picture that was ordered for a king can later be read as a picture against kings."
   type: true-false
   answer: true
-  explanation: "Goya's trajectory is often cited as a cultural biography of the Romantic crisis. His early court work was fully within the rational, decorative traditions of the eighteenth century. But his late Disasters of War and Black Paintings plunge into violence, madness, and the collapse of order. This arc mirrors the broader disillusionment: the French Revolution's promise of rational governance gave way to the Terror and the Napoleonic Wars, undermining the Enlightenment belief that reason could govern human affairs."
+  explanation: "So it went with the Oath of the Horatii. The lines stayed, and the times changed."
 
-- question: "What does the concept of 'the sublime' reveal about how Romantic artists understood the relationship between human beings and nature?"
+- question: "What does “sublime” mean? Give an example of your own and say why a pretty flower is not one."
   type: short-answer
-  answer: "The sublime describes an encounter with overwhelming natural magnitude — towering mountains, raging seas, vast skies — that simultaneously terrifies and exalts. Romantics saw nature not as a backdrop for human action but as a force that exposes human smallness. Paradoxically, the capacity to feel and be awed by that smallness was itself a sign of human grandeur. Nature in Romantic art is not decorative but confrontational — it strips away illusions of human control and forces an encounter with what lies beyond reason."
-  explanation: "This concept distinguishes Romantic landscape painting from mere scenery. Friedrich's lone figures before fog-covered mountains aren't enjoying a view — they are confronting their own finitude. Turner's dissolved ships in storms aren't depicting weather — they are erasing the boundary between human and natural forces. The sublime is the philosophical engine driving this formal strategy."
+  answer: "Something so huge or powerful that it frightens and lifts you at once. Examples are a storm at sea or a starry sky. A flower may please, but it does not make you feel small."
+  explanation: "Both parts are needed: some fear and some joy. Friedrich and Turner looked for it in fog, mountains and storms."
 ```
 
 ## Explainer
 
-If you have studied the Baroque, you know that seventeenth-century art reveled in theatrical drama — swirling compositions, intense chiaroscuro, and emotional spectacle designed to overwhelm the viewer. **Neoclassicism** arose in the mid-eighteenth century as a deliberate correction to that excess. Inspired by the archaeological rediscovery of Pompeii and Herculaneum and fueled by Enlightenment ideals of reason, civic duty, and moral clarity, Neoclassical artists returned to the forms of ancient Greece and Rome. Clean contours replaced Baroque turbulence. Balanced, frieze-like compositions replaced diagonal dynamism. Subjects shifted from saints in ecstasy to republican heroes making sacrifices for the state. Jacques-Louis David's *Oath of the Horatii* (1784) is the movement's manifesto: three brothers swear on swords held by their father, their bodies rigid with resolve, the composition as geometrically precise as a theorem. The painting was explicitly political — it called French citizens to republican virtue on the eve of revolution.
+A storm is coming. One friend makes a list, and the other runs out to watch. Around 1800, art had both friends.
 
-**Romanticism** emerged not as Neoclassicism's successor but as its philosophical antagonist, and for several decades the two coexisted in direct tension. Where Neoclassicism trusted reason, Romanticism trusted feeling. Where Neoclassicism celebrated civic order, Romanticism celebrated the untamed individual. Where Neoclassical paintings are structured like arguments — clear, controlled, persuasive — Romantic paintings are structured like storms: vast, turbulent, and designed to provoke awe rather than rational agreement. Géricault's *Raft of the Medusa* (1819) depicts shipwreck survivors in a heaving pyramid of desperation and death. The subject is not ancient virtue but modern catastrophe; the emotional register is not duty but terror and hope against hopelessness.
+Neoclassicism began around 1760. People were tired of playful and crowded art, so they looked to ancient Greece and Rome. The buried Roman town of Pompeii was being dug up. A scholar, Winckelmann, praised “noble simplicity and calm grandeur.” Its signs are firm outlines, bare walls, calm and duty.
 
-The concept of **the sublime** is central to understanding Romantic art. Drawing on Edmund Burke and later Kant, the sublime describes an experience of overwhelming magnitude — towering mountains, raging seas, infinite skies — that simultaneously terrifies and exalts. Romantic landscape painters like Caspar David Friedrich and J.M.W. Turner made the sublime their primary subject. Friedrich's lone figures stand dwarfed before fog-covered mountains, confronting nature's indifference. Turner dissolved ships and storms into near-abstract veils of light and color. In both cases, nature is not a backdrop for human action but a force that exposes human smallness — and paradoxically, the grandeur of the human capacity to feel that smallness.
+Romanticism began in the late 1700s. Trust in reason alone had suffered from terror and war. Its signs are storm, night, ruin, the single person and strong light and dark. It loved the sublime, something so huge that it frightens and lifts you at once.
 
-Francisco Goya is the figure who makes the Neoclassical-Romantic divide impossible to draw cleanly. He began as a court painter producing elegant portraits and tapestry designs fully within the rational, decorative traditions of the late eighteenth century. But his late works — the *Disasters of War* etchings, the *Black Paintings* on the walls of his own house — plunge into nightmare, violence, and the collapse of reason itself. *Saturn Devouring His Son* is not sublime in Burke's sense; it is horror without redemption. Goya's trajectory from Enlightenment confidence to Romantic despair traces the broader cultural crisis of his era: the French Revolution's promise of reason gave way to the Terror, the Napoleonic Wars, and a growing suspicion that human nature might not be governable by rational principles at all. Understanding Neoclassicism and Romanticism together means grasping this fundamental tension — between reason and emotion, order and wildness, civic duty and individual vision — that continues to structure debates about art's purpose.
+Compare two huge paintings. First, David’s Oath of the Horatii, from 1784 to 1785. Three brothers swear to fight for Rome. You see three arches, three groups, straight arms and even light. The picture wants you to see clearly what duty is.
+
+Second, Géricault’s Raft of the Medusa, from 1819. In 1816, 147 people were left on a raft, and 15 lived. Bodies climb a slope from the dead to a man who waves a cloth. The sky is dark. The picture wants you to feel despair and hope.
+
+Third, what do both share? Size, politics and strong bodies, so these do not decide. Fourth, what decides is line, light and build, the way the parts are arranged.
+
+A meaning can move. The king’s office had ordered the Oath. Later people read it as a call for a republic, a state without a king.
+
+Some artists do not fit. Goya began with cheerful scenes for the court and later painted an execution by lantern light. Marie-Guillemine Benoist painted Madeleine, a Black woman, in 1800 with the calm of an ancient queen. Slavery in France had ended in 1794 and came back in 1802.
+
+Both ways live on, in parliament buildings with columns and in films with storms.

@@ -1,0 +1,193 @@
+{
+ "title": "Mannerism",
+ "intro": "You are learning why some painters and builders after 1520 bent the rules on purpose, and how to tell.",
+ "errors": {
+  "body": {
+   "means": "You may be looking at people first.",
+   "next": "Ask: which expectation is bent, about a body, a space, a building or none?"
+  },
+  "space": {
+   "means": "You may take any odd picture for one with a puzzling space.",
+   "next": "Ask: could you walk about in this scene?"
+  },
+  "build": {
+   "means": "You may have overlooked that this is about a painting.",
+   "next": "Look for columns, stones and stairs."
+  },
+  "calm": {
+   "means": "You may not know the rule yet.",
+   "next": "Ask what you would expect here, and why."
+  },
+  "skill": {
+   "means": "You may think that right means lifelike.",
+   "next": "Look for a work by the same hand that keeps the rule."
+  },
+  "cause": {
+   "means": "You may be taking “before” for “because”.",
+   "next": "Check the dates first, then ask what else could explain it."
+  },
+  "value": {
+   "means": "You may see history as rise and fall.",
+   "next": "Say what each style wanted."
+  },
+  "word": {
+   "means": "You may hear “good manners” or “bad manners” in the word.",
+   "next": "Remember that “maniera” is Italian for style."
+  }
+ },
+ "tasks": {
+  "which-expectation-is-bent": {
+   "title": "Which rule is bent?",
+   "about": "This checks that you can name the expectation that a work bends."
+  },
+  "why-so-strange": {
+   "title": "Why so strange?",
+   "about": "This checks that you can test explanations with dates and finds."
+  },
+  "break-one-rule": {
+   "title": "Break one rule",
+   "materials": "Two sheets of paper, pencil, ruler",
+   "setup": "Your orderly picture:\n{t}",
+   "say": "Draw it neatly first, with every rule kept. Write down three rules that a viewer expects here. Draw it again and break exactly one. Ideas: {h}\nKeep everything else neater than before. Show it to a partner without a word. Do they think slip or joke? Alone, look at it tomorrow with fresh eyes. Say in two sentences which rule you broke and what the break does.",
+   "watch": [
+    {
+     "see": "If your viewer thinks it is a slip:",
+     "means": "The break is too small, or the rest is not neat.",
+     "next": "Make the break clearer or the rest cleaner."
+    },
+    {
+     "see": "If five things are broken:",
+     "means": "No rule is left to be seen.",
+     "next": "Go back to one."
+    },
+    {
+     "see": "If your break is funny but says nothing:",
+     "means": "That is allowed, since wit was one of the aims.",
+     "next": "Try a second version that feels uneasy instead."
+    }
+   ]
+  },
+  "shock-or-style": {
+   "title": "Shock or style?",
+   "materials": "Paper and pencil",
+   "setup": "An explanation for the strange pictures after 1520:\n“{a}”",
+   "say": "Say in your own words how this would explain long necks and puzzling spaces. What supports it: {x}. What speaks against it: {y}. Look for one more fact on each side, such as a date on a museum page. Could two explanations be true together? For which works? Write three sentences: what you think, why, and what would change your mind.",
+   "watch": [
+    {
+     "see": "If you only tell the explanation again:",
+     "means": "Telling is not testing.",
+     "next": "Ask what you should find if it were true."
+    },
+    {
+     "see": "If one date decides everything:",
+     "means": "A date can rule out a cause for one work, not for all.",
+     "next": "Say for which work it counts."
+    },
+    {
+     "see": "If you end with “it was both”:",
+     "means": "That is fine, if you can say which part explains what.",
+     "next": "Give one work for each."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "bent": "Which expectation is bent here, if any? Tap one. Then tap the check mark.",
+  "bent.f": "Limbs, necks or poses go beyond what bodies do.",
+  "bent.r": "The place, the light or the color does not add up.",
+  "bent.b": "A part seems to slip, float or do nothing.",
+  "bent.n": "All parts fit what a viewer expects.",
+  "bent.w1": "The painting is even named after this neck.",
+  "bent.w2": "Grace counts more than use.",
+  "bent.w3": "Such a turning pose is called a serpent figure.",
+  "bent.w4": "The size was chosen for the long curve of the group.",
+  "bent.w5": "The length makes the figure light.",
+  "bent.w6": "Weight seems to be gone.",
+  "bent.w7": "El Greco is known for such flame-like figures.",
+  "bent.w8": "The line of the arm was more important than its bones.",
+  "bent.w9": "Without a ground between them we cannot tell far from small.",
+  "bent.w10": "The place is missing, so they seem to float.",
+  "bent.w11": "The color does not come from the light of the scene.",
+  "bent.w12": "The space breaks off before it makes sense.",
+  "bent.w13": "The usual quiet front view of the scene is given up.",
+  "bent.w14": "No single lamp or sun could do this.",
+  "bent.w15": "We expect it large and in the middle.",
+  "bent.w16": "The painted space is a puzzle.",
+  "bent.w17": "The stones hang firmly. They only play at falling, as in the Palazzo del Te.",
+  "bent.w18": "We expect columns in front of a wall, where they seem to carry.",
+  "bent.w19": "We expect a stair to serve the hall. Here the stair rules it.",
+  "bent.w20": "The part that says support does not support.",
+  "bent.w21": "A keystone should be the quiet end of the arch.",
+  "bent.w22": "Rough and fine are mixed where one kind is expected.",
+  "bent.w23": "The rule is close enough to be seen and then missed.",
+  "bent.w24": "A house should stand upright. This one makes you dizzy on purpose.",
+  "bent.w25": "Raphael liked this quiet order.",
+  "bent.w26": "The groups keep the balance to the left and to the right.",
+  "bent.w27": "The space is clear and leads the eye to him.",
+  "bent.w28": "Each part does what it seems to do.",
+  "bent.w29": "One source explains all shadows.",
+  "bent.w30": "Pose, body and distance fit together.",
+  "bent.w31": "Left and right mirror each other, as one expects.",
+  "bent.w32": "You could walk about between them.",
+  "why.i1": "What do the drawings prove?",
+  "why.i1.why": "One case of the usual way is enough to show that the long necks were chosen.",
+  "why.i2": "Can the plunder explain this painting?",
+  "why.i2.why": "A cause has to come before its effect.",
+  "why.i3": "What does this do to the sentence “Mannerism was born from the shock of 1527”?",
+  "why.i3.why": "The new way was there about twelve years before the shock.",
+  "why.i4": "What do you need before you say “the war changed the style”?",
+  "why.i4.why": "Letters, orders or many like cases could show a link. Two things in one year can be chance.",
+  "why.i5": "Which picture of the artists does this suggest?",
+  "why.i5.why": "In this view the works were made for lovers of elegance and difficulty.",
+  "why.i6": "What stands behind this word?",
+  "why.i6.why": "Decline says that the goal was to stay like Raphael. Others had a new goal.",
+  "why.i7": "What did the word Mannerism say when critics used it later as a reproach?",
+  "why.i7.why": "The same word can praise in one century and blame in another.",
+  "why.i8": "What is most likely?",
+  "why.i8.why": "Artists of the 1500s spoke of maniera. The name for the whole style is a later one.",
+  "why.i9": "What must you know to get the joke?",
+  "why.i9.why": "Only a rule that you know can be broken for you.",
+  "why.i10": "What will the visitor perhaps think?",
+  "why.i10.why": "Without the rule the wit looks like damage.",
+  "why.i11": "What must we be careful with?",
+  "why.i11.why": "The foot is the start of a second saint, Francis. The painter had time for this one foot only.",
+  "why.i12": "What speaks against it?",
+  "why.i12.why": "If all his figures are long, it is his style and not one person's body.",
+  "why.i13": "What helps a style to spread so fast?",
+  "why.i13.why": "A sheet can be sent by post, and rulers wanted what was new.",
+  "why.i14": "What does he share with the builders of slipped stones?",
+  "why.i14.why": "It is by Arcimboldo. You see a face and then a basket, and you smile.",
+  "why.i15": "Which sentence does this disprove?",
+  "why.i15.why": "One case disproves none. Few remains true.",
+  "why.i16": "Which question should come first?",
+  "why.i16.why": "A crooked door can be a slip or a joke. The aim decides.",
+  "why.i17": "How does the public know that it was on purpose?",
+  "why.i17.why": "Skill shown before makes the break look chosen.",
+  "why.i18": "What is missing?",
+  "why.i18.why": "Without the rule kept elsewhere, nobody can see a choice.",
+  "why.i19": "What does the stretching do?",
+  "why.i19.why": "Bending the body can say something that a correct body does not.",
+  "why.i20": "How many steps does this thought jump over?",
+  "why.i20.why": "Ugly is your taste, and a picture does not simply show the mood of its maker.",
+  "why.i21": "What are the rounded corners for?",
+  "why.i21.why": "Without edges the painted fall surrounds you. The room is in the Palazzo del Te.",
+  "why.i22": "What does the empty space do?",
+  "why.i22.why": "Without cross and landscape only hands, faces and color are left.",
+  "why.i23": "What was he probably tired of?",
+  "why.i23.why": "Taste swings. After much play, plain nature seemed new.",
+  "why.i24": "What do we learn?",
+  "why.i24.why": "A form can surprise the eye and still solve a problem.",
+  "why.i25": "How should you read the line?",
+  "why.i25.why": "A period name covers much and not everything.",
+  "why.i26": "Which sentence stays with the facts?",
+  "why.i26.why": "The list gives dates and looks. Worse and better are added.",
+  "why.i27": "What might the buyer have liked?",
+  "why.i27.why": "Distance was part of good form at court.",
+  "why.i28": "What does it mean?",
+  "why.i28.why": "Irrational is said of the space, not of the person.",
+  "why.i29": "What could a third label say?",
+  "why.i29.why": "It tells the reader that a debate goes on, and that both have reasons.",
+  "why.i30": "What is this closest to?",
+  "why.i30.why": "Real people are mostly seven to eight heads tall. The extra length makes heroes look grand."
+ }
+}

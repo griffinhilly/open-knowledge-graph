@@ -1,0 +1,197 @@
+{
+ "title": "Painting with brush and roller",
+ "intro": "You are learning how brush and roller spread paint evenly, and what causes common marks. You practice with washable paint on cardboard; walls, ladders and oil-based paint are for grown-ups.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "what-made-this-mark": {
+   "title": "What made this mark?",
+   "about": "This checks that you can name the cause of a mark in paint."
+  },
+  "painters-plan": {
+   "title": "Check the painting plan",
+   "about": "This checks that you can judge choices a painter makes."
+  },
+  "strokes-in-order": {
+   "title": "Strokes in order",
+   "about": "This checks that you know the order of painting and cleaning up."
+  },
+  "cardboard-test-lab": {
+   "title": "Run a cardboard test",
+   "materials": "Two equal pieces of cardboard, sealed the day before with one coat of the same paint.\nWashable paint, a brush and a small foam roller.\nNewspaper, a watch and a flashlight.",
+   "setup": "Your question: {q}\nCard A: {a}\nCard B: {b}\nEverything else stays the same.",
+   "say": "Write down first what you expect.\nMake both cards, and let them dry standing up.\nLook with a flashlight from the side.\nWrite a report in three lines: what you changed, what you saw and what you still do not know.\nCompare:\n{k}\nThen write one sentence of advice for somebody who paints a room next week.",
+   "watch": [
+    {
+     "see": "If both cards look the same:",
+     "means": "That is a result too.",
+     "next": "Change the one thing more strongly and test again."
+    },
+    {
+     "see": "If you changed two things at once:",
+     "means": "Nobody can tell which one made the difference.",
+     "next": "Make a third card that changes only one."
+    },
+    {
+     "see": "If your report says “better”:",
+     "means": "The word hides what you saw.",
+     "next": "Write what is there: a line, a run, a dot, a gap."
+    },
+    {
+     "see": "If the paint soaks in or the card bends:",
+     "means": "The card was not sealed or is too thin.",
+     "next": "Seal both sides and let them dry flat."
+    }
+   ],
+   "safety": "Washable paint only, newspaper under the cards, old clothes, and wash your hands after. Cards only: no wall, no ladder and no oil-based paint. Use a flashlight, since a hot lamp can set paper on fire.",
+   "values": {
+    "does waiting change the seam?": "Does waiting change the seam?",
+    "does more paint cover better?": "Does more paint cover better?",
+    "does the tool leave its own pattern?": "Does the tool leave its own pattern?",
+    "does the brush load matter?": "Does the brush load matter?",
+    "roll the second strip right after the first": "Roll the second strip right after the first.",
+    "wait 30 minutes before the second strip": "Wait 30 minutes before the second strip.",
+    "two thin coats, the second when the first is dry": "Two thin coats, the second when the first is dry.",
+    "one thick coat": "One thick coat.",
+    "a small foam roller": "Use a small foam roller.",
+    "a brush": "Use a brush.",
+    "dip a third of the bristles and tap": "Dip a third of the bristles and tap.",
+    "dip all the bristles and do not tap": "Dip all the bristles and do not tap.",
+    "B often shows a line where the strips overlap. If it does not, your paint dries slowly or your room is cool: try a longer wait": "Card B often shows a line where the strips overlap.\nIf it does not, your paint dries slowly or your room is cool. Try a longer wait.",
+    "B often runs or wrinkles when the card stands up. A usually covers more evenly": "Card B often runs or wrinkles when it stands up.\nCard A usually covers more evenly.",
+    "A leaves fine dots, B leaves lines. Neither is wrong: a door and a brick wall want different patterns": "Card A gets fine dots, and card B gets lines.\nNeither is wrong: a door and a brick wall want different patterns.",
+    "B often drips at the start and runs dry at the end. A gives a more even stripe": "Card B often drips at the start and runs dry at the end.\nCard A gives a more even stripe."
+   }
+  }
+ },
+ "lines": {
+  "mark": "A mark in dry paint, or a moment at work. What is behind it? Tap one. Then tap the check mark.",
+  "mark.m": "More paint lies there than the surface can hold.",
+  "mark.d": "Fresh paint went over paint that was no longer wet.",
+  "mark.t": "The tool does not fit the paint or the surface.",
+  "mark.w1": "Paint that is too heavy slides before it can dry.",
+  "mark.w2": "The film was so thick that its own weight pulled it down.",
+  "mark.w3": "An overloaded roller throws off what it cannot hold.",
+  "mark.w4": "The skin dried first, and the wet paint below pulled it into folds.",
+  "mark.w5": "Extra paint is squeezed out at the ends of the cover.",
+  "mark.w6": "The brush was dipped far too deep.",
+  "mark.w7": "A thick layer dries on top long before it dries inside.",
+  "mark.w8": "Paint gathers at the lowest edge when there is too much of it.",
+  "mark.w9": "A third of the bristles is enough.",
+  "mark.w10": "The thick coat pooled in the hollows.",
+  "mark.w11": "The overlap has one layer more than the rest.",
+  "mark.w12": "The edge dried during the call.",
+  "mark.w13": "The rolled paint could not blend with dry brushed paint.",
+  "mark.w14": "Heat dried each edge within minutes.",
+  "mark.w15": "Half-dry paint sticks to the brush and pulls loose.",
+  "mark.w16": "Moving air dried the edge before the next pass.",
+  "mark.w17": "Cutting in one wall at a time keeps the seam wet.",
+  "mark.w18": "The paint around it had started to set.",
+  "mark.w19": "One of the two edges had dried when they met.",
+  "mark.w20": "The morning's edge was long dry.",
+  "mark.w21": "Natural bristles soak up water and lose their spring.",
+  "mark.w22": "A short nap cannot reach into the hollows.",
+  "mark.w23": "Long nap leaves a bumpy texture on a smooth surface.",
+  "mark.w24": "Narrow parts need a small brush.",
+  "mark.w25": "A large flat surface is a job for a roller.",
+  "mark.w26": "A cheap brush sheds, and smooth surfaces show it.",
+  "mark.w27": "Coarse bristles draw lines in a fine finish.",
+  "mark.w28": "This cover does not hold its fibers.",
+  "mark.w29": "A clean line needs firm bristles with an even tip.",
+  "mark.w30": "Dried paint has ruined the bristles.",
+  "plan.i1": "Where is a better place to stop? Tap one. Then tap the check mark.",
+  "plan.i1.why": "A corner hides the seam between two days.",
+  "plan.i2": "What goes wrong? Tap one. Then tap the check mark.",
+  "plan.i2.why": "The load drips, and dried paint in the metal band spreads the bristles.",
+  "plan.i3": "What will show? Tap one. Then tap the check mark.",
+  "plan.i3.why": "The brushed edge is dry and cannot blend.",
+  "plan.i4": "Which brush, and why? Tap one. Then tap the check mark.",
+  "plan.i4.why": "Natural bristles swell and go limp in water-based paint.",
+  "plan.i5": "Which one fits? Tap one. Then tap the check mark.",
+  "plan.i5.why": "A short nap leaves little texture on a smooth wall.",
+  "plan.i6": "What does a longer nap do here? Tap one. Then tap the check mark.",
+  "plan.i6.why": "Rough surfaces need more nap, and they also use more paint.",
+  "plan.i7": "Why are two still quicker in the end? Tap one. Then tap the check mark.",
+  "plan.i7.why": "A sagging coat has to dry, be smoothed and be painted again.",
+  "plan.i8": "What is the cause? Tap one. Then tap the check mark.",
+  "plan.i8.why": "The load is used up, and pressure does not replace paint.",
+  "plan.i9": "What is the real point? Tap one. Then tap the check mark.",
+  "plan.i9.why": "Any path that spreads the paint and is evened out while wet will do.",
+  "plan.i10": "What is likely? Tap one. Then tap the check mark.",
+  "plan.i10.why": "Many water-based paints have begun to set by then; the can gives the time.",
+  "plan.i11": "What helps most? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Sun dries the edge too quickly.",
+  "plan.i12": "What makes the test fairer? Tap one. Then tap the check mark.",
+  "plan.i12.why": "Bare cardboard drinks paint, a primed wall does not.",
+  "plan.i13": "When does the next coat go on? Tap one. Then tap the check mark.",
+  "plan.i13.why": "Dry to the touch is not the same as ready for another coat.",
+  "plan.i14": "Why does this work well? Tap one. Then tap the check mark.",
+  "plan.i14.why": "Wet meets wet, so the seam disappears.",
+  "plan.i15": "What is the drawback? Tap one. Then tap the check mark.",
+  "plan.i15.why": "Tapping takes off drips and leaves the load inside.",
+  "plan.i16": "What do you say? Tap one. Then tap the check mark.",
+  "plan.i16.why": "No ladder and no chair for children. A grown-up can use a long pole from the floor.",
+  "plan.i17": "What is the danger? Tap one. Then tap the check mark.",
+  "plan.i17.why": "Oily cloths heat up as they dry. Under water in a closed metal can, they cannot burn.",
+  "plan.i18": "What happens without stirring? Tap one. Then tap the check mark.",
+  "plan.i18.why": "Pigment settles at the bottom.",
+  "plan.i19": "What does a careful painter do? Tap one. Then tap the check mark.",
+  "plan.i19.why": "Small differences vanish when the cans are mixed.",
+  "plan.i20": "What does it do in the morning? Tap one. Then tap the check mark.",
+  "plan.i20.why": "Dried paint on the cover presses into the wet film.",
+  "plan.i21": "What is wrong with this test? Tap one. Then tap the check mark.",
+  "plan.i21.why": "Card color and thickness changed together; change one thing only.",
+  "plan.i22": "Which last step was missing? Tap one. Then tap the check mark.",
+  "plan.i22.why": "Light strokes in one direction level the film while it is wet.",
+  "plan.i23": "What do you do? Tap one. Then tap the check mark.",
+  "plan.i23.why": "The word means that the vapor can burn; that can is not for you.",
+  "plan.i24": "What must be known before any work? Tap one. Then tap the check mark.",
+  "plan.i24.why": "In a home from before 1978, or of unknown age, nobody scrapes or sands before a test.",
+  "order1": "A grown-up paints one wall with brush and roller. Tap them in order. Then tap the check mark.",
+  "order1.why": "The edges are brushed just before the field, and the field is evened out while all of it is wet.",
+  "order2": "One good stroke with a brush. Tap them in order. Then tap the check mark.",
+  "order2.why": "The load is spread before the stroke is smoothed, and the tip leaves the surface gently.",
+  "order3": "Clean-up after water-based paint. Tap them in order. Then tap the check mark.",
+  "order3.why": "The paint that can still be used goes back before water touches the tools."
+ }
+}

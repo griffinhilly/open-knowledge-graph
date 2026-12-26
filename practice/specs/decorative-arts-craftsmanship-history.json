@@ -1,0 +1,904 @@
+{
+ "topic": "decorative-arts-craftsmanship-history",
+ "learner": "self",
+ "understand": {
+  "what": "decorative arts: things made to be used and to be looked at: pots, cloth, furniture, metalwork, glass, lacquer",
+  "line": "the sharp line between fine art and craft was drawn mostly in Europe after the Renaissance; much of the world never drew it; in medieval Europe goldwork and ivory stood above wall painting",
+  "knowledge": "a maker knows material, heat, time and form; much of it is in the hands and was never written down, so book-based history overlooked it",
+  "three": "three questions for any object: how was it made? what was it for? how was it ranked, and by whom?",
+  "judge": "the line is made by people; that does not mean that all objects are equally good: you can still judge the work, by standards that fit it",
+  "names": "many makers were not recorded; some signed: Maqsud of Kashan, Dave the potter, Maria Martinez"
+ },
+ "can": {
+  "three": {
+   "claim": "recognize",
+   "does": "tells apart how a thing is made, what it is for and how it is ranked"
+  },
+  "argue": {
+   "claim": "explain",
+   "does": "finds the weak step in an argument about art and craft, and what a case shows"
+  },
+  "read": {
+   "claim": "transfer",
+   "does": "reads a thing from home as closely as a painting"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "writes a museum label that gives the maker their due"
+  }
+ },
+ "errors": {
+  "takes-use-for-making": {
+   "looks": "mixes up what a thing does and how it is made",
+   "suggests": "both speak about the thing itself",
+   "next": "ask: does the sentence tell of the workshop or of the day it is used?"
+  },
+  "takes-rank-for-fact": {
+   "looks": "takes a judgment by people for a property of the thing",
+   "suggests": "a price or a room in a museum looks like a fact about quality",
+   "next": "ask: would the object itself change if people thought otherwise?"
+  },
+  "overlooks-the-rank": {
+   "looks": "does not see that somebody ranks here",
+   "suggests": "the sentence sounds neutral",
+   "next": "look for a price, a prize, a place in a museum or a word such as only"
+  },
+  "trusts-the-old-ranking": {
+   "looks": "takes the ranking of the academies for the order of quality",
+   "suggests": "the ranking is old and still stands in many museums",
+   "next": "who made the ranking, and what did they gain by it?"
+  },
+  "all-is-equal": {
+   "looks": "concludes that nothing can be judged any more",
+   "suggests": "goes one step too far",
+   "next": "the line between groups falls; good and poor work remain inside each group"
+  },
+  "goes-beyond-the-case": {
+   "looks": "says more than the case shows",
+   "suggests": "one case seldom proves a rule for all",
+   "next": "underline the words that the case really gives you"
+  },
+  "misses-the-knowledge": {
+   "looks": "takes handwork for simple work",
+   "suggests": "what is not written down is easily overlooked",
+   "next": "list what can go wrong at each step"
+  }
+ },
+ "tasks": [
+  {
+   "id": "made-used-or-ranked",
+   "can": "three",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "three",
+    "groups": {
+     "make": "How was it made?",
+     "use": "What was it for?",
+     "rank": "How was it ranked?"
+    },
+    "items": [
+     {
+      "t": "A little iron in the glaze turns gray-green in a kiln that gets hardly any air.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "About 26 million knots went into the great carpet from Ardabil.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Sap from the lacquer tree is refined for months before the first coat.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Gold powder is sprinkled on the wet lacquer and then covered with another coat.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The fire is smothered with powdered dung, and the pot comes out black.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The Korean potter cuts a crane into half-dry clay and fills the lines with white.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Julian painted with thin clay, which stays dull on the polished pot.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The seams run crooked because the cloth came from worn-out work trousers.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Too much iron, and the glaze goes olive or black.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "One weaver ties while another reads out the pattern, row by row.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A single jar held 40 gallons, thrown and built up by hand.",
+      "g": "make",
+      "e": {
+       "use": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Quilts kept families warm in houses without heating.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Salted meat was stored in the big stoneware jars.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The carpet lay in a shrine, under the feet of visitors who came to pray.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Tea tastes no different, but the thick bowl does not burn your fingers.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A chest went along on journeys and served as a seat at the inn.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "On feast days the silver cup went round the table from guest to guest.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Tiles kept damp and smoke off the kitchen wall.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The cloth was wrapped round the baby and tied on the mother’s back.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A tapestry in a stone hall held back the draft.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Travelers hung the small lacquer box from the belt, with medicine inside.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The bell called the village when a child was lost.",
+      "g": "use",
+      "e": {
+       "make": "takes-use-for-making",
+       "rank": "takes-rank-for-fact"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In the museum the paintings have the main floor, the pots the basement.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The academy taught painting and sculpture; weaving was left to the trades.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Writers praised the painter by name and called the weaver a pair of hands.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The jar was sold in 2021 for more than a million dollars.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "In the Middle Ages work in gold and ivory stood above wall painting.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A newspaper counted the quilts among the great works of modern art in America.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The teacher says a chair can never be as great as a statue.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Collectors fought over the bowls, while the potter’s name was forgotten.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The prize is open to painters only.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Guests at court looked first at the tapestries: they had cost more than the paintings.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "“Women’s work,” said the catalog, and gave the lace a single line.",
+      "g": "rank",
+      "e": {
+       "make": "overlooks-the-rank",
+       "use": "overlooks-the-rank"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-weak-step",
+   "can": "argue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "argue",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“This bowl is useful. Art has no use. So the bowl cannot be art.”",
+      "a": "“Art has no use” is only claimed.",
+      "no": {
+       "It never says how old the bowl is or where it was made.": "goes-beyond-the-case",
+       "A bowl is not really a useful thing.": "takes-use-for-making"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The museum shows paintings on the main floor. So paintings are better than pots.”",
+      "a": "The room shows what the museum thinks.",
+      "no": {
+       "Pots are always better than paintings, on any floor.": "goes-beyond-the-case",
+       "The main floor has the worst light of all.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“The line between art and craft was drawn by people. So every pot is as good as every other.”",
+      "a": "From “no fixed line” it jumps to “no quality”.",
+      "no": {
+       "The line was drawn by nature, so people cannot change it.": "trusts-the-old-ranking",
+       "Nobody has ever compared two pots.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“No book explains how the glaze was made. So it must have been easy.”",
+      "a": "Skill can live in the hands, without a book.",
+      "no": {
+       "Books about glaze are always wrong, so none is needed.": "goes-beyond-the-case",
+       "Glaze needs no heat, so it was easy.": "misses-the-knowledge"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“The weaver’s name is missing. So the weaver was not important.”",
+      "a": "It may be that nobody wrote the name down.",
+      "no": {
+       "Weavers in those days were not allowed to have names.": "goes-beyond-the-case",
+       "A thing without a name on it cannot be very old.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In the carpet from Ardabil these words are woven: “The work of a servant of the court, Maqsud of Kashan.” Then comes the year.",
+      "a": "We have a name and a date to work with.",
+      "no": {
+       "It proves that he tied all 26 million knots himself.": "goes-beyond-the-case",
+       "It turns the carpet into a painting.": "trusts-the-old-ranking"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Dave was an enslaved potter in South Carolina. The law forbade teaching enslaved people to write. He wrote his name and short poems on his jars.",
+      "a": "They showed openly that he could read and write.",
+      "no": {
+       "They made the jars hold more.": "takes-use-for-making",
+       "They were a secret mark that no buyer of a jar ever saw.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Dave’s jars once stored food on farms. Today museums collect them, and one sold for 1.56 million dollars.",
+      "a": "The same thing can be ranked anew.",
+      "no": {
+       "The jars have become better with age.": "takes-rank-for-fact",
+       "Farm jars were always seen as art.": "trusts-the-old-ranking"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Quilts from Gee’s Bend, Alabama, were made to keep people warm. In 2002 they hung in museums in Houston and New York.",
+      "a": "A thing for use can also be looked at as art.",
+      "no": {
+       "The quilts were made for museums and never really used.": "goes-beyond-the-case",
+       "Everything that keeps somebody warm is a work of art.": "all-is-equal"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two quilt makers from Gee’s Bend went to court in 2007. They said that a dealer had not paid them fairly. The case was closed in 2008.",
+      "a": "Who earns when craft becomes art?",
+      "no": {
+       "Can cotton be washed?": "goes-beyond-the-case",
+       "Are quilts warmer than wool?": "takes-use-for-making"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "William Morris wanted beautiful things for everybody. He made them by hand. In the end mostly people with money bought them.",
+      "a": "Handwork takes time, and time costs money.",
+      "no": {
+       "People with little money do not care for patterns.": "goes-beyond-the-case",
+       "Machines made his cloth too cheap.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In Japan in the 1920s, Yanagi Soetsu collected plain bowls by unknown makers and founded a movement for folk craft.",
+      "a": "Praise of craft had a home in Japan too.",
+      "no": {
+       "Yanagi owned the only plain bowls that were left in Japan.": "goes-beyond-the-case",
+       "Plain bowls have never been made in Europe.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In 1919 a new school opened in Weimar, Germany. Its founder wanted no wall of pride between craftsman and artist.",
+      "a": "Artists and craft workers side by side",
+      "no": {
+       "Painters freed from learning a craft": "trusts-the-old-ranking",
+       "A museum for old furniture": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Around 1400 a goldsmith’s cup could bring more honor and money than a wall painting.",
+      "a": "The order of the arts has not always been the same.",
+      "no": {
+       "Gold makes every cup a good one.": "takes-rank-for-fact",
+       "Wall paintings had not yet been invented at that time.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Guilds put painters beside other trades. An academy said: we do not work with our hands only, we invent.",
+      "a": "To rise above the trades",
+      "no": {
+       "To sell more pots": "goes-beyond-the-case",
+       "To paint without any training": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The potter looks at the color of the fire, listens, and says: “Now shut the air.” She cannot say how she knows.",
+      "a": "Knowledge held in eye and hand",
+      "no": {
+       "Knowledge from a chemistry book": "misses-the-knowledge",
+       "Luck, since she gives no reason": "misses-the-knowledge"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You are to say whether a chair is good work.",
+      "a": "Does it hold, sit well and look right?",
+      "no": {
+       "Does it tell a story like a painting?": "trusts-the-old-ranking",
+       "Any chair is as good as any other.": "all-is-equal"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“Carpet, Persia, 16th century. Bought by the museum in 1893.”",
+      "a": "Who made it, how, and what it was for",
+      "no": {
+       "What it would cost to clean": "goes-beyond-the-case",
+       "That it is not a painting": "trusts-the-old-ranking"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two great carpets came from Ardabil. A dealer cut up one to mend the other, because one whole carpet sold better.",
+      "a": "Trade can destroy what it sells.",
+      "no": {
+       "The second carpet had been a fake from the start.": "goes-beyond-the-case",
+       "Carpets of that age cannot be mended.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Celadon needs about 1,260 degrees Celsius or more, little air at the right moment and one or two percent of iron.",
+      "a": "Many things must be right at the same time.",
+      "no": {
+       "Green is a difficult color to look at.": "takes-rank-for-fact",
+       "A number of degrees makes a thing art.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "“Marie + Julian” is scratched into a black pot from San Ildefonso Pueblo. She shaped it, he painted it.",
+      "a": "Two people share the work.",
+      "no": {
+       "The pot belonged to two owners.": "takes-use-for-making",
+       "The first name belongs to a factory.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“She is only a weaver, but her colors are bold.”",
+      "a": "It ranks weaving before you see the work.",
+      "no": {
+       "It says that she has no other job besides weaving.": "overlooks-the-rank",
+       "It tells how she made the colors for the cloth.": "takes-use-for-making"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Claim: “Before the academies nobody ranked the arts at all.”",
+      "a": "A medieval text that puts gold above painting",
+      "no": {
+       "A medieval bowl on which no maker has left a name": "goes-beyond-the-case",
+       "A painting that is older than the bowl": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In much Islamic art the finest work went into carpets, tiles, metal and writing, not into framed paintings.",
+      "a": "A hall of paintings alone would miss the best.",
+      "no": {
+       "There was no art without frames.": "trusts-the-old-ranking",
+       "Tiles should be framed and sold as paintings from now on.": "goes-beyond-the-case"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "“This teapot shows less feeling than that portrait, so the potter had less talent.”",
+      "a": "The teapot was not made to show a face.",
+      "no": {
+       "Portraits have no feeling in them either.": "goes-beyond-the-case",
+       "Talent has nothing to do with making things.": "all-is-equal"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A blanket lies on a bed in 1880. In 1980 it hangs on a white wall under a lamp.",
+      "a": "The way of looking changed, not the blanket.",
+      "no": {
+       "The blanket changed, not the way of looking.": "takes-rank-for-fact",
+       "Neither the blanket nor the way of looking changed.": "overlooks-the-rank"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One friend says: “A cup is for drinking.” Another says: “This cup is beautiful.”",
+      "a": "It can be made well for both.",
+      "no": {
+       "It must be one or the other.": "trusts-the-old-ranking",
+       "Then neither of them is right.": "all-is-equal"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A tapestry: one person draws, one dyes, several weave for years, one pays.",
+      "a": "Great work can have many authors.",
+      "no": {
+       "Only the one who paid is the author.": "goes-beyond-the-case",
+       "Work by many hands is never great.": "trusts-the-old-ranking"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "In 2025 the Museum of Fine Arts in Boston gave two jars by Dave, the enslaved potter, back to his descendants. It then bought one of them from the family.",
+      "a": "He had not been free to own or sell his work.",
+      "no": {
+       "The jars had turned out to be fakes.": "goes-beyond-the-case",
+       "Jars do not belong in an art museum.": "trusts-the-old-ranking"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have seen one Navajo blanket, one Persian carpet and one French vase.",
+      "a": "These three show great skill.",
+      "no": {
+       "All blankets, carpets and vases show great skill.": "goes-beyond-the-case",
+       "Skill cannot be seen in things.": "all-is-equal"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-a-thing-like-a-painting",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a mug or a bowl",
+      "f": "the foot: turn it over; is there a ring without glaze?",
+      "o": "it could be all white and straight"
+     },
+     {
+      "t": "a piece of clothing",
+      "f": "the inside: seams, the way the threads cross, a mend",
+      "o": "it could be made with no pattern and no pockets"
+     },
+     {
+      "t": "a wooden chair or stool",
+      "f": "the joints: where two pieces of wood meet",
+      "o": "it could be a plain box to sit on"
+     },
+     {
+      "t": "a basket or a woven mat",
+      "f": "the edge: how do the ends stay in?",
+      "o": "it could be a plastic tub"
+     }
+    ]
+   },
+   "materials": "one thing from home that is whole and safe to touch; paper and pencil",
+   "setup": "choose {t}, clean and empty",
+   "ask": "look for two minutes without writing; then look at the hidden part: {f} | write three lines. Made: which material, which tools, by hand or by machine, and how can you tell? | Used: what does each part do for the person who uses it? | Ranked: where does it stand in your home, what would it cost, who would call it art? | now the choice that nobody had to make: {o}; what did the maker do instead, and what does that add? | draw the one detail that shows the most skill",
+   "watch": [
+    {
+     "see": "writes only that it is pretty",
+     "means": "that is a judgment without a reason",
+     "next": "name one line, one color or one edge that makes it so"
+    },
+    {
+     "see": "cannot tell hand from machine",
+     "means": "often hard; many things are both",
+     "next": "look for small differences between two sides that should be alike"
+    },
+    {
+     "see": "the thing is quite plain",
+     "means": "plain can be a choice",
+     "next": "ask what was left away, and what that is good for"
+    },
+    {
+     "see": "finds a repair",
+     "means": "a repair tells that somebody valued the thing",
+     "next": "write who might have mended it, and why they did not throw it away"
+    }
+   ],
+   "safety": "choose nothing broken, sharp, hot or plugged in"
+  },
+  {
+   "id": "a-label-that-gives-credit",
+   "can": "label",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "“Jar, American, 19th century.”",
+      "x": "made by David Drake, called Dave, an enslaved potter in South Carolina; stoneware with glaze; for storing food; he signed it and wrote a rhyme on it, although the law forbade teaching him to write"
+     },
+     {
+      "o": "“Black pot, Indian, 20th century.”",
+      "x": "made by Maria Martinez and painted by Julian Martinez, San Ildefonso Pueblo, New Mexico; polished clay, smothered fire; dull pattern on shiny black"
+     },
+     {
+      "o": "“Bedcover, Alabama.”",
+      "x": "pieced by a woman of Gee’s Bend from worn work clothes; for warmth in houses without heating; the family has lived there since the days of slavery"
+     },
+     {
+      "o": "“Rug, Persian.”",
+      "x": "for the shrine at Ardabil, 1539 to 1540; signed by Maqsud of Kashan; wool on silk; about 26 million knots, tied by a team over some years"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the old label: {o}. The facts: {x}",
+   "ask": "write a new label of 40 to 60 words | it answers three questions: who made it and how, what was it for, why does it hang here? | put the maker in the first sentence | strike every word that ranks before one has looked: only, simple, primitive | if something is not known, say so plainly | last: what does your label still leave out?",
+   "watch": [
+    {
+     "see": "puts the museum or the collector first",
+     "means": "that is how old labels were written",
+     "next": "begin with the maker’s name and a verb"
+    },
+    {
+     "see": "fills a gap with a guess",
+     "means": "a label is believed",
+     "next": "write: the maker’s name was not recorded"
+    },
+    {
+     "see": "the label is longer than the time people stand there",
+     "means": "visitors read for a few seconds",
+     "next": "keep one fact per question"
+    },
+    {
+     "see": "the text praises a lot",
+     "means": "praise tells little",
+     "next": "swap one word of praise for one thing to look at"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the function of single objects and periods of design": "decorative-and-functional-arts-history",
+  "who paid for the work": "patronage pages",
+  "which object is the best": "not scored: a matter of judgment; card",
+  "lead, clay dust, kilns and dyes in practice": "no task handles them"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Decorative_arts",
+  "https://en.wikipedia.org/wiki/Celadon",
+  "https://en.wikipedia.org/wiki/Ardabil_Carpet",
+  "https://en.wikipedia.org/wiki/David_Drake_(potter)",
+  "https://en.wikipedia.org/wiki/Maria_Martinez",
+  "https://en.wikipedia.org/wiki/Quilts_of_Gee%27s_Bend",
+  "https://en.wikipedia.org/wiki/Arts_and_Crafts_movement",
+  "https://en.wikipedia.org/wiki/Bauhaus",
+  "https://en.wikipedia.org/wiki/Japanese_lacquerware",
+  "https://www.mfa.org/node/157461 (summary only)"
+ ],
+ "lines": {
+  "three": "which of the three questions does the sentence answer?",
+  "three.make": "It tells of material, tool or skill.",
+  "three.use": "It tells what people did with the thing.",
+  "three.rank": "It tells how people valued it: price, place or fame.",
+  "three.r1": "This is what the potter of a celadon bowl must know about heat and air.",
+  "three.r2": "The knots are the work itself, tied one by one.",
+  "three.r3": "It tells what happens to the material in the workshop.",
+  "three.r4": "Each step belongs to a Japanese way of decorating lacquer.",
+  "three.r5": "Cutting off the air changes the color of the clay. Maria Martinez worked this way.",
+  "three.r6": "It describes a technique of the Goryeo time, step by step.",
+  "three.r7": "It explains how dull and shiny black come onto one pot.",
+  "three.r8": "The shape follows from the material that was at hand.",
+  "three.r9": "It names a fault that the potter has to avoid.",
+  "three.r10": "It tells how work is shared at the loom.",
+  "three.r11": "Size is a feat here: so much wet clay easily collapses.",
+  "three.r12": "Warmth is what the quilts of Gee’s Bend were first needed for.",
+  "three.r13": "It tells what went into the jars.",
+  "three.r14": "It names the place and what people did there.",
+  "three.r15": "The point is what the bowl does for the person who holds it.",
+  "three.r16": "Two jobs of one piece of furniture are named.",
+  "three.r17": "It tells of the cup in the hands of the guests.",
+  "three.r18": "The tiles protect the wall: that is a job.",
+  "three.r19": "It shows the cloth at work in daily life.",
+  "three.r20": "It was a picture and a blanket for the wall.",
+  "three.r21": "It says who carried it, where, and for what.",
+  "three.r22": "The sentence is about what the bell was rung for.",
+  "three.r23": "Rooms show what the museum holds to be more important.",
+  "three.r24": "An institution decides what counts as art.",
+  "three.r25": "Name and praise are given to one and refused to the other.",
+  "three.r26": "A price shows what buyers think today. The jar is the same as before.",
+  "three.r27": "It compares the honor of two kinds of work.",
+  "three.r28": "A critic judges, and people see the quilts with other eyes.",
+  "three.r29": "One kind of thing is placed above another.",
+  "three.r30": "The thing is valued, the maker is not.",
+  "three.r31": "The rule decides beforehand who can be honored.",
+  "three.r32": "Cost and attention show what stood higher at that court.",
+  "three.r33": "A label and a short text push the lace down.",
+  "argue.i1": "What is the weak step?",
+  "argue.i1.why": "The whole argument hangs on that sentence. Altarpieces, portraits and statues had uses too.",
+  "argue.i2": "What is the weak step?",
+  "argue.i2.why": "A place in a building is a decision by people. It does not measure the work.",
+  "argue.i3": "What is the weak step?",
+  "argue.i3.why": "You can drop the ranking of whole groups and still see that one pot is well made and another is not.",
+  "argue.i4": "What is the weak step?",
+  "argue.i4.why": "Potters taught by showing. What is learned that way leaves few pages behind.",
+  "argue.i5": "What does this overlook?",
+  "argue.i5.why": "A missing name tells about the people who kept the records.",
+  "argue.i6": "What does the signature change?",
+  "argue.i6.why": "Many hands knotted for years. The name stands for the one who was in charge.",
+  "argue.i7": "Why were these words brave?",
+  "argue.i7.why": "The writing stood on the shoulder of the jar, for all to read.",
+  "argue.i8": "What does the case show about ranking?",
+  "argue.i8.why": "The jars did not change. What people look for did.",
+  "argue.i9": "What is the fair conclusion?",
+  "argue.i9.why": "Both are true of the same quilt. The one does not cancel the other.",
+  "argue.i10": "Which question does this case raise?",
+  "argue.i10.why": "When prices rise, makers and dealers may not share alike. The two sides did not say how it ended.",
+  "argue.i11": "What does Morris’s problem show?",
+  "argue.i11.why": "His aim and his way of working pulled in two directions.",
+  "argue.i12": "Why does this count against “craft is a European idea”?",
+  "argue.i12.why": "Yanagi knew the ideas of Morris from England. But he built on Japanese tea bowls, folk pots and Buddhist thought.",
+  "argue.i13": "What did the Bauhaus want?",
+  "argue.i13.why": "Students went through workshops for wood, metal, cloth and more.",
+  "argue.i14": "What does this tell about the ranking?",
+  "argue.i14.why": "What stands on top depends on the time and the place.",
+  "argue.i15": "Why did painters want to leave the guilds?",
+  "argue.i15.why": "The new rank for painting left the other trades below.",
+  "argue.i16": "What knowledge is meant here?",
+  "argue.i16.why": "Long practice taught her. That it is hard to put into words does not make it luck.",
+  "argue.i17": "Which test is fair to a chair?",
+  "argue.i17.why": "A thing is judged by what it sets out to do, and by how well that is done.",
+  "argue.i18": "What is left out of this label?",
+  "argue.i18.why": "The label speaks of the owner and the date, but not of the work.",
+  "argue.i19": "What does the repair tell us?",
+  "argue.i19.why": "The smaller, cut one is in Los Angeles today. The mended one is in London.",
+  "argue.i20": "Why is “simple” the wrong word?",
+  "argue.i20.why": "Miss one of them and the bowl turns brown, blue or black.",
+  "argue.i21": "What do the two names on the pot tell?",
+  "argue.i21.why": "Maria Martinez signed with her husband, and later with her son.",
+  "argue.i22": "What does the word “only” do?",
+  "argue.i22.why": "Take it out and read again: the praise stays, the ranking is gone.",
+  "argue.i23": "Which find would speak against the claim?",
+  "argue.i23.why": "Rankings existed before. The academies made a different one and gave it power.",
+  "argue.i24": "What follows for a museum?",
+  "argue.i24.why": "If you look only for framed pictures, you overlook where the skill went.",
+  "argue.i25": "Why is the comparison unfair?",
+  "argue.i25.why": "It measures one thing by the aim of another.",
+  "argue.i26": "What changed, and what did not?",
+  "argue.i26.why": "On the wall you see the pattern whole. On the bed you felt the warmth.",
+  "argue.i27": "Which answer keeps both sides?",
+  "argue.i27.why": "Good makers often solve both tasks with one shape.",
+  "argue.i28": "What does a workshop add to the picture of a “lone genius”?",
+  "argue.i28.why": "Painters’ workshops shared the work as well.",
+  "argue.i29": "Why did the museum give the jars back?",
+  "argue.i29.why": "The jars were taken from their maker with everything else he made.",
+  "argue.i30": "Which sentence is the most careful?",
+  "argue.i30.why": "It says what you have seen, and no more."
+ }
+}

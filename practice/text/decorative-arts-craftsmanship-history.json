@@ -1,0 +1,200 @@
+{
+ "title": "Craft and decorative arts",
+ "intro": "You are learning about things made to be used and looked at. You ask how each was made, what it was for and how it was ranked.",
+ "errors": {
+  "takes-use-for-making": {
+   "means": "You may be mixing up what a thing does and how it is made.",
+   "next": "Ask whether the sentence tells of the workshop or of the day of use."
+  },
+  "takes-rank-for-fact": {
+   "means": "You may be taking a judgment by people for a property of the thing.",
+   "next": "Ask whether the object would change if people thought otherwise."
+  },
+  "overlooks-the-rank": {
+   "means": "Somebody may be ranking here, even if the sentence sounds calm.",
+   "next": "Look for a price, a prize, a museum place or a word such as “only.”"
+  },
+  "trusts-the-old-ranking": {
+   "means": "The old ranking of the academies is not the order of quality.",
+   "next": "Ask who made the ranking and what they gained by it."
+  },
+  "all-is-equal": {
+   "means": "Your conclusion may go one step too far.",
+   "next": "Drop the line between groups, and still tell good work from poor inside each."
+  },
+  "goes-beyond-the-case": {
+   "means": "One case seldom proves a rule for all.",
+   "next": "Underline the words that the case really gives you."
+  },
+  "misses-the-knowledge": {
+   "means": "Handwork can take much knowledge that nobody wrote down.",
+   "next": "List what can go wrong at each step."
+  }
+ },
+ "tasks": {
+  "made-used-or-ranked": {
+   "title": "Made, used or ranked?",
+   "about": "This checks that you can tell which question a sentence about an object answers."
+  },
+  "where-is-the-weak-step": {
+   "title": "Find the weak step",
+   "about": "This checks that you can judge an argument about art and craft."
+  },
+  "read-a-thing-like-a-painting": {
+   "title": "Read a thing",
+   "materials": "one thing from home that is whole and safe to touch; paper and pencil",
+   "setup": "Choose {t}, clean and empty.",
+   "say": "Look for two minutes. Then look at the hidden part: {f}\nWrite three lines. Made: material, tools, hand or machine, and your clues. Used: what each part does. Ranked: its place at home, its price, who would call it art.\nThink of a choice nobody had to make, since {o}. What did the maker do, and what does it add?\nDraw the detail that shows the most skill.",
+   "watch": [
+    {
+     "see": "If you write only that it is pretty:",
+     "means": "That is a judgment without a reason.",
+     "next": "Name one line, color or edge that makes it so."
+    },
+    {
+     "see": "If you cannot tell hand from machine:",
+     "means": "That is often hard, and many things are both.",
+     "next": "Look for small differences between two sides that should match."
+    },
+    {
+     "see": "If the thing is quite plain:",
+     "means": "Plain can be a choice.",
+     "next": "Ask what was left away, and what that is good for."
+    },
+    {
+     "see": "If you find a repair:",
+     "means": "A repair tells that somebody valued the thing.",
+     "next": "Write who might have mended it, and why they kept it."
+    }
+   ],
+   "safety": "Choose nothing broken, sharp, hot or plugged in."
+  },
+  "a-label-that-gives-credit": {
+   "title": "A label with credit",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The old label: {o}\nThe facts: {x}.",
+   "say": "Write a new label of 40 to 60 words. Say who made it and how, what it was for, and why it hangs here. Put the maker in the first sentence. Strike words that rank before anybody looks: “only,” “simple,” “primitive.” If something is not known, say so. What does your label still leave out?",
+   "watch": [
+    {
+     "see": "If the museum or the collector comes first:",
+     "means": "Old labels were often written that way.",
+     "next": "Begin with the maker’s name and a verb."
+    },
+    {
+     "see": "If you filled a gap with a guess:",
+     "means": "People believe labels.",
+     "next": "Write “The maker’s name was not recorded.”"
+    },
+    {
+     "see": "If your label takes long to read:",
+     "means": "Visitors read for only a few seconds.",
+     "next": "Keep one fact for each question."
+    },
+    {
+     "see": "If your text praises a lot:",
+     "means": "Praise tells little.",
+     "next": "Swap one word of praise for one thing to look at."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "three": "Which of the three questions does the sentence answer? Tap one. Then tap the check mark.",
+  "three.make": "It tells of material, tool or skill.",
+  "three.use": "It tells what people did with the thing.",
+  "three.rank": "It tells how people valued it: price, place or fame.",
+  "three.r1": "This is what the potter of a celadon bowl must know about heat and air.",
+  "three.r2": "The knots are the work itself, tied one by one.",
+  "three.r3": "It tells what happens to the material in the workshop.",
+  "three.r4": "Each step belongs to a Japanese way of decorating lacquer.",
+  "three.r5": "Cutting off the air changes the color of the clay. Maria Martinez worked this way.",
+  "three.r6": "It describes a technique of the Goryeo time, step by step.",
+  "three.r7": "It explains how dull and shiny black come onto one pot.",
+  "three.r8": "The shape follows from the material that was at hand.",
+  "three.r9": "It names a fault that the potter has to avoid.",
+  "three.r10": "It tells how work is shared at the loom.",
+  "three.r11": "Size is a feat here: so much wet clay easily collapses.",
+  "three.r12": "Warmth is what the quilts of Gee’s Bend were first needed for.",
+  "three.r13": "It tells what went into the jars.",
+  "three.r14": "It names the place and what people did there.",
+  "three.r15": "The point is what the bowl does for the person who holds it.",
+  "three.r16": "Two jobs of one piece of furniture are named.",
+  "three.r17": "It tells of the cup in the hands of the guests.",
+  "three.r18": "The tiles protect the wall: that is a job.",
+  "three.r19": "It shows the cloth at work in daily life.",
+  "three.r20": "It was a picture and a blanket for the wall.",
+  "three.r21": "It says who carried it, where, and for what.",
+  "three.r22": "The sentence is about what the bell was rung for.",
+  "three.r23": "Rooms show what the museum holds to be more important.",
+  "three.r24": "An institution decides what counts as art.",
+  "three.r25": "Name and praise are given to one and refused to the other.",
+  "three.r26": "A price shows what buyers think today. The jar is the same as before.",
+  "three.r27": "It compares the honor of two kinds of work.",
+  "three.r28": "A critic judges, and people see the quilts with other eyes.",
+  "three.r29": "One kind of thing is placed above another.",
+  "three.r30": "The thing is valued, the maker is not.",
+  "three.r31": "The rule decides beforehand who can be honored.",
+  "three.r32": "Cost and attention show what stood higher at that court.",
+  "three.r33": "A label and a short text push the lace down.",
+  "argue.i1": "What is the weak step? Tap one. Then tap the check mark.",
+  "argue.i1.why": "The whole argument hangs on that sentence. Altarpieces, portraits and statues had uses too.",
+  "argue.i2": "What is the weak step? Tap one. Then tap the check mark.",
+  "argue.i2.why": "A place in a building is a decision by people. It does not measure the work.",
+  "argue.i3": "What is the weak step? Tap one. Then tap the check mark.",
+  "argue.i3.why": "You can drop the ranking of whole groups. You will still see that one pot is well made and another is not.",
+  "argue.i4": "What is the weak step? Tap one. Then tap the check mark.",
+  "argue.i4.why": "Potters taught by showing. What is learned that way leaves few pages behind.",
+  "argue.i5": "What does this overlook? Tap one. Then tap the check mark.",
+  "argue.i5.why": "A missing name tells about the people who kept the records.",
+  "argue.i6": "What does the signature change? Tap one. Then tap the check mark.",
+  "argue.i6.why": "Many hands knotted for years. The name stands for the one who was in charge.",
+  "argue.i7": "Why were these words brave? Tap one. Then tap the check mark.",
+  "argue.i7.why": "The writing stood on the shoulder of the jar, for all to read.",
+  "argue.i8": "What does the case show about ranking? Tap one. Then tap the check mark.",
+  "argue.i8.why": "The jars did not change. What people look for did.",
+  "argue.i9": "What is the fair conclusion? Tap one. Then tap the check mark.",
+  "argue.i9.why": "Both are true of the same quilt. The one does not cancel the other.",
+  "argue.i10": "Which question does this case raise? Tap one. Then tap the check mark.",
+  "argue.i10.why": "When prices rise, makers and dealers may not share alike. The two sides did not say how it ended.",
+  "argue.i11": "What does Morris’s problem show? Tap one. Then tap the check mark.",
+  "argue.i11.why": "His aim and his way of working pulled in two directions.",
+  "argue.i12": "Why does this count against “craft is a European idea”? Tap one. Then tap the check mark.",
+  "argue.i12.why": "Yanagi knew the ideas of Morris from England. But he built on Japanese tea bowls, folk pots and Buddhist thought.",
+  "argue.i13": "What did the Bauhaus want? Tap one. Then tap the check mark.",
+  "argue.i13.why": "Students went through workshops for wood, metal, cloth and more.",
+  "argue.i14": "What does this tell about the ranking? Tap one. Then tap the check mark.",
+  "argue.i14.why": "What stands on top depends on the time and the place.",
+  "argue.i15": "Why did painters want to leave the guilds? Tap one. Then tap the check mark.",
+  "argue.i15.why": "The new rank for painting left the other trades below.",
+  "argue.i16": "What knowledge is meant here? Tap one. Then tap the check mark.",
+  "argue.i16.why": "Long practice taught her. That it is hard to put into words does not make it luck.",
+  "argue.i17": "Which test is fair to a chair? Tap one. Then tap the check mark.",
+  "argue.i17.why": "A thing is judged by what it sets out to do, and by how well that is done.",
+  "argue.i18": "What is left out of this label? Tap one. Then tap the check mark.",
+  "argue.i18.why": "The label speaks of the owner and the date, but not of the work.",
+  "argue.i19": "What does the repair tell us? Tap one. Then tap the check mark.",
+  "argue.i19.why": "The smaller, cut one is in Los Angeles today. The mended one is in London.",
+  "argue.i20": "Why is “simple” the wrong word? Tap one. Then tap the check mark.",
+  "argue.i20.why": "Miss one of them and the bowl turns brown, blue or black.",
+  "argue.i21": "What do the two names on the pot tell? Tap one. Then tap the check mark.",
+  "argue.i21.why": "Maria Martinez signed with her husband, and later with her son.",
+  "argue.i22": "What does the word “only” do? Tap one. Then tap the check mark.",
+  "argue.i22.why": "Take it out and read again: the praise stays, the ranking is gone.",
+  "argue.i23": "Which find would speak against the claim? Tap one. Then tap the check mark.",
+  "argue.i23.why": "Rankings existed before. The academies made a different one and gave it power.",
+  "argue.i24": "What follows for a museum? Tap one. Then tap the check mark.",
+  "argue.i24.why": "If you look only for framed pictures, you overlook where the skill went.",
+  "argue.i25": "Why is the comparison unfair? Tap one. Then tap the check mark.",
+  "argue.i25.why": "It measures one thing by the aim of another.",
+  "argue.i26": "What changed, and what did not? Tap one. Then tap the check mark.",
+  "argue.i26.why": "On the wall you see the pattern whole. On the bed you felt the warmth.",
+  "argue.i27": "Which answer keeps both sides? Tap one. Then tap the check mark.",
+  "argue.i27.why": "Good makers often solve both tasks with one shape.",
+  "argue.i28": "What does a workshop add to the picture of a “lone genius”? Tap one. Then tap the check mark.",
+  "argue.i28.why": "Painters’ workshops shared the work as well.",
+  "argue.i29": "Why did the museum give the jars back? Tap one. Then tap the check mark.",
+  "argue.i29.why": "The jars were taken from their maker with everything else he made.",
+  "argue.i30": "Which sentence is the most careful? Tap one. Then tap the check mark.",
+  "argue.i30.why": "It says what you have seen, and no more."
+ }
+}

@@ -1,0 +1,775 @@
+{
+ "topic": "deck-and-fence-stain-and-sealant",
+ "learner": "self",
+ "understand": {
+  "pigment": "more pigment keeps out more sun, but hides more grain",
+  "film": "clear and half-clear stains wear away; solid stain forms a film and can peel",
+  "ready": "wood must be clean, dry and thirsty before stain goes on",
+  "sum": "rough old wood drinks more than the can promises, so plan with less coverage",
+  "old": "wood from before 2004 may hold arsenic; old peeling coats may hold lead",
+  "who": "you compare labels, work out cans and judge test boards; stain, cleaner and pressure washer are for grown-ups"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "tells why a coat on outdoor wood failed"
+  },
+  "choose": {
+   "claim": "explain",
+   "does": "weighs kinds of stain and plans, and finds the weak point"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "works out a percentage, such as lost coverage"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "makes a buying plan with area, coats and cans"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed trade",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-did-the-coat-fail",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "coat",
+    "groups": {
+     "a": "the wood was not ready",
+     "b": "the weather or the hour was wrong",
+     "c": "the wrong product or amount"
+    },
+    "items": [
+     {
+      "t": "Black specks grow through the new coat. They were there before.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "New stain sits like a skin on the old, shiny coat and rubs off.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Pale rings show where barbecue grease had dripped.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The boards were still wet inside from the washing when they were stained. The coat peels.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Flakes of the last coat stick up under the new one.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The stain drew back from bird droppings and left bare dots.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "New boards with a shiny, pressed face took up no stain in the first week.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Green film was painted over on the north side, and it slides off in strips.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Soap was not rinsed off. The color is blotchy.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Pollen lay on the rail like yellow flour. The coat feels like sandpaper.",
+      "g": "a",
+      "e": {
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It rained two hours after the last stroke. Drops left pale craters.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The boards were too hot to touch. The stain dried before it went in.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A noon sun baked one half of the deck. That half shows every overlap.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Dew fell on the fresh coat, and it is milky in the morning.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The night froze. The coat stayed soft and came off.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Chairs went back after three hours and stuck to the boards.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A strong wind blew sand and seeds onto the wet rail.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The second coat went on the next minute, although the label asks for four hours. It wrinkled.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The work began at five in fall. By seven the boards were wet with fog.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "One long board was stopped halfway at lunch, in full sun. A dark band shows there.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A clear water sealer was used in full sun. The wood was gray after one summer.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Indoor stain was used on the gate. It faded within months.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A solid stain was chosen to show off the grain. Now the grain is gone.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "One can was stretched over twice the area on the label. The color is thin and uneven.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Three thick coats of half-clear stain were laid on. Shiny, sticky puddles stay on top.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Furniture varnish was used on the bench outside. It cracked like old glass.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Two leftovers of different brands were poured together. They clumped.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Floor stain for walking was needed, a fence stain was used. Shoes wore it off in weeks.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Rough old boards got the amount worked out for smooth ones. The last third stayed bare.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A dark stain was put on the only bench in full sun. Nobody can sit there at noon.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weigh-the-stain",
+   "can": "choose",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pick",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The owner wants to see the grain and accepts work every two years or so.",
+      "a": "Half-clear stain",
+      "no": {
+       "Solid stain": "mixes-up-near-ones",
+       "Paint, two coats": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The fence is old, gray and patchy. The owner wants one even color.",
+      "a": "Solid stain",
+      "no": {
+       "Clear sealer": "mixes-up-near-ones",
+       "Half-clear stain": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Clear sealer keeps the new color of the wood forever.”",
+      "a": "Sunlight",
+      "no": {
+       "Rain drops": "mixes-up-near-ones",
+       "Bare feet": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A can covers 200 square feet on smooth wood. On rough wood it is 25 percent less.",
+      "a": "150 square feet",
+      "no": {
+       "175 square feet": "wrong-number",
+       "50 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A deck has 280 square feet. Two coats. One can covers 150.",
+      "a": "4",
+      "no": {
+       "2": "wrong-number",
+       "3": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A fence is 60 feet long and 5 feet high. Both sides get one coat.",
+      "a": "600 square feet",
+      "no": {
+       "300 square feet": "wrong-number",
+       "130 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Drops of water stand on the boards for minutes.",
+      "a": "The wood would not take it up",
+      "no": {
+       "It is the best moment": "old-rule",
+       "The wood is too dry": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Test board A lay in the sun, B in the shade. A had half-clear stain, B solid stain.",
+      "a": "Two things differ",
+      "no": {
+       "The boards were both new": "does-not-know-it-yet",
+       "Shade is not real weather": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The deck was built in 2001. The plan says: sand, wash with deck cleaner, stain.",
+      "a": "No sanding, no cleaner",
+      "no": {
+       "Sand twice as long": "stays-in-danger",
+       "Use more cleaner": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A brightener and a bleach cleaner stand side by side.",
+      "a": "That they meet",
+      "no": {
+       "That they freeze": "does-not-know-it-yet",
+       "That they get dusty": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“Two coats are better than one, so five are better than two.”",
+      "a": "The wood takes up only so much",
+      "no": {
+       "The can has no more room": "does-not-know-it-yet",
+       "Five coats dry faster": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The half-clear label: “Apply the second coat while the first is still wet.” Another label: “Wait 4 hours.”",
+      "a": "Follow the can you are using",
+      "no": {
+       "Always wait 4 hours": "old-rule",
+       "Never wait": "old-rule"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The cloth used for wiping off oil stain is still warm.",
+      "a": "Put it under water in a metal can, lid on",
+      "no": {
+       "Fold it into a neat pile": "stays-in-danger",
+       "Put it in the bin outside": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Solid stain peels in strips after five years. Half-clear stain has only faded.",
+      "a": "The faded one",
+      "no": {
+       "The peeling one": "goes-by-the-look",
+       "Both the same": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The peeling fence belongs to a house from 1952.",
+      "a": "A lead test",
+      "no": {
+       "A brush with stiffer bristles": "stays-in-danger",
+       "A week of sunshine": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One man sprays a fence in the wind. The neighbor's car is ten feet away.",
+      "a": "Fine dots of stain",
+      "no": {
+       "A cleaner car": "does-not-know-it-yet",
+       "A smell of rain": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Pressure washing opens the wood, so more is better.”",
+      "a": "Torn, furry fibers",
+      "no": {
+       "Smooth, closed boards": "old-rule",
+       "A thin coat of wax": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Boards at a north wall stay damp for days, boards at the south wall crack in the sun.",
+      "a": "The south side",
+      "no": {
+       "The north side": "mixes-up-near-ones",
+       "Neither, wood is wood": "old-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A can shows: “1 gallon, 150 to 300 square feet.” The wood is old and rough.",
+      "a": "150",
+      "no": {
+       "300": "goes-by-price",
+       "450": "wrong-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A stained test board looks good after one day.",
+      "a": "How it stands sun and rain",
+      "no": {
+       "What color it has": "goes-by-the-look",
+       "Which wood it is": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You are 12, and the grown-ups stain the fence on Saturday.",
+      "a": "Area, cans and a dry-weather check",
+      "no": {
+       "A coat on the lower boards": "does-too-much",
+       "A mix of all leftovers": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A stair is stained with a smooth, shiny product.",
+      "a": "Whether it is slippery when wet",
+      "no": {
+       "Whether it can be seen from the street": "goes-by-the-look",
+       "Whether it smells of lemon": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Brand A: 45 dollars, renewed every 2 years. Brand B: 60 dollars, every 4 years.",
+      "a": "Brand B",
+      "no": {
+       "Brand A": "goes-by-price",
+       "They cost the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The rail feels soft in one place, and someone wants to stain over it.",
+      "a": "Off the deck, a professional looks",
+      "no": {
+       "Two coats on that spot": "treats-the-sign",
+       "A darker color there": "treats-the-sign"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-of-the-coverage",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part",
+     "rate"
+    ]
+   }
+  },
+  {
+   "id": "buying-plan",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "j": "a deck of 12 by 16 feet from 2016, smooth boards, two coats; the can covers 200 square feet",
+      "k": "192 square feet, two coats are 384. 384 divided by 200 is 1.92: 2 cans"
+     },
+     {
+      "j": "a fence 40 feet long and 6 feet high from 2010, both sides, one coat, rough wood; the label says 250, plan with 20 percent less",
+      "k": "240 times 2 is 480. 250 minus 50 is 200. 480 by 200 is 2.4: 3 cans"
+     },
+     {
+      "j": "a deck of 10 by 16 feet from 2018 with a stair hole of 3 by 4 feet, two coats, weathered wood; the label says 200, plan with 30 percent less",
+      "k": "160 minus 12 is 148, two coats are 296. 200 minus 60 is 140. 296 by 140 is about 2.1: 3 cans"
+     },
+     {
+      "j": "a deck of 9 by 12 feet from 1999, one coat; the can covers 150 square feet",
+      "k": "108 square feet: 1 can. But the wood may hold arsenic: no sanding, no cleaner, no pressure, and hands are washed"
+     }
+    ]
+   },
+   "materials": "paper and pencil, a calculator if you like",
+   "setup": "the job: {j}",
+   "ask": "draw the surface with its measures | work out the area, then the area for all coats | find the coverage that you plan with | divide, and round up to whole cans | add three lines: what must be true of the weather, of the wood, and of the cloths afterward | compare: {k} | write what would change if the wood were twice as rough",
+   "watch": [
+    {
+     "see": "If you rounded down",
+     "means": "The last boards stay bare.",
+     "next": "Part of a can means one more can."
+    },
+    {
+     "see": "If you forgot the second side of a fence",
+     "means": "Rain and sun reach both.",
+     "next": "Double the area."
+    },
+    {
+     "see": "If you took the percent from the area",
+     "means": "It is the coverage that shrinks.",
+     "next": "Take the percent from the number on the can."
+    },
+    {
+     "see": "If the line about cloths is missing",
+     "means": "Oily cloths can catch fire by themselves.",
+     "next": "Write: under water, metal can, tight lid, a grown-up."
+    }
+   ],
+   "safety": "paper only: the grown-ups handle stain, cleaner and pressure washer | Cloths with oil-based stain, oil paint or linseed oil can catch fire by themselves. Never leave them crumpled or in a bin. At once after use a grown-up puts them under water in a metal can with a tight lid. | Outdoor wood built before 2004 may be treated with arsenic (CCA). Do not sand it, do not power-wash it, use no bleach, deck cleaner, stripper or brightener on it, and never burn it. Wash your hands after touching it."
+  }
+ ],
+ "left_out": {
+  "whether the deck is safe to stand on": "deck-and-patio-maintenance",
+  "indoor stain and finish": "wood-stain-and-finish-basics",
+  "rot": "exterior-wood-assessment-and-preservation"
+ },
+ "lines": {
+  "coat": "A stained deck or fence has gone wrong. What is the main reason?",
+  "coat.a": "dirt, water or an old coat kept the stain out",
+  "coat.b": "sun, rain, cold or haste spoiled the drying",
+  "coat.c": "the stain or the quantity did not fit the wood",
+  "coat.w1": "living mildew was covered and not removed",
+  "coat.w2": "the old coat closed the wood",
+  "coat.w3": "grease keeps stain out",
+  "coat.w4": "water still filled the fibers",
+  "coat.w5": "loose layers were left on",
+  "coat.w6": "the spots were not cleaned",
+  "coat.w7": "the smooth factory face did not let it in",
+  "coat.w8": "algae lay between coat and wood",
+  "coat.w9": "the soap was left in the fibers",
+  "coat.w10": "dust was stained in",
+  "coat.w11": "the coat had not dried",
+  "coat.w12": "heat takes the liquid away too fast",
+  "coat.w13": "the edges dried within minutes",
+  "coat.w14": "water settled on it before it was dry",
+  "coat.w15": "the label names a lowest temperature",
+  "coat.w16": "dry to the touch is not hard",
+  "coat.w17": "the day was not calm",
+  "coat.w18": "the first coat had no time",
+  "coat.w19": "too little dry time was left in the day",
+  "coat.w20": "the edge dried during the break",
+  "coat.w21": "with no pigment, sunlight reaches the wood",
+  "coat.w22": "it was not made for sun and rain",
+  "coat.w23": "solid stain covers like paint",
+  "coat.w24": "there was too little stain",
+  "coat.w25": "the wood could not take up so much",
+  "coat.w26": "a hard clear film does not follow the wood outdoors",
+  "coat.w27": "the products do not fit together",
+  "coat.w28": "it was not made for feet",
+  "coat.w29": "rough wood drinks more",
+  "coat.w30": "dark surfaces heat up more",
+  "pick.i1": "Which kind fits?",
+  "pick.i1.why": "it lets the grain through and wears away slowly",
+  "pick.i2": "Which kind hides most?",
+  "pick.i2.why": "it holds the most pigment, and it can peel later",
+  "pick.i3": "What does it not stop?",
+  "pick.i3.why": "without pigment the wood turns gray, though water still runs off for a while",
+  "pick.i4": "How much is that?",
+  "pick.i4.why": "25 percent of 200 is 50, and 200 minus 50 is 150",
+  "pick.i5": "How many cans?",
+  "pick.i5.why": "280 times 2 is 560. Three cans hold 450, and four hold 600",
+  "pick.i6": "How large is the area?",
+  "pick.i6.why": "60 times 5 is 300, and there are two sides",
+  "pick.i7": "What does that say about staining now?",
+  "pick.i7.why": "the old protection still works, so there is no need and no way in",
+  "pick.i8": "What is wrong with the test?",
+  "pick.i8.why": "give both boards the same place",
+  "pick.i9": "What has to change?",
+  "pick.i9.why": "the wood may hold arsenic. A grown-up may use a penetrating stain without that work",
+  "pick.i10": "What must never happen?",
+  "pick.i10.why": "brightener is an acid, and acid with bleach makes poison gas",
+  "pick.i11": "Where does this fail?",
+  "pick.i11.why": "what stays on top gets sticky or peels",
+  "pick.i12": "What is the rule?",
+  "pick.i12.why": "products work in different ways",
+  "pick.i13": "What does a grown-up do now?",
+  "pick.i13.why": "the heat means that it has begun to react with air",
+  "pick.i14": "Which one is less work to renew?",
+  "pick.i14.why": "loose strips have to come off first",
+  "pick.i15": "What comes before scraping?",
+  "pick.i15.why": "old outdoor coats may hold lead, and flakes fall into the soil",
+  "pick.i16": "What will the neighbor find?",
+  "pick.i16.why": "mist travels; a brush or a calm day avoids it",
+  "pick.i17": "What does a strong jet leave behind?",
+  "pick.i17.why": "the soft grain is washed out; the jet can also cut skin",
+  "pick.i18": "Which side fades first?",
+  "pick.i18.why": "the south side gets more sunlight",
+  "pick.i19": "With which number do you plan?",
+  "pick.i19.why": "rough wood drinks more, so the low number is safer",
+  "pick.i20": "What do you still not know?",
+  "pick.i20.why": "only weeks outside can show that",
+  "pick.i21": "What do you add to the plan?",
+  "pick.i21.why": "the sums and the forecast decide much of the result",
+  "pick.i22": "What should be checked for safety?",
+  "pick.i22.why": "some outdoor coats get slick; makers offer ones for walking",
+  "pick.i23": "Which costs less per year?",
+  "pick.i23.why": "45 divided by 2 is 22.50, and 60 divided by 4 is 15",
+  "pick.i24": "What comes first?",
+  "pick.i24.why": "a soft rail may break when you lean on it"
+ },
+ "sources": [
+  "https://extension.purdue.edu/extmedia/ncr/NCR-135.html (opened: half-clear stain on new smooth wood 2 to 4 years, solid stain forms a film and can peel, clear films last barely a year)",
+  "https://www.epa.gov/ingredients-used-pesticide-products/chromated-arsenicals-cca (opened: penetrating stain, no burning, wash hands)",
+  "practice/SAFETY-FACTS.md: oily rags, mixed cleaners",
+  "from memory, please check: solid stain wears badly under feet; coverage loss of 20 to 30 percent on rough wood is on the present page; prices are made up",
+  "https://www.cpsc.gov/s3fs-public/270_0.pdf (CPSC and EPA brochure, search summary only: no bleach, percarbonate, oxalic or citric acid, sanding or power washing on CCA wood)"
+ ]
+}

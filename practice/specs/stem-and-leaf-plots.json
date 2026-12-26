@@ -1,0 +1,573 @@
+{
+ "topic": "stem-and-leaf-plots",
+ "learner": "self",
+ "understand": {
+  "split": "leaf: the last digit; stem: all digits before it; 125 is 12 | 5",
+  "key": "the key says what the digits are worth: 2 | 5 can mean 25, 2.5 or 250",
+  "rows": "every stem in the range gets a row, also an empty one; each number gets its own leaf, sorted",
+  "read": "median: count from both ends; range: last minus first; always stem and leaf together",
+  "compare": "it shows the shape like a histogram and keeps every number; good for small sets"
+ },
+ "can": {
+  "median": {
+   "claim": "produce",
+   "does": "finds the median in a plot"
+  },
+  "range": {
+   "claim": "produce",
+   "does": "finds the range in a plot"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "uses keys, gaps, repeats, back-to-back plots; finds slips"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "makes a plot from own data and says what it shows"
+  }
+ },
+ "errors": {
+  "does-not-use-the-legend": {
+   "looks": "does not use the key",
+   "suggests": "may expect tens and ones every time",
+   "next": "read the key first, then one number aloud"
+  },
+  "overlooks-the-empty-row": {
+   "looks": "sees no use in an empty row",
+   "suggests": "an empty row looks like nothing",
+   "next": "the rows are a scale: what would a ruler be without the 3?"
+  },
+  "takes-an-empty-row-for-zero": {
+   "looks": "reads an empty row as a number",
+   "suggests": "may mix up no leaf and the leaf 0",
+   "next": "Look for a written 0 among the leaves. Only that stands for a number."
+  },
+  "reads-one-row-only": {
+   "looks": "looks at one row",
+   "suggests": "the others count too",
+   "next": "which rows fit the question?"
+  },
+  "looks-at-one-row-only": {
+   "looks": "stops at the first repeat",
+   "suggests": "another number may occur more often",
+   "next": "compare the longest runs in all rows"
+  },
+  "joins-the-wrong-leaf": {
+   "looks": "joins a stem with a leaf from another row",
+   "suggests": "may have looked for the largest leaf",
+   "next": "stay in one row"
+  },
+  "swaps-stem-and-leaf": {
+   "looks": "swaps stem and leaf",
+   "suggests": "the same two digits make two numbers",
+   "next": "the leaf is the last digit"
+  },
+  "writes-the-whole-number": {
+   "looks": "writes the whole number as a leaf",
+   "suggests": "the stem already says the first digits",
+   "next": "one digit for each leaf"
+  },
+  "leaves-the-leaves-unsorted": {
+   "looks": "keeps the order of the data",
+   "suggests": "then the middle cannot be counted",
+   "next": "sort each row from small to large"
+  },
+  "drops-repeats": {
+   "looks": "writes a repeated number once",
+   "suggests": "then the row looks too short",
+   "next": "one leaf for each number"
+  },
+  "splits-in-the-wrong-place": {
+   "looks": "cuts after the first digit",
+   "suggests": "works for two digits only",
+   "next": "cut before the last digit"
+  },
+  "takes-the-middle-row": {
+   "looks": "takes the middle row",
+   "suggests": "the middle of the rows is not the middle of the data",
+   "next": "count leaves from the top"
+  },
+  "does-not-count-from-the-ends": {
+   "looks": "says it cannot be known",
+   "suggests": "the number of leaves is enough to find the row",
+   "next": "add up the leaves row by row"
+  },
+  "reads-the-plot-the-wrong-way": {
+   "looks": "reads the shape upside down",
+   "suggests": "may take a long row for large numbers",
+   "next": "which stem has the long row?"
+  },
+  "does-not-look-at-the-length": {
+   "looks": "does not use the length of the rows",
+   "suggests": "length shows how many",
+   "next": "compare the longest and the shortest row"
+  },
+  "thinks-a-row-has-ten-places": {
+   "looks": "allows ten leaves at most",
+   "suggests": "there are ten digits, but each can come again",
+   "next": "how would you write five times 23?"
+  },
+  "does-not-know-the-histogram": {
+   "looks": "expects less of a histogram than it shows",
+   "suggests": "may not remember its bars",
+   "next": "its bars show how many numbers lie in each group"
+  },
+  "reads-the-wrong-side": {
+   "looks": "reads the other person’s side",
+   "suggests": "both share the stems",
+   "next": "cover one side with your hand"
+  },
+  "does-not-compare-with-the-data": {
+   "looks": "names a row that is right",
+   "suggests": "may not have counted the leaves",
+   "next": "count data, count leaves"
+  },
+  "adds-to-the-wrong-end": {
+   "looks": "adds the range to the wrong number",
+   "suggests": "the range goes from the least to the greatest",
+   "next": "which is the least number?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "median-in-the-plot",
+   "can": "median",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "dataRead",
+   "items": 8,
+   "params": {
+    "forms": [
+     "stemMedian"
+    ]
+   }
+  },
+  {
+   "id": "range-in-the-plot",
+   "can": "range",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "dataRead",
+   "items": 8,
+   "params": {
+    "forms": [
+     "stemRange"
+    ]
+   }
+  },
+  {
+   "id": "keys-gaps-and-slips",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "plot",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1 | 2 5 5 8\n2 | 0 3 3 3 9\n3 | 1 4",
+      "a": "7",
+      "no": {
+       "5": "reads-one-row-only",
+       "6": "counts-one-place-too-many"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1 | 2 5 5 8\n2 | 0 3 3 3 9\n3 | 1 4",
+      "a": "23",
+      "no": {
+       "3": "reads-the-leaf-only",
+       "15": "looks-at-one-row-only"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1 | 2 5 5 8\n2 | 0 3 3 3 9\n3 | 1 4",
+      "a": "23",
+      "no": {
+       "3": "reads-the-leaf-only",
+       "20": "counts-one-place-too-many"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1 | 2 5 5 8\n2 | 0 3 3 3 9\n3 | 1 4",
+      "a": "0.12",
+      "no": {
+       "12": "does-not-use-the-legend",
+       "1.2": "does-not-use-the-legend"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "2 | 1 6\n3 |\n4 | 0 2 7\n5 | 5",
+      "a": "No number is in the thirties.",
+      "no": {
+       "Somebody forgot to write it down.": "overlooks-the-empty-row",
+       "The number 30 is in the data.": "takes-an-empty-row-for-zero"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "2 | 1 6\n3 |\n4 | 0 2 7\n5 | 5",
+      "a": "You no longer see the gap.",
+      "no": {
+       "You lose one of the numbers.": "takes-an-empty-row-for-zero",
+       "Nothing: the plot is shorter and better.": "overlooks-the-empty-row"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "2 | 1 6\n3 |\n4 | 0 2 7\n5 | 5",
+      "a": "41",
+      "no": {
+       "40": "takes-one-of-the-two-middle-numbers",
+       "42": "takes-one-of-the-two-middle-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "12 | 4 9\n13 | 0 5 5\n14 | 2",
+      "a": "142",
+      "no": {
+       "149": "joins-the-wrong-leaf",
+       "2": "reads-the-leaf-only"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "12 | 4 9\n13 | 0 5 5\n14 | 2",
+      "a": "12.4",
+      "no": {
+       "124": "does-not-use-the-legend",
+       "4": "reads-the-leaf-only"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3 | 2 7\n4 | 1 1 6\n5 | 0 8",
+      "a": "26",
+      "no": {
+       "6": "reads-the-leaf-only",
+       "58": "takes-the-greatest-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "3 | 2 7\n4 | 1 1 6\n5 | 0 8",
+      "a": "row 4, with 9 at its end",
+      "no": {
+       "row 9, with 4 at its end": "swaps-stem-and-leaf",
+       "row 4, with 49 at its end": "writes-the-whole-number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "0 | 4 7 9\n1 | 1 1 6\n2 | 3",
+      "a": "4, 7 and 9",
+      "no": {
+       "40, 70 and 90": "swaps-stem-and-leaf",
+       "0, 4, 7 and 9": "takes-an-empty-row-for-zero"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "0 | 4 7 9\n1 | 1 1 6\n2 | 3",
+      "a": "11",
+      "no": {
+       "1": "reads-the-leaf-only",
+       "9": "counts-one-place-too-many"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Data: 38, 21, 35, 29, 40, 22",
+      "a": "2 | 1 2 9",
+      "no": {
+       "2 | 1 9 2": "leaves-the-leaves-unsorted",
+       "2 | 21 22 29": "writes-the-whole-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Data: 47, 74, 44, 77",
+      "a": "74 and 77",
+      "no": {
+       "47 and 77": "swaps-stem-and-leaf",
+       "all but 44": "swaps-stem-and-leaf"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Data: 5, 12, 18, 20",
+      "a": "row 0, leaf 5",
+      "no": {
+       "row 5, leaf 0": "swaps-stem-and-leaf",
+       "nowhere, it has no stem": "overlooks-the-empty-row"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Data: 15, 15, 15, 21",
+      "a": "1 | 5 5 5",
+      "no": {
+       "1 | 5": "drops-repeats",
+       "1 | 5 × 3": "drops-repeats"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Data: 103, 118, 125",
+      "a": "10, 11, 12",
+      "no": {
+       "1": "splits-in-the-wrong-place",
+       "3, 8, 5": "swaps-stem-and-leaf"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Two plots have the same leaves. One says 2 | 5 means 25, the other 2 | 5 means 2.5.",
+      "a": "The numbers in one are 10 times as large.",
+      "no": {
+       "Nothing, a plot shows the same shape.": "does-not-use-the-legend",
+       "The medians are equal, the ranges are not.": "does-not-use-the-legend"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Class A: rows 6, 7, 8, 9 have 2, 5, 9, 4 leaves.",
+      "a": "row 8",
+      "no": {
+       "row 7": "takes-the-middle-row",
+       "You need the leaves for that.": "does-not-count-from-the-ends"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Rows 1, 2, 3 have 9, 2 and 1 leaves.",
+      "a": "Most numbers are small, a few larger.",
+      "no": {
+       "Most numbers are large, a few smaller.": "reads-the-plot-the-wrong-way",
+       "The numbers are spread evenly.": "does-not-look-at-the-length"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "You have 2,000 numbers between 0 and 99.",
+      "a": "No, a histogram is easier to read.",
+      "no": {
+       "Yes, it can hold any amount.": "does-not-look-at-the-length",
+       "No, it takes only 10 leaves in a row.": "thinks-a-row-has-ten-places"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "every single number",
+      "no": {
+       "how many numbers there are": "does-not-know-the-histogram",
+       "where most numbers lie": "does-not-know-the-histogram"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "in which order the data came",
+      "no": {
+       "how often a number occurs": "drops-repeats",
+       "which number is the largest": "reads-the-leaf-only"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Lin finds the median of a plot with 12 numbers. She takes the 6th.",
+      "a": "the 7th, and the number halfway",
+      "no": {
+       "nothing, 6 is half of 12": "takes-one-of-the-two-middle-numbers",
+       "the mean of all 12": "gives-the-mean"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Bus times:\n7 | 05 20 35 50\n8 | 10 30",
+      "a": "8:30",
+      "no": {
+       "8:10": "counts-one-place-too-many",
+       "7:50": "reads-one-row-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Back to back, left Ben, right Ada:\n5 2 | 6 | 1 8\n9 3 | 7 | 4",
+      "a": "79",
+      "no": {
+       "97": "swaps-stem-and-leaf",
+       "74": "reads-the-wrong-side"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Back to back, left Ben, right Ada:\n5 2 | 6 | 1 8\n9 3 | 7 | 4",
+      "a": "68",
+      "no": {
+       "8": "reads-the-leaf-only",
+       "61": "counts-one-place-too-many"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Wrong plot of 31, 36, 44, 52:\n3 | 1 6\n4 | 4\n5 | 2 2",
+      "a": "one leaf too many in row 5",
+      "no": {
+       "row 4 needs a second leaf": "does-not-compare-with-the-data",
+       "the 6 and the 1 are swapped": "does-not-compare-with-the-data"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Data: 24, 31, 38 and one more number. The range is 20.",
+      "a": "44",
+      "no": {
+       "58": "adds-to-the-wrong-end",
+       "51": "adds-to-the-wrong-end"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "your-own-plot",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "the number of words in each of 15 sentences from a book",
+      "k": "1 with leaf 4 means 14 words"
+     },
+     {
+      "d": "the last two digits of 15 page numbers where you open a thick book",
+      "k": "4 with leaf 7 means 47"
+     },
+     {
+      "d": "the prices of 15 things under 100 dollars in a store flyer, in whole dollars",
+      "k": "2 with leaf 9 means 29 dollars"
+     },
+     {
+      "d": "the number of letters in each of 15 lines of a page",
+      "k": "3 with leaf 8 means 38 letters"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a ruler; a book or a store flyer",
+   "setup": "collect: {d}; write the numbers down as they come",
+   "ask": "bet: where will most of them lie? | write the stems in a column, also those that may stay empty; add the leaves, then sort each row on a second plot | write the key: {k} | find the median, the range and the longest row | write two sentences about the shape: a heap, a gap, one number far away | what would somebody who sees only the median not know? | change one number so that the range doubles and the median stays: which one?",
+   "watch": [
+    {
+     "see": "there are fewer than 15 leaves",
+     "means": "a number got lost, or a repeat was written once",
+     "next": "tick off each number in the list"
+    },
+    {
+     "see": "a stem is missing because no number has it",
+     "means": "then the gap cannot be seen",
+     "next": "write the stem and leave the row empty"
+    },
+    {
+     "see": "there is only one stem",
+     "means": "the numbers lie close together",
+     "next": "choose other data"
+    },
+    {
+     "see": "the median was read as one digit",
+     "means": "the stem was left out",
+     "next": "say the whole number with its unit"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "quartiles": "topic box-and-whisker-plots",
+  "split stems (two rows for each ten)": "later; one more rule to learn",
+  "mode and count from fresh plots": "no form yet"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/gcse-maths/statistics/stem-and-leaf-diagram",
+  "https://www.savemyexams.com/gcse/maths/edexcel/22/foundation/revision-notes/statistics/statistical-diagrams/stem-and-leaf-diagrams (summary only)"
+ ],
+ "lines": {
+  "plot.i1": "The key says: 3 | 4 means 34. How many numbers are 20 or more?",
+  "plot.i1.why": "Row 2 has five leaves, row 3 has two.",
+  "plot.i2": "The key says: 3 | 4 means 34. What is the mode, the most frequent number?",
+  "plot.i2.why": "The leaf 3 stands three times in row 2. With its stem it is 23.",
+  "plot.i3": "The key says: 3 | 4 means 34. What is the median?",
+  "plot.i3.why": "There are 11 numbers, so the 6th is in the middle: 12, 15, 15, 18, 20, 23.",
+  "plot.i4": "The key says: 3 | 4 means 0.34. What is the smallest number?",
+  "plot.i4.why": "The key tells what the digits are worth: 1 | 2 means 0.12.",
+  "plot.i5": "What does the empty row 3 tell you?",
+  "plot.i5.why": "An empty row shows a gap. If the leaf were 0, a 0 would stand there.",
+  "plot.i6": "Sam leaves out row 3, because it is empty. What gets lost?",
+  "plot.i6.why": "The rows work like a scale. Every step has to be there.",
+  "plot.i7": "4 | 2 means 42. What is the median?",
+  "plot.i7.why": "Six numbers: 21, 26, 40, 42, 47, 55. Halfway between 40 and 42 is 41.",
+  "plot.i8": "12 | 4 means 124. What is the largest number?",
+  "plot.i8.why": "The last row holds one leaf: 14 | 2 is 142.",
+  "plot.i9": "12 | 4 means 12.4. What is the smallest number?",
+  "plot.i9.why": "Here the leaf counts tenths.",
+  "plot.i10": "4 | 6 means 46. What is the range?",
+  "plot.i10.why": "58 − 32 = 26.",
+  "plot.i11": "4 | 6 means 46. You add the number 49. Which row changes?",
+  "plot.i11.why": "49 has the stem 4 and the leaf 9.",
+  "plot.i12": "1 | 6 means 16. What stands in row 0?",
+  "plot.i12.why": "The stem 0 means no tens.",
+  "plot.i13": "1 | 6 means 16. What is the median?",
+  "plot.i13.why": "Seven numbers: the 4th is the first 11.",
+  "plot.i14": "Which row 2 is right?",
+  "plot.i14.why": "Only the last digit is a leaf, and leaves go from small to large.",
+  "plot.i15": "Which numbers stand in row 7?",
+  "plot.i15.why": "The stem is the first digit here.",
+  "plot.i16": "Where does the 5 go?",
+  "plot.i16.why": "5 has no tens, so its stem is 0.",
+  "plot.i17": "How are the three 15s written in the plot?",
+  "plot.i17.why": "Each number gets its own leaf. Only so does the length of the row count right.",
+  "plot.i18": "What are the stems?",
+  "plot.i18.why": "The leaf is the last digit. All that stands before it is the stem.",
+  "plot.i19": "What is different?",
+  "plot.i19.why": "The shape is the same. The numbers behind it are not.",
+  "plot.i20": "In which row is the median?",
+  "plot.i20.why": "There are 20 numbers. The 10th and the 11th are both in row 8, since rows 6 and 7 hold only 7.",
+  "plot.i21": "What do you see about the data?",
+  "plot.i21.why": "The longest row holds the most numbers, and it is the row with the smallest stem.",
+  "plot.i22": "Is a stem-and-leaf plot a good choice?",
+  "plot.i22.why": "Rows with 200 leaves are too long. Nothing limits a row to ten leaves, but nobody can read them.",
+  "plot.i23": "What can you read from a stem-and-leaf plot, but not from a histogram?",
+  "plot.i23.why": "A histogram shows only how many fall into each group.",
+  "plot.i24": "What can you no longer tell from a finished plot?",
+  "plot.i24.why": "The leaves were sorted. Everything else is still there.",
+  "plot.i25": "What is missing?",
+  "plot.i25.why": "With 12 numbers two stand in the middle: the 6th and the 7th.",
+  "plot.i26": "The key says: 7 | 05 means 7:05. When does the last bus leave?",
+  "plot.i26.why": "A timetable is a cousin of this plot: the hour is the stem, the minutes are the leaves.",
+  "plot.i27": "The key says: 2 | 6 | 1 means Ben 62, Ada 61. What is Ben’s highest number?",
+  "plot.i27.why": "On the left you read outward from the stem: 73, then 79.",
+  "plot.i28": "The key says: 2 | 6 | 1 means Ben 62, Ada 61. What is Ada’s median?",
+  "plot.i28.why": "Ada has 61, 68 and 74.",
+  "plot.i29": "What is the mistake?",
+  "plot.i29.why": "Four numbers need four leaves. The plot has five.",
+  "plot.i30": "Which number can be missing?",
+  "plot.i30.why": "44 − 24 = 20. The range goes from the least number to the greatest."
+ }
+}

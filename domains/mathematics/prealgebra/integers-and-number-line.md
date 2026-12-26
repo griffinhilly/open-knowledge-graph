@@ -22,15 +22,23 @@ status: validated
 # Integers and the Number Line
 
 ## Core Idea
-Integers extend the whole numbers to include negative numbers and zero. The number line is a visual model that places every integer at an equal spacing, with negative numbers to the left of zero and positive numbers to the right. Understanding integers is foundational because they appear everywhere in real life — temperatures below zero, debts, elevations below sea level — and they are the gateway to all of algebra. The number line also introduces the idea that numbers have both magnitude (how far from zero) and direction (positive or negative), a concept that will eventually generalize to vectors and coordinate planes.
+The “integers” are the whole numbers 0, 1, 2, 3 and so on, and their opposites −1, −2, −3 and so on. On a number line the negative numbers lie left of zero and the positive ones right, with equal steps. Farther right means greater, so −3 is greater than −7. Each number has a side, left or right of zero, and a distance from zero.
 
 ## How It's Best Learned
-Start with concrete contexts students already understand: thermometers, bank accounts, floors above and below ground level. Have students physically place integers on a number line, emphasizing symmetry around zero. Use comparison exercises (which is greater, -3 or -7?) to build intuition before any operations.
+1. Draw a line with zero in the middle and equal steps to 10 and to −10.
+2. Put these on it: a temperature of −4 degrees, a floor −2 below the street, 6 dollars you have, and 3 dollars you owe.
+3. Compare pairs. Which is greater, −3 or −7? Point first, then say it.
+4. Fold the sheet at zero. Then 5 meets −5. Such numbers are called “opposites.”
+5. Move. From −3, five to the left is −8. From −3, five to the right is 2. Count steps, not marks.
+
+If you are stuck, say it as weather: colder is left and warmer is right.
 
 ## Common Misconceptions
-- Students often think -7 is greater than -3 because 7 > 3. Reinforce that further left on the number line means smaller.
-- Some students believe zero is not an integer or confuse it with "nothing" rather than a specific location on the number line.
-- Students may think negative numbers are only used in math class and have no real-world meaning.
+- “−7 is greater than −3, because 7 is greater than 3.” −7 lies farther left, and −7 degrees is colder.
+- “From −3, five down is 2.” Down goes to the left, to −8.
+- “Zero is not a number.” It is an integer with its own place, neither positive nor negative.
+- “From −2 to 3 there are 6 steps.” That counts the marks. There are 5 steps.
+- “A distance on the negative side is negative.” −4 is 4 steps from zero.
 
 ## Questions
 
@@ -41,25 +49,47 @@ Start with concrete contexts students already understand: thermometers, bank acc
   answer: 0
   explanation: "On the number line, further left means smaller. -8 is leftmost (smallest), then -3, then 0, then 2 (greatest). The other options reverse or scramble this order."
 
-- question: "-7 is greater than -3 because 7 is greater than 3."
+- question: "−7 is greater than −3, because 7 is greater than 3."
   type: true-false
   answer: false
-  explanation: "On the number line, -7 is further left than -3, which means -7 is smaller, not greater. A larger absolute value in the negative direction indicates a smaller number — think of debt: owing $7 is worse than owing $3."
+  explanation: "−7 lies farther left on the number line, so it is less. 7 and 3 are only the distances from zero. As weather, −7 degrees is colder than −3 degrees."
 
-- question: "A thermometer reads -5°C in the morning and 3°C in the afternoon. How many degrees did the temperature rise?"
+- question: "It is −5 °C in the morning and 3 °C in the afternoon. By how many degrees did it rise?"
   type: short-answer
   answer: "8 degrees"
-  explanation: "From -5 to 3 is a change of 3 - (-5) = 3 + 5 = 8 degrees. On the number line, this is a move of 8 units to the right. Subtracting a negative is the same as adding its positive counterpart."
+  explanation: "There are 5 steps from −5 up to zero and 3 more up to 3. Working out 5 − 3 = 2 would be right only if both temperatures were on the same side of zero."
 ```
 
 ## Explainer
 
-The whole numbers you learned first (0, 1, 2, 3, ...) describe quantities that can only grow. But many real situations involve values that fall below zero: a thermometer reads −10°C, a bank account shows −$50 (overdrawn), an elevator descends to floor −2 (below ground level). Integers extend the whole numbers by including all these negative counterparts, so that every positive number has an opposite.
+Whole numbers start at zero. But some things go below it: frost, floors under the street, depth under the sea and money you owe. For these there are negative numbers, written with a minus sign. Together with 0, 1, 2, 3 and so on they are called the “integers.”
 
-The number line makes this visual. Zero sits at the center. Positive integers extend infinitely to the right, negative integers extend infinitely to the left, and every integer occupies a unique, equally-spaced point. The number line encodes the rule for ordering: a number further to the right is always greater. This means −3 is greater than −7, because −3 sits to the right of −7 on the line — even though 7 > 3 in the positive direction. Students often get this backwards: the bigger the absolute value, the further from zero, but "further left" means smaller, not bigger.
+Picture a number line. Zero is in the middle. To the right come 1, 2, 3. To the left come −1, −2, −3. All steps are equally long, and the line never ends on either side.
 
-Each positive integer and its negative counterpart are called opposites, and they are equidistant from zero in opposite directions. The opposite of 5 is −5; the opposite of −5 is 5. Zero is its own opposite. This symmetry is foundational — when you later study absolute value, you will be measuring that exact distance from zero.
+Farther right means greater. So −3 is greater than −7, although 7 is greater than 3.
 
-Zero itself is an integer, but it is neither positive nor negative. It is the additive identity: adding zero to any integer leaves it unchanged. Students sometimes treat zero as a non-number or as belonging to neither side, but it is a full member of the integers with its own specific location on the number line.
+Think of a thermometer lying on its side. The colder it gets, the farther left you go.
 
-The number line also gives you a concrete model for operations you will learn next. Adding a positive number moves you to the right; adding a negative number moves you to the left. This directional interpretation makes integer arithmetic far more intuitive than any memorized sign rule — you are simply tracking movement along a line.
+You can ask two questions about a number. Where is it: left or right of zero? How far from zero is it? −7 is farther from zero than −3, and it is also less than −3.
+
+The numbers 5 and −5 are equally far from zero, on different sides. They are called “opposites.” The opposite of −5 is 5. Zero is its own opposite.
+
+Worked example. At 6 in the morning it is −3 degrees. By 8 it is 5 degrees colder. By noon it is 10 degrees warmer than at 8. What is the temperature at noon?
+
+Colder means left. From −3, take five steps left:
+
+−3, five colder, gives −8
+
+Warmer means right. From −8, take ten steps right. The first 8 steps reach zero, and 2 more are left:
+
+−8, ten warmer, gives 2
+
+So it is 2 degrees at noon. You crossed zero on the way, and zero counts as one of the places on the line.
+
+How much warmer is that than at 6? Go from −3 to 2. It is 3 steps to zero and 2 beyond:
+
+3 + 2 = 5 degrees
+
+Check by counting steps, not marks. From −3 to 2 you see six marks, but only five steps between them.
+
+Next you will learn to write moves like these as sums. The line will stay useful then: you can always go back to it and take the steps one by one.

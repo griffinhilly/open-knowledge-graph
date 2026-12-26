@@ -1,0 +1,1714 @@
+{
+ "topic": "signal-energy-and-power-classification",
+ "learner": "self",
+ "understand": {
+  "size": "how large is a signal? square each value, so that minus and plus do not cancel; then add",
+  "energy": "energy of a signal: the sum of all squares",
+  "power": "average power: that sum divided by the number of steps, so energy per step",
+  "word": "the words come from electricity; here they are sums of numbers and not always joules or watts",
+  "two": "a signal that ends, or dies away fast enough, has a finite energy; seen for ever, its average power is 0: an energy signal; one that goes on steadily has no finite energy but a finite average power above 0: a power signal",
+  "third": "some are neither: a signal that grows without end; some shrink so slowly that it takes later mathematics to decide",
+  "model": "for ever is a thought, not a measurement: every real recording ends"
+ },
+ "can": {
+  "sum": {
+   "claim": "produce",
+   "does": "works out energy and average power of a short list"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "says whether a signal goes on, dies away or grows"
+  },
+  "long": {
+   "claim": "produce",
+   "does": "follows sums and means over longer and longer times"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "finds the example that breaks a claim"
+  },
+  "half": {
+   "claim": "explain",
+   "does": "shows with paper that an endless sum can stay under a limit"
+  },
+  "own": {
+   "claim": "transfer",
+   "does": "compares two real or invented signals and chooses the fitting measure"
+  }
+ },
+ "errors": {
+  "adds-without-squaring": {
+   "looks": "adds the values themselves",
+   "suggests": "the square is an extra step",
+   "next": "write the squares under the values first"
+  },
+  "doubles-for-squares": {
+   "looks": "doubles where a square is asked",
+   "suggests": "3² and 3 × 2 look alike",
+   "next": "3² is 3 × 3"
+  },
+  "lets-minus-cancel": {
+   "looks": "gives a minus sign to a square",
+   "suggests": "−3 brings its sign along",
+   "next": "−3 × −3 = 9"
+  },
+  "forgets-to-divide": {
+   "looks": "gives the energy for the average power",
+   "suggests": "the two words sound alike",
+   "next": "power: divide by the number of steps"
+  },
+  "divides-needlessly": {
+   "looks": "gives the power for the energy",
+   "suggests": "the two words sound alike",
+   "next": "energy: only add"
+  },
+  "leaves-out-the-zeros": {
+   "looks": "does not count steps with 0",
+   "suggests": "they add nothing to the sum",
+   "next": "they count as steps when you divide"
+  },
+  "adds-wrongly": {
+   "looks": "makes a slip in the sum",
+   "suggests": "several numbers at once are easy to mix up",
+   "next": "add once more in another order"
+  },
+  "takes-limited-for-ending": {
+   "looks": "thinks a signal that never gets large has a finite energy",
+   "suggests": "limited height is taken for limited time",
+   "next": "does it end or die away? add over 10, 100, 1,000 steps"
+  },
+  "takes-endless-for-large": {
+   "looks": "thinks endlessly many parts must make an endless sum",
+   "suggests": "for ever sounds like without limit",
+   "next": "cut half of the rest off again and again"
+  },
+  "thinks-steady-means-repeating": {
+   "looks": "thinks only repeating signals go on steadily",
+   "suggests": "a sine is the usual example",
+   "next": "a random row of +1 and −1 has power 1"
+  },
+  "overlooks-the-growth": {
+   "looks": "overlooks that the signal grows",
+   "suggests": "at the start it looks harmless",
+   "next": "what is it like after 1,000 steps?"
+  },
+  "takes-the-name-for-a-unit": {
+   "looks": "takes the word energy for joules",
+   "suggests": "the word is borrowed from physics",
+   "next": "ask what the values measure; without that it is only a sum of squares"
+  }
+ },
+ "tasks": [
+  {
+   "id": "means-first",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "dataSet",
+   "items": 8,
+   "params": {
+    "forms": [
+     "mean"
+    ]
+   }
+  },
+  {
+   "id": "square-and-add",
+   "can": "sum",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "sum",
+    "items": [
+     {
+      "id": "i1",
+      "show": "signal: −1, 4, −2, −1",
+      "a": "22",
+      "no": {
+       "24": "adds-wrongly",
+       "26": "adds-wrongly",
+       "23": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "signal: −3, 3, −3, 1",
+      "a": "7",
+      "no": {
+       "28": "forgets-to-divide",
+       "8": "adds-wrongly",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "signal: −3, 2, −1, 0\nIts energy is 14.",
+      "a": "56",
+      "no": {
+       "28": "doubles-for-squares",
+       "16": "adds-wrongly",
+       "14": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "signal: 1, 0, −3, −2, 4",
+      "a": "30",
+      "no": {
+       "10": "adds-without-squaring",
+       "32": "adds-wrongly",
+       "34": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "signal: −2, 0, 0, −2",
+      "a": "2",
+      "no": {
+       "8": "forgets-to-divide",
+       "1": "adds-wrongly",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "signal: −1, −2, −2, −2\nIts energy is 13.",
+      "a": "52",
+      "no": {
+       "26": "doubles-for-squares",
+       "15": "adds-wrongly",
+       "54": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "signal: 4, 4, −1, −2",
+      "a": "37",
+      "no": {
+       "39": "adds-wrongly",
+       "41": "adds-wrongly",
+       "38": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "signal: 1, 0, 2, −2, −1",
+      "a": "2",
+      "no": {
+       "10": "forgets-to-divide",
+       "3": "adds-wrongly",
+       "4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "signal: 3, 1, 3, 2, −3\nIts energy is 32.",
+      "a": "288",
+      "no": {
+       "96": "doubles-for-squares",
+       "35": "adds-wrongly",
+       "32": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "signal: 1, 0, −1, 4",
+      "a": "18",
+      "no": {
+       "6": "adds-without-squaring",
+       "20": "adds-wrongly",
+       "22": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "signal: 0, 0, 2, −2",
+      "a": "2",
+      "no": {
+       "8": "forgets-to-divide",
+       "3": "adds-wrongly",
+       "4": "leaves-out-the-zeros"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "signal: −1, −3, −3, −1\nIts energy is 20.",
+      "a": "80",
+      "no": {
+       "40": "doubles-for-squares",
+       "22": "adds-wrongly",
+       "82": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "signal: −2, −3, 1, 0, 2",
+      "a": "18",
+      "no": {
+       "8": "adds-without-squaring",
+       "16": "doubles-for-squares",
+       "20": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "signal: −3, 1, 4, 3, 0",
+      "a": "7",
+      "no": {
+       "35": "forgets-to-divide",
+       "8": "adds-wrongly",
+       "9": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "signal: 4, 1, 2, −3\nIts energy is 30.",
+      "a": "120",
+      "no": {
+       "60": "doubles-for-squares",
+       "122": "adds-wrongly",
+       "150": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "signal: −2, 2, 0, 0",
+      "a": "8",
+      "no": {
+       "4": "adds-without-squaring",
+       "0": "lets-minus-cancel",
+       "7": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "signal: −2, 4, 0, 4, 3",
+      "a": "9",
+      "no": {
+       "45": "forgets-to-divide",
+       "10": "adds-wrongly",
+       "8": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "signal: −2, −1, 4, −1\nIts energy is 22.",
+      "a": "198",
+      "no": {
+       "66": "doubles-for-squares",
+       "25": "adds-wrongly",
+       "22": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "signal: 0, −3, 2, 4, 2",
+      "a": "33",
+      "no": {
+       "11": "adds-without-squaring",
+       "22": "doubles-for-squares",
+       "35": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "signal: 2, 0, 4, 4, −3",
+      "a": "9",
+      "no": {
+       "45": "forgets-to-divide",
+       "10": "adds-wrongly",
+       "11": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "signal: 2, −3, 2, −2\nIts energy is 21.",
+      "a": "189",
+      "no": {
+       "192": "adds-wrongly",
+       "210": "adds-wrongly",
+       "198": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "signal: −1, 2, −3, −2",
+      "a": "18",
+      "no": {
+       "8": "adds-without-squaring",
+       "16": "doubles-for-squares",
+       "17": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "signal: 4, −2, 4, 0",
+      "a": "9",
+      "no": {
+       "36": "forgets-to-divide",
+       "10": "adds-wrongly",
+       "8": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "signal: 1, 4, 0, −1\nIts energy is 18.",
+      "a": "72",
+      "no": {
+       "74": "adds-wrongly",
+       "90": "adds-wrongly",
+       "75": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "signal: 2, −2, −3, 0",
+      "a": "17",
+      "no": {
+       "7": "adds-without-squaring",
+       "14": "doubles-for-squares",
+       "19": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "signal: −1, 0, 2, 4, 2",
+      "a": "5",
+      "no": {
+       "25": "forgets-to-divide",
+       "4": "adds-wrongly",
+       "1": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "signal: −3, −2, −3, −2\nIts energy is 26.",
+      "a": "234",
+      "no": {
+       "237": "adds-wrongly",
+       "260": "adds-wrongly",
+       "245": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "signal: 4, −3, 3, 4",
+      "a": "50",
+      "no": {
+       "14": "adds-without-squaring",
+       "52": "adds-wrongly",
+       "54": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "signal: −3, −3, −3, −3, −2",
+      "a": "8",
+      "no": {
+       "7": "adds-wrongly",
+       "2": "adds-without-squaring",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "signal: 3, −3, 0, −2\nIts energy is 22.",
+      "a": "198",
+      "no": {
+       "66": "doubles-for-squares",
+       "201": "adds-wrongly",
+       "220": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "signal: 1, 0, −3, −1",
+      "a": "11",
+      "no": {
+       "5": "adds-without-squaring",
+       "10": "doubles-for-squares",
+       "9": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "signal: −1, 0, −1, −2, 2",
+      "a": "2",
+      "no": {
+       "10": "forgets-to-divide",
+       "1": "adds-wrongly",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "signal: −3, 2, 3, 3\nIts energy is 31.",
+      "a": "124",
+      "no": {
+       "126": "adds-wrongly",
+       "155": "adds-wrongly",
+       "130": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "signal: 0, 4, −2, 4",
+      "a": "36",
+      "no": {
+       "38": "adds-wrongly",
+       "40": "adds-wrongly",
+       "37": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "signal: −3, 0, 4, −3, −1",
+      "a": "7",
+      "no": {
+       "6": "adds-wrongly",
+       "2": "adds-without-squaring",
+       "5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "signal: −1, −1, −2, 0, 2\nIts energy is 10.",
+      "a": "90",
+      "no": {
+       "30": "doubles-for-squares",
+       "93": "adds-wrongly",
+       "100": "adds-wrongly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "seen-for-ever",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "e": "it ends or dies away: finite energy",
+     "p": "it goes on steadily: finite average power",
+     "n": "it grows without end: neither"
+    },
+    "items": [
+     {
+      "t": "4, 4, 4, then 0 for ever",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "8, 4, 2, 1, ½, … always half",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "one clap, then silence for ever",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "a bell that is struck once and rings itself out",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "9, −9, then 0 for ever",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "a swing that is pushed once and comes to rest",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "1, 0.1, 0.01, 0.001, … always a tenth",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "a flash of light, dark before and after",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "1,000 steps of the value 50, then 0 for ever",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "100, 50, 25, … always half",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "a single knock on a door in an endless night",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "0 for a million steps, then 7, then 0 for ever",
+      "g": "e",
+      "e": {
+       "p": "takes-endless-for-large",
+       "n": "takes-endless-for-large"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "3, 3, 3, 3, … for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "1, −1, 1, −1, … for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "a tone that never ends and never gets softer",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "2, 0, 2, 0, … for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "+1 or −1 by the toss of a coin, for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "a hum of a machine that never stops",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "5, then 1, 1, 1, … for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "the ticking of a clock that never stops",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "0, 0, 0, 6, again and again for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "a lighthouse that blinks for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "0.1, 0.1, 0.1, … for ever",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "steady noise like rain that never ends",
+      "g": "p",
+      "e": {
+       "e": "takes-limited-for-ending",
+       "n": "thinks-steady-means-repeating"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "1, 2, 3, 4, 5, … for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "1, 2, 4, 8, … always double",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "a howl that gets louder and louder without end",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "−1, −2, −3, −4, … for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "a swing that goes 10 centimeters farther each time, for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "1, −2, 3, −4, 5, … for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "10, 20, 30, 40, … for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "0, 1, 0, 2, 0, 3, 0, 4, … for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "a tone whose waves grow by a tenth each second, for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "1, 1, 2, 2, 3, 3, … for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "5, 10, 20, 40, … always double",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "a staircase of values, one step up every hour, for ever",
+      "g": "n",
+      "e": {
+       "e": "overlooks-the-growth",
+       "p": "overlooks-the-growth"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "look-longer-and-longer",
+   "can": "long",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "long",
+    "items": [
+     {
+      "id": "i1",
+      "show": "signal: 9, 9, 9, … it goes on like this",
+      "a": "810",
+      "no": {
+       "891": "adds-wrongly",
+       "900": "adds-wrongly",
+       "850": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "signal: 5, −5, 5, −5, … it goes on like this",
+      "a": "25",
+      "no": {
+       "5": "adds-without-squaring",
+       "10": "doubles-for-squares",
+       "12500": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "signal: 5, 5, 5, 5, then only 0",
+      "a": "5",
+      "no": {
+       "100": "forgets-to-divide",
+       "4": "adds-wrongly",
+       "3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "signal: 8, 4, 2, … always half",
+      "a": "84",
+      "no": {
+       "88": "adds-wrongly",
+       "92": "adds-wrongly",
+       "96": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "signal: 4, 6, 4, 6, … it goes on like this",
+      "a": "26",
+      "no": {
+       "5": "adds-without-squaring",
+       "52": "forgets-to-divide",
+       "27": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "signal: 3, 3, 3, … it goes on like this",
+      "a": "180",
+      "no": {
+       "60": "adds-without-squaring",
+       "9": "divides-needlessly",
+       "120": "doubles-for-squares"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "signal: 9, −9, 9, −9, … it goes on like this",
+      "a": "81",
+      "no": {
+       "9": "adds-without-squaring",
+       "8100": "forgets-to-divide",
+       "82": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "signal: 10, 10, 10, 10, then only 0",
+      "a": "20",
+      "no": {
+       "19": "adds-wrongly",
+       "18": "adds-wrongly",
+       "17": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "signal: 40, 20, 10, … always half",
+      "a": "2100",
+      "no": {
+       "70": "adds-without-squaring",
+       "1600": "adds-wrongly",
+       "2200": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "signal: 3, 5, 3, 5, … it goes on like this",
+      "a": "17",
+      "no": {
+       "34": "forgets-to-divide",
+       "18": "adds-wrongly",
+       "19": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "signal: 7, 7, 7, … it goes on like this",
+      "a": "4900",
+      "no": {
+       "4949": "adds-wrongly",
+       "5600": "adds-wrongly",
+       "5145": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "signal: 5, −5, 5, −5, … it goes on like this",
+      "a": "25",
+      "no": {
+       "5": "adds-without-squaring",
+       "10": "doubles-for-squares",
+       "24": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "signal: 10, 10, 10, 10, then only 0",
+      "a": "40",
+      "no": {
+       "400": "forgets-to-divide",
+       "100": "leaves-out-the-zeros",
+       "39": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "signal: 24, 12, 6, … always half",
+      "a": "756",
+      "no": {
+       "792": "adds-wrongly",
+       "793": "adds-wrongly",
+       "830": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "signal: 3, 7, 3, 7, … it goes on like this",
+      "a": "29",
+      "no": {
+       "5": "adds-without-squaring",
+       "58": "forgets-to-divide",
+       "28": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "signal: 8, 8, 8, … it goes on like this",
+      "a": "6400",
+      "no": {
+       "800": "adds-without-squaring",
+       "64": "divides-needlessly",
+       "6464": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "signal: 9, −9, 9, −9, … it goes on like this",
+      "a": "81",
+      "no": {
+       "40500": "forgets-to-divide",
+       "82": "adds-wrongly",
+       "162": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "signal: 10, 10, 10, 10, then only 0",
+      "a": "4",
+      "no": {
+       "400": "forgets-to-divide",
+       "100": "leaves-out-the-zeros",
+       "3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "signal: 16, 8, 4, … always half",
+      "a": "336",
+      "no": {
+       "28": "adds-without-squaring",
+       "256": "adds-wrongly",
+       "320": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "signal: 1, 3, 1, 3, … it goes on like this",
+      "a": "5",
+      "no": {
+       "2": "adds-without-squaring",
+       "10": "forgets-to-divide",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "signal: 8, 8, 8, … it goes on like this",
+      "a": "3200",
+      "no": {
+       "400": "adds-without-squaring",
+       "64": "divides-needlessly",
+       "800": "doubles-for-squares"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "signal: 8, −8, 8, −8, … it goes on like this",
+      "a": "64",
+      "no": {
+       "8": "adds-without-squaring",
+       "16": "doubles-for-squares",
+       "64000": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "signal: 5, 5, 5, 5, then only 0",
+      "a": "10",
+      "no": {
+       "100": "forgets-to-divide",
+       "25": "leaves-out-the-zeros",
+       "11": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "signal: 20, 10, 5, … always half",
+      "a": "525",
+      "no": {
+       "550": "adds-wrongly",
+       "551": "adds-wrongly",
+       "577": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "signal: 2, 6, 2, 6, … it goes on like this",
+      "a": "20",
+      "no": {
+       "4": "adds-without-squaring",
+       "19": "adds-wrongly",
+       "16": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "signal: 5, 5, 5, … it goes on like this",
+      "a": "1250",
+      "no": {
+       "250": "adds-without-squaring",
+       "1275": "adds-wrongly",
+       "1500": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "signal: 3, −3, 3, −3, … it goes on like this",
+      "a": "9",
+      "no": {
+       "4500": "forgets-to-divide",
+       "10": "adds-wrongly",
+       "18": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "signal: 5, 5, 5, 5, then only 0",
+      "a": "2",
+      "no": {
+       "100": "forgets-to-divide",
+       "1": "adds-wrongly",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "signal: 4, 2, 1, … always half",
+      "a": "21",
+      "no": {
+       "7": "adds-without-squaring",
+       "16": "adds-wrongly",
+       "22": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "signal: 2, 6, 2, 6, … it goes on like this",
+      "a": "20",
+      "no": {
+       "40": "forgets-to-divide",
+       "21": "adds-wrongly",
+       "22": "adds-wrongly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "break-the-claim",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“A signal that never gets larger than 1 has a finite energy.”",
+      "a": "1, −1, 1, −1, … for ever",
+      "no": {
+       "1, then 0 for ever": "takes-limited-for-ending",
+       "1, ½, ¼, … always half of the last one": "takes-limited-for-ending"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Endlessly many parts make an endless sum.”",
+      "a": "1 + ¼ + 1/16 + … always a quarter",
+      "no": {
+       "1 + 1 + 1 + … for ever": "takes-endless-for-large",
+       "1 + 4 + 16 + … always four times as much": "takes-endless-for-large"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“If the energy has no limit, it is a power signal.”",
+      "a": "1, 2, 3, 4, … for ever",
+      "no": {
+       "3, −3, 3, −3, … for ever": "overlooks-the-growth",
+       "7, then 0 for ever": "overlooks-the-growth"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Only repeating signals can be power signals.”",
+      "a": "+1 or −1 by coin toss, for ever",
+      "no": {
+       "1, −1, 1, −1, … for ever": "thinks-steady-means-repeating",
+       "one clap, then silence": "thinks-steady-means-repeating"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“If the values add up to 0, the energy is 0.”",
+      "a": "5, −5, then 0 for ever",
+      "no": {
+       "0, 0, 0, 0, 0, … for ever": "lets-minus-cancel",
+       "5, 5, then 0 for ever": "lets-minus-cancel"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“A large value makes it a power signal.”",
+      "a": "1,000, then 0 for ever",
+      "no": {
+       "1, 1, 1, … for ever": "takes-endless-for-large",
+       "1,000, 1,000, … for ever": "takes-endless-for-large"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Weak signals always have a finite energy.”",
+      "a": "0.1, 0.1, 0.1, … for ever",
+      "no": {
+       "0.1, then 0 for ever": "takes-limited-for-ending",
+       "100, then 0 for ever": "takes-limited-for-ending"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“A louder signal always has the larger energy.”",
+      "a": "8 once, against 1 for 100 steps",
+      "no": {
+       "8 once, against 1 once": "adds-wrongly",
+       "8 for 10 steps, against 1 for 10 steps": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Doubling the values doubles the energy.”",
+      "a": "3, 0 against 6, 0",
+      "no": {
+       "0, 0 against 0, 0": "doubles-for-squares",
+       "3, 0 against 3, 3": "doubles-for-squares"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A door slam and an endless hum are to be compared.",
+      "a": "its total energy",
+      "no": {
+       "its average power over endless time": "divides-needlessly",
+       "its number of steps": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "An endless hum is to be described by one number.",
+      "a": "its average power",
+      "no": {
+       "its total energy over all time": "forgets-to-divide",
+       "the sum of its values": "lets-minus-cancel"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A recording of rain lasts one minute.",
+      "a": "energy and mean of this minute",
+      "no": {
+       "neither, for rain is not regular": "thinks-steady-means-repeating",
+       "only the energy of all rain ever": "takes-limited-for-ending"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A pulse has the energy 20. You look at 10 steps, then at 1,000 steps.",
+      "a": "it falls from 2 to 0.02",
+      "no": {
+       "it stays at 20": "forgets-to-divide",
+       "it rises with the time": "divides-needlessly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Why does one square the values and not just add them?",
+      "a": "plus and minus would cancel out",
+      "no": {
+       "squares are always smaller than the values": "doubles-for-squares",
+       "it saves time": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A program shows the energy of a list as 50 and gives no unit.",
+      "a": "not for sure: it is a sum of squares",
+      "no": {
+       "yes: energy is always measured in joules": "takes-the-name-for-a-unit",
+       "yes, if the list is long enough": "takes-the-name-for-a-unit"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The longer signal always has the larger energy.”",
+      "a": "1 for 10 steps, against 5 once",
+      "no": {
+       "1 for 10 steps, against 1 once": "adds-wrongly",
+       "3 for 10 steps, against 5 once": "adds-without-squaring"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Signals with the same energy have the same values.”",
+      "a": "5, 0 against 3, 4",
+      "no": {
+       "5, 0 against 5, 0": "adds-without-squaring",
+       "5, 0 against 4, 4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A list is 4, 2. Somebody adds two zeros at the end.",
+      "a": "the energy stays, the power halves",
+      "no": {
+       "both of them stay as they are": "leaves-out-the-zeros",
+       "the energy halves, the power stays": "divides-needlessly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "All signs are turned around: 2, −3 becomes −2, 3.",
+      "a": "it stays at 13",
+      "no": {
+       "it becomes −13": "lets-minus-cancel",
+       "it falls to 0": "lets-minus-cancel"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The energy of a signal is exactly 0.",
+      "a": "every one of its values is 0",
+      "no": {
+       "its plus and minus cancel out": "lets-minus-cancel",
+       "it ends after the first step": "takes-limited-for-ending"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Recording A has the energy 90 in 10 steps. Recording B has 100 in 50 steps.",
+      "a": "A: 9 against 2",
+      "no": {
+       "B: 100 against 90": "forgets-to-divide",
+       "neither: they are nearly equal": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A steady signal has the average power 4. You watch 25 steps.",
+      "a": "25 × 4 = 100",
+      "no": {
+       "4, for it is steady": "divides-needlessly",
+       "4 ÷ 25 = 0.16": "divides-needlessly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“A signal with a finite energy has to end some day.”",
+      "a": "4, 2, 1, … always half",
+      "no": {
+       "4, 2, 1, then 0 for ever": "takes-endless-for-large",
+       "4, 4, 4, … for ever": "takes-endless-for-large"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“If the average power goes to 0, the energy goes to 0 too.”",
+      "a": "7, then 0 for ever",
+      "no": {
+       "7, 7, 7, … for ever": "forgets-to-divide",
+       "0, 0, 0, … for ever": "forgets-to-divide"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-sheet-that-is-never-full",
+   "can": "half",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a half",
+      "s": "½ + ¼ + ⅛ + …",
+      "n": "1"
+     },
+     {
+      "p": "a quarter",
+      "s": "¼ + 1/16 + 1/64 + …",
+      "n": "⅓"
+     }
+    ]
+   },
+   "materials": "a square sheet of paper and a pencil",
+   "setup": "the square stands for 1; color {p} of it; the next piece is always {p} of the size of the last one: {s}",
+   "ask": "draw the first four parts into the square and write the size into each | add them up as a decimal after each part | does the sum pass {n}? how far is it still away after four parts? | say why it can never get there, though you can always add another part | now the other way: add ¼ + ¼ + ¼ + … ; when is the sheet full? | which of the two sums is like a bell that rings itself out, and which like a hum that never stops?",
+   "watch": [
+    {
+     "see": "you say: endless, so it must get endlessly large",
+     "means": "the parts shrink too fast for that",
+     "next": "look at what is left over after each part"
+    },
+    {
+     "see": "the parts get too small to draw",
+     "means": "that is the point",
+     "next": "go on with numbers"
+    },
+    {
+     "see": "you believe that every shrinking row stays under a limit",
+     "means": "not every one: some shrink too slowly",
+     "next": "½ + ⅓ + ¼ + ⅕ + … passes every limit, very slowly; the proof comes later"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "two-signals-one-choice",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a drum struck once: 8, −4, 2, −1, then 0",
+      "b": "a steady buzz: 1, −1, 1, −1, … for 100 steps",
+      "c": "85 and 100; per step over 100 steps: 0.85 and 1"
+     },
+     {
+      "a": "a camera flash: 10, 5, then 0",
+      "b": "a small lamp: 1, 1, 1, … for 200 steps",
+      "c": "125 and 200; per step over 200 steps: 0.625 and 1"
+     },
+     {
+      "a": "one large wave: 6, −6, 3, then 0",
+      "b": "ripples: 1, −1, 1, −1, … for 50 steps",
+      "c": "81 and 50; per step over 50 steps: 1.62 and 1"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "two signals: {a}; {b}",
+   "ask": "first guess: which one has the larger energy? | work out both energies, then the average power over the longer time | compare: {c} | think of both twice as long, with 0 after the first one: what happens to the four numbers? | which measure would you choose to compare the two, and what for? | name one thing that neither number tells you",
+   "watch": [
+    {
+     "see": "the loud one lost",
+     "means": "a long weak signal can add up to more",
+     "next": "say it with the numbers"
+    },
+    {
+     "see": "you want one right measure",
+     "means": "it depends on the question",
+     "next": "one for: how much in all? one for: how strong while it lasts?"
+    },
+    {
+     "see": "you find that the order in time is lost",
+     "means": "true: 8, 0 and 0, 8 have the same energy",
+     "next": "draw two signals with equal energy that sound quite different"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "integrals and limits": "later mathematics",
+  "signals that shrink slowly, such as 1, ½, ⅓, ¼, …": "the sum of squares stays finite, but showing it takes later mathematics; not asked",
+  "Fourier transform and spectral density": "the page says only that the choice matters later"
+ },
+ "sources": [
+  "https://peer.asee.org/the-signals-and-systems-concept-inventory (summary only)",
+  "the saved page itself",
+  "all sums computed by script"
+ ],
+ "lines": {
+  "sum.i1": "energy = the sum of the squares; how large is it?",
+  "sum.i1.why": "The squares are 1, 16, 4, 1, together 22. No minus is left.",
+  "sum.i2": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i2.why": "The squares are 9, 9, 9, 1, together 28. 28 ÷ 4 = 7.",
+  "sum.i3": "every value is made 2 times as large; what is the energy now?",
+  "sum.i3.why": "Each square gets 2 × 2 = 4 times as large. 4 × 14 = 56.",
+  "sum.i4": "energy = the sum of the squares; how large is it?",
+  "sum.i4.why": "The squares are 1, 0, 9, 4, 16, together 30. No minus is left.",
+  "sum.i5": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i5.why": "The squares are 4, 0, 0, 4, together 8. 8 ÷ 4 = 2. Steps with 0 count too.",
+  "sum.i6": "every value is made 2 times as large; what is the energy now?",
+  "sum.i6.why": "Each square gets 2 × 2 = 4 times as large. 4 × 13 = 52.",
+  "sum.i7": "energy = the sum of the squares; how large is it?",
+  "sum.i7.why": "The squares are 16, 16, 1, 4, together 37. No minus is left.",
+  "sum.i8": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i8.why": "The squares are 1, 0, 4, 4, 1, together 10. 10 ÷ 5 = 2. Steps with 0 count too.",
+  "sum.i9": "every value is made 3 times as large; what is the energy now?",
+  "sum.i9.why": "Each square gets 3 × 3 = 9 times as large. 9 × 32 = 288.",
+  "sum.i10": "energy = the sum of the squares; how large is it?",
+  "sum.i10.why": "The squares are 1, 0, 1, 16, together 18. No minus is left.",
+  "sum.i11": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i11.why": "The squares are 0, 0, 4, 4, together 8. 8 ÷ 4 = 2. Steps with 0 count too.",
+  "sum.i12": "every value is made 2 times as large; what is the energy now?",
+  "sum.i12.why": "Each square gets 2 × 2 = 4 times as large. 4 × 20 = 80.",
+  "sum.i13": "energy = the sum of the squares; how large is it?",
+  "sum.i13.why": "The squares are 4, 9, 1, 0, 4, together 18. No minus is left.",
+  "sum.i14": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i14.why": "The squares are 9, 1, 16, 9, 0, together 35. 35 ÷ 5 = 7. Steps with 0 count too.",
+  "sum.i15": "every value is made 2 times as large; what is the energy now?",
+  "sum.i15.why": "Each square gets 2 × 2 = 4 times as large. 4 × 30 = 120.",
+  "sum.i16": "energy = the sum of the squares; how large is it?",
+  "sum.i16.why": "The squares are 4, 4, 0, 0, together 8. No minus is left.",
+  "sum.i17": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i17.why": "The squares are 4, 16, 0, 16, 9, together 45. 45 ÷ 5 = 9. Steps with 0 count too.",
+  "sum.i18": "every value is made 3 times as large; what is the energy now?",
+  "sum.i18.why": "Each square gets 3 × 3 = 9 times as large. 9 × 22 = 198.",
+  "sum.i19": "energy = the sum of the squares; how large is it?",
+  "sum.i19.why": "The squares are 0, 9, 4, 16, 4, together 33. No minus is left.",
+  "sum.i20": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i20.why": "The squares are 4, 0, 16, 16, 9, together 45. 45 ÷ 5 = 9. Steps with 0 count too.",
+  "sum.i21": "every value is made 3 times as large; what is the energy now?",
+  "sum.i21.why": "Each square gets 3 × 3 = 9 times as large. 9 × 21 = 189.",
+  "sum.i22": "energy = the sum of the squares; how large is it?",
+  "sum.i22.why": "The squares are 1, 4, 9, 4, together 18. No minus is left.",
+  "sum.i23": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i23.why": "The squares are 16, 4, 16, 0, together 36. 36 ÷ 4 = 9. Steps with 0 count too.",
+  "sum.i24": "every value is made 2 times as large; what is the energy now?",
+  "sum.i24.why": "Each square gets 2 × 2 = 4 times as large. 4 × 18 = 72.",
+  "sum.i25": "energy = the sum of the squares; how large is it?",
+  "sum.i25.why": "The squares are 4, 4, 9, 0, together 17. No minus is left.",
+  "sum.i26": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i26.why": "The squares are 1, 0, 4, 16, 4, together 25. 25 ÷ 5 = 5. Steps with 0 count too.",
+  "sum.i27": "every value is made 3 times as large; what is the energy now?",
+  "sum.i27.why": "Each square gets 3 × 3 = 9 times as large. 9 × 26 = 234.",
+  "sum.i28": "energy = the sum of the squares; how large is it?",
+  "sum.i28.why": "The squares are 16, 9, 9, 16, together 50. No minus is left.",
+  "sum.i29": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i29.why": "The squares are 9, 9, 9, 9, 4, together 40. 40 ÷ 5 = 8.",
+  "sum.i30": "every value is made 3 times as large; what is the energy now?",
+  "sum.i30.why": "Each square gets 3 × 3 = 9 times as large. 9 × 22 = 198.",
+  "sum.i31": "energy = the sum of the squares; how large is it?",
+  "sum.i31.why": "The squares are 1, 0, 9, 1, together 11. No minus is left.",
+  "sum.i32": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i32.why": "The squares are 1, 0, 1, 4, 4, together 10. 10 ÷ 5 = 2. Steps with 0 count too.",
+  "sum.i33": "every value is made 2 times as large; what is the energy now?",
+  "sum.i33.why": "Each square gets 2 × 2 = 4 times as large. 4 × 31 = 124.",
+  "sum.i34": "energy = the sum of the squares; how large is it?",
+  "sum.i34.why": "The squares are 0, 16, 4, 16, together 36. No minus is left.",
+  "sum.i35": "average power = sum of the squares ÷ number of steps; how large is it?",
+  "sum.i35.why": "The squares are 9, 0, 16, 9, 1, together 35. 35 ÷ 5 = 7. Steps with 0 count too.",
+  "sum.i36": "every value is made 3 times as large; what is the energy now?",
+  "sum.i36.why": "Each square gets 3 × 3 = 9 times as large. 9 × 10 = 90.",
+  "kind": "think of the signal as going on for ever; which kind is it?",
+  "kind.e": "The sum of the squares stops growing or stays under a limit.",
+  "kind.p": "The sum grows without end, but the mean of the squares settles at a number above 0.",
+  "kind.n": "Not even the mean of the squares stays finite.",
+  "kind.r1": "After three steps nothing is added: 48.",
+  "kind.r2": "The squares shrink to a quarter each time.",
+  "kind.r3": "Only the short clap counts.",
+  "kind.r4": "The ringing gets weaker and weaker.",
+  "kind.r5": "81 + 81 = 162, and that is all.",
+  "kind.r6": "Each swing is smaller than the last, until it stands.",
+  "kind.r7": "1 + 0.01 + 0.0001 + … stays below 1.02.",
+  "kind.r8": "It is over in a moment.",
+  "kind.r9": "Large, but it has an end.",
+  "kind.r10": "A large start does not matter: it dies away fast.",
+  "kind.r11": "One knock, one finite sum.",
+  "kind.r12": "49, however late it comes.",
+  "kind.r13": "The mean of the squares is always 9.",
+  "kind.r14": "Each square is 1, so the mean is 1.",
+  "kind.r15": "Each wave adds the same as the last one.",
+  "kind.r16": "The squares 4 and 0 have the mean 2.",
+  "kind.r17": "It never repeats, yet each square is 1.",
+  "kind.r18": "It keeps the same strength.",
+  "kind.r19": "The one 25 at the start is lost in the mean: 1.",
+  "kind.r20": "Tick after tick adds the same.",
+  "kind.r21": "36 in every four steps: the mean is 9.",
+  "kind.r22": "Dark spells count, but the light always returns.",
+  "kind.r23": "Small, but it never stops: the mean is 0.01.",
+  "kind.r24": "No pattern repeats, but the strength stays.",
+  "kind.r25": "The squares 1, 4, 9, 16 … pull the mean up and up.",
+  "kind.r26": "Each square is four times the last.",
+  "kind.r27": "In thought only: a real loudspeaker has a limit.",
+  "kind.r28": "The squares are the same as for 1, 2, 3, 4.",
+  "kind.r29": "In thought only: no real swing can do that.",
+  "kind.r30": "The signs change, but the squares grow.",
+  "kind.r31": "No mean can hold it.",
+  "kind.r32": "Every second value is 0, and still the others win.",
+  "kind.r33": "A tenth more, again and again, passes every limit.",
+  "kind.r34": "It climbs slowly, but it climbs without end.",
+  "kind.r35": "Doubling again and again passes every limit.",
+  "kind.r36": "However slow, there is no top step.",
+  "long.i1": "how large is the energy of the first 10 steps?",
+  "long.i1.why": "Each step adds 9 × 9 = 81. 10 × 81 = 810. With more steps it goes on growing.",
+  "long.i2": "how large is the average power over the first 500 steps?",
+  "long.i2.why": "Each square is 25, so the mean is 25. The number of steps does not matter here.",
+  "long.i3": "how large is the average power over the first 20 steps?",
+  "long.i3.why": "The energy is 4 × 25 = 100. Divided by 20 steps: 5. The longer you look, the nearer it gets to 0.",
+  "long.i4": "how large is the energy of the first three steps?",
+  "long.i4.why": "64 + 16 + 4 = 84. All further steps together add less than 2.",
+  "long.i5": "how large is the average power over the first 10 steps?",
+  "long.i5.why": "Two steps give 16 + 36 = 52. Divided by 2 that is 26, and so it stays.",
+  "long.i6": "how large is the energy of the first 20 steps?",
+  "long.i6.why": "Each step adds 3 × 3 = 9. 20 × 9 = 180. With more steps it goes on growing.",
+  "long.i7": "how large is the average power over the first 100 steps?",
+  "long.i7.why": "Each square is 81, so the mean is 81. The number of steps does not matter here.",
+  "long.i8": "how large is the average power over the first 20 steps?",
+  "long.i8.why": "The energy is 4 × 100 = 400. Divided by 20 steps: 20. The longer you look, the nearer it gets to 0.",
+  "long.i9": "how large is the energy of the first three steps?",
+  "long.i9.why": "1600 + 400 + 100 = 2100. All further steps together add less than 50.",
+  "long.i10": "how large is the average power over the first 20 steps?",
+  "long.i10.why": "Two steps give 9 + 25 = 34. Divided by 2 that is 17, and so it stays.",
+  "long.i11": "how large is the energy of the first 100 steps?",
+  "long.i11.why": "Each step adds 7 × 7 = 49. 100 × 49 = 4900. With more steps it goes on growing.",
+  "long.i12": "how large is the average power over the first 100 steps?",
+  "long.i12.why": "Each square is 25, so the mean is 25. The number of steps does not matter here.",
+  "long.i13": "how large is the average power over the first 10 steps?",
+  "long.i13.why": "The energy is 4 × 100 = 400. Divided by 10 steps: 40. The longer you look, the nearer it gets to 0.",
+  "long.i14": "how large is the energy of the first three steps?",
+  "long.i14.why": "576 + 144 + 36 = 756. All further steps together add less than 18.",
+  "long.i15": "how large is the average power over the first 10 steps?",
+  "long.i15.why": "Two steps give 9 + 49 = 58. Divided by 2 that is 29, and so it stays.",
+  "long.i16": "how large is the energy of the first 100 steps?",
+  "long.i16.why": "Each step adds 8 × 8 = 64. 100 × 64 = 6400. With more steps it goes on growing.",
+  "long.i17": "how large is the average power over the first 500 steps?",
+  "long.i17.why": "Each square is 81, so the mean is 81. The number of steps does not matter here.",
+  "long.i18": "how large is the average power over the first 100 steps?",
+  "long.i18.why": "The energy is 4 × 100 = 400. Divided by 100 steps: 4. The longer you look, the nearer it gets to 0.",
+  "long.i19": "how large is the energy of the first three steps?",
+  "long.i19.why": "256 + 64 + 16 = 336. All further steps together add less than 8.",
+  "long.i20": "how large is the average power over the first 10 steps?",
+  "long.i20.why": "Two steps give 1 + 9 = 10. Divided by 2 that is 5, and so it stays.",
+  "long.i21": "how large is the energy of the first 50 steps?",
+  "long.i21.why": "Each step adds 8 × 8 = 64. 50 × 64 = 3200. With more steps it goes on growing.",
+  "long.i22": "how large is the average power over the first 1,000 steps?",
+  "long.i22.why": "Each square is 64, so the mean is 64. The number of steps does not matter here.",
+  "long.i23": "how large is the average power over the first 10 steps?",
+  "long.i23.why": "The energy is 4 × 25 = 100. Divided by 10 steps: 10. The longer you look, the nearer it gets to 0.",
+  "long.i24": "how large is the energy of the first three steps?",
+  "long.i24.why": "400 + 100 + 25 = 525. All further steps together add less than 12.5.",
+  "long.i25": "how large is the average power over the first 10 steps?",
+  "long.i25.why": "Two steps give 4 + 36 = 40. Divided by 2 that is 20, and so it stays.",
+  "long.i26": "how large is the energy of the first 50 steps?",
+  "long.i26.why": "Each step adds 5 × 5 = 25. 50 × 25 = 1250. With more steps it goes on growing.",
+  "long.i27": "how large is the average power over the first 500 steps?",
+  "long.i27.why": "Each square is 9, so the mean is 9. The number of steps does not matter here.",
+  "long.i28": "how large is the average power over the first 50 steps?",
+  "long.i28.why": "The energy is 4 × 25 = 100. Divided by 50 steps: 2. The longer you look, the nearer it gets to 0.",
+  "long.i29": "how large is the energy of the first three steps?",
+  "long.i29.why": "16 + 4 + 1 = 21. All further steps together add less than 0.5.",
+  "long.i30": "how large is the average power over the first 100 steps?",
+  "long.i30.why": "Two steps give 4 + 36 = 40. Divided by 2 that is 20, and so it stays.",
+  "claim.i1": "which example shows that this is wrong?",
+  "claim.i1.why": "It never passes 1, and yet each step adds 1 to the sum.",
+  "claim.i2": "which example shows that this is wrong?",
+  "claim.i2.why": "However many parts you add, the sum stays below 4/3.",
+  "claim.i3": "which example shows that this is wrong?",
+  "claim.i3.why": "Here the mean of the squares has no limit either.",
+  "claim.i4": "which example shows that this is wrong?",
+  "claim.i4.why": "It has no pattern, but each square is 1.",
+  "claim.i5": "which example shows that this is wrong?",
+  "claim.i5.why": "The values cancel out. The squares, 25 and 25, do not.",
+  "claim.i6": "which example shows that this is wrong?",
+  "claim.i6.why": "One large value gives a large but finite sum.",
+  "claim.i7": "which example shows that this is wrong?",
+  "claim.i7.why": "Each step adds 0.01, and that never stops.",
+  "claim.i8": "which example shows that this is wrong?",
+  "claim.i8.why": "64 against 100: the weak one lasts longer and wins.",
+  "claim.i9": "which example shows that this is wrong?",
+  "claim.i9.why": "9 becomes 36, which is four times as much.",
+  "claim.i10": "which measure fits the slam?",
+  "claim.i10.why": "Averaged over endless time the slam would give 0. The total says more.",
+  "claim.i11": "which measure fits?",
+  "claim.i11.why": "The total has no limit. The mean per step stays the same.",
+  "claim.i12": "what can you work out from it?",
+  "claim.i12.why": "A recording has an end. The question of for ever belongs to the idea behind it.",
+  "claim.i13": "what happens to the average power?",
+  "claim.i13.why": "20 ÷ 10 = 2 and 20 ÷ 1,000 = 0.02. It goes on toward 0.",
+  "claim.i14": "what is a good reason?",
+  "claim.i14.why": "A strong wave could have the sum 0. The squares show that something is there.",
+  "claim.i15": "is it 50 joules?",
+  "claim.i15.why": "Joules come in only when one knows what the values measure, such as volts across a known part.",
+  "claim.i16": "which example shows that this is wrong?",
+  "claim.i16.why": "10 against 25: the short one wins.",
+  "claim.i17": "which example shows that this is wrong?",
+  "claim.i17.why": "Both have the energy 25, for 9 + 16 = 25.",
+  "claim.i18": "what happens to its two numbers?",
+  "claim.i18.why": "The energy is 20 before and after. 20 ÷ 2 = 10, but 20 ÷ 4 = 5.",
+  "claim.i19": "what happens to the energy?",
+  "claim.i19.why": "A square is the same for plus and minus: 4 + 9 = 13.",
+  "claim.i20": "what can you say?",
+  "claim.i20.why": "Squares are never negative, so nothing can cancel.",
+  "claim.i21": "which one is stronger per step?",
+  "claim.i21.why": "90 ÷ 10 = 9 and 100 ÷ 50 = 2.",
+  "claim.i22": "how large is the energy of these steps?",
+  "claim.i22.why": "Each step brings 4 on average, so 25 steps bring 100.",
+  "claim.i23": "which example shows that this is wrong?",
+  "claim.i23.why": "It never ends, and yet its squares stay below 22 in all.",
+  "claim.i24": "which example shows that this is wrong?",
+  "claim.i24.why": "The power falls toward 0, but the energy stays at 49."
+ }
+}

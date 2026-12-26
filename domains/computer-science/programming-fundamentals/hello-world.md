@@ -17,59 +17,108 @@ status: validated
 # Hello World: Your First Program
 
 ## Core Idea
-A 'Hello World' program is the simplest complete program—it demonstrates the basic syntax needed to execute code and produce output. Writing and running your first program teaches you how to write, save, and execute code in your chosen language.
+A program is a list of orders in a language that a computer can follow. The smallest useful one puts a short text on the screen, by custom “Hello, World!”. Languages differ. In Python the whole program is `print("Hello, World!")`, and the screen shows Hello, World! without quotation marks. The computer follows every sign exactly, and you can learn to do the same with paper and pencil.
 
 ## How It's Best Learned
-Type it yourself rather than copying; make small changes (different text, different output) to see immediate results.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Copy `print("Hello, World!")` by hand, sign by sign: the word print, a parenthesis, a mark, the text, a mark, a parenthesis.
+2. Write under it exactly what the screen shows: Hello, World!
+3. Change one thing at a time and write the new screen. Try another text, then two prints, then a sum with marks and without.
+4. Make a mistake on purpose. Leave out a mark, or write Print. Say which rule is broken.
+5. With a computer, type your program, save it, run it and compare it with your paper. Without one, let a partner play the computer.
+6. Look at the same program in another language and find the text in it.
+
+If you are stuck, read each sign aloud, marks and parentheses too.
 
 ## Common Misconceptions
-That the program must do something complex or useful; actually, simplicity is the point—to see the minimal structure required.
+- “The quotation marks appear on the screen.” They only show where the text begins and ends.
+- “print(2 + 3) and print("2 + 3") do the same.” The first gives 5, and the second gives 2 + 3.
+- “Small slips do not matter.” Print with a capital is an unknown name, and the program stops.
+- “A first program must be useful.” It shows that all the parts work together, before things get harder.
+- “All languages write it like this.” Each language has its own form, and the idea is the same.
 
 ## Questions
 
 ```yaml
-- question: "A student says: 'Hello World is pointless — it doesn't do anything real.' What is the most accurate response?"
+- question: "Why do people begin with a program that only prints Hello, World!?"
   type: multiple-choice
   options:
-    - "It's purely traditional — a rite of passage with no practical purpose beyond convention"
-    - "It tests that the entire toolchain — editor, language runtime, file saving, and execution — is correctly set up before you add any complexity"
-    - "It teaches the most important syntax rule in the language, which is why it's assigned first"
-    - "It demonstrates that computers can display text, which is the foundation of all output operations"
-  answer: 1
-  explanation: "Before you can learn anything else, you need to confirm that your entire development environment actually works. Hello World is the minimal test: if it runs, your text editor saved the file, the language runtime is installed, and you can execute code. If it doesn't run, you have a setup problem to fix before anything else matters. Its simplicity is the feature — you want the smallest possible program so that any failure is easy to diagnose."
+    - "It shows that writing, saving and running all work"
+    - "It is the shortest program that a computer can run"
+    - "It teaches all the rules of the language at once"
+    - "It is needed before other programs will work"
+  answer: 0
+  explanation: "If such a small program fails, the cause is in the setup and is easy to find. There are shorter programs. No other program depends on it."
 
-- question: "Python's Hello World is one line: `print('Hello, World!')`. Java's equivalent requires a class definition, a main method declaration, and a System.out.println call — roughly eight lines. What does this difference reveal?"
+- question: 'What does the Python program print("3 + 4") show on the screen?'
   type: multiple-choice
   options:
-    - "Java is harder to learn and therefore less suitable for beginners than Python"
-    - "Python's approach hides important concepts from beginners that they will eventually need to learn anyway"
-    - "The boilerplate reflects each language's design philosophy: Python prioritizes simplicity and readability; Java enforces object-oriented structure from the very first program"
-    - "Java requires more lines because it is compiled while Python is interpreted, and compiled languages need more explicit instructions"
+    - "7"
+    - '"3 + 4"'
+    - "3 + 4"
+    - "34"
   answer: 2
-  explanation: "The difference is not about difficulty or compilation — it's about what each language's designers valued. Python was designed so that a single expression is a complete program; the philosophy is readability and minimal ceremony. Java enforces that everything belongs to a class and that the entry point is a typed main method; the philosophy is explicit structure. Your first program previews how the language will feel throughout your learning. Neither approach is wrong — they reflect real trade-offs in language design."
+  explanation: "The marks make it a text, so it is copied as it stands. 7 would need print(3 + 4). The marks themselves are never shown."
 
-- question: "The primary purpose of writing a Hello World program is to verify that your development environment is correctly configured before attempting more complex programs."
-  type: true-false
-  answer: true
-  explanation: "Hello World tests the complete toolchain: you need a text editor that can save code, a language runtime that can execute it, and a terminal or IDE that can run it and show output. All of this is infrastructure, and infrastructure problems are common. Hello World is the minimal program that exercises all of it — if it works, you can trust the environment. This is why the tradition persists across decades and dozens of languages: the setup verification need never goes away."
-
-- question: "Once Hello World runs successfully, the main educational value of the exercise is complete — you've learned the basic syntax and can move on."
+- question: 'In Python, Print("Hi") and print("Hi") do the same.'
   type: true-false
   answer: false
-  explanation: "Running Hello World successfully is the beginning, not the end, of the exercise. The deeper value comes from experimenting: changing the text, adding a second print statement, deliberately removing a quotation mark to see the error message. This modify-run-observe loop is the fundamental learning cycle in programming. Each small change tests a hypothesis about how the language works; the immediate feedback builds your mental model. The setup verification is just the prerequisite."
+  explanation: "Capitals count. Python knows print. For Print it stops with a NameError."
 
-- question: "Why is typing a Hello World program by hand — rather than copying and pasting it — more educational, even though the final program is identical?"
+- question: "A program with two print lines can put both texts on one line of the screen."
+  type: true-false
+  answer: true
+  explanation: 'Normally each print ends its line. With end=" " in the first print, the second goes on in the same line.'
+
+- question: "A friend’s program print(Hello) stops with a NameError. What does the message mean, and how do you mend it?"
   type: short-answer
-  answer: "Typing it yourself builds muscle memory for the exact syntax: where the parentheses go, which kind of quotes are used, where semicolons are required. More importantly, you are likely to make a mistake — a missing quotation mark, a misspelled function name — and reading the resulting error message is itself a lesson. Learning to interpret error messages is a skill you use every day as a programmer. Copying and pasting bypasses both the muscle memory and the error-reading practice."
-  explanation: "There is also a deeper principle: active engagement with material produces better retention than passive exposure. Typing forces you to process each character individually; copying does not. The typo and error-message cycle is not a setback — it is the first instance of the debugging loop that defines programming practice at every level of expertise."
+  answer: 'Without quotation marks Python takes Hello for the name of something stored, and nothing is stored there. Put marks round it: print("Hello").'
+  explanation: "The program can be read, so it is not a SyntaxError. The word is simply unknown."
 ```
 
 ## Explainer
 
-Every programming journey starts the same way: you write a program that prints "Hello, World!" to the screen and run it. This tradition dates back to the 1970s, when Brian Kernighan used it in a tutorial for the C programming language, and it has been the standard first program in virtually every language since. The reason is not sentimentality — it is practicality. Before you can learn anything else, you need to verify that your entire toolchain works: your text editor, your language installation, your ability to save a file, and your ability to execute it. Hello World tests all of this with the smallest possible program.
+A program is a list of orders that a computer can follow. The computer carries them out one by one, from top to bottom.
 
-In Python, the entire program is one line: `print("Hello, World!")`. In Java, it requires a class definition, a main method, and a System.out.println call — roughly eight lines of boilerplate to produce the same output. In C, you need a #include directive, a main function, and a printf call. These differences are not arbitrary; they reveal each language's philosophy. Python prioritizes simplicity and readability. Java enforces object-oriented structure from the start. C gives you direct control but requires you to specify more. Noticing these differences in your first program gives you a preview of how the language will feel as you learn more.
+Most courses begin with a tiny program that greets the world. The custom is often traced to Brian Kernighan, who used such a program at Bell Labs in the 1970s. Languages differ. Python needs one line, while Java and C need several lines around it. This page shows Python 3.
 
-The act of typing the program yourself — rather than copying and pasting — matters more than it seems. Your fingers need to learn where the parentheses, quotes, and semicolons go. You will likely make a mistake: a missing quotation mark, a misspelled function name, a wrong kind of bracket. The error message you get is itself a lesson. Learning to read error messages — to see that "SyntaxError: EOL while scanning string literal" means you forgot a closing quote — is a skill you will use every day as a programmer. Your first bug is as educational as your first successful run.
+```python
+print("Hello, World!")
+```
 
-Once Hello World runs, experiment with it. Change the text inside the quotes. Add a second print statement. Try removing the parentheses and see what happens. This exploratory instinct — changing one thing, running the program, observing the result — is the fundamental loop of learning to program. You are not just memorizing syntax; you are building a mental model of how the computer interprets your instructions. Every modification tests a small hypothesis about how the language works, and the immediate feedback from running the program confirms or corrects your understanding.
+The screen shows this:
+
+```
+Hello, World!
+```
+
+The word `print` is the order. The parentheses hold what it works on. The quotation marks show where the text begins and ends. They do not appear on the screen.
+
+Now follow a longer program from start to end.
+
+```python
+greeting = "Hello"
+name = "World"
+print(greeting, name)
+print(greeting + ",", name + "!")
+```
+
+Line 1 stores the text `Hello` under the name `greeting`. Line 2 stores the text `World` under the name `name`. Neither line shows anything.
+
+Line 3 has no marks around `greeting` and `name`. So Python takes what is stored there. The comma puts one space between the two texts.
+
+Line 4 uses `+` to join a comma onto the first text, with no space. It joins an exclamation mark onto the second text in the same way. The comma between the two joined parts gives one space.
+
+The screen has two lines in all:
+
+```
+Hello World
+Hello, World!
+```
+
+Watch the marks. With marks, something is text. Without marks, it is a name or a sum.
+
+Sometimes a program stops. If a quotation mark is missing, Python reports a SyntaxError. Python 3.14 says `unterminated string literal (detected at line 1)`. A wrong name gives a NameError. The message is there to help you find the place, so read it. The computer follows every sign exactly, so capitals and spaces count too.
+
+Take one habit with you. Change one thing, say what should happen, and then look. You can do this on paper, sign by sign, before any computer runs your program. When your guess is wrong, you have found a rule to learn.

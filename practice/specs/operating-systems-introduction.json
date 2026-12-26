@@ -1,0 +1,1447 @@
+{
+ "topic": "operating-systems-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "the operating system (OS) is the software between the programs and the machine; Windows, macOS, Linux, Android and iOS are examples",
+  "share": "it shares: processor time, memory, storage and devices among the programs",
+  "same": "it gives programs simple orders such as open, read and write that work on many kinds of hardware; such a request to the OS is called a system call; a driver is the part that knows one device",
+  "guard": "it guards: each program has memory of its own and cannot simply reach into that of another",
+  "turns": "one processor core works on one program at a time (leaving special hardware aside); quick turns make it look like all at once",
+  "not_all": "windows and icons are only what you see; the kernel, the core of the OS, does the work below"
+ },
+ "can": {
+  "role": {
+   "claim": "recognize",
+   "does": "tells sharing, simple orders, guarding and the job of an app apart"
+  },
+  "turn": {
+   "claim": "produce",
+   "does": "works out who has the processor when programs take turns"
+  },
+  "steps": {
+   "claim": "produce",
+   "does": "puts the steps of a request in order"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains what an OS can and cannot do"
+  },
+  "play": {
+   "claim": "explain",
+   "does": "plays the scheduler and compares two rules"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "writes down what happens behind one tap"
+  }
+ },
+ "errors": {
+  "mixes-up-the-roles": {
+   "looks": "names another role",
+   "suggests": "the roles work together, so the story touches more than one",
+   "next": "ask: is something handed out, made simple, or kept apart?"
+  },
+  "gives-the-app-s-job-to-the-os": {
+   "looks": "takes a job of the app for a job of the OS",
+   "suggests": "everything seems to come from the computer",
+   "next": "would another app do it in another way? then it is the app"
+  },
+  "lets-one-run-to-the-end": {
+   "looks": "lets a program finish before the next begins",
+   "suggests": "people often work like that",
+   "next": "after each turn the next program in line gets the core"
+  },
+  "forgets-who-has-finished": {
+   "looks": "gives a turn to a program that is done",
+   "suggests": "the line gets shorter when one is done",
+   "next": "cross out one box for each turn"
+  },
+  "slips-by-one-turn": {
+   "looks": "is one turn off",
+   "suggests": "the first turn is number 1",
+   "next": "number the turns under the row"
+  },
+  "thinks-all-run-at-once": {
+   "looks": "says that one core runs all programs at the same moment",
+   "suggests": "the turns are too quick to see",
+   "next": "one core, one program at a time"
+  },
+  "thinks-programs-reach-the-hardware": {
+   "looks": "lets an app work the device itself",
+   "suggests": "it looks like that from outside",
+   "next": "the app asks, the OS does it"
+  },
+  "thinks-the-os-is-the-screen": {
+   "looks": "takes windows and icons for the whole OS",
+   "suggests": "that is the part one sees",
+   "next": "a machine with no screen has an OS as well"
+  },
+  "trusts-the-os-too-far": {
+   "looks": "thinks the OS prevents every mistake",
+   "suggests": "it guards the programs from one another, not each program from itself",
+   "next": "ask which wall the OS has built, and what lies inside it"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the order of two steps",
+   "suggests": "some steps happen out of sight",
+   "next": "what must be known before the next step can be done?"
+  },
+  "starts-at-the-end": {
+   "looks": "begins at the end",
+   "suggests": "the last step is the one people see",
+   "next": "who asks first?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-does-it",
+   "can": "role",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "role",
+    "groups": {
+     "h": "it shares something out",
+     "s": "it makes devices look alike",
+     "p": "it guards and keeps apart",
+     "a": "not the OS: a job of the app"
+    },
+    "items": [
+     {
+      "t": "A song plays on while you type. Both get the processor in turns.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Ten programs are open, and each gets a piece of memory.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Three people send pages to one printer. They come out one job after another.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A big copy job runs, yet the mouse still moves.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Two apps download at once and share the connection.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A new file gets free space on the disk.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A program closes, and its memory is given to others.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A game waits for a key, and meanwhile another program gets the processor.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Memory runs short, so the OS moves a sleeping program’s data to the disk.",
+      "g": "h",
+      "e": {
+       "s": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The same Save works on a USB stick and on a built-in disk.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "An app takes a photo without knowing who made the camera.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A new mouse from another maker works with every program.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "You see files and folders, not numbered blocks on a chip.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A text program prints on two very different printers.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "An old program runs on a new laptop with another kind of disk.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A game asks for a sound and need not know the loudspeaker.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A programmer writes open(“notes”) and nothing about the disk.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A headset or a loudspeaker: the music app does the same for both.",
+      "g": "s",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "p": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "One app crashes, and the others go on.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A game tries to read the memory of a mail program and is stopped.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "An app asks for the camera and gets nothing until you allow it.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A user without the right cannot open another user’s files.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A program with a bug cannot write over the OS itself.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A program tries to end a program of another user. The OS refuses.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "An app wants to give a direct order to the disk. The processor refuses.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A guest account cannot change the system settings.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A program ends and another starts in the same memory. It finds nothing of the old data.",
+      "g": "p",
+      "e": {
+       "h": "mixes-up-the-roles",
+       "s": "mixes-up-the-roles",
+       "a": "mixes-up-the-roles"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A chess program picks its next move.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A drawing program offers a new brush.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A word processor underlines a misspelled word.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A calculator works out 12 × 12.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A music app guesses which song you might like.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A photo app turns a picture gray.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A map app finds the shortest way.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "A game decides that you need 100 points to win.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A quiz app shuffles its questions.",
+      "g": "a",
+      "e": {
+       "h": "gives-the-app-s-job-to-the-os",
+       "s": "gives-the-app-s-job-to-the-os",
+       "p": "gives-the-app-s-job-to-the-os"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "whose-turn-is-it",
+   "can": "turn",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "turn",
+    "items": [
+     {
+      "id": "i1",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 3, C 4",
+      "a": "C",
+      "no": {
+       "A": "slips-by-one-turn",
+       "B": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 1, B 2, C 4",
+      "a": "C",
+      "no": {
+       "A": "forgets-who-has-finished",
+       "B": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 2, B 3, C 2",
+      "a": "7",
+      "no": {
+       "9": "forgets-who-has-finished",
+       "6": "slips-by-one-turn",
+       "8": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 2, B 1, C 3",
+      "a": "B",
+      "no": {
+       "A": "lets-one-run-to-the-end",
+       "C": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 4, B 1, C 1, D 1",
+      "a": "7",
+      "no": {
+       "4": "lets-one-run-to-the-end",
+       "8": "slips-by-one-turn",
+       "18": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 4, C 1",
+      "a": "B",
+      "no": {
+       "A": "forgets-who-has-finished",
+       "C": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 3, B 2, C 1",
+      "a": "no: one core does one turn at a time",
+      "no": {
+       "yes: they all run at the same moment": "thinks-all-run-at-once",
+       "yes: but only A and B can": "thinks-all-run-at-once"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 4, B 1, C 1, D 2",
+      "a": "A",
+      "no": {
+       "B": "slips-by-one-turn",
+       "C": "forgets-who-has-finished",
+       "D": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 3, B 3, C 4",
+      "a": "C",
+      "no": {
+       "A": "forgets-who-has-finished",
+       "B": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 3, B 1, C 3, D 2",
+      "a": "9",
+      "no": {
+       "12": "forgets-who-has-finished",
+       "8": "slips-by-one-turn",
+       "3": "thinks-all-run-at-once"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 3, B 3, C 2",
+      "a": "C",
+      "no": {
+       "A": "lets-one-run-to-the-end",
+       "B": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 4, C 1",
+      "a": "8",
+      "no": {
+       "4": "lets-one-run-to-the-end",
+       "9": "slips-by-one-turn",
+       "7": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 1, C 4",
+      "a": "C",
+      "no": {
+       "A": "slips-by-one-turn",
+       "B": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 1, B 2, C 2, D 1",
+      "a": "no: one core does one turn at a time",
+      "no": {
+       "yes: they all run at the same moment": "thinks-all-run-at-once",
+       "yes: but only A and B can": "thinks-all-run-at-once"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 1, B 4, C 3, D 2",
+      "a": "D",
+      "no": {
+       "A": "slips-by-one-turn",
+       "B": "slips-by-one-turn",
+       "C": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 2, B 4, C 3",
+      "a": "B",
+      "no": {
+       "A": "forgets-who-has-finished",
+       "C": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 3, B 2, C 2",
+      "a": "7",
+      "no": {
+       "9": "forgets-who-has-finished",
+       "6": "slips-by-one-turn",
+       "8": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 3, B 1, C 2, D 4",
+      "a": "B",
+      "no": {
+       "A": "lets-one-run-to-the-end",
+       "C": "slips-by-one-turn",
+       "D": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 3, B 3, C 4",
+      "a": "7",
+      "no": {
+       "3": "lets-one-run-to-the-end",
+       "8": "slips-by-one-turn",
+       "11": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 3, B 1, C 3",
+      "a": "C",
+      "no": {
+       "A": "slips-by-one-turn",
+       "B": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 1, B 4, C 2, D 3",
+      "a": "D",
+      "no": {
+       "A": "slips-by-one-turn",
+       "B": "slips-by-one-turn",
+       "C": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 4, B 2, C 1, D 2",
+      "a": "A",
+      "no": {
+       "B": "lets-one-run-to-the-end",
+       "C": "slips-by-one-turn",
+       "D": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 2, C 4",
+      "a": "C",
+      "no": {
+       "A": "forgets-who-has-finished",
+       "B": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 3, B 2, C 3",
+      "a": "8",
+      "no": {
+       "9": "forgets-who-has-finished",
+       "7": "slips-by-one-turn",
+       "3": "thinks-all-run-at-once"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 1, C 2",
+      "a": "B",
+      "no": {
+       "A": "lets-one-run-to-the-end",
+       "C": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 4, B 2, C 1, D 4",
+      "a": "6",
+      "no": {
+       "2": "lets-one-run-to-the-end",
+       "7": "slips-by-one-turn",
+       "5": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 1, B 3, C 2",
+      "a": "B",
+      "no": {
+       "A": "forgets-who-has-finished",
+       "C": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 2, C 3",
+      "a": "A",
+      "no": {
+       "B": "slips-by-one-turn",
+       "C": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 3, C 2",
+      "a": "B",
+      "no": {
+       "A": "slips-by-one-turn",
+       "C": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 2, B 4, C 4, D 1",
+      "a": "C",
+      "no": {
+       "A": "forgets-who-has-finished",
+       "B": "forgets-who-has-finished",
+       "D": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 1, B 1, C 3, D 3",
+      "a": "8",
+      "no": {
+       "12": "forgets-who-has-finished",
+       "9": "slips-by-one-turn",
+       "10": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 1, B 3, C 4, D 3",
+      "a": "A",
+      "no": {
+       "B": "slips-by-one-turn",
+       "C": "slips-by-one-turn",
+       "D": "slips-by-one-turn"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 2, B 4, C 2",
+      "a": "4",
+      "no": {
+       "2": "lets-one-run-to-the-end",
+       "5": "slips-by-one-turn",
+       "8": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 1, C 4",
+      "a": "A",
+      "no": {
+       "B": "slips-by-one-turn",
+       "C": "forgets-who-has-finished"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "One core, one turn each, in the order A, B, C, again and again. Who is done drops out.\nTurns needed: A 4, B 3, C 4",
+      "a": "A",
+      "no": {
+       "B": "slips-by-one-turn",
+       "C": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "One core, one turn each, in the order A, B, C, D, again and again. Who is done drops out.\nTurns needed: A 3, B 2, C 2, D 3",
+      "a": "A",
+      "no": {
+       "B": "lets-one-run-to-the-end",
+       "C": "slips-by-one-turn",
+       "D": "slips-by-one-turn"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "behind-one-tap",
+   "can": "steps",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "save",
+      "steps": [
+       "You choose Save in a text program",
+       "The program asks the OS to write a file",
+       "The OS checks whether the program is allowed to",
+       "The OS looks for free space in storage",
+       "The driver tells the storage device what to write",
+       "The OS reports back that it has been written",
+       "The program shows the word saved"
+      ]
+     },
+     {
+      "id": "key",
+      "steps": [
+       "A finger presses a key",
+       "The keyboard sends a signal to the computer",
+       "The processor breaks off what it is doing",
+       "The OS finds out which key it was",
+       "The OS hands the letter to the program in front",
+       "The program puts the letter into its text"
+      ]
+     },
+     {
+      "id": "start",
+      "steps": [
+       "You tap the icon of an app",
+       "The OS finds the program file in storage",
+       "The OS sets aside memory for it",
+       "The program is copied into that memory",
+       "The program gets its turn on the processor",
+       "Its first screen appears"
+      ]
+     },
+     {
+      "id": "camera",
+      "steps": [
+       "An app wants to use the camera for the first time",
+       "The OS stops the request and asks you",
+       "You allow it",
+       "The OS lets the request through to the camera’s driver",
+       "The camera delivers a picture",
+       "The app shows the picture"
+      ]
+     },
+     {
+      "id": "boot",
+      "steps": [
+       "You press the power button",
+       "A small built-in program checks the hardware",
+       "It loads the kernel from storage into memory",
+       "The kernel starts and gets the devices ready",
+       "The first services begin to run",
+       "You see the screen where you sign in",
+       "You open an app"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-follows-from-that",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A small computer in a washing machine has no screen.",
+      "a": "yes, an OS needs no screen",
+      "no": {
+       "no, for there are no icons": "thinks-the-os-is-the-screen",
+       "no, only phones and laptops have one": "thinks-the-os-is-the-screen"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two programs write into the same piece of memory, with no OS between them.",
+      "a": "one spoils the data of the other",
+      "no": {
+       "the memory grows to hold both": "trusts-the-os-too-far",
+       "the slower one waits by itself": "trusts-the-os-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A calculator app adds wrongly and shows 5 for 2 + 2.",
+      "a": "it cannot know what is meant",
+      "no": {
+       "it only watches the large apps": "trusts-the-os-too-far",
+       "it needs an update to do so": "trusts-the-os-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A computer has one core. Music, a download and a text program are open.",
+      "a": "the core switches between them quickly",
+      "no": {
+       "the core does all three in the same moment": "thinks-all-run-at-once",
+       "two of them only pretend to be open": "thinks-all-run-at-once"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A computer has four cores and twenty busy programs.",
+      "a": "they still have to take turns",
+      "no": {
+       "each of them gets its own core": "thinks-all-run-at-once",
+       "sixteen of them can never run": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A music app stops working. The OS closes it.",
+      "a": "it stays as it is",
+      "no": {
+       "it is closed as well": "thinks-all-run-at-once",
+       "it has to be opened again": "mixes-up-the-roles"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "You unplug a USB stick while a file is being written.",
+      "a": "the file on it may be broken",
+      "no": {
+       "the OS finishes writing without the stick": "trusts-the-os-too-far",
+       "nothing, for the OS guards all files": "trusts-the-os-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A program is written for one OS. You try to start it on another.",
+      "a": "it does not run as it is",
+      "no": {
+       "it runs, since all computers are alike": "trusts-the-os-too-far",
+       "it runs, but a little slower": "trusts-the-os-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "An app wants to save a file.",
+      "a": "it asks the OS to write it",
+      "no": {
+       "it steers the disk directly": "thinks-programs-reach-the-hardware",
+       "it waits until the OS notices": "mixes-up-the-roles"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The desktop picture is changed.",
+      "a": "nothing: it works as before",
+      "no": {
+       "it is replaced as well": "thinks-the-os-is-the-screen",
+       "it starts all over again": "thinks-the-os-is-the-screen"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Nobody touches a computer, and no program has anything to do.",
+      "a": "it waits for the next event",
+      "no": {
+       "it does sums in a circle without end": "mixes-up-the-roles",
+       "it draws the icons again and again": "thinks-the-os-is-the-screen"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A program asks for a file that belongs to another user.",
+      "a": "the OS, by its list of rights",
+      "no": {
+       "the program, if it is polite": "thinks-programs-reach-the-hardware",
+       "the disk, by the size of the file": "thinks-programs-reach-the-hardware"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A tablet slows down when forty apps are open.",
+      "a": "memory runs short",
+      "no": {
+       "the icons take up the screen": "thinks-the-os-is-the-screen",
+       "each app has made the core smaller": "mixes-up-the-roles"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A maker brings out a new kind of printer.",
+      "a": "a driver for this printer",
+      "no": {
+       "a new version of every app": "thinks-programs-reach-the-hardware",
+       "a second screen": "thinks-the-os-is-the-screen"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Every program promises to be fair and to hand the core on.",
+      "a": "one mistake would stop everything",
+      "no": {
+       "programs cannot make promises": "mixes-up-the-roles",
+       "the core would soon run too hot": "mixes-up-the-roles"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A program from the year 2015 opens a file on a kind of disk built in 2025.",
+      "a": "its order “open” has not changed",
+      "no": {
+       "the old program knew the new disk": "thinks-programs-reach-the-hardware",
+       "the disk turns itself into an old one": "thinks-programs-reach-the-hardware"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You allow an app to use the microphone.",
+      "a": "it opened one door for one app",
+      "no": {
+       "it opened everything for all apps": "mixes-up-the-roles",
+       "it checked that the app is honest": "trusts-the-os-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "One program has crashed. Somebody says: now all my files are gone.",
+      "a": "files in storage are still there",
+      "no": {
+       "files live inside the program": "mixes-up-the-roles",
+       "the OS deletes them to be safe": "trusts-the-os-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A quick task and a long task arrive together. The OS gives turns.",
+      "a": "the quick task",
+      "no": {
+       "the long task": "lets-one-run-to-the-end",
+       "neither: turns change nothing": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A clock signal breaks into a running program many times a second.",
+      "a": "the OS gets the core back",
+      "no": {
+       "the program learns to count": "mixes-up-the-roles",
+       "the screen is drawn again": "thinks-the-os-is-the-screen"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A phone app wants to know where you are.",
+      "a": "app, OS, then the location chip",
+      "no": {
+       "app, then straight to the chip": "thinks-programs-reach-the-hardware",
+       "chip, then app, then the OS": "thinks-programs-reach-the-hardware"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A computer game may use at most half of the processor.",
+      "a": "the OS that hands out turns",
+      "no": {
+       "the game itself, by its own count": "thinks-programs-reach-the-hardware",
+       "the screen, by showing less": "thinks-the-os-is-the-screen"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "An update of the OS mends a hole in the wall between programs.",
+      "a": "a bad app could have used it",
+      "no": {
+       "the desktop gets a new look": "thinks-the-os-is-the-screen",
+       "apps get to add new features": "mixes-up-the-roles"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two programs want to print at the same moment.",
+      "a": "it puts the two jobs in a line",
+      "no": {
+       "it prints the pages of both mixed": "mixes-up-the-roles",
+       "it closes one of the two programs": "lets-one-run-to-the-end"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "An app asks for your list of contacts. You tap “do not allow”.",
+      "a": "the OS hands over no contacts",
+      "no": {
+       "the app fetches them from storage itself": "thinks-programs-reach-the-hardware",
+       "the OS makes sure the app is honest": "trusts-the-os-too-far"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A program no longer answers, but the mouse still moves.",
+      "a": "other programs still get their turns",
+      "no": {
+       "the mouse works without any OS at all": "thinks-programs-reach-the-hardware",
+       "the program has handed on its memory": "mixes-up-the-roles"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "you-are-the-scheduler",
+   "can": "play",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "6",
+      "b": "1",
+      "c": "2",
+      "one": "A is done after 6, B after 7, C after 9; mean 7 1/3",
+      "two": "B is done after 2, C after 5, A after 9; mean 5 1/3"
+     },
+     {
+      "a": "5",
+      "b": "2",
+      "c": "1",
+      "one": "A is done after 5, B after 7, C after 8; mean 6 2/3",
+      "two": "C is done after 3, B after 5, A after 8; mean 5 1/3"
+     },
+     {
+      "a": "3",
+      "b": "3",
+      "c": "3",
+      "one": "A is done after 3, B after 6, C after 9; mean 6",
+      "two": "A is done after 7, B after 8, C after 9; mean 8"
+     }
+    ]
+   },
+   "materials": "squared paper and pencil",
+   "setup": "three programs want the core: A needs {a} boxes, B {b}, C {c}; they arrive together; two rules: rule 1, each runs to its end, A, then B, then C; rule 2, one box each in turn, and who is done drops out",
+   "ask": "draw one row of boxes for each rule and write the letters in | note after how many boxes each program is done, and take the mean | compare: rule 1: {one}; rule 2: {two} | for whom is each rule better? | which rule would you want if B is the letter you are typing? | now add: each change from one program to another costs half a box; what does that do to rule 2? | find numbers for which turns make the mean worse",
+   "watch": [
+    {
+     "see": "you get a turn too many",
+     "means": "a finished program still stands in line",
+     "next": "cross out a box for each turn"
+    },
+    {
+     "see": "you call one rule the best",
+     "means": "it depends on what is wanted: a short wait or little changing",
+     "next": "name a job for which the other one is better"
+    },
+    {
+     "see": "all three equal, and turns are worse for the mean",
+     "means": "right: all get done late together",
+     "next": "say why in one sentence"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-tap-many-helpers",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a voice message is recorded"
+     },
+     {
+      "x": "a photo is sent to the printer"
+     },
+     {
+      "x": "a film is played from a USB stick"
+     },
+     {
+      "x": "a game is paused because a call comes in"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "think of a device in which {x}; you need not have it",
+   "ask": "write the story in six to eight steps, from the finger to the result | write behind each step who does it: a person, the app, the OS or a device | mark each step of the OS with a letter: S for sharing, M for making simple, G for guarding | is there at least one of each? if not, look for what you left out | explain one of the steps to a partner, or aloud to yourself, without the words system or computer | which step would be missed if there were no OS, and what would happen then?",
+   "watch": [
+    {
+     "see": "the app works the device itself",
+     "means": "nearly always the app asks the OS",
+     "next": "put a step in between"
+    },
+    {
+     "see": "there is no guarding in it",
+     "means": "who may use the microphone, the file, the memory?",
+     "next": "add the check"
+    },
+    {
+     "see": "a step fits two letters",
+     "means": "that is common",
+     "next": "write both and say why"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which OS is best": "a matter of taste and purpose",
+  "privilege levels and paging": "next topics",
+  "the count of processes in one app": "differs from app to app"
+ },
+ "sources": [
+  "https://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf (opened)",
+  "all schedules computed by script"
+ ],
+ "lines": {
+  "role": "what does the operating system do here, or is it not the OS at all?",
+  "role.h": "There is not enough for all at once, so the OS decides who gets what and when.",
+  "role.s": "The program gives one simple order. The OS and its driver know the device.",
+  "role.p": "A program gets no further than the OS allows.",
+  "role.a": "The app itself decides this. Another app could do it in another way.",
+  "role.r1": "Processor time is handed out in small pieces.",
+  "role.r2": "The OS decides which piece belongs to whom.",
+  "role.r3": "The printer is shared by making a line.",
+  "role.r4": "The copy job does not get the processor all the time.",
+  "role.r5": "Each gets a part of what the line can carry.",
+  "role.r6": "The OS keeps the list of what is free.",
+  "role.r7": "What is no longer needed is handed out again.",
+  "role.r8": "Time that one does not need goes to another.",
+  "role.r9": "The scarce space goes to those who need it now.",
+  "role.r10": "The app says write. How the stick does it is hidden.",
+  "role.r11": "The driver knows this one camera.",
+  "role.r12": "Programs get “moved left”, not the signals of this mouse.",
+  "role.r13": "Files are a simple picture that the OS gives.",
+  "role.r14": "It gives the same order both times.",
+  "role.r15": "The order for reading a file has stayed the same.",
+  "role.r16": "The sound order is the same on every machine with this OS.",
+  "role.r17": "The hard part is done by the OS.",
+  "role.r18": "The OS sends the sound to the device that is there.",
+  "role.r19": "The fault stays inside one program’s own space.",
+  "role.r20": "Each program has a space of its own.",
+  "role.r21": "The OS stands between the app and the device.",
+  "role.r22": "The OS checks who asks before it opens a file.",
+  "role.r23": "The memory of the kernel is closed to it.",
+  "role.r24": "Who owns the program decides who may stop it.",
+  "role.r25": "Such orders are kept for the kernel.",
+  "role.r26": "The OS asks for the right to do so.",
+  "role.r27": "The OS clears the space before it hands it on.",
+  "role.r28": "Which move is good is worked out by the chess program.",
+  "role.r29": "The brush belongs to the drawing program.",
+  "role.r30": "Its own word list decides this.",
+  "role.r31": "The sum is part of the calculator program.",
+  "role.r32": "The guess is made by the app and its maker.",
+  "role.r33": "The app changes the picture’s numbers.",
+  "role.r34": "Finding the way is the job of the map app.",
+  "role.r35": "That is a rule of the game.",
+  "role.r36": "The app has its own way to mix them.",
+  "turn.i1": "who has the core in turn number 9?",
+  "turn.i1.why": "The turns: A B C A B C A B C A C.",
+  "turn.i2": "who finishes last?",
+  "turn.i2.why": "The turns: A B C B C C C.",
+  "turn.i3": "after how many turns is everything done?",
+  "turn.i3.why": "The turns: A B C A B C B.",
+  "turn.i4": "who is done first?",
+  "turn.i4.why": "The turns: A B C A C C.",
+  "turn.i5": "in which turn does A finish?",
+  "turn.i5.why": "The turns: A B C D A A A.",
+  "turn.i6": "who has the core in turn number 7?",
+  "turn.i6.why": "The turns: A B C A B A B A B.",
+  "turn.i7": "does the core ever work on two of them in the same turn?",
+  "turn.i7.why": "The turns: A B C A B A. The core is never split.",
+  "turn.i8": "who has the core in turn number 7?",
+  "turn.i8.why": "The turns: A B C D A D A A.",
+  "turn.i9": "who finishes last?",
+  "turn.i9.why": "The turns: A B C A B C A B C C.",
+  "turn.i10": "after how many turns is everything done?",
+  "turn.i10.why": "The turns: A B C D A C D A C.",
+  "turn.i11": "who is done first?",
+  "turn.i11.why": "The turns: A B C A B C A B.",
+  "turn.i12": "in which turn does A finish?",
+  "turn.i12.why": "The turns: A B C A B A B A B.",
+  "turn.i13": "who has the core in turn number 5?",
+  "turn.i13.why": "The turns: A B C A C A C A C.",
+  "turn.i14": "does the core ever work on two of them in the same turn?",
+  "turn.i14.why": "The turns: A B C D B C. The core is never split.",
+  "turn.i15": "who has the core in turn number 7?",
+  "turn.i15.why": "The turns: A B C D B C D B C B.",
+  "turn.i16": "who finishes last?",
+  "turn.i16.why": "The turns: A B C A B C B C B.",
+  "turn.i17": "after how many turns is everything done?",
+  "turn.i17.why": "The turns: A B C A B C A.",
+  "turn.i18": "who is done first?",
+  "turn.i18.why": "The turns: A B C D A C D A D D.",
+  "turn.i19": "in which turn does A finish?",
+  "turn.i19.why": "The turns: A B C A B C A B C C.",
+  "turn.i20": "who has the core in turn number 5?",
+  "turn.i20.why": "The turns: A B C A C A C.",
+  "turn.i21": "who has the core in turn number 7?",
+  "turn.i21.why": "The turns: A B C D B C D B D B.",
+  "turn.i22": "who has the core in turn number 5?",
+  "turn.i22.why": "The turns: A B C D A B D A A.",
+  "turn.i23": "who finishes last?",
+  "turn.i23.why": "The turns: A B C A B C A C A C.",
+  "turn.i24": "after how many turns is everything done?",
+  "turn.i24.why": "The turns: A B C A B C A C.",
+  "turn.i25": "who is done first?",
+  "turn.i25.why": "The turns: A B C A C A A.",
+  "turn.i26": "in which turn does B finish?",
+  "turn.i26.why": "The turns: A B C D A B D A D A D.",
+  "turn.i27": "who has the core in turn number 4?",
+  "turn.i27.why": "The turns: A B C B C B.",
+  "turn.i28": "who has the core in turn number 4?",
+  "turn.i28.why": "The turns: A B C A B C A C A.",
+  "turn.i29": "who has the core in turn number 8?",
+  "turn.i29.why": "The turns: A B C A B C A B A.",
+  "turn.i30": "who finishes last?",
+  "turn.i30.why": "The turns: A B C D A B C B C B C.",
+  "turn.i31": "after how many turns is everything done?",
+  "turn.i31.why": "The turns: A B C D C D C D.",
+  "turn.i32": "who is done first?",
+  "turn.i32.why": "The turns: A B C D B C D B C D C.",
+  "turn.i33": "in which turn does A finish?",
+  "turn.i33.why": "The turns: A B C A B C B B.",
+  "turn.i34": "who has the core in turn number 6?",
+  "turn.i34.why": "The turns: A B C A C A C A C.",
+  "turn.i35": "who has the core in turn number 10?",
+  "turn.i35.why": "The turns: A B C A B C A B C A C.",
+  "turn.i36": "who has the core in turn number 5?",
+  "turn.i36.why": "The turns: A B C D A B C D A D.",
+  "save": "what happens when a file is saved? put the steps in order",
+  "save.why": "The program asks, the OS checks and finds a place, the device writes, and the news travels back.",
+  "key": "how does a letter get into a text? put the steps in order",
+  "key.why": "The signal goes from the key to the OS, and from the OS to the program.",
+  "start": "how does an app start? put the steps in order",
+  "start.why": "It has to be found and put into memory before it can have a turn.",
+  "camera": "how does an app get at the camera for the first time? put the steps in order",
+  "camera.why": "The OS stands between the app and the camera, and asks you first.",
+  "boot": "how does a computer start? put the steps in order",
+  "boot.why": "Each step needs the one before: no kernel, no services; no services, no sign-in.",
+  "why.i1": "can it still have an OS?",
+  "why.i1.why": "Sharing, simple orders and guarding are needed without windows too. Many small devices have an OS, though not all.",
+  "why.i2": "what can happen?",
+  "why.i2.why": "A place in memory holds one value. The last one to write wins, and the other’s value is gone.",
+  "why.i3": "why does the OS not stop it?",
+  "why.i3.why": "The OS keeps programs apart. Whether a sum inside one is right is not its business.",
+  "why.i4": "how can all seem to run?",
+  "why.i4.why": "The turns are far too short to notice.",
+  "why.i5": "what follows?",
+  "why.i5.why": "Four can run in the same moment. Twenty share the four by turns.",
+  "why.i6": "what happens to your open drawing in another app?",
+  "why.i6.why": "Each program has its own memory, so the fault does not spread that way.",
+  "why.i7": "what can happen?",
+  "why.i7.why": "The OS may still hold part of it in memory. That is why one ejects the stick first.",
+  "why.i8": "what usually happens?",
+  "why.i8.why": "Each OS has its own system calls and file forms. The program has to be made for it, or run with a helper.",
+  "why.i9": "what does it do itself?",
+  "why.i9.why": "It makes a system call. The OS and the driver do the rest.",
+  "why.i10": "what happens to the kernel?",
+  "why.i10.why": "The picture belongs to the part you see. The kernel works below it.",
+  "why.i11": "what does the kernel do most of the time?",
+  "why.i11.why": "The kernel acts when something happens: a key, a clock signal, a request. In between, the processor can rest.",
+  "why.i12": "who decides?",
+  "why.i12.why": "Every request to open a file goes through the OS, and there it is checked.",
+  "why.i13": "what is a likely cause?",
+  "why.i13.why": "Data has to be moved to and from slower storage, or apps must be started anew.",
+  "why.i14": "what does the OS need to use it?",
+  "why.i14.why": "The driver knows the device. The apps go on giving the same order.",
+  "why.i15": "why is an OS still useful?",
+  "why.i15.why": "A program with a bug may never hand the core on. The OS can take it back.",
+  "why.i16": "why can that work?",
+  "why.i16.why": "The OS stands in between and translates the old order for the new device.",
+  "why.i17": "what has the OS done?",
+  "why.i17.why": "A right is given for one thing. The OS cannot tell what the app does with the sound.",
+  "why.i18": "what is true?",
+  "why.i18.why": "What was saved is kept by the OS. Only what was not yet saved may be lost.",
+  "why.i19": "who gains most, compared with long task first?",
+  "why.i19.why": "The quick one is done after a few turns and does not wait for the long one to end.",
+  "why.i20": "what is it good for?",
+  "why.i20.why": "Without it, a program that never stops could keep the core.",
+  "why.i21": "which way does the question go?",
+  "why.i21.why": "The OS checks whether the app may ask, and only then passes it on.",
+  "why.i22": "who can keep it to that?",
+  "why.i22.why": "Only the one who hands out the turns can hold a program to a limit it does not want.",
+  "why.i23": "why does it matter?",
+  "why.i23.why": "The wall is software and hardware, and both can have faults. That is why updates count.",
+  "why.i24": "what does the OS do?",
+  "why.i24.why": "The printer is shared: one job comes out after the other.",
+  "why.i25": "what happens?",
+  "why.i25.why": "The app has to ask the OS, and the OS keeps to your answer.",
+  "why.i26": "how can that be?",
+  "why.i26.why": "The OS takes the core back from the stuck program again and again."
+ }
+}

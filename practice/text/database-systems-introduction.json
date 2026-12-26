@@ -1,0 +1,238 @@
+{
+ "title": "Database systems",
+ "intro": "You are learning how data is kept in order, searched and changed safely. Small tables on paper are enough.",
+ "errors": {
+  "uses-one-condition": {
+   "means": "You checked only one of two conditions. The second one is easy to forget.",
+   "next": "Put one finger on each condition."
+  },
+  "mixes-up-and-or": {
+   "means": "You mixed up “and” with “or”. In speech people use them loosely.",
+   "next": "With AND both must fit; with OR one is enough."
+  },
+  "misses-the-border": {
+   "means": "You counted or dropped the border value. “More than 10” leaves out 10, and “at least 10” takes it in.",
+   "next": "Test the border value on its own."
+  },
+  "stops-at-the-id": {
+   "means": "You gave the number and not what it stands for. The step through the second table is missing.",
+   "next": "Look the ID up in the other table."
+  },
+  "reads-the-wrong-row": {
+   "means": "You slipped into another row. The rows stand close together.",
+   "next": "Lay a ruler under the row."
+  },
+  "mixes-up-the-services": {
+   "means": "You named another service. In real life several services work together.",
+   "next": "Ask who or what caused the trouble here."
+  }
+ },
+ "tasks": {
+  "which-rows-come-back": {
+   "title": "Which rows come back?",
+   "about": "This checks that you can say which rows fit a question."
+  },
+  "follow-the-number": {
+   "title": "Follow the number",
+   "about": "This checks that you can follow an ID from one table to another."
+  },
+  "what-the-system-does-for-you": {
+   "title": "What the system does",
+   "about": "This checks that you can name the service a story shows."
+  },
+  "no-fact-twice": {
+   "title": "No fact twice",
+   "materials": "paper and a pencil",
+   "setup": "Somebody keeps this in one long list, with made-up people: {c}.\n{l}",
+   "say": "Find a fact that stands there more than once, then check:\n{f}.\nWhat goes wrong if only one of the two places is corrected? Cut the list into tables, one for each kind of thing. Give every row an ID, and note which column points at which table. One good answer:\n{s}\nChange one fact. How many places must you touch? It should be one. Write two rules the database should check.",
+   "safety": "Use made-up people only, with no real names or addresses.",
+   "values": {
+    "Ada, Lund, violin, room 7 / Ada, Lund, piano, room 9 / Ben, Orly, piano, room 9": "Ada, Lund, violin, room 7\nAda, Lund, piano, room 9\nBen, Orly, piano, room 9",
+    "members (ID, name, town); instruments (ID, name, room); lessons (member ID, instrument ID)": "members (ID, name, town)\ninstruments (ID, name, room)\nlessons (member ID, instrument ID)",
+    "saw 1, Mei, North Street, May 3 / saw 2, Mei, North Street, May 9 / drill, Omar, Mill Road, May 9": "saw 1, Mei, North Street, May 3\nsaw 2, Mei, North Street, May 9\ndrill, Omar, Mill Road, May 9",
+    "people (ID, name, street); tools (ID, name); loans (person ID, tool ID, date)": "people (ID, name, street)\ntools (ID, name)\nloans (person ID, tool ID, date)",
+    "Salt, 95 minutes, May 2, hall / Salt, 95 minutes, May 9, barn / Zebra, 80 minutes, May 9, hall": "Salt, 95 minutes, May 2, hall\nSalt, 95 minutes, May 9, barn\nZebra, 80 minutes, May 9, hall",
+    "films (ID, title, minutes); showings (film ID, date, place)": "films (ID, title, minutes)\nshowings (film ID, date, place)"
+   },
+   "watch": [
+    {
+     "see": "If you use the name as the ID:",
+     "means": "Two people can have the same name.",
+     "next": "Give numbers."
+    },
+    {
+     "see": "If your tables differ from the ones given:",
+     "means": "There is more than one good design.",
+     "next": "Check whether any fact is written twice."
+    },
+    {
+     "see": "If the date or the lesson fits in no table:",
+     "means": "It belongs to two things at once.",
+     "next": "Make a table for the link itself."
+    }
+   ]
+  },
+  "the-lost-update": {
+   "title": "The lost change",
+   "materials": "paper and a pencil; two pens if you have them",
+   "setup": "A sheet on the wall says: {n}. Clerk A {a}, and clerk B {b}.\nPlay both, or take one and let a partner take the other.",
+   "say": "First the bad way. Both read the sheet and remember the number. A writes the new number over the old one. Then B does the same with the number B remembers. What does the sheet say now? Check:\n{w}, whoever writes last.\nIt should say {r}. New rule: take the pen, read, write, put it back. Is it right in both orders? What if a hundred clerks wait? Must they wait for two different numbers?",
+   "watch": [
+    {
+     "see": "If it comes out right although both read first:",
+     "means": "One may have read after the other had written.",
+     "next": "Read both before anyone writes."
+    },
+    {
+     "see": "If you say the clerks should be more careful:",
+     "means": "Care does not help, since each did the sum correctly.",
+     "next": "Look at the moment of reading."
+    },
+    {
+     "see": "If you let clerks lock only one number:",
+     "means": "Real systems do much the same.",
+     "next": "Ask what happens if two clerks each hold what the other needs."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "find.i1": "Which books does this question find: published in 2010, with more than 100 pages? Tap one. Then tap the check mark.",
+  "find.i1.why": "Both conditions must hold in the same row. Only Salt passes the test.",
+  "find.i2": "Which books does this question find: with exactly 120 pages? Tap one. Then tap the check mark.",
+  "find.i2.why": "Go down one column and test each row. Dune Map and Tin Boat pass the test.",
+  "find.i3": "Which books does this question find: published after 2010? Tap one. Then tap the check mark.",
+  "find.i3.why": "Go down one column and test each row. Tin Boat and Zebra pass the test.",
+  "find.i4": "Which books does this question find: published in 2010 or later, with fewer than 100 pages? Tap one. Then tap the check mark.",
+  "find.i4.why": "Both conditions must hold in the same row. Owl Night and Zebra pass the test.",
+  "find.i5": "Which books does this question find: published before 2000, or with more than 150 pages, or both? Tap one. Then tap the check mark.",
+  "find.i5.why": "One of the two conditions is enough. Dune Map and Salt pass the test.",
+  "find.i6": "Which books does this question find: published in 2015, with more than 150 pages? Tap one. Then tap the check mark.",
+  "find.i6.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "find.i7": "Which members does this question find: from Lund, at least 14? Tap one. Then tap the check mark.",
+  "find.i7.why": "Both conditions must hold in the same row. Chi and Eve pass the test.",
+  "find.i8": "Which members does this question find: exactly 14 years old? Tap one. Then tap the check mark.",
+  "find.i8.why": "Go down one column and test each row. Ben, Dov and Eve pass the test.",
+  "find.i9": "Which members does this question find: from Lund, older than 14? Tap one. Then tap the check mark.",
+  "find.i9.why": "Both conditions must hold in the same row. Only Chi passes the test.",
+  "find.i10": "Which members does this question find: not from Lund? Tap one. Then tap the check mark.",
+  "find.i10.why": "Go down one column and test each row. Ben and Dov pass the test.",
+  "find.i11": "Which members does this question find: from Kiel, or under 13? Tap one. Then tap the check mark.",
+  "find.i11.why": "One of the two conditions is enough. Ada and Dov pass the test.",
+  "find.i12": "Which members does this question find: from Orly, older than 14? Tap one. Then tap the check mark.",
+  "find.i12.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "find.i13": "Which things does this question find: red, for less than 10? Tap one. Then tap the check mark.",
+  "find.i13.why": "Both conditions must hold in the same row. The items cap and sock pass the test.",
+  "find.i14": "Which things does this question find: for exactly 20? Tap one. Then tap the check mark.",
+  "find.i14.why": "Go down one column and test each row. The items bag and scarf pass the test.",
+  "find.i15": "Which things does this question find: blue, for 12 or less? Tap one. Then tap the check mark.",
+  "find.i15.why": "Both conditions must hold in the same row. Only belt passes the test.",
+  "find.i16": "Which things does this question find: blue, or for less than 5? Tap one. Then tap the check mark.",
+  "find.i16.why": "One of the two conditions is enough. The items belt, scarf and sock pass the test.",
+  "find.i17": "Which things does this question find: not red, for more than 12? Tap one. Then tap the check mark.",
+  "find.i17.why": "Both conditions must hold in the same row. Only scarf passes the test.",
+  "find.i18": "Which things does this question find: red, for more than 20? Tap one. Then tap the check mark.",
+  "find.i18.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "find.i19": "Which trains does this question find: to Ulm, in under 60 minutes? Tap one. Then tap the check mark.",
+  "find.i19.why": "Both conditions must hold in the same row. Only T1 passes the test.",
+  "find.i20": "Which trains does this question find: in 45 minutes or less? Tap one. Then tap the check mark.",
+  "find.i20.why": "Go down one column and test each row. T1, T2 and T4 pass the test.",
+  "find.i21": "Which trains does this question find: to Bonn, in more than 30 minutes? Tap one. Then tap the check mark.",
+  "find.i21.why": "Both conditions must hold in the same row. Only T5 passes the test.",
+  "find.i22": "Which trains does this question find: to Jena, or in more than 60 minutes? Tap one. Then tap the check mark.",
+  "find.i22.why": "One of the two conditions is enough. T4 and T5 pass the test.",
+  "find.i23": "Which trains does this question find: not to Ulm, in under 60 minutes? Tap one. Then tap the check mark.",
+  "find.i23.why": "Both conditions must hold in the same row. T2 and T4 pass the test.",
+  "find.i24": "Which trains does this question find: to Jena, in under 45 minutes? Tap one. Then tap the check mark.",
+  "find.i24.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "join.i1": "Which member borrowed Salt? Give the name. Tap one. Then tap the check mark.",
+  "join.i1.why": "Salt stands beside the number 3. In members, 3 is Chi.",
+  "join.i2": "Which member borrowed Zebra? Give the name. Tap one. Then tap the check mark.",
+  "join.i2.why": "Zebra stands beside the number 1. In members, 1 is Ada.",
+  "join.i3": "Which member borrowed Owl Night? Give the name. Tap one. Then tap the check mark.",
+  "join.i3.why": "Owl Night stands beside the number 3. In members, 3 is Chi.",
+  "join.i4": "Which member borrowed Tin Boat? Give the name. Tap one. Then tap the check mark.",
+  "join.i4.why": "Tin Boat stands beside the number 4. In members, 4 is Dov.",
+  "join.i5": "What does the table “loans” hold for Ben? Tap one. Then tap the check mark.",
+  "join.i5.why": "Ben has the number 2. That number does not occur in loans.",
+  "join.i6": "What does the table “loans” hold for Chi? Tap one. Then tap the check mark.",
+  "join.i6.why": "Chi has the number 3. It stands beside Salt and beside Owl Night.",
+  "join.i7": "Which team has the player Ida? Give the name. Tap one. Then tap the check mark.",
+  "join.i7.why": "Ida stands beside the number 2. In teams, 2 is Owls.",
+  "join.i8": "Which team has the player Jon? Give the name. Tap one. Then tap the check mark.",
+  "join.i8.why": "Jon stands beside the number 4. In teams, 4 is Crows.",
+  "join.i9": "Which team has the player Kim? Give the name. Tap one. Then tap the check mark.",
+  "join.i9.why": "Kim stands beside the number 2. In teams, 2 is Owls.",
+  "join.i10": "Which team has the player Leo? Give the name. Tap one. Then tap the check mark.",
+  "join.i10.why": "Leo stands beside the number 1. In teams, 1 is Foxes.",
+  "join.i11": "What does the table “players” hold for Owls? Tap one. Then tap the check mark.",
+  "join.i11.why": "Owls has the number 2. It stands beside Ida and beside Kim.",
+  "join.i12": "What does the table “players” hold for Bears? Tap one. Then tap the check mark.",
+  "join.i12.why": "Bears has the number 3. That number does not occur in players.",
+  "join.i13": "Which room is used for music? Give the name. Tap one. Then tap the check mark.",
+  "join.i13.why": "The lesson “music” stands beside the number 8. In rooms, 8 is Hall.",
+  "join.i14": "Which room is used for art? Give the name. Tap one. Then tap the check mark.",
+  "join.i14.why": "The lesson “art” stands beside the number 6. In rooms, 6 is Studio.",
+  "join.i15": "Which room is used for chess? Give the name. Tap one. Then tap the check mark.",
+  "join.i15.why": "The lesson “chess” stands beside the number 9. In rooms, 9 is Attic.",
+  "join.i16": "Which room is used for dance? Give the name. Tap one. Then tap the check mark.",
+  "join.i16.why": "The lesson “dance” stands beside the number 8. In rooms, 8 is Hall.",
+  "join.i17": "What does the table “lessons” hold for Lab? Tap one. Then tap the check mark.",
+  "join.i17.why": "Lab has the number 7. That number does not occur in lessons.",
+  "join.i18": "What does the table “lessons” hold for Hall? Tap one. Then tap the check mark.",
+  "join.i18.why": "Hall has the number 8. It stands beside music and beside dance.",
+  "join.i19": "Which maker makes Swift? Give the name. Tap one. Then tap the check mark.",
+  "join.i19.why": "Swift stands beside the number 6. In makers, 6 is Pax.",
+  "join.i20": "Which maker makes Trail 9? Give the name. Tap one. Then tap the check mark.",
+  "join.i20.why": "Trail 9 stands beside the number 7. In makers, 7 is Rio.",
+  "join.i21": "Which maker makes Hill? Give the name. Tap one. Then tap the check mark.",
+  "join.i21.why": "Hill stands beside the number 5. In makers, 5 is Nor.",
+  "join.i22": "Which maker makes Dart? Give the name. Tap one. Then tap the check mark.",
+  "join.i22.why": "Dart stands beside the number 6. In makers, 6 is Pax.",
+  "join.i23": "What does the table “bikes” hold for Pax? Tap one. Then tap the check mark.",
+  "join.i23.why": "Pax has the number 6. It stands beside Swift and beside Dart.",
+  "join.i24": "What does the table “bikes” hold for Sol? Tap one. Then tap the check mark.",
+  "join.i24.why": "Sol has the number 8. That number does not occur in bikes.",
+  "job": "Which service of a database system does the story show? Tap one. Then tap the check mark.",
+  "job.r": "A rule in the table refuses values that do not fit.",
+  "job.m": "The system puts changes that touch the same thing in order.",
+  "job.f": "An index leads to the rows, much as the index of a book does.",
+  "job.c": "A change is done as a whole or not at all, and finished changes stay.",
+  "job.r1": "The column takes numbers only.",
+  "job.r2": "The ID must occur only once.",
+  "job.r3": "A number may point only at a row that exists.",
+  "job.r4": "The table says that a name must be there.",
+  "job.r5": "The rule asks for a price of 0 or more.",
+  "job.r6": "The value lies outside the limits that the table allows.",
+  "job.r7": "The column takes real dates only.",
+  "job.r8": "The length is part of the rule.",
+  "job.r9": "Seat numbers must be different, whoever types them and whenever.",
+  "job.r10": "The second has to wait or is told that the row has changed.",
+  "job.r11": "Readers get a sound version, not one that is half changed.",
+  "job.r12": "The two clicks are treated one after the other.",
+  "job.r13": "Without order, one of the two subtractions could be lost.",
+  "job.r14": "Each change is added without wiping out the others.",
+  "job.r15": "Others see a change only when it is finished.",
+  "job.r16": "The free place is given out once, though both asked together.",
+  "job.r17": "The sign-ups are put in a row, one after another.",
+  "job.r18": "The warning keeps the first correction from being wiped out.",
+  "job.r19": "The index makes it needless to read all ten million.",
+  "job.r20": "A list sorted by number leads straight to the row.",
+  "job.r21": "The index is a second, sorted way to the same rows.",
+  "job.r22": "An index on the writer points to those rows.",
+  "job.r23": "Messages are kept in order of time, so the newest are at hand.",
+  "job.r24": "It plans the search before it begins.",
+  "job.r25": "Places are filed by area.",
+  "job.r26": "The numbers are filed in order.",
+  "job.r27": "A list of words says in which texts each one stands.",
+  "job.r28": "Taking from one and giving to the other count as one change.",
+  "job.r29": "What was confirmed had been written down safely first.",
+  "job.r30": "All five or none: that is the rule for one change.",
+  "job.r31": "The new list was not finished, so the old one counts.",
+  "job.r32": "The two belong to one change.",
+  "job.r33": "The log says what was finished and what was not.",
+  "job.r34": "What was not finished is taken back.",
+  "job.r35": "Confirmed means stored for good.",
+  "job.r36": "It could not be finished, so nothing of it stays."
+ }
+}

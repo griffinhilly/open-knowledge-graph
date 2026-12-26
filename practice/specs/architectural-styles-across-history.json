@@ -1,0 +1,932 @@
+{
+ "topic": "architectural-styles-across-history",
+ "learner": "self",
+ "understand": {
+  "four": "four ways to span a space: beam on posts, arch or dome, stepped layers, skeleton frame",
+  "push": "an arch pushes outward at its foot; something must hold it",
+  "why": "form comes from several causes: climate, material, skill, belief, power, money",
+  "back": "styles come back: the look is not the date; look for the youngest part",
+  "world": "every region has its own row of styles; there is no single road to the skyscraper",
+  "people": "Great Zimbabwe was built by ancestors of the Shona; the denial served colonial rule",
+  "first": "the arch is older than Rome, the pointed arch older than Gothic churches"
+ },
+ "can": {
+  "holds": {
+   "claim": "recognize",
+   "does": "names what carries a described roof"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "finds causes and corrects false dates and makers"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "measures how form changes strength and says where the weight goes"
+  },
+  "read": {
+   "claim": "produce",
+   "does": "writes a sign for a building with guesses marked"
+  }
+ },
+ "errors": {
+  "beam": {
+   "looks": "chooses posts and beams",
+   "suggests": "may see posts in every building",
+   "next": "ask: is the piece on top straight and in one length?"
+  },
+  "arch": {
+   "looks": "chooses the true arch",
+   "suggests": "may take each opening with a curved top for one",
+   "next": "ask: do wedge stones press against one another, sideways too?"
+  },
+  "corb": {
+   "looks": "chooses the stepped (corbel) way",
+   "suggests": "may take a pointed top for an arch",
+   "next": "ask: do the layers lie flat, each a little farther in?"
+  },
+  "frame": {
+   "looks": "chooses the skeleton",
+   "suggests": "may think only of steel",
+   "next": "ask: could you take the wall away without a fall?"
+  },
+  "age": {
+   "looks": "takes the look for the date",
+   "suggests": "may know the style from old times only",
+   "next": "look for the material and for a paper with a year"
+  },
+  "one": {
+   "looks": "uses one cause for everything",
+   "suggests": "one good reason feels like enough",
+   "next": "ask about climate, material, belief, power and money, one by one"
+  },
+  "line": {
+   "looks": "sets the styles in one row up to today",
+   "suggests": "many books are printed that way",
+   "next": "ask which place the row belongs to"
+  },
+  "who": {
+   "looks": "gives the work to the wrong people",
+   "suggests": "may repeat what a colonial book or an inscription says",
+   "next": "ask what the finds in the ground show"
+  },
+  "force": {
+   "looks": "mixes up where the weight goes",
+   "suggests": "the push to the side cannot be seen",
+   "next": "press on a bent strip of paper and watch its feet"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-holds-the-roof",
+   "can": "holds",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "way",
+    "groups": {
+     "b": "posts and beams",
+     "a": "an arch, a vault or a dome",
+     "c": "stepped layers (corbel)",
+     "s": "a skeleton frame"
+    },
+    "items": [
+     {
+      "t": "Two upright stones, and a third lies flat on top.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A Greek temple: stone blocks run from column to column.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "An Egyptian hall: thick columns stand close together under stone slabs.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A garden shelter: four poles, two straight timbers, a roof of reeds.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A Japanese gate: two uprights and straight crosspieces of wood.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The slab over a door has cracked in the middle, on its lower side.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A Chinese hall: wooden columns carry beams, and stacked brackets help them reach out.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A shelf: a board on two piles of books.",
+      "g": "b",
+      "e": {
+       "a": "arch",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Wedge-shaped stones stand in a half circle, held by the last one in the middle.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A Roman bridge: three half circles over the river.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A round hall in Rome: a concrete half ball, 43 meters wide, with a hole at the top.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A Gothic hall: pointed ribs cross overhead, and props outside take the push.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A brick tunnel: the curve goes on and on, and thick walls hold its sides.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "In Constantinople four curved triangles lead from a square to a round cover.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The prayer hall in Cordoba: red and white wedges in two rows, one over the other.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "An igloo: snow blocks lean inward in a rising spiral and hold one another.",
+      "g": "a",
+      "e": {
+       "b": "beam",
+       "c": "corb",
+       "s": "frame"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A Maya passage: each layer juts out a little until one flat stone closes the gap.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Temples at Angkor: long, narrow halls whose stone layers step inward.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Two stacks of bricks lean over by a third of a brick per layer and meet at the top.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A stone hut like a beehive, with no wedges: each flat ring is smaller than the one below.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A child's block bridge: flat blocks jut out from both sides and touch.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "An old tomb in Ireland: over the chamber, flat slabs reach inward, layer on layer.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A pointed gate in an old Greek fortress wall, with all joints level.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A bridge where long stones stick out farther and farther from both banks.",
+      "g": "c",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "s": "frame"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A tower of glass: the outer skin hangs on steel bars and holds up nothing.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A building of ten floors in Chicago, 1885: an iron and steel cage inside the walls.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A house under construction: all floors stand already, and not one wall is there.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A party tent: a cage of metal poles, with cloth laid over it.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A greenhouse: thin iron ribs with panes set in between.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A half-timbered house: a cage of timbers, the gaps filled with clay.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A concrete garage, open on all sides, with thin columns and wide floors.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A yurt: a lattice of wood that folds, covered with felt.",
+      "g": "s",
+      "e": {
+       "b": "beam",
+       "a": "arch",
+       "c": "corb"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-does-it-look-so",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The Houses of Parliament in London have pointed arches. The old palace burned in 1834.",
+      "a": "They are from the 19th century.",
+      "no": {
+       "They are from the late Middle Ages.": "age",
+       "They were brought over from Italy.": "who"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A bank of 1910 has Greek columns in front. Behind them stands a steel frame.",
+      "a": "to look old and safe",
+      "no": {
+       "to carry all floors": "force",
+       "to show that Greeks built it": "who"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The great mosque in Djenné, Mali, is built of earth. Each year the town plasters it anew.",
+      "a": "A building can last because people renew it.",
+      "no": {
+       "The builders did not know stone.": "line",
+       "The mosque must be very young.": "age"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Rows of palm beams stick out of the walls of this mosque.",
+      "a": "The plasterers climb and stand on them.",
+      "no": {
+       "They hold the roof up from below.": "force",
+       "They drain the rain from the inner rooms.": "age"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Colonial writers said that Africans could not have built the stone walls of Great Zimbabwe.",
+      "a": "People of the region built them.",
+      "no": {
+       "Travelers from Arabia built them.": "who",
+       "Nobody ever lived there.": "who"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The walls of Great Zimbabwe are far taller than a person and have no mortar.",
+      "a": "weight and good fitting",
+      "no": {
+       "hidden steel bars": "age",
+       "glue in the joints": "force"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The front of the Pantheon says that Agrippa built it. Stamps on the bricks are more than 100 years younger.",
+      "a": "It was built anew later.",
+      "no": {
+       "Agrippa ordered bricks for a later time.": "who",
+       "The stamps must be wrong.": "age"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The concrete of the Pantheon's dome has heavy stones below and light ones above.",
+      "a": "A light top pushes less.",
+      "no": {
+       "Light stones keep out the rain.": "one",
+       "Heavy stones could not be lifted at all.": "force"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A flat strip of paper between two books sags. Bent into an arch, it carries a coin.",
+      "a": "resist a push outward",
+      "no": {
+       "lift the coin from above": "force",
+       "nothing at all": "force"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Gothic builders put large windows into high walls.",
+      "a": "ribs and outside props that carried the load",
+      "no": {
+       "glass strong enough to hold up the roof": "force",
+       "thicker walls from the ground up": "force"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Pointed arches stood in the Middle East before Gothic churches rose in France.",
+      "a": "It disproves it.",
+      "no": {
+       "It proves it.": "who",
+       "It concerns only mosques.": "one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Hagia Sophia was finished in 537 as a church, became a mosque in 1453, a museum in the 1930s and a mosque again in 2020.",
+      "a": "A building can outlive its first use.",
+      "no": {
+       "A dome belongs to one religion.": "one",
+       "It was built anew for each faith.": "age"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In the dry heat of Yazd in Iran, towers catch the wind and lead it into the rooms.",
+      "a": "climate",
+      "no": {
+       "fashion": "one",
+       "fear of neighbors": "one"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In snowy mountains, roofs are steep in many places. In dry hot lands many are flat.",
+      "a": "Climate alone decides every form.",
+      "no": {
+       "Snow slides off steep roofs.": "force",
+       "Flat roofs can be used for sleeping.": "one"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Many old Chinese halls are of wood, though stone was at hand.",
+      "a": "People always use the hardest material they have.",
+      "no": {
+       "Wood can be joined without nails.": "force",
+       "Chinese builders knew stone.": "line"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In an earthquake a hall with wooden joints sways and stays.",
+      "a": "The joints move and use up the shaking.",
+      "no": {
+       "Wood is heavier than stone.": "force",
+       "Wood cannot break in an earthquake.": "force"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "At Machu Picchu doors and niches are wider below than above.",
+      "a": "It is steady in earthquakes.",
+      "no": {
+       "The Inca had no straight tools.": "line",
+       "The upper part shrank with age.": "age"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A chart shows: temple, Roman arch, Gothic church, palace, skyscraper.",
+      "a": "building in most of the world",
+      "no": {
+       "that skyscrapers are tall": "age",
+       "that arches are round": "force"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A tall building with load-bearing brick walls needs walls almost two meters thick at the foot.",
+      "a": "Walls could be thin and windows large.",
+      "no": {
+       "Bricks became cheaper to make.": "force",
+       "Tall buildings needed no foundation.": "one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Besides steel, tall offices needed one more machine before people would rent the top floor.",
+      "a": "a safe elevator",
+      "no": {
+       "an electric street lamp": "one",
+       "a steam shovel": "one"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In Chicago land in the center was very expensive around 1885.",
+      "a": "put more floors on each plot",
+      "no": {
+       "build of cheap earth": "one",
+       "build wide houses with gardens": "one"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A new library is a plain glass box in a hot desert. It needs much cooling.",
+      "a": "how old houses there stay cool",
+      "no": {
+       "which glass is most famous": "one",
+       "how high the tallest tower is": "line"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A town hall has a tower that nobody uses.",
+      "a": "to show the power of the town",
+      "no": {
+       "to hold up the roof of the hall": "force",
+       "to prove its great age": "age"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "In Cordoba the builders used old Roman columns that were too short for the high hall.",
+      "a": "They added a second row of arches.",
+      "no": {
+       "They made the roof of cloth.": "force",
+       "They set the columns on mounds.": "one"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A house has a Greek front, Gothic windows and a flat roof of concrete.",
+      "a": "by the youngest part",
+      "no": {
+       "by the oldest look": "age",
+       "by the number of windows": "force"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A church has round arches at the west end and pointed ones at the east end.",
+      "a": "It was built in more than one period.",
+      "no": {
+       "The builders could not measure well.": "force",
+       "Two faiths shared the building.": "one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "“The Romans invented the arch.” But older brick arches stand in Mesopotamia and Egypt.",
+      "a": "The Romans spread it.",
+      "no": {
+       "The Romans never used it.": "who",
+       "Arches grow by themselves.": "force"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone calls mud houses a sign of poverty. The palace of an emir is of mud too.",
+      "a": "It is a counterexample.",
+      "no": {
+       "It proves that it is true.": "one",
+       "It shows that emirs are poor.": "one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A guide says: “Slim columns, so this must be a holy place.”",
+      "a": "Stations have them too.",
+      "no": {
+       "Holy places have no columns.": "one",
+       "Slim columns are always of wood.": "force"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You see a photograph of a pyramid with steps and a temple on top, in a rainforest.",
+      "a": "It may be from Mexico or Guatemala.",
+      "no": {
+       "It is an Egyptian copy.": "who",
+       "It is the first pyramid of all.": "line"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "strip-and-coins",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "f": "flat, like a beam",
+      "w": "where does it bend, and what do its ends do?"
+     },
+     {
+      "f": "as an arch: bent up between the two books",
+      "w": "what happens when you pull the books one centimeter apart?"
+     },
+     {
+      "f": "folded like a fan, along its length",
+      "w": "why does the same paper carry more now?"
+     },
+     {
+      "f": "as two short flat strips over a middle post made of an eraser",
+      "w": "what does the extra post change?"
+     }
+    ]
+   },
+   "materials": "strips of paper 5 × 25 cm, two heavy books, an eraser, ten equal coins, pencil",
+   "setup": "the bridge over a gap of 12 cm: {f}",
+   "ask": "guess first: how many coins? write the number down | lay on the coins one by one, always in the middle, until it gives way | do it three times and write down all three numbers | watch and answer: {w} | build a second form and compare | write one sentence that begins with: the weight goes | name a building or a bridge that works like this",
+   "watch": [
+    {
+     "see": "one test, one number",
+     "means": "chance plays a part",
+     "next": "test three times and use the middle number"
+    },
+    {
+     "see": "the arch slides apart",
+     "means": "that is the push to the side, made visible",
+     "next": "move the books closer and say what does this job in a church"
+    },
+    {
+     "see": "two things were changed at once",
+     "means": "then you do not know which one helped",
+     "next": "change only the form"
+    }
+   ],
+   "safety": "keep coins away from small brothers, sisters and pets, who could swallow them"
+  },
+  {
+   "id": "read-a-building",
+   "can": "read",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "your school, from memory",
+      "q": "what should people feel who come here for the first time?"
+     },
+     {
+      "g": "a station, a library or a town hall in a photograph",
+      "q": "who paid for it, and what did they want to show?"
+     },
+     {
+      "g": "a holy place of any faith in a photograph on its own page",
+      "q": "what do its people do there, and how does the form help them?"
+     },
+     {
+      "g": "a house from a hot, a wet or a cold land in a book",
+      "q": "what does it do against the weather?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the building: {g}",
+   "ask": "draw it from memory or from the picture in one minute | what carries the roof: beams, arches, stepped layers or a frame? how can you tell? | which material is it, and where did it come from? | find one part that only wants to be seen | answer: {q} | guess the time, and name the youngest sign you can find | write a sign for visitors in 40 words; mark every guess with perhaps",
+   "watch": [
+    {
+     "see": "the date comes from the look alone",
+     "means": "styles come back",
+     "next": "look for concrete, large panes, steel, or a year on the wall"
+    },
+    {
+     "see": "says useless about a tower",
+     "means": "to be seen can be a use",
+     "next": "ask who should see it, and from where"
+    },
+    {
+     "see": "the sign is full of names of styles",
+     "means": "visitors learn nothing from a name",
+     "next": "say what they can see first"
+    }
+   ],
+   "safety": "do not photograph people, do not write down private addresses, and do not climb on anything"
+  }
+ ],
+ "left_out": {
+  "Islamic building in depth": "islamic-art-history",
+  "the names of all column orders": "words without use here",
+  "which building was the first skyscraper": "debated",
+  "the use of Hagia Sophia today": "its story is told, its use is not judged"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Great_Mosque_of_Djenn%C3%A9",
+  "https://en.wikipedia.org/wiki/Dougong",
+  "https://en.wikipedia.org/wiki/Pantheon,_Rome",
+  "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+  "https://en.wikipedia.org/wiki/Hagia_Sophia",
+  "https://en.wikipedia.org/wiki/Machu_Picchu",
+  "https://en.wikipedia.org/wiki/Palace_of_Westminster",
+  "https://en.wikipedia.org/wiki/Home_Insurance_Building",
+  "https://en.wikipedia.org/wiki/Gothic_architecture",
+  "https://en.wikipedia.org/wiki/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba",
+  "https://en.wikipedia.org/wiki/Corbel_arch",
+  "https://en.wikipedia.org/wiki/Windcatcher",
+  "https://en.wikipedia.org/wiki/Mudbrick",
+  "https://en.wikipedia.org/wiki/Newgrange",
+  "from memory, please check: Newgrange as a stepped tomb older than Rome; gate in the wall at Mycenae or Tiryns; older arches in Mesopotamia and Egypt; safe elevators and tall offices; thick lower walls of tall brick buildings; yurt and igloo; emir palace of earth; stone bridges that step out from both banks",
+  "https://courses.lumenlearning.com/suny-worldhistory/chapter/great-zimbabwe/",
+  "PBS page on the colonial myths behind Great Zimbabwe (opened 2026-12-25)"
+ ],
+ "lines": {
+  "way": "what spans the opening or carries the roof?",
+  "way.b": "A straight piece lies on uprights and can crack if it is too long.",
+  "way.a": "Curved parts press on one another and push outward at the foot.",
+  "way.c": "Flat layers reach farther in, one above the other, until they meet.",
+  "way.s": "A cage of bars carries all; the walls only close it.",
+  "way.w1": "The simplest way to make an opening.",
+  "way.w2": "The gaps are narrow because stone breaks easily when it bends.",
+  "way.w3": "Short slabs need many columns.",
+  "way.w4": "The timbers rest on the poles.",
+  "way.w5": "The crosspieces lie on the uprights.",
+  "way.w6": "A straight piece is stretched below and breaks there.",
+  "way.w7": "The brackets shorten the free length of the beams.",
+  "way.w8": "It bends in the middle, just as a stone slab would crack.",
+  "way.w9": "Each wedge is squeezed by its neighbors.",
+  "way.w10": "The road rests on curved rows of wedge stones.",
+  "way.w11": "It is the dome of the Pantheon.",
+  "way.w12": "The outward push needs props.",
+  "way.w13": "A long curve of this kind is a barrel vault.",
+  "way.w14": "The triangles carry the dome of Hagia Sophia.",
+  "way.w15": "Two rows of arches gave more height.",
+  "way.w16": "The blocks press on each other all round.",
+  "way.w17": "The steep opening is narrow and needs thick walls.",
+  "way.w18": "The layers lie flat, so the halls stay narrow.",
+  "way.w19": "No wedge is needed, but much weight at the back.",
+  "way.w20": "The rings step inward up to the top.",
+  "way.w21": "Weight on the back ends keeps them from tipping.",
+  "way.w22": "It stood long before Rome was founded.",
+  "way.w23": "Level joints, not wedges, give it away.",
+  "way.w24": "Each layer is held down by the next one.",
+  "way.w25": "The bars carry the floors.",
+  "way.w26": "The cage took much of the load off the walls.",
+  "way.w27": "The bars and floors can stand alone.",
+  "way.w28": "The cloth keeps off rain and carries only itself.",
+  "way.w29": "Break a pane, and the house still stands.",
+  "way.w30": "The filling could be taken out.",
+  "way.w31": "The columns and floors are cast as one cage.",
+  "way.w32": "The lattice carries, the felt warms.",
+  "why.i1": "What follows?",
+  "why.i1.why": "A style can be taken up again. It was called Gothic Revival.",
+  "why.i2": "What are the columns for?",
+  "why.i2.why": "The steel does the work. The columns speak to the customers.",
+  "why.i3": "What does this care tell us?",
+  "why.i3.why": "Rain wears earth away. The yearly work keeps the building and brings the town together.",
+  "why.i4": "What practical use do they have?",
+  "why.i4.why": "They are beautiful too. One thing can have two reasons.",
+  "why.i5": "What do the finds show?",
+  "why.i5.why": "Pots, tools and dates from the ground all point there. Most likely they were ancestors of the Shona. The denial served colonial rule.",
+  "why.i6": "What holds the stones?",
+  "why.i6.why": "Dry stone building is a skill known in many parts of the world.",
+  "why.i7": "What is likely?",
+  "why.i7.why": "An inscription tells what somebody wanted to say.",
+  "why.i8": "Why?",
+  "why.i8.why": "A dome wants to spread at its foot. A light top makes the push smaller.",
+  "why.i9": "What do the books have to do now?",
+  "why.i9.why": "An arch sends weight down and outward. Great churches have props for this.",
+  "why.i10": "What made this possible?",
+  "why.i10.why": "Where the wall no longer has to carry, it can open.",
+  "why.i11": "What does this do to “the pointed arch is a French invention”?",
+  "why.i11.why": "The French builders used it in a new system. They did not invent it.",
+  "why.i12": "What does its story show?",
+  "why.i12.why": "The purpose changed three times while the walls stayed.",
+  "why.i13": "Which cause is strongest here?",
+  "why.i13.why": "The tower cools without a machine.",
+  "why.i14": "What must you not conclude?",
+  "why.i14.why": "There are flat roofs in snow and steep ones in heat. Material, belief and money have a say.",
+  "why.i15": "What does this disprove?",
+  "why.i15.why": "They chose wood for its quick building, its habits and its meaning.",
+  "why.i16": "Why can loose be strong?",
+  "why.i16.why": "A stiff wall cracks where a joint gives way a little.",
+  "why.i17": "What is a good reason?",
+  "why.i17.why": "It is also a sign by which Inca work is recognized.",
+  "why.i18": "What does the row hide?",
+  "why.i18.why": "It is the row of one region. China, Mali, Peru, Iran and India are missing.",
+  "why.i19": "What did steel frames change most?",
+  "why.i19.why": "The lower floors no longer lose their space to walls.",
+  "why.i20": "Which one?",
+  "why.i20.why": "A form often needs several inventions together.",
+  "why.i21": "What did this push builders to do?",
+  "why.i21.why": "The same plot can be rented out ten times, floor above floor.",
+  "why.i22": "What might its architect have asked first?",
+  "why.i22.why": "Thick walls, shade and courtyards are old answers to a question that is still there.",
+  "why.i23": "What could it be for?",
+  "why.i23.why": "Not each part has a practical job. Being seen can be the job.",
+  "why.i24": "How did they win height?",
+  "why.i24.why": "A lack led to one of the most admired forms of the building.",
+  "why.i25": "How do you date it?",
+  "why.i25.why": "Old forms can be copied later. New materials cannot be used before they exist.",
+  "why.i26": "What is the first guess?",
+  "why.i26.why": "Many churches took a hundred years or more, and taste went on.",
+  "why.i27": "What is the better sentence?",
+  "why.i27.why": "Using, spreading and inventing are three things.",
+  "why.i28": "What does the palace do to the sentence?",
+  "why.i28.why": "Earth is cheap, cool and easy to shape. Poor and rich have used it.",
+  "why.i29": "What is wrong with the word “so” here?",
+  "why.i29.why": "One form can serve many uses. Look for an altar, a prayer niche or a ticket desk.",
+  "why.i30": "What would you say first?",
+  "why.i30.why": "People in Mexico and Guatemala built pyramids on their own, with other uses than those in Egypt."
+ }
+}

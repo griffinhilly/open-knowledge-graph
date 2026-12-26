@@ -1,0 +1,884 @@
+{
+ "topic": "geometric-transformations-translations",
+ "learner": "self",
+ "understand": {
+  "all": "in a slide (translation) every point moves the same way and the same distance",
+  "rule": "(x, y) → (x + a, y + b): a says right or left, b says up or down",
+  "keeps": "lengths, angles, area and the direction around the shape stay; only the place changes",
+  "two": "two slides in a row are one slide: add the parts",
+  "back": "the way back turns both signs"
+ },
+ "can": {
+  "move": {
+   "claim": "produce",
+   "does": "finds where a point lands"
+  },
+  "rule": {
+   "claim": "recognize",
+   "does": "tells from a rule whether it slides, flips, turns or changes size"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "finds the slide, undoes it, joins slides, finds slips"
+  },
+  "draw": {
+   "claim": "explain",
+   "does": "slides a drawn shape and shows that lengths stay"
+  }
+ },
+ "errors": {
+  "loses-the-minus": {
+   "looks": "leaves out a minus",
+   "suggests": "may have gone right or up although the move was left or down",
+   "next": "mark the start, then go in the direction of the words"
+  },
+  "thinks-a-slide-changes-size": {
+   "looks": "changes lengths in a slide",
+   "suggests": "may mix up place and size",
+   "next": "compare one side before and after"
+  },
+  "takes-a-flip-or-turn-for-a-slide": {
+   "looks": "takes a flip or a turn for a slide",
+   "suggests": "all of them move a shape",
+   "next": "do all points go the same way?"
+  },
+  "sees-a-flip-in-a-minus": {
+   "looks": "takes a minus as a sign of a flip",
+   "suggests": "The rule x − 4 only goes left. It takes −x to flip.",
+   "next": "try the rule on (1, 0) and (2, 0)"
+  },
+  "thinks-a-flip-changes-size": {
+   "looks": "says that a flip or a turn changes size",
+   "suggests": "the shape looks different",
+   "next": "measure one side after the move"
+  },
+  "takes-times-for-plus": {
+   "looks": "takes multiplying for a slide",
+   "suggests": "2x moves far points farther",
+   "next": "try the rule on (1, 1) and (3, 1)"
+  },
+  "sends-every-point-to-one-place": {
+   "looks": "sends all points to one place",
+   "suggests": "may take the move for a target",
+   "next": "how far, not where to"
+  },
+  "adds-against-the-direction": {
+   "looks": "adds left and right as if they went the same way",
+   "suggests": "may have left out the directions",
+   "next": "go both ways with a finger"
+  },
+  "does-not-test-the-claim": {
+   "looks": "does not try it with a point",
+   "suggests": "one point is enough to check",
+   "next": "choose a point and do it"
+  },
+  "moves-some-points-only": {
+   "looks": "moves some of the points",
+   "suggests": "a slide takes all of them",
+   "next": "move each corner"
+  },
+  "counts-boxes-for-units": {
+   "looks": "counts boxes as units",
+   "suggests": "the scale is not always 1",
+   "next": "read two numbers on the axis"
+  },
+  "measures-the-gap": {
+   "looks": "measures the gap or the whole width",
+   "suggests": "may look at the shapes, not at one point",
+   "next": "follow one corner"
+  },
+  "adds-the-two-parts": {
+   "looks": "adds the two parts",
+   "suggests": "that is the way along the grid",
+   "next": "draw the straight line"
+  },
+  "looks-at-one-number-only": {
+   "looks": "uses one part",
+   "suggests": "the other part counts too",
+   "next": "draw both parts"
+  },
+  "turns-one-part-only": {
+   "looks": "changes one part and forgets the other",
+   "suggests": "both numbers belong to the move",
+   "next": "do x, then y"
+  },
+  "takes-one-step-only": {
+   "looks": "does one step",
+   "suggests": "read past the number of seconds",
+   "next": "write down each second"
+  },
+  "multiplies-too-often": {
+   "looks": "uses powers for repeated adding",
+   "suggests": "three times + 2 is + 6",
+   "next": "do it three times, one after the other"
+  },
+  "asks-for-more-than-needed": {
+   "looks": "asks for more points",
+   "suggests": "one point fixes a slide, unlike a turn",
+   "next": "if A goes 3 right, where does B go?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or one of the groups is not clear yet",
+   "next": "say the reason aloud before you tap"
+  }
+ },
+ "tasks": [
+  {
+   "id": "where-does-it-land",
+   "can": "move",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "movePoint",
+   "items": 8,
+   "params": {
+    "forms": [
+     "translate"
+    ]
+   }
+  },
+  {
+   "id": "read-the-rule",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "rule",
+    "groups": {
+     "s": "It slides.",
+     "f": "It is flipped or turned.",
+     "z": "Its size or form changes."
+    },
+    "items": [
+     {
+      "t": "(x, y) → (x + 3, y − 2)",
+      "g": "s",
+      "e": {
+       "f": "sees-a-flip-in-a-minus",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "(x, y) → (x − 4, y)",
+      "g": "s",
+      "e": {
+       "f": "sees-a-flip-in-a-minus",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "(x, y) → (x, y + 7)",
+      "g": "s",
+      "e": {
+       "f": "wrong-group",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "(x, y) → (x + 0.5, y + 0.5)",
+      "g": "s",
+      "e": {
+       "f": "wrong-group",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "(x, y) → (x − 1, y − 9)",
+      "g": "s",
+      "e": {
+       "f": "sees-a-flip-in-a-minus",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "(x, y) → (5 + x, 2 + y)",
+      "g": "s",
+      "e": {
+       "f": "wrong-group",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "(x, y) → (x − 6 + 2, y)",
+      "g": "s",
+      "e": {
+       "f": "sees-a-flip-in-a-minus",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "(x, y) → (x + 100, y − 100)",
+      "g": "s",
+      "e": {
+       "f": "sees-a-flip-in-a-minus",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "(x, y) → (−8 + x, y + 1)",
+      "g": "s",
+      "e": {
+       "f": "sees-a-flip-in-a-minus",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "(x, y) → (x − (−3), y)",
+      "g": "s",
+      "e": {
+       "f": "sees-a-flip-in-a-minus",
+       "z": "thinks-a-slide-changes-size"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "(x, y) → (−x, y)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "(x, y) → (x, −y)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "(x, y) → (y, x)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "(x, y) → (−x, −y)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "(x, y) → (−y, x)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "(x, y) → (y, −x)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "(x, y) → (4 − x, y)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "(x, y) → (x, 6 − y)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "(x, y) → (−y, −x)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "(x, y) → (2 − x, −y)",
+      "g": "f",
+      "e": {
+       "s": "takes-a-flip-or-turn-for-a-slide",
+       "z": "thinks-a-flip-changes-size"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "(x, y) → (2x, 2y)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "(x, y) → (x/2, y/2)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "(x, y) → (3x, y)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "(x, y) → (x, 2y)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "(x, y) → (x + y, y)",
+      "g": "z",
+      "e": {
+       "s": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "(x, y) → (2x + 1, 2y − 3)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "(x, y) → (x, y/4)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "(x, y) → (5x, 5y)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "(x, y) → (x + 3, 2y)",
+      "g": "z",
+      "e": {
+       "s": "takes-times-for-plus",
+       "f": "wrong-group"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "(x, y) → (x − 2, 0)",
+      "g": "z",
+      "e": {
+       "s": "wrong-group",
+       "f": "wrong-group"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-undo-join",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "slide",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A slide takes (3, −2) to (−2, 2).",
+      "a": "5 left, 4 up",
+      "no": {
+       "5 right, 4 down": "goes-the-wrong-way",
+       "4 left, 5 up": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A slide takes A(1, 4) to A′(6, 2).",
+      "a": "(2, −2)",
+      "no": {
+       "(−8, 2)": "goes-the-wrong-way",
+       "(6, 2)": "sends-every-point-to-one-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A slide of 3 left and 5 up takes P to P′(4, 1).",
+      "a": "(7, −4)",
+      "no": {
+       "(1, 6)": "goes-the-wrong-way",
+       "(7, 4)": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A triangle has sides 3, 4 and 5. It slides 20 to the left.",
+      "a": "3, 4 and 5",
+      "no": {
+       "23, 24 and 25": "thinks-a-slide-changes-size",
+       "17, 16 and 15": "thinks-a-slide-changes-size"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "First 3 right and 1 down, then 7 left and 4 up.",
+      "a": "4 left, 3 up",
+      "no": {
+       "10 left, 5 up": "adds-against-the-direction",
+       "4 right, 3 down": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "You do two slides in the other order.",
+      "a": "It stays the same.",
+      "no": {
+       "It points the other way.": "goes-the-wrong-way",
+       "It depends on the shape.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A slide is written (−3, 0).",
+      "a": "It moves all points 3 to the left.",
+      "no": {
+       "It moves all points to (−3, 0).": "sends-every-point-to-one-place",
+       "It moves all points 3 down.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Tia slides a square 2 right. She moves only the two right corners.",
+      "a": "a rectangle, no slide",
+      "no": {
+       "the slid square": "moves-some-points-only",
+       "a square twice as large": "thinks-a-slide-changes-size"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A letter R slides across the page.",
+      "a": "No, a slide never flips.",
+      "no": {
+       "Yes, if it goes left.": "takes-a-flip-or-turn-for-a-slide",
+       "Yes, if it goes far enough.": "takes-a-flip-or-turn-for-a-slide"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A triangle ABC is named clockwise. It slides 5 down.",
+      "a": "clockwise",
+      "no": {
+       "counterclockwise": "takes-a-flip-or-turn-for-a-slide",
+       "You cannot tell.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A line goes through (0, 0) and (2, 3). It slides 4 up.",
+      "a": "parallel to the old one",
+      "no": {
+       "steeper than the old one": "thinks-a-slide-changes-size",
+       "across the old one at (0, 4)": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A line goes through (0, 0) and (2, 3). It slides 2 right and 3 up.",
+      "a": "The line lands on itself.",
+      "no": {
+       "The line gets longer than before.": "thinks-a-slide-changes-size",
+       "The line turns a little.": "takes-a-flip-or-turn-for-a-slide"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A and A′ are joined by a line. So are B and B′.",
+      "a": "They are equally long and run the same way.",
+      "no": {
+       "They meet at the center of the slide.": "takes-a-flip-or-turn-for-a-slide",
+       "They are longer for points farther out.": "thinks-a-slide-changes-size"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A slide takes (0, 0) to (0, 0).",
+      "a": "It leaves it where it is.",
+      "no": {
+       "It takes it to the point (0, 0).": "sends-every-point-to-one-place",
+       "You need a second point.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two points are given: A(2, 2), and A′(2, 9). Leo says: The slide is 9 up.",
+      "a": "where it is and how far it went",
+      "no": {
+       "right and left": "goes-the-wrong-way",
+       "the first point A and its image A′": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "On a map with a grid each box is 5 units wide. A shape moves 3 boxes to the right.",
+      "a": "by 15",
+      "no": {
+       "by 3": "counts-boxes-for-units",
+       "by 8": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A triangle and its image stand side by side. You count the boxes in the gap between them.",
+      "a": "No, count from a corner to its own image.",
+      "no": {
+       "Yes, the gap is how far the whole shape has moved.": "measures-the-gap",
+       "No, count the gap twice.": "measures-the-gap"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A square with corners (0, 0), (4, 0), (4, 4), (0, 4) slides so that its center lands on (0, 0).",
+      "a": "2 left, 2 down",
+      "no": {
+       "4 left, 4 down": "does-not-test-the-claim",
+       "2 right, 2 up": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A slide of 6 right and 8 up.",
+      "a": "10",
+      "no": {
+       "14": "adds-the-two-parts",
+       "8": "looks-at-one-number-only"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "(7 left, 2 up)",
+      "a": "7 right, 2 down",
+      "no": {
+       "2 left, 7 up": "swaps-x-and-y",
+       "7 left, 2 down": "turns-one-part-only"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A pattern repeats every 6 cm to the right.",
+      "a": "18 cm to the left",
+      "no": {
+       "9 cm to the right": "does-not-test-the-claim",
+       "3 cm to the left": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Point P(x, 3) slides 4 left to (−1, 3).",
+      "a": "3",
+      "no": {
+       "−5": "goes-the-wrong-way",
+       "−3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A ship in a game stands at (10, 4). Each second it moves by (−3, 1).",
+      "a": "(−2, 8)",
+      "no": {
+       "(7, 5)": "takes-one-step-only",
+       "(22, 0)": "goes-the-wrong-way"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "a drawer that you pull open",
+      "no": {
+       "a door that you swing open": "takes-a-flip-or-turn-for-a-slide",
+       "a balloon that you blow up to full size": "thinks-a-slide-changes-size"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A rectangle and its image. Jan: The areas differ, since one is higher up.",
+      "a": "The areas are equal.",
+      "no": {
+       "The higher one is larger.": "thinks-a-slide-changes-size",
+       "It depends on the slide.": "thinks-a-slide-changes-size"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "(x, y) → (x + 2, y − 5) is done three times.",
+      "a": "(x + 6, y − 15)",
+      "no": {
+       "(x + 8, y − 125)": "multiplies-too-often",
+       "(x + 6, y − 5)": "turns-one-part-only"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A(1, 1), B(4, 1), C(1, 3) slide to A′(−2, 5), B′(1, 5), C′(−2, 8). Exactly one image is wrong.",
+      "a": "C′",
+      "no": {
+       "A′": "does-not-test-the-claim",
+       "B′": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "one",
+      "no": {
+       "two": "asks-for-more-than-needed",
+       "all the corners": "asks-for-more-than-needed"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A parallelogram has the corners A(0, 0), B(5, 0), C(7, 3) and D(2, 3).",
+      "a": "2 right, 3 up",
+      "no": {
+       "2 left, 3 down": "goes-the-wrong-way",
+       "3 right, 2 up": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A circle has the center (2, 1) and the radius 3. It slides 4 left and 2 up.",
+      "a": "(−2, 3), radius 3",
+      "no": {
+       "(−2, 3), radius 1": "thinks-a-slide-changes-size",
+       "(6, 3), radius 3": "loses-the-minus"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slide-it-and-check",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a triangle",
+      "v": "6 right and 3 down",
+      "w": "2 left and 5 up",
+      "z": "4 right and 2 up"
+     },
+     {
+      "x": "a letter L",
+      "v": "5 left and 4 up",
+      "w": "7 right and 1 down",
+      "z": "2 right and 3 up"
+     },
+     {
+      "x": "a small house",
+      "v": "3 left and 6 down",
+      "w": "8 right and 2 up",
+      "z": "5 right and 4 down"
+     },
+     {
+      "x": "an arrow",
+      "v": "7 right and 2 up",
+      "w": "3 left and 6 down",
+      "z": "4 right and 4 down"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, thin paper to trace on",
+   "setup": "draw axes in the middle of the sheet, 10 steps each way; draw {x} with corners on the grid, near the middle; write down the corners",
+   "ask": "work out the image of each corner for {v}, only with numbers; then draw it | trace the first shape and slide the tracing, without turning it: does it cover the second? | measure two sides in both: what stays? | join each corner to its image: how do these lines lie? | slide the image on by {w}; which single slide leads from the first shape to the last? ({z}) | say why the distance between two points cannot change when both get the same number added",
+   "watch": [
+    {
+     "see": "one corner is off and the shape looks bent",
+     "means": "a sign slipped at one corner",
+     "next": "follow that corner with a finger"
+    },
+    {
+     "see": "the tracing has to be turned to fit",
+     "means": "then it is no slide",
+     "next": "check the corners again"
+    },
+    {
+     "see": "the single slide is found by measuring only",
+     "means": "good, and there is a quicker way",
+     "next": "add the two right-left parts, then the two up-down parts"
+    },
+    {
+     "see": "the reason is “because it is the same shape”",
+     "means": "that is what you want to show",
+     "next": "take two points and add the same number to both: what is the difference now?"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "groups, composition with turns": "college level",
+  "slides with fresh pairs backward (find the slide, find the start)": "no form yet; in the list"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/gcse-maths/geometry-and-measure/translation-maths",
+  "https://www.albert.io/blog/translations-geometry-review.md (summary only)"
+ ],
+ "lines": {
+  "rule": "A rule tells where each point of a shape goes. What does this rule do to the shape?",
+  "rule.s": "belongs to: It slides.",
+  "rule.f": "belongs to: It is flipped or turned.",
+  "rule.z": "belongs to: Its size or form changes.",
+  "rule.r1": "Every point goes 3 right and 2 down.",
+  "rule.r2": "Every point goes 4 left.",
+  "rule.r3": "Every point goes 7 up.",
+  "rule.r4": "Half a step right and half a step up is a slide too.",
+  "rule.r5": "Every point goes 1 left and 9 down.",
+  "rule.r6": "5 + x is the same as x + 5. Every point goes 5 right and 2 up.",
+  "rule.r7": "Two moves in a row: 6 left and 2 right make 4 left.",
+  "rule.r8": "Far, but the same way for every point.",
+  "rule.r9": "Adding x to −8 is the same as x − 8. The x itself keeps its sign, so nothing is flipped.",
+  "rule.r10": "x − (−3) is x + 3: every point goes 3 right.",
+  "rule.r11": "Points on the right land on the left: a mirror on the y-axis.",
+  "rule.r12": "What was above lands below: a mirror on the x-axis.",
+  "rule.r13": "The point (1, 0) lands on (0, 1): a mirror along the line y = x.",
+  "rule.r14": "A half turn around (0, 0).",
+  "rule.r15": "The point (1, 0) lands on (0, 1), and (0, 1) on (−1, 0): a quarter turn.",
+  "rule.r16": "The point (0, 1) lands on (1, 0), and (1, 0) on (0, −1): a quarter turn clockwise.",
+  "rule.r17": "0 lands on 4 and 4 on 0: a mirror along the line x = 2.",
+  "rule.r18": "0 lands on 6 and 6 on 0: a mirror along the line y = 3.",
+  "rule.r19": "The point (1, 0) lands on (0, −1): a mirror along the line y = −x.",
+  "rule.r20": "A half turn around the point (1, 0).",
+  "rule.r21": "A side of length 1 becomes 2. Both directions double.",
+  "rule.r22": "Everything becomes half as long.",
+  "rule.r23": "It gets three times as wide and keeps its height.",
+  "rule.r24": "It gets twice as tall and keeps its width.",
+  "rule.r25": "The point (0, 0) stays, and (0, 1) goes to (1, 1): the shape leans over.",
+  "rule.r26": "The + 1 and − 3 slide it, but the 2 doubles every length.",
+  "rule.r27": "It is pressed flat to a quarter of its height.",
+  "rule.r28": "All lengths become five times as long.",
+  "rule.r29": "It slides to the right, and its height doubles.",
+  "rule.r30": "Every point lands on the x-axis. The shape is pressed into a line.",
+  "slide.i1": "Which slide is it?",
+  "slide.i1.why": "From 3 to −2 is 5 left. From −2 to 2 is 4 up.",
+  "slide.i2": "Where does B(−3, 0) land?",
+  "slide.i2.why": "The slide is 5 right and 2 down. From (−3, 0) that leads to (2, −2).",
+  "slide.i3": "Where was P?",
+  "slide.i3.why": "Go back: 3 right and 5 down from (4, 1).",
+  "slide.i4": "How long are the sides now?",
+  "slide.i4.why": "Every point moves in the same way, so the distances between points stay.",
+  "slide.i5": "Which single slide does the same?",
+  "slide.i5.why": "3 − 7 = −4 and −1 + 4 = 3.",
+  "slide.i6": "What happens to the result?",
+  "slide.i6.why": "You only add numbers, and a + b is b + a.",
+  "slide.i7": "What does it do?",
+  "slide.i7.why": "The first number is left or right. The 0 says no move up or down.",
+  "slide.i8": "What does she get?",
+  "slide.i8.why": "In a slide every point moves. Here the shape is pulled wider.",
+  "slide.i9": "Can it end up as a mirror letter?",
+  "slide.i9.why": "All points move the same way, so left stays left within the letter.",
+  "slide.i10": "How do A′, B′, C′ run?",
+  "slide.i10.why": "A slide keeps the direction. A mirror reverses it.",
+  "slide.i11": "How does the new line lie?",
+  "slide.i11.why": "The new line goes through (0, 4) and (2, 7). It climbs just as steeply.",
+  "slide.i12": "What do you see?",
+  "slide.i12.why": "The point (0, 0) lands on (2, 3), which is on the line. It slides along itself.",
+  "slide.i13": "What is true of the two joining lines in a slide?",
+  "slide.i13.why": "Each point goes the same way and the same distance.",
+  "slide.i14": "What does it do with (5, 1)?",
+  "slide.i14.why": "The slide is 0 and 0, and it is the same for every point.",
+  "slide.i15": "What did he mix up?",
+  "slide.i15.why": "A′ stands at height 9. From 2 to 9 it is 7 up.",
+  "slide.i16": "By how much does x change?",
+  "slide.i16.why": "3 boxes of 5 units each. Look at the scale on the axes first.",
+  "slide.i17": "Is that the length of the slide?",
+  "slide.i17.why": "The slide is the way of a single point.",
+  "slide.i18": "Which slide is it?",
+  "slide.i18.why": "The center is at (2, 2).",
+  "slide.i19": "How far does each point travel in a straight line?",
+  "slide.i19.why": "The two parts are the short sides of a right triangle: 36 + 64 = 100, and 10 × 10 = 100.",
+  "slide.i20": "Which slide undoes it?",
+  "slide.i20.why": "Both parts have to be turned around.",
+  "slide.i21": "Which slide also leaves the endless pattern as it is?",
+  "slide.i21.why": "18 is 3 times 6. Whole numbers of repeats fit, in both directions.",
+  "slide.i22": "What is x?",
+  "slide.i22.why": "x − 4 = −1, so x = 3.",
+  "slide.i23": "Where is it after 4 seconds?",
+  "slide.i23.why": "4 × (−3) = −12 and 4 × 1 = 4.",
+  "slide.i24": "Which of these is a slide in daily life?",
+  "slide.i24.why": "Every point of the drawer goes the same way and the same distance.",
+  "slide.i25": "What do you say?",
+  "slide.i25.why": "Lengths and angles stay in a slide, so the area stays as well.",
+  "slide.i26": "Which rule does it in one go?",
+  "slide.i26.why": "Three times 2 and three times −5.",
+  "slide.i27": "Which one is it?",
+  "slide.i27.why": "A and B went 3 left and 4 up. So C′ must be (−2, 7).",
+  "slide.i28": "How many points do you need, with their images, to know a slide?",
+  "slide.i28.why": "One point shows how far and which way. All the others do the same.",
+  "slide.i29": "Which slide takes side AB onto side DC?",
+  "slide.i29.why": "A(0, 0) goes to D(2, 3), and B(5, 0) goes to C(7, 3).",
+  "slide.i30": "What are the new center and radius?",
+  "slide.i30.why": "The center goes 4 left and 2 up. The radius is a length, so it stays."
+ }
+}

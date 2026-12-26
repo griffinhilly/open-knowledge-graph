@@ -1,0 +1,915 @@
+{
+ "topic": "mannerism-artifice-and-stylization",
+ "learner": "self",
+ "understand": {
+  "what": "works after about 1520 in which bodies are stretched, spaces unclear, colors sharp, and building rules are bent on purpose",
+  "rule": "a broken rule works only for somebody who knows the rule",
+  "skill": "the artists had learned the balanced way first; the oddness is chosen",
+  "word": "maniera means style; the name for the whole style came later",
+  "debate": "two explanations: a time of shocks, or delight in style and difficulty; the dates speak against shock as the only cause",
+  "rank": "not a decline and not a step up; another aim"
+ },
+ "can": {
+  "bent": {
+   "claim": "recognize",
+   "does": "names the expectation that is bent, or none"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tests explanations with dates and counterexamples; tells choice from slip"
+  },
+  "break": {
+   "claim": "produce",
+   "does": "breaks one rule so that it looks meant"
+  },
+  "debate": {
+   "claim": "transfer",
+   "does": "weighs an explanation with facts for and against"
+  }
+ },
+ "errors": {
+  "body": {
+   "looks": "chooses the stretched figure",
+   "suggests": "may look at people first",
+   "next": "ask: which expectation is bent, about a body, a space, a building or none?"
+  },
+  "space": {
+   "looks": "chooses the unclear space",
+   "suggests": "may take any odd picture for it",
+   "next": "ask: could you walk about in this scene?"
+  },
+  "build": {
+   "looks": "chooses the building",
+   "suggests": "may overlook that it is about a painting",
+   "next": "look for columns, stones and stairs"
+  },
+  "calm": {
+   "looks": "says that nothing is bent",
+   "suggests": "may not know the rule yet",
+   "next": "ask what you would expect here, and why"
+  },
+  "skill": {
+   "looks": "takes a chosen oddness for a mistake",
+   "suggests": "may think that right means lifelike",
+   "next": "look for a work by the same hand that keeps the rule"
+  },
+  "cause": {
+   "looks": "takes one cause for proven",
+   "suggests": "may take before for because",
+   "next": "check the dates first, then ask what else could explain it"
+  },
+  "value": {
+   "looks": "ranks the styles",
+   "suggests": "may think of history as rise and fall",
+   "next": "say what each style wanted"
+  },
+  "word": {
+   "looks": "trips over the word",
+   "suggests": "may hear mannered or bad manners in it",
+   "next": "maniera is Italian for style"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-expectation-is-bent",
+   "can": "bent",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "bent",
+    "groups": {
+     "f": "how a body is built or stands",
+     "r": "how space, light or color work",
+     "b": "how a building should work",
+     "n": "none: balance is kept"
+    },
+    "items": [
+     {
+      "t": "The neck of a seated woman is as long as that of a swan.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The fingers are long and thin like candles, and none of them grips.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A man twists so that knees, chest and face point three ways.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "An infant on a lap is as long as a child of six.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A dancer's legs would be half as long again as those of a real person.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A saint stands on the tips of his toes and yet carries a heavy cross with ease.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Heads are tiny, bodies tall, and all of them sway like flames.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A messenger points with an arm that has no room for an elbow.",
+      "g": "f",
+      "e": {
+       "r": "space",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Behind a large figure stands a tiny man, and no ground shows how far away he is.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Ten mourners crowd together, but nobody can say what they stand on.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Robes glow in pink, pale blue and sharp yellow, though it should be evening.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Many columns seem to stand on one single base, and the floor runs out.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A long table shoots away at a slant into the dark, and the main person sits far back.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Light falls from the left on one face and from the right on its neighbor.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The most important event happens small, in the background.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A room has three staircases, and none of them leads to a door that you can see.",
+      "g": "r",
+      "e": {
+       "f": "body",
+       "b": "build",
+       "n": "calm"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Every third stone in a row under the roof seems to have slipped down.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Heavy columns stand inside niches in the wall, like statues in a cupboard.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A staircase swells in the middle and fills nearly the whole hall.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Scrolls that should hold up a column hang below it and touch nothing.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The stone at the top of an arch is so large that it breaks through the gable above.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Smooth fine columns stand on a wall of rough blocks that seem unfinished.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The windows of one front are nearly evenly spaced, but not quite.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A garden house was built leaning, with a level floor nowhere.",
+      "g": "b",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "n": "calm"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A mother sits in a meadow, and with two children she forms a calm triangle.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Twelve men sit on both sides of the main person, in four groups of three.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "All lines of a painted hall meet at one point behind the speaker.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A round temple has equal columns, equal gaps and one dome in the middle.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The light comes from a window at the left and falls on everything alike.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A portrait shows a woman with folded hands, turned a little, before a wide land.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "A front has a door in the middle and three windows on each side.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Philosophers stand and sit on wide steps, each with room around him.",
+      "g": "n",
+      "e": {
+       "f": "body",
+       "r": "space",
+       "b": "build"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-so-strange",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A painter of long-necked figures has also left drawings with perfect proportions.",
+      "a": "He could do it the usual way.",
+      "no": {
+       "He forgot how to draw as he got older.": "skill",
+       "Another person painted the necks.": "skill"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In 1527 soldiers plundered Rome. A strange-looking altar painting was made in 1521.",
+      "a": "No, it came later.",
+      "no": {
+       "Yes, since both belong to the same century.": "cause",
+       "Yes, since painters feel what is coming.": "cause"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Pontormo painted crowded, puzzling scenes from about 1515.",
+      "a": "It speaks against it.",
+      "no": {
+       "It proves the sentence.": "cause",
+       "It changes nothing at all.": "cause"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Many styles changed while wars went on; many did not.",
+      "a": "more than the same date",
+      "no": {
+       "a painting of a battle": "cause",
+       "a painter who was a soldier": "cause"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The historian John Shearman called Mannerism “the stylish style”.",
+      "a": "proud experts who play with skill",
+      "no": {
+       "frightened people who had lost all hope": "cause",
+       "beginners who copy their masters too much": "skill"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Older books call the time after Raphael a decline.",
+      "a": "a judgment",
+      "no": {
+       "a measurement": "value",
+       "a date": "value"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Maniera is Italian for style. Vasari used it as praise in the 1500s.",
+      "a": "too much style",
+      "no": {
+       "bad behavior at the table": "word",
+       "too little care for clothes": "word"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Did Pontormo say “I am a Mannerist”?",
+      "a": "No, the label came long after him.",
+      "no": {
+       "Yes, he founded such a club.": "word",
+       "Yes, he wrote it on paintings.": "word"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Slipped stones on a palace make some visitors laugh and leave others cold.",
+      "a": "where the stones belong",
+      "no": {
+       "who paid for the stones": "value",
+       "how heavy the stones are": "skill"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A visitor who knows nothing of classical buildings sees the slipped stones.",
+      "a": "that the palace needs repair",
+      "no": {
+       "that the builder was a genius": "value",
+       "that the emperor was angry": "cause"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A painting by Parmigianino was left unfinished when he died in 1540. One lonely foot stands beside the tiny man with the scroll.",
+      "a": "reading the foot as a deep sign",
+      "no": {
+       "calling it a painting on wood": "word",
+       "giving the year of his death": "cause"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A doctor writes that the model with the long fingers had an illness.",
+      "a": "Many of his figures have them.",
+      "no": {
+       "There were no doctors then.": "cause",
+       "Nobody has long fingers.": "skill"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Prints and traveling artists carried the style from Italy to France, Prague and Antwerp.",
+      "a": "paper and jobs at courts",
+      "no": {
+       "a law about long necks": "word",
+       "the lack of other ideas": "value"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In Prague an artist paints a face made only of fruit and vegetables.",
+      "a": "delight in a surprise",
+      "no": {
+       "the wish to sell more fruit": "value",
+       "the lack of real models": "skill"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Lavinia Fontana earned the living of her family as a painter in Bologna and Rome around 1600.",
+      "a": "No woman painted for a living then.",
+      "no": {
+       "Few women were trained as painters.": "value",
+       "Bologna had painters.": "cause"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two teachers mark the same drawing: a house with a crooked door, planned so. One gives a bad mark.",
+      "a": "What was the drawing meant to do?",
+      "no": {
+       "How old is the pupil?": "skill",
+       "Is the paper clean?": "skill"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A singer sings one note wrong on purpose in the last verse.",
+      "a": "All other notes were right.",
+      "no": {
+       "The note was very loud and long.": "skill",
+       "The song was very old.": "value"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A pupil says: “My map is wrong on purpose, like Mannerism.” All his maps are wrong.",
+      "a": "one map that is right",
+      "no": {
+       "a longer legend": "word",
+       "brighter colors": "skill"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A poster stretches a runner so that his legs fill the page.",
+      "a": "It makes speed visible.",
+      "no": {
+       "It shows his real size.": "skill",
+       "It hides a mistake.": "skill"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“The figures are ugly, so the painter was unhappy.”",
+      "a": "at least two",
+      "no": {
+       "none, it is logical": "cause",
+       "only the last word": "word"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A wall painting shows giants under falling columns, and the painted ceiling seems to crash down. The room has rounded corners.",
+      "a": "They hide the end of the wall.",
+      "no": {
+       "They were cheaper to build in stone.": "skill",
+       "Giants do not fit into corners.": "word"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a painted scene the cross is missing, although the dead Christ is being carried from it.",
+      "a": "It makes us look at the people.",
+      "no": {
+       "It shows that the painter forgot it.": "skill",
+       "It proves that the story is wrong.": "word"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A critic of 1600 praises paintings that look like life again.",
+      "a": "figures that all look artful",
+      "no": {
+       "pictures of real people": "value",
+       "colors taken from nature": "value"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Columns sit in niches in a hall by Michelangelo. They seem useless. But the new walls rose on older ones, and columns set into the wall suited these best.",
+      "a": "Wit can have a practical side.",
+      "no": {
+       "There was no thought behind this place.": "skill",
+       "Engineers do not like art.": "value"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A textbook says: “1520 to 1600: Mannerism.” In the same years others painted calm, balanced portraits.",
+      "a": "as a trend among several",
+      "no": {
+       "as a rule for all painters": "value",
+       "as the length of one life": "cause"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Someone sorts three pictures by date only: 1505 balanced, 1530 stretched, 1600 lifelike.",
+      "a": "Three aims followed one another.",
+      "no": {
+       "Painting got worse and then better.": "value",
+       "The second painter could not see well.": "skill"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A portrait by Bronzino shows a face as smooth and cool as ivory, with perfect lace.",
+      "a": "to look untouchable",
+      "no": {
+       "to look poor": "value",
+       "to look like a child": "skill"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You read “irrational space”.",
+      "a": "It does not add up.",
+      "no": {
+       "The painter was mad.": "word",
+       "It has no colors.": "word"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A label says: “Mannerism, a time of anxiety.” Another says: “Mannerism, a time of elegance.”",
+      "a": "Scholars explain it in two ways.",
+      "no": {
+       "Nobody knows in which century it was.": "cause",
+       "It was a time without wars.": "cause"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A comic artist draws all heroes eight and a half heads tall.",
+      "a": "a long form chosen for effect",
+      "no": {
+       "a mistake that nobody noticed": "skill",
+       "a photograph of real athletes": "skill"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "break-one-rule",
+   "can": "break",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a house front with a door in the middle and windows left and right",
+      "h": "one window a little too low? a door that does not reach the ground?"
+     },
+     {
+      "t": "a table laid for four, seen from above, everything in its place",
+      "h": "one plate twice as large? one fork that points the wrong way?"
+     },
+     {
+      "t": "a poster for a school concert with a frame, a title and a date",
+      "h": "a title that breaks through the frame?"
+     },
+     {
+      "t": "a chessboard with all pieces in their starting places",
+      "h": "one row of squares that slides away?"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, pencil, ruler",
+   "setup": "your orderly picture: {t}",
+   "ask": "draw it neatly first, with every rule kept | write down three rules that a viewer expects here | draw it again and break exactly one of them; ideas: {h} | everything else must be neater than before | show it to a partner without a word: do they think slip or joke? alone: look at it tomorrow with fresh eyes | say in two sentences which rule was broken and what the break does",
+   "watch": [
+    {
+     "see": "they think that it is a slip",
+     "means": "the break is too small, or the rest is not neat",
+     "next": "make the break clearer or the rest cleaner"
+    },
+    {
+     "see": "five things are broken",
+     "means": "then no rule is left to be seen",
+     "next": "go back to one"
+    },
+    {
+     "see": "the break is funny but says nothing",
+     "means": "that is allowed: wit was one of the aims",
+     "next": "try a second version that feels uneasy instead"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "shock-or-style",
+   "can": "debate",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "The world shook, so the pictures shook.",
+      "x": "the church split after 1517; Rome was plundered in 1527",
+      "y": "several strange works are older than 1527"
+     },
+     {
+      "a": "They showed off for people who knew the rules.",
+      "x": "Vasari praises style and ease; courts from Mantua to Prague paid for it",
+      "y": "some altar paintings are full of grief and are no game"
+     },
+     {
+      "a": "After Raphael nothing was left but something new.",
+      "x": "the painters had studied Raphael and Michelangelo closely",
+      "y": "others at the same time went on in the old way"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "an explanation for the strange pictures after 1520: “{a}”",
+   "ask": "say in your own words how this would explain long necks and unclear spaces | what supports it: {x} | what speaks against it: {y} | look for one more fact on each side, for example a date on a museum page | could two explanations be true together? for which works? | write three sentences: what I think, why, and what would change my mind",
+   "watch": [
+    {
+     "see": "the explanation is only told again",
+     "means": "telling is not testing",
+     "next": "ask what we should find if it were true"
+    },
+    {
+     "see": "one date decides everything",
+     "means": "a date can rule out a cause for one work, not for all",
+     "next": "say for which work it counts"
+    },
+    {
+     "see": "ends with: it was both",
+     "means": "fine, if you can say which part explains what",
+     "next": "give one work for each"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "which explanation is right": "debated, not scored",
+  "paintings with unclothed figures and violent stories": "not named",
+  "High Renaissance as a subject": "its own page; here only as the rule that is bent",
+  "Baroque": "its own page"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mannerism",
+  "https://en.wikipedia.org/wiki/Madonna_with_the_Long_Neck",
+  "https://en.wikipedia.org/wiki/Palazzo_del_Te",
+  "https://en.wikipedia.org/wiki/The_Deposition_from_the_Cross_(Pontormo)",
+  "https://en.wikipedia.org/wiki/Laurentian_Library",
+  "https://www.uffizi.it/en/artworks/parmigianino-madonna-long-neck",
+  "from memory, please check: leaning garden house at Bomarzo; large keystones in the courtyard in Mantua; single foot beside the prophet; Rosso altar painting of 1521 in Volterra; rounded corners in the Room of the Giants; comic heroes of eight and a half heads; Bronzino portraits; critics around 1600 who praised nature; Fontana as earner of her family"
+ ],
+ "lines": {
+  "bent": "which expectation is bent here, if any?",
+  "bent.f": "Limbs, necks or poses go beyond what bodies do.",
+  "bent.r": "The place, the light or the color does not add up.",
+  "bent.b": "A part seems to slip, float or do nothing.",
+  "bent.n": "All parts fit what a viewer expects.",
+  "bent.w1": "The painting is even named after this neck.",
+  "bent.w2": "Grace counts more than use.",
+  "bent.w3": "Such a turning pose is called a serpent figure.",
+  "bent.w4": "The size was chosen for the long curve of the group.",
+  "bent.w5": "The length makes the figure light.",
+  "bent.w6": "Weight seems to be gone.",
+  "bent.w7": "El Greco is known for such flame-like figures.",
+  "bent.w8": "The line of the arm was more important than its bones.",
+  "bent.w9": "Without a ground between them we cannot tell far from small.",
+  "bent.w10": "The place is missing, so they seem to float.",
+  "bent.w11": "The color does not come from the light of the scene.",
+  "bent.w12": "The space breaks off before it makes sense.",
+  "bent.w13": "The usual quiet front view of the scene is given up.",
+  "bent.w14": "No single lamp or sun could do this.",
+  "bent.w15": "We expect it large and in the middle.",
+  "bent.w16": "The painted space is a puzzle.",
+  "bent.w17": "The stones hang firmly. They only play at falling, as in the Palazzo del Te.",
+  "bent.w18": "We expect columns in front of a wall, where they seem to carry.",
+  "bent.w19": "We expect a stair to serve the hall. Here the stair rules it.",
+  "bent.w20": "The part that says support does not support.",
+  "bent.w21": "A keystone should be the quiet end of the arch.",
+  "bent.w22": "Rough and fine are mixed where one kind is expected.",
+  "bent.w23": "The rule is close enough to be seen and then missed.",
+  "bent.w24": "A house should stand upright. This one makes you dizzy on purpose.",
+  "bent.w25": "Raphael liked this quiet order.",
+  "bent.w26": "The groups keep the balance to the left and to the right.",
+  "bent.w27": "The space is clear and leads the eye to him.",
+  "bent.w28": "Each part does what it seems to do.",
+  "bent.w29": "One source explains all shadows.",
+  "bent.w30": "Pose, body and distance fit together.",
+  "bent.w31": "Left and right mirror each other, as one expects.",
+  "bent.w32": "You could walk about between them.",
+  "why.i1": "What do the drawings prove?",
+  "why.i1.why": "One case of the usual way is enough to show that the long necks were chosen.",
+  "why.i2": "Can the plunder explain this painting?",
+  "why.i2.why": "A cause has to come before its effect.",
+  "why.i3": "What does this do to the sentence “Mannerism was born from the shock of 1527”?",
+  "why.i3.why": "The new way was there about twelve years before the shock.",
+  "why.i4": "What do you need before you say “the war changed the style”?",
+  "why.i4.why": "Letters, orders or many like cases could show a link. Two things in one year can be chance.",
+  "why.i5": "Which picture of the artists does this suggest?",
+  "why.i5.why": "In this view the works were made for lovers of elegance and difficulty.",
+  "why.i6": "What stands behind this word?",
+  "why.i6.why": "Decline says that the goal was to stay like Raphael. Others had a new goal.",
+  "why.i7": "What did the word Mannerism say when critics used it later as a reproach?",
+  "why.i7.why": "The same word can praise in one century and blame in another.",
+  "why.i8": "What is most likely?",
+  "why.i8.why": "Artists of the 1500s spoke of maniera. The name for the whole style is a later one.",
+  "why.i9": "What must you know to get the joke?",
+  "why.i9.why": "Only a rule that you know can be broken for you.",
+  "why.i10": "What will the visitor perhaps think?",
+  "why.i10.why": "Without the rule the wit looks like damage.",
+  "why.i11": "What must we be careful with?",
+  "why.i11.why": "The foot is the start of a second saint, Francis. The painter had time for this one foot only.",
+  "why.i12": "What speaks against it?",
+  "why.i12.why": "If all his figures are long, it is his style and not one person's body.",
+  "why.i13": "What helps a style to spread so fast?",
+  "why.i13.why": "A sheet can be sent by post, and rulers wanted what was new.",
+  "why.i14": "What does he share with the builders of slipped stones?",
+  "why.i14.why": "It is by Arcimboldo. You see a face and then a basket, and you smile.",
+  "why.i15": "Which sentence does this disprove?",
+  "why.i15.why": "One case disproves none. Few remains true.",
+  "why.i16": "Which question should come first?",
+  "why.i16.why": "A crooked door can be a slip or a joke. The aim decides.",
+  "why.i17": "How does the public know that it was on purpose?",
+  "why.i17.why": "Skill shown before makes the break look chosen.",
+  "why.i18": "What is missing?",
+  "why.i18.why": "Without the rule kept elsewhere, nobody can see a choice.",
+  "why.i19": "What does the stretching do?",
+  "why.i19.why": "Bending the body can say something that a correct body does not.",
+  "why.i20": "How many steps does this thought jump over?",
+  "why.i20.why": "Ugly is your taste, and a picture does not simply show the mood of its maker.",
+  "why.i21": "What are the rounded corners for?",
+  "why.i21.why": "Without edges the painted fall surrounds you. The room is in the Palazzo del Te.",
+  "why.i22": "What does the empty space do?",
+  "why.i22.why": "Without cross and landscape only hands, faces and color are left.",
+  "why.i23": "What was he probably tired of?",
+  "why.i23.why": "Taste swings. After much play, plain nature seemed new.",
+  "why.i24": "What do we learn?",
+  "why.i24.why": "A form can surprise the eye and still solve a problem.",
+  "why.i25": "How should you read the line?",
+  "why.i25.why": "A period name covers much and not everything.",
+  "why.i26": "Which sentence stays with the facts?",
+  "why.i26.why": "The list gives dates and looks. Worse and better are added.",
+  "why.i27": "What might the buyer have liked?",
+  "why.i27.why": "Distance was part of good form at court.",
+  "why.i28": "What does it mean?",
+  "why.i28.why": "Irrational is said of the space, not of the person.",
+  "why.i29": "What could a third label say?",
+  "why.i29.why": "It tells the reader that a debate goes on, and that both have reasons.",
+  "why.i30": "What is this closest to?",
+  "why.i30.why": "Real people are mostly seven to eight heads tall. The extra length makes heroes look grand."
+ }
+}

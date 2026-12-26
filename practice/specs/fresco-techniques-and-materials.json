@@ -1,0 +1,936 @@
+{
+ "topic": "fresco-techniques-and-materials",
+ "learner": "self",
+ "understand": {
+  "wet": "true fresco: color with water on fresh lime plaster; the lime takes carbon dioxide from the air, turns to stone and locks the color in",
+  "dry": "a secco: on dry plaster with a glue such as egg; it holds less well",
+  "day": "giornata: the piece of plaster for one day, about 7 to 9 hours of work; later patches lie over the edges of earlier ones",
+  "plan": "sinopia, the red drawing on the rough layer; cartoon, the full-size drawing on paper, pricked and dusted with soot",
+  "blue": "some blues do not stand wet lime and were added dry",
+  "world": "wall painting on plaster is found in Egypt, Crete, India, Italy, Mexico and elsewhere; Italy is one famous case",
+  "lime": "lime burns skin and eyes: it is work for trained people only"
+ },
+ "can": {
+  "order": {
+   "claim": "recognize",
+   "does": "puts steps of the work in order"
+  },
+  "kind": {
+   "claim": "recognize",
+   "does": "tells wet, dry and other techniques apart"
+  },
+  "clue": {
+   "claim": "explain",
+   "does": "reads order, time and changes from plaster; finds the false claim or the counterexample"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "divides a picture into days of work"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "compares wet and dry paper and says what the model lacks"
+  }
+ },
+ "errors": {
+  "starts-at-the-end": {
+   "looks": "gives the order backward",
+   "suggests": "may think from the finished picture",
+   "next": "ask: what must be there before the next thing can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "two steps have changed places",
+   "suggests": "may know the steps but not what each needs",
+   "next": "ask which of the two would be impossible without the other"
+  },
+  "wet": {
+   "looks": "takes it for painting on wet plaster",
+   "suggests": "may call every wall painting a fresco",
+   "next": "ask: what holds the color, the wall or a glue?"
+  },
+  "dry": {
+   "looks": "takes it for painting on a dry wall",
+   "suggests": "may overlook that the plaster was fresh",
+   "next": "ask: how old was the plaster, a few hours or many days?"
+  },
+  "none": {
+   "looks": "says that it is no wall painting on plaster",
+   "suggests": "may think that only the wet way counts",
+   "next": "ask: is there plaster under the paint?"
+  },
+  "layer": {
+   "looks": "mixes up which patch was laid first",
+   "suggests": "may read the picture and not the plaster",
+   "next": "ask which patch lies over the edge of the other"
+  },
+  "glue": {
+   "looks": "forgets what holds the color",
+   "suggests": "may think that paint simply sits on a wall",
+   "next": "say where the grains of color are: in the wall or on it?"
+  },
+  "fragile": {
+   "looks": "makes a rule that is too strong",
+   "suggests": "may have heard that frescoes last for ever, or never",
+   "next": "ask what harms this wall: water, salt, movement, people?"
+  },
+  "number": {
+   "looks": "counts days or areas wrongly",
+   "suggests": "may have added where times was needed",
+   "next": "write down what one day gives"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-comes-before-what",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 8,
+   "params": {
+    "lines": [
+     {
+      "id": "wall",
+      "steps": [
+       "spread rough plaster on the bare wall",
+       "let the rough layer dry for days",
+       "draw the whole picture in red on it",
+       "cover one patch with thin fresh plaster",
+       "paint this patch while it is wet",
+       "add a blue that lime would spoil"
+      ]
+     },
+     {
+      "id": "paper",
+      "steps": [
+       "draw the figure full size on paper",
+       "prick small holes along its lines",
+       "hold the paper against the damp patch",
+       "dust soot through the holes",
+       "follow the dots with the brush"
+      ]
+     },
+     {
+      "id": "lime",
+      "steps": [
+       "break limestone from the hill",
+       "burn it in a very hot kiln",
+       "mix the burnt lime with water",
+       "spread the paste with sand on a wall",
+       "the paste takes a gas from the air",
+       "the wall has turned to stone again"
+      ]
+     },
+     {
+      "id": "save",
+      "steps": [
+       "photograph the wall as it was found",
+       "find out where the water comes from",
+       "stop the leak in the roof",
+       "wait until the wall is dry",
+       "clean a small test patch",
+       "clean the whole surface"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "wet-dry-or-neither",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "plaster",
+    "groups": {
+     "w": "onto wet plaster (true fresco)",
+     "d": "onto dry plaster (a secco)",
+     "n": "not on plaster at all"
+    },
+    "items": [
+     {
+      "t": "The painter mixes the color with water only and starts one hour after the plaster is spread.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Each morning a mason lays just as much plaster as the painter can fill that day.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Unpainted plaster is cut away in the evening.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Under a lamp from the side you see the seams between the days.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The color sits inside a thin skin of lime crystals.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A wrong arm can be changed only by cutting out the plaster and starting this patch again.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The outlines were pressed into the plaster with a blunt tool and left a groove.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The painter uses earth colors, since many others are harmed by lime.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Fine lines had to be finished before evening, while the wall still drank the color.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A hair of the brush is stuck in the surface of the wall itself.",
+      "g": "w",
+      "e": {
+       "d": "dry",
+       "n": "none"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The painter binds the blue with egg and puts it on weeks after the plaster was laid.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A blue cloak has flaked off, and the plaster below is smooth and whole.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Leonardo painted his Last Supper slowly, on a sealed, dry wall.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Gold stars were stuck onto the finished ceiling with a glue.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The painter returns after ten days to add black eyelashes with glue paint.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A new wall in a school is painted with acrylic paint; the plaster is three months old.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Drops of water have washed out the green, but the red under it stayed.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "No seams of days can be found, and the paint lies like a skin on the plaster.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "An Egyptian painter works on dry plaster with color and plant gum.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "An old wall is dampened again a little, and the color holds only with added glue.",
+      "g": "d",
+      "e": {
+       "w": "wet",
+       "n": "none"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Small cubes of glass are pressed into a bed of mortar.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A picture of the Virgin is painted with egg on a wooden board.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A huge oil painting on canvas is glued to the wall of a palace.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A wall is hung with a woven cloth that shows a hunt.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A street artist sprays a face on bare brick.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Hunters in the Ice Age drew a horse on bare rock.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A church window glows with a blue robe.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Glazed tiles with blue ships cover the wall of a kitchen.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A printed paper with vines is pasted up in the hall.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A painted wooden ceiling shows birds between the beams.",
+      "g": "n",
+      "e": {
+       "w": "wet",
+       "d": "dry"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-plaster-tells",
+   "can": "clue",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "clue",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Patch B lies over the edge of patch A.",
+      "a": "A",
+      "no": {
+       "B": "layer",
+       "both at once": "layer"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Patch C lies over the edges of B and D. Patch D lies over the edge of B.",
+      "a": "B, D, C",
+      "no": {
+       "C, D, B": "layer",
+       "D, B, C": "layer"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "In a tall fresco, upper patches usually lie under the edges of the lower ones.",
+      "a": "Drips would spoil finished parts below.",
+      "no": {
+       "The light from the windows is better up there.": "glue",
+       "The most important figures are always at the top.": "fragile"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A face fills one small day piece; a large blue sky fills another.",
+      "a": "A face takes more time than a sky.",
+      "no": {
+       "The painter was ill on the day of the face.": "number",
+       "The face was made by a slower mason.": "number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A wall of 24 square meters was painted in 12 days.",
+      "a": "2 square meters",
+      "no": {
+       "12 square meters": "number",
+       "288 square meters": "number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Fresh plaster can be painted for about 8 hours. A painter needs 20 hours for a figure.",
+      "a": "3",
+      "no": {
+       "2": "number",
+       "12": "number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A ceiling has 40 day pieces. The painter works 5 days a week.",
+      "a": "8",
+      "no": {
+       "35": "number",
+       "200": "number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The blue sky of a chapel is gone, but red and brown robes glow.",
+      "a": "The blue was put on dry, with glue.",
+      "no": {
+       "Blue fades in the dark, and red does not.": "glue",
+       "Thieves scratched off the costly blue.": "fragile"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Under a fallen piece of plaster a red drawing appears.",
+      "a": "the plan on the rough layer below",
+      "no": {
+       "the signature of the owner": "glue",
+       "the work of a painter who repaired the wall later": "layer"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The red drawing below shows a hand raised; the painting above shows it lowered.",
+      "a": "The painter changed the plan.",
+      "no": {
+       "The drawing was added later.": "layer",
+       "The fresco was painted by mistake.": "glue"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Rows of tiny black dots run along an outline.",
+      "a": "Soot fell through holes in a paper.",
+      "no": {
+       "The brush lost its hairs in the plaster.": "glue",
+       "Mold began to grow along the line.": "fragile"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A label says: “Fresco by Leonardo: The Last Supper.”",
+      "a": "It is not a true fresco.",
+      "no": {
+       "It is not by Leonardo at all.": "fragile",
+       "It is not on a wall.": "glue"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Someone claims: “Fresco lasts for ever.”",
+      "a": "a chapel with salt and damp in its walls",
+      "no": {
+       "a ceiling that is 500 years old": "fragile",
+       "an oil painting that has cracks in its varnish": "glue"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Someone claims: “Fresco is delicate, you can wipe it off.”",
+      "a": "The color is inside the lime skin.",
+      "no": {
+       "Nobody is allowed to wipe a picture.": "fragile",
+       "The brushes were very soft.": "glue"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Michelangelo's first plaster in the Sistine Chapel grew mold.",
+      "a": "The plaster mix was too wet.",
+      "no": {
+       "The colors were too dark.": "glue",
+       "The chapel was too high.": "fragile"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A legend says that Michelangelo lay on his back for four years.",
+      "a": "writers who knew him say he stood",
+      "no": {
+       "the height of the ceiling": "fragile",
+       "a modern film about him": "fragile"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "After a cleaning, a dark fresco has bright pink and green.",
+      "a": "Did the cleaning also take away late touches by the painter?",
+      "no": {
+       "Could the painter have chosen pink and green for so holy a place?": "fragile",
+       "Can lime make a brown color bright?": "glue"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Diego Rivera painted factory workers in Detroit in 1932 and 1933, on wet plaster.",
+      "a": "Fresco died out with the Renaissance.",
+      "no": {
+       "Fresco can be painted indoors.": "fragile",
+       "Fresco needs lime.": "glue"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Painted walls on Crete are about 3,600 years old, those at Ajanta in India about 1,500 to 2,200.",
+      "a": "Italians invented painting on plaster.",
+      "no": {
+       "People painted on plaster in many places.": "fragile",
+       "Some wall paintings are older than Rome.": "number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A painter wants to work slowly and change a face again and again.",
+      "a": "true fresco",
+      "no": {
+       "oil on canvas": "glue",
+       "painting on a dry wall with glue": "glue"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A mason lays plaster for two days at once to save time.",
+      "a": "It dries before it is painted.",
+      "no": {
+       "It takes the color twice as well.": "glue",
+       "It becomes harder than stone overnight.": "fragile"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two painters share a wall: one paints robes and trees, the master paints faces.",
+      "a": "faces in day pieces of their own",
+      "no": {
+       "red color in all the robes": "glue",
+       "a wall that is higher than wide": "number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A fresco is cut into 9 large pieces and taken to a museum.",
+      "a": "the place it was made for",
+      "no": {
+       "the lime in the plaster": "glue",
+       "the date of the painting": "layer"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A lamp from the side shows a groove round a figure.",
+      "a": "an outline pressed into soft plaster",
+      "no": {
+       "a crack from an earthquake": "fragile",
+       "a line of dried glue": "glue"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Lime paste burns skin and eyes.",
+      "a": "paper, pencils and a drawn plan of the wall",
+      "no": {
+       "a small bucket of lime": "fragile",
+       "lime with rubber gloves on": "fragile"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A dry wall is painted with egg paint. The label says fresco.",
+      "a": "People call any old wall painting a fresco.",
+      "no": {
+       "Egg makes plaster wet and fresh again.": "glue",
+       "Dry walls are always older.": "layer"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two frescoes hang in a museum: one bright, one pale.",
+      "a": "No, since damp and cleaning can matter more than age.",
+      "no": {
+       "Yes, the pale one, since color fades with time.": "fragile",
+       "Yes, the bright one, since old paint was better.": "fragile"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A painted patch has a clean cut edge; the next patch begins with a tiny ridge of plaster.",
+      "a": "the end of one day's work",
+      "no": {
+       "a crack made by a falling stone": "fragile",
+       "the place where two walls meet": "layer"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two painters mix the same ochre: one with water, one with egg.",
+      "a": "the one with the egg",
+      "no": {
+       "the one with the water": "glue",
+       "neither of them": "fragile"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A plan shows 6 figures. Each head takes one day, each body one day.",
+      "a": "12",
+      "no": {
+       "6": "number",
+       "36": "number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "days-of-a-wall",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a market with a well in the middle, two people talking and a large sky",
+      "s": "which part would you give a whole day although it is small?"
+     },
+     {
+      "p": "a ship in a storm, three sailors, a lighthouse",
+      "s": "where can a seam hide: along the mast, or across the sail?"
+     },
+     {
+      "p": "a garden wall with a cat, a gate and climbing roses",
+      "s": "what comes last, so that nothing drips on it?"
+     },
+     {
+      "p": "a kitchen with a cook, a window and a row of pots",
+      "s": "which color would be added dry, and when?"
+     }
+    ]
+   },
+   "materials": "paper, pencil, one colored pencil",
+   "setup": "your wall on paper: {p}",
+   "ask": "sketch the scene simply, as large as the page | one day gives about 8 hours; guess the hours for each part: faces and hands are slow, sky and floor are fast | draw the seams of the day pieces in color; let them run along outlines | number the pieces in the order of work, from the top down | think: {s} | check: does any piece need more than 8 hours? then split it | partner or tomorrow-you: can they find a piece whose seam would show badly?",
+   "watch": [
+    {
+     "see": "all pieces have the same size",
+     "means": "that would fit tiles, not work",
+     "next": "make the piece with the face smaller"
+    },
+    {
+     "see": "a seam runs through a face",
+     "means": "it would show for ever",
+     "next": "move it to the line of the hair or the collar"
+    },
+    {
+     "see": "piece one is at the bottom",
+     "means": "then plaster and paint drip on it",
+     "next": "begin at the top"
+    },
+    {
+     "see": "asks to try it with real plaster",
+     "means": "lime burns skin and eyes, and also plaster of Paris gets hot",
+     "next": "stay with paper; look for a film of a trained painter at work"
+    }
+   ],
+   "safety": "paper only: no lime, no plaster, no color powder; lime burns skin and eyes"
+  },
+  {
+   "id": "damp-paper-dry-paper",
+   "can": "compare",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "one red line and a dot",
+      "q": "where do the edges stay sharp?"
+     },
+     {
+      "m": "a simple leaf with veins",
+      "q": "on which sheet can you add the veins later?"
+     },
+     {
+      "m": "three stripes that touch",
+      "q": "where do the colors run into one another?"
+     }
+    ]
+   },
+   "materials": "two pieces of thick paper, a sponge with cold water, washable watercolor with the AP seal and no warning on the label, a brush, old newspaper",
+   "setup": "paint the same thing on a damp sheet and on a dry sheet: {m}",
+   "ask": "guess first: what will differ? | wipe one sheet with the wet sponge and paint at once | paint the same on the dry sheet | answer: {q} | wait ten minutes, damp a finger and rub a corner of each | say what this trial shows about wet and dry work, and what it does not show: paper has no lime, so nothing turns to stone here",
+   "watch": [
+    {
+     "see": "says: now I have made a fresco",
+     "means": "the paper only drinks water",
+     "next": "name the missing part: lime that hardens round the color"
+    },
+    {
+     "see": "both sheets look alike",
+     "means": "the sheet was already dry again",
+     "next": "use more water and paint faster"
+    },
+    {
+     "see": "the color comes off both",
+     "means": "washable paint does that",
+     "next": "that is why a dry wall needs a glue"
+    }
+   ],
+   "safety": "washable paint only, not for eating; cover the table; wipe up drops on the floor"
+  }
+ ],
+ "left_out": {
+  "mixing plaster or lime": "never a task: lime burns skin and eyes, and plaster of Paris gets hot as it sets",
+  "egg tempera, oil, ink, acrylic": "historical-painting-techniques-evolution",
+  "who paid for frescoes": "page on patronage, another batch",
+  "Giotto, Masaccio, Michelangelo as artists": "the Renaissance pages"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Fresco",
+  "https://en.wikipedia.org/wiki/The_Last_Supper_(Leonardo)",
+  "https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling",
+  "https://en.wikipedia.org/wiki/Detroit_Industry_Murals",
+  "from memory, please check: lime spoils azurite blue; work from the top down; mortar for mosaics; gum in Egyptian wall painting; Ajanta about 1,500 to 2,000 years old; Michelangelo described himself standing with his head back; plaster of Paris gets hot when it sets; order of museum treatment"
+ ],
+ "lines": {
+  "wall": "a fresco with a drawing on the wall: what comes first, next and last?",
+  "wall.why": "Rough plaster, dry wall, red drawing, a thin fresh patch, paint, and last the blue on the dry wall.",
+  "paper": "a fresco with a drawing on paper: what comes first, next and last?",
+  "paper.why": "The holes must be there before soot can fall through, and the dots before the brush can follow.",
+  "lime": "how a stone becomes a wall: what comes first, next and last?",
+  "lime.why": "Heat drives a gas out of the stone, water makes a paste, and the air gives the gas back.",
+  "save": "how a museum treats a damp fresco: what comes first, next and last?",
+  "save.why": "The record shows the wall as it was found. The leak must be found before it is stopped, and the wall dries only after that. A small test comes before the whole surface.",
+  "plaster": "how was the color put on?",
+  "plaster.w": "The plaster was fresh, and the lime holds the color.",
+  "plaster.d": "The plaster had dried, so a glue must hold the color.",
+  "plaster.n": "Another base carries the color.",
+  "plaster.w1": "Fresh plaster needs no glue; the lime holds the color.",
+  "plaster.w2": "A day's piece is called a giornata. Only wet painting needs it.",
+  "plaster.w3": "By the next day it would be too dry to take the color.",
+  "plaster.w4": "Seams between day pieces belong to the wet way.",
+  "plaster.w5": "The lime has taken gas from the air and turned to stone round the grains.",
+  "plaster.w6": "The color has gone into the wall, so it cannot be wiped away.",
+  "plaster.w7": "A groove needs soft plaster.",
+  "plaster.w8": "Wet lime attacks some colors, but ochre stands it.",
+  "plaster.w9": "A wall that drinks color is still wet.",
+  "plaster.w10": "It sank in while the plaster was soft.",
+  "plaster.w11": "Weeks later the wall is dry, and egg is the glue.",
+  "plaster.w12": "The blue only sat on top.",
+  "plaster.w13": "He wanted to work slowly and change things. The paint soon came loose.",
+  "plaster.w14": "Glue on a finished ceiling means dry work.",
+  "plaster.w15": "After ten days the plaster no longer takes in color.",
+  "plaster.w16": "The plastic in the paint holds the color on the dry wall.",
+  "plaster.w17": "The green had a weak glue; the red is part of the wall.",
+  "plaster.w18": "One dry wall can be painted in any order and at any speed.",
+  "plaster.w19": "Many wall paintings in Egypt were made this way, though people call them frescoes.",
+  "plaster.w20": "Damp is not fresh. Old plaster has no free lime left to hold the color.",
+  "plaster.w21": "That is a mosaic: the cubes bring the color, not paint.",
+  "plaster.w22": "That is a panel painting in tempera.",
+  "plaster.w23": "The canvas carries the paint, even if it hangs on a wall for ever.",
+  "plaster.w24": "A tapestry gets its picture from colored threads.",
+  "plaster.w25": "A mural is any large picture on a wall. Here the base is brick.",
+  "plaster.w26": "Rock is no plaster, though a crust may cover the lines later.",
+  "plaster.w27": "The color is in and on the glass.",
+  "plaster.w28": "The picture was fired onto the tiles before they were put up.",
+  "plaster.w29": "Wallpaper was colored in a workshop.",
+  "plaster.w30": "The base is wood.",
+  "clue.i1": "Which patch was laid first?",
+  "clue.i1.why": "The later plaster covers the edge of the earlier one.",
+  "clue.i2": "In which order were they laid?",
+  "clue.i2.why": "What is covered came first: B under D, and both under C.",
+  "clue.i3": "Why did painters begin at the top?",
+  "clue.i3.why": "Water, plaster and paint run down. So the painter finished the top first, while the wall below was still bare.",
+  "clue.i4": "What does this tell you?",
+  "clue.i4.why": "Day pieces measure work, not area.",
+  "clue.i5": "How much was painted on one day on average?",
+  "clue.i5.why": "24 : 12 = 2. Real day pieces differ, since faces take longer.",
+  "clue.i6": "How many day pieces does the figure need at least?",
+  "clue.i6.why": "Two days give 16 hours, which is not enough. Three give 24.",
+  "clue.i7": "How many weeks does the painting take?",
+  "clue.i7.why": "40 : 5 = 8, if nothing goes wrong.",
+  "clue.i8": "What is the likely reason?",
+  "clue.i8.why": "Some blues do not stand wet lime. They were added later and hold less well.",
+  "clue.i9": "What is it?",
+  "clue.i9.why": "It is called a sinopia. It was hidden when the fine plaster went over it.",
+  "clue.i10": "What have we learned?",
+  "clue.i10.why": "The lower layer is older. So the raised hand was the first idea.",
+  "clue.i11": "How did they get there?",
+  "clue.i11.why": "The paper drawing was pricked and dusted. Then the painter followed the dots.",
+  "clue.i12": "What should be corrected?",
+  "clue.i12.why": "He painted on a dry, sealed wall with another paint. It began to flake within some twenty years.",
+  "clue.i13": "Which case speaks against it?",
+  "clue.i13.why": "Water carries salts through the wall, and they push the surface off.",
+  "clue.i14": "What is missing in this thought?",
+  "clue.i14.why": "The grains are locked in. Paint added on the dry wall can indeed come off.",
+  "clue.i15": "What was the cause?",
+  "clue.i15.why": "He cut out what was spoiled, and the recipe was changed.",
+  "clue.i16": "Which source counts most against it?",
+  "clue.i16.why": "He himself drew and described how he stood with his head bent back.",
+  "clue.i17": "What may a careful critic ask?",
+  "clue.i17.why": "Dirt and dry touches both lie on top. This was argued about at the Sistine ceiling.",
+  "clue.i18": "Which claim does this disprove?",
+  "clue.i18.why": "Mexican painters made the old method new in the 20th century.",
+  "clue.i19": "Which sentence is wrong?",
+  "clue.i19.why": "Italy made the wet method famous. It was not the first place.",
+  "clue.i20": "Which method suits this wish least?",
+  "clue.i20.why": "Wet plaster sets within hours and keeps every stroke.",
+  "clue.i21": "What will happen to the second half?",
+  "clue.i21.why": "Color needs fresh lime. On the second day the plaster no longer drinks it.",
+  "clue.i22": "Which trace could show this?",
+  "clue.i22.why": "If faces and robes lie in separate patches, two hands may have worked one after the other.",
+  "clue.i23": "What is lost, even if no color is harmed?",
+  "clue.i23.why": "Light, height and neighbors belonged to the picture.",
+  "clue.i24": "What is it?",
+  "clue.i24.why": "The paper drawing was traced with a blunt point while the plaster was soft.",
+  "clue.i25": "What does a school class use to learn about day pieces?",
+  "clue.i25.why": "Lime is for trained people with protection. The planning can be learned on paper.",
+  "clue.i26": "Why do many books still use the word?",
+  "clue.i26.why": "In daily talk the word has grown wide. In the strict sense it means the wet way.",
+  "clue.i27": "Can you tell from this which is older?",
+  "clue.i27.why": "How a wall was kept can weigh more than its age.",
+  "clue.i28": "What is at this line?",
+  "clue.i28.why": "In the evening the mason cut the edge. The next morning new plaster was pushed against it.",
+  "clue.i29": "Who may work on the dry wall?",
+  "clue.i29.why": "On a dry wall something must glue the grains. Water alone dries and leaves dust.",
+  "clue.i30": "How many days are that?",
+  "clue.i30.why": "Two days for each figure: 6 × 2 = 12."
+ }
+}

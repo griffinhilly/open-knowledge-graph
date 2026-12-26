@@ -20,60 +20,109 @@ status: validated
 # Hexadecimal Number System
 
 ## Core Idea
-Hexadecimal (base-16) uses digits 0–9 and letters A–F to represent values 0–15 in a single digit position. It is widely used in computing because each hex digit corresponds exactly to 4 binary bits (a nibble), making it a compact and readable shorthand for binary data. Memory addresses, color codes, and machine code are commonly expressed in hexadecimal. Converting between hex and binary is straightforward: replace each hex digit with its 4-bit binary equivalent.
+Hex is a number system with sixteen digits: 0 to 9, then A to F for 10 to 15. Its places are worth 1, 16 and 256, so 2F is 2 × 16 + 15 = 47. One hex digit stands for exactly four bits. That makes hex a short way to write long rows of bits, for example in color codes.
 
 ## How It's Best Learned
-Memorize the hex-to-binary mapping for 0–F. Practice converting byte values (8-bit = 2 hex digits) between all three bases. Read and interpret memory dumps and color codes expressed in hex.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Write the sixteen digits in a row, with their values 0 to 15 under them.
+2. Count on in hex from 8 to 14: 8, 9, A, B and so on to F, then 10, 11 and up to 14. In decimal that is 8 to 20.
+3. Write the four bits for each digit. You need only the places 8, 4, 2 and 1.
+4. Turn two-digit hex numbers into decimal: 16 times the left digit, plus the right digit.
+5. Go back the other way. How many sixteens fit, and what is left?
+6. Translate eight bits in two groups of four.
+7. Look at a color code such as #FF8800 and read it in pairs.
+
+If you are stuck, ask first which place, then which digit.
 
 ## Common Misconceptions
-- Hexadecimal is not a separate 'special' system — it is just base-16 with the same place-value logic as any positional system.
-- The letters A–F are not arbitrary; they are the conventional symbols for decimal 10–15.
+- “10 is always ten.” In hex it is sixteen. That is why people write 0x10.
+- “A is 11.” In hex, 9 is followed by A, so A is 10 and F is 15.
+- “The computer works in hex.” It works in bits, and hex is for the people who read them.
+- “Bits are grouped from the left.” Group them from the right, or 11 0101 turns into another number.
+- “Hex numbers are larger because of the letters.” F is only 15. The place counts, as always.
 
 ## Questions
 
 ```yaml
-- question: "A programmer examining a memory dump sees the byte value 0xB3. Why is hex preferred over the decimal equivalent (179) or the binary equivalent (10110011)?"
+- question: "A byte is 1011 0011 in binary, 179 in decimal and B3 in hex. Why do programmers like B3?"
   type: multiple-choice
   options:
-    - "Hex arithmetic is faster to compute mentally than binary or decimal arithmetic"
-    - "Hex directly preserves binary structure: 0xB3 splits immediately into nibbles 1011 and 0011, showing each 4-bit group"
-    - "Memory addresses are stored internally as hexadecimal, so decimal conversion introduces rounding errors"
-    - "Hex is preferred for historical convention, not because it offers a technical advantage over binary"
+    - "A computer adds faster in hex than in binary"
+    - "Each hex digit shows four of the bits directly"
+    - "Hex holds a lot more information than the bits do"
+    - "Decimal numbers cannot stand for a full byte"
   answer: 1
-  explanation: "The key advantage of hex is the exact 1:4 correspondence with binary — each hex digit maps to exactly 4 bits. Converting 0xB3 to binary is instantaneous: B = 1011, 3 = 0011, giving 10110011. This mechanical lookup reveals bit-level structure that programmers care about. Decimal (179) loses that structure — the decimal form gives no insight into bit patterns, byte boundaries, or flag positions. Hex is a compact, readable shorthand for binary; computers don't perform arithmetic in hex internally."
+  explanation: "B is 1011 and 3 is 0011, so the bits can be read off. The value is the same in all three. The machine works with the bits."
 
-- question: "What is the decimal value of 0xFF?"
+- question: "What is FF in decimal?"
   type: multiple-choice
   options:
-    - "15, because F = 15 and only one digit is significant"
-    - "150, because F = 15 and the place value doubles it"
-    - "256, because FF represents the value 2⁸"
-    - "255, because 0xFF = 15 × 16 + 15 = 240 + 15"
+    - "30"
+    - "165"
+    - "256"
+    - "255"
   answer: 3
-  explanation: "Hex uses place-value like any positional system. 0xFF has two hex digits: F in the 16s place and F in the 1s place. F = 15, so 0xFF = 15 × 16¹ + 15 × 16⁰ = 240 + 15 = 255. This is the maximum value of one byte (8 bits: 11111111 in binary = 255). Option C (256 = 0x100) is a common off-by-one error — 256 requires a third hex digit. Web color #FFFFFF is white because each channel (R, G, B) is at maximum intensity: 255."
+  explanation: "15 × 16 + 15 = 255. 30 adds the digits. 165 counts the left digit as tens. 256 is one more, and is written 100."
 
-- question: "Computers perform internal arithmetic in hexadecimal because it is more efficient for the hardware than binary."
+- question: "A computer changes its bits into hex before it adds them."
   type: true-false
   answer: false
-  explanation: "Computers only perform arithmetic in binary — all CPU operations are binary at the hardware level. Hexadecimal is purely a human-readable representation, not an internal computation mode. Each hex digit maps exactly to 4 binary bits, so hex notation lets programmers read and write binary data compactly without the hardware doing anything differently. The 0x prefix in source code is just a notation hint to the compiler; storage and computation remain binary."
+  explanation: "It adds the bits. Hex is a way for people to write and read them."
 
-- question: "Each hexadecimal digit corresponds to exactly 4 binary bits."
+- question: "Every hex number with two digits can be written with eight bits."
   type: true-false
   answer: true
-  explanation: "This 1:4 correspondence (one hex digit = one nibble = 4 bits) is the fundamental reason hex is used as shorthand for binary. The 16 possible values of a 4-bit group (0000 through 1111, i.e., 0 through 15) map exactly to the 16 hex digits (0–9 and A–F). One byte (8 bits) is always exactly two hex digits; a 32-bit value is always 8 hex digits. Conversion between hex and binary requires only a table lookup — no arithmetic."
+  explanation: "Each digit takes four bits, and 2 × 4 = 8. The largest is FF = 1111 1111."
 
-- question: "Explain why hexadecimal is preferred over decimal when reading memory addresses or machine code, even though both representations carry the same numeric information."
+- question: "Why can you translate a hex number into bits digit by digit, but not a decimal number?"
   type: short-answer
-  answer: "Hex preserves binary structure; decimal obscures it. Each hex digit maps exactly to 4 binary bits, so converting between hex and binary is a mechanical, digit-by-digit lookup with no arithmetic. The address 0x7FFFFFFF immediately signals 'all bits set except the sign bit' to an experienced programmer; its decimal equivalent 2,147,483,647 conveys no bit-level structure. Memory addresses, color codes, and machine instruction bytes all have structure at the bit and byte level that hex makes visible and decimal hides."
-  explanation: "Programmers develop hex fluency because it's semantically aligned with how data is organized: one byte always equals two hex digits, one 32-bit word always equals eight hex digits. The visual grouping in hex directly corresponds to byte and nibble boundaries in memory — a relationship that decimal notation simply doesn't preserve."
+  answer: "Four bits make 2 × 2 × 2 × 2 = 16 patterns, exactly as many as there are hex digits. Ten is not a power of two, so a decimal digit does not fit a fixed group of bits."
+  explanation: "Try it: 12 in decimal is 1100. It is not the bits for 1 followed by the bits for 2."
 ```
 
 ## Explainer
 
-Computers operate in binary — every piece of data is ultimately a sequence of 0s and 1s. But binary is painful for humans to read. The byte value `11010110` takes eight characters, and distinguishing it from `11010100` requires careful scanning. Decimal conversion helps with small values, but it obscures the bit-level structure that programmers often care about. **Hexadecimal** (base-16) solves this by providing a compact notation that preserves perfect alignment with binary: each hex digit maps to exactly 4 bits, so one byte is always exactly two hex digits, and conversion in either direction is instant.
+Look at the bits `11010110`. They are hard to read and hard to copy. People wanted something shorter that still keeps the bits. Hex, short for hexadecimal, does that.
 
-The mapping is straightforward: 0 through 9 represent their usual values, and then A=10, B=11, C=12, D=13, E=14, F=15. To convert the binary byte `11010110` to hex, split it into two 4-bit groups: `1101` and `0110`. Looking up each group: `1101` = D and `0110` = 6, so the byte is `D6`. To go the other way, just expand each hex digit back to 4 bits. This mechanical, digit-by-digit conversion is what makes hex so useful — unlike decimal, there is no arithmetic involved, just a lookup table you quickly memorize.
+Hex has sixteen digits, because four bits make sixteen different patterns. After 0 to 9 come six letters.
 
-Hexadecimal appears throughout computing. **Memory addresses** are written in hex because they are long binary values (32 or 64 bits) that would be unreadable in binary and misleading in decimal — the address `0x7FFF_FFFF` immediately tells an experienced programmer this is near the top of a 32-bit signed address space, while its decimal equivalent 2,147,483,647 does not convey that structure. **Color codes** in web design use hex: `#FF8800` means full red (FF = 255), about half green (88 = 136), and no blue (00 = 0). **Machine code** and assembly language listings display instruction bytes in hex. **Debugging tools** show memory dumps in hex. In each case, hex is preferred because it maintains a direct correspondence to the underlying bits while being roughly four times more compact than binary.
+| Hex digit | A | B | C | D | E | F |
+|---|---|---|---|---|---|---|
+| Value | 10 | 11 | 12 | 13 | 14 | 15 |
 
-The prefix `0x` (used in C, Python, Java, and most programming languages) signals that a number is hexadecimal: `0x1A` is 26 in decimal, not eighteen or one-A. Some systems use other conventions — `$1A` in 6502 assembly, `1Ah` in Intel assembly, `#1A` in some contexts. Regardless of notation, the place-value system works identically to any other base: `0x1A` = 1×16¹ + 10×16⁰ = 16 + 10 = 26. As you move into memory organization and assembly language, hex will become your default way of reading and writing binary data — it is the lingua franca between human-readable and machine-readable representations.
+The places are worth 1, 16 and 256, from right to left. So `1A` means one sixteen and ten ones: 16 + 10 = 26.
+
+Now follow one number from start to end. Take these eight bits:
+
+```
+11010110
+```
+
+First, split them into groups of four:
+
+```
+1101 0110
+```
+
+In the group `1101`, the ones stand at 8, 4 and 1. That makes 8 + 4 + 1 = 13, which is `D`. The group `0110` is 4 + 2 = 6. So the hex number is `D6`.
+
+Turn it into decimal: 13 × 16 + 6 = 214. Check with the bits: 128 + 64 + 16 + 4 + 2 = 214. Both ways agree.
+
+Always group from the right. If you have only six bits, such as `110101`, fill up at the left:
+
+```
+0011 0101
+```
+
+That is `35`.
+
+You meet hex in color codes. They give two digits each to red, green and blue. The code `#FF8800` means 255, 136 and 0, which is an orange.
+
+Without a sign, `10` could be ten or sixteen. So many programs put `0x` in front of a hex number. `0x1A` is hex for 26.
+
+Why not use decimal for this job? Ten is not a power of two. So no fixed group of bits belongs to one decimal digit.
+
+The machine itself holds only the bits. Hex is for the people who read and write them.
+
+Try it on paper. Write the sixteen digits with their values in a row. Then make up eight bits, group them and name the two digits. Check your answer by adding the places of the bits.

@@ -1,0 +1,930 @@
+{
+ "topic": "prehistoric-art-origins",
+ "learner": "self",
+ "understand": {
+  "old": "people made pictures, beads and carved figures long before farming, writing and cities",
+  "places": "very old works lie in Africa, Asia and Europe; no single place can be called the start",
+  "record": "records change: by 2026 the oldest dated picture on a cave wall was a hand stencil on Muna, Indonesia, at least 67,800 years old (published in January 2026); red lines on a stone flake from Blombos, South Africa, are about 73,000 years old (published 2018)",
+  "atleast": "many dates come from a crust above the painting; they say at least so old",
+  "three": "keep apart: what is seen or measured, what follows from it, what is imagined",
+  "why": "nobody left a text; ideas about the purpose (hunt, ritual, signs, pleasure) stay ideas",
+  "skill": "pigment was ground, mixed and stored; rock shapes were used; old does not mean clumsy"
+ },
+ "can": {
+  "tell": {
+   "claim": "recognize",
+   "does": "sorts sentences into findings, ideas and claims that the finds contradict"
+  },
+  "infer": {
+   "claim": "explain",
+   "does": "says what a date, a layer or a place of finding allows; finds the step that goes too far (counterexample and find-the-error are in this game)"
+  },
+  "report": {
+   "claim": "produce",
+   "does": "writes an honest label from a description"
+  },
+  "line": {
+   "claim": "transfer",
+   "does": "puts finds on a time line to scale"
+  }
+ },
+ "errors": {
+  "meaning": {
+   "looks": "takes an idea about the purpose for something that was measured",
+   "suggests": "may trust a sentence that sounds sure",
+   "next": "ask: could a camera or a laboratory show this?"
+  },
+  "doubt": {
+   "looks": "takes a measured fact for a mere idea",
+   "suggests": "may think that nothing so old can be known",
+   "next": "ask: what object or date does the sentence rest on?"
+  },
+  "against": {
+   "looks": "says that the finds contradict it, but they do not",
+   "suggests": "may mix up not proven and proven wrong",
+   "next": "name the find that would contradict it"
+  },
+  "toofar": {
+   "looks": "says more than the evidence can carry",
+   "suggests": "may fill the gap with a good story",
+   "next": "cross out each word that nobody measured"
+  },
+  "date": {
+   "looks": "reads the date in the wrong direction",
+   "suggests": "may take at least for exactly",
+   "next": "draw a line and mark where the work can lie"
+  },
+  "place": {
+   "looks": "makes one place or people the start or the top",
+   "suggests": "may know caves of one region only",
+   "next": "put each find on a map and add the year in which it was dated"
+  },
+  "skill": {
+   "looks": "takes old for clumsy",
+   "suggests": "may judge by age",
+   "next": "name one choice that the maker made"
+  }
+ },
+ "tasks": [
+  {
+   "id": "found-or-imagined",
+   "can": "tell",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "kind",
+    "groups": {
+     "f": "something seen or measured",
+     "i": "an idea about the purpose, not proven",
+     "x": "the finds speak against it"
+    },
+    "items": [
+     {
+      "t": "The Lion-man was carved from mammoth ivory.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "More than 200 pieces of the Lion-man had to be put together.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A copy of the Lion-man took a modern carver more than 300 hours.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "At Lascaux, horses are painted more often than any other animal.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The red lines from Blombos in South Africa were drawn with an ochre crayon.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "At Blombos, red paint was mixed and kept in sea shells.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A crust of stone over a painting can be dated.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "On some cave walls lie several layers of paint.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Many hand pictures are stencils: the hand is bare and the color lies around it.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Small shells from Blombos have holes and are worn where a string would rub.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Most of the pigments at Lascaux are minerals that contain iron or manganese.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The Lion-man lay about 30 meters inside a cave.",
+      "g": "f",
+      "e": {
+       "i": "doubt",
+       "x": "against"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "People painted animals to have luck in the hunt.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "The painters saw these animals in a trance.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The Lion-man was a god.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Hand stencils were a way to sign your name.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Young people were led into the cave to become members of the group.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The dots beside the animals are a calendar.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The deep caves were holy places.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The small carved figures were made as good-luck charms.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The painters told a long story from the entrance to the end of the cave.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "People made the pictures just for the pleasure of it.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Each group had one animal as its sign.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The shell beads showed who was rich.",
+      "g": "i",
+      "e": {
+       "f": "meaning",
+       "x": "against"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The oldest dated pictures of all are in France.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "People first made pictures after they had learned to farm.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The people of the Ice Age drew only what stood in front of them.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "At Lascaux the painters used blue and green.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The artists mostly painted the animal that they ate most.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Paintings on walls are all that is left of the art of that time.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "One group of people taught picture making to the whole world from Europe.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Nobody planned: the lines were scratched by chance.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "The Lion-man could have been carved in an afternoon.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "All the pictures at Chauvet were made within one year.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "People in the Ice Age wore no ornaments.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "The first paint was made only 5,000 years ago.",
+      "g": "x",
+      "e": {
+       "f": "meaning",
+       "i": "doubt"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-find-allow",
+   "can": "infer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "infer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A thin crust of stone has grown over a hand stencil. The crust is 67,800 years old.",
+      "a": "67,800 years or more",
+      "no": {
+       "exactly 67,800 years": "date",
+       "less than 67,800 years": "date"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A painted animal covers part of a red dot.",
+      "a": "the red dot",
+      "no": {
+       "the painted animal": "date",
+       "nobody can say": "toofar"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Charcoal from a drawing is 36,000 years old.",
+      "a": "when the wood of the charcoal grew",
+      "no": {
+       "the day on which somebody drew": "date",
+       "the age of the cave itself": "date"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A book from 1990 says: “The oldest art in the world is in Europe.”",
+      "a": "It must be checked against newer finds.",
+      "no": {
+       "It is a lie, since the writer knew better": "toofar",
+       "It is still right, because it stands in a printed book.": "place"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In 2026 a team published a stencil from Muna, an island in Indonesia: at least 67,800 years old.",
+      "a": "In 2026 no older stencil had been dated.",
+      "no": {
+       "It is the first picture ever made.": "toofar",
+       "People in Indonesia invented art.": "place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a cave in Spain a red mark is dated to a time before people like us lived there.",
+      "a": "Neanderthals may have made marks too.",
+      "no": {
+       "The mark must be a modern joke.": "toofar",
+       "Neanderthals painted all the caves.": "toofar"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The Lion-man has the head of a lion and stands upright like a person.",
+      "a": "They could imagine an unreal being.",
+      "no": {
+       "They had never seen a lion.": "skill",
+       "They believed they were lions.": "toofar"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Some experts see a standing bear in the Lion-man, not a lion.",
+      "a": "Even the subject can be open to doubt.",
+      "no": {
+       "The figure must be a fake from modern times.": "toofar",
+       "The experts know nothing about lions or bears.": "toofar"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A painter used a bulge in the rock as the shoulder of a bison.",
+      "a": "The rock was looked at before the painting began.",
+      "no": {
+       "The rock was softer in those days.": "toofar",
+       "The painter could not find a flat wall.": "skill"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Paintings lie an hour's crawl from the daylight.",
+      "a": "Somebody came with a light.",
+      "no": {
+       "A secret religion held its meetings there.": "toofar",
+       "People lived in that part.": "toofar"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Open rock walls in the sun have fewer very old paintings than deep caves.",
+      "a": "Sun and rain have destroyed many of them.",
+      "no": {
+       "Nobody painted outdoors then.": "toofar",
+       "Outdoor painters were less able.": "skill"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A region has no dated rock art.",
+      "a": "None has been found or dated there so far.",
+      "no": {
+       "Its people never made pictures.": "place",
+       "Its people came to art very late.": "place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Wood, skin, feathers and songs rot or fade away.",
+      "a": "We see only what lasts.",
+      "no": {
+       "Early people worked with nothing but stone.": "toofar",
+       "Early people did not sing.": "toofar"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two caves lie 11,000 kilometers apart. Both have hand stencils.",
+      "a": "One group taught the other.",
+      "no": {
+       "Both groups had hands and color.": "date",
+       "Both blew or dabbed color round a hand.": "date"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "At Lascaux the breath of visitors harmed the paintings. The cave was closed in 1963, and copies were built.",
+      "a": "seeing the pictures without harming them",
+      "no": {
+       "dating the paint more exactly": "date",
+       "finding out what they meant": "toofar"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A museum label reads: “Primitive scratches by simple people.”",
+      "a": "Engraved lines, about 73,000 years old, purpose unknown",
+      "no": {
+       "Childish lines by people who could do no better": "skill",
+       "The holy signs of an ancient priest": "toofar"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A guide says: “This horse was painted for the hunt.”",
+      "a": "Which find shows that?",
+      "no": {
+       "Who paid for the horse?": "toofar",
+       "Is it a well-painted horse?": "skill"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Some animals at Lascaux have arrows or lines on them, but most have none.",
+      "a": "It fits a few pictures, not all.",
+      "no": {
+       "It proves the idea for all of them.": "toofar",
+       "It shows that nobody hunted at all.": "toofar"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Left hands are stenciled far more often than right hands.",
+      "a": "The right hand held the color.",
+      "no": {
+       "The right hand was used only for eating.": "toofar",
+       "Left hands were holy to everybody.": "toofar"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The word “art” makes us think of museums and frames.",
+      "a": "We may read our own habits into them.",
+      "no": {
+       "The pictures lose their age when we call them art.": "date",
+       "We may not look at them at all.": "toofar"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Figure A is dated to about 40,000 years ago, figure B to about 25,000 years ago.",
+      "a": "B, by 15,000 years",
+      "no": {
+       "A, by 15,000 years": "date",
+       "B, by 65,000 years": "date"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Lascaux is about 17,000 to 22,000 years old. Chauvet has pictures of about 36,000 years.",
+      "a": "The pictures lie at least 14,000 years apart in time.",
+      "no": {
+       "The two caves were painted by the same group of people.": "date",
+       "Chauvet is a later copy of Lascaux.": "date"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The older lions at Chauvet are shaded and overlap. Some younger caves have plain outlines.",
+      "a": "It speaks against it.",
+      "no": {
+       "It proves it beyond any doubt.": "skill",
+       "It has nothing to do with it.": "date"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "On one wall a horse has eight legs.",
+      "a": "The legs show running.",
+      "no": {
+       "There are eight legs.": "date",
+       "The legs are painted in black.": "date"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A newspaper writes: “Cave painter was a woman, hand size proves it.”",
+      "a": "Hands of men and women overlap in size.",
+      "no": {
+       "Women never went into caves.": "place",
+       "A hand cannot be measured.": "date"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Ochre was carried to a cave from many kilometers away.",
+      "a": "The color mattered to the people.",
+      "no": {
+       "The people had lost their way.": "skill",
+       "The cave was built of ochre.": "toofar"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A student writes: “They painted because they were bored in winter.”",
+      "a": "“We do not know why they painted.”",
+      "no": {
+       "“They painted because they were happy in spring.”": "toofar",
+       "“They painted because they were bored in summer.”": "toofar"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A dating gives 40,000 years, give or take 2,000.",
+      "a": "45,000 years",
+      "no": {
+       "41,500 years": "date",
+       "38,500 years": "date"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A carved bird is 3 centimeters high and polished smooth.",
+      "a": "It fits into a closed hand.",
+      "no": {
+       "It was a toy.": "toofar",
+       "It brought luck on a journey.": "toofar"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Rock painters in Australia have added to old pictures up to modern times.",
+      "a": "what the pictures mean to them",
+      "no": {
+       "what all cave painters thought": "place",
+       "the exact age of Lascaux": "date"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-wall-three-columns",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "A dark cave. Four horses' heads, one behind the other, drawn in charcoal. The edges are scraped clean, so the heads stand out. Below them two rhinoceroses face each other, horn to horn. Bear claw marks lie under some lines.",
+      "h": "the claw marks lie under the lines: who was there first?"
+     },
+     {
+      "w": "A low cave wall. Twelve hands, bare rock inside, a cloud of red around each. Eleven are left hands. One hand seems to lack two finger tips. A pig with a bristly back stands to the right.",
+      "h": "a finger may be missing or only bent: which of the two can you see?"
+     },
+     {
+      "w": "A flake of stone, as long as a thumb. Nine red lines, six one way and three crossing them. The lines stop sharply at the broken edge.",
+      "h": "the lines stop at the break: was the drawing once larger?"
+     },
+     {
+      "w": "A figure of ivory, 31 centimeters high, upright, with a lion-like head. Seven short cuts run across the left upper arm. It was found in pieces, deep in a cave.",
+      "h": "the cuts can be counted; what they are for cannot"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "what the wall or object looks like: {w}",
+   "ask": "make three columns: I see; it follows; I imagine | put at least three sentences into the first column and two into each of the others | think about this: {h} | write a museum label of 40 words that uses only the first two columns | read the label to a partner, or aloud to yourself: which word still claims too much?",
+   "watch": [
+    {
+     "see": "a purpose stands in the first column",
+     "means": "easy, since it feels like seeing",
+     "next": "ask: would a camera record it?"
+    },
+    {
+     "see": "the middle column is empty",
+     "means": "it is the hardest one",
+     "next": "use what lies under or over something, or what must have been carried in"
+    },
+    {
+     "see": "the label is full of perhaps",
+     "means": "caution is good, but the reader wants to know something",
+     "next": "begin with what is certain"
+    },
+    {
+     "see": "your third column holds a good story",
+     "means": "imagining is allowed there",
+     "next": "keep it, and mark it as yours"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-meter-of-time",
+   "can": "line",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "lines drawn at Blombos, South Africa: 73,000 years",
+      "b": "hand stencil on Muna, Indonesia: at least 67,800 years",
+      "c": "Chauvet, France: 36,000 years",
+      "d": "the great pyramid in Egypt: about 4,600 years",
+      "q": "how many centimeters lie between the first two, and how many between the last one and you?"
+     },
+     {
+      "a": "paint mixed in shells at Blombos: 100,000 years",
+      "b": "the Lion-man, Germany: 40,000 years",
+      "c": "Lascaux, France: 20,000 years",
+      "d": "the first writing: a little more than 5,000 years",
+      "q": "which gap is the widest?"
+     },
+     {
+      "a": "hand stencil on Muna, Indonesia: at least 67,800 years",
+      "b": "Lion-man, Germany: 40,000 years",
+      "c": "stone plates with animals, Apollo 11 Cave, Namibia: about 27,000 years",
+      "d": "the first printed books in Europe: less than 600 years",
+      "q": "which of them would you have expected in another place?"
+     }
+    ]
+   },
+   "materials": "a strip of paper 100 cm long, for example four sheets cut and taped together; ruler; pencil",
+   "setup": "the strip is 100,000 years long, so 1 cm is 1,000 years; the right end is today; these go on it: {a}; {b}; {c}; {d}",
+   "ask": "work out the place of each: divide the years by 1,000 and measure from the right end | mark the finds that say at least with an arrow that points to older times | answer: {q} | mark your own life: it is thinner than the pencil line | write beside each find in which year you looked the date up; dates of rock art change",
+   "watch": [
+    {
+     "see": "measures from the left end",
+     "means": "the numbers mean years ago",
+     "next": "put your finger on today and count back"
+    },
+    {
+     "see": "the last two marks nearly touch",
+     "means": "that is right: writing and pyramids are recent on this scale",
+     "next": "write the names above and below the line"
+    },
+    {
+     "see": "calls the left end the beginning of art",
+     "means": "it is only the end of your strip",
+     "next": "write “older finds possible” there"
+    }
+   ],
+   "safety": "scissors: cut away from your hand, sitting down"
+  }
+ ],
+ "left_out": {
+  "making hand stencils": "pages on handprints; blowing paint is not a task here",
+  "how charcoal and pigments behave": "drawing pages and historical-painting-techniques-evolution",
+  "which theory of the purpose is right": "open among scholars, not scored",
+  "small carved figures of women": "named only as carved figures; the reading of them is disputed"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Cave_painting",
+  "https://www.bloomberg.com/news/articles/2026-01-22/oldest-known-cave-art-discovered-in-indonesia-s-sulawesi-island (search summary only)",
+  "https://en.wikipedia.org/wiki/L%C3%B6wenmensch_figurine",
+  "https://en.wikipedia.org/wiki/Lascaux",
+  "https://en.wikipedia.org/wiki/Blombos_Cave",
+  "https://www.smithsonianmag.com/smart-news/can-you-see-the-faded-outline-of-a-hand-archaeologists-say-this-67800-year-old-stencil-may-be-the-worlds-oldest-known-rock-art-180988054/ (search summary only)",
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC4855545 (search summary only: Chauvet dates)",
+  "from memory, please check: left hands are more frequent than right hands among stencils; eight-legged animal at Chauvet; rock painters in Australia repainted into modern times; great pyramid about 4,600 years; ochre carried from far; horses panel at Chauvet over bear scratches; hand sizes of men and women overlap",
+  "https://www.scu.edu.au/news/2026/worlds-oldest-rock-art-holds-clues-to-early-human-migration-to-australia/"
+ ],
+ "lines": {
+  "kind": "what kind of sentence is this?",
+  "kind.f": "It rests on an object, a count or a dating.",
+  "kind.i": "It says why something was made, and nobody wrote that down.",
+  "kind.x": "At least one find contradicts it.",
+  "kind.w1": "The material can be looked at and tested.",
+  "kind.w2": "The pieces were counted by the people who joined them.",
+  "kind.w3": "The hours were counted while the copy was made with stone tools.",
+  "kind.w4": "Somebody counted the animals that can be named.",
+  "kind.w5": "The red traces on the stone were tested for seven years.",
+  "kind.w6": "Two shells with the old mixture were dug up.",
+  "kind.w7": "The age of the crust is measured in a laboratory.",
+  "kind.w8": "You can see which line crosses over which.",
+  "kind.w9": "The shape of the color shows how it got there.",
+  "kind.w10": "The worn spots can be seen on the shells.",
+  "kind.w11": "Tiny samples of the color were tested.",
+  "kind.w12": "The place of the find was written down.",
+  "kind.w13": "It may be so, but no painter left us a reason.",
+  "kind.w14": "It is one theory, built on comparisons with later peoples.",
+  "kind.w15": "The figure shows what it looks like, not what people believed about it.",
+  "kind.w16": "A hand is there; what it was meant to say is lost.",
+  "kind.w17": "It would fit some caves, but nothing proves it.",
+  "kind.w18": "Some scholars argue for it, others are not convinced.",
+  "kind.w19": "Hard to reach is a finding; holy is a reading of it.",
+  "kind.w20": "We have the figures, but no word about their use.",
+  "kind.w21": "The order in which people looked is not known.",
+  "kind.w22": "That is possible too, and just as hard to prove.",
+  "kind.w23": "It would explain some walls, but it cannot be tested yet.",
+  "kind.w24": "That they were worn is likely; what they said about people is a guess.",
+  "kind.w25": "Older ones have been dated in Indonesia and South Africa.",
+  "kind.w26": "The pictures are tens of thousands of years older than farming.",
+  "kind.w27": "A lion with a human body never stood in front of anybody.",
+  "kind.w28": "The colors found there are reds, yellows, browns and blacks.",
+  "kind.w29": "At Lascaux people lived mainly on reindeer, yet horses fill the walls.",
+  "kind.w30": "Carved figures, beads and engraved stones are left as well.",
+  "kind.w31": "Early finds lie in Africa and Asia, far from each other.",
+  "kind.w32": "Pigment was ground, mixed and stored before it was used.",
+  "kind.w33": "The copy took weeks of work.",
+  "kind.w34": "The dates there fall into two times, thousands of years apart.",
+  "kind.w35": "Beads with worn holes have been found.",
+  "kind.w36": "A paint mixture in shells is about 100,000 years old.",
+  "infer.i1": "How old is the stencil?",
+  "infer.i1.why": "The stencil was there before the crust grew on it. So the crust gives the smallest possible age.",
+  "infer.i2": "Which was made first?",
+  "infer.i2.why": "What lies underneath was there first, as with stickers on a box.",
+  "infer.i3": "What exactly was dated?",
+  "infer.i3.why": "The test dates the wood. Old charcoal could be picked up and used later.",
+  "infer.i4": "What is the best remark?",
+  "infer.i4.why": "New finds and new ways of dating have changed the answer. That is why you name the year of a record.",
+  "infer.i5": "Which sentence will still be true after the next find?",
+  "infer.i5.why": "A record holds only until an older work is found or dated.",
+  "infer.i6": "What do some scholars conclude?",
+  "infer.i6.why": "If the date holds, somebody else was there: Neanderthals. The dates are still argued about.",
+  "infer.i7": "What does this tell us about the carver?",
+  "infer.i7.why": "Nobody meets such a being. It had to be put together in the mind.",
+  "infer.i8": "What follows?",
+  "infer.i8.why": "It was put together from many pieces, and some are missing. The age is not touched by this doubt.",
+  "infer.i9": "What does it show?",
+  "infer.i9.why": "The bulge is in the right place, so it was chosen.",
+  "infer.i10": "What is certain?",
+  "infer.i10.why": "Nobody gets there by chance, and it is dark. Why they came is another question.",
+  "infer.i11": "Which explanation must be ruled out first?",
+  "infer.i11.why": "What is left is not the same as what was made.",
+  "infer.i12": "What can you say?",
+  "infer.i12.why": "A gap on the map may mean that nobody has looked yet.",
+  "infer.i13": "What does that mean for our picture of early art?",
+  "infer.i13.why": "Stone, bone and ivory survive. So museums show those.",
+  "infer.i14": "Which claim needs the most proof?",
+  "infer.i14.why": "A simple idea can be found twice. A link between far places needs evidence.",
+  "infer.i15": "What does the copy allow?",
+  "infer.i15.why": "Warm damp breath feeds mold. In the copy it does no harm.",
+  "infer.i16": "Which label is fair and true?",
+  "infer.i16.why": "It says what is known and admits what is not. The other two add a judgment or a story.",
+  "infer.i17": "Which question tests the claim?",
+  "infer.i17.why": "It is an idea about the purpose. So ask what it rests on.",
+  "infer.i18": "What does this do to the idea of hunting magic?",
+  "infer.i18.why": "A theory should also explain the pictures that do not fit.",
+  "infer.i19": "What could explain it simply?",
+  "infer.i19.why": "Try the simple reason first: most people hold a tool in the right hand.",
+  "infer.i20": "What is the risk with very old pictures?",
+  "infer.i20.why": "They may have been signs, tools or prayers. Our word can hide that.",
+  "infer.i21": "Which is closer to our time, and by how much?",
+  "infer.i21.why": "40,000 − 25,000 = 15,000. A smaller number of years ago means closer to us.",
+  "infer.i22": "Which sentence fits?",
+  "infer.i22.why": "36,000 − 22,000 = 14,000. That is seven times the time from the year 1 to today.",
+  "infer.i23": "What does this do to the idea that art grew steadily from bad to good?",
+  "infer.i23.why": "The older work is not the simpler one. Style changes; it does not climb a ladder.",
+  "infer.i24": "Which is an idea, not a finding?",
+  "infer.i24.why": "Eight legs can be counted. Movement is a good idea about them, but still an idea.",
+  "infer.i25": "What is the weak point?",
+  "infer.i25.why": "Hand sizes give a likelihood, not a proof, for a single hand.",
+  "infer.i26": "What does this suggest?",
+  "infer.i26.why": "Nobody carries a load far without a reason. The reason itself stays open.",
+  "infer.i27": "How would you mend the sentence?",
+  "infer.i27.why": "A new guess is no better than the old one. Say what is open.",
+  "infer.i28": "Which age does not fit?",
+  "infer.i28.why": "The range runs from 38,000 to 42,000 years.",
+  "infer.i29": "Which sentence is an observation?",
+  "infer.i29.why": "Size can be measured. Toy and charm are uses that we only imagine.",
+  "infer.i30": "What can their knowledge give us?",
+  "infer.i30.why": "They can speak for their own tradition. They cannot speak for people in Ice Age France."
+ }
+}

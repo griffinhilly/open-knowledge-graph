@@ -21,65 +21,110 @@ status: validated
 # Minor Wall Damage Filling and Finishing
 
 ## Core Idea
-Nail holes, small cracks, and gouges in drywall are filled with spackle or joint compound, smoothed and painted, after asking how old the house is. This technique works for damage under 1 inch; larger cracks require tape and multiple coats.
+A nail hole is small, but it shows if one of three things is wrong. The patch is not level, bare filler has drunk the paint, or color or shine do not match. Filler shrinks as it dries, so it goes on in thin layers. Before anybody smooths a real wall, find out how old the paint is.
 
 ## How It's Best Learned
-Practice on a piece of cardboard with a small dent: fill it with playdough, press it smooth, spread the edge thin.
+You can work alone or with any partner.
 
-On a real wall: first ask when the house was built. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+1. Press a dent into thick cardboard.
+2. Fill it with a paste of cornstarch and white glue, in one thin layer.
+3. Let it dry and feel whether there is a dip.
+4. Add a second thin layer and spread its edge wide.
+5. Look with a flashlight held low at the side.
 
-Paint and filler known to be new: an adult fills the nail hole, lets it dry and smooths it with a barely damp sponge instead of sandpaper. The learner looks from the side with a lamp and says whether it shows. No damp sponge near an outlet or switch. Dry powder filler is mixed by an adult: do not breathe the dust.
+A real wall is for a grown-up, and only if the paint is known to be new. They smooth with a barely damp sponge, and you judge with the lamp. No damp sponge and no tool goes near an outlet or switch.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+If you are stuck, shut your eyes and feel on the cardboard where the edge begins.
 
 ## Common Misconceptions
-- One coat of spackle is sufficient. - You can fill cracks without using tape. - "Sanding is always the first step." (No: in a home built before 1978, or of unknown age, no sanding before the paint is tested. New filler can be smoothed with a barely damp sponge.) - All drywall compounds dry white and don't shrink.
+- "One layer is enough." Filler shrinks and leaves a dip.
+- "Same color, so it is invisible." The shine has to match too.
+- "Paint seals the filler." Bare filler drinks paint and dries dull. Primer seals it.
+- "Sanding comes first." The age of the paint comes first.
 
 ## Questions
 
 ```yaml
-- question: "You fill a nail hole with spackle so it is perfectly flush with the wall, then let it dry overnight. The next morning there is a slight divot. What is the correct response?"
+- question: "You see a small dip in a nail hole that was filled level the day before. What does a grown-up do?"
   type: multiple-choice
   options:
-    - "Sand aggressively to level the surrounding wall down to match the divot"
-    - "Add a thin second coat of spackle, then smooth it with a barely damp sponge"
-    - "The divot means you used the wrong product — remove the spackle and switch to joint compound"
-    - "Paint over it directly; the divot is too small to show through paint"
+    - "Rub the whole wall down to the dip"
+    - "Add a second thin layer of filler"
+    - "Paint over it three times"
+    - "Take the filler out and leave the hole"
   answer: 1
-  explanation: "Spackle shrinks as moisture evaporates during drying — a flush-wet application will almost always produce a slight divot once fully dry. The correct response is a thin second coat to fill the shrinkage, not sanding down the surrounding wall (which damages the finish) or switching products. Painting over a visible divot guarantees the repair remains visible, because paint follows the surface contour rather than filling it."
+  explanation: "Filler shrinks as water leaves it. A thin second layer makes up for that."
 
-- question: "After patching a wall with a perfect color match, you can still see the repair in raking afternoon light. What is the most likely cause?"
+- question: "A primed patch has the right color, but it shines more than the wall. What went wrong?"
   type: multiple-choice
   options:
-    - "The spackle wasn't fully dry before painting, causing the surface to sink slightly"
-    - "The sheen level of the patch paint differs from the surrounding wall, creating visible light reflectance differences"
-    - "Too many coats of paint built up a ridge at the patch perimeter"
-    - "The wall wasn't cleaned before patching, causing adhesion problems"
-  answer: 1
-  explanation: "Even a perfect color match fails if the sheen differs. A flat-painted patch on an eggshell wall reflects light differently from the surrounding surface, making the repair visible in raking light even when colors are identical. Spackle is highly absorbent — paint applied without primer dries to a duller finish than the surrounding wall, creating a sheen mismatch. Priming the patch first normalizes its porosity so the color coat dries at the same sheen as the rest of the wall."
+    - "The filler was still wet."
+    - "The hole was too deep."
+    - "The primer was the wrong color."
+    - "The paint has another sheen."
+  answer: 3
+  explanation: "Flat, eggshell and satin send light back in different ways. The can has to name the same sheen as the wall."
 
-- question: "Joint compound is the preferred product for filling nail holes and small dings because it is stronger and more durable than spackle."
+- question: "Joint compound is always better than light spackle for a nail hole."
   type: true-false
   answer: false
-  explanation: "For small holes under half an inch, lightweight spackle is the preferred product — it dries faster (30–60 minutes vs. overnight for joint compound), shrinks less, and sands more easily. Joint compound is better suited for larger repairs and taped joints where its slower drying allows more working time. 'Stronger and more durable' misapplies the comparison: for nail holes, spackle's quick drying and low shrinkage are practical advantages, not compromises."
+  explanation: "Light spackle dries fast and shrinks little, which suits a small hole. Joint compound suits wide, thin layers."
 
-- question: "Feathering — gradually thinning the compound out over a wider area around the repair — is what prevents a patch from being visible in raking light."
+- question: "A patch with a thin, wide edge is harder to see than one with a steep edge."
   type: true-false
   answer: true
-  explanation: "A hard edge at the perimeter of a patch creates a ridge that is highly visible when light grazes the wall at a low angle. Feathering transitions the compound gradually into the surrounding surface so that no abrupt boundary exists for light to catch. This is the technique that separates a professional repair from an obvious patch. The wider the feather zone, the more invisible the transition."
+  explanation: "A steep edge throws a shadow. A thin edge has no clear line."
 
-- question: "Why must a patched area be primed before painting, even if the surrounding wall does not need priming?"
+- question: "Why does a filled hole get primer when the rest of the painted wall does not need it?"
   type: short-answer
-  answer: "Spackle is highly porous and absorbs paint at a different rate than the surrounding drywall finish. Paint applied directly over unprimed spackle dries to a different sheen — typically flatter — than the surrounding surface, creating a visible 'hot spot' even when the color matches perfectly. A primer seals the spackle's porous surface, normalizing its absorption rate so the color coat dries at the same sheen as the rest of the wall."
-  explanation: "This is a materials-science issue rooted in porosity differences, not just a procedural formality. The difference in surface absorption between fresh spackle and painted drywall produces a measurable difference in the final paint sheen. Priming eliminates this differential. Skipping the primer is the most common reason a technically careful repair — good fill, careful sanding, matching color — is still immediately visible to anyone who looks at the wall under directional light."
+  answer: "The old paint seals the wall, but bare filler is thirsty. Without primer it drinks the new paint and dries dull."
+  explanation: "You could see this spot even if color and filling were perfect."
 ```
 
 ## Explainer
 
-From your study of interior finish damage types, you know how to identify the character of wall damage — whether a nail hole, a crack, a gouge, or something larger — and understand what caused it. Filling and finishing is the next step: the repair technique that makes that damage invisible. The core challenge is not the filling itself, which is simple, but the finishing, which requires understanding how fill materials behave as they dry and how to blend the repaired area seamlessly with the surrounding wall texture and paint.
+A nail hole is tiny, yet a mended one can still catch your eye. There are three reasons.
 
-**Spackle** and **joint compound** are the two primary fill materials, and they behave differently. Lightweight spackle dries quickly (30-60 minutes) and is ideal for small holes under half an inch — nail holes, picture hooks, small dings. It comes pre-mixed, shrinks minimally, and sands easily. Joint compound (sometimes called "mud") dries more slowly (overnight), shrinks more as it dries, and is better suited for larger repairs and any area that will be taped. For nail holes, spackle is almost always the right choice. The key rule is this: **expect shrinkage**. Even spackle shrinks slightly as moisture evaporates. A fill that looks level when wet will typically show a slight divot once dry, requiring a second thin coat. Applying one thick coat and hoping for a flat result is the most common beginner mistake.
+- **Shape:** the patch stands up, or has sunk.
+- **Thirst:** bare filler drank the paint and dried dull.
+- **Match:** the color or the shine is not the same.
 
-Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Old wall filler, bumpy ceilings, old floor tiles and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill or sweep it; a trained professional takes the sample. Do not work near an outlet or switch: never push a tool or wet filler into a hole beside one.
+**Shrinking.** Filler is a soft paste with water in it. As the water leaves, it gets smaller and leaves a dip. So two thin layers beat one thick one.
 
-The application sequence builds from the inside out. For a nail hole, the approach is: apply a thin first coat slightly proud of the surface (slightly above flush), let it dry completely, wipe with a barely damp sponge until level, apply a thin second coat if needed, dry again, wipe smooth again. If sanding is needed: only new filler, an adult with a dust mask and eye protection, children out of the room, dust wiped up damp. **Feathering** — gradually thinning the compound out over a wider area around the repair — is the technique that makes a patch blend invisibly. A hard edge at the perimeter of a patch reads as a visible bump when light grazes the wall. A feathered edge transitions gradually enough that the eye doesn't detect it.
+**Edges.** Feathering means spreading the edge thin, so that it throws no shadow.
 
-Paint matching completes the repair, and from your study of paint product selection you know that sheen level and color must both match. A patched area painted with flat paint on a wall finished in eggshell will show the repair even if the color is perfect — sheen difference creates visible texture variation in raking light. Test paint compatibility: prime the patch first (especially over spackle, which is highly absorbent and will cause paint to dry to a different sheen than the surrounding wall). Apply paint in thin coats using the same application method as the original finish. For repairs in high-traffic or high-visibility areas, feathering and priming are not optional steps — they are what separates a professional-looking repair from one that is immediately visible to anyone who knows what to look for.
+**Two fillers.** Light spackle suits small holes. Joint compound suits wide, thin layers.
+
+**A worked example.** A wall was painted in 2021 and has a hole 1/8 inch wide.
+
+1. A grown-up puts in the first layer and lets it dry.
+2. It has sunk by the width of a hair.
+3. A second thin layer fills the dip and dries.
+4. A barely damp sponge smooths it.
+5. You hold a lamp at the side. There is no shadow.
+6. The grown-up puts on primer, a first coat that seals.
+7. The grown-up rolls on paint from the same can, and the hole is gone.
+
+**If it still shows,** ask in this order. Feel it. Then look at the shine. Then look at the color.
+
+**Check in light from the side.** Light straight from the front wipes out shadows. Hold a lamp low beside the wall. A hollow, a bump or a ring around the patch then shows.
+
+**Thirsty filler.** Wet paint sinks into dry filler within seconds. The spot looks fine while wet and goes dull as it dries. That is why primer goes on before paint.
+
+**Matching.** Flat, eggshell and satin send light back in different ways. An old wall may have faded, so even paint from the same can may look darker. A brush leaves fine lines, and a roller leaves tiny dots. A patch can show for any one of these reasons. So ask which one it is before you change anything.
+
+**Who does what.** You practice on cardboard and judge with a lamp. No wet tool and no filler goes near an outlet or switch.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+Dust from drywall filler can hold silica, and wood dust harms the lungs too. Sanding is for a grown-up with dust mask and eye protection, only on material known to hold no lead and no asbestos; others stay out until the dust is wiped up damp.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

@@ -20,59 +20,112 @@ status: validated
 # Exterior Wood Assessment and Preservation
 
 ## Core Idea
-Wood trim, siding, and decking deteriorate from moisture, sun, and insects. Early signs include peeling paint, discoloration, and soft spots. Regular sealant or paint and prompt repair prevent costly replacement.
+Wood outdoors rots when it stays wet, because fungi need water. It stays wet where water sits, where cut ends and joints drink, and where it touches soil. Stop the water first, then mend the wood. Paint can hide soft wood, so look for signs such as dark spots, open joints and peeling.
 
 ## How It's Best Learned
-Inspect all exterior wood on your home with a screwdriver. Press areas to check for soft rot. Photograph paint failure and water pooling spots. Observe how older, well-maintained wood compares to neglected examples in your neighborhood.
+You can work alone or with any partner.
+
+1. Choose a building and stay on the ground.
+2. Draw it. Mark sills, ends, joints and wood that touches soil.
+3. Write for each mark: sits, drinks or ground.
+4. Take dated photos, and compare them after some months.
+5. Rank: danger to people first, then water into the wall, then looks.
+
+Look only: no screwdriver, no scraping, no picking at paint. A photo and a note are all you need.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people.
+
+A deck that sags, sways or pulls away from the house, or has a soft or rotten post, stair, joist, railing or ledger board: everybody stays off it and out from under it until a professional has inspected and repaired it.
+
+If you are stuck, ask where the last drop dries after rain.
 
 ## Common Misconceptions
-- Wood doesn't rot under paint. - All wood preservative treatments are equivalent. - Interior wood finishes work equally well outside. - Replacing wood is cheaper than preventive sealing.
+- "Wood under paint cannot rot." Water comes in through joints and ends, and paint can keep it there.
+- "Any paint will do outside." Indoor paint soon cracks in sun and frost.
+- "Treated wood needs no care." Fresh cuts and cracks are open doors for water.
+- "Repair the wood and all is well." If the water stays, the new piece rots as well.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner notices paint is peeling on a window sill and plans to repaint using leftover interior latex paint because it's cheaper and on hand. What is the key problem with this approach?"
+- question: "A new window sill has rotted again after three years. What was most likely left out?"
   type: multiple-choice
   options:
-    - "Interior paint is not water-resistant enough to survive even a single rainstorm outdoors"
-    - "Interior paint lacks the UV inhibitors and flexibility agents that allow exterior finishes to expand and contract with temperature changes — it will crack and fail quickly"
-    - "Interior paint will cause the wood to absorb more moisture than bare unpainted wood"
-    - "Interior paint is only unsuitable for horizontal surfaces like window sills; vertical trim is fine"
+    - "A darker color on the new sill"
+    - "Closing the way in for the water"
+    - "A second row of nails along it"
+    - "Sanding the edge next to the glass"
   answer: 1
-  explanation: "Exterior coatings are specifically formulated with UV inhibitors to resist sun damage and flexibility agents that allow the film to expand and contract without cracking as temperatures change seasonally. Interior paints lack these properties and fail rapidly outdoors — typically within one season. The key insight is that 'appropriate' means matching the coating's formulation to the exposure conditions, not just applying any paint."
+  explanation: "Fungi need damp wood. If the water still comes, any new piece goes the same way."
 
-- question: "During an inspection, you press a screwdriver into a painted exterior board and the tip penetrates several millimeters with little resistance, though the paint surface looks intact from a distance. What does this indicate?"
+- question: "A carpenter finds soft wood behind paint that looks whole. What does this show?"
   type: multiple-choice
   options:
-    - "The board is made of a naturally softer wood species, and this resistance is normal"
-    - "Fungal rot has consumed the wood's cell structure beneath the paint film, leaving it structurally compromised"
-    - "Paint has pooled unevenly beneath the surface, creating a soft spot in the finish layer"
-    - "The board is pressure-treated lumber, which is always softer than untreated wood"
-  answer: 1
-  explanation: "The screwdriver test is the definitive rot diagnostic. Rotted wood has had its cellular structure consumed by fungi, losing structural integrity even when the paint film on top still looks normal. This is exactly why visual inspection alone is insufficient — rot progresses beneath the surface, and by the time it's visible from a distance the damage may already require full replacement. Early-stage rot that resists the screwdriver slightly can be treated with epoxy consolidant; wood that offers no resistance typically needs replacement."
+    - "Paint makes hard wood turn soft."
+    - "The wood was soft from the very start."
+    - "The paint was put on only last week."
+    - "Good paint does not prove sound wood."
+  answer: 3
+  explanation: "Water can come in at a joint, an end or from behind. The paint stays in place while fungi weaken the wood."
 
-- question: "If exterior paint looks intact on a board's flat surface, the wood underneath is protected from rot."
+- question: "If the paint on a board looks whole, the wood behind it cannot be rotten."
   type: true-false
   answer: false
-  explanation: "Paint on flat surfaces can look intact while water enters at joints, end grain, and micro-cracks. The most vulnerable entry points — where trim meets siding, around window and door caulk joints, at horizontal surfaces where water pools — are not always visible as paint failures. Rot begins wherever sustained moisture reaches the wood, which often isn't where paint fails first. The screwdriver test is needed to assess the actual wood condition independent of the finish's appearance."
+  explanation: "Water enters at joints and cut ends too. A grown-up or a carpenter tests the wood. On paint from before 1978 or of unknown age, nobody pokes or scrapes before a lead test."
 
-- question: "The cut ends of boards (end grain) absorb water significantly faster than the flat faces of the same board, making them a priority inspection and sealing point."
+- question: "The sawn end of a board takes up water faster than its face."
   type: true-false
   answer: true
-  explanation: "End grain exposes the open tubes (vessels and tracheid cells) that run the length of the wood, allowing water to wick inward rapidly — far faster than absorption through the denser face grain. This is why end grain is the most common entry point for moisture that leads to rot. Any horizontal surface where water can pond on an end-grain exposure (deck board ends, cut sill tops) requires extra attention in both sealing and inspection."
+  explanation: "The fibers run along the board like straws. At the end they are open."
 
-- question: "Why is preventive maintenance — sealing and painting on schedule — dramatically more cost-effective than waiting until exterior wood shows visible damage before treating it?"
+- question: "Why is it cheaper to keep outdoor wood dry than to replace it later?"
   type: short-answer
-  answer: "Once rot establishes in wood, it accelerates: fungi consume the cell structure, moisture penetrates more easily, and each season without treatment extends damage deeper. Early-stage surface deterioration can be stopped with a coat of sealant or paint at low cost. Once rot penetrates the full cross-section of a board, the entire member must be replaced — labor and material costs that dwarf the cost of preventive treatment. Prevention stops the damage cycle before it starts; remediation can only address what remains."
-  explanation: "The economic logic here parallels any maintenance situation where early intervention is cheap and late intervention is expensive. A $20 can of exterior sealant applied every 5-10 years prevents a $300 sill replacement plus associated repair work. The key word 'appropriate' in the explainer captures an important nuance: the right product for the right location (exterior grade coatings on exposed wood, pressure-treated lumber for ground contact) matters as much as the timing of application."
+  answer: "Pulling back mulch, closing a joint or renewing paint is a small job. Once fungi have eaten the wood, it must be cut out, and the water still has to be stopped."
+  explanation: "Rot also lets water into the wall behind, and that repair costs far more."
 ```
 
 ## Explainer
 
-Wood is a biological material, and biological materials decompose. The question is not whether exterior wood will be attacked by moisture, fungi, and insects — it will — but whether you catch the damage early enough to address it cheaply or late enough that structural replacement becomes necessary. From your study of exterior finish damage, you know that finishes (paint, stain, sealant) serve as a protective barrier. On exterior wood, that barrier is the primary defense against water intrusion, and when it fails, degradation accelerates rapidly.
+Wood rot is the work of fungi, living things that feed on wood. They need water. Below about 20 percent moisture, they cannot grow. So dry wood does not rot.
 
-**Rot** is the visible result of fungal activity in water-saturated wood. Fungi digest the cell structure of the wood itself, and the wood loses both color and structural integrity. The diagnostic test is simple: press a screwdriver or awl firmly into a suspect area. Solid wood resists; rotted wood allows the tip to penetrate with little resistance, or crumbles. Early-stage rot (soft spots at the surface) can often be treated with **penetrating epoxy consolidants** that harden the remaining fibers, followed by filler for missing material. Late-stage rot — where the entire cross-section of a board is compromised — requires full replacement.
+**Three weak places.**
 
-The second threat is **moisture infiltration at joints and end grain**. Paint and sealant on flat surfaces hold well, but end grain (the cut end of a board) absorbs water like a straw — far more than the face of the board. Any horizontal surface where water can pool (window sills, deck boards, top rails) is at elevated risk. The critical inspection points are wherever two surfaces meet — caulk joints around windows and doors, where trim meets siding, where decking meets joists — because these are the entry points where water can get under the protective finish entirely.
+- **Water sits:** a flat sill holds a puddle.
+- **An end or joint drinks:** the sawn end of a board takes up water through its open fibers.
+- **Wood touches wet ground:** a post stands in damp soil.
 
-**Preservation** is preventive maintenance, not remediation. A coat of appropriate exterior sealant or paint applied on schedule (every 5–10 years depending on product and exposure) costs a fraction of replacing a rotted sill or deck board. "Appropriate" matters: exterior coatings are formulated with UV inhibitors and flexibility agents that allow the finish to expand and contract with seasonal temperature changes without cracking. Interior finishes lack these properties and fail quickly outdoors. Similarly, pressure-treated lumber (infused with preservatives under pressure) is specified for ground-contact and high-moisture applications precisely because surface coatings alone are insufficient protection in those conditions. Matching the right material and treatment to the exposure condition is the core judgment of exterior wood maintenance.
+**Signs you can see from the ground.** Look for dark spots, open joints, peeling paint and moss. Paint can look whole while the wood behind it is soft.
+
+**Coatings.** Outdoor paint and stain are made for sun and frost. Pigment, the grains of color, keeps sunlight off the wood. A clear film cracks early.
+
+**Treated wood.** The tag says what it is made for, such as contact with the ground. A fresh cut needs protection.
+
+**A worked example.** A window sill carries a flower box and looks dark at one end.
+
+1. You note “sits”, because water stays under the box.
+2. A grown-up takes the box off.
+3. A carpenter finds 2 inches of soft wood.
+4. The carpenter closes the joint and mends the end with primed wood. A grown-up paints it.
+5. The box now stands on the ground.
+
+**More places to check.** Wet leaves on a fence rail hold water like a sponge. A square-cut post top drinks each rain, but a slanted top or a cap lets rain run off. Mulch piled against siding stays damp, so a cheap cure is that a grown-up pulls it back. A garden bed filled up to the first board keeps that board wet from below.
+
+**Rank what you find.** Put danger to people first, such as a soft stair. Next comes water that gets into the building. Gray color is only the surface, so it can wait. For each place, write who acts and how the water will be stopped. If the water stays, a new piece of wood will rot just like the old one.
+
+**Who does what.** You look, sketch and rank. Testing with a tool is grown-up or carpenter work. So are repairs with epoxy, a two-part filler, with gloves and eye protection.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people.
+
+A deck that sags, sways or pulls away from the house, or has a soft or rotten post, stair, joist, railing or ledger board: everybody stays off it and out from under it until a professional has inspected and repaired it.
+
+Outdoor wood built before 2004 may be treated with arsenic (CCA). Do not sand it, do not power-wash it, use no bleach, deck cleaner, stripper or brightener on it, and never burn it. Wash your hands after touching it.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

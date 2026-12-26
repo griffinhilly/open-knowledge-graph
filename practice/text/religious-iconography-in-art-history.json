@@ -1,0 +1,179 @@
+{
+ "title": "Signs in religious art",
+ "intro": "You are learning how believers know who a picture shows, and how to say what an image is for.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You chose a figure from the same tradition; one sign fits both a little.",
+   "next": "Look for the second sign in the description."
+  },
+  "does-not-know-it-yet": {
+   "means": "You chose a figure from quite another tradition, so you may be guessing.",
+   "next": "First ask which tradition the setting belongs to."
+  },
+  "one": {
+   "means": "You may be using a list of signs like a dictionary.",
+   "next": "Ask: where, when and for whom?"
+  },
+  "yard": {
+   "means": "You may know one tradition best and measure others by it.",
+   "next": "Say what the image is for in the eyes of those who use it."
+  },
+  "idol": {
+   "means": "You may have repeated what outsiders have said.",
+   "next": "Ask how members describe what they do."
+  },
+  "all": {
+   "means": "You may think that a faith has one rule for everyone.",
+   "next": "Add when, where and in which building."
+  },
+  "photo": {
+   "means": "You may be looking for real places and ages.",
+   "next": "Ask what the gold, the size or the extra arms tell."
+  }
+ },
+ "tasks": {
+  "who-is-it": {
+   "title": "Who is it?",
+   "about": "This checks that you can name a figure from the signs around it."
+  },
+  "in-the-words-of-the-people": {
+   "title": "In their own words",
+   "about": "This checks that you can speak of an image in a way its own people would accept."
+  },
+  "read-the-altar": {
+   "title": "Read the image",
+   "materials": "Paper and pencil",
+   "setup": "The picture in words:\n{w}",
+   "say": "Underline each thing that could be a sign. Make a key: the sign, what it points to and how sure you are. Then compare with this: {k}\nAnswer: {n}\nChoose one sign and say what it could mean in quite another place. Write a label of 40 words that a person of this faith would accept.",
+   "watch": [
+    {
+     "see": "If you write “they worship a statue”:",
+     "means": "That is how outsiders have put it.",
+     "next": "Ask what the image leads to for them."
+    },
+    {
+     "see": "If you give every detail a meaning:",
+     "means": "Some things are there because a picture needs them.",
+     "next": "Mark what you can support."
+    },
+    {
+     "see": "If you leave out what you do not know:",
+     "means": "An open question is better than a gap.",
+     "next": "Write “not known to me yet”."
+    },
+    {
+     "see": "When it is your own faith:",
+     "means": "You may know more than the page.",
+     "next": "Add it if you like; nobody has to."
+    }
+   ]
+  },
+  "make-a-set-of-signs": {
+   "title": "Make a set of signs",
+   "materials": "Paper and pencil, and colors if you like",
+   "setup": "Four figures that somebody should know by their signs:\n{g}\nThe rule: {r}.",
+   "say": "Give each figure one sign that belongs only to it. Draw simple figures, or describe each in one sentence. Show or read them to a partner, who names them. Alone, put them away and test yourself tomorrow. Which sign failed? Change it so that people know it faster. Now write down who would not understand your signs, and why.",
+   "watch": [
+    {
+     "see": "If a sign needs an explanation:",
+     "means": "Nobody has learned it yet.",
+     "next": "Use something that people already connect with the figure."
+    },
+    {
+     "see": "If two figures could be swapped:",
+     "means": "Their signs are too close.",
+     "next": "Change one of them completely."
+    },
+    {
+     "see": "If you use a holy sign as a joke:",
+     "means": "It can hurt people.",
+     "next": "Choose a sign from daily life."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sign": "Who is shown? Read all the signs before you choose. Tap one. Then tap the check mark.",
+  "sign.why": "The signs together point to this figure.",
+  "sign.w1": "Jesus gives Peter the keys of heaven in the Gospel of Matthew.",
+  "sign.w2": "Pilgrims on the way to his church in Spain wore this shell.",
+  "sign.w3": "The wheel meant to kill her broke, the legend says. Later a sword is added.",
+  "sign.w4": "He translated the Bible. A legend says that he healed the lion's paw.",
+  "sign.w5": "Each Gospel writer has his own winged sign. The ox is that of Luke.",
+  "sign.w6": "Wings make the difference: a lion with wings is the sign of Mark.",
+  "sign.w7": "The eagle is the sign of John among the four.",
+  "sign.w8": "This scene is called the Annunciation: the angel brings a message.",
+  "sign.w9": "The dragon belongs to the legend of George.",
+  "sign.w10": "These four things are the usual signs of Vishnu.",
+  "sign.w11": "The drum beats the time of making, the fire ends things. The figure under his foot stands for ignorance.",
+  "sign.w12": "Many Hindus turn to him before they begin something new.",
+  "sign.w13": "Music and book stand for the arts and for knowledge.",
+  "sign.w14": "Coins and lotus often stand for wealth and blessing.",
+  "sign.w15": "She defeats a demon in the shape of a buffalo.",
+  "sign.w16": "Feather, flute and cows belong to the stories of his youth.",
+  "sign.w17": "He brought a mountain because a healing herb grew on it.",
+  "sign.w18": "He calls the earth as a witness. The gesture is called the earth touching.",
+  "sign.w19": "The wheel stands for the teaching. The first one took place in a deer park.",
+  "sign.w20": "More heads see more need, and more hands can help. The name in Sanskrit is Avalokiteshvara.",
+  "fair.i1": "How would they explain it?",
+  "fair.i1.why": "Their church says: honor given to the image passes to the one it shows.",
+  "fair.i2": "What would many of them say?",
+  "fair.i2.why": "Before worship the presence is invited into the image. Outsiders have often called this stone worship, which misses what is meant.",
+  "fair.i3": "What would a guide of the mosque say?",
+  "fair.i3.why": "The words of the Quran take the place of honor.",
+  "fair.i4": "What does it show?",
+  "fair.i4.why": "Mosques and copies of the Quran have no figures. Palaces and books often do.",
+  "fair.i5": "How do many Buddhists describe it?",
+  "fair.i5.why": "The bow also trains the one who bows.",
+  "fair.i6": "What did they point to?",
+  "fair.i6.why": "Many scholars say that he was at first not shown as a person. Some doubt that this was a rule.",
+  "fair.i7": "What does it mean in an icon?",
+  "fair.i7.why": "The scene is lifted out of place and time.",
+  "fair.i8": "What did it recall?",
+  "fair.i8.why": "After the Temple was destroyed, the lampstand became a sign of the Jewish people.",
+  "fair.i9": "Which sentence does this disprove?",
+  "fair.i9.why": "A rule against images was read in different ways at different times.",
+  "fair.i10": "How do you read it?",
+  "fair.i10.why": "The sign is thousands of years old in Asia. The Nazis misused it in the 20th century. Say both.",
+  "fair.i11": "What does red mean in religious art?",
+  "fair.i11.why": "Fire, blood, love, joy or a wedding: the setting decides.",
+  "fair.i12": "What does this teach about colors?",
+  "fair.i12.why": "A color says what a group of people has learned to hear.",
+  "fair.i13": "What do the arms tell a Hindu viewer?",
+  "fair.i13.why": "Each hand holds a sign. It is a way to show more than one deed.",
+  "fair.i14": "What is the better reason?",
+  "fair.i14.why": "The saint looks at the one who prays. Weight and shadow are not the point.",
+  "fair.i15": "What would many Muslim artists add?",
+  "fair.i15.why": "The pattern could go on beyond the frame. Many see in this a sign of the endless.",
+  "fair.i16": "Why?",
+  "fair.i16.why": "In several countries there is a special ceremony for it.",
+  "fair.i17": "What does this tell the museum?",
+  "fair.i17.why": "An object can be art for one visitor and a presence for another.",
+  "fair.i18": "Which question is about the faith and not about the law?",
+  "fair.i18.why": "A figure that is dressed, fed and visited has a job that a museum cannot give it.",
+  "fair.i19": "How do you find out what it means there?",
+  "fair.i19.why": "In churches it often stands for Jesus. The setting confirms it.",
+  "fair.i20": "What did Christian viewers think of?",
+  "fair.i20.why": "Golgotha means the place of the skull. An old story puts Adam's grave there.",
+  "fair.i21": "What is the counterexample?",
+  "fair.i21.why": "The owner of a book could read it. The picture served prayer.",
+  "fair.i22": "What does the long quarrel show?",
+  "fair.i22.why": "The question of images is not a question of one faith alone.",
+  "fair.i23": "What stands at the center?",
+  "fair.i23.why": "The Guru Granth Sahib is honored as a living teacher.",
+  "fair.i24": "Which label would a Hindu visitor find fair?",
+  "fair.i24.why": "It gives the name and what he means to those who honor him.",
+  "fair.i25": "Where is the mistake?",
+  "fair.i25.why": "You could as well say that figures are behind, since they have no geometry.",
+  "fair.i26": "What should you do first?",
+  "fair.i26.why": "In China she is called Guanyin. The words are attempts to translate her role.",
+  "fair.i27": "What was the point?",
+  "fair.i27.why": "Artists in many lands give holy figures the houses and faces of their own country.",
+  "fair.i28": "Which sentence is right?",
+  "fair.i28.why": "Look for the book, the angel or the infant. One color is not enough.",
+  "fair.i29": "What does the gesture say?",
+  "fair.i29.why": "The gesture is called abhaya, which means without fear.",
+  "fair.i30": "What is missing?",
+  "fair.i30.why": "A sign works because a group shares it."
+ }
+}

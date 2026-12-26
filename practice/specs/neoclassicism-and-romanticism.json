@@ -1,0 +1,907 @@
+{
+ "topic": "neoclassicism-and-romanticism",
+ "learner": "self",
+ "understand": {
+  "neo": "Neoclassicism, from about 1760: clear outlines, calm order, subjects and forms from ancient Greece and Rome, duty before feeling; Winckelmann: noble simplicity and calm grandeur; dug-up Pompeii fed it",
+  "rom": "Romanticism, from the late 18th century to about 1850: strong feeling, wild nature, the single person, night, storm, the present as catastrophe; Friedrich: the artist’s feeling is his law",
+  "sublime": "the sublime: something so huge or powerful that it frightens and lifts you at once",
+  "together": "they overlapped by decades; some works and artists have signs of both (Goya, Benoist, Géricault trained on ancient models)",
+  "not": "both could be political, both painted large, both used history: such things do not tell them apart",
+  "meaning": "the Oath of the Horatii was ordered for the king; later people read it as a call for a republic: a meaning can shift"
+ },
+ "can": {
+  "signs": {
+   "claim": "recognize",
+   "does": "tells which signs point to which movement and which point to neither"
+  },
+  "choice": {
+   "claim": "explain",
+   "does": "says what a choice of light, line or place does, and checks a claim"
+  },
+  "twice": {
+   "claim": "produce",
+   "does": "shows one event in both ways"
+  },
+  "speak": {
+   "claim": "transfer",
+   "does": "lets both views speak on a question of today"
+  }
+ },
+ "errors": {
+  "common-sign": {
+   "looks": "takes a sign that both share for proof of one",
+   "suggests": "the best-known examples have it",
+   "next": "can you think of a work of the other kind that has it too?"
+  },
+  "order-for-storm": {
+   "looks": "mixes up the two",
+   "suggests": "names and dates lie close together",
+   "next": "ask: does it want me to think clearly, or to be swept away?"
+  },
+  "misses-the-sign": {
+   "looks": "says that it does not decide, though it does",
+   "suggests": "the sign is a quiet one",
+   "next": "look at line, light and the place of the people"
+  },
+  "romantic-is-love": {
+   "looks": "takes “Romantic” for lovely or in love",
+   "suggests": "the word means that today",
+   "next": "storm, ruin and shipwreck are Romantic too"
+  },
+  "one-after-the-other": {
+   "looks": "thinks that one ended before the other began",
+   "suggests": "books put them in chapters",
+   "next": "compare dates: 1785, 1800, 1814, 1819"
+  },
+  "meaning-is-fixed": {
+   "looks": "takes a later meaning for the first one",
+   "suggests": "the later story is better known",
+   "next": "ask: who ordered it, when, and who read it so?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the picture shows",
+   "suggests": "a guess fills a gap",
+   "next": "point to the spot in the picture"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-way-does-it-point",
+   "can": "signs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "signs",
+    "groups": {
+     "neo": "points to Neoclassicism",
+     "rom": "points to Romanticism",
+     "both": "found in both: does not decide"
+    },
+    "items": [
+     {
+      "t": "Three plain round arches stand behind three groups of people, one for each.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The figures stand side by side as on an ancient relief.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "White marble, calm face, no sign of pain although an arrow sits in the chest.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Every outline is firm.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A teapot is decorated with white Greek dancers on pale blue.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The new bank has a row of columns and a triangle on top.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A father condemns his own sons, for the law stands above love.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The chair legs copy those in a room dug up at Pompeii.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The painter removes all that could distract: bare wall, few colors.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "“Study the ancients,” says the teacher, “and correct nature by them.”",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The light is even, so that each hand and each sword is easy to read.",
+      "g": "neo",
+      "e": {
+       "rom": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A man seen from behind stands on a rock above a sea of fog.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Ship and storm melt into one whirl of brown and white.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Night, a lantern, a man in a white shirt with his arms thrown wide.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A ruined church in the snow, bare oaks, a funeral procession.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "“My feeling is my law,” says the painter.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "On her sleeping body sits a goblin, and a horse’s head comes through the curtain.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Avalanche: the hut below is no larger than a fingernail.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The heap of living and dying leans to one side, and the sail pulls to the other.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Color flames and swallows the outlines.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The poet wanders alone and prefers the thunder to the town.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The mountain is painted so that you want to step back.",
+      "g": "rom",
+      "e": {
+       "neo": "order-for-storm",
+       "both": "misses-the-sign"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The canvas is as large as a wall, and visitors have to step back from it.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "For weeks the picture made people talk about politics.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "On the back stands the year in which it was painted: 1810.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The subject is taken from a time long before the painter was born.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "It was shown at the Salon in Paris and won a medal there.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The painter made many sketches before he began.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The label beside it says: oil on canvas, in a frame with gold leaf.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The painter is a woman who had learned in a well-known studio.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Somebody dies in the picture, and others stand by.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Behind the people one can see a landscape with trees and hills.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The bodies are strong, and every muscle is well drawn.",
+      "g": "both",
+      "e": {
+       "neo": "common-sign",
+       "rom": "common-sign"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-choice-do",
+   "can": "choice",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "choice",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Oath of the Horatii, 1784 to 1785: left, three brothers, stiff as posts, arms out; middle, the father with three swords; right, women bent in grief.",
+      "a": "Duty stands straight, and grief bends beside it.",
+      "no": {
+       "The women are to fight as soon as the men are back.": "goes-too-far",
+       "The father cannot choose which of the swords to keep.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The Oath was ordered for the king of France, as a picture of loyalty. After the Revolution of 1789 many saw in it a call to stand up for a republic.",
+      "a": "For the king, and later against kings",
+      "no": {
+       "By rebels, who hid it from the king": "meaning-is-fixed",
+       "For the king, and always read as praise for him": "meaning-is-fixed"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Raft of the Medusa, 1819: dead and dying lie below. Above them are those who still have strength. At the very top a man waves a cloth at a far ship.",
+      "a": "The eye climbs from despair to hope.",
+      "no": {
+       "The raft was built like a set of stairs.": "goes-too-far",
+       "The painter had no room left at the side.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The man who waves at the top of Géricault’s raft is Black. A man from Haiti named Joseph stood model. Slavery was still allowed in the French colonies in 1819.",
+      "a": "Hope rests on one whom the law despised.",
+      "no": {
+       "He was the captain of the ship.": "goes-too-far",
+       "Joseph had been on the real raft.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In 1816 a French ship ran aground, because the captain was not up to his job. 147 people were left on a raft, and 15 lived. Three years later Géricault painted it as large as a story of kings.",
+      "a": "A scandal of the day got the room of a great old story.",
+      "no": {
+       "No one had ever painted a ship or the sea before.": "goes-too-far",
+       "It shows how the captain saved all of his people.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Géricault spoke with two survivors, had a model of the raft built and made drawings in a hospital.",
+      "a": "Like a reporter, so that it would convince",
+      "no": {
+       "Not at all, for feeling was enough for him": "romantic-is-love",
+       "By copying a Roman painting of a raft": "order-for-storm"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Friedrich’s wanderer, about 1818, turns his back to us. Before him: fog, rocks, sky.",
+      "a": "We stand behind him and look with him.",
+      "no": {
+       "Friedrich could not paint faces.": "goes-too-far",
+       "He is ashamed and hides his face.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Friedrich drew single rocks outdoors in Saxony and Bohemia. In his studio he put them together as one view.",
+      "a": "Its parts are real, and the whole is invented.",
+      "no": {
+       "It is an exact view that one can visit.": "goes-too-far",
+       "Everything in it comes from a dream.": "romantic-is-love"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The sublime frightens and lifts you at the same time.",
+      "a": "A thunderstorm seen from a safe porch",
+      "no": {
+       "A neat garden with roses in bloom": "romantic-is-love",
+       "A sum that comes out even at last": "order-for-storm"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Goya, The Third of May 1808: a lantern on the ground lights a man in white with raised arms. The soldiers stand in the dark, and we see no face.",
+      "a": "The victim has a face, the power has none.",
+      "no": {
+       "The soldiers have not noticed him yet.": "goes-too-far",
+       "The man is the one who gives the order.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "David: three men lift their arms to swear, ready to die for Rome. Goya: a man lifts his arms before the guns.",
+      "a": "One shows a will, the other a terror.",
+      "no": {
+       "One shows war and the other shows peace.": "goes-too-far",
+       "One was painted, the other was carved.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "He began with cheerful designs for tapestries and portraits for the court. Later came scenes of war and dark visions on the walls of his house.",
+      "a": "His work does not fit one label alone.",
+      "no": {
+       "He never signed any of his work.": "goes-too-far",
+       "He lived long before both of them.": "one-after-the-other"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“First came Neoclassicism. When it was over, Romanticism began.”",
+      "a": "They ran side by side for decades.",
+      "no": {
+       "Romanticism came first, and then came the other.": "one-after-the-other",
+       "Neither of them ever began or ended at all.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Romantic means love and candlelight. So a shipwreck cannot be Romantic.”",
+      "a": "It takes the word as we use it today.",
+      "no": {
+       "It forgets that sailors can be in love.": "romantic-is-love",
+       "It forgets that ships have candles too.": "romantic-is-love"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "From 1748 on, people dug in the town that a volcano had buried in the year 79. In the 1760s books with pictures of the finds went through Europe.",
+      "a": "Ancient daily life could be seen, not only read about.",
+      "no": {
+       "People learned for the first time that Rome had existed.": "goes-too-far",
+       "People began to be afraid of volcanoes and moved away.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The Capitol in Washington, begun in 1793, has columns, a dome and white stone.",
+      "a": "To recall the rule of citizens in Greece and Rome",
+      "no": {
+       "To save money, since columns are cheaper than walls": "goes-too-far",
+       "To show that people should pray there to old gods": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "In 1800 Marie-Guillemine Benoist showed a calm portrait of a Black woman, painted like a queen of old. The title gave only her skin color. Since 2019 it bears her name: Madeleine.",
+      "a": "The painting gave her dignity, the title did not.",
+      "no": {
+       "The painter had never asked for her name at all.": "goes-too-far",
+       "It was not a portrait but a scene from old Rome.": "order-for-storm"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Benoist, 1800: a plain wall, white cloth in clear folds, a quiet pose, a firm outline.",
+      "a": "Plainness, calm and clear line",
+      "no": {
+       "Storm, night and wild color": "order-for-storm",
+       "A bare wall, since it is unfinished": "misses-the-sign"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Edmonia Lewis, of African American and Ojibwe descent, worked in Rome from 1866. In white marble she carved a man who holds up his broken chain, after the end of slavery.",
+      "a": "She uses an ancient form for news of her own day.",
+      "no": {
+       "She copies a Greek god and gives it a new name.": "goes-too-far",
+       "She shows a Roman slave from the days of Caesar.": "meaning-is-fixed"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Two storms at sea. A: each rope can be counted, the ship lies in the middle. B: spray everywhere, the ship is a smudge.",
+      "a": "A tells what happened, B how it felt.",
+      "no": {
+       "A was painted by a better sailor than B.": "goes-too-far",
+       "B was not finished in time for the show.": "misses-the-sign"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You stand before a painting from 1815.",
+      "a": "Is it to be thought clearly, or felt strongly?",
+      "no": {
+       "Is it old, and is it in a good frame?": "common-sign",
+       "Is it a large picture, or a small one?": "common-sign"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A follower of David and a follower of Delacroix are quarreling.",
+      "a": "Art should move people to something greater.",
+      "no": {
+       "Art should be nothing but a pretty thing on a wall.": "romantic-is-love",
+       "Art should show each thing just as it happens to look.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Winckelmann, 1755: the sea stays calm in its depths, however the surface rages. So, he says, is the soul in Greek statues.",
+      "a": "Great is whoever masters his pain.",
+      "no": {
+       "Great is whoever has no feelings at all.": "order-for-storm",
+       "Great is whoever screams the loudest.": "order-for-storm"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Around 1790 many believed that reason would bring freedom. Then came mass executions in France and twenty years of war in Europe.",
+      "a": "Why trust in reason alone grew weaker",
+      "no": {
+       "Why people stopped reading books": "goes-too-far",
+       "Why Greek columns were torn down": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A tomb in white marble: a clear outline, Greek dress. A lion weeps, and a door stands open into black.",
+      "a": "It has signs of both.",
+      "no": {
+       "Only the first, since marble settles it.": "common-sign",
+       "Only the second, since tombs are always sad.": "common-sign"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Friedrich, Wanderer: man, rock, fog, hills.",
+      "a": "The man stands on a rock and has turned his back to us.",
+      "no": {
+       "The man has just lost his job as a forester.": "goes-too-far",
+       "The man is Friedrich, who looks back on his life.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In 1819 the French state gave Géricault a medal and did not buy the Raft. It accused no one by name.",
+      "a": "He painted a failure of the government.",
+      "no": {
+       "He had left the names of the sailors out.": "goes-too-far",
+       "He had asked for too small a wall.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In 1820 about 40,000 people paid to see the Raft in London.",
+      "a": "A French disaster was easier to look at there.",
+      "no": {
+       "The English had never seen an oil painting before.": "goes-too-far",
+       "The ship in the picture was an English one.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Noble simplicity”: so Winckelmann described Greek art.",
+      "a": "Leaving out all that is not needed",
+      "no": {
+       "Working fast and without a plan": "order-for-storm",
+       "Subjects that everybody finds easy": "goes-too-far"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Neoclassical sculptors left their marble white, like the ancient statues that they knew. We now know that many ancient statues had been painted.",
+      "a": "Their model was partly a mistake.",
+      "no": {
+       "Their marble was of a poor kind.": "goes-too-far",
+       "The ancients did not know any colors.": "meaning-is-fixed"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-event-two-ways",
+   "can": "twice",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "the last minute of a game that is about to be lost",
+      "a": "three players in a line, one clear gesture, bare field, even light",
+      "b": "rain, one small figure under the floodlight, everything leans"
+     },
+     {
+      "e": "somebody says goodbye at a station",
+      "a": "two people upright, hands held, a clock in the middle",
+      "b": "steam and night, one face lit, the train already half gone"
+     },
+     {
+      "e": "a power cut in the whole town",
+      "a": "a family round one candle, each with a task, all calm",
+      "b": "black houses under an enormous sky full of stars"
+     },
+     {
+      "e": "a decision between a friend and a promise",
+      "a": "the person in the middle, friend left, promise right, straight lines",
+      "b": "a person alone where two paths part, wind, dark clouds, both paths lost in fog"
+     }
+    ]
+   },
+   "materials": "two sheets of paper, a pencil or charcoal pencil",
+   "setup": "the event: {e}",
+   "ask": "sheet 1, order: use only straight lines and curves with a purpose; leave out what is not needed. One possible way: {a} | sheet 2, storm: decide first what one should feel, then place light and dark. One possible way: {b} | simple figures are enough; ten minutes each | write a title for each, in three words | hide the titles and ask somebody, or yourself tomorrow: what do I feel, what do I think? | which one would persuade people to do something? which one would they dream of?",
+   "watch": [
+    {
+     "see": "both sheets look alike",
+     "means": "the event was changed, not the way of showing",
+     "next": "keep the event and change only light, line and size"
+    },
+    {
+     "see": "the calm sheet looks dull",
+     "means": "calm needs one strong gesture",
+     "next": "let one arm say everything"
+    },
+    {
+     "see": "the stormy sheet is only scribbled",
+     "means": "a storm needs one still point",
+     "next": "leave one spot light and empty"
+    },
+    {
+     "see": "your own idea differs from the example",
+     "means": "the examples are only one way",
+     "next": "keep yours"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "reason-and-storm-talk",
+   "can": "speak",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "How should a town remember a flood?",
+      "a": "a plain stone with the names in order and the height of the water",
+      "b": "a dark room with the sound of water, in which you stand alone"
+     },
+     {
+      "q": "What makes a good leader?",
+      "a": "somebody who keeps calm, knows the law and does their duty",
+      "b": "somebody whose words set hearts on fire"
+     },
+     {
+      "q": "How should one learn to draw?",
+      "a": "first the rules, then years of practice after good models",
+      "b": "go out, look, and trust what moves you"
+     },
+     {
+      "q": "What is a forest for?",
+      "a": "it should be measured, planned and cared for",
+      "b": "it should stay wild, so that we remember how small we are"
+     }
+    ]
+   },
+   "materials": "paper; two chairs if you like",
+   "setup": "the question: {q}\nVoice A, a friend of clear order, says: {a}.\nVoice B, a friend of strong feeling, says: {b}",
+   "ask": "sit on chair A and speak for A for one minute; add a reason and an example | change chairs; B answers what A has really said | each names one danger of their own side: what if there is only order? what if there is only feeling? | write one sentence that both would sign | which voice do you hear more often around you: in advertising, at school, in songs? | which voice do you need more just now, and for which job?",
+   "watch": [
+    {
+     "see": "one voice is made to look foolish",
+     "means": "both have led to great art and to harm",
+     "next": "find its best example first"
+    },
+    {
+     "see": "B only shouts",
+     "means": "feeling can have reasons as well",
+     "next": "let B begin with: when I stood there"
+    },
+    {
+     "see": "the shared sentence is empty",
+     "means": "both would sign it because it says nothing",
+     "next": "put one concrete thing into it"
+    },
+    {
+     "see": "thinks one side is that of today",
+     "means": "both live on",
+     "next": "find one building or film for each"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the sublime in landscape in depth": "the two pages on Romantic landscape",
+  "who ran the academy": "academic-art-tradition",
+  "Goya’s most violent pictures": "mentioned as war scenes and dark visions; no task",
+  "whether the Horatii gesture led to later salutes": "not needed here"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Oath_of_the_Horatii",
+  "https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa",
+  "https://en.wikipedia.org/wiki/Wanderer_above_the_Sea_of_Fog",
+  "https://en.wikipedia.org/wiki/The_Third_of_May_1808",
+  "https://en.wikipedia.org/wiki/Portrait_of_Madeleine",
+  "https://en.wikipedia.org/wiki/Edmonia_Lewis",
+  "https://en.wikipedia.org/wiki/Neoclassicism",
+  "https://en.wikipedia.org/wiki/Romanticism",
+  "https://en.wikipedia.org/wiki/The_Nightmare"
+ ],
+ "lines": {
+  "signs": "what does this sign alone tell you?",
+  "signs.neo": "Order, clear form and ancient models are at work.",
+  "signs.rom": "Strong feeling, wild nature or the single self is at work.",
+  "signs.both": "Works of both kinds have this.",
+  "signs.r1": "The scene is ordered like a sum. David built the Oath of the Horatii so.",
+  "signs.r2": "A relief has little depth and a clear order. That was the model.",
+  "signs.r3": "Pain is held back. Calm grandeur was the aim.",
+  "signs.r4": "Clear line stood above rich color.",
+  "signs.r5": "Josiah Wedgwood took the forms from ancient vases and gems.",
+  "signs.r6": "It borrows the front of a Greek temple.",
+  "signs.r7": "Duty before feeling is a favorite theme, taken from Roman history.",
+  "signs.r8": "The finds at Pompeii set a fashion for ancient furniture.",
+  "signs.r9": "Simplicity is meant to make the idea clear.",
+  "signs.r10": "The ideal comes from ancient art and not from the first look.",
+  "signs.r11": "The picture is to be read like a clear sentence.",
+  "signs.r12": "One person alone before endless nature: Friedrich’s wanderer.",
+  "signs.r13": "Turner dissolves the forms, so that you feel the force.",
+  "signs.r14": "Goya’s light makes fear and courage leap at you.",
+  "signs.r15": "Ruin, winter and death set the mood.",
+  "signs.r16": "The rule comes from inside. Friedrich said much the same.",
+  "signs.r17": "Dream and fear take the stage, as in Fuseli’s nightmare of 1781.",
+  "signs.r18": "Nature is overwhelming, and people are tiny.",
+  "signs.r19": "The slanting build makes you uneasy. So it is on Géricault’s raft.",
+  "signs.r20": "Feeling is carried by color more than by line.",
+  "signs.r21": "Loneliness, nature and strong mood belong together here.",
+  "signs.r22": "This is the sublime: fear and wonder at once.",
+  "signs.r23": "David’s Oath and Géricault’s Raft are both huge.",
+  "signs.r24": "It is true of the Oath, of the Raft and of Goya’s execution scene.",
+  "signs.r25": "In that year both kinds were being made.",
+  "signs.r26": "One side chose Rome, the other often knights and old legends.",
+  "signs.r27": "The Salon had room for both.",
+  "signs.r28": "Géricault prepared as thoroughly as David.",
+  "signs.r29": "The material was common to all.",
+  "signs.r30": "Kauffman, Benoist and others worked in these years. It says nothing about style.",
+  "signs.r31": "Both show death: calm in one, terrible in the other. How is the question.",
+  "signs.r32": "One has to ask what it does there.",
+  "signs.r33": "Géricault’s castaways have muscles like ancient statues.",
+  "choice.i1": "What does the build of the scene say?",
+  "choice.i1.why": "Straight lines for the men, curves for the women: the build itself takes sides.",
+  "choice.i2": "Who ordered it, and how was it read?",
+  "choice.i2.why": "A picture can keep its lines and change its message.",
+  "choice.i3": "Why do the people on the raft form a slope?",
+  "choice.i3.why": "The build carries the story. Whether the ship sees them, nobody can tell yet.",
+  "choice.i4": "Who stands at the highest point, and what may that mean?",
+  "choice.i4.why": "Scholars take it as a sign that Géricault was against slavery. That is a reading, with good reasons.",
+  "choice.i5": "What is unusual about the subject?",
+  "choice.i5.why": "Large canvases were meant for heroes of old. Here they hold victims of a mistake.",
+  "choice.i6": "How did he prepare?",
+  "choice.i6.why": "Strong feeling and careful work do not shut each other out.",
+  "choice.i7": "Why do we see him from behind?",
+  "choice.i7.why": "A face would draw us to the man. The back sends us on into the fog.",
+  "choice.i8": "Was this place real?",
+  "choice.i8.why": "He wanted the truth of a feeling, not a map.",
+  "choice.i9": "What does “sublime” fit best?",
+  "choice.i9.why": "Fear alone would be danger. Pleasure alone would be prettiness.",
+  "choice.i10": "What does the lantern do?",
+  "choice.i10.why": "Light takes sides. The row of soldiers looks like one machine.",
+  "choice.i11": "How is this different from the Oath?",
+  "choice.i11.why": "The gesture is alike. One picture makes dying look noble, the other makes it look like murder.",
+  "choice.i12": "Why is Goya hard to file?",
+  "choice.i12.why": "Labels sort works, and people live longer than labels.",
+  "choice.i13": "What is the weak step?",
+  "choice.i13.why": "Fuseli’s nightmare dates from 1781, David’s Oath from 1784 to 1785. Ingres worked on until the 1860s.",
+  "choice.i14": "What is the weak step?",
+  "choice.i14.why": "In art the word stands for strong feeling of every kind, also horror.",
+  "choice.i15": "What did the finds at Pompeii change?",
+  "choice.i15.why": "Walls, chairs and lamps became models for rooms from London to St. Petersburg.",
+  "choice.i16": "Why does a parliament look like a temple?",
+  "choice.i16.why": "The form makes a claim: we follow that example. Greece and Rome, too, kept slaves, and so did Washington then.",
+  "choice.i17": "What can the title tell us?",
+  "choice.i17.why": "France had ended slavery in 1794 and brought it back in 1802. The picture stands between.",
+  "choice.i18": "Which signs of Neoclassicism are in this portrait?",
+  "choice.i18.why": "She had learned in David’s studio.",
+  "choice.i19": "What does the sculptor do with the style?",
+  "choice.i19.why": "The noble pose had been kept for gods and heroes. She gave it to freed people.",
+  "choice.i20": "What does this comparison show?",
+  "choice.i20.why": "The same event, two aims. Neither is a mistake.",
+  "choice.i21": "Which question tells the two apart best?",
+  "choice.i21.why": "Size, age and frame are alike. The aim shows in line, light and build.",
+  "choice.i22": "What do both sides agree on?",
+  "choice.i22.why": "They fight over the way: by clear example, or by shaking the heart.",
+  "choice.i23": "Why was calm thought to be so great?",
+  "choice.i23.why": "The feeling is there, in the depth. It is held.",
+  "choice.i24": "What does this help to explain?",
+  "choice.i24.why": "That is one reason for the turn to feeling, night and doubt. It is not the only one.",
+  "choice.i25": "Is this one Romantic or Neoclassical?",
+  "choice.i25.why": "One should name the signs and not force a label.",
+  "choice.i26": "Which claim can the picture itself prove?",
+  "choice.i26.why": "That it may be Friedrich is a guess of some writers. The rock and the turned back are there to see.",
+  "choice.i27": "What did this artist risk?",
+  "choice.i27.why": "The captain had got his post through favor. All in Paris knew the story.",
+  "choice.i28": "Why did it do well in London?",
+  "choice.i28.why": "It is a likely reason and not a proven one: distance makes some truths easier.",
+  "choice.i29": "What does the word “simple” praise here?",
+  "choice.i29.why": "To make something simple can take longer than to fill it.",
+  "choice.i30": "What did the white marble hide?",
+  "choice.i30.why": "The paint had worn off over the centuries. The dream of a white Greece was a new invention."
+ }
+}

@@ -1,0 +1,1321 @@
+{
+ "topic": "points-lines-planes",
+ "learner": "self",
+ "understand": {
+  "ideal": "a point has a place and no size; a line is straight, endless, without width; a plane is flat, endless, without thickness; drawings only stand for them",
+  "start": "these three words are not defined; rules (postulates) say how they behave",
+  "fix": "two points fix a line; three points not on one line fix a plane",
+  "meet": "two different lines share at most one point; two different planes share nothing or a whole line; a line and a plane share nothing, one point or the whole line",
+  "skew": "in space two lines can miss each other without being parallel: skew"
+ },
+ "can": {
+  "box": {
+   "claim": "recognize",
+   "does": "says whether two lines of a box meet, are parallel or skew"
+  },
+  "claims": {
+   "claim": "explain",
+   "does": "tells rules from things that happen only sometimes or never"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "uses the rules on doors, stools, rooms; finds a slip"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds each way in which lines and planes can lie"
+  }
+ },
+ "errors": {
+  "thinks-lines-meet-because-they-cross-in-the-picture": {
+   "looks": "says that they meet though they pass each other",
+   "suggests": "in a flat drawing they do cross",
+   "next": "name the point where they meet: is it on both?"
+  },
+  "takes-never-meeting-for-parallel": {
+   "looks": "calls lines parallel because they never meet",
+   "suggests": "true in a plane only",
+   "next": "do they run in the same direction?"
+  },
+  "overlooks-a-shared-surface": {
+   "looks": "says skew though a plane holds both",
+   "suggests": "the plane may cut through the box and be hard to see",
+   "next": "lay a sheet of paper on both lines"
+  },
+  "takes-an-example-for-a-rule": {
+   "looks": "takes an example for a rule",
+   "suggests": "one case fits, others do not",
+   "next": "look for a case where it fails: in a room, in a box, in space"
+  },
+  "does-not-see-that-it-is-fixed": {
+   "looks": "says sometimes though the rules settle it",
+   "suggests": "may be careful without a reason",
+   "next": "try to build the other case"
+  },
+  "does-not-find-the-example": {
+   "looks": "says never though it can happen",
+   "suggests": "may have looked at one picture",
+   "next": "use pencils and a sheet as lines and plane"
+  },
+  "thinks-a-line-has-one-name": {
+   "looks": "allows one name only",
+   "suggests": "any two of its points will do",
+   "next": "which points lie on it?"
+  },
+  "mixes-up-line-ray-and-segment": {
+   "looks": "mixes up line, ray and segment",
+   "suggests": "they look alike on paper",
+   "next": "count the ends: none, one, two"
+  },
+  "counts-the-outside-only": {
+   "looks": "counts the sides and forgets the diagonals",
+   "suggests": "may see the outline only",
+   "next": "join each point with each other one"
+  },
+  "counts-each-line-twice": {
+   "looks": "counts each one twice",
+   "suggests": "You counted some of them twice. The same points in another order give nothing new.",
+   "next": "Write down each set of points once, and cross out the doubles."
+  },
+  "mixes-up-line-and-plane": {
+   "looks": "takes a line for a plane or the other way around",
+   "suggests": "may mix up straight and flat",
+   "next": "can you lay a sheet on it, or only a string?"
+  },
+  "does-not-picture-it": {
+   "looks": "gives a number or a reason that the picture rules out",
+   "suggests": "may not have built it",
+   "next": "take a box, a sheet, two pencils"
+  },
+  "mixes-up-rocking-and-leaning": {
+   "looks": "takes leaning for rocking",
+   "suggests": "both feel unsteady",
+   "next": "does each leg touch the floor?"
+  },
+  "claims-too-much": {
+   "looks": "claims more than the rule says",
+   "suggests": "three legs stop the rocking, not a fall",
+   "next": "what does the rule say about falling?"
+  },
+  "mixes-up-two-planes-and-three": {
+   "looks": "mixes up what two planes share and what three share",
+   "suggests": "Two planes that meet share a whole line. A third plane may cut that line in one point, or go through it.",
+   "next": "Take two of them first. Then add the third, if there is one."
+  },
+  "does-not-see-the-circle": {
+   "looks": "wants to define every word",
+   "suggests": "then you go around in a circle",
+   "next": "explain a word without using any other word"
+  },
+  "takes-undefined-for-unknown": {
+   "looks": "takes undefined for unknown",
+   "suggests": "in daily life it often means that",
+   "next": "here it means: used without a definition"
+  },
+  "takes-the-drawing-for-the-thing": {
+   "looks": "takes the drawing for the thing",
+   "suggests": "the drawing has edges, width and an end",
+   "next": "what would go on beyond the paper?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "names a line that is right",
+   "suggests": "may have trusted a feeling",
+   "next": "test it with bridge and road"
+  },
+  "forgets-the-condition": {
+   "looks": "forgets a condition",
+   "suggests": "on one line or not on one line makes the difference",
+   "next": "read the first sentence again"
+  },
+  "thinks-a-line-has-a-middle": {
+   "looks": "gives a line a middle",
+   "suggests": "only a segment has one",
+   "next": "where would the ends be?"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or one of the groups is not clear yet",
+   "next": "say the reason aloud before you tap"
+  }
+ },
+ "tasks": [
+  {
+   "id": "two-lines-of-a-box",
+   "can": "box",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "box",
+    "groups": {
+     "m": "They meet.",
+     "p": "They are parallel.",
+     "s": "They are skew: they never meet and are not parallel."
+    },
+    "items": [
+     {
+      "t": "line AB and line DA",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "line AB and line BF",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "line EF and line HE",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "line DA and line AE",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "line CD and line DH",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "line FG and line GH",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "line FG and line BF",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "line AH and line DE",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "line CH and line DG",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "line AC and line BD",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "line AF and line BE",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "line EG and line FH",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "line BG and line CF",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "line AC and line AH",
+      "g": "m",
+      "e": {
+       "p": "wrong-group",
+       "s": "wrong-group"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "line AE and line CG",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "line DA and line FG",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "line CD and line GH",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "line BC and line DA",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "line CG and line DH",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "line FG and line HE",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "line CD and line EF",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "line AC and line EG",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "line BG and line AH",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "line AF and line DG",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "line BE and line CH",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "line BD and line FH",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "line CF and line DE",
+      "g": "p",
+      "e": {
+       "m": "wrong-group",
+       "s": "overlooks-a-shared-surface"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "line FG and line DH",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "line DA and line GH",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "line DA and line BF",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "line AB and line HE",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "line DA and line EF",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "line CD and line FG",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "line AB and line FG",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "line AC and line FH",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "line BC and line DG",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r36"
+     },
+     {
+      "t": "line BG and line CH",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r37"
+     },
+     {
+      "t": "line AB and line EG",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r38"
+     },
+     {
+      "t": "line DH and line BG",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r39"
+     },
+     {
+      "t": "line FG and line AH",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r40"
+     },
+     {
+      "t": "line BD and line AH",
+      "g": "s",
+      "e": {
+       "m": "thinks-lines-meet-because-they-cross-in-the-picture",
+       "p": "takes-never-meeting-for-parallel"
+      },
+      "w": "r41"
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-sometimes-never",
+   "can": "claims",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "claim",
+    "groups": {
+     "a": "always",
+     "s": "sometimes",
+     "n": "never"
+    },
+    "items": [
+     {
+      "t": "Exactly one line goes through two different points.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Three points that are not on one line lie in exactly one plane.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "If two different planes meet, they meet in a whole line.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Two points of a line lie in a plane. Then the whole line lies in it.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Two lines that meet lie in one plane.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Two parallel lines lie in one plane.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A line and a point beside it lie in exactly one plane.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Between two different points of a line there is another point.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Any two points lie on one line.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A plane holds more points than you can count.",
+      "g": "a",
+      "e": {
+       "s": "does-not-see-that-it-is-fixed",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Three points lie on one line.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Four points lie in one plane.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Two lines that never meet are parallel.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A line and a plane have exactly one point in common.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Two different planes meet.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Three different planes meet in exactly one point.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Three lines through one point lie in one plane.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Two lines that both cross a third line are parallel.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Two different lines in one plane meet.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A plane through a point of a line holds the whole line.",
+      "g": "s",
+      "e": {
+       "a": "takes-an-example-for-a-rule",
+       "n": "does-not-find-the-example"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Two different lines meet in exactly two points.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A line has a length that you can measure.",
+      "g": "n",
+      "e": {
+       "a": "takes-the-drawing-for-the-thing",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A line has a last point.",
+      "g": "n",
+      "e": {
+       "a": "takes-the-drawing-for-the-thing",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A point is so small that you can see it only when enlarged.",
+      "g": "n",
+      "e": {
+       "a": "takes-the-drawing-for-the-thing",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Two different planes have exactly one point in common.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A plane has an edge.",
+      "g": "n",
+      "e": {
+       "a": "takes-the-drawing-for-the-thing",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A line meets a plane in exactly two points and leaves it in between.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A line is thicker than another line.",
+      "g": "n",
+      "e": {
+       "a": "takes-the-drawing-for-the-thing",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Two skew lines lie in one plane.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Two parallel planes have a point in common.",
+      "g": "n",
+      "e": {
+       "a": "wrong-group",
+       "s": "does-not-see-that-it-is-fixed"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "doors-stools-and-names",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "use",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Points A, B and C lie on one line, in this order. Point D is not on it.",
+      "a": "line ABD",
+      "no": {
+       "line AC": "thinks-a-line-has-one-name",
+       "line BA": "thinks-a-line-has-one-name"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A segment, a ray and a line go through A and B.",
+      "a": "the ray",
+      "no": {
+       "the segment": "mixes-up-line-ray-and-segment",
+       "the line": "mixes-up-line-ray-and-segment"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Four points in a plane, no three on one line.",
+      "a": "6",
+      "no": {
+       "4": "counts-the-outside-only",
+       "12": "counts-each-line-twice"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A chair with four legs rocks on a flat floor.",
+      "a": "The four leg ends are not in one plane.",
+      "no": {
+       "The four leg ends are all on one line.": "mixes-up-line-and-plane",
+       "The floor touches only one of the four leg ends.": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A stool with three legs of different lengths.",
+      "a": "It does not rock, but it may lean.",
+      "no": {
+       "It rocks until the legs are cut to one length.": "mixes-up-rocking-and-leaning",
+       "It cannot tip over, whatever you do.": "claims-too-much"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two walls that meet in a corner of a room, and the ceiling above them.",
+      "a": "one point",
+      "no": {
+       "one line": "mixes-up-two-planes-and-three",
+       "nothing": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "An open book stands upright. Think of its pages as planes.",
+      "a": "one line",
+      "no": {
+       "one point": "mixes-up-two-planes-and-three",
+       "nothing": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A dictionary explains “point” by “spot”, “spot” by “place”, and “place” by “point”.",
+      "a": "It leaves a few words without a definition.",
+      "no": {
+       "It writes longer and more careful definitions.": "does-not-see-the-circle",
+       "It drops the word point.": "does-not-see-the-circle"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Tom: They are called undefined terms because nobody knows what they mean.",
+      "a": "They are the start, and rules say how they behave.",
+      "no": {
+       "He is right: their meaning is still being looked for.": "takes-undefined-for-unknown",
+       "He is right for planes, but a point is a small dot.": "takes-the-drawing-for-the-thing"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A bridge crosses high over a straight road.",
+      "a": "skew",
+      "no": {
+       "parallel": "takes-never-meeting-for-parallel",
+       "crossing in a point": "thinks-lines-meet-because-they-cross-in-the-picture"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Proof attempt:\nLine 1: The two lines never meet.\nLine 2: So they are parallel.\nLine 3: So they lie in one plane.",
+      "a": "Line 2",
+      "no": {
+       "Line 1": "finds-the-wrong-slip",
+       "Line 3": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A cook makes a straight cut through a block of cheese.",
+      "a": "how a plane meets a solid",
+      "no": {
+       "how a line meets a plane": "mixes-up-line-and-plane",
+       "how a point lies on a line": "mixes-up-line-and-plane"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A drawing of a plane is a slanted four-sided shape.",
+      "a": "to show it as if seen from the side",
+      "no": {
+       "because a plane has four sides": "takes-the-drawing-for-the-thing",
+       "because planes cannot lie flat": "takes-the-drawing-for-the-thing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Point P is not in the plane of A, B and C.",
+      "a": "3",
+      "no": {
+       "1": "does-not-picture-it",
+       "6": "counts-each-line-twice"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two different planes both hold the points A and B.",
+      "a": "They share the line through A and B.",
+      "no": {
+       "They share the points A and B and nothing else.": "mixes-up-two-planes-and-three",
+       "They are the same plane.": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A, B and C lie on one line.",
+      "a": "more than you can count",
+      "no": {
+       "exactly one": "forgets-the-condition",
+       "none": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A door turns on two hinges. A lock would be a third point.",
+      "a": "A third point off the line fixes the plane.",
+      "no": {
+       "Two points on the hinges already fix the plane.": "forgets-the-condition",
+       "The lock makes the door heavier.": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Five points on one line: A, B, C, D, E.",
+      "a": "1",
+      "no": {
+       "10": "forgets-the-condition",
+       "5": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A sheet of paper with a straight fold.",
+      "a": "the fold itself",
+      "no": {
+       "none, a fold is a line": "takes-the-drawing-for-the-thing",
+       "the whole sheet": "mixes-up-line-and-plane"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A point lies on two different lines at the same time.",
+      "a": "their intersection",
+      "no": {
+       "their endpoint": "mixes-up-line-ray-and-segment",
+       "their middle": "thinks-a-line-has-a-middle"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Ray AB and ray BA.",
+      "a": "No, they start at different points.",
+      "no": {
+       "Yes, both of them go through A and B.": "mixes-up-line-ray-and-segment",
+       "Yes, the order never counts.": "mixes-up-line-ray-and-segment"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a drawing two lines get closer, and the paper ends before they meet.",
+      "a": "Yes, if you make them longer.",
+      "no": {
+       "No, the drawing shows that they do not.": "takes-the-drawing-for-the-thing",
+       "No, they are parallel.": "takes-never-meeting-for-parallel"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Four points are not all in one plane.",
+      "a": "No, then one plane would hold all four.",
+      "no": {
+       "Yes, any three points can.": "forgets-the-condition",
+       "Yes, if the fourth is far away.": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An arrow in space stands for a ray. It starts a little in front of a wall and points straight away from it.",
+      "a": "none",
+      "no": {
+       "one": "mixes-up-line-ray-and-segment",
+       "more than you can count": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The floor and a shelf are parallel planes. A wall cuts both.",
+      "a": "parallel",
+      "no": {
+       "skew": "overlooks-a-shared-surface",
+       "meeting in a point": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Four points: no three are on one line, and no plane holds all four.",
+      "a": "4",
+      "no": {
+       "1": "forgets-the-condition",
+       "6": "mixes-up-line-and-plane"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Ray AB and ray AC start at A and go in opposite directions.",
+      "a": "a line",
+      "no": {
+       "a segment": "mixes-up-line-ray-and-segment",
+       "a plane": "mixes-up-line-and-plane"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "B lies on segment AC. From A to B it is 3 cm, from A to C 8 cm.",
+      "a": "5 cm",
+      "no": {
+       "11 cm": "does-not-picture-it",
+       "It has no end.": "mixes-up-line-ray-and-segment"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two different straight lines on a flat map cross at one point.",
+      "a": "No, two points fix only one line.",
+      "no": {
+       "Yes, if the map is large enough.": "does-not-picture-it",
+       "Yes, on the other side of the crossing.": "does-not-picture-it"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You lay a straight ruler on a board. In one place light shows under it.",
+      "a": "The board is not flat there.",
+      "no": {
+       "The board is not long enough.": "does-not-picture-it",
+       "Two points do not fix a line.": "does-not-picture-it"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "pencils-and-paper",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "two pencils",
+      "y": "meet, parallel, skew",
+      "q": "why is there no fourth way?",
+      "r": "they lie in one plane or not; in one plane they meet or are parallel"
+     },
+     {
+      "x": "two sheets of cardboard",
+      "y": "parallel, or meeting in a line (cut a slot halfway into each and push them together)",
+      "q": "why can they not share one point only?",
+      "r": "at a corner of cardboard it looks so; but planes have no corners: go on past the edge and they share a line"
+     },
+     {
+      "x": "a pencil and a sheet of cardboard",
+      "y": "the pencil beside it and parallel, piercing it in one point (show it with the tip), lying in it",
+      "q": "what if two points of the pencil touch the sheet?",
+      "r": "then the whole line lies in the plane"
+     },
+     {
+      "x": "three sheets of cardboard, or three books",
+      "y": "all parallel, two parallel and one across, all through one line, meeting in one point, or in pairs along three parallel lines, like the two sides of a tent roof and its floor",
+      "q": "where do you find each way in a room?",
+      "r": "shelves; shelves and a wall; pages of a book; a corner; the last way is rare in a room: a tent or a roof has it"
+     }
+    ]
+   },
+   "materials": "pencils, cardboard or thin books, paper",
+   "setup": "you have {x}; they stand for lines or planes that go on without end",
+   "ask": "build every way in which they can lie: {y} | draw each way in a few strokes and write its name under it | answer: {q} ({r}) | find each way once in the room you are in | write one sentence about what your model shows wrongly: what do cardboard and pencils have that planes and lines do not have?",
+   "watch": [
+    {
+     "see": "one way is missing",
+     "means": "usually the one that needs space, not a table",
+     "next": "lift one piece off the table"
+    },
+    {
+     "see": "skew pencils are called parallel",
+     "means": "they never meet, but they point in different directions",
+     "next": "look at them from above"
+    },
+    {
+     "see": "it is said that the cardboard ends",
+     "means": "right: that is where the model is wrong",
+     "next": "let your hand go on in the same direction"
+    },
+    {
+     "see": "the drawing does not show which piece is in front",
+     "means": "break the hidden line",
+     "next": "leave a small gap where one passes behind"
+    }
+   ],
+   "safety": "to cut a slot, sit at a table and use blunt scissors; or lean the sheets together without cutting"
+  }
+ ],
+ "left_out": {
+  "proofs from postulates": "later",
+  "coordinates in space": "later",
+  "a drawn box": "no drawing form yet; the box is told in words"
+ },
+ "sources": [
+  "https://openstax.org/books/contemporary-mathematics/pages/10-1-points-lines-and-planes",
+  "https://dergipark.org.tr/en/download/article-file/67417"
+ ],
+ "lines": {
+  "box": "A box has the corners A, B, C, D around the top, going around the top, and E, F, G, H right below them. Draw it if you like. How do these two lines lie?",
+  "box.m": "belongs to: They meet.",
+  "box.p": "belongs to: They are parallel.",
+  "box.s": "belongs to: They are skew: they never meet and are not parallel.",
+  "box.r1": "Both go through the corner A.",
+  "box.r2": "Both go through the corner B.",
+  "box.r3": "Both go through the corner E.",
+  "box.r4": "Both go through the corner A.",
+  "box.r5": "Both go through the corner D.",
+  "box.r6": "Both go through the corner G.",
+  "box.r7": "Both go through the corner F.",
+  "box.r8": "They are the two diagonals of the face DAEH and cross in its middle.",
+  "box.r9": "They are the two diagonals of the face CDHG and cross in its middle.",
+  "box.r10": "They are the two diagonals of the face ABCD and cross in its middle.",
+  "box.r11": "They are the two diagonals of the face ABFE and cross in its middle.",
+  "box.r12": "They are the two diagonals of the face EFGH and cross in its middle.",
+  "box.r13": "They are the two diagonals of the face BCGF and cross in its middle.",
+  "box.r14": "Both go through the corner A.",
+  "box.r15": "They run in the same direction, and one flat surface holds both.",
+  "box.r16": "They run in the same direction, and one flat surface holds both.",
+  "box.r17": "They run in the same direction, and one flat surface holds both.",
+  "box.r18": "They run in the same direction, and one flat surface holds both.",
+  "box.r19": "They run in the same direction, and one flat surface holds both.",
+  "box.r20": "They run in the same direction, and one flat surface holds both.",
+  "box.r21": "They run in the same direction, and one flat surface holds both.",
+  "box.r22": "They run in the same direction, and one flat surface holds both.",
+  "box.r23": "They run in the same direction, and one flat surface holds both.",
+  "box.r24": "They run in the same direction, and one flat surface holds both.",
+  "box.r25": "They run in the same direction, and one flat surface holds both.",
+  "box.r26": "They run in the same direction, and one flat surface holds both.",
+  "box.r27": "They run in the same direction, and one flat surface holds both.",
+  "box.r28": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r29": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r30": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r31": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r32": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r33": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r34": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r35": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r36": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r37": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r38": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r39": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r40": "They run in different directions and never meet. No flat surface holds both.",
+  "box.r41": "They run in different directions and never meet. No flat surface holds both.",
+  "claim": "Think of points, lines and planes in space. How often is this true?",
+  "claim.a": "belongs to: always",
+  "claim.s": "belongs to: sometimes",
+  "claim.n": "belongs to: never",
+  "claim.r1": "Two points fix a line. A second line through both would be the same one.",
+  "claim.r2": "That is why a stool with three legs does not rock.",
+  "claim.r3": "Think of two walls that meet in a corner: they share the whole upright edge.",
+  "claim.r4": "A line is straight, and a plane is flat in every direction.",
+  "claim.r5": "The meeting point and one more point on each line fix the plane.",
+  "claim.r6": "That is part of what parallel means for lines.",
+  "claim.r7": "Two points of the line and the point beside it are three points not on one line.",
+  "claim.r8": "Take the middle. You can go on like this without end.",
+  "claim.r9": "You can always lay a ruler through two points.",
+  "claim.r10": "It has no end, and even a tiny piece of it holds endlessly many points.",
+  "claim.r11": "Three marks on a ruler do, the corners of a triangle do not.",
+  "claim.r12": "The corners of a tabletop do. The tip of a pyramid and three corners of its base do not.",
+  "claim.r13": "In one plane yes. In space they can also pass each other in different directions: skew.",
+  "claim.r14": "A nail through a board does. A line can also lie in the plane or run beside it.",
+  "claim.r15": "Wall and floor do. Floor and ceiling of a room do not.",
+  "claim.r16": "Two walls in a corner and the floor do. Three pages of an open book share a whole line.",
+  "claim.r17": "Drawn on paper they do. The three edges at the corner of a box do not.",
+  "claim.r18": "The two sides of a ladder both cross a rung and are parallel. The sides of a triangle are not.",
+  "claim.r19": "They do unless they are parallel.",
+  "claim.r20": "It may hold the line, or the line may only pierce it there.",
+  "claim.r21": "Through two points goes only one line. So the two would be the same.",
+  "claim.r22": "A line goes on without end. What you measure is a segment.",
+  "claim.r23": "Beyond every point there are more. A segment has ends, a line has none.",
+  "claim.r24": "A point has no size at all. What you see is the dot that stands for it.",
+  "claim.r25": "As soon as they share one point, they share a line through it.",
+  "claim.r26": "The drawing has one, the plane has none. It goes on in every direction.",
+  "claim.r27": "With two points in the plane the whole line is in it.",
+  "claim.r28": "Lines have no width. Only pencil marks do.",
+  "claim.r29": "Skew means that no plane holds both.",
+  "claim.r30": "Parallel planes keep the same distance everywhere.",
+  "use.i1": "Which name does not fit this line?",
+  "use.i1.why": "Any two of its points name a line, in either order. D is not one of its points.",
+  "use.i2": "Which one has exactly one end?",
+  "use.i2.why": "A segment has two ends, a line none. A ray starts at a point and goes on.",
+  "use.i3": "How many lines go through two of them?",
+  "use.i3.why": "Each of the 4 points joins 3 others. That counts each line twice: 12 ÷ 2.",
+  "use.i4": "What does that tell you?",
+  "use.i4.why": "Three leg ends can always touch at once. The fourth then hangs above the floor.",
+  "use.i5": "What happens on a flat floor?",
+  "use.i5.why": "Three points fix a plane. That says nothing about falling over sideways.",
+  "use.i6": "What do all three have in common?",
+  "use.i6.why": "Two walls share an edge. The ceiling cuts it in one corner.",
+  "use.i7": "What do all pages share?",
+  "use.i7.why": "They all meet along the spine.",
+  "use.i8": "What does geometry do about that?",
+  "use.i8.why": "Every definition needs other words. Somewhere you have to start: point, line, plane.",
+  "use.i9": "What do you say?",
+  "use.i9.why": "A rule such as “two points fix a line” tells you how to use them.",
+  "use.i10": "How do the lines of bridge and road lie, if they run in different directions?",
+  "use.i10.why": "Seen from above they cross. In space they never meet, and they are not parallel.",
+  "use.i11": "Which line needs one more condition?",
+  "use.i11.why": "In space lines can miss each other in different directions. Line 3 does follow from line 2.",
+  "use.i12": "What does the cut show?",
+  "use.i12.why": "The cut is flat. It is a piece of a plane.",
+  "use.i13": "Why slanted?",
+  "use.i13.why": "The plane itself has no sides. The drawing shows a piece of it.",
+  "use.i14": "How many planes hold P and at least two of the other three? A, B, C are not on one line.",
+  "use.i14.why": "P with A and B, P with B and C, P with A and C: the sides of a pyramid.",
+  "use.i15": "What do you know about them?",
+  "use.i15.why": "A plane that holds two points holds their whole line.",
+  "use.i16": "How many planes hold all three?",
+  "use.i16.why": "A plane can turn around a line, like a door around its hinges.",
+  "use.i17": "Why does the lock hold the door still?",
+  "use.i17.why": "With the hinges alone the door can turn around the line through them.",
+  "use.i18": "How many different lines go through two of them?",
+  "use.i18.why": "Every pair gives the same line.",
+  "use.i19": "Which part shows a segment, not a line?",
+  "use.i19.why": "The fold ends at the edges of the sheet. The line would go on.",
+  "use.i20": "What is it called?",
+  "use.i20.why": "Lines have no ends and no middle. The shared point is where they cross.",
+  "use.i21": "Are they the same?",
+  "use.i21.why": "Ray AB starts at A, ray BA at B. For the line the order does not count.",
+  "use.i22": "Do the lines meet?",
+  "use.i22.why": "A line goes on past the edge of the paper.",
+  "use.i23": "Can three of them be on one line?",
+  "use.i23.why": "A line and a point beside it always lie in one plane.",
+  "use.i24": "How many points do the ray and the wall share?",
+  "use.i24.why": "The whole line would hit the wall behind the start, but the ray goes one way only.",
+  "use.i25": "How do the two cut lines lie?",
+  "use.i25.why": "Both lie in the wall. They never meet, since floor and shelf never meet.",
+  "use.i26": "How many planes go through three of them?",
+  "use.i26.why": "Leave out one point at a time: ABC, ABD, ACD and BCD. The number 6 counts the lines.",
+  "use.i27": "What do they make together?",
+  "use.i27.why": "One goes on without end one way, the other goes on the other way.",
+  "use.i28": "How long is segment BC?",
+  "use.i28.why": "AB and BC together make AC: 8 − 3 = 5.",
+  "use.i29": "Can they cross a second time farther on?",
+  "use.i29.why": "With two shared points they would be the same line.",
+  "use.i30": "What does that tell you?",
+  "use.i30.why": "In a plane, the line through two of its points lies in it all the way."
+ }
+}

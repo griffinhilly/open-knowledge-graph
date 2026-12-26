@@ -1,0 +1,199 @@
+{
+ "title": "Styles of building",
+ "intro": "You are learning how buildings stand, why they look as they do, and how to date them with care.",
+ "errors": {
+  "beam": {
+   "means": "You may see posts in every building.",
+   "next": "Ask: is the piece on top straight and in one length?"
+  },
+  "arch": {
+   "means": "You may take each curved top for an arch.",
+   "next": "Ask: do wedge stones press against one another, sideways too?"
+  },
+  "corb": {
+   "means": "You may take a pointed top for an arch.",
+   "next": "Ask: do the layers lie flat, each a little farther in?"
+  },
+  "frame": {
+   "means": "You may think a skeleton frame must be made of steel.",
+   "next": "Ask: could you take the wall away without a fall?"
+  },
+  "age": {
+   "means": "You may know the style from old times only.",
+   "next": "Look for the material and for a paper with a year."
+  },
+  "one": {
+   "means": "One good reason may have felt like enough.",
+   "next": "Ask about climate, material, belief, power and money, one by one."
+  },
+  "line": {
+   "means": "You may be setting all styles in one row up to today.",
+   "next": "Ask which place the row belongs to."
+  },
+  "who": {
+   "means": "You may be repeating what an old book or an inscription says.",
+   "next": "Ask what the finds in the ground show."
+  },
+  "force": {
+   "means": "The push to the side cannot be seen, so it is easy to miss.",
+   "next": "Press on a bent strip of paper and watch its ends."
+  }
+ },
+ "tasks": {
+  "what-holds-the-roof": {
+   "title": "What holds the roof?",
+   "about": "This checks that you can tell four ways of spanning a space apart."
+  },
+  "why-does-it-look-so": {
+   "title": "Why does it look so?",
+   "about": "This checks that you can find the reasons behind a building and date it with care."
+  },
+  "strip-and-coins": {
+   "title": "Strip and coins",
+   "materials": "Paper strips 5 by 25 cm, two heavy books, an eraser, ten equal coins, pencil",
+   "setup": "Make a bridge over a gap of 12 cm between the books:\n{f}",
+   "say": "Guess first how many coins it will carry, and write the number down. Lay on the coins one by one in the middle until it gives way. Do this three times and write down all three numbers. Watch and answer: {w}\nBuild a second form and compare. Write one sentence that begins with “The weight goes”. Name a building or a bridge that works like this.",
+   "watch": [
+    {
+     "see": "If you tested only once:",
+     "means": "Chance plays a part in one number.",
+     "next": "Test three times and use the middle number."
+    },
+    {
+     "see": "When the arch slides apart:",
+     "means": "That is the push to the side, made visible.",
+     "next": "Move the books closer and say what does this job in a church."
+    },
+    {
+     "see": "If you changed two things at once:",
+     "means": "Then you do not know which one helped.",
+     "next": "Change only the form."
+    }
+   ],
+   "safety": "Keep the coins away from small children and pets, who could swallow them."
+  },
+  "read-a-building": {
+   "title": "Read a building",
+   "materials": "Paper and pencil",
+   "setup": "Choose this building:\n{g}",
+   "say": "Draw it in one minute, from memory or with it in front of you. What carries the roof: beams, arches, stepped layers or a frame? How can you tell? Which material is it, and where did it come from? Find one part that only wants to be seen. Answer this: {q}\nGuess the time, and name the youngest sign you can find. Write a sign for visitors in 40 words. Mark every guess with “perhaps”.",
+   "watch": [
+    {
+     "see": "If your date comes from the look alone:",
+     "means": "Styles come back.",
+     "next": "Look for concrete, large panes, steel or a year on the wall."
+    },
+    {
+     "see": "If you say a tower is useless:",
+     "means": "To be seen can be a use.",
+     "next": "Ask who should see it, and from where."
+    },
+    {
+     "see": "If your sign is full of names of styles:",
+     "means": "Visitors learn nothing from a name.",
+     "next": "Say what they can see first."
+    }
+   ],
+   "safety": "Do not photograph people, do not write down private addresses, and do not climb on anything."
+  }
+ },
+ "lines": {
+  "way": "What spans the opening or carries the roof? Tap one. Then tap the check mark.",
+  "way.b": "A straight piece lies on uprights and can crack if it is too long.",
+  "way.a": "Curved parts press on one another and push outward at the foot.",
+  "way.c": "Flat layers reach farther in, one above the other, until they meet.",
+  "way.s": "A cage of bars carries all; the walls only close it.",
+  "way.w1": "The simplest way to make an opening.",
+  "way.w2": "The gaps are narrow because stone breaks easily when it bends.",
+  "way.w3": "Short slabs need many columns.",
+  "way.w4": "The timbers rest on the poles.",
+  "way.w5": "The crosspieces lie on the uprights.",
+  "way.w6": "A straight piece is stretched below and breaks there.",
+  "way.w7": "The brackets shorten the free length of the beams.",
+  "way.w8": "It bends in the middle, just as a stone slab would crack.",
+  "way.w9": "Each wedge is squeezed by its neighbors.",
+  "way.w10": "The road rests on curved rows of wedge stones.",
+  "way.w11": "It is the dome of the Pantheon.",
+  "way.w12": "The outward push needs props.",
+  "way.w13": "A long curve of this kind is a barrel vault.",
+  "way.w14": "The triangles carry the dome of Hagia Sophia.",
+  "way.w15": "Two rows of arches gave more height.",
+  "way.w16": "The blocks press on each other all round.",
+  "way.w17": "The steep opening is narrow and needs thick walls.",
+  "way.w18": "The layers lie flat, so the halls stay narrow.",
+  "way.w19": "No wedge is needed, but much weight at the back.",
+  "way.w20": "The rings step inward up to the top.",
+  "way.w21": "Weight on the back ends keeps them from tipping.",
+  "way.w22": "It stood long before Rome was founded.",
+  "way.w23": "Level joints, not wedges, give it away.",
+  "way.w24": "Each layer is held down by the next one.",
+  "way.w25": "The bars carry the floors.",
+  "way.w26": "The cage took much of the load off the walls.",
+  "way.w27": "The bars and floors can stand alone.",
+  "way.w28": "The cloth keeps off rain and carries only itself.",
+  "way.w29": "Break a pane, and the house still stands.",
+  "way.w30": "The filling could be taken out.",
+  "way.w31": "The columns and floors are cast as one cage.",
+  "way.w32": "The lattice carries, the felt warms.",
+  "why.i1": "What follows?",
+  "why.i1.why": "A style can be taken up again. It was called Gothic Revival.",
+  "why.i2": "What are the columns for?",
+  "why.i2.why": "The steel does the work. The columns speak to the customers.",
+  "why.i3": "What does this care tell us?",
+  "why.i3.why": "Rain wears earth away. The yearly work keeps the building and brings the town together.",
+  "why.i4": "What practical use do they have?",
+  "why.i4.why": "They are beautiful too. One thing can have two reasons.",
+  "why.i5": "What do the finds show?",
+  "why.i5.why": "Pots, tools and dates from the ground all point there. Most likely they were ancestors of the Shona. The denial served colonial rule.",
+  "why.i6": "What holds the stones?",
+  "why.i6.why": "Dry stone building is a skill known in many parts of the world.",
+  "why.i7": "What is likely?",
+  "why.i7.why": "An inscription tells what somebody wanted to say.",
+  "why.i8": "Why?",
+  "why.i8.why": "A dome wants to spread at its foot. A light top makes the push smaller.",
+  "why.i9": "What do the books have to do now?",
+  "why.i9.why": "An arch sends weight down and outward. Great churches have props for this.",
+  "why.i10": "What made this possible?",
+  "why.i10.why": "Where the wall no longer has to carry, it can open.",
+  "why.i11": "What does this do to “the pointed arch is a French invention”?",
+  "why.i11.why": "The French builders used it in a new system. They did not invent it.",
+  "why.i12": "What does its story show?",
+  "why.i12.why": "The purpose changed three times while the walls stayed.",
+  "why.i13": "Which cause is strongest here?",
+  "why.i13.why": "The tower cools without a machine.",
+  "why.i14": "What must you not conclude?",
+  "why.i14.why": "There are flat roofs in snow and steep ones in heat. Material, belief and money have a say.",
+  "why.i15": "What does this disprove?",
+  "why.i15.why": "They chose wood for its quick building, its habits and its meaning.",
+  "why.i16": "Why can loose be strong?",
+  "why.i16.why": "A stiff wall cracks where a joint gives way a little.",
+  "why.i17": "What is a good reason?",
+  "why.i17.why": "It is also a sign by which Inca work is recognized.",
+  "why.i18": "What does the row hide?",
+  "why.i18.why": "It is the row of one region. China, Mali, Peru, Iran and India are missing.",
+  "why.i19": "What did steel frames change most?",
+  "why.i19.why": "The lower floors no longer lose their space to walls.",
+  "why.i20": "Which one?",
+  "why.i20.why": "A form often needs several inventions together.",
+  "why.i21": "What did this push builders to do?",
+  "why.i21.why": "The same plot can be rented out ten times, floor above floor.",
+  "why.i22": "What might its architect have asked first?",
+  "why.i22.why": "Thick walls, shade and courtyards are old answers to a question that is still there.",
+  "why.i23": "What could it be for?",
+  "why.i23.why": "Not each part has a practical job. Being seen can be the job.",
+  "why.i24": "How did they win height?",
+  "why.i24.why": "A lack led to one of the most admired forms of the building.",
+  "why.i25": "How do you date it?",
+  "why.i25.why": "Old forms can be copied later. New materials cannot be used before they exist.",
+  "why.i26": "What is the first guess?",
+  "why.i26.why": "Many churches took a hundred years or more, and taste went on.",
+  "why.i27": "What is the better sentence?",
+  "why.i27.why": "Using, spreading and inventing are three things.",
+  "why.i28": "What does the palace do to the sentence?",
+  "why.i28.why": "Earth is cheap, cool and easy to shape. Poor and rich have used it.",
+  "why.i29": "What is wrong with the word “so” here?",
+  "why.i29.why": "One form can serve many uses. Look for an altar, a prayer niche or a ticket desk.",
+  "why.i30": "What would you say first?",
+  "why.i30.why": "People in Mexico and Guatemala built pyramids on their own, with other uses than those in Egypt."
+ }
+}

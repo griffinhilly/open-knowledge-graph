@@ -1,0 +1,871 @@
+{
+ "topic": "floor-types-and-maintenance",
+ "learner": "self",
+ "understand": {
+  "first": "know the floor before you clean it: wood, laminate, vinyl and tile can look alike",
+  "core": "laminate has a core of pressed wood fiber that swells for good; solid wood can be renewed; vinyl takes water on top but not under it; tile is hard and its joints are not",
+  "acid": "vinegar is an acid: it dulls marble, limestone and travertine",
+  "steam": "steam drives heat and moisture into seams; the maker of the floor decides",
+  "old": "old vinyl or asphalt tiles and their glue may hold asbestos: leave them alone"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names a floor from signs that can be seen or heard"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the mistake in a cleaning plan and gives the reason in the material"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts a safe cleaning routine in order"
+  },
+  "card": {
+   "claim": "transfer",
+   "does": "writes a one-page care sheet for a described home"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way round",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-floor-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "floor",
+    "groups": {
+     "h": "real wood",
+     "l": "laminate",
+     "y": "vinyl",
+     "c": "ceramic tile"
+    },
+    "items": [
+     {
+      "t": "No two boards on the whole floor have the same grain.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "At a vent you see the edge of a board: the lines of the grain run down through it.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A worker once sanded this floor and gave it a new finish.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Where the finish has worn off, a drop of water makes a dark spot.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "In dry winters, thin gaps open between the boards; in summer they close.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A deep scratch shows more wood of the same kind.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The label reads: “top layer 4 mm oak on plywood”.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "This floor is from 1910, nailed to the beams, and has been refinished three times.",
+      "g": "h",
+      "e": {
+       "l": "goes-by-the-look",
+       "y": "goes-by-the-look",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A chipped corner shows brown pressed fiber under a thin printed sheet.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "After a spill, two planks swelled, and the printed grain cracked at the edges.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The same knot appears on every fifth plank, and a wet plank has swollen.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The box says: “wood look, HDF core, click system”.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Steps on it click. It lies loose on foam, and a cut edge shows brown fiber.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "It looks like oak, but the maker says: never sand, the oak is a photo on pressed fiber.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A scratch went through the picture, and under it is something like cardboard.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A sample broke when it was bent. The break is brown and fibrous.",
+      "g": "l",
+      "e": {
+       "h": "goes-by-the-look",
+       "y": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A sample of the plank bends like a thick ruler of rubber.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "It feels warm and a little soft under bare feet, and the pattern is stone.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The foot of a heavy cabinet sank into the soft, rubbery surface.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A rubber mat left a dark mark on this soft floor, which came as a roll.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The floor is one single sheet, wall to wall, with no joints.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The box says: “LVP, 100 percent plastic core, for damp rooms”.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A hot pan slipped off the stove and melted a shiny ring into it.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A plank that was cut with a knife shows plastic all the way through.",
+      "g": "y",
+      "e": {
+       "h": "goes-by-the-look",
+       "l": "mixes-up-near-ones",
+       "c": "goes-by-the-look"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A cup fell and broke, and the floor has only a tiny chip that shows red clay.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "It is cold under bare feet, and gray lines of filler run between the plates.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Knock on it: the sound is hard, and one plate sounds hollow.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The surface is like glass, and only the lines between have gone dark.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A plate cracked in two when a hammer fell on it.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The back of a spare piece shows clay ridges for the mortar.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "This floor has been wet every day for thirty years, and its surface looks new.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The box says: “porcelain, for floors, joint width 1/8 inch”.",
+      "g": "c",
+      "e": {
+       "h": "does-not-know-it-yet",
+       "l": "does-not-know-it-yet",
+       "y": "goes-by-the-look"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cleaning-plan",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "clean",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Laminate floor, a bucket and a dripping mop.",
+      "a": "The core swells at the seams",
+      "no": {
+       "The picture washes off like ink": "does-not-know-it-yet",
+       "The foam below turns to soap": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Marble floor. A video praises vinegar as natural and safe.",
+      "a": "It eats dull spots into it",
+      "no": {
+       "It polishes it": "old-rule",
+       "It works if hot": "more-is-better"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Oak floor. Somebody buys a steam mop.",
+      "a": "No steam on wood floors",
+      "no": {
+       "Steam, but slowly": "old-rule",
+       "Only on old wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“My vinyl floor is waterproof, so I let the puddle lie.”",
+      "a": "Water can creep under it",
+      "no": {
+       "Vinyl dissolves": "does-not-know-it-yet",
+       "Puddles are heavy": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A label on a cleaner: “Not for stone or wood”. Your floor is limestone.",
+      "a": "Look for a cleaner for stone",
+      "no": {
+       "Use half as much": "old-rule",
+       "Use it in the corners": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A new cleaner is allowed for your floor. A grown-up tries it out first.",
+      "a": "In a corner of a closet",
+      "no": {
+       "In the middle of the living room": "goes-by-the-look",
+       "By the door": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Vinegar water did not clean the tiles. Someone reaches for the bleach.",
+      "a": "Poison gas from the two",
+      "no": {
+       "The tile gets soft": "does-not-know-it-yet",
+       "The floor becomes too white in the corners": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A home from 1955 has small, hard old floor tiles. Two are broken.",
+      "a": "Leave them, tell a grown-up",
+      "no": {
+       "Sweep them up": "stays-in-danger",
+       "Glue them back": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Grit lies on the oak floor by the front door.",
+      "a": "Grit scratches like sandpaper",
+      "no": {
+       "Grit turns into mud, and mud is good for the wood": "does-not-know-it-yet",
+       "Grit makes the mop heavier": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Tile floor, clean plates, dark joints.",
+      "a": "The grout",
+      "no": {
+       "The glaze, since it is the larger part of the floor": "goes-by-the-look",
+       "The mortar under the plates": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The care sheet of one laminate allows a damp mop. Another brand's says dry only.",
+      "a": "The one from its own maker",
+      "no": {
+       "The easier one": "old-rule",
+       "The one with more stars": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A scratched laminate plank. Someone offers to sand it.",
+      "a": "The picture is gone for good",
+      "no": {
+       "The scratch and the shine both come back better": "old-rule",
+       "The plank gets thinner and more bendy": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A heavy cabinet will stand on vinyl for years.",
+      "a": "Wide pads under the feet",
+      "no": {
+       "A rubber mat": "mixes-up-near-ones",
+       "Wax under the feet": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Natural cleaners cannot hurt a natural floor.”",
+      "a": "Vinegar on limestone",
+      "no": {
+       "Water on a glazed tile": "does-not-know-it-yet",
+       "A broom on oak boards": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two floors look like oak. One is laminate.",
+      "a": "The edge at a vent or a doorway",
+      "no": {
+       "The color in the evening light": "goes-by-the-look",
+       "The size of the whole room": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Milk is spilled on a wood floor at breakfast.",
+      "a": "At once, with a cloth",
+      "no": {
+       "In the evening": "waits-too-long",
+       "When it has dried and can be scraped off": "waits-too-long"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Someone wants to wax a floor so that it shines. It is ceramic tile.",
+      "a": "It gets slippery",
+      "no": {
+       "Wax eats into the glaze of the tiles": "does-not-know-it-yet",
+       "Wax attracts water from the air": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A mop is squeezed until no drop falls.",
+      "a": "Wood",
+      "no": {
+       "A shower floor of ceramic tile only": "mixes-up-near-ones",
+       "An outdoor floor of concrete": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Steam loosened the glue of vinyl planks in the kitchen.",
+      "a": "The maker's care sheet",
+      "no": {
+       "The steam mop's box": "goes-by-price",
+       "A neighbor's comment on the color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A visitor asks for the “one best floor cleaner”.",
+      "a": "It depends on the floor",
+      "no": {
+       "The strongest one": "more-is-better",
+       "The one with the best smell of lemon": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You rent. You find a loose old vinyl tile under the rug.",
+      "a": "Rug back, tell the landlord",
+      "no": {
+       "Pull up the rest": "stays-in-danger",
+       "Vacuum the crumbs": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Slate floor. A leaflet says: “All stone contains lime.”",
+      "a": "No, slate and granite are other rocks",
+      "no": {
+       "Yes, every stone fizzes in vinegar": "old-rule",
+       "Yes, that is why all stones are heavy": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A floor looked fine for months of steam mopping. Now the finish is cloudy.",
+      "a": "The harm adds up slowly",
+      "no": {
+       "The mop was new": "jumps-to-the-end",
+       "Cloudy finish is a sign of cleanliness": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The plan: “Sweep, damp mop, let dry.” The floor is unsealed cork, and the label says “dry only”.",
+      "a": "The damp mop",
+      "no": {
+       "The sweeping, because it scratches cork": "mixes-up-near-ones",
+       "The drying, because it takes too long": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "care-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "You look at the edge of the floor at a vent or doorway.",
+       "You name the material.",
+       "You read the maker's care sheet.",
+       "A grown-up chooses a cleaner that the sheet allows.",
+       "A grown-up tries it in a hidden corner.",
+       "The dirty spot is cleaned with the grown-up beside you."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "Shoes and mats are moved away.",
+       "The grit is swept up.",
+       "The mop is wrung out until it is barely damp.",
+       "One small part of the floor is wiped along the boards.",
+       "A dry cloth takes up what is left.",
+       "The mats go back."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "You press a dry cloth on the puddle.",
+       "You take up the rest with a second dry cloth.",
+       "You wipe off the sticky film with a barely damp cloth.",
+       "You dry the seams.",
+       "You look at the seams again the next day."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "care-sheet",
+   "can": "card",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "kitchen: vinyl planks; hall: solid oak; bathroom: ceramic tile",
+      "k": "vinyl: damp mop, puddles up at once, no rubber mats; oak: sweep, barely damp, no steam; tile: mop, look after the joints"
+     },
+     {
+      "h": "living room: laminate; entrance: marble; kitchen: ceramic tile",
+      "k": "laminate: dry or barely damp, seams dry; marble: a cleaner for stone, no vinegar; tile: mop, look after the joints"
+     },
+     {
+      "h": "bedroom: carpet; hall: laminate; basement: small old tiles from 1958 with a loose corner",
+      "k": "carpet: vacuum, blot spills; laminate: no puddles; old tiles: nobody touches, sweeps or lifts them, a trained person takes a sample"
+     },
+     {
+      "h": "kitchen: slate; bedrooms: engineered oak; playroom: vinyl sheet",
+      "k": "slate: a cleaner for stone, by its label; oak: barely damp, spills up at once; vinyl: pads under heavy feet, no rubber mats"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up home: {h}",
+   "ask": "make a care sheet for guests who stay for a week | for each room: how to clean, one thing never to do, and the reason in half a sentence | the whole sheet fits on one page and can be read in one minute | compare: {k} | let a partner find the rule for a juice spill in ten seconds, or time yourself the next day",
+   "watch": [
+    {
+     "see": "If two rooms have the same rule",
+     "means": "That may be right, or a copy.",
+     "next": "Check the material of each room again."
+    },
+    {
+     "see": "If a rule has no reason",
+     "means": "Guests will skip it.",
+     "next": "Add what would happen to the floor."
+    },
+    {
+     "see": "If you wrote “use a mild cleaner”",
+     "means": "Nobody knows which one that is.",
+     "next": "Write: a cleaner that the floor maker allows."
+    },
+    {
+     "see": "If the old tiles got a cleaning rule",
+     "means": "Rubbing or sweeping broken ones can set fibers free.",
+     "next": "Write: do not touch, tell the owner."
+    }
+   ],
+   "safety": "paper only | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample. | Never mix bleach with any other cleaner: with ammonia or an acid such as vinegar it makes poison gas."
+  }
+ ],
+ "left_out": {
+  "choosing a new floor and working out boxes": "flooring-selection-maintenance-and-care",
+  "the finish on wood and when it is renewed": "hardwood-floor-care-and-refinishing",
+  "mending tile and grout": "tile-repair-and-regrouting"
+ },
+ "lines": {
+  "floor": "Which floor does this describe?",
+  "floor.h": "a floor of real wood, or with a real wood layer on top",
+  "floor.l": "a picture of wood under a hard clear layer, on a core of pressed fiber",
+  "floor.y": "a soft plastic floor with a printed pattern",
+  "floor.c": "fired clay plates with filled joints between them",
+  "floor.w1": "every piece comes from a different part of a tree",
+  "floor.w2": "the pattern goes through the material and is not printed on",
+  "floor.w3": "only a real wood layer can be sanded",
+  "floor.w4": "bare wood fibers drink the water",
+  "floor.w5": "wood shrinks in dry air and swells in damp air",
+  "floor.w6": "there is wood below the surface too",
+  "floor.w7": "this is engineered wood: a real wood layer on a plywood base",
+  "floor.w8": "pressed-fiber floors and plastic planks did not exist then",
+  "floor.w9": "the picture lies on a fiber core",
+  "floor.w10": "the fiber core swells and does not shrink back",
+  "floor.w11": "a printed photo repeats, and the fiber core swells",
+  "floor.w12": "HDF means high-density fiberboard",
+  "floor.w13": "stiff boards that float on foam make that click",
+  "floor.w14": "sanding would remove the picture",
+  "floor.w15": "the core is made of pressed wood fiber",
+  "floor.w16": "pressed fiber snaps, plastic bends",
+  "floor.w17": "vinyl is a flexible plastic",
+  "floor.w18": "plastic feels warmer than real stone",
+  "floor.w19": "plastic gives way under a small, heavy load",
+  "floor.w20": "something in the rubber stains plastic floors",
+  "floor.w21": "only a plastic sheet comes that wide",
+  "floor.w22": "LVP is short for luxury vinyl plank",
+  "floor.w23": "heat softens plastic",
+  "floor.w24": "there is no fiber and no wood in it",
+  "floor.w25": "the body of the plate is fired clay",
+  "floor.w26": "clay leads heat away, and the joints hold grout",
+  "floor.w27": "a hollow sound tells that the glue below has let go",
+  "floor.w28": "the glaze takes no stain, the porous joints do",
+  "floor.w29": "fired clay does not bend, it breaks",
+  "floor.w30": "the ridges help the plate hold on",
+  "floor.w31": "a glazed surface takes up almost no water",
+  "floor.w32": "porcelain is a dense kind of fired clay",
+  "clean.i1": "What is at risk?",
+  "clean.i1.why": "water enters at the seams, and pressed fiber does not shrink back",
+  "clean.i2": "What does vinegar do?",
+  "clean.i2.why": "marble is made of a mineral that acids dissolve",
+  "clean.i3": "What does the wood floor association say?",
+  "clean.i3.why": "heat and moisture damage the finish and the wood over time",
+  "clean.i4": "What is missing in this thought?",
+  "clean.i4.why": "the plank takes no water, but the seams and edges let it through to the floor below",
+  "clean.i5": "What do you do?",
+  "clean.i5.why": "the label has already answered",
+  "clean.i6": "Which place is best?",
+  "clean.i6.why": "a test spot shows damage where nobody looks",
+  "clean.i7": "What is the danger?",
+  "clean.i7.why": "bleach and an acid must never meet",
+  "clean.i8": "What do you do with the pieces?",
+  "clean.i8.why": "old floor tiles and their glue may hold asbestos",
+  "clean.i9": "Why is it swept up before mopping?",
+  "clean.i9.why": "a wet mop would rub the grains over the finish",
+  "clean.i10": "Which part needs the care?",
+  "clean.i10.why": "cement grout is porous and takes up stains",
+  "clean.i11": "Which rule holds for your floor?",
+  "clean.i11.why": "products of the same kind differ",
+  "clean.i12": "What happens?",
+  "clean.i12.why": "there is only a printed sheet, no wood to renew",
+  "clean.i13": "What prevents dents?",
+  "clean.i13.why": "a wide pad spreads the load; rubber can stain vinyl",
+  "clean.i14": "Which case breaks this rule?",
+  "clean.i14.why": "vinegar and limestone are both natural, and the acid still eats the stone",
+  "clean.i15": "Which look tells them apart?",
+  "clean.i15.why": "the edge shows grain or pressed fiber",
+  "clean.i16": "When is it wiped up?",
+  "clean.i16.why": "liquid creeps into the gaps between the boards",
+  "clean.i17": "What is the problem?",
+  "clean.i17.why": "the glaze takes nothing up, so the wax stays on top as a slick film",
+  "clean.i18": "For which floor is this right if its maker allows mopping at all?",
+  "clean.i18.why": "wood gets a barely damp mop, never a wet one",
+  "clean.i19": "What should have been read first?",
+  "clean.i19.why": "some vinyl floors take steam and many do not",
+  "clean.i20": "What is the honest answer?",
+  "clean.i20.why": "a cleaner that suits one material can ruin another",
+  "clean.i21": "What is the right step?",
+  "clean.i21.why": "nobody can see whether it holds asbestos, so nobody disturbs it",
+  "clean.i22": "Is that true?",
+  "clean.i22.why": "marble, limestone and travertine are made of calcium carbonate; slate and granite mostly are not",
+  "clean.i23": "Why did nobody notice earlier?",
+  "clean.i23.why": "small doses of heat and moisture add up",
+  "clean.i24": "What has to go?",
+  "clean.i24.why": "the label rules out water; dry cleaning stays",
+  "order1": "A new home, an unknown floor, a dirty spot",
+  "order1.why": "the material decides the cleaner, and the hidden test comes before the open floor",
+  "order2": "A wood floor in the hall is cleaned",
+  "order2.why": "grit goes before moisture, and no moisture stays",
+  "order3": "Juice runs over a laminate floor",
+  "order3.why": "the liquid goes first, because every minute at a seam counts"
+ },
+ "sources": [
+  "https://woodfloors.org/maintenance/ (opened: no wet mops, no steam mops)",
+  "https://www.naturalstoneinstitute.org/consumers/care/ (summary only: calcium carbonate is sensitive to acid)",
+  "https://InspectAPedia.com/exterior/Stone-Cleaning-Guide-MIA.pdf (summary only: marble, limestone, travertine, onyx against granite, slate)",
+  "https://karndean.com/en-au/floors/services/cleaning-care/tips-advice-troubleshooting (summary only: rubber stains vinyl)",
+  "https://floorcoveringsinternational.com/stat/cache/files/85x11_fci_caremaintenance_guide_lvp.pdf (summary only: water seeps into seams)",
+  "practice/SAFETY-FACTS.md: possible asbestos, mixed cleaners",
+  "from memory, please check: swelling of laminate cores"
+ ]
+}

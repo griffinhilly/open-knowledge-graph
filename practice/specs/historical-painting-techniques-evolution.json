@@ -1,0 +1,930 @@
+{
+ "topic": "historical-painting-techniques-evolution",
+ "learner": "self",
+ "understand": {
+  "parts": "paint is pigment and binder, on a base",
+  "binders": "egg dries fast, oil slowly, acrylic within minutes, gum dissolves again, wax was used in Roman Egypt",
+  "choice": "a material makes some things easy and others hard; it does not decide the style",
+  "date": "a material gives a date: not before; that everything fits is no proof",
+  "world": "oil at Bamiyan about 650, ink in China, portraits in Roman Egypt; not one road through Europe",
+  "poison": "some old colors, such as lead white, are poisonous",
+  "add": "new ways are added, old ones stay in use",
+  "twin": "wet and dry plaster belong to fresco-techniques-and-materials"
+ },
+ "can": {
+  "part": {
+   "claim": "recognize",
+   "does": "tells binder, pigment, base and way of working apart"
+  },
+  "detect": {
+   "claim": "explain",
+   "does": "dates with materials and stops where the proof stops"
+  },
+  "try": {
+   "claim": "transfer",
+   "does": "feels what fast and slow drying allow"
+  },
+  "report": {
+   "claim": "produce",
+   "does": "writes a careful report on a doubtful picture"
+  }
+ },
+ "errors": {
+  "bind": {
+   "looks": "chooses the binder",
+   "suggests": "may think that the binder gives the color",
+   "next": "ask: would it be sticky without any color in it?"
+  },
+  "pig": {
+   "looks": "chooses the pigment",
+   "suggests": "may take every powder or paste for it",
+   "next": "ask: does it give the color?"
+  },
+  "base": {
+   "looks": "chooses the base or the tool",
+   "suggests": "may think of everything in a workshop as material of the paint",
+   "next": "ask: does it end up in the paint or under it?"
+  },
+  "way": {
+   "looks": "chooses the way of working",
+   "suggests": "may mix up what a thing is with what is done with it",
+   "next": "look for a verb: laying, scraping, waiting"
+  },
+  "date": {
+   "looks": "gets the date the wrong way round",
+   "suggests": "may mix up not before and not after",
+   "next": "say: this did not exist before"
+  },
+  "cause": {
+   "looks": "says that the material forced the style",
+   "suggests": "a new tool makes a good story",
+   "next": "ask who had the same tool and painted differently"
+  },
+  "newer": {
+   "looks": "takes newer for better",
+   "suggests": "that is often so with machines",
+   "next": "ask: better for what?"
+  },
+  "eur": {
+   "looks": "sees only Europe",
+   "suggests": "the books are full of it",
+   "next": "look for the same thing in Asia, Africa or America"
+  },
+  "proof": {
+   "looks": "takes a missing contradiction for a proof",
+   "suggests": "a fitting sign feels like a proof",
+   "next": "say: it fits, but could also be"
+  },
+  "number": {
+   "looks": "counts wrongly",
+   "suggests": "may have skipped a step",
+   "next": "write one line for each step"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-is-it-in-the-paint",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "part",
+    "groups": {
+     "b": "binder: it holds the color",
+     "p": "pigment: it gives the color",
+     "t": "base or tool: what one paints on or with",
+     "w": "way of working: what the painter does"
+    },
+    "items": [
+     {
+      "t": "Egg yolk in tempera.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Linseed oil in the paint of Van Eyck.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Gum from the acacia tree in watercolor.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Acrylic resin in a modern tube.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Beeswax in some portraits from Roman Egypt.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Animal glue in the ink sticks of China.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The sticky part of house paint that forms the film.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Walnut oil in some Italian paintings.",
+      "g": "b",
+      "e": {
+       "p": "pig",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "Ground lapis lazuli from Afghanistan.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Red ochre, an earth with iron in it.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Soot in black ink.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Prussian blue, found in Berlin about 1706.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Madder red, made from the root of a plant.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Titanium white in the paints of today.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The green grains of ground malachite.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Yellow earth in a cave painting.",
+      "g": "p",
+      "e": {
+       "b": "bind",
+       "t": "base",
+       "w": "way"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A board of poplar wood.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Linen stretched over a wooden frame.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Silk for an ink landscape.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A flat brush in a metal band.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A tube of soft metal with a cap.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A long stick on which the hand rests.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A sheet of thick cotton paper.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A wall with a smooth, dry surface.",
+      "g": "t",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "w": "way"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Laying a thin, clear layer over a dry one.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Setting fine strokes side by side to make a shadow.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Putting on paint so thick that it stands up.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Pulling a light color into a damp dark one.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Leaving the paper bare where the light should be.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Dragging a dry brush so that the ground shows through.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Making one stroke and never going over it again.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "Pouring paint and tilting the canvas.",
+      "g": "w",
+      "e": {
+       "b": "bind",
+       "p": "pig",
+       "t": "base"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-paint-detective",
+   "can": "detect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "detect",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Prussian blue was first made about 1706. It is found all through a painting “from 1650”.",
+      "a": "The date cannot be right.",
+      "no": {
+       "The painting is certainly from 1706.": "date",
+       "Prussian blue is older than people think.": "proof"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Prussian blue sits in only one corner, over an old crack. The rest has older colors.",
+      "a": "The corner was repaired later.",
+      "no": {
+       "The whole painting is a fake.": "proof",
+       "The painter ran out of blue.": "date"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A picture contains only colors that were known in 1500.",
+      "a": "It could be old, but need not be.",
+      "no": {
+       "It was made before 1500.": "proof",
+       "It was made in 1500.": "proof"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Titanium white was not sold before the 1900s. It is the first layer on a “portrait of 1880”.",
+      "a": "All above it is from the 1900s or later.",
+      "no": {
+       "Only the first layer is new.": "date",
+       "The painter was ahead of 1880.": "proof"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The paint tube was patented in 1841. Impressionist shows began in 1874.",
+      "a": "Tubes made work outdoors easier.",
+      "no": {
+       "Tubes made Impressionism happen.": "cause",
+       "Tubes had nothing to do with it.": "cause"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Before tubes, oil paint was carried in small bladders of skin.",
+      "a": "Nobody could paint outdoors before 1841.",
+      "no": {
+       "Tubes were easier to close.": "date",
+       "Bladders could burst.": "newer"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Walls in Bamiyan, Afghanistan, were painted with oil about 650. Van Eyck worked about 1430.",
+      "a": "Oil painting began in Flanders.",
+      "no": {
+       "Van Eyck was a master of oil.": "eur",
+       "Bamiyan lies in Asia.": "eur"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Portraits from Roman Egypt, 1st to 3rd century, show faces with light, shadow and shining eyes.",
+      "a": "It is a strong counterexample.",
+      "no": {
+       "It confirms it.": "eur",
+       "It is no painting, since it is on wood.": "proof"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In Japan the new blue from Berlin was used for prints about 1830, among them the Great Wave.",
+      "a": "Colors travel far.",
+      "no": {
+       "The Great Wave is a German picture.": "eur",
+       "Japan had no blue before.": "eur"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ultramarine cost as much as gold in some places. In 1485 a contract for an altar painting in Florence said that the blue must be ultramarine, and named its price.",
+      "a": "It was costly, and the buyer wanted the real one.",
+      "no": {
+       "The painter was not able to choose a blue.": "cause",
+       "The church had forbidden cheap colors.": "cause"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In the 1820s a cheap way to make ultramarine was found.",
+      "a": "Blue lost some of its rank.",
+      "no": {
+       "Blue was no longer allowed.": "cause",
+       "Lapis lazuli turned gray.": "date"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Egg paint is dry in minutes. Oil can take two weeks to feel dry.",
+      "a": "to change a soft shadow tomorrow",
+      "no": {
+       "to finish ten signs by noon": "newer",
+       "to work without waiting between layers": "newer"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Acrylic paint dries in 10 to 20 minutes.",
+      "a": "for one who blends for hours",
+      "no": {
+       "for one who paints flat stripes": "newer",
+       "for one who is in a hurry": "newer"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Oil replaced egg paint because it is better.” Icon painters still use egg paint.",
+      "a": "It fitted new wishes better.",
+      "no": {
+       "Icon painters have not heard of oil.": "newer",
+       "Egg paint has become impossible to make.": "newer"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "An ink painter cannot scrape off a stroke.",
+      "a": "much practice first",
+      "no": {
+       "mistakes are covered with white": "eur",
+       "the picture is drawn by a machine": "cause"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "In China painters worked with ink for over a thousand years though they had bright colors.",
+      "a": "They wanted the spirit of the scene, not its colors.",
+      "no": {
+       "They did not know how to make red.": "eur",
+       "Ink was the newest paint.": "newer"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An X-ray shows an arm in another place under the finished arm.",
+      "a": "The painter changed the plan.",
+      "no": {
+       "The person had three arms.": "proof",
+       "A copyist worked with great care.": "proof"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A tree ring in an oak panel is from 1612. The label says “1590”.",
+      "a": "The board is younger than the label says.",
+      "no": {
+       "The label shows when the tree was planted.": "date",
+       "The ring shows when the paint was laid on.": "date"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "An owner says: “The paint test found nothing wrong, so it is a Rembrandt.”",
+      "a": "No contradiction is not a proof.",
+      "no": {
+       "Paint tests are never of any use.": "proof",
+       "Rembrandt did not use paint.": "proof"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A glaze takes 3 days to dry. A painter lays 5 glazes.",
+      "a": "12",
+      "no": {
+       "15": "number",
+       "8": "number"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A tube holds 40 ml. A meadow needs 3 tubes of green, and a third of it is wasted.",
+      "a": "80 ml",
+      "no": {
+       "120 ml": "number",
+       "40 ml": "number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“People painted flat because they had no better paint.” In one Roman house there are flat borders and deep views with the same paint.",
+      "a": "Flat was a choice there.",
+      "no": {
+       "The deep views are from today.": "proof",
+       "The paint had changed in one night.": "cause"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Old recipe books praise a white made from lead.",
+      "a": "Lead is poisonous.",
+      "no": {
+       "Lead is no longer white.": "date",
+       "Lead is found only in Italy.": "eur"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A painter ground colors all day and often fell ill.",
+      "a": "who paid with their health",
+      "no": {
+       "that old colors are better": "newer",
+       "that illness makes art": "cause"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A film shows Van Eyck in 1434 with a metal tube of paint.",
+      "a": "The tube came 400 years later.",
+      "no": {
+       "He used only charcoal.": "date",
+       "He lived in the time of the pyramids.": "date"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Canvas took over in Venice around 1500, on the sea, in damp air.",
+      "a": "Boards warped, and sails were woven there.",
+      "no": {
+       "Venice had no trees in its paintings.": "cause",
+       "Canvas was invented in Venice in that year.": "date"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In the 1950s some painters poured thinned oil paint onto raw canvas. Oil slowly makes raw canvas brittle.",
+      "a": "a paint that spares the cloth",
+      "no": {
+       "a very small brush with soft hair": "cause",
+       "a frame of heavy gold": "cause"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A digital painting has no pigment at all.",
+      "a": "light from tiny lamps",
+      "no": {
+       "very thin oil": "date",
+       "the wall behind the screen": "proof"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A museum lamp is dim over a watercolor and bright over a wall of stone.",
+      "a": "Some colors fade in light.",
+      "no": {
+       "Watercolor shines by itself.": "proof",
+       "Stone is worth less than paper.": "newer"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Someone draws a line: egg, oil, acrylic, computer. The arrow says “progress”.",
+      "a": "“also possible since”",
+      "no": {
+       "“better since”": "newer",
+       "“the only one since”": "newer"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fast-paint-slow-paint",
+   "can": "try",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a round apple with a soft shadow",
+      "h": "where did you want to go back and change something?"
+     },
+     {
+      "g": "a striped flag with clean edges",
+      "h": "which of the two smears at the edge?"
+     },
+     {
+      "g": "an evening sky from yellow to blue",
+      "h": "how do you get from one color to the other when one of them is already dry?"
+     }
+    ]
+   },
+   "materials": "two materials that dry differently: washable paint (AP seal, no warning on the label) and oil pastels or wax crayons; paper, brush, water, old shirt",
+   "setup": "paint twice, as large as your palm: {g}",
+   "ask": "first with the washable paint; look at a clock when each patch is dry | then with the pastel; rub with a finger or a paper towel | hatch the first one: small strokes side by side for the shadow | answer: {h} | write for each material: easy, hard, impossible | which wish of a painter fits which one? name a painting from the lesson",
+   "watch": [
+    {
+     "see": "judges which picture is prettier",
+     "means": "the question is what each material allows",
+     "next": "ask what was easy with it"
+    },
+    {
+     "see": "fights the material until it is mud",
+     "means": "that tells something too",
+     "next": "write it under hard and take a new sheet"
+    },
+    {
+     "see": "says that one is better",
+     "means": "better for what?",
+     "next": "finish the sentence with the word for"
+    }
+   ],
+   "safety": "no powder colors, no oil from a bottle, no raw egg; no solvents; wash your hands before eating"
+  },
+  {
+   "id": "report-on-a-doubtful-picture",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "“Venice, 1540”",
+      "f": "canvas; ultramarine; under it a drawing in charcoal; a white with titanium in one spot at the edge, over the varnish"
+     },
+     {
+      "l": "“Holland, 1650”",
+      "f": "oak board, last ring 1631; Prussian blue in the sky and in the first layer of the sea"
+     },
+     {
+      "l": "“Paris, 1875”",
+      "f": "canvas with the stamp of a shop that existed from 1860 to 1880; tube colors; no changes under the surface; a signature laid on over dust"
+     },
+     {
+      "l": "“Cologne, 1430”",
+      "f": "board; egg paint; gold leaf; all colors known at that time; the wood has not been examined"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the label: {l}; the findings: {f}; dates that help: Prussian blue from about 1706, titanium white only in modern times, paint tubes from 1841",
+   "ask": "make two columns: fits the label, does not fit | for each finding ask where it sits: in the first layer, on top, at the edge | write: not before, not after, or cannot say | name the one test you would order next | write a report of 60 words; use certain, likely, open in the right places | read it as the owner: which sentence would you attack?",
+   "watch": [
+    {
+     "see": "one late color, so it is a fake",
+     "means": "it may be a repair",
+     "next": "look where it sits"
+    },
+    {
+     "see": "all fits, so it is real",
+     "means": "old materials can be bought",
+     "next": "write: no contradiction found"
+    },
+    {
+     "see": "the report names a painter",
+     "means": "nothing in the findings does",
+     "next": "cross out the name"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "wall painting in wet plaster": "fresco-techniques-and-materials",
+  "how to paint in oil or watercolor": "pages on these skills",
+  "making colors from powder, egg or oil": "never a task: poison, germs, cloths that can catch fire by themselves",
+  "how far tubes caused Impressionism": "debated; only the careful sentence is scored"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Oil_painting",
+  "https://en.wikipedia.org/wiki/Tempera",
+  "https://en.wikipedia.org/wiki/Prussian_blue",
+  "https://en.wikipedia.org/wiki/Ultramarine",
+  "https://en.wikipedia.org/wiki/Fayum_mummy_portraits",
+  "https://en.wikipedia.org/wiki/Ink_wash_painting",
+  "https://en.wikipedia.org/wiki/Acrylic_paint",
+  "https://en.wikipedia.org/wiki/John_Goffe_Rand",
+  "https://www.oneonta.edu/faculty/farberas/arth/arth200/artist/artist_contracts.htm (search summary only)",
+  "from memory, please check: titanium white sold from about 1920; colors carried in bladders; contracts naming ultramarine; canvas and sails in Venice; oil makes raw canvas brittle; X-ray changes as a sign; plant colors fade; walnut oil yellows less; Roman wall paintings with flat and deep parts; bone or soot black in ink",
+  "https://www.eurekalert.org/news-releases/529529",
+  "https://blog.nationalmuseum.ch/en/2026/03/the-swiss-alchemist-who-invented-a-new-shade-of-blue/",
+  "https://www.webexhibits.org/pigments/indiv/history/ultramarine.html"
+ ],
+ "lines": {
+  "part": "what is it: binder, pigment, base or tool, or a way of working?",
+  "part.b": "It sticks the grains to one another and to the ground.",
+  "part.p": "These are the colored grains.",
+  "part.t": "It carries the paint or moves it.",
+  "part.w": "It is an action, not a thing.",
+  "part.w1": "It dries fast and holds the grains.",
+  "part.w2": "It hardens slowly in the air.",
+  "part.w3": "It dissolves in water again and again.",
+  "part.w4": "It is a plastic that joins into a film as the water leaves.",
+  "part.w5": "It was warmed so that it flowed and held the color.",
+  "part.w6": "It holds the soot together.",
+  "part.w7": "Without it the color would come off as dust.",
+  "part.w8": "It yellows less than linseed oil.",
+  "part.w9": "It gives the blue called ultramarine.",
+  "part.w10": "It is among the oldest colors people used.",
+  "part.w11": "The fine black grains make the ink black.",
+  "part.w12": "It gave a strong and cheap blue.",
+  "part.w13": "The color comes from a plant and is fixed to a white powder.",
+  "part.w14": "It gives white and has mostly taken the place of poisonous lead white.",
+  "part.w15": "It is a green stone.",
+  "part.w16": "The grains give the yellow.",
+  "part.w17": "The paint lies on it.",
+  "part.w18": "Canvas is light and can be rolled.",
+  "part.w19": "It takes in the wet color.",
+  "part.w20": "It moves the paint and leaves broad marks.",
+  "part.w21": "It keeps the paint fresh and easy to carry.",
+  "part.w22": "It steadies the hand and leaves no color.",
+  "part.w23": "It carries the watercolor.",
+  "part.w24": "It is what the paint is laid on.",
+  "part.w25": "This is called glazing.",
+  "part.w26": "This is called hatching.",
+  "part.w27": "This is called impasto.",
+  "part.w28": "This is called wet into wet.",
+  "part.w29": "In ink and watercolor bare paper is the white.",
+  "part.w30": "It gives a broken, dusty line.",
+  "part.w31": "This is the ideal in much ink painting.",
+  "part.w32": "Some painters of the 20th century worked like this.",
+  "detect.i1": "What do you conclude?",
+  "detect.i1.why": "It was painted in 1706 or later. How much later, the blue does not tell.",
+  "detect.i2": "What is likely?",
+  "detect.i2.why": "Look where the sign sits, not only whether it is there.",
+  "detect.i3": "What does this prove about its age?",
+  "detect.i3.why": "Old colors can still be bought today. A fitting sign is no proof.",
+  "detect.i4": "What does the first layer tell?",
+  "detect.i4.why": "A layer on top cannot be older than the one below.",
+  "detect.i5": "Which sentence is careful?",
+  "detect.i5.why": "Many painters had tubes and painted in the old way. A tool opens a door and does not push anyone through.",
+  "detect.i6": "What does this disprove?",
+  "detect.i6.why": "It was harder, yet people did it.",
+  "detect.i7": "Which sentence falls?",
+  "detect.i7.why": "He is still a master of it. But not the first.",
+  "detect.i8": "What does this do to “Lifelike faces began in the Renaissance”?",
+  "detect.i8.why": "They are more than a thousand years older.",
+  "detect.i9": "What does this show?",
+  "detect.i9.why": "The blue came from outside. What was done with it did not.",
+  "detect.i10": "Why was that written down?",
+  "detect.i10.why": "The color itself was an honor and a sign of wealth. The contract kept a cheaper blue out.",
+  "detect.i11": "What could change after that?",
+  "detect.i11.why": "What everybody can buy no longer shows wealth.",
+  "detect.i12": "Which wish fits oil better?",
+  "detect.i12.why": "Slow is a fault for one wish and a gift for another.",
+  "detect.i13": "For whom is this a drawback?",
+  "detect.i13.why": "Newer paint is better for some things and worse for others.",
+  "detect.i14": "What is the better sentence?",
+  "detect.i14.why": "Soft tones and depth were wanted. Icons want something else.",
+  "detect.i15": "How does this shape the training?",
+  "detect.i15.why": "The habit of planning the stroke is part of the art.",
+  "detect.i16": "What reason did many of them give?",
+  "detect.i16.why": "The material was chosen, not forced.",
+  "detect.i17": "What does this suggest?",
+  "detect.i17.why": "Changes speak for an inventor. But a copyist can make changes too, so it is a sign and not a proof.",
+  "detect.i18": "What is right?",
+  "detect.i18.why": "You cannot paint on a board from a tree that is still standing.",
+  "detect.i19": "What is the mistake?",
+  "detect.i19.why": "His pupils had the same paints in the same workshop.",
+  "detect.i20": "How many days pass before the fifth can be laid on?",
+  "detect.i20.why": "Four layers must dry first: 4 × 3 = 12.",
+  "detect.i21": "How much green is on the canvas?",
+  "detect.i21.why": "3 × 40 = 120. A third is 40, so 80 are left.",
+  "detect.i22": "What does the house show?",
+  "detect.i22.why": "With the same paint both were possible.",
+  "detect.i23": "Why is it not used by beginners today?",
+  "detect.i23.why": "It harmed those who made it and those who ground it. Safer whites have taken its place.",
+  "detect.i24": "What should a book about “the good old colors” add?",
+  "detect.i24.why": "Some reds, yellows, greens and whites were poisonous.",
+  "detect.i25": "What is wrong?",
+  "detect.i25.why": "1841 − 1434 = 407.",
+  "detect.i26": "Which reason fits?",
+  "detect.i26.why": "Material, climate and trade worked together.",
+  "detect.i27": "What helped later painters who wanted to pour?",
+  "detect.i27.why": "Acrylic paint can lie on raw canvas directly and does not harm it.",
+  "detect.i28": "What takes the place of the pigment?",
+  "detect.i28.why": "The dots of the screen send colored light. A print of the picture needs ink again.",
+  "detect.i29": "Why?",
+  "detect.i29.why": "Plant colors above all lose strength. So the picture is shown for a short time only.",
+  "detect.i30": "What should be written there instead?",
+  "detect.i30.why": "New ways are added. The old ones are still used by those who want what they can do."
+ }
+}

@@ -1,0 +1,762 @@
+{
+ "topic": "flooring-selection-maintenance-and-care",
+ "learner": "self",
+ "understand": {
+  "room": "a floor is chosen for what happens in the room: water, grit, weight, heat",
+  "trade": "every material wins at one thing and loses at another; there is no best floor",
+  "sum": "area of the room, plus waste for cuts, divided by what a box holds, rounded up to whole boxes",
+  "old": "before a new floor goes in, ask what lies below: old tiles, their glue and sheet backing may hold asbestos",
+  "who": "you compare, measure and work out; removing, cutting and laying belong to grown-ups or a floor layer"
+ },
+ "can": {
+  "stress": {
+   "claim": "recognize",
+   "does": "names what puts the most strain on the floor of a room"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "checks a choice or an order for flooring and finds the weak point"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "works out a percentage, such as the waste"
+  },
+  "choice": {
+   "claim": "transfer",
+   "does": "chooses a floor for a described room and works out the boxes"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-strains-this-floor",
+   "can": "stress",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "room",
+    "groups": {
+     "u": "water",
+     "i": "grit and scraping",
+     "v": "weight or heat in one place"
+    },
+    "items": [
+     {
+      "t": "A bathroom where three children splash every evening.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A laundry corner where the hose has come off twice.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A dog shakes itself dry by the back door every rainy day.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A basement whose concrete is damp in spring.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A swimmer hangs wet towels over a chair in the hall.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A greenhouse room where fifty pots are watered.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The kitchen floor in front of the sink.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A shower without a door in a small apartment.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "An entrance where snow melts off boots.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The space under an aquarium that is refilled by bucket.",
+      "g": "u",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The first two steps inside a house at the beach, dry but sandy.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A school hall crossed by 400 pairs of shoes a day.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Under a rolling desk chair, crumbs of sand move back and forth all day.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A hallway from the garden to the kitchen, dry but dusty.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A big dog starts and brakes on the way to the window.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A workshop corner where metal filings fall.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A dance room where shoes turn on the spot.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "Chairs with bare wooden legs are pushed back at every meal.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A bicycle is rolled in from a gravel path.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A gym locker aisle where cleats are worn.",
+      "g": "i",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "v": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A piano stands on three small wheels for ten years.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A full bookcase rests on four narrow feet.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A wood stove throws a hot glow on the boards in front of it.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A full refrigerator presses on four little wheels all year.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A glass door lets the noon sun bake one square of the floor all summer.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A safe weighs as much as four people and stands on a corner bracket.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Someone sets down a pot straight from the oven.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A weight bench has thin steel feet, and heavy weights are used.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A pool table stands on legs as thin as a wrist.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A small heater blows at the same plank all evening.",
+      "g": "v",
+      "e": {
+       "u": "mixes-up-near-ones",
+       "i": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-the-choice",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "pick",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A room is 12 by 15 feet. Ten percent goes to waste.",
+      "a": "198 square feet",
+      "no": {
+       "180 square feet": "wrong-number",
+       "190 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "198 square feet are needed. One box holds 20 square feet.",
+      "a": "10 boxes",
+      "no": {
+       "9 boxes": "wrong-number",
+       "9.9 boxes": "wrong-number"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Boards laid at a slant need more waste.",
+      "a": "Each row ends in slanted cuts",
+      "no": {
+       "Slanted boards are longer than straight ones": "does-not-know-it-yet",
+       "The floor gets larger": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A room is L-shaped: 10 by 12 feet, and a nook of 4 by 5 feet beside it.",
+      "a": "140 square feet",
+      "no": {
+       "240 square feet": "wrong-number",
+       "31 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Laminate for a bathroom, “because it looks like wood and is cheap”.",
+      "a": "Water at the seams",
+      "no": {
+       "The color of the towels": "goes-by-the-look",
+       "The height of the mirror": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Real wood for a damp basement.",
+      "a": "It swells and moves",
+      "no": {
+       "It turns to stone": "does-not-know-it-yet",
+       "It dries out the basement": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Vinyl right beside a wood stove.",
+      "a": "Heat",
+      "no": {
+       "Footsteps": "mixes-up-near-ones",
+       "Dust": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Carpet in front of the kitchen sink.",
+      "a": "It stays wet and holds dirt",
+      "no": {
+       "It is too quiet": "does-not-know-it-yet",
+       "It is too light in weight and slides": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A family orders exactly the area of the room, not one board more.",
+      "a": "At the last row",
+      "no": {
+       "At the first row": "mixes-up-near-ones",
+       "On the day of payment": "goes-by-price"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A year later one plank is damaged. The model is no longer made.",
+      "a": "One spare box in the closet",
+      "no": {
+       "A darker rug": "treats-the-sign",
+       "A second warranty card": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Under the kitchen floor lie small tiles from 1961. A cousin wants to scrape them off.",
+      "a": "Test first, then ask what is allowed",
+      "no": {
+       "Scrape wet, then test": "stays-in-danger",
+       "Break one to look at the layers inside": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Floor A: 3 dollars a square foot, lasts 10 years. Floor B: 6 dollars, lasts 30 years.",
+      "a": "Floor B",
+      "no": {
+       "Floor A": "goes-by-price",
+       "Both cost the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "“Tile is the best floor.”",
+      "a": "For someone who sits and plays on it in winter",
+      "no": {
+       "For someone with a mop": "mixes-up-near-ones",
+       "For someone with a wet dog": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A crack runs through one tile in the shower.",
+      "a": "Water gets below",
+      "no": {
+       "The tile may change its color": "goes-by-the-look",
+       "The drain gets smaller": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Grit does nothing on carpet, you cannot even see it.”",
+      "a": "It cuts the fibers at the base",
+      "no": {
+       "It makes the carpet softer": "old-rule",
+       "It holds the carpet down": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two samples look the same in the store.",
+      "a": "Water, a scratch, and light on a sample",
+      "no": {
+       "The smell of the box": "goes-by-the-look",
+       "The number of colors on the label": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A floor of 200 square feet, 15 percent waste for a slanted pattern.",
+      "a": "230 square feet",
+      "no": {
+       "215 square feet": "wrong-number",
+       "300 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A person uses a wheelchair and wants to roll easily.",
+      "a": "Thick, soft carpet",
+      "no": {
+       "Smooth tile without steps": "mixes-up-near-ones",
+       "Firm vinyl": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The estimate says: “Laying 4 dollars a square foot.” Nothing about the old floor.",
+      "a": "Who takes it out, and what does that cost?",
+      "no": {
+       "Who chooses the music?": "goes-by-the-look",
+       "Which month is the cheapest?": "goes-by-price"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A plank box says: “Leave closed in the room for 48 hours.”",
+      "a": "The boards get used to the room",
+      "no": {
+       "The glue in the box dries": "does-not-know-it-yet",
+       "The price may fall": "goes-by-price"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You measure 12 feet and 6 inches.",
+      "a": "12.5",
+      "no": {
+       "12.6": "wrong-number",
+       "126": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Carton 1 is lot A, carton 2 is lot B.",
+      "a": "A slight change in color",
+      "no": {
+       "A gap in the middle": "mixes-up-near-ones",
+       "Two kinds of sound": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A renter wants a new floor in the hall.",
+      "a": "The landlord's written yes",
+      "no": {
+       "The nicest sample": "goes-by-the-look",
+       "The lowest price": "goes-by-price"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The room is 11 by 13 feet. Someone rounds to 10 by 10 “to make it easy”.",
+      "a": "43 square feet",
+      "no": {
+       "3 square feet": "wrong-number",
+       "24 square feet": "wrong-number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-of-the-floor",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "percent",
+   "items": 8,
+   "params": {
+    "forms": [
+     "part"
+    ]
+   }
+  },
+  {
+   "id": "choose-a-floor",
+   "can": "choice",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a bathroom, 6 by 8 feet, splashed daily; boxes hold 10 square feet; 10 percent waste",
+      "k": "water decides: tile or vinyl. 48 square feet, plus 4.8 is 52.8: 6 boxes"
+     },
+     {
+      "r": "a bedroom, 11 by 12 feet, dry, bare feet; boxes hold 20 square feet; 10 percent waste",
+      "k": "many floors fit; warmth and quiet decide. 132 square feet, plus 13.2 is 145.2: 8 boxes"
+     },
+     {
+      "r": "an entrance, 6 by 9 feet, sand and snow; boxes hold 12 square feet; 15 percent waste for a slanted pattern",
+      "k": "grit and water: tile with a rough surface, or tough vinyl, and a mat. 54 square feet, plus 8.1 is 62.1: 6 boxes"
+     },
+     {
+      "r": "a home office, 10 by 14 feet, a rolling chair, sun at noon; boxes hold 24 square feet; 10 percent waste",
+      "k": "rubbing and heat: a hard floor with a chair mat; ask the maker about sun. 140 square feet, plus 14 is 154: 7 boxes"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler, a calculator if you like",
+   "setup": "the room: {r}",
+   "ask": "name the strain that counts most | choose two floors that could work, and write one strong and one weak point for each | decide, in one sentence with “because” | work out area, waste and boxes, and round up | compare: {k} | change one fact about the room so that the other floor wins",
+   "watch": [
+    {
+     "see": "If your sum ends in a part of a box",
+     "means": "Stores sell whole boxes.",
+     "next": "Round up, also when the part is small."
+    },
+    {
+     "see": "If your two floors have no weak point",
+     "means": "Each material has one.",
+     "next": "Think of water, heat, weight and cold feet."
+    },
+    {
+     "see": "If you added 10 instead of 10 percent",
+     "means": "Ten percent changes with the room.",
+     "next": "Take a tenth of the area."
+    },
+    {
+     "see": "If the changed fact did not change your choice",
+     "means": "It was not about the strain that counts.",
+     "next": "Change the water, the load or the feet."
+    }
+   ],
+   "safety": "paper only: no floor is lifted, cut or scraped | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample."
+  }
+ ],
+ "left_out": {
+  "telling floors apart and cleaning them": "floor-types-and-maintenance",
+  "wood in detail": "hardwood-floor-care-and-refinishing",
+  "taking out an old floor": "a professional, after a test"
+ },
+ "lines": {
+  "room": "A room and its use. What strains the floor most?",
+  "room.u": "liquid stands there or comes often",
+  "room.i": "hard grains or feet rub the surface",
+  "room.v": "a small spot has to carry much or gets hot",
+  "room.w1": "puddles reach edges and seams",
+  "room.w2": "a flood finds every gap",
+  "room.w3": "the drops fall on the same boards each time",
+  "room.w4": "moisture rises from below",
+  "room.w5": "they drip in one place for hours",
+  "room.w6": "some of the water always runs past",
+  "room.w7": "it is splashed at every meal",
+  "room.w8": "the whole floor gets wet",
+  "room.w9": "each winter day leaves puddles",
+  "room.w10": "spills are part of the job",
+  "room.w11": "sand grains scratch like sandpaper",
+  "room.w12": "many soles carry many small stones",
+  "room.w13": "the wheels rub in one track",
+  "room.w14": "dust and soil are ground in with each step",
+  "room.w15": "claws scrape in one track",
+  "room.w16": "sharp chips are pushed over the floor",
+  "room.w17": "turning rubs harder than walking",
+  "room.w18": "each push drags a grain or an edge",
+  "room.w19": "small stones stick in the tires",
+  "room.w20": "hard studs scrape and scratch",
+  "room.w21": "a large load presses on three tiny spots",
+  "room.w22": "the load is not spread out",
+  "room.w23": "heat dries or softens the floor there",
+  "room.w24": "small wheels carry a great load",
+  "room.w25": "the floor there gets much hotter than the rest",
+  "room.w26": "one corner carries nearly all of it",
+  "room.w27": "the hot metal touches one round spot",
+  "room.w28": "the push goes through very small feet",
+  "room.w29": "the slate plate is heavy, and the legs are few",
+  "room.w30": "the plank gets hot and the others do not",
+  "pick.i1": "How much flooring is needed?",
+  "pick.i1.why": "12 times 15 is 180, and 10 percent of 180 is 18",
+  "pick.i2": "How many boxes?",
+  "pick.i2.why": "9 boxes hold only 180, and nobody sells nine tenths of a box",
+  "pick.i3": "Why?",
+  "pick.i3.why": "the cut corners can seldom be used again",
+  "pick.i4": "What is the area?",
+  "pick.i4.why": "120 and 20 make 140",
+  "pick.i5": "What does the choice leave out?",
+  "pick.i5.why": "the core of pressed fiber swells; some makers allow damp rooms, so read the label",
+  "pick.i6": "What will happen over the year?",
+  "pick.i6.why": "moisture rises from the concrete into the wood",
+  "pick.i7": "What does the maker's sheet warn of?",
+  "pick.i7.why": "heat softens or bends plastic; the area in front of a stove needs something that cannot burn",
+  "pick.i8": "What speaks against it?",
+  "pick.i8.why": "the pile soaks up each splash",
+  "pick.i9": "When will they be sorry?",
+  "pick.i9.why": "the cuts at the walls use up more than expected",
+  "pick.i10": "What would have helped?",
+  "pick.i10.why": "colors and patterns change from batch to batch",
+  "pick.i11": "What is the right order?",
+  "pick.i11.why": "old tiles and their glue may hold asbestos; often a trained worker covers them instead",
+  "pick.i12": "Which one costs less per year?",
+  "pick.i12.why": "3 dollars over 10 years is 30 cents a year. 6 dollars over 30 years is 20 cents",
+  "pick.i13": "For whom is that not true?",
+  "pick.i13.why": "tile is cold and hard, and cups break on it",
+  "pick.i14": "Why does it matter soon?",
+  "pick.i14.why": "the crack leads water past the glaze",
+  "pick.i15": "What does it do down there?",
+  "pick.i15.why": "each step rubs the grains against the yarn",
+  "pick.i16": "What should the family test at home?",
+  "pick.i16.why": "the rooms at home are the real test",
+  "pick.i17": "How much is that in all?",
+  "pick.i17.why": "15 percent of 200 is 30",
+  "pick.i18": "Which floor makes it hard?",
+  "pick.i18.why": "wheels sink in and need more push",
+  "pick.i19": "What do you ask?",
+  "pick.i19.why": "taking out and the waste can cost as much as laying",
+  "pick.i20": "Why?",
+  "pick.i20.why": "boards change size with warmth and damp; better before they are laid than after",
+  "pick.i21": "What do you type into the calculator?",
+  "pick.i21.why": "6 inches are half a foot",
+  "pick.i22": "What can you see on the floor?",
+  "pick.i22.why": "each batch is dyed or printed a little differently",
+  "pick.i23": "What comes first?",
+  "pick.i23.why": "the floor belongs to the building",
+  "pick.i24": "How much is lost?",
+  "pick.i24.why": "143 minus 100 is 43"
+ },
+ "sources": [
+  "https://www.woodfloorbusiness.com/installation/techniques/article/15658403/basic-math-for-wood-flooring-prosyou-can-do-it (search hit, not opened)",
+  "https://dgfloors.com/how-to-calculate-flooring/ (summary only: waste 5 to 10 percent straight, more for slanted patterns; round up to whole boxes)",
+  "https://www.epa.gov/asbestos/learn-about-asbestos (from SAFETY-FACTS.md)",
+  "prices, life spans and box sizes are made up for the sums"
+ ]
+}

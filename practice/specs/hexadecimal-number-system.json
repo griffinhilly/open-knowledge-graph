@@ -1,0 +1,1561 @@
+{
+ "topic": "hexadecimal-number-system",
+ "learner": "self",
+ "understand": {
+  "digits": "sixteen digits: 0 to 9, then A = 10, B = 11, C = 12, D = 13, E = 14, F = 15",
+  "place": "the places are worth 1, 16, 256: 2F = 2 × 16 + 15 = 47",
+  "four": "one hex digit is exactly four bits, because 2 × 2 × 2 × 2 = 16; so each digit is translated alone",
+  "group": "group the bits by four from the right end; fill the left group with zeros",
+  "use": "people write hex because it is short and keeps the bits visible; the machine still works in bits",
+  "sign": "0x in front tells the reader: this is hex; 0x10 is sixteen"
+ },
+ "can": {
+  "share": {
+   "claim": "produce",
+   "does": "splits a number into sixteens and ones"
+  },
+  "four": {
+   "claim": "recognize",
+   "does": "translates between one hex digit and four bits"
+  },
+  "value": {
+   "claim": "produce",
+   "does": "changes between hex and decimal"
+  },
+  "rules": {
+   "claim": "transfer",
+   "does": "uses hex for bytes, colors and counting on, and tells which rule holds"
+  },
+  "color": {
+   "claim": "transfer",
+   "does": "mixes and reads color codes"
+  },
+  "explain": {
+   "claim": "explain",
+   "does": "finds and explains the mistake in somebody’s conversion"
+  }
+ },
+ "errors": {
+  "reads-the-letters-wrong": {
+   "looks": "takes a letter for its neighbor",
+   "suggests": "may count from A = 11",
+   "next": "write A 10, B 11, C 12, D 13, E 14, F 15 on the edge of the page"
+  },
+  "uses-tens-instead-of-sixteens": {
+   "looks": "counts the left digit as tens",
+   "suggests": "the old place value comes back by habit",
+   "next": "the second place is worth 16"
+  },
+  "swaps-the-digits": {
+   "looks": "puts the ones first",
+   "suggests": "may write the digits in the order found",
+   "next": "sixteens at the left, ones at the right"
+  },
+  "adds-the-digits": {
+   "looks": "adds the two digits",
+   "suggests": "the places are forgotten",
+   "next": "say: so many sixteens and so many ones"
+  },
+  "slips-by-one-bit": {
+   "looks": "one bit is wrong",
+   "suggests": "a place among 8, 4, 2, 1 was mixed up",
+   "next": "add up 8, 4, 2, 1 again"
+  },
+  "groups-from-the-left": {
+   "looks": "groups the bits from the left end",
+   "suggests": "the short group is put in the wrong place",
+   "next": "start at the right end, fill up at the left"
+  },
+  "mixes-up-the-rule": {
+   "looks": "uses a rule that belongs to another case",
+   "suggests": "the rule may have been learned without its reason",
+   "next": "test it on 10, which is sixteen"
+  },
+  "gives-the-share": {
+   "looks": "gives how many sixteens fit, not what is left",
+   "suggests": "the two answers of a division were swapped",
+   "next": "read again: how many each, or how many left?"
+  },
+  "gives-the-rest": {
+   "looks": "gives what is left, not how many sixteens fit",
+   "suggests": "the two answers of a division were swapped",
+   "next": "read again: how many each, or how many left?"
+  },
+  "counts-what-is-missing": {
+   "looks": "gives what is missing to the next sixteen",
+   "suggests": "may have gone one sixteen too far",
+   "next": "the row of sixteens must stay below the number"
+  },
+  "stops-too-early": {
+   "looks": "another sixteen still fits",
+   "suggests": "may have stopped too soon",
+   "next": "what is left must be less than 16"
+  },
+  "rounds-up": {
+   "looks": "takes one sixteen too many",
+   "suggests": "may have rounded",
+   "next": "the sixteens must fit into the number"
+  },
+  "thinks-the-machine-counts-in-hex": {
+   "looks": "says the machine works in hex",
+   "suggests": "hex is on the screen, so it seems to be inside too",
+   "next": "hex is only a short way to write the bits"
+  }
+ },
+ "tasks": [
+  {
+   "id": "how-many-sixteens",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "leftOver",
+   "items": 8,
+   "params": {
+    "size": [
+     16,
+     16
+    ],
+    "each": [
+     1,
+     15
+    ],
+    "asks": [
+     "each",
+     "left"
+    ]
+   }
+  },
+  {
+   "id": "four-bits-one-digit",
+   "can": "four",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "four",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A",
+      "a": "1010",
+      "no": {
+       "1011": "slips-by-one-bit",
+       "0101": "swaps-the-digits",
+       "1110": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "B",
+      "a": "1011",
+      "no": {
+       "1010": "slips-by-one-bit",
+       "1100": "reads-the-letters-wrong",
+       "1101": "swaps-the-digits"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "C",
+      "a": "1100",
+      "no": {
+       "1101": "slips-by-one-bit",
+       "0011": "swaps-the-digits",
+       "1000": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "D",
+      "a": "1101",
+      "no": {
+       "1100": "slips-by-one-bit",
+       "1110": "reads-the-letters-wrong",
+       "1011": "swaps-the-digits"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "E",
+      "a": "1110",
+      "no": {
+       "1111": "slips-by-one-bit",
+       "0111": "swaps-the-digits",
+       "1010": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "F",
+      "a": "1111",
+      "no": {
+       "1110": "slips-by-one-bit",
+       "1011": "slips-by-one-bit",
+       "1101": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "9",
+      "a": "1001",
+      "no": {
+       "1000": "slips-by-one-bit",
+       "1010": "slips-by-one-bit",
+       "1101": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "7",
+      "a": "0111",
+      "no": {
+       "0110": "slips-by-one-bit",
+       "1000": "slips-by-one-bit",
+       "1110": "swaps-the-digits"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "5",
+      "a": "0101",
+      "no": {
+       "0100": "slips-by-one-bit",
+       "0110": "slips-by-one-bit",
+       "1010": "swaps-the-digits"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "3",
+      "a": "0011",
+      "no": {
+       "0010": "slips-by-one-bit",
+       "0100": "slips-by-one-bit",
+       "1100": "swaps-the-digits"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "8",
+      "a": "1000",
+      "no": {
+       "1001": "slips-by-one-bit",
+       "0001": "swaps-the-digits",
+       "1100": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "6",
+      "a": "0110",
+      "no": {
+       "0111": "slips-by-one-bit",
+       "0010": "slips-by-one-bit",
+       "0100": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "1110 0010",
+      "a": "E2",
+      "no": {
+       "2E": "swaps-the-digits",
+       "E3": "reads-the-letters-wrong",
+       "C2": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "1010 0110",
+      "a": "A6",
+      "no": {
+       "6A": "swaps-the-digits",
+       "A7": "reads-the-letters-wrong",
+       "86": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1101 0011",
+      "a": "D3",
+      "no": {
+       "3D": "swaps-the-digits",
+       "D4": "reads-the-letters-wrong",
+       "F3": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1100 1111",
+      "a": "CF",
+      "no": {
+       "FC": "swaps-the-digits",
+       "CE": "reads-the-letters-wrong",
+       "EF": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "1011 1111",
+      "a": "BF",
+      "no": {
+       "FB": "swaps-the-digits",
+       "BE": "reads-the-letters-wrong",
+       "9F": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1110 1010",
+      "a": "EA",
+      "no": {
+       "AE": "swaps-the-digits",
+       "EB": "reads-the-letters-wrong",
+       "CA": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1010 0100",
+      "a": "A4",
+      "no": {
+       "4A": "swaps-the-digits",
+       "A5": "reads-the-letters-wrong",
+       "84": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "0100 1101",
+      "a": "4D",
+      "no": {
+       "D4": "swaps-the-digits",
+       "4E": "reads-the-letters-wrong",
+       "6D": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "0010 1101",
+      "a": "2D",
+      "no": {
+       "D2": "swaps-the-digits",
+       "2E": "reads-the-letters-wrong",
+       "2F": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1110 1000",
+      "a": "E8",
+      "no": {
+       "8E": "swaps-the-digits",
+       "E9": "reads-the-letters-wrong",
+       "C8": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1000 1100",
+      "a": "8C",
+      "no": {
+       "C8": "swaps-the-digits",
+       "8D": "reads-the-letters-wrong",
+       "AC": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "1110 1011",
+      "a": "EB",
+      "no": {
+       "BE": "swaps-the-digits",
+       "EC": "reads-the-letters-wrong",
+       "CB": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1100 1011",
+      "a": "CB",
+      "no": {
+       "BC": "swaps-the-digits",
+       "CC": "reads-the-letters-wrong",
+       "EB": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "1010 0001",
+      "a": "A1",
+      "no": {
+       "1A": "swaps-the-digits",
+       "A2": "reads-the-letters-wrong",
+       "81": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "101100",
+      "a": "2C",
+      "no": {
+       "B0": "groups-from-the-left",
+       "C2": "swaps-the-digits",
+       "2E": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "110101",
+      "a": "35",
+      "no": {
+       "D1": "groups-from-the-left",
+       "53": "swaps-the-digits",
+       "37": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1011110",
+      "a": "5E",
+      "no": {
+       "B6": "groups-from-the-left",
+       "E5": "swaps-the-digits",
+       "5C": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "100111",
+      "a": "27",
+      "no": {
+       "93": "groups-from-the-left",
+       "72": "swaps-the-digits",
+       "25": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "11110",
+      "a": "1E",
+      "no": {
+       "F0": "groups-from-the-left",
+       "E1": "swaps-the-digits",
+       "1C": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "1101011",
+      "a": "6B",
+      "no": {
+       "D3": "groups-from-the-left",
+       "B6": "swaps-the-digits",
+       "69": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "111010",
+      "a": "3A",
+      "no": {
+       "E2": "groups-from-the-left",
+       "A3": "swaps-the-digits",
+       "38": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "1010011",
+      "a": "53",
+      "no": {
+       "A3": "groups-from-the-left",
+       "35": "swaps-the-digits",
+       "51": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "11011",
+      "a": "1B",
+      "no": {
+       "D1": "groups-from-the-left",
+       "B1": "swaps-the-digits",
+       "19": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "1111100",
+      "a": "7C",
+      "no": {
+       "F4": "groups-from-the-left",
+       "C7": "swaps-the-digits",
+       "7E": "slips-by-one-bit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "sixteens-and-ones",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "value",
+    "items": [
+     {
+      "id": "i1",
+      "show": "F4",
+      "a": "244",
+      "no": {
+       "154": "uses-tens-instead-of-sixteens",
+       "79": "swaps-the-digits",
+       "19": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "148",
+      "a": "94",
+      "no": {
+       "49": "swaps-the-digits",
+       "95": "reads-the-letters-wrong",
+       "93": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "C7",
+      "a": "199",
+      "no": {
+       "127": "uses-tens-instead-of-sixteens",
+       "200": "reads-the-letters-wrong",
+       "215": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "200",
+      "a": "C8",
+      "no": {
+       "C9": "reads-the-letters-wrong",
+       "D8": "reads-the-letters-wrong",
+       "CA": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "ED",
+      "a": "237",
+      "no": {
+       "153": "uses-tens-instead-of-sixteens",
+       "222": "swaps-the-digits",
+       "238": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "197",
+      "a": "C5",
+      "no": {
+       "5C": "swaps-the-digits",
+       "C4": "reads-the-letters-wrong",
+       "B5": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "D4",
+      "a": "212",
+      "no": {
+       "213": "reads-the-letters-wrong",
+       "228": "reads-the-letters-wrong",
+       "214": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "230",
+      "a": "E6",
+      "no": {
+       "6E": "swaps-the-digits",
+       "E7": "reads-the-letters-wrong",
+       "F6": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "C2",
+      "a": "194",
+      "no": {
+       "122": "uses-tens-instead-of-sixteens",
+       "44": "swaps-the-digits",
+       "14": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "219",
+      "a": "DB",
+      "no": {
+       "BD": "swaps-the-digits",
+       "DC": "reads-the-letters-wrong",
+       "DA": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "D7",
+      "a": "215",
+      "no": {
+       "137": "uses-tens-instead-of-sixteens",
+       "125": "swaps-the-digits",
+       "20": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "93",
+      "a": "5D",
+      "no": {
+       "D5": "swaps-the-digits",
+       "5E": "reads-the-letters-wrong",
+       "6D": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "58",
+      "a": "88",
+      "no": {
+       "58": "uses-tens-instead-of-sixteens",
+       "133": "swaps-the-digits",
+       "89": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "157",
+      "a": "9D",
+      "no": {
+       "D9": "swaps-the-digits",
+       "9C": "reads-the-letters-wrong",
+       "8D": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A2",
+      "a": "162",
+      "no": {
+       "102": "uses-tens-instead-of-sixteens",
+       "42": "swaps-the-digits",
+       "163": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "129",
+      "a": "81",
+      "no": {
+       "18": "swaps-the-digits",
+       "82": "reads-the-letters-wrong",
+       "83": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "6A",
+      "a": "106",
+      "no": {
+       "166": "swaps-the-digits",
+       "107": "reads-the-letters-wrong",
+       "122": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "196",
+      "a": "C4",
+      "no": {
+       "4C": "swaps-the-digits",
+       "C5": "reads-the-letters-wrong",
+       "C3": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "7F",
+      "a": "127",
+      "no": {
+       "85": "uses-tens-instead-of-sixteens",
+       "247": "swaps-the-digits",
+       "22": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "169",
+      "a": "A9",
+      "no": {
+       "AA": "reads-the-letters-wrong",
+       "B9": "reads-the-letters-wrong",
+       "AB": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "E1",
+      "a": "225",
+      "no": {
+       "141": "uses-tens-instead-of-sixteens",
+       "30": "swaps-the-digits",
+       "15": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "19",
+      "a": "13",
+      "no": {
+       "31": "swaps-the-digits",
+       "12": "reads-the-letters-wrong",
+       "11": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "3F",
+      "a": "63",
+      "no": {
+       "45": "uses-tens-instead-of-sixteens",
+       "243": "swaps-the-digits",
+       "64": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "108",
+      "a": "6C",
+      "no": {
+       "C6": "swaps-the-digits",
+       "6D": "reads-the-letters-wrong",
+       "6B": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "4B",
+      "a": "75",
+      "no": {
+       "51": "uses-tens-instead-of-sixteens",
+       "180": "swaps-the-digits",
+       "15": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "107",
+      "a": "6B",
+      "no": {
+       "B6": "swaps-the-digits",
+       "6A": "reads-the-letters-wrong",
+       "5B": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "83",
+      "a": "131",
+      "no": {
+       "132": "reads-the-letters-wrong",
+       "147": "reads-the-letters-wrong",
+       "133": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "59",
+      "a": "3B",
+      "no": {
+       "B3": "swaps-the-digits",
+       "3C": "reads-the-letters-wrong",
+       "4B": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "2B",
+      "a": "43",
+      "no": {
+       "31": "uses-tens-instead-of-sixteens",
+       "178": "swaps-the-digits",
+       "13": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "178",
+      "a": "B2",
+      "no": {
+       "2B": "swaps-the-digits",
+       "B1": "reads-the-letters-wrong",
+       "A2": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "43",
+      "a": "67",
+      "no": {
+       "43": "uses-tens-instead-of-sixteens",
+       "52": "swaps-the-digits",
+       "7": "adds-the-digits"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "40",
+      "a": "28",
+      "no": {
+       "82": "swaps-the-digits",
+       "29": "reads-the-letters-wrong",
+       "27": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "A8",
+      "a": "168",
+      "no": {
+       "108": "uses-tens-instead-of-sixteens",
+       "169": "reads-the-letters-wrong",
+       "184": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "105",
+      "a": "69",
+      "no": {
+       "96": "swaps-the-digits",
+       "68": "reads-the-letters-wrong",
+       "59": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "F9",
+      "a": "249",
+      "no": {
+       "159": "uses-tens-instead-of-sixteens",
+       "24": "adds-the-digits",
+       "250": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "126",
+      "a": "7E",
+      "no": {
+       "E7": "swaps-the-digits",
+       "7F": "reads-the-letters-wrong",
+       "8E": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "97",
+      "a": "151",
+      "no": {
+       "152": "reads-the-letters-wrong",
+       "167": "reads-the-letters-wrong",
+       "153": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "47",
+      "a": "2F",
+      "no": {
+       "2E": "reads-the-letters-wrong",
+       "1F": "reads-the-letters-wrong",
+       "2D": "slips-by-one-bit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hex-at-work",
+   "can": "rules",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rules",
+    "items": [
+     {
+      "id": "i1",
+      "show": "19 + 1",
+      "a": "1A",
+      "no": {
+       "1B": "mixes-up-the-rule",
+       "20": "uses-tens-instead-of-sixteens",
+       "110": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1F + 1",
+      "a": "20",
+      "no": {
+       "21": "mixes-up-the-rule",
+       "1G": "uses-tens-instead-of-sixteens",
+       "30": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "9F + 1",
+      "a": "A0",
+      "no": {
+       "A1": "mixes-up-the-rule",
+       "100": "uses-tens-instead-of-sixteens",
+       "910": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "FF + 1",
+      "a": "100",
+      "no": {
+       "101": "mixes-up-the-rule",
+       "256": "uses-tens-instead-of-sixteens",
+       "FG": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "#D01020\ntwo hex digits each for red, green, blue",
+      "a": "red",
+      "no": {
+       "green": "mixes-up-the-rule",
+       "blue": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "#10C030\ntwo hex digits each for red, green, blue",
+      "a": "green",
+      "no": {
+       "red": "mixes-up-the-rule",
+       "blue": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "#2030E0\ntwo hex digits each for red, green, blue",
+      "a": "blue",
+      "no": {
+       "red": "mixes-up-the-rule",
+       "green": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "#0F9A08\ntwo hex digits each for red, green, blue",
+      "a": "green",
+      "no": {
+       "red": "mixes-up-the-rule",
+       "blue": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "a hex number with 2 digits, zeros at the left included",
+      "a": "8",
+      "no": {
+       "4": "mixes-up-the-rule",
+       "32": "mixes-up-the-rule",
+       "7": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "a hex number with 4 digits, zeros at the left included",
+      "a": "16",
+      "no": {
+       "8": "mixes-up-the-rule",
+       "64": "mixes-up-the-rule",
+       "15": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "a hex number with 8 digits, zeros at the left included",
+      "a": "32",
+      "no": {
+       "16": "mixes-up-the-rule",
+       "128": "mixes-up-the-rule",
+       "31": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "a hex number with 3 digits, zeros at the left included",
+      "a": "12",
+      "no": {
+       "6": "mixes-up-the-rule",
+       "48": "mixes-up-the-rule",
+       "11": "slips-by-one-bit"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "3E, G4, 90, FF",
+      "a": "G4",
+      "no": {
+       "3E": "mixes-up-the-rule",
+       "90": "mixes-up-the-rule",
+       "FF": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "BAD, 7B, 1H, C0",
+      "a": "1H",
+      "no": {
+       "BAD": "mixes-up-the-rule",
+       "7B": "mixes-up-the-rule",
+       "C0": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "AB, 12, F0, 5Z",
+      "a": "5Z",
+      "no": {
+       "AB": "mixes-up-the-rule",
+       "12": "mixes-up-the-rule",
+       "F0": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "J7, ED, 99, 0A",
+      "a": "J7",
+      "no": {
+       "ED": "mixes-up-the-rule",
+       "99": "mixes-up-the-rule",
+       "0A": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "0x10 in a program",
+      "a": "sixteen",
+      "no": {
+       "ten": "uses-tens-instead-of-sixteens",
+       "one": "adds-the-digits",
+       "thirty-two": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "0x20 in a program",
+      "a": "thirty-two",
+      "no": {
+       "twenty": "uses-tens-instead-of-sixteens",
+       "two": "adds-the-digits",
+       "sixteen": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "0x30 in a program",
+      "a": "forty-eight",
+      "no": {
+       "thirty": "uses-tens-instead-of-sixteens",
+       "three": "adds-the-digits",
+       "thirty-six": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "0x12 in a program",
+      "a": "eighteen",
+      "no": {
+       "twelve": "uses-tens-instead-of-sixteens",
+       "three": "adds-the-digits",
+       "twenty-four": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "3F and 40, both in hex",
+      "a": "40: its left digit is larger",
+      "no": {
+       "3F: letters beat digits": "reads-the-letters-wrong",
+       "neither: letters have no size": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A1 and 9F, both in hex",
+      "a": "A1: its left digit is larger",
+      "no": {
+       "9F: letters beat digits": "reads-the-letters-wrong",
+       "neither: letters have no size": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "C and 10, both in hex",
+      "a": "10: more digits",
+      "no": {
+       "C: letters beat digits": "reads-the-letters-wrong",
+       "neither: letters have no size": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "F1 and EF, both in hex",
+      "a": "F1: its left digit is larger",
+      "no": {
+       "EF: letters beat digits": "reads-the-letters-wrong",
+       "neither: letters have no size": "reads-the-letters-wrong"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A memory screen shows B7.",
+      "a": "as the bits 1011 0111",
+      "no": {
+       "as the letters or digits B7": "thinks-the-machine-counts-in-hex",
+       "as the decimal number 183": "thinks-the-machine-counts-in-hex"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A program prints FF for a full byte.",
+      "a": "as the bits 1111 1111",
+      "no": {
+       "as the letters or digits FF": "thinks-the-machine-counts-in-hex",
+       "as the decimal number 255": "thinks-the-machine-counts-in-hex"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A color is stored as 80 in hex.",
+      "a": "as the bits 1000 0000",
+      "no": {
+       "as the letters or digits 80": "thinks-the-machine-counts-in-hex",
+       "as the decimal number 128": "thinks-the-machine-counts-in-hex"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A sensor value is listed as 0x3C.",
+      "a": "as the bits 0011 1100",
+      "no": {
+       "as the letters or digits 3C": "thinks-the-machine-counts-in-hex",
+       "as the decimal number 60": "thinks-the-machine-counts-in-hex"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "5 becomes 50",
+      "a": "it is multiplied by sixteen",
+      "no": {
+       "it is multiplied by ten": "uses-tens-instead-of-sixteens",
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "B becomes B0",
+      "a": "it is multiplied by sixteen",
+      "no": {
+       "it is multiplied by ten": "uses-tens-instead-of-sixteens",
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "7 becomes 70",
+      "a": "it is multiplied by sixteen",
+      "no": {
+       "it is multiplied by ten": "uses-tens-instead-of-sixteens",
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "E becomes E0",
+      "a": "it is multiplied by sixteen",
+      "no": {
+       "it is multiplied by ten": "uses-tens-instead-of-sixteens",
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-color-in-six-digits",
+   "can": "color",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "FF8800",
+      "m": "red full, green about half, blue none: orange",
+      "v": "255, 136, 0"
+     },
+     {
+      "c": "4B0082",
+      "m": "some red, no green, more blue: a dark violet",
+      "v": "75, 0, 130"
+     },
+     {
+      "c": "00A0A0",
+      "m": "no red, green and blue equal: blue-green",
+      "v": "0, 160, 160"
+     },
+     {
+      "c": "FFD700",
+      "m": "red full, much green, blue none: a golden yellow",
+      "v": "255, 215, 0"
+     }
+    ]
+   },
+   "materials": "paper and pencil; colored pencils if you have them",
+   "setup": "screens mix red, green and blue light; a color code gives two hex digits to each; the code: #{c}",
+   "ask": "split it into three pairs | turn each pair into decimal (answer: {v}) | guess the color before you look (answer: {m}) | make it darker without changing its kind: which digits change, and how? | write the codes for black, white and a middle gray, and say what all grays have in common | how many different codes are there? you may leave the answer as a product",
+   "watch": [
+    {
+     "see": "you mix it like paint",
+     "means": "light works in another way: all three at full strength give white",
+     "next": "think of three lamps on one wall"
+    },
+    {
+     "see": "the darker color has another tint",
+     "means": "the three numbers were not lowered in the same proportion",
+     "next": "halve all three"
+    },
+    {
+     "see": "you say: grays have three equal pairs",
+     "means": "that is the rule",
+     "next": "test it on 808080"
+    },
+    {
+     "see": "you find 256 × 256 × 256 codes",
+     "means": "right: 16,777,216",
+     "next": "compare it with 16 multiplied by itself six times"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "mend-the-conversion",
+   "can": "explain",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "3C = 3 × 10 + 12 = 42",
+      "f": "the left place is worth 16, not 10: 3 × 16 + 12 = 60"
+     },
+     {
+      "w": "A5 = 11 × 16 + 5 = 181",
+      "f": "A is 10, not 11: 10 × 16 + 5 = 165"
+     },
+     {
+      "w": "77 in decimal: 77 = 4 × 16 + 13, so 413 in hex",
+      "f": "13 is one digit, D: 4D"
+     },
+     {
+      "w": "110101 = 1101 01 = D1",
+      "f": "group from the right: 11 0101 = 0011 0101 = 35"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody worked like this: {w}",
+   "ask": "find the place where it goes wrong before you work it out yourself | work it out the right way (answer: {f}) | write one sentence to the person: what did they think, and why does it not work? | make a new problem in which the same mistake would show | a partner solves it; or solve it yourself tomorrow",
+   "watch": [
+    {
+     "see": "you only write the right answer",
+     "means": "the person will make the mistake again",
+     "next": "name the thought behind it"
+    },
+    {
+     "see": "your new problem hides the mistake",
+     "means": "for example 05, where tens and sixteens do not matter",
+     "next": "test it: does the wrong way give another answer?"
+    },
+    {
+     "see": "you check by going back",
+     "means": "that is the surest test",
+     "next": "turn the answer into bits as a second check"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "typed answers with fresh hex numbers": "needs a generator (baseConvert); named in the report",
+  "memory dumps and flags": "later topics"
+ },
+ "sources": [
+  "https://experts.illinois.edu/en/publications/how-do-students-misunderstand-number-representations/ (summary only)",
+  "https://www.w3.org/TR/css-color-4/#hex-notation (from memory, not opened)",
+  "all conversions computed by script"
+ ],
+ "lines": {
+  "four.i1": "write this hex digit as four bits",
+  "four.i1.why": "A is 10 = 8 + 2, so the bits are 1010.",
+  "four.i2": "write this hex digit as four bits",
+  "four.i2.why": "B is 11 = 8 + 2 + 1, so the bits are 1011.",
+  "four.i3": "write this hex digit as four bits",
+  "four.i3.why": "C is 12 = 8 + 4, so the bits are 1100.",
+  "four.i4": "write this hex digit as four bits",
+  "four.i4.why": "D is 13 = 8 + 4 + 1, so the bits are 1101.",
+  "four.i5": "write this hex digit as four bits",
+  "four.i5.why": "E is 14 = 8 + 4 + 2, so the bits are 1110.",
+  "four.i6": "write this hex digit as four bits",
+  "four.i6.why": "F is 15 = 8 + 4 + 2 + 1, so the bits are 1111.",
+  "four.i7": "write this hex digit as four bits",
+  "four.i7.why": "9 = 8 + 1, so the bits are 1001.",
+  "four.i8": "write this hex digit as four bits",
+  "four.i8.why": "7 = 4 + 2 + 1, so the bits are 0111.",
+  "four.i9": "write this hex digit as four bits",
+  "four.i9.why": "5 = 4 + 1, so the bits are 0101.",
+  "four.i10": "write this hex digit as four bits",
+  "four.i10.why": "3 = 2 + 1, so the bits are 0011.",
+  "four.i11": "write this hex digit as four bits",
+  "four.i11.why": "The place worth 8 is enough, so the bits are 1000.",
+  "four.i12": "write this hex digit as four bits",
+  "four.i12.why": "6 = 4 + 2, so the bits are 0110.",
+  "four.i13": "write these eight bits as two hex digits",
+  "four.i13.why": "1110 is 14, written E. 0010 is 2.",
+  "four.i14": "write these eight bits as two hex digits",
+  "four.i14.why": "1010 is 10, written A. 0110 is 6.",
+  "four.i15": "write these eight bits as two hex digits",
+  "four.i15.why": "1101 is 13, written D. 0011 is 3.",
+  "four.i16": "write these eight bits as two hex digits",
+  "four.i16.why": "1100 is 12, written C. 1111 is 15, written F.",
+  "four.i17": "write these eight bits as two hex digits",
+  "four.i17.why": "1011 is 11, written B. 1111 is 15, written F.",
+  "four.i18": "write these eight bits as two hex digits",
+  "four.i18.why": "1110 is 14, written E. 1010 is 10, written A.",
+  "four.i19": "write these eight bits as two hex digits",
+  "four.i19.why": "1010 is 10, written A. 0100 is 4.",
+  "four.i20": "write these eight bits as two hex digits",
+  "four.i20.why": "0100 is 4. 1101 is 13, written D.",
+  "four.i21": "write these eight bits as two hex digits",
+  "four.i21.why": "0010 is 2. 1101 is 13, written D.",
+  "four.i22": "write these eight bits as two hex digits",
+  "four.i22.why": "1110 is 14, written E. 1000 is 8.",
+  "four.i23": "write these eight bits as two hex digits",
+  "four.i23.why": "1000 is 8. 1100 is 12, written C.",
+  "four.i24": "write these eight bits as two hex digits",
+  "four.i24.why": "1110 is 14, written E. 1011 is 11, written B.",
+  "four.i25": "write these eight bits as two hex digits",
+  "four.i25.why": "1100 is 12, written C. 1011 is 11, written B.",
+  "four.i26": "write these eight bits as two hex digits",
+  "four.i26.why": "1010 is 10, written A. 0001 is 1.",
+  "four.i27": "group the bits by four from the right; which hex number is it?",
+  "four.i27.why": "0010 1100: that is 2 and C.",
+  "four.i28": "group the bits by four from the right; which hex number is it?",
+  "four.i28.why": "0011 0101: that is 3 and 5.",
+  "four.i29": "group the bits by four from the right; which hex number is it?",
+  "four.i29.why": "0101 1110: that is 5 and E.",
+  "four.i30": "group the bits by four from the right; which hex number is it?",
+  "four.i30.why": "0010 0111: that is 2 and 7.",
+  "four.i31": "group the bits by four from the right; which hex number is it?",
+  "four.i31.why": "0001 1110: that is 1 and E.",
+  "four.i32": "group the bits by four from the right; which hex number is it?",
+  "four.i32.why": "0110 1011: that is 6 and B.",
+  "four.i33": "group the bits by four from the right; which hex number is it?",
+  "four.i33.why": "0011 1010: that is 3 and A.",
+  "four.i34": "group the bits by four from the right; which hex number is it?",
+  "four.i34.why": "0101 0011: that is 5 and 3.",
+  "four.i35": "group the bits by four from the right; which hex number is it?",
+  "four.i35.why": "0001 1011: that is 1 and B.",
+  "four.i36": "group the bits by four from the right; which hex number is it?",
+  "four.i36.why": "0111 1100: that is 7 and C.",
+  "value.i1": "this number is hex; which number is it in decimal?",
+  "value.i1.why": "15 sixteens and 4: 15 × 16 + 4 = 244.",
+  "value.i2": "write this number in hex",
+  "value.i2.why": "148 = 9 × 16 + 4. 9 sixteens and 4 ones.",
+  "value.i3": "this number is hex; which number is it in decimal?",
+  "value.i3.why": "12 sixteens and 7: 12 × 16 + 7 = 199.",
+  "value.i4": "write this number in hex",
+  "value.i4.why": "200 = 12 × 16 + 8. 12 is written C.",
+  "value.i5": "this number is hex; which number is it in decimal?",
+  "value.i5.why": "14 sixteens and 13: 14 × 16 + 13 = 237.",
+  "value.i6": "write this number in hex",
+  "value.i6.why": "197 = 12 × 16 + 5. 12 is written C.",
+  "value.i7": "this number is hex; which number is it in decimal?",
+  "value.i7.why": "13 sixteens and 4: 13 × 16 + 4 = 212.",
+  "value.i8": "write this number in hex",
+  "value.i8.why": "230 = 14 × 16 + 6. 14 is written E.",
+  "value.i9": "this number is hex; which number is it in decimal?",
+  "value.i9.why": "12 sixteens and 2: 12 × 16 + 2 = 194.",
+  "value.i10": "write this number in hex",
+  "value.i10.why": "219 = 13 × 16 + 11. 13 is written D, 11 is written B.",
+  "value.i11": "this number is hex; which number is it in decimal?",
+  "value.i11.why": "13 sixteens and 7: 13 × 16 + 7 = 215.",
+  "value.i12": "write this number in hex",
+  "value.i12.why": "93 = 5 × 16 + 13. 13 is written D.",
+  "value.i13": "this number is hex; which number is it in decimal?",
+  "value.i13.why": "5 sixteens and 8: 5 × 16 + 8 = 88.",
+  "value.i14": "write this number in hex",
+  "value.i14.why": "157 = 9 × 16 + 13. 13 is written D.",
+  "value.i15": "this number is hex; which number is it in decimal?",
+  "value.i15.why": "10 sixteens and 2: 10 × 16 + 2 = 162.",
+  "value.i16": "write this number in hex",
+  "value.i16.why": "129 = 8 × 16 + 1. 8 sixteens and 1 ones.",
+  "value.i17": "this number is hex; which number is it in decimal?",
+  "value.i17.why": "6 sixteens and 10: 6 × 16 + 10 = 106.",
+  "value.i18": "write this number in hex",
+  "value.i18.why": "196 = 12 × 16 + 4. 12 is written C.",
+  "value.i19": "this number is hex; which number is it in decimal?",
+  "value.i19.why": "7 sixteens and 15: 7 × 16 + 15 = 127.",
+  "value.i20": "write this number in hex",
+  "value.i20.why": "169 = 10 × 16 + 9. 10 is written A.",
+  "value.i21": "this number is hex; which number is it in decimal?",
+  "value.i21.why": "14 sixteens and 1: 14 × 16 + 1 = 225.",
+  "value.i22": "write this number in hex",
+  "value.i22.why": "19 = 1 × 16 + 3. 1 sixteens and 3 ones.",
+  "value.i23": "this number is hex; which number is it in decimal?",
+  "value.i23.why": "3 sixteens and 15: 3 × 16 + 15 = 63.",
+  "value.i24": "write this number in hex",
+  "value.i24.why": "108 = 6 × 16 + 12. 12 is written C.",
+  "value.i25": "this number is hex; which number is it in decimal?",
+  "value.i25.why": "4 sixteens and 11: 4 × 16 + 11 = 75.",
+  "value.i26": "write this number in hex",
+  "value.i26.why": "107 = 6 × 16 + 11. 11 is written B.",
+  "value.i27": "this number is hex; which number is it in decimal?",
+  "value.i27.why": "8 sixteens and 3: 8 × 16 + 3 = 131.",
+  "value.i28": "write this number in hex",
+  "value.i28.why": "59 = 3 × 16 + 11. 11 is written B.",
+  "value.i29": "this number is hex; which number is it in decimal?",
+  "value.i29.why": "2 sixteens and 11: 2 × 16 + 11 = 43.",
+  "value.i30": "write this number in hex",
+  "value.i30.why": "178 = 11 × 16 + 2. 11 is written B.",
+  "value.i31": "this number is hex; which number is it in decimal?",
+  "value.i31.why": "4 sixteens and 3: 4 × 16 + 3 = 67.",
+  "value.i32": "write this number in hex",
+  "value.i32.why": "40 = 2 × 16 + 8. 2 sixteens and 8 ones.",
+  "value.i33": "this number is hex; which number is it in decimal?",
+  "value.i33.why": "10 sixteens and 8: 10 × 16 + 8 = 168.",
+  "value.i34": "write this number in hex",
+  "value.i34.why": "105 = 6 × 16 + 9. 6 sixteens and 9 ones.",
+  "value.i35": "this number is hex; which number is it in decimal?",
+  "value.i35.why": "15 sixteens and 9: 15 × 16 + 9 = 249.",
+  "value.i36": "write this number in hex",
+  "value.i36.why": "126 = 7 × 16 + 14. 14 is written E.",
+  "value.i37": "this number is hex; which number is it in decimal?",
+  "value.i37.why": "9 sixteens and 7: 9 × 16 + 7 = 151.",
+  "value.i38": "write this number in hex",
+  "value.i38.why": "47 = 2 × 16 + 15. 15 is written F.",
+  "rules.i1": "count one further in hex",
+  "rules.i1.why": "After 9 comes A, so after 19 comes 1A.",
+  "rules.i2": "count one further in hex",
+  "rules.i2.why": "F is the last digit. The place is full: write 0 and carry 1.",
+  "rules.i3": "count one further in hex",
+  "rules.i3.why": "F is full: write 0 and carry 1. After 9 comes A.",
+  "rules.i4": "count one further in hex",
+  "rules.i4.why": "Both places are full, so a third place begins. 100 in hex is 256.",
+  "rules.i5": "which color is strongest here?",
+  "rules.i5.why": "Read the code in pairs. The first pair, D0, is the largest.",
+  "rules.i6": "which color is strongest here?",
+  "rules.i6.why": "Read the code in pairs. The middle pair, C0, is the largest.",
+  "rules.i7": "which color is strongest here?",
+  "rules.i7.why": "Read the code in pairs. The last pair, E0, is the largest.",
+  "rules.i8": "which color is strongest here?",
+  "rules.i8.why": "Read the code in pairs. The middle pair, 9A, is the largest.",
+  "rules.i9": "how many bits does it stand for?",
+  "rules.i9.why": "Every hex digit stands for four bits: 2 × 4 = 8.",
+  "rules.i10": "how many bits does it stand for?",
+  "rules.i10.why": "Every hex digit stands for four bits: 4 × 4 = 16.",
+  "rules.i11": "how many bits does it stand for?",
+  "rules.i11.why": "Every hex digit stands for four bits: 8 × 4 = 32.",
+  "rules.i12": "how many bits does it stand for?",
+  "rules.i12.why": "Every hex digit stands for four bits: 3 × 4 = 12.",
+  "rules.i13": "which of these cannot be a hex number?",
+  "rules.i13.why": "The hex digits stop at F. Letters after F do not exist there.",
+  "rules.i14": "which of these cannot be a hex number?",
+  "rules.i14.why": "The hex digits stop at F. Letters after F do not exist there.",
+  "rules.i15": "which of these cannot be a hex number?",
+  "rules.i15.why": "The hex digits stop at F. Letters after F do not exist there.",
+  "rules.i16": "which of these cannot be a hex number?",
+  "rules.i16.why": "The hex digits stop at F. Letters after F do not exist there.",
+  "rules.i17": "which number does it stand for?",
+  "rules.i17.why": "0x says that the digits are hex. 1 × 16 + 0 = 16.",
+  "rules.i18": "which number does it stand for?",
+  "rules.i18.why": "0x says that the digits are hex. 2 × 16 + 0 = 32.",
+  "rules.i19": "which number does it stand for?",
+  "rules.i19.why": "0x says that the digits are hex. 3 × 16 + 0 = 48.",
+  "rules.i20": "which number does it stand for?",
+  "rules.i20.why": "0x says that the digits are hex. 1 × 16 + 2 = 18.",
+  "rules.i21": "which is larger, and what decides it?",
+  "rules.i21.why": "In decimal they are 63 and 64. Compare from the left, as always.",
+  "rules.i22": "which is larger, and what decides it?",
+  "rules.i22.why": "In decimal they are 161 and 159. Compare from the left, as always.",
+  "rules.i23": "which is larger, and what decides it?",
+  "rules.i23.why": "In decimal they are 12 and 16. Compare from the left, as always.",
+  "rules.i24": "which is larger, and what decides it?",
+  "rules.i24.why": "In decimal they are 241 and 239. Compare from the left, as always.",
+  "rules.i25": "how does the chip itself hold it?",
+  "rules.i25.why": "Hex is only the way it is shown. The chip holds eight states, low or high.",
+  "rules.i26": "how does the chip itself hold it?",
+  "rules.i26.why": "Two hex digits stand for eight bits. The chip has the bits.",
+  "rules.i27": "how does the chip itself hold it?",
+  "rules.i27.why": "8 is 1000 and 0 is 0000. Only the bits are stored.",
+  "rules.i28": "how does the chip itself hold it?",
+  "rules.i28.why": "3 is 0011 and C is 1100. Only the bits are stored.",
+  "rules.i29": "a 0 is put on at the right end of a hex number; what happens?",
+  "rules.i29.why": "The digit moves to the place worth 16. 5 becomes 80.",
+  "rules.i30": "a 0 is put on at the right end of a hex number; what happens?",
+  "rules.i30.why": "The digit moves to the place worth 16. 11 becomes 176.",
+  "rules.i31": "a 0 is put on at the right end of a hex number; what happens?",
+  "rules.i31.why": "The digit moves to the place worth 16. 7 becomes 112.",
+  "rules.i32": "a 0 is put on at the right end of a hex number; what happens?",
+  "rules.i32.why": "The digit moves to the place worth 16. 14 becomes 224."
+ }
+}

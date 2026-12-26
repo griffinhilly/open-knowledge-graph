@@ -24,58 +24,98 @@ status: validated
 # Flooring Selection, Maintenance, and Care
 
 ## Core Idea
-Homes have different flooring types—wood, tile, carpet, vinyl—each requiring different care. Wood needs regular sweeping and occasional refinishing; tile needs grout maintenance; carpet needs vacuuming; vinyl is very durable. Understanding your flooring type and its care requirements keeps floors beautiful, safe, and long-lasting.
+A floor is chosen for what happens in the room. Ask first: will there be water, grit, heavy things or hot things? Each material is strong in one way and weak in another. Then work out the area, add waste for the cuts, and round up to whole boxes.
 
 ## How It's Best Learned
-Identify the flooring types in different rooms. Learn what products and tools are appropriate for each type. Practice proper cleaning for each type under adult guidance.
+You can work alone or with any partner.
+
+1. Choose a room on a plan, or a dry room at home. Measure length and width from the floor.
+2. Work out the area and add 10 percent.
+3. Write the three hardest things that happen on this floor in a week.
+4. Choose two materials. Write a strong and a weak point for each.
+5. Read the care sheets of both, and correct your notes.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+If you are stuck, ask what would ruin the floor fastest.
+
+## Common Misconceptions
+
+- "There is one best floor." The room decides.
+- "Waterproof planks make a waterproof room." Water can still creep through edges and seams.
+- "Buy exactly the area." Cuts at the walls eat up some of it.
+- "Old tiles can just be scraped off." They and their glue may hold asbestos.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner notices a single cracked tile in their bathroom floor. The tile is still in place and the crack is small. Why does this warrant prompt repair rather than waiting for a full renovation?"
+- question: "One tile in a shower floor has a crack. Why should the owner act soon?"
   type: multiple-choice
   options:
-    - "Tile is the most expensive flooring material, so any damage reduces home resale value immediately"
-    - "Cracked tile exposes the grout and subfloor to water, which can silently rot the structural subfloor even while the surface looks intact"
-    - "Hairline cracks indicate the tile was improperly installed and the entire floor must be replaced"
-    - "Cracked tiles are a slip hazard only in dry areas, not in bathrooms"
+    - "Water can reach the layers below."
+    - "The crack will spread to the walls."
+    - "The other tiles lose their color."
+    - "A cracked tile gets much too warm."
+  answer: 0
+  explanation: "Below the tile there may be glue, board and wood. In a home with old tiles, nobody breaks them out before a test for asbestos."
+
+- question: "What wears out a carpet even in a room that looks clean?"
+  type: multiple-choice
+  options:
+    - "Quiet days without anyone in the room"
+    - "Grit at the base of the fibers"
+    - "Air from an open window"
+    - "The color of the walls around it"
   answer: 1
-  explanation: "Tile itself is nearly indestructible, but a crack creates a pathway for water to bypass the tile and grout and penetrate to the subfloor. In a wet area like a bathroom, water infiltration silently causes rot, mold, and structural damage — often invisible until the floor becomes spongy or a tile loosens. The tile is only as good as the moisture barrier it maintains; once that's compromised, the damage clock starts."
+  explanation: "Each step rubs the grains against the yarn. Regular vacuuming takes them out."
 
-- question: "What is the primary mechanism by which carpet wears out prematurely, even in rooms that appear lightly used?"
-  type: multiple-choice
-  options:
-    - "Sunlight bleaches the fibers and causes them to become brittle over time"
-    - "Foot traffic compresses the padding beneath the carpet, reducing its cushion"
-    - "Grit and dirt work down into the carpet fibers and cut them at the base, causing wear from the inside out"
-    - "Carpet adhesive degrades with temperature changes, loosening the backing"
-  answer: 2
-  explanation: "Grit particles — sand, dirt, fine debris — are abrasive. When they settle into carpet fibers, foot traffic works them deeper toward the backing where they act like sandpaper, slicing the fibers over time. This damage is invisible until the carpet looks flat and dull. Frequent vacuuming (especially in high-traffic areas) removes grit before it can work its way down. This is why vacuuming frequency matters more than vacuuming intensity."
-
-- question: "Because tile is nearly indestructible, the grout between tiles is equally durable and requires no special maintenance."
+- question: "The grout between tiles is as tough as the tiles."
   type: true-false
   answer: false
-  explanation: "Tile and grout are very different materials. Tile (ceramic or porcelain) is dense and water-resistant; grout is porous and stains easily. Grout also cracks if the substrate beneath flexes. Without periodic sealing, grout absorbs water, stains, and mold. In high-use areas, grout should be sealed annually and cleaned with pH-neutral products — harsh acids etch grout and some tile finishes. The weakest point in tile flooring is almost always the grout."
+  explanation: "Tiles are dense, and most grout is porous. It takes up stains and cracks when the floor below moves."
 
-- question: "When ordering flooring material, you should purchase approximately 10% more than the measured square footage of the room to account for cuts and waste."
+- question: "For a room of 200 square feet and 10 percent waste you order at least 220 square feet."
   type: true-false
   answer: true
-  explanation: "Flooring installation always produces waste: boards or tiles must be cut to fit at walls, around obstacles, and in corners. For straight installations, 10% extra is a reliable rule of thumb; diagonal installations may require 15% or more because the angled cuts waste more material. Ordering too little means returning to the store for a new batch, which may not match the original dye lot — a visible and frustrating problem."
+  explanation: "Ten percent of 200 is 20. After that you round up to whole boxes."
 
-- question: "Why should you avoid using a wet mop on hardwood floors, and what does this reveal about hardwood's fundamental material property?"
+- question: "Why is a room's use more important than the look of a sample?"
   type: short-answer
-  answer: "Hardwood is dimensionally unstable — it absorbs moisture and expands, then contracts as it dries. Standing water or a soaking wet mop drives moisture into the wood, causing warping, buckling, and gaps over time. The correct approach is to remove grit with dry sweeping (grit scratches the finish) and clean spills immediately. This reflects hardwood's core vulnerability: it is an organic material responding to its environment, not an inert surface."
-  explanation: "Contrast this with tile or vinyl, where water is not a threat to the material itself. Hardwood care is essentially humidity management — keeping moisture low and stable. This is also why hardwood floors need time to acclimate when installed in a new environment, and why radiant floor heating (which dries the air) must be managed carefully with hardwood."
+  answer: "Use tells you what the floor has to stand: water, grit, heavy feet or heat. A floor that looks good and cannot stand this will not look good for long."
+  explanation: "Two samples that look the same can be laminate and vinyl, and only one of them stands puddles."
 ```
 
 ## Explainer
 
-From your study of home structure and systems, you know that a home is a layered assembly of materials, each with different properties and maintenance needs. Flooring is the most physically demanding surface in a home — walked on daily, exposed to moisture, grit, and impact — and different materials handle those stresses in fundamentally different ways. Understanding what your floor is made of is the starting point for keeping it in good condition.
+A floor is chosen for what happens in the room. Ask four questions. Is there water? Is there grit, the hard grains that scratch? Is there a heavy load in one place? Is there heat?
 
-**Hardwood flooring** is dimensionally unstable: wood expands and contracts with humidity. Excessive moisture causes warping and buckling; excessive dryness causes gaps and cracking. Daily care is simple — sweep or dry-mop regularly to remove grit (grit acts like sandpaper and scratches the finish) and clean spills immediately. Wet mopping is the enemy of hardwood; use a barely-damp mop and avoid standing water. Over years, the finish wears and the wood can be **refinished** — the surface is sanded back and recoated — but only a limited number of times depending on the thickness of the wear layer. **Engineered hardwood** looks similar but has a thin wood veneer over plywood; it handles humidity better but usually cannot be refinished.
+**Each material wins and loses.**
 
-**Tile** (ceramic or porcelain) is the most water-resistant common flooring, which is why it dominates bathrooms and kitchens. Tile itself is nearly indestructible, but the **grout** between tiles is not — it is porous, stains easily, and can crack if the substrate beneath flexes. Grout maintenance means sealing it periodically (annually in high-use areas) to resist staining and cleaning with a mild brush and pH-neutral cleaner. Harsh acids will etch grout and some tile finishes. A cracked tile or compromised grout line in a wet area is an urgent repair: water penetrating below the tile can silently rot the subfloor.
+- **Wood** can be renewed, but water makes it swell.
+- **Laminate** costs little and resists scratches, but its fiber core swells for good.
+- **Vinyl** takes water on top, but heat softens it and heavy feet dent it.
+- **Tile** stands water and grit, but it is hard and cold.
+- **Carpet** is warm and quiet, but it soaks up spills and holds dirt.
 
-**Carpet** hides grit in its fibers, which is why vacuuming frequency matters: grit works down to the backing and cuts the fibers over time, causing premature wear. High-traffic areas should be vacuumed two to three times per week. Stains require prompt blotting (never rubbing, which spreads and sets the stain) and appropriate cleaning products — many carpet cleaners will discolor certain fibers. Professional deep cleaning every 12-18 months extends carpet life. **Luxury vinyl plank (LVP)** and other vinyl flooring are highly water-resistant, scratch-resistant, and easy to maintain — sweep regularly and damp-mop as needed. Avoid rubber-backed mats (they can permanently stain vinyl) and excessive heat, which can soften or warp it.
+**A worked example.** An entrance measures 5 by 9 feet. People bring in snow and sand.
 
-When selecting flooring for a room, your area and measurement skills matter concretely: flooring is sold by the square foot, and you need to account for 10% additional material for waste and cuts (more for diagonal installations). Measure the room carefully, add the waste factor, and order accordingly. Matching an existing floor or an unusual material often requires saving a sample from the original installation — something to build into any renovation from the start.
+1. Water and grit count most. You choose tile with a rough surface.
+2. The area is 5 times 9, which is 45 square feet.
+3. A slanted pattern wastes 15 percent, which is 6.75 square feet.
+4. Together that is 51.75 square feet.
+5. Boxes hold 12 square feet. Four boxes hold 48, so you buy 5.
+6. You keep one spare plate.
+
+**Price per year.** Divide the price by the years the floor lasts. An expensive floor can cost less per year.
+
+**What lies below.** Before a new floor goes in, ask what is under the old one. Old tiles and glue need a test first.
+
+**Name the strain first.** A shower or a snowy entrance is a water problem. A beach house or a busy hall is a grit problem. A piano, a full bookcase or a wood stove puts weight or heat in one place. The strain that counts most decides which floors are worth a look.
+
+**Test before you choose.** Two samples can look the same in the store. At home, try water, a scratch and daylight on a sample. Read the care sheet too, because products of one kind differ. Plank boxes may ask you to leave them closed in the room first. The boards get used to the warmth and damp. Keep a spare box, since a model may not be made later.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+A floor layer or a trained grown-up does the laying and cutting. Cutting tile makes silica dust that scars the lungs.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

@@ -1,0 +1,803 @@
+{
+ "topic": "deck-and-patio-maintenance",
+ "learner": "self",
+ "understand": {
+  "under": "what holds a deck is below it: ledger board, joists, posts; the top can look good while they rot",
+  "stay": "a soft, rotten or moving part means: everybody off and out from under until a professional has inspected and repaired it",
+  "water": "water that soaks in within seconds tells you that the wood is no longer protected",
+  "cca": "wood from before 2004 may hold arsenic: no sanding, no cleaner, no bleach, no pressure",
+  "patio": "cracks and empty joints let water in; ice widens them",
+  "who": "you look from the ground, note, measure and work out; tools, cleaners and structure are for grown-ups and professionals"
+ },
+ "can": {
+  "decide": {
+   "claim": "recognize",
+   "does": "sorts findings into stay off, plan care, or all well"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the wrong step in care for a deck or patio and gives the reason"
+  },
+  "area": {
+   "claim": "produce",
+   "does": "works out areas for a care plan"
+  },
+  "check": {
+   "claim": "transfer",
+   "does": "writes an inspection note that a professional can use"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  },
+  "adds-two-sides": {
+   "looks": "adds the two sides",
+   "suggests": "may put the numbers together without a picture",
+   "next": "draw the first row: how many rows like this?"
+  },
+  "one-row-off": {
+   "looks": "one row or column too many or too few",
+   "suggests": "may lose a row while counting",
+   "next": "touch each row and say how many so far"
+  }
+ },
+ "tasks": [
+  {
+   "id": "off-care-or-fine",
+   "can": "decide",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "deck",
+    "groups": {
+     "o": "everybody off, a professional looks",
+     "c": "plan some care, no hurry today",
+     "n": "all well: just note it"
+    },
+    "items": [
+     {
+      "t": "The deck sways when three people walk across it.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A gap has opened between the house wall and the deck.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The railing rattles and moves in the wind.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "From the lawn you see that one post stands in a puddle, and its foot is dark and crumbling.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "One stair board gives way like a sponge.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Seen from the yard, the middle of the deck hangs lower than its ends.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Brown streaks run down from the bolts at the house wall, and the wood around them is black.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A joist under the deck shows a long, fresh split.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The board against the house is held with nails only, says the report.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A carpenter's tool sank an inch into the wood that holds the deck to the house.",
+      "g": "o",
+      "e": {
+       "c": "waits-too-long",
+       "n": "waits-too-long"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Water no longer forms drops on the boards. It soaks in at once.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A green film makes the shady corner slippery after rain.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The boards have turned gray and feel rough. They are all firm.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A thin crack runs across the concrete patio.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Sand is missing from the joints between the pavers.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Weeds grow in two paver joints.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Wet leaves have lain in one corner since fall.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "One paver sits half an inch higher than the next.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The stain has worn away where people walk most.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Under a flowerpot the firm boards never dry, and a dark ring grows.",
+      "g": "c",
+      "e": {
+       "o": "too-careful",
+       "n": "waits-too-long"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "Small gaps between the boards let rain fall through.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "After rain, water stands in round drops on the boards.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The boards are a little closer together in wet weeks.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A new cedar board looks redder than the old ones.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The plastic-and-wood boards are warm in the sun.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The concrete is lighter where the umbrella stood.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Knots show darker than the rest of a firm board.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Rain leaves the pavers dark for an hour, and then they dry.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The deck was checked last month. The report says “no findings”.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A line of ants crosses the patio to a dropped apple.",
+      "g": "n",
+      "e": {
+       "o": "too-careful",
+       "c": "too-careful"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "care-or-harm",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "care",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The boards on top are solid, so the deck is safe.”",
+      "a": "What holds it from below",
+      "no": {
+       "The color of the boards": "goes-by-the-look",
+       "The chairs and pots that stand on it": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Water soaks in at once. Someone wants to seal today, over the green film.",
+      "a": "Cleaning and drying",
+      "no": {
+       "A second coat on top": "swaps-two-steps",
+       "Sanding until it shines": "more-is-better"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The deck was built in 1998. A shop sells a strong deck cleaner.",
+      "a": "The wood may hold arsenic",
+      "no": {
+       "The wood is too young": "does-not-know-it-yet",
+       "The cleaner smells of pine": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A pressure washer is set to full power on cedar.",
+      "a": "It tears out the soft grain",
+      "no": {
+       "It presses the sealer in": "does-not-know-it-yet",
+       "It closes the gaps between the boards": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "White, salty powder lies on the patio.",
+      "a": "Water moves through the concrete",
+      "no": {
+       "Somebody spilled flour or sugar on the floor": "goes-by-the-look",
+       "The concrete is melting": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Muriatic acid is praised in a video for white stains.",
+      "a": "It burns and blinds",
+      "no": {
+       "It costs too much": "goes-by-price",
+       "It is too weak": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A thin crack in the patio is left open through the winter.",
+      "a": "Water freezes and widens it",
+      "no": {
+       "The cold closes it": "does-not-know-it-yet",
+       "Salt fills it up": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Composite boards need no care at all.”",
+      "a": "Washing off dirt and leaves",
+      "no": {
+       "A new coat of stain each spring": "old-rule",
+       "Sanding once a year": "old-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A shed deck is 10 feet by 12 feet. The can covers 200 square feet once.",
+      "a": "2 cans",
+      "no": {
+       "1 can": "wrong-number",
+       "3 cans": "wrong-number"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A deck is 14 by 12 feet. A stair hole of 4 by 3 feet is cut out of it.",
+      "a": "156 square feet",
+      "no": {
+       "168 square feet": "wrong-number",
+       "180 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Your ball rolls under a deck that sags.",
+      "a": "Leave it there and tell a grown-up",
+      "no": {
+       "Crawl in fast": "stays-in-danger",
+       "Hook it out with a rake from underneath": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A grown-up presses an awl into a firm deck's post. It sinks in easily.",
+      "a": "Everybody off, call a professional",
+      "no": {
+       "Fill the hole with putty and let it dry well": "treats-the-sign",
+       "Paint the post today": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You rent. The railing is loose.",
+      "a": "A photo, the date and “We stay off it”",
+      "no": {
+       "“Please come some time”": "waits-too-long",
+       "None, it is only the railing": "waits-too-long"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A party of 25 people is planned on a deck nobody has checked for 20 years.",
+      "a": "Inspection first, then the party",
+      "no": {
+       "Party first, then inspection": "waits-too-long",
+       "A sign “Please don't jump”": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Polymeric sand is swept into paver joints, and rain is due in an hour.",
+      "a": "Wait for dry weather",
+      "no": {
+       "Add more water": "more-is-better",
+       "Mix it with dry leaves": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Cleaner A says: “Never mix.” Cleaner B was used an hour ago.",
+      "a": "Only B today, rinsed off fully",
+      "no": {
+       "Both, but weaker": "old-rule",
+       "Both, but only outdoors in the wind": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Leaves clog the gaps between the boards.",
+      "a": "The wood stays wet",
+      "no": {
+       "The deck gets heavier than a car": "does-not-know-it-yet",
+       "The gaps will close for good": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Two old decks. One is in full sun, one under trees and always damp.",
+      "a": "The damp one",
+      "no": {
+       "The sunny one": "mixes-up-near-ones",
+       "Both the same, age decides": "old-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A report from a stranger at the door: “Your deck is falling. Pay now.”",
+      "a": "Ask a second, independent inspector",
+      "no": {
+       "Pay at once": "stays-in-danger",
+       "Jump on it to test it": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Burning old deck boards in the yard.",
+      "a": "Poison in the smoke and ash",
+      "no": {
+       "Sparks that fly up and smell bad": "goes-by-the-look",
+       "A fire that is too small": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A power washer with an engine runs in the garage with the door open.",
+      "a": "Carbon monoxide",
+      "no": {
+       "Steam": "mixes-up-near-ones",
+       "Dust from the hose": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The splash test: drops on board A, dark spots on board B.",
+      "a": "Only board B's area, for now",
+      "no": {
+       "Board A, since the water stays on top": "mixes-up-near-ones",
+       "Neither, both are wet": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Someone cleans the patio with a wire brush and dry sweeping. White dust rises.",
+      "a": "Damp cleaning, dust kept down",
+      "no": {
+       "A faster brush": "more-is-better",
+       "A fan toward the door": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The gaps between post and stone hold wet soil.",
+      "a": "Rot at the foot of the post",
+      "no": {
+       "Coins and nails": "does-not-know-it-yet",
+       "A second color": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-big-is-the-surface",
+   "can": "area",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "rect",
+   "items": 8,
+   "params": {
+    "side": [
+     6,
+     18
+    ],
+    "asks": [
+     "area"
+    ],
+    "as": [
+     "sides"
+    ]
+   }
+  },
+  {
+   "id": "inspection-note",
+   "can": "check",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a wooden deck from 2014, 9 by 14 feet, firm; water soaks in at once; leaves in one corner",
+      "k": "126 square feet; a grown-up cleans it, lets it dry and seals it; no danger seen from the ground"
+     },
+     {
+      "d": "a raised deck from 1995, 12 by 12 feet; a gap of one inch at the house wall; the boards look new",
+      "k": "144 square feet, but that does not matter now: everybody off and out from under, a professional comes first; the wood may hold arsenic"
+     },
+     {
+      "d": "a paver patio, 9 by 16 feet; sand missing in 12 joints; one stone stands half an inch high",
+      "k": "144 square feet; reset the stone, refill the joints in dry weather; until then mark the stone"
+     },
+     {
+      "d": "a composite deck from 2020, 8 by 15 feet; green film in the shade; the railing is loose",
+      "k": "120 square feet; railing first: everybody off until a professional has fixed it; then a grown-up washes it; nothing to seal"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "a made-up report: {d}",
+   "ask": "write a note to a professional in five lines: what, how old, how large, what was seen, what is still unknown | underline the finding that decides what happens first | write who may walk on it until then | compare: {k} | shorten the note so that it fits on a phone screen",
+   "watch": [
+    {
+     "see": "If the area comes first in a note about a loose deck",
+     "means": "Danger goes before numbers.",
+     "next": "Put the finding that can hurt someone on top."
+    },
+    {
+     "see": "If you wrote “it is rotten” from a picture",
+     "means": "A picture shows dark wood, not rot.",
+     "next": "Write what is seen, and ask for a check."
+    },
+    {
+     "see": "If “what is unknown” is empty",
+     "means": "Nobody has looked under the deck yet.",
+     "next": "Write that down."
+    },
+    {
+     "see": "If you planned a cleaner for wood from before 2004",
+     "means": "It may set arsenic free.",
+     "next": "Write: no cleaner, no sanding, ask first."
+    }
+   ],
+   "safety": "paper only | A deck that sags, sways or pulls away from the house, or has a soft or rotten post, stair, joist, railing or ledger board: everybody stays off it and out from under it until a professional has inspected and repaired it. | Outdoor wood built before 2004 may be treated with arsenic (CCA). Do not sand it, do not power-wash it, use no bleach, deck cleaner, stripper or brightener on it, and never burn it. Wash your hands after touching it."
+  }
+ ],
+ "left_out": {
+  "which stain, and how to apply it": "deck-and-fence-stain-and-sealant",
+  "rot in windows, siding and trim": "exterior-wood-assessment-and-preservation",
+  "mending concrete": "concrete-crack-repair-basics"
+ },
+ "lines": {
+  "deck": "A finding on a deck or patio. What does it call for?",
+  "deck.o": "a part that holds people up may give way",
+  "deck.c": "the surface needs cleaning, sealing or filling before it gets worse",
+  "deck.n": "this is how the material looks or behaves",
+  "deck.w1": "the frame or its joints no longer hold it stiff",
+  "deck.w2": "the board that ties it to the house is letting go",
+  "deck.w3": "a loose railing is one of the most common ways to fall",
+  "deck.w4": "a post that crumbles cannot carry its load",
+  "deck.w5": "soft wood has rotted and can break under the next step",
+  "deck.w6": "a beam or joist bends under the load",
+  "deck.w7": "bolts and wood are failing at the most important joint",
+  "deck.w8": "a split beam can break without another warning",
+  "deck.w9": "nails can pull out, so a professional checks how it is held",
+  "deck.w10": "the ledger board is rotten",
+  "deck.w11": "the protection has worn off",
+  "deck.w12": "algae grow on damp wood; shoes slip on it",
+  "deck.w13": "sun has worn the surface",
+  "deck.w14": "water gets in and freezes",
+  "deck.w15": "stones shift when nothing holds them",
+  "deck.w16": "roots and wet soil open the joint further",
+  "deck.w17": "they keep the wood damp",
+  "deck.w18": "toes catch on it; it can be reset",
+  "deck.w19": "the path takes the wear first",
+  "deck.w20": "the wood under a pot never dries",
+  "deck.w21": "they are there so that water runs off",
+  "deck.w22": "the protection still works",
+  "deck.w23": "wood swells and shrinks",
+  "deck.w24": "fresh wood changes color with time",
+  "deck.w25": "dark boards heat up; shoes on",
+  "deck.w26": "the surface weathers unevenly",
+  "deck.w27": "knots hold resin and are denser",
+  "deck.w28": "stone and concrete take up a little water",
+  "deck.w29": "a fresh report by a professional counts",
+  "deck.w30": "ants on the way to food do no harm to concrete",
+  "care.i1": "What has nobody looked at?",
+  "care.i1.why": "ledger board, joists and posts rot out of sight",
+  "care.i2": "What comes before?",
+  "care.i2.why": "sealer does not hold on dirt or on damp wood",
+  "care.i3": "What stands against using it?",
+  "care.i3.why": "such wood gets no cleaner, no bleach, no sanding and no pressure washer",
+  "care.i4": "What does the jet do?",
+  "care.i4.why": "the surface turns rough and wears out faster",
+  "care.i5": "What does it tell you?",
+  "care.i5.why": "salts travel with the water and stay behind when it dries",
+  "care.i6": "Why is it nothing for home use?",
+  "care.i6.why": "splashes and vapor do harm, and with bleach it makes poison gas",
+  "care.i7": "What happens in it?",
+  "care.i7.why": "water takes up about 9 percent more room as ice",
+  "care.i8": "What is still needed?",
+  "care.i8.why": "dirt that stays damp feeds mold, but there is nothing to seal",
+  "care.i9": "How many cans for two coats?",
+  "care.i9.why": "120 times 2 is 240, more than one can and less than two",
+  "care.i10": "How much is left to seal?",
+  "care.i10.why": "168 minus 12 is 156",
+  "care.i11": "What do you do?",
+  "care.i11.why": "nobody goes under a deck that may fall",
+  "care.i12": "What now?",
+  "care.i12.why": "the post is rotten and may not hold",
+  "care.i13": "Which message helps?",
+  "care.i13.why": "a clear note in writing starts the repair",
+  "care.i14": "What is the wise order?",
+  "care.i14.why": "a crowd is the heaviest load that a deck ever sees",
+  "care.i15": "What does the bag probably say?",
+  "care.i15.why": "rain can wash it out before it sets",
+  "care.i16": "What is the safe choice for the grown-up?",
+  "care.i16.why": "two products can react, also on a wet floor",
+  "care.i17": "Why does that matter?",
+  "care.i17.why": "rot needs damp wood",
+  "care.i18": "Which one is more likely to rot?",
+  "care.i18.why": "rot fungi need wet wood; sun grays the surface",
+  "care.i19": "What is wise?",
+  "care.i19.why": "a real danger is a reason to stay off, not to pay on the spot",
+  "care.i20": "What is the danger with old treated wood?",
+  "care.i20.why": "wood treated before 2004 may hold arsenic",
+  "care.i21": "What builds up?",
+  "care.i21.why": "the gas has no smell and kills; engines run far outside only",
+  "care.i22": "Which one needs sealing?",
+  "care.i22.why": "drops mean that the water stays out",
+  "care.i23": "What is better?",
+  "care.i23.why": "dust from concrete can hold silica",
+  "care.i24": "What does a professional look for there?",
+  "care.i24.why": "wood that touches wet soil rots first"
+ },
+ "sources": [
+  "https://www.nadra.org/?p=25634 (summary only: ledger boards fail where only nailed; look for rot)",
+  "https://www.iccsafe.org/building-safety-journal/bsj-technical/is-your-deck-safely-connected-to-your-house (search hit, not opened)",
+  "https://www.epa.gov/ingredients-used-pesticide-products/chromated-arsenicals-cca (opened: before 2004, stain regularly, do not burn, wash hands)",
+  "https://www.trex.com/care (summary only: soap and water)",
+  "practice/SAFETY-FACTS.md: mixed cleaners, carbon monoxide",
+  "from memory, please check: polymeric sand and rain; no cleaner on CCA wood (already on our page about stain)",
+  "https://www.cpsc.gov/s3fs-public/270_0.pdf (search summary only: no harsh cleaner on CCA wood); makers of polymeric sand mostly ask for 24 hours without rain (search summary only)"
+ ]
+}

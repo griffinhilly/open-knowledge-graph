@@ -1,0 +1,205 @@
+{
+ "title": "Caring for wood floors",
+ "intro": "You are learning to care for the finish on a wood floor. You test it with a drop of water and judge its needs. Sanding and finishing belong to a professional.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "too-careful": {
+   "means": "You may have treated something safe and simple as an emergency.",
+   "next": "Write down what was seen and what changed. Compare with last time."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "care-coat-or-sand": {
+   "title": "Care, coat or sand?",
+   "about": "This checks that you can tell what a sign on a wood floor calls for."
+  },
+  "weigh-the-plan": {
+   "title": "Weigh the plan",
+   "about": "This checks that you can find the weak point in a plan for a wood floor."
+  },
+  "professional-order": {
+   "title": "Put it in order",
+   "about": "This checks that you know the order of testing, wiping and refinishing."
+  },
+  "two-estimates": {
+   "title": "Compare two estimates",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "The floor:\n{f}\nEstimate A and estimate B:\n{a}\n{b}",
+   "say": "Mark in each estimate what it says and what it leaves out.\nWrite two questions for A and two for B.\nSay which question decides most, and why.\nCompare:\n{k}\nWrite a message of 60 words that asks both the same questions.",
+   "watch": [
+    {
+     "see": "If you chose the lower price at once:",
+     "means": "The two may not offer the same work.",
+     "next": "Write under each price what is in it."
+    },
+    {
+     "see": "If both estimates seem equal:",
+     "means": "One of them may be silent about dust, vapor or lead.",
+     "next": "Look for the word that is missing."
+    },
+    {
+     "see": "If you chose the most work:",
+     "means": "More sanding also means less wood.",
+     "next": "Ask whether a new coat would do."
+    },
+    {
+     "see": "If your questions can be answered with yes:",
+     "means": "A yes tells you little.",
+     "next": "Begin with how, who or when."
+    }
+   ],
+   "safety": "Paper only: nobody sands, strips or coats a floor in this task. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Oil-based paint, stain and finish, solvents and strippers give off vapor that harms and can burn: grown-ups only, with the gloves and eye protection the label names, windows open, no flame, cigarette, heater or pilot light near, children out until it is dry.",
+   "values": {
+    "solid oak from 1935, gray and bare at two doors": "Solid oak from 1935 is gray and bare at two doors.",
+    "solid maple from 1999, dull in the hall, drops still stand": "Solid maple from 1999 is dull in the hall. Drops of water still stand on it.",
+    "engineered oak with a 2 mm top layer, scratches down to pale wood": "Engineered oak with a top layer of 2 mm has scratches down to pale wood.",
+    "pine boards from 1970, black stains by a plant": "Pine boards from 1970 have black stains by a plant.",
+    "B names the lead test and the dust. Ask A: is the old finish tested, and who holds the lead-safe certificate?": "B names the lead test and the dust.\nAsk A whether the old finish is tested, and who holds the lead-safe certificate.",
+    "A fits: the wood is still covered. Ask B: why sanding? Ask A: will the new coat hold on the old one, and how do you test that?": "A fits, because the wood is still covered.\nAsk B why it needs sanding.\nAsk A whether the new coat will hold on the old one, and how that is tested.",
+    "B asks the right thing. A 2 mm layer may stand one light sanding or none. Ask A: how much wood do you take off?": "B asks the right thing. A layer of 2 mm may stand one light sanding or none.\nAsk A how much wood comes off.",
+    "The difference buys less vapor and less risk of fire. Ask both: a lead test first, since the floor is from 1970; pilot light, airing, and will the black stains go or stay?": "The difference in price buys less vapor and less risk of fire.\nNeither names a lead test, and the floor is from 1970. Ask both about that first.\nThen ask about the pilot light and airing, and whether the black stains will go or stay."
+   }
+  }
+ },
+ "lines": {
+  "hard": "A wood floor. What does this sign call for? Tap one. Then tap the check mark.",
+  "hard.a": "The finish is whole; keep grit and water away.",
+  "hard.b": "The finish is thin or dull, but it still covers the wood.",
+  "hard.d": "The wood itself is bare, stained or uneven.",
+  "hard.w1": "A broom takes away what would scratch.",
+  "hard.w2": "The shield is closed.",
+  "hard.w3": "Dirt on top is no damage.",
+  "hard.w4": "A cloth at once is all it takes.",
+  "hard.w5": "Wood shrinks in dry air.",
+  "hard.w6": "New pads prevent the scratches.",
+  "hard.w7": "The mark lies on the finish.",
+  "hard.w8": "Nothing has worn off yet.",
+  "hard.w9": "No two trees have the same color.",
+  "hard.w10": "They are wiped up before they find a gap.",
+  "hard.w11": "The finish is thinner there, and not yet through.",
+  "hard.w12": "They lie in the finish only.",
+  "hard.w13": "The color shows that no wood is bare.",
+  "hard.w14": "This is the moment for a coat.",
+  "hard.w15": "A fresh coat now saves the sanding later.",
+  "hard.w16": "Marks this shallow stay in the finish.",
+  "hard.w17": "The mark is in the film.",
+  "hard.w18": "The film is rubbed, not broken.",
+  "hard.w19": "The old film can carry a new one.",
+  "hard.w20": "A thin film is renewed before it breaks.",
+  "hard.w21": "Water and sun have reached bare wood.",
+  "hard.w22": "The color sits in the wood, not on it.",
+  "hard.w23": "The wood has changed its shape.",
+  "hard.w24": "The film is cut through.",
+  "hard.w25": "A new coat would come off with them. If the floor is old, a lead test comes before any sanding.",
+  "hard.w26": "A coat alone would leave dark and light patches.",
+  "hard.w27": "The layers must come off before any finish.",
+  "hard.w28": "Burned fibers have to be taken away.",
+  "hard.w29": "The surface has to be made level.",
+  "hard.w30": "The wood itself has changed color.",
+  "wood.i1": "Why is that not good enough? Tap one. Then tap the check mark.",
+  "wood.i1.why": "Between the boards the wood has no finish, and it swells there.",
+  "wood.i2": "What has the drop found? Tap one. Then tap the check mark.",
+  "wood.i2.why": "The shield is gone there, although the color has not changed yet.",
+  "wood.i3": "What is the risk? Tap one. Then tap the check mark.",
+  "wood.i3.why": "A sanding takes away part of a millimeter or more.",
+  "wood.i4": "Who can say whether a sixth is possible? Tap one. Then tap the check mark.",
+  "wood.i4.why": "Above the tongue there must be enough wood left.",
+  "wood.i5": "What is the best question for B? Tap one. Then tap the check mark.",
+  "wood.i5.why": "As long as the film covers the wood, a coat may do.",
+  "wood.i6": "What must happen first? Tap one. Then tap the check mark.",
+  "wood.i6.why": "Old finish and stain may hold lead, and the machine turns it into dust.",
+  "wood.i7": "What is the danger? Tap one. Then tap the check mark.",
+  "wood.i7.why": "Vapor travels along the floor to a flame. Three floor workers in Massachusetts died in two fires with lacquer sealer.",
+  "wood.i8": "What can happen? Tap one. Then tap the check mark.",
+  "wood.i8.why": "A full dust bag can heat up and burn, so a worker takes it outdoors.",
+  "wood.i9": "Which source counts more? Tap one. Then tap the check mark.",
+  "wood.i9.why": "Makers know which cleaner their finish stands.",
+  "wood.i10": "What could have helped? Tap one. Then tap the check mark.",
+  "wood.i10.why": "Some backings stain finishes or keep damp in.",
+  "wood.i11": "What wore it? Tap one. Then tap the check mark.",
+  "wood.i11.why": "Sand grains are harder than the finish.",
+  "wood.i12": "What does the drop under the bed show? Tap one. Then tap the check mark.",
+  "wood.i12.why": "A place that nobody walks on is your comparison.",
+  "wood.i13": "What stays? Tap one. Then tap the check mark.",
+  "wood.i13.why": "The drum takes wood away as long as it turns.",
+  "wood.i14": "What do you ask? Tap one. Then tap the check mark.",
+  "wood.i14.why": "Walking, rugs and heavy furniture each have their own day.",
+  "wood.i15": "Why wait? Tap one. Then tap the check mark.",
+  "wood.i15.why": "If it is sanded while swollen, the edges end up too low later.",
+  "wood.i16": "What does the wood floor association say about steam? Tap one. Then tap the check mark.",
+  "wood.i16.why": "Heat and moisture work their way in.",
+  "wood.i17": "What will happen? Tap one. Then tap the check mark.",
+  "wood.i17.why": "Wax keeps the new film from gripping.",
+  "wood.i18": "What does the professional do with cloths instead? Tap one. Then tap the check mark.",
+  "wood.i18.why": "Crumpled oily cloths heat up by themselves.",
+  "wood.i19": "What is wiser? Tap one. Then tap the check mark.",
+  "wood.i19.why": "Vapor spreads through the house.",
+  "wood.i20": "What does the video leave out? Tap one. Then tap the check mark.",
+  "wood.i20.why": "A good source shows protection and says who should not do it.",
+  "wood.i21": "What do 3 coats cost? Tap one. Then tap the check mark.",
+  "wood.i21.why": "3 times 700 is 2,100, and the wood keeps its thickness.",
+  "wood.i22": "What do both save? Tap one. Then tap the check mark.",
+  "wood.i22.why": "Less grit and less scraping mean fewer coats.",
+  "wood.i23": "What will you see? Tap one. Then tap the check mark.",
+  "wood.i23.why": "A clear film hides nothing.",
+  "wood.i24": "What do you do first after wiping? Tap one. Then tap the check mark.",
+  "wood.i24.why": "The owner decides about the floor, and time matters with water.",
+  "order1": "A professional renews a worn-out wood floor. Tap them in order. Then tap the check mark.",
+  "order1.why": "Coarse comes before fine, and all dust is gone before stain or finish.",
+  "order2": "You find out how the finish is. Tap them in order. Then tap the check mark.",
+  "order2.why": "The hidden place is your comparison, and no drop stays on the wood.",
+  "order3": "A spill on a wood floor. Tap them in order. Then tap the check mark.",
+  "order3.why": "The gaps are the weak spot, so water must not lie there."
+ }
+}

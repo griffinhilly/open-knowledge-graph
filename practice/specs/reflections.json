@@ -1,0 +1,544 @@
+{
+ "topic": "reflections",
+ "learner": "self",
+ "understand": {
+  "def": "a reflection flips each point across a line: straight across at a right angle, equally far on the other side; points on the line stay",
+  "rules": "x-axis: (x, −y); y-axis: (−x, y); line y = x: (y, x)",
+  "any": "every line can be the mirror, also x = 3 or a slanted one",
+  "keeps": "lengths, angles and area stay; clockwise becomes counterclockwise",
+  "twice": "twice across the same line leads back"
+ },
+ "can": {
+  "axis": {
+   "claim": "produce",
+   "does": "reflects a point across an axis"
+  },
+  "mixed": {
+   "claim": "produce",
+   "does": "reflects across an axis or the line y = x and keeps the rules apart"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "finds the mirror, uses other lines, tests claims, finds slips"
+  },
+  "fold": {
+   "claim": "explain",
+   "does": "reflects by folding and explains the right angle and the equal distances"
+  }
+ },
+ "errors": {
+  "gives-unequal-distances": {
+   "looks": "does not keep the distances equal",
+   "suggests": "may have guessed the place of the line",
+   "next": "measure from the point to the line, then on"
+  },
+  "slides-instead-of-flipping": {
+   "looks": "takes a slide for a flip",
+   "suggests": "the shape has moved, but not turned over",
+   "next": "does left become right?"
+  },
+  "uses-the-axis-instead-of-the-line": {
+   "looks": "reflects across an axis",
+   "suggests": "the axes are the usual mirrors",
+   "next": "draw the line that is given"
+  },
+  "stops-at-the-mirror": {
+   "looks": "stops at the line",
+   "suggests": "half of the way is done",
+   "next": "go on just as far"
+  },
+  "forgets-the-points-on-the-line": {
+   "looks": "forgets points on the mirror",
+   "suggests": "may think everything has to move",
+   "next": "how far is a point on the line from the line?"
+  },
+  "does-not-test-the-claim": {
+   "looks": "does not try it with one shape",
+   "suggests": "one drawing would settle it",
+   "next": "Draw what the question describes, and test it."
+  },
+  "thinks-of-a-half-turn": {
+   "looks": "takes a half turn for a flip",
+   "suggests": "both turn things around",
+   "next": "a letter F: can it be read after a half turn of the page?"
+  },
+  "thinks-two-flips-cancel": {
+   "looks": "thinks that two flips always lead back",
+   "suggests": "only across the same line",
+   "next": "write down the point after the first step"
+  },
+  "does-one-of-two-steps": {
+   "looks": "does one of the two flips",
+   "suggests": "the second is missing",
+   "next": "take the image and go on"
+  },
+  "mixes-up-the-mirror-line": {
+   "looks": "uses an upright mirror line for a level one, or the other way around",
+   "suggests": "letters can have one and not the other",
+   "next": "fold the letter in your mind"
+  },
+  "forgets-the-right-angle": {
+   "looks": "leaves out the right angle",
+   "suggests": "the middle alone does not fix the line",
+   "next": "how many lines go through the middle?"
+  },
+  "thinks-a-flip-changes-size": {
+   "looks": "changes size or angles",
+   "suggests": "the image looks different",
+   "next": "fold: both lie on top of each other"
+  },
+  "misses-the-other-diagonal": {
+   "looks": "uses the rule for y = x",
+   "suggests": "y = −x runs the other way",
+   "next": "where does (1, 0) go?"
+  },
+  "does-not-see-the-reason": {
+   "looks": "gives a reason that has nothing to do with a mirror",
+   "suggests": "may not know who looks at it",
+   "next": "who sees it in a mirror?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "across-an-axis",
+   "can": "axis",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "movePoint",
+   "items": 8,
+   "params": {
+    "forms": [
+     "reflectX",
+     "reflectY"
+    ]
+   }
+  },
+  {
+   "id": "axis-or-diagonal",
+   "can": "mixed",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "movePoint",
+   "items": 8,
+   "params": {
+    "forms": [
+     "reflectDiagonal",
+     "reflectX",
+     "reflectY"
+    ]
+   }
+  },
+  {
+   "id": "where-is-the-mirror",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "mirror",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A(2, 3) is reflected, and A′ is (2, −3).",
+      "a": "the x-axis",
+      "no": {
+       "the y-axis": "mixes-up-the-two-axes",
+       "the line y = x": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A(2, 3) is reflected, and A′ is (3, 2).",
+      "a": "the line y = x",
+      "no": {
+       "the y-axis": "mixes-up-the-two-axes",
+       "the x-axis": "mixes-up-the-two-axes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A(1, 4) is reflected across the upright line x = 3.",
+      "a": "(5, 4)",
+      "no": {
+       "(−1, 4)": "uses-the-axis-instead-of-the-line",
+       "(3, 4)": "stops-at-the-mirror"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A(6, 1) is reflected across the level line y = 4.",
+      "a": "(6, 7)",
+      "no": {
+       "(6, −1)": "uses-the-axis-instead-of-the-line",
+       "(2, 1)": "mixes-up-the-two-axes"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A(2, 5) is reflected, and A′ is (8, 5).",
+      "a": "at x = 5",
+      "no": {
+       "at x = 6": "gives-unequal-distances",
+       "at y = 5": "mixes-up-the-two-axes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The point (0, 6) is reflected across the y-axis.",
+      "a": "(0, 6)",
+      "no": {
+       "(0, −6)": "mixes-up-the-two-axes",
+       "(6, 0)": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i7",
+      "a": "those on the mirror line",
+      "no": {
+       "none at all": "forgets-the-points-on-the-line",
+       "the center of the shape": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You reflect a triangle, and then the image across the same line.",
+      "a": "the first triangle",
+      "no": {
+       "a third triangle on the other side": "does-not-test-the-claim",
+       "the triangle upside down": "thinks-of-a-half-turn"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A shape is reflected across the x-axis, then the image across the y-axis.",
+      "a": "(−3, −2)",
+      "no": {
+       "(3, 2)": "thinks-two-flips-cancel",
+       "(3, −2)": "does-one-of-two-steps"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Triangle ABC is named clockwise.",
+      "a": "counterclockwise",
+      "no": {
+       "clockwise": "slides-instead-of-flipping",
+       "It depends on the mirror line.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A word on a shirt is seen in a bathroom mirror.",
+      "a": "TOOT",
+      "no": {
+       "BOB": "mixes-up-the-mirror-line",
+       "NOON": "thinks-of-a-half-turn"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A mirror lies flat under a word, along its lower edge.",
+      "a": "CODE",
+      "no": {
+       "TOMATO": "mixes-up-the-mirror-line",
+       "WAIT": "mixes-up-the-mirror-line"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A point is 4 cm from the mirror line.",
+      "a": "8 cm",
+      "no": {
+       "4 cm": "stops-at-the-mirror",
+       "2 cm": "gives-unequal-distances"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "P and its image P′ are joined.",
+      "a": "at a right angle, in its middle",
+      "no": {
+       "at a right angle, at one of its ends": "gives-unequal-distances",
+       "in its middle, at any angle": "forgets-the-right-angle"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Eli reflects (−4, 2) across the y-axis and writes (−4, −2).",
+      "a": "He changed the height.",
+      "no": {
+       "He should have changed both signs.": "changes-both-signs",
+       "Nothing: one sign has changed.": "mixes-up-the-two-axes"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Mai reflects (−4, 2) across the y-axis and says: x gets a minus, so it is −4.",
+      "a": "The opposite of −4 is 4.",
+      "no": {
+       "The 2 must change as well.": "changes-both-signs",
+       "The two numbers trade places.": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A square with corners (1, 1), (3, 1), (3, 3), (1, 3) is reflected across y = x.",
+      "a": "The square lands on itself.",
+      "no": {
+       "It lands in the opposite quadrant.": "changes-both-signs",
+       "It lands below the x-axis.": "mixes-up-the-two-axes"
+      }
+     },
+     {
+      "id": "i18",
+      "a": "(x, y) → (x, −y)",
+      "no": {
+       "(x, y) → (x, y − 3)": "slides-instead-of-flipping",
+       "(x, y) → (−x, −y)": "thinks-of-a-half-turn"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A triangle has the sides 5, 6 and 7. It is reflected across a slanted line.",
+      "a": "5, 6 and 7",
+      "no": {
+       "It depends on the slant.": "thinks-a-flip-changes-size",
+       "7, 6 and 5, each side changed": "thinks-a-flip-changes-size"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A shape crosses the mirror line.",
+      "a": "Yes, each part goes to the other side.",
+      "no": {
+       "No, it must stand beside the line.": "forgets-the-points-on-the-line",
+       "Yes, but only the larger part moves.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A traced letter F is slid and turned on the table, never lifted.",
+      "a": "No, it has to be turned over.",
+      "no": {
+       "Yes, after a half turn.": "thinks-of-a-half-turn",
+       "Yes, after a long slide.": "slides-instead-of-flipping"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A letter H is slid on the table.",
+      "a": "Yes, it is its own mirror image.",
+      "no": {
+       "No, a mirror image never fits.": "does-not-test-the-claim",
+       "Only if the paper is turned over.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In a game, a ball rolls straight at a wall and bounces off evenly. You want to hit a target T by way of the wall.",
+      "a": "at the image of T behind the wall",
+      "no": {
+       "at the point of the wall nearest to T": "stops-at-the-mirror",
+       "at the middle of the wall": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A′ of A(a, b) across the x-axis lies on the same spot as A.",
+      "a": "b is 0",
+      "no": {
+       "a is 0": "mixes-up-the-two-axes",
+       "a and b are equal": "swaps-x-and-y"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "(5, 2) is reflected across the line y = −x.",
+      "a": "(−2, −5)",
+      "no": {
+       "(2, 5)": "misses-the-other-diagonal",
+       "(−5, −2)": "misses-the-other-diagonal"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A photo shows a clock in a mirror. The hands seem to show 3 o’clock.",
+      "a": "9 o’clock",
+      "no": {
+       "3 o’clock": "slides-instead-of-flipping",
+       "6 o’clock": "thinks-of-a-half-turn"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The word on the front of some ambulances is painted in mirror writing.",
+      "a": "Drivers ahead read it in their mirrors.",
+      "no": {
+       "It can be read from far away.": "does-not-see-the-reason",
+       "It looks right to people in the street.": "does-not-see-the-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "the direction around the shape",
+      "no": {
+       "the angles of the shape": "thinks-a-flip-changes-size",
+       "the area of the shape": "thinks-a-flip-changes-size"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An image is as far from the mirror line as the shape. Ira draws it on the same side.",
+      "a": "It has to lie on the other side.",
+      "no": {
+       "It has to be farther away.": "gives-unequal-distances",
+       "It has to be smaller.": "thinks-a-flip-changes-size"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Reflect (7, 0) across the x-axis.",
+      "a": "(7, 0)",
+      "no": {
+       "(−7, 0)": "mixes-up-the-two-axes",
+       "(0, 7)": "swaps-x-and-y"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "fold-and-press",
+   "can": "fold",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "l": "an upright line",
+      "x": "a letter F"
+     },
+     {
+      "l": "a slanted line",
+      "x": "a flag"
+     },
+     {
+      "l": "a line that cuts through the shape",
+      "x": "a triangle with three different sides"
+     },
+     {
+      "l": "a level line",
+      "x": "a letter R"
+     }
+    ]
+   },
+   "materials": "thin paper, a soft pencil, a ruler",
+   "setup": "draw {l} across the middle of the sheet; draw {x} with strong pencil lines, beside the line or on it as the task says; name its corners A, B, C and so on",
+   "ask": "before you fold: sketch lightly where you expect the image | fold along the line, drawing outside; hold it against a shut window in daylight, not toward the sun, and trace what shines through, or rub hard on the back | open it: join A to its image, B to its image: how do these lines meet the fold? measure both halves | go around the corners in order in both shapes: what is different? | draw a point on the fold: where is its image? | explain why folding makes the distances equal and the angle right",
+   "watch": [
+    {
+     "see": "the sketch is a slid copy",
+     "means": "the image faces the other way",
+     "next": "which corner is nearest to the line in both?"
+    },
+    {
+     "see": "the joining lines are not at a right angle",
+     "means": "the fold missed the line a little",
+     "next": "fold again exactly on the line"
+    },
+    {
+     "see": "the image is on the wrong side of the sheet",
+     "means": "the pencil lines were inside or outside the fold",
+     "next": "trace it once more on the front"
+    },
+    {
+     "see": "it says “equal because the paper is the same”",
+     "means": "nearly there",
+     "next": "which two lengths lie on top of each other when it is folded?"
+    }
+   ],
+   "safety": "use a shut window you can reach from the floor; do not look toward the sun"
+  }
+ ],
+ "left_out": {
+  "symmetry of shapes": "topic line-symmetry",
+  "any slanted line with numbers": "later",
+  "mirrors such as x = 3 with fresh numbers": "no form yet; in the list"
+ },
+ "sources": [
+  "https://distantreader.org/stacks/journals/mej/mej-11075.pdf"
+ ],
+ "lines": {
+  "mirror.i1": "Which line is the mirror?",
+  "mirror.i1.why": "x stays, the height changes sides. So the mirror is the horizontal axis.",
+  "mirror.i2": "Which line is the mirror?",
+  "mirror.i2.why": "The two numbers trade places.",
+  "mirror.i3": "Where is A′?",
+  "mirror.i3.why": "A is 2 left of the line. The image is 2 right of it.",
+  "mirror.i4": "Where is A′?",
+  "mirror.i4.why": "A is 3 below the line. The image is 3 above it.",
+  "mirror.i5": "Where is the mirror?",
+  "mirror.i5.why": "The mirror runs through the middle between 2 and 8.",
+  "mirror.i6": "Where does it land?",
+  "mirror.i6.why": "It lies on the mirror, so it stays.",
+  "mirror.i7": "Which points stay where they are in a reflection?",
+  "mirror.i7.why": "Their distance from the line is zero, on both sides.",
+  "mirror.i8": "What do you get?",
+  "mirror.i8.why": "Each point goes across and back again.",
+  "mirror.i9": "Where does (3, 2) end?",
+  "mirror.i9.why": "First (3, −2), then (−3, −2). Together that is a half turn.",
+  "mirror.i10": "How do A′, B′, C′ run after a reflection?",
+  "mirror.i10.why": "A mirror always reverses the direction, whatever the line.",
+  "mirror.i11": "Which word looks the same in the mirror?",
+  "mirror.i11.why": "T and O have an upright mirror line, and the word reads the same from both ends.",
+  "mirror.i12": "Which word looks the same in it?",
+  "mirror.i12.why": "C, O, D and E each have a level mirror line.",
+  "mirror.i13": "How far apart are the point and its image?",
+  "mirror.i13.why": "The line runs through the middle: 4 cm on each side.",
+  "mirror.i14": "How does the joining line meet the mirror line?",
+  "mirror.i14.why": "Straight across, and equally far on both sides. The mirror is the perpendicular bisector.",
+  "mirror.i15": "What went wrong?",
+  "mirror.i15.why": "Across the y-axis left and right change: (4, 2).",
+  "mirror.i16": "What does she forget?",
+  "mirror.i16.why": "Changing the sign turns −4 into 4.",
+  "mirror.i17": "What do you see?",
+  "mirror.i17.why": "Trading x and y sends each corner to a corner.",
+  "mirror.i18": "Which rule is a reflection?",
+  "mirror.i18.why": "It keeps x and flips the height. The others slide or make a half turn.",
+  "mirror.i19": "How long are the sides of the image?",
+  "mirror.i19.why": "A reflection keeps every length, whatever the line.",
+  "mirror.i20": "Can it be reflected?",
+  "mirror.i20.why": "The rule works point by point.",
+  "mirror.i21": "Can it cover its mirror image?",
+  "mirror.i21.why": "Slides and turns keep the direction, a mirror reverses it.",
+  "mirror.i22": "Can it cover its mirror image?",
+  "mirror.i22.why": "H has a mirror line, so nothing changes when it is flipped.",
+  "mirror.i23": "Where do you aim?",
+  "mirror.i23.why": "The way to the image is straight. Fold it at the wall and it leads to T.",
+  "mirror.i24": "What do you know?",
+  "mirror.i24.why": "Only points on the mirror stay, and on the x-axis the height is 0.",
+  "mirror.i25": "Where does it land?",
+  "mirror.i25.why": "This diagonal goes down to the right. The numbers trade places, and both change sign.",
+  "mirror.i26": "What time is it?",
+  "mirror.i26.why": "Left and right are changed: the short hand points to the 9.",
+  "mirror.i27": "Why?",
+  "mirror.i27.why": "A mirror flips it once more, and twice flipped reads right.",
+  "mirror.i28": "What does a reflection change?",
+  "mirror.i28.why": "Lengths, angles and area stay. Clockwise becomes counterclockwise.",
+  "mirror.i29": "What is missing?",
+  "mirror.i29.why": "Equal distance and opposite sides belong together.",
+  "mirror.i30": "Where does it land?",
+  "mirror.i30.why": "It lies on the x-axis, and that is the mirror."
+ }
+}

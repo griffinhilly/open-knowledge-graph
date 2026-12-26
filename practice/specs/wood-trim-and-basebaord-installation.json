@@ -1,0 +1,768 @@
+{
+ "topic": "wood-trim-and-basebaord-installation",
+ "learner": "self",
+ "understand": {
+  "corner": "outside corners get two slanted cuts; inside corners get one square end and one piece cut to the shape of the first",
+  "half": "each piece of a miter takes half of the real corner angle",
+  "real": "real corners are seldom exactly 90 degrees, so measure",
+  "list": "a cutting list names each wall, its length and the kind of both ends",
+  "who": "you measure, draw, work out and test with cardboard; saws, nailers and old painted trim are for trained grown-ups"
+ },
+ "can": {
+  "joint": {
+   "claim": "recognize",
+   "does": "names the joint for a place in a room"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the mistake in measuring or joining and gives the reason"
+  },
+  "angle": {
+   "claim": "produce",
+   "does": "halves a corner angle to find the miter"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "makes a cutting list for a room and works out the boards"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-joint-goes-here",
+   "can": "joint",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "jnt",
+    "groups": {
+     "o": "a miter: two slanted cuts",
+     "i": "a coped joint: one follows the other",
+     "x": "a plain square end"
+    },
+    "items": [
+     {
+      "t": "A chimney sticks out into the room, and the board turns around its edge.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A wide pillar stands in the hall. The boards wrap all around it.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "The frame of a picture needs four corners that look alike.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "The top of a door frame meets its side, and the grooves must run on.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A half-wall ends, and the board goes around to its other side.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The wall bulges into the room, and its corner measures 135 degrees.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Your nose would hit this corner if you walked along the wall and it was dark.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A kitchen island gets trim around all four sides.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A low step has a shaped strip along the front and around to the side.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The trim around a wooden box must show no cut ends.",
+      "g": "o",
+      "e": {
+       "i": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Two walls meet behind the sofa like the inside of a box.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "In the back of the closet the side wall meets the rear wall.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Dust collects in this corner, and a round ball rolls into it.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "All four corners of a plain, empty room, seen from the middle.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The corner behind the open door, where the hall meets the wall.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The wall behind the bed meets the wall with the window.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The alcove for the desk has two back corners.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "In dry winters slanted cuts opened a gap here, deep in the corner by the bookcase.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The corner measures 88 degrees and closes in on you from both sides.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Two walls of a stair landing meet where the umbrella stand fits in.",
+      "g": "i",
+      "e": {
+       "o": "mixes-up-near-ones",
+       "x": "goes-by-the-look"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The board reaches the side of a door frame.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The first piece on a wall runs right into the hollow of the corner, before the second arrives.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A built-in cupboard stops the board.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A piece sits between two door frames, 14 inches apart.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The strip ends behind the washing machine, tight against a post.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A stone fireplace sticks out farther than the board that meets it.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A short piece fills the wall from the frame to the tub.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The hall board ends at the first stair, against a wide side board.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A plain, flat strip runs into the side of a cabinet.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The board stops against the block that stands at the foot of the door frame.",
+      "g": "x",
+      "e": {
+       "o": "more-is-better",
+       "i": "more-is-better"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "measure-and-join",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A corner measures 90 degrees.",
+      "a": "45 degrees",
+      "no": {
+       "90 degrees": "wrong-number",
+       "180 degrees": "wrong-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A corner measures 94 degrees. Both pieces are cut at 45.",
+      "a": "A gap",
+      "no": {
+       "A perfect corner": "goes-by-the-look",
+       "Pieces that are too long by a foot": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A bay window corner has 130 degrees.",
+      "a": "65 degrees",
+      "no": {
+       "45 degrees": "old-rule",
+       "130 degrees": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“All rooms have square corners.”",
+      "a": "One measured corner of 88 degrees",
+      "no": {
+       "A look at the floor plan": "goes-by-the-look",
+       "A photo from the door": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A wall is 10 feet 4 inches long. The board is 10 feet.",
+      "a": "A second piece and a joint",
+      "no": {
+       "A stronger pull on the board": "more-is-better",
+       "A nail in the gap": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Four walls: 14, 11, 14 and 11 feet. One door is 3 feet wide.",
+      "a": "47 feet",
+      "no": {
+       "50 feet": "wrong-number",
+       "154 feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "47 feet, plus 10 percent for cuts. Boards are 8 feet long.",
+      "a": "7",
+      "no": {
+       "6": "wrong-number",
+       "5": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Measure twice, cut once.” The first number is 71 1/4, the second 71 3/4.",
+      "a": "Measure a third time",
+      "no": {
+       "Take the middle": "wrong-number",
+       "Take the first one, it was fresh": "old-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The old baseboard is from 1935, with many coats of paint. Someone brings a crowbar.",
+      "a": "A lead test",
+      "no": {
+       "A second crowbar": "more-is-better",
+       "A dust sheet over the sofa": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Three nails went into drywall between the studs. The board is loose after a month.",
+      "a": "The solid wood behind",
+      "no": {
+       "The middle of the board": "goes-by-the-look",
+       "The glue in the drywall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A nail is to go in right above an outlet.",
+      "a": "A cable often runs up there",
+      "no": {
+       "The nail would be seen": "goes-by-the-look",
+       "The outlet is too low for a nail": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A nail goes in, and a hiss with a smell of rotten eggs comes out.",
+      "a": "Go out at once, call 911 outside",
+      "no": {
+       "Open the window and look for the hole": "stays-in-danger",
+       "Press a thumb on it": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Outside corner: a gap is filled with thick caulk.",
+      "a": "A crack in the caulk",
+      "no": {
+       "A stronger corner than before": "more-is-better",
+       "A rounder wall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The painter leaves the sawn ends bare in a damp hall.",
+      "a": "Take up water and swell",
+      "no": {
+       "Turn into plastic": "does-not-know-it-yet",
+       "Dry out the hall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Test pieces of cardboard do not close at the corner.",
+      "a": "You learn the angle before any wood is cut",
+      "no": {
+       "It saves the cardboard": "goes-by-the-look",
+       "It proves that the wall is wet and has to dry first": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The cut piece is 1/4 inch too long. Another is 1/4 inch too short.",
+      "a": "The long one",
+      "no": {
+       "The short one": "mixes-up-near-ones",
+       "Both by pulling hard": "more-is-better"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A person holds a short piece by hand next to the blade.",
+      "a": "A clamp holds it, or a longer piece is used",
+      "no": {
+       "Hold it with two fingers": "stays-in-danger",
+       "Cut faster": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A cordless nailer is jammed. The worker looks into its nose.",
+      "a": "Taking the battery out first",
+      "no": {
+       "Wiping the handle": "goes-by-the-look",
+       "Turning on the light": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "In summer the coped joint is tight. In dry January you see a hair of shadow.",
+      "a": "The gap lies behind the overlap",
+      "no": {
+       "Coped wood does not move": "does-not-know-it-yet",
+       "January light is weaker": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A list says: “Wall 1: 84”.",
+      "a": "The unit and the kind of each end",
+      "no": {
+       "The name of the wall's color": "goes-by-the-look",
+       "The day of the week": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "On a miter saw, a corner of 120 degrees outside is planned.",
+      "a": "60 degrees",
+      "no": {
+       "30 degrees": "mixes-up-near-ones",
+       "40 degrees": "wrong-number"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The floor is wavy. The board touches it at two points only.",
+      "a": "A thin strip that bends along the floor",
+      "no": {
+       "A pile of caulk an inch high": "more-is-better",
+       "A heavier board that presses the floor flat": "more-is-better"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Lengths for one 8-foot board: 50 inches, 30 inches and 20 inches.",
+      "a": "No, 100 is more than 96",
+      "no": {
+       "Yes, three is fewer than eight": "wrong-number",
+       "Yes, if they are cut fast": "more-is-better"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You are 13 and good at measuring.",
+      "a": "List, drawing, cardboard corners",
+      "no": {
+       "The miter saw, with goggles on": "stays-in-danger",
+       "The nailer, if someone watches": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "half-the-corner",
+   "can": "angle",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "bisector"
+    ]
+   }
+  },
+  {
+   "id": "cutting-list",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "11 by 13 feet, one door of 3 feet in a short wall, four hollow corners",
+      "k": "48 minus 3 is 45 feet. Plus 10 percent: 49.5 feet. Boards of 8 feet: at least 7; the list may need more, since pieces do not always fit"
+     },
+     {
+      "r": "8 by 9 feet, one door of 2.5 feet, a pillar of 1 by 1 foot standing in a corner, so that one outside corner is added",
+      "k": "34 minus 2.5 is 31.5 feet; the pillar does not change the distance around: it takes away as much as it adds. Plus 10 percent: 34.65 feet. At least 5 boards of 8 feet. One outside miter"
+     },
+     {
+      "r": "14 by 15 feet, two doors of 3 feet each, four hollow corners",
+      "k": "58 minus 6 is 52 feet. Plus 10 percent: 57.2 feet. At least 8 boards of 8 feet, and joints on the long walls"
+     },
+     {
+      "r": "6 by 7 feet, one door of 2.5 feet, a cupboard that covers 4 feet of one wall",
+      "k": "26 minus 2.5 minus 4 is 19.5 feet. Plus 10 percent: 21.45 feet. At least 3 boards of 8 feet. Square ends at the cupboard"
+     }
+    ]
+   },
+   "materials": "paper, pencil, ruler; cardboard strips, scissors and a shoe box for the corners",
+   "setup": "a made-up room: {r}",
+   "ask": "draw the room from above and number the walls | write a list: wall, length in feet, left end, right end | add up, add 10 percent, divide by 8 feet and round up | compare: {k} | cut two cardboard strips and fit them around an outer corner of the box: which angle does each one have? | write one line for the person who will do the cutting: what must be measured again on the spot?",
+   "watch": [
+    {
+     "see": "If you forgot the door",
+     "means": "Baseboard stops at the frame.",
+     "next": "Take the width of the door away."
+    },
+    {
+     "see": "If all ends are called “45”",
+     "means": "That fits only outer corners of 90 degrees.",
+     "next": "Write the kind of joint, and the measured angle."
+    },
+    {
+     "see": "If the number of boards is exact",
+     "means": "A real room needs whole pieces that fit the walls.",
+     "next": "Try to place the lengths on the boards with a drawing."
+    },
+    {
+     "see": "If your cardboard has a gap",
+     "means": "The corner of the box may not be square either.",
+     "next": "Change the angle a little and note it."
+    }
+   ],
+   "safety": "cardboard and scissors only, no saw, no nailer, no wall | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. | Pulling off old painted trim makes such dust too, so the same rule holds for it."
+  }
+ ],
+ "left_out": {
+  "studs and fasteners": "fastener-and-hardware-selection-basics",
+  "caulk": "caulk-selection-and-application",
+  "halving angles without a room": "angle-bisectors"
+ },
+ "lines": {
+  "jnt": "A place where two pieces of shaped baseboard, or a board and something else, meet. What do carpenters mostly use?",
+  "jnt.o": "two slanted ends meet, so that the front shows no cut end",
+  "jnt.i": "one piece runs into the corner, and the next is cut to its shape",
+  "jnt.x": "the board stops flat against something, or its end is hidden",
+  "jnt.w1": "the corner points at you",
+  "jnt.w2": "each turn goes around an outer edge",
+  "jnt.w3": "the pattern runs around each turn",
+  "jnt.w4": "both pieces are cut at a slant",
+  "jnt.w5": "the board turns around two outer edges",
+  "jnt.w6": "each piece takes half of the angle",
+  "jnt.w7": "it points out into the room",
+  "jnt.w8": "all four corners point outward",
+  "jnt.w9": "the strip turns an outer edge",
+  "jnt.w10": "slanted cuts hide the ends",
+  "jnt.w11": "the corner points away from you",
+  "jnt.w12": "you can put a broom into this corner",
+  "jnt.w13": "it is hollow",
+  "jnt.w14": "each of them is hollow",
+  "jnt.w15": "two walls close in on it",
+  "jnt.w16": "both walls look into the room",
+  "jnt.w17": "they point away from the room",
+  "jnt.w18": "a cut that follows the shape hides such movement",
+  "jnt.w19": "a shaped cut forgives a corner that is not square",
+  "jnt.w20": "things fit into a hollow corner",
+  "jnt.w21": "the frame is thicker, so the end is covered from view",
+  "jnt.w22": "the next piece will cover it",
+  "jnt.w23": "its end stands flat against the side",
+  "jnt.w24": "both ends meet something flat",
+  "jnt.w25": "nothing has to match",
+  "jnt.w26": "the stone hides the cut",
+  "jnt.w27": "both ends stand flat against something",
+  "jnt.w28": "the stair's side is thicker",
+  "jnt.w29": "there is no pattern to carry on",
+  "jnt.w30": "such corner blocks exist to make slanted cuts needless",
+  "trim.i1": "What angle does each piece of a miter take?",
+  "trim.i1.why": "two equal parts make up the corner",
+  "trim.i2": "What will you see?",
+  "trim.i2.why": "94 divided by 2 is 47, so 2 degrees are missing on each side",
+  "trim.i3": "What does each piece take?",
+  "trim.i3.why": "half of 130 is 65; 45 is right only for a corner of 90",
+  "trim.i4": "What disproves this fastest?",
+  "trim.i4.why": "one counterexample is enough",
+  "trim.i5": "What does the plan need?",
+  "trim.i5.why": "joints in long walls lie over a stud",
+  "trim.i6": "How much baseboard, without waste?",
+  "trim.i6.why": "all the way around is 50, and there is no board at the door",
+  "trim.i7": "How many boards at least?",
+  "trim.i7.why": "51.7 feet are needed, and 6 boards are only 48",
+  "trim.i8": "What now?",
+  "trim.i8.why": "two different numbers mean that at least one is wrong",
+  "trim.i9": "What comes first?",
+  "trim.i9.why": "pulling off painted trim breaks paint into dust and chips",
+  "trim.i10": "What did they miss?",
+  "trim.i10.why": "drywall alone hardly holds a nail",
+  "trim.i11": "Why is that a bad spot?",
+  "trim.i11.why": "cables run beside the studs near outlets; a detector for live cables comes first",
+  "trim.i12": "What does everybody do?",
+  "trim.i12.why": "gas: no switch, no phone inside, no searching",
+  "trim.i13": "What will show after a winter?",
+  "trim.i13.why": "the two pieces move; a tight fit is better than filler",
+  "trim.i14": "What do they do?",
+  "trim.i14.why": "end grain drinks much more than the face",
+  "trim.i15": "What is that good for?",
+  "trim.i15.why": "cardboard is cheap, and it shows the real corner",
+  "trim.i16": "Which one can be saved?",
+  "trim.i16.why": "you can take wood away, but not add it",
+  "trim.i17": "What is the rule for the grown-up?",
+  "trim.i17.why": "hands stay at least 6 inches from the blade",
+  "trim.i18": "What was forgotten?",
+  "trim.i18.why": "it can still shoot; the nose never points at a person",
+  "trim.i19": "Why does it look better than an open miter?",
+  "trim.i19.why": "both joints move, but one hides it",
+  "trim.i20": "What is missing?",
+  "trim.i20.why": "84 inches with two outside miters is another piece than 84 with square ends",
+  "trim.i21": "What is half of it?",
+  "trim.i21.why": "some saws count from the square cut and would show 30; the manual tells how to read the scale",
+  "trim.i22": "What do carpenters add?",
+  "trim.i22.why": "small round strips follow the floor better",
+  "trim.i23": "Do they fit?",
+  "trim.i23.why": "8 feet are 96 inches, and each cut takes a little too",
+  "trim.i24": "What is your part?",
+  "trim.i24.why": "a good list prevents most mistakes; the machines belong to a trained grown-up"
+ },
+ "sources": [
+  "https://www.jlconline.com/Training-the-Trades/coping-trim_o/ (summary only: coped joints hide movement and corners out of square)",
+  "https://www.finehomebuilding.com/project-guides/finish-trim-carpentry/coping-moldings (summary only)",
+  "practice/SAFETY-FACTS.md: old paint, power saw, gas smell",
+  "from memory, please check: scale of a miter saw counts from the square cut; joints in long walls over a stud",
+  "https://www.jlconline.com/Training-the-Trades/coping-trim_o/ (opened by the first checker: corners seldom square, slanted cuts open as wood shrinks)"
+ ]
+}

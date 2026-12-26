@@ -1,0 +1,582 @@
+{
+ "topic": "integers-and-number-line",
+ "learner": "self",
+ "understand": {
+  "line": "negative integers lie left of zero, positive ones right; all steps are equal; farther right is greater",
+  "opposite": "a number and its opposite are equally far from zero",
+  "size": "the size (distance from zero) and the place are two things: −9 is farther from zero than −4, and less",
+  "move": "colder, deeper, down: to the left; from −3 five to the left is −8",
+  "zero": "zero is an integer, neither positive nor negative"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads a number below zero and its opposite"
+  },
+  "far": {
+   "claim": "produce",
+   "does": "finds a distance from zero or between two points"
+  },
+  "order": {
+   "claim": "recognize",
+   "does": "finds the least, the greatest, the nearest to zero, the farthest from it"
+  },
+  "use": {
+   "claim": "transfer",
+   "does": "moves on the line in stories, tests claims, finds slips"
+  },
+  "walk": {
+   "claim": "explain",
+   "does": "records moves across zero and explains them"
+  }
+ },
+ "errors": {
+  "thinks-all-below-zero-is-the-same": {
+   "looks": "treats all negative numbers alike",
+   "suggests": "may think below zero is just nothing",
+   "next": "who needs more to get back to zero?"
+  },
+  "thinks-both-ends-never-stop": {
+   "looks": "says there is no greatest negative integer",
+   "suggests": "there is no least one; toward zero the line does stop",
+   "next": "which negative integer lies next to zero?"
+  },
+  "puts-zero-on-a-side": {
+   "looks": "counts zero as positive or negative",
+   "suggests": "may want a side for every number",
+   "next": "zero is where the sides meet"
+  },
+  "thinks-numbers-start-at-zero": {
+   "looks": "takes zero as the start",
+   "suggests": "true for counting things",
+   "next": "go one more step to the left"
+  },
+  "thinks-zero-is-nothing": {
+   "looks": "leaves zero out",
+   "suggests": "may think of nothing, not of a place",
+   "next": "point at zero on the line: it is a mark like the others"
+  },
+  "takes-the-whole-distance-for-each": {
+   "looks": "takes the whole distance for each side",
+   "suggests": "zero lies in the middle",
+   "next": "halve the distance"
+  },
+  "forgets-what-opposite-means": {
+   "looks": "forgets that opposites are equally far from zero",
+   "suggests": "may take opposite for any other number",
+   "next": "fold the line at zero: what meets?"
+  },
+  "turns-only-once": {
+   "looks": "turns once, not twice",
+   "suggests": "read past the second opposite",
+   "next": "fold twice"
+  },
+  "takes-the-sign-for-the-place": {
+   "looks": "thinks a minus in front always means below zero",
+   "suggests": "the letter itself may stand for a negative number",
+   "next": "put in −2"
+  },
+  "finds-one-side-only": {
+   "looks": "goes one way only",
+   "suggests": "a distance can go both ways",
+   "next": "try the other direction"
+  },
+  "gives-the-depth": {
+   "looks": "gives the depth of the top",
+   "suggests": "a height above the floor is asked",
+   "next": "draw both on an upright line"
+  },
+  "ignores-the-direction": {
+   "looks": "adds everything",
+   "suggests": "may have read past up and down",
+   "next": "mark each stop on the line"
+  },
+  "thinks-negative-is-always-far": {
+   "looks": "sets negative numbers apart from the others",
+   "suggests": "both sides follow one rule: equal steps",
+   "next": "count the steps from zero"
+  },
+  "does-not-count-the-steps": {
+   "looks": "goes by the look of the numbers",
+   "suggests": "may not have counted",
+   "next": "steps to zero plus steps beyond"
+  },
+  "leaves-out-the-start": {
+   "looks": "counts from zero",
+   "suggests": "the start is not always zero",
+   "next": "put a finger on the start first"
+  },
+  "loses-the-minus": {
+   "looks": "gives the size without the minus",
+   "suggests": "may have counted right and looked away from the side",
+   "next": "is the place left or right of zero?"
+  },
+  "counts-the-wrong-way": {
+   "looks": "moves the wrong way",
+   "suggests": "the numbers below zero grow in size to the left, so left can feel like more",
+   "next": "say it as weather: colder is left, warmer is right"
+  },
+  "counts-the-ends-too": {
+   "looks": "counts one or both ends though only the numbers between are asked",
+   "suggests": "may read “between” as if the ends belonged to it",
+   "next": "write down the numbers that lie between, without the two ends"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-point",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signedLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "read",
+     "opposite"
+    ]
+   }
+  },
+  {
+   "id": "how-far",
+   "can": "far",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signedLine",
+   "items": 8,
+   "params": {
+    "forms": [
+     "absolute",
+     "apart"
+    ]
+   }
+  },
+  {
+   "id": "least-greatest-nearest",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "signedOrder",
+   "items": 9,
+   "params": {
+    "forms": [
+     "int"
+    ]
+   }
+  },
+  {
+   "id": "moves-and-claims",
+   "can": "use",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "moves",
+    "items": [
+     {
+      "id": "i1",
+      "show": "It is −3 degrees. It gets 5 degrees colder.",
+      "a": "−8",
+      "no": {
+       "2": "counts-the-wrong-way",
+       "−2": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "It is −6 degrees. It gets 4 degrees warmer.",
+      "a": "−2",
+      "no": {
+       "−10": "counts-the-wrong-way",
+       "2": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A diver is at −4 meters and goes 6 meters deeper.",
+      "a": "−10 meters",
+      "no": {
+       "2 meters": "counts-the-wrong-way",
+       "−2 meters": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "An elevator goes from floor 5 to floor −2. The building has a floor 0.",
+      "a": "7",
+      "no": {
+       "3": "subtracts-the-sizes",
+       "5": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "In the morning it was −7 degrees, at noon 4 degrees.",
+      "a": "11 degrees",
+      "no": {
+       "3 degrees": "subtracts-the-sizes",
+       "−3 degrees": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two towns: −12 degrees and −5 degrees.",
+      "a": "the first, by 7",
+      "no": {
+       "the second, by 7": "ignores-the-minus",
+       "the first, by 17": "adds-the-sizes"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Dana owes 8 dollars to a friend. Eli owes 3 dollars. Nobody has any money.",
+      "a": "Eli, with −3",
+      "no": {
+       "Dana, with −8": "ignores-the-minus",
+       "neither of them": "thinks-all-below-zero-is-the-same"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ravi: −9 is greater than −4, because 9 is greater than 4.",
+      "a": "the distances from zero",
+      "no": {
+       "the numbers themselves": "ignores-the-minus",
+       "their places on the line": "counts-the-wrong-way"
+      }
+     },
+     {
+      "id": "i9",
+      "a": "−6, −1, 0, 3",
+      "no": {
+       "−1, −6, 0, 3": "ignores-the-minus",
+       "0, −1, 3, −6": "ignores-the-minus"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Two points on the number line: −3 and 2",
+      "a": "4",
+      "no": {
+       "5": "counts-the-ends-too",
+       "6": "counts-the-ends-too"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "−1",
+      "no": {
+       "There is none.": "thinks-both-ends-never-stop",
+       "0": "puts-zero-on-a-side"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "There is none.",
+      "no": {
+       "−1": "ignores-the-minus",
+       "0": "thinks-numbers-start-at-zero"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "It is an integer without a sign.",
+      "no": {
+       "It is the smallest positive integer.": "puts-zero-on-a-side",
+       "It is a gap, not a number.": "thinks-zero-is-nothing"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A number and its opposite are 14 steps apart.",
+      "a": "7 and −7",
+      "no": {
+       "14 and −14": "takes-the-whole-distance-for-each",
+       "0 and 14": "forgets-what-opposite-means"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "−5",
+      "no": {
+       "5": "turns-only-once",
+       "0": "forgets-what-opposite-means"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "a is a number on the line.",
+      "a": "No, for a = −2 it is 2.",
+      "no": {
+       "Yes, it has a minus sign.": "takes-the-sign-for-the-place",
+       "Yes, unless a is a fraction.": "takes-the-sign-for-the-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The point A is as far from −4 as from 2, and lies between them.",
+      "a": "at −1",
+      "no": {
+       "at 1": "loses-the-minus",
+       "at 3": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "You stand at −2 and go 3 steps left, then 7 steps right.",
+      "a": "at 2",
+      "no": {
+       "at 8": "counts-the-wrong-way",
+       "at 4": "leaves-out-the-start"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You go 4 steps to the left and land at −1.",
+      "a": "at 3",
+      "no": {
+       "at −5": "counts-the-wrong-way",
+       "at −3": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A number lies 6 steps from −2.",
+      "a": "4 or −8",
+      "no": {
+       "4 only": "finds-one-side-only",
+       "8 or −4": "takes-the-wrong-sign"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A sea floor is at −300 meters, a sea mountain on it has its top at −120 meters.",
+      "a": "180 meters",
+      "no": {
+       "420 meters": "adds-the-sizes",
+       "300 meters": "gives-the-depth"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "−5 < x and x < −1. x is an integer.",
+      "a": "−4, −3 or −2",
+      "no": {
+       "−5, −4, −3, −2 or −1": "counts-the-ends-too",
+       "2, 3 or 4": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "From −3 to 5: Pia counts −3, −2, −1, 0, 1, 2, 3, 4, 5 and says 9 steps.",
+      "a": "She counted the numbers, not the steps.",
+      "no": {
+       "She should have left out the zero.": "thinks-zero-is-nothing",
+       "She should have said 2 steps.": "subtracts-the-sizes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A game: 6 points up, 9 points down, 2 points up. You start at 0.",
+      "a": "−1",
+      "no": {
+       "1": "loses-the-minus",
+       "17": "ignores-the-direction"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The year −30 and the year 14, on a number line with a year 0.",
+      "a": "44 years",
+      "no": {
+       "16 years": "subtracts-the-sizes",
+       "45 years": "counts-the-marks"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The dots stand at −8, −2 and 3.",
+      "a": "−2",
+      "no": {
+       "3": "thinks-negative-is-always-far",
+       "−8": "takes-the-least-number"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Kim draws a line. From 0 to 5 it is 10 cm. From 0 to −5 it is 6 cm.",
+      "a": "The steps are not equally long.",
+      "no": {
+       "The negative side must be longer.": "thinks-negative-is-always-far",
+       "Zero has to stand at the left end.": "thinks-numbers-start-at-zero"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "from −9 to −1",
+      "no": {
+       "from 2 to 9": "does-not-count-the-steps",
+       "from −3 to 4": "does-not-count-the-steps"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A thermometer falls from 2 degrees to −6 degrees in 4 hours, evenly.",
+      "a": "2 degrees",
+      "no": {
+       "1 degree": "subtracts-the-sizes",
+       "8 degrees": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Take any two different negative integers.",
+      "a": "The one closer to zero is greater.",
+      "no": {
+       "The one with the larger digits is greater.": "ignores-the-minus",
+       "Their distance is a negative number.": "thinks-distance-can-be-negative"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "walk-across-zero",
+   "can": "walk",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "3",
+      "m": "5 left, 4 right, 6 left",
+      "e": "3, −2, 2, −4"
+     },
+     {
+      "s": "−2",
+      "m": "4 left, 9 right, 5 left",
+      "e": "−2, −6, 3, −2"
+     },
+     {
+      "s": "−5",
+      "m": "3 left, 6 right, 4 right",
+      "e": "−5, −8, −2, 2"
+     },
+     {
+      "s": "1",
+      "m": "7 left, 2 left, 10 right",
+      "e": "1, −6, −8, 2"
+     }
+    ]
+   },
+   "materials": "paper, pencil, a small thing to move, such as a button or a bit of paper",
+   "setup": "draw a line from −10 to 10 with equal steps; put the small thing on {s}",
+   "ask": "moves: {m}; before each one, say where you will land; then move and check ({e}) | write each move as weather or as an elevator ride | which move crossed zero? count its steps in two parts: to zero, and beyond | write three moves that end where they began; must the steps to the left and to the right be equal? why? | explain to somebody who says that −8 is more than −6: use the line, and a story",
+   "watch": [
+    {
+     "see": "counts the mark it stands on as step one",
+     "means": "then every landing is one off",
+     "next": "say zero while you stand still, one when you land"
+    },
+    {
+     "see": "goes right for “5 colder” because the size grows",
+     "means": "sizes grow to the left, numbers get smaller",
+     "next": "say the weather story"
+    },
+    {
+     "see": "the three moves end one off",
+     "means": "one step was lost at zero",
+     "next": "zero is a place like the others"
+    },
+    {
+     "see": "the explanation uses a rule only",
+     "means": "a rule is easy to forget",
+     "next": "add one real case, such as frost"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "written sums such as −3 − 5": "topics adding-integers and subtracting-integers; here the moves behind them",
+  "fractions below zero": "topic rational-numbers"
+ },
+ "sources": [
+  "https://par.nsf.gov/servlets/purl/10123108"
+ ],
+ "lines": {
+  "moves.i1": "What is the temperature now?",
+  "moves.i1.why": "Colder means to the left: from −3 five steps to −8.",
+  "moves.i2": "What is the temperature now?",
+  "moves.i2.why": "Warmer means to the right: from −6 four steps to −2. Zero is not reached.",
+  "moves.i3": "Where is the diver now?",
+  "moves.i3.why": "Deeper means farther below zero: −4 − 6 = −10.",
+  "moves.i4": "How many floors down does it go?",
+  "moves.i4.why": "Five floors down to 0, then two more.",
+  "moves.i5": "By how much did it rise?",
+  "moves.i5.why": "7 steps up to zero, then 4 more.",
+  "moves.i6": "Which one is colder, and by how much?",
+  "moves.i6.why": "The number −12 lies farther left. From −12 to −5 there are 7 steps.",
+  "moves.i7": "Written as numbers, who has more?",
+  "moves.i7.why": "On the line −3 lies to the right of −8. Owing less is having more.",
+  "moves.i8": "What did he compare?",
+  "moves.i8.why": "The number −9 is farther from zero, but it lies to the left of −4. So it is less.",
+  "moves.i9": "Which list goes from least to greatest?",
+  "moves.i9.why": "Read the line from left to right.",
+  "moves.i10": "How many integers lie between them?",
+  "moves.i10.why": "They are −2, −1, 0 and 1. The two ends do not count.",
+  "moves.i11": "Which is the greatest negative integer?",
+  "moves.i11.why": "It lies right next to zero on the left. Zero itself is not negative.",
+  "moves.i12": "Which is the least integer?",
+  "moves.i12.why": "From every integer you can go one more step to the left.",
+  "moves.i13": "What is true of zero?",
+  "moves.i13.why": "Zero has its own place on the line. It is neither positive nor negative.",
+  "moves.i14": "Which numbers are they?",
+  "moves.i14.why": "Both are the same distance from zero, so each is half of 14 away.",
+  "moves.i15": "What is the opposite of the opposite of −5?",
+  "moves.i15.why": "The opposite of −5 is 5, and the opposite of 5 is −5.",
+  "moves.i16": "Is −a always negative?",
+  "moves.i16.why": "The minus sign here says the opposite of a. If a is negative, its opposite is positive.",
+  "moves.i17": "Where is A?",
+  "moves.i17.why": "From −4 to 2 there are 6 steps. Three steps from −4 is −1.",
+  "moves.i18": "Where are you?",
+  "moves.i18.why": "From −2 to −5, then up to 2.",
+  "moves.i19": "Where did you start?",
+  "moves.i19.why": "Go back 4 steps to the right from −1.",
+  "moves.i20": "Which number can it be?",
+  "moves.i20.why": "You can go 6 steps to the right or to the left.",
+  "moves.i21": "How high is the mountain above the sea floor?",
+  "moves.i21.why": "Both are below zero, so the distance is 300 − 120.",
+  "moves.i22": "What can x be?",
+  "moves.i22.why": "x lies between the two numbers, and they do not belong to it.",
+  "moves.i23": "What went wrong?",
+  "moves.i23.why": "Nine numbers have eight steps between them.",
+  "moves.i24": "What is the score?",
+  "moves.i24.why": "0, 6, −3, −1.",
+  "moves.i25": "How far apart are they?",
+  "moves.i25.why": "30 steps to zero and 14 more.",
+  "moves.i26": "Which one is nearest to zero?",
+  "moves.i26.why": "The dot at −2 is 2 steps away, the dot at 3 is 3 steps away.",
+  "moves.i27": "What is wrong?",
+  "moves.i27.why": "On a number line each step has the same length, on both sides of zero.",
+  "moves.i28": "Which change is the largest?",
+  "moves.i28.why": "That is 8 steps. The other two are 7 steps each.",
+  "moves.i29": "How much does it fall in one hour?",
+  "moves.i29.why": "From 2 to −6 there are 8 steps, and 8 ÷ 4 = 2.",
+  "moves.i30": "What is always true of them?",
+  "moves.i30.why": "Closer to zero means farther to the right."
+ }
+}

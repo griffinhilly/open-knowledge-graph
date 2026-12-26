@@ -1,0 +1,200 @@
+{
+ "title": "Realism in painting",
+ "intro": "You are learning how Realist painters showed ordinary life of their own time. You ask what a painter saw, polished or mocked.",
+ "errors": {
+  "lifelike-is-realism": {
+   "means": "Sharp detail alone does not make a picture Realist.",
+   "next": "Ask what is shown, not how finely."
+  },
+  "poor-is-realism": {
+   "means": "A poor person in a picture does not make it Realist.",
+   "next": "Ask whether the person has been cleaned up or mocked."
+  },
+  "misses-the-polish": {
+   "means": "The scene may have been made prettier.",
+   "next": "Look at feet, hands, clothes and weather."
+  },
+  "misses-the-mockery": {
+   "means": "A mocking picture can show real people.",
+   "next": "Ask what is too large, too fat or too small."
+  },
+  "no-point-of-view": {
+   "means": "Observing still means having a view.",
+   "next": "Ask what was left out and who was put in the middle."
+  },
+  "only-the-skill": {
+   "means": "The reason may not lie in the painting skill.",
+   "next": "Ask who was shown, and how large."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case shows.",
+   "next": "Underline what the text gives."
+  }
+ },
+ "tasks": {
+  "seen-polished-or-mocked": {
+   "title": "Seen, polished or mocked?",
+   "about": "This checks that you can tell observed, idealized and satirical pictures apart."
+  },
+  "why-the-uproar": {
+   "title": "Why the uproar?",
+   "about": "This checks that you can say why Realist pictures stirred people."
+  },
+  "ten-minutes-as-it-is": {
+   "title": "Ten minutes as it is",
+   "materials": "paper and pencil",
+   "setup": "Stay ten minutes at one place: {p}.",
+   "say": "For five minutes, write only what you see, in short lines, with no “nice,” “ugly” or “sad.” Look above all for {f}.\nFor five more, draw one corner with the thing that does not fit.\nNow write two versions of three sentences each. One makes the place prettier, and one mocks it gently.\nCompare all three. Which facts went missing, and where?\nWhat do you say with the thing in the middle of your drawing?",
+   "watch": [
+    {
+     "see": "If your list is full of judgments:",
+     "means": "The eye goes to “nice” and “ugly” first.",
+     "next": "Replace each with what one could photograph."
+    },
+    {
+     "see": "If you find that nothing is happening:",
+     "means": "Then the small things begin.",
+     "next": "Write what is worn, bent, patched or left over."
+    },
+    {
+     "see": "If your mocking version hurts somebody:",
+     "means": "Satire should aim at the strong, or at yourself.",
+     "next": "Choose the thing that thinks too much of itself."
+    },
+    {
+     "see": "If you say you only drew what was there:",
+     "means": "You chose the corner.",
+     "next": "Name one thing that you left out, and why."
+    }
+   ],
+   "safety": "Write no names. Draw no recognizable strangers and take no pictures of them. Stay in places where you usually are."
+  },
+  "the-big-size": {
+   "title": "The big size",
+   "materials": "the largest paper you have, or several sheets taped together; pencil or crayon",
+   "setup": "The small moment: {t}.",
+   "say": "Think how the old painters would show {h}: in the middle, seen a little from below, with plenty of room.\nGive your moment that room, but add nothing noble: no crown, ray of light or smile. Keep two things that do not fit the grand size.\nSketch for twenty minutes, stick figures allowed. Hang it up and step back three meters. What does size alone do?\nWrite a title like Courbet’s: who, what, where, with no praise.",
+   "watch": [
+    {
+     "see": "If your person looks like a statue:",
+     "means": "That is the way back to the ideal.",
+     "next": "Let a shoulder hang or a bag slip."
+    },
+    {
+     "see": "If it looks like a joke:",
+     "means": "Large and small rub against each other.",
+     "next": "Take the joke out and see whether respect is left."
+    },
+    {
+     "see": "If your paper is large and your figure tiny:",
+     "means": "Then the room is large and not the person.",
+     "next": "Let the figure fill three quarters of the height."
+    },
+    {
+     "see": "If you ask what is so special about it:",
+     "means": "So did visitors in 1850.",
+     "next": "Say in one sentence who does this every day."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "three": "How are the people shown in this picture? Tap one. Then tap the check mark.",
+  "three.obs": "Nothing is made nicer, and nobody is laughed at.",
+  "three.ide": "Something is smoothed or lifted, so that it pleases or impresses.",
+  "three.sat": "Something is twisted or blown up, so that we laugh and think.",
+  "three.r1": "Courbet hides the faces and shows the work. Nothing is softened.",
+  "three.r2": "Millet shows strain and weight, and a distance between rich and poor.",
+  "three.r3": "Small, unfitting things are left in, as they happen in life.",
+  "three.r4": "Repin drew such men on the Volga before he painted them.",
+  "three.r5": "Tired people on a hard bench. Daumier could also be gentle.",
+  "three.r6": "Tanner shows patience and teaching where others drew jokes about Black musicians.",
+  "three.r7": "Eakins painted a real operation hall, with all that belongs to it.",
+  "three.r8": "Work and break stand side by side, as in a real mill.",
+  "three.r9": "A pose that nobody would choose for a portrait.",
+  "three.r10": "The room has not been cleaned up for the painter.",
+  "three.r11": "Rosa Bonheur went to the market again and again to see just this.",
+  "three.r12": "Nobody herds sheep in silk. Country life is a costume here.",
+  "three.r13": "The toil has been left out.",
+  "three.r14": "Poverty is made sweet, so that it can hang over the sofa.",
+  "three.r15": "He is lifted above the human measure.",
+  "three.r16": "He is a monument, not a certain person on a certain day.",
+  "three.r17": "Want turns into comfort for the viewer.",
+  "three.r18": "Age has been painted away.",
+  "three.r19": "A model from ancient art has been put into a boat.",
+  "three.r20": "Distance and light turn misery into mood.",
+  "three.r21": "Work becomes a holy picture.",
+  "three.r22": "Death is made neat.",
+  "three.r23": "Daumier’s Gargantua, 1831. It cost him six months of prison.",
+  "three.r24": "Politeness is blown up, and need stands beside it.",
+  "three.r25": "Overdoing the features is the tool of caricature.",
+  "three.r26": "The joke hits the one who pretends to know.",
+  "three.r27": "The series sharpens a charge: he cares for his fee.",
+  "three.r28": "The contrast is built up in order to bite.",
+  "three.r29": "A person is given an animal’s trait, so that we see a fault.",
+  "three.r30": "The pear was a well-known mocking sign for King Louis-Philippe.",
+  "three.r31": "Nobody looks like that. The sameness is the joke.",
+  "three.r32": "A bad custom is pushed one step further, until it is absurd.",
+  "three.r33": "Words as food: an invented picture that hits a real promise.",
+  "why.i1": "What was the scandal? Tap one. Then tap the check mark.",
+  "why.i1.why": "Such a size was kept for saints, heroes and battles. Size says: this matters.",
+  "why.i2": "Is this Realism, as the movement meant it? Tap one. Then tap the check mark.",
+  "why.i2.why": "Finely painted is one thing. The Realists asked for subjects from life around them.",
+  "why.i3": "Is this in the spirit of Realism? Tap one. Then tap the check mark.",
+  "why.i3.why": "What counts is the look at one’s own time. Smoothness does not matter.",
+  "why.i4": "What does Courbet’s saying mean? Tap one. Then tap the check mark.",
+  "why.i4.why": "It is a polite no. The words are handed down, but whether he said them so is not certain.",
+  "why.i5": "Why did three poor women frighten rich visitors? Tap one. Then tap the check mark.",
+  "why.i5.why": "Nothing in the picture threatens. The fear came along with the viewers.",
+  "why.i6": "What does the background do? Tap one. Then tap the check mark.",
+  "why.i6.why": "The distance between front and back is the message.",
+  "why.i7": "What is the weak step? Tap one. Then tap the check mark.",
+  "why.i7.why": "Whom to put in the middle, how large, from which side: each of these is a statement.",
+  "why.i8": "Why did a drawing bring prison, and a painting did not? Tap one. Then tap the check mark.",
+  "why.i8.why": "It also hit the king himself. What thousands can buy worries a government more.",
+  "why.i9": "What did Daumier do with real persons? Tap one. Then tap the check mark.",
+  "why.i9.why": "A caricature lies about the nose and may tell the truth about the man.",
+  "why.i10": "What does Repin’s boy add to the picture? Tap one. Then tap the check mark.",
+  "why.i10.why": "One different pose is enough. The painter does not give an answer.",
+  "why.i11": "What does this objection show? Tap one. Then tap the check mark.",
+  "why.i11.why": "He had been there and had drawn the men. For the picture he chose eleven whom we can get to know.",
+  "why.i12": "What does this sale show? Tap one. Then tap the check mark.",
+  "why.i12.why": "What a picture says and who hangs it on the wall are two questions.",
+  "why.i13": "How did Rosa Bonheur observe? Tap one. Then tap the check mark.",
+  "why.i13.why": "In trousers she was less stared at. Good observing begins with a place to stand.",
+  "why.i14": "What did Tanner set against the usual pictures? Tap one. Then tap the check mark.",
+  "why.i14.why": "He needed no speech. The care in the picture answers the mockery.",
+  "why.i15": "What tells you that this scene was polished? Tap one. Then tap the check mark.",
+  "why.i15.why": "Showing workers is not yet Realism. Ask how they are shown.",
+  "why.i16": "Which detail would a Realist leave in? Tap one. Then tap the check mark.",
+  "why.i16.why": "It is really there and flatters nobody. The rainbow polishes, the crow mocks.",
+  "why.i17": "What do painter and novelist have in common here? Tap one. Then tap the check mark.",
+  "why.i17.why": "The small, dull, unfitting things make us believe them.",
+  "why.i18": "Why is there no clear center? Tap one. Then tap the check mark.",
+  "why.i18.why": "Critics called it badly arranged. It can also be read as a decision.",
+  "why.i19": "What does the photo change? Tap one. Then tap the check mark.",
+  "why.i19.why": "Photographers choose too: moment, frame, distance.",
+  "why.i20": "Which claim goes too far? Tap one. Then tap the check mark.",
+  "why.i20.why": "The picture shows hard work and gives it room. His plans are not in it.",
+  "why.i21": "What is missing in this praise? Tap one. Then tap the check mark.",
+  "why.i21.why": "The skill is praised, and the look at society is passed over.",
+  "why.i22": "How can a portrait be Realist? Tap one. Then tap the check mark.",
+  "why.i22.why": "Realism is not tied to poor people. It is a way of not looking away.",
+  "why.i23": "Why did Courbet hide the faces? Tap one. Then tap the check mark.",
+  "why.i23.why": "Too old the one, too young the other for such work: so he described them. They stand for many.",
+  "why.i24": "What happened to that picture? Tap one. Then tap the check mark.",
+  "why.i24.why": "A photo gives the scene. It does not give the 2.6 meters before which one stood.",
+  "why.i25": "Which case is satire and not a plain report? Tap one. Then tap the check mark.",
+  "why.i25.why": "The missing half is invented and makes a point. The duck may well have been there.",
+  "why.i26": "What can satire do that a report cannot? Tap one. Then tap the check mark.",
+  "why.i26.why": "It sharpens, and so it also leaves out. For the sums you need a report.",
+  "why.i27": "Why did many follow this example? Tap one. Then tap the check mark.",
+  "why.i27.why": "Factories, cities and railways raised the same question everywhere: who are we now?",
+  "why.i28": "What would be the Realist title? Tap one. Then tap the check mark.",
+  "why.i28.why": "It names what is there. One of the others lifts her up, the other mocks the landlord.",
+  "why.i29": "What is the least that most people would say the painter owes him? Tap one. Then tap the check mark.",
+  "why.i29.why": "People argue about how much is owed. That one should ask hardly anybody will deny.",
+  "why.i30": "Which sentence is the most careful? Tap one. Then tap the check mark.",
+  "why.i30.why": "It says what you have seen and claims no more."
+ }
+}

@@ -1,0 +1,2048 @@
+{
+ "topic": "binary-number-system",
+ "learner": "self",
+ "understand": {
+  "place": "each place is worth two times the place to its right: 1, 2, 4, 8, 16, 32",
+  "read": "add the place values that have a 1 above them; a place with 0 adds nothing",
+  "write": "take the largest place value that fits, subtract, go on; places that are not used get a 0; or halve again and again and write the remainders from last to first",
+  "rules": "a number is odd exactly when its last bit is 1; a 0 put on at the right doubles it; a 0 put on at the left changes nothing",
+  "count": "n bits make 2 to the power n different patterns; the largest number is one less than that",
+  "why": "a circuit that tells only two states apart, low and high, makes few mistakes; so computers store bits"
+ },
+ "can": {
+  "read": {
+   "claim": "recognize",
+   "does": "reads a binary number"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes a number in binary"
+  },
+  "rules": {
+   "claim": "explain",
+   "does": "uses general rules about binary numbers and says why they hold"
+  },
+  "find": {
+   "claim": "explain",
+   "does": "finds the first wrong line in a worked conversion"
+  },
+  "pixel": {
+   "claim": "transfer",
+   "does": "stores a small picture as numbers"
+  },
+  "strip": {
+   "claim": "explain",
+   "does": "builds a strip of place values and shows why the row stops one short of the next place"
+  }
+ },
+ "errors": {
+  "counts-the-ones": {
+   "looks": "gives the number of ones",
+   "suggests": "each 1 may count as one, whatever its place",
+   "next": "write 16, 8, 4, 2, 1 over the digits"
+  },
+  "reads-from-the-wrong-end": {
+   "looks": "gives the number of the digits read backwards",
+   "suggests": "the smallest place may be put at the left",
+   "next": "the place at the right end is worth 1, as in 253"
+  },
+  "shifts-the-places": {
+   "looks": "gives twice or half the number",
+   "suggests": "the last place may be taken as 2, or a place is left out",
+   "next": "start at the right end with 1"
+  },
+  "slips-by-one-place": {
+   "looks": "one digit is wrong",
+   "suggests": "one place value was added or left out by mistake",
+   "next": "add up the place values of your answer as a check"
+  },
+  "drops-a-zero": {
+   "looks": "leaves out a 0 in the middle",
+   "suggests": "a place that is not used still needs its 0",
+   "next": "say each place aloud: used or not used?"
+  },
+  "reads-it-as-decimal": {
+   "looks": "reads the digits as an ordinary number",
+   "suggests": "the base is forgotten",
+   "next": "say the digits one by one: one, zero, one"
+  },
+  "mixes-up-the-rule": {
+   "looks": "uses a rule that belongs to another case",
+   "suggests": "the rule may be learned by heart without its reason",
+   "next": "test it on 101, which is 5"
+  },
+  "trusts-a-wrong-line": {
+   "looks": "takes a wrong line as right",
+   "suggests": "may check the last line only",
+   "next": "check each line against the one above"
+  },
+  "blames-a-right-line": {
+   "looks": "calls a right line wrong",
+   "suggests": "an earlier slip makes the later lines look wrong, or a sum was done too fast",
+   "next": "find the first line that goes wrong"
+  }
+ },
+ "tasks": [
+  {
+   "id": "read-the-bits",
+   "can": "read",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "read",
+    "items": [
+     {
+      "id": "i1",
+      "show": "1110",
+      "a": "14",
+      "no": {
+       "28": "shifts-the-places",
+       "1110": "reads-it-as-decimal",
+       "15": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "10110",
+      "a": "22",
+      "no": {
+       "13": "reads-from-the-wrong-end",
+       "44": "shifts-the-places",
+       "23": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "11110",
+      "a": "30",
+      "no": {
+       "15": "reads-from-the-wrong-end",
+       "4": "counts-the-ones",
+       "60": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "10010",
+      "a": "18",
+      "no": {
+       "9": "reads-from-the-wrong-end",
+       "2": "counts-the-ones",
+       "16": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "11000",
+      "a": "24",
+      "no": {
+       "48": "shifts-the-places",
+       "26": "slips-by-one-place",
+       "28": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1111",
+      "a": "15",
+      "no": {
+       "4": "counts-the-ones",
+       "30": "shifts-the-places",
+       "1111": "reads-it-as-decimal"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "11011",
+      "a": "27",
+      "no": {
+       "4": "counts-the-ones",
+       "54": "shifts-the-places",
+       "25": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "11111",
+      "a": "31",
+      "no": {
+       "5": "counts-the-ones",
+       "29": "slips-by-one-place",
+       "27": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "10001",
+      "a": "17",
+      "no": {
+       "34": "shifts-the-places",
+       "19": "slips-by-one-place",
+       "21": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "10111",
+      "a": "23",
+      "no": {
+       "29": "reads-from-the-wrong-end",
+       "4": "counts-the-ones",
+       "46": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1100",
+      "a": "12",
+      "no": {
+       "3": "reads-from-the-wrong-end",
+       "2": "counts-the-ones",
+       "24": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "1001",
+      "a": "9",
+      "no": {
+       "2": "counts-the-ones",
+       "4": "shifts-the-places",
+       "8": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "10100",
+      "a": "20",
+      "no": {
+       "40": "shifts-the-places",
+       "22": "slips-by-one-place",
+       "21": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "11001",
+      "a": "25",
+      "no": {
+       "19": "reads-from-the-wrong-end",
+       "50": "shifts-the-places",
+       "27": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "11010",
+      "a": "26",
+      "no": {
+       "11": "reads-from-the-wrong-end",
+       "3": "counts-the-ones",
+       "52": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1010",
+      "a": "10",
+      "no": {
+       "5": "reads-from-the-wrong-end",
+       "2": "counts-the-ones",
+       "8": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "10000",
+      "a": "16",
+      "no": {
+       "32": "shifts-the-places",
+       "18": "slips-by-one-place",
+       "20": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "11101",
+      "a": "29",
+      "no": {
+       "23": "reads-from-the-wrong-end",
+       "58": "shifts-the-places",
+       "31": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "11100",
+      "a": "28",
+      "no": {
+       "7": "reads-from-the-wrong-end",
+       "3": "counts-the-ones",
+       "56": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "10011",
+      "a": "19",
+      "no": {
+       "3": "counts-the-ones",
+       "17": "slips-by-one-place",
+       "9": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "101110",
+      "a": "46",
+      "no": {
+       "29": "reads-from-the-wrong-end",
+       "92": "shifts-the-places",
+       "47": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "111000",
+      "a": "56",
+      "no": {
+       "7": "reads-from-the-wrong-end",
+       "112": "shifts-the-places",
+       "58": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "111001",
+      "a": "57",
+      "no": {
+       "39": "reads-from-the-wrong-end",
+       "4": "counts-the-ones",
+       "114": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "111111",
+      "a": "63",
+      "no": {
+       "6": "counts-the-ones",
+       "61": "slips-by-one-place",
+       "59": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "110100",
+      "a": "52",
+      "no": {
+       "104": "shifts-the-places",
+       "54": "slips-by-one-place",
+       "53": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "101111",
+      "a": "47",
+      "no": {
+       "61": "reads-from-the-wrong-end",
+       "5": "counts-the-ones",
+       "94": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "100010",
+      "a": "34",
+      "no": {
+       "17": "reads-from-the-wrong-end",
+       "2": "counts-the-ones",
+       "68": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "101011",
+      "a": "43",
+      "no": {
+       "4": "counts-the-ones",
+       "41": "slips-by-one-place",
+       "21": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "110010",
+      "a": "50",
+      "no": {
+       "100": "shifts-the-places",
+       "54": "slips-by-one-place",
+       "51": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "110000",
+      "a": "48",
+      "no": {
+       "3": "reads-from-the-wrong-end",
+       "96": "shifts-the-places",
+       "50": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "100100",
+      "a": "36",
+      "no": {
+       "9": "reads-from-the-wrong-end",
+       "2": "counts-the-ones",
+       "72": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "101100",
+      "a": "44",
+      "no": {
+       "13": "reads-from-the-wrong-end",
+       "3": "counts-the-ones",
+       "40": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "100001",
+      "a": "33",
+      "no": {
+       "66": "shifts-the-places",
+       "35": "slips-by-one-place",
+       "37": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "100101",
+      "a": "37",
+      "no": {
+       "41": "reads-from-the-wrong-end",
+       "3": "counts-the-ones",
+       "74": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "101",
+      "a": "5",
+      "no": {
+       "2": "counts-the-ones",
+       "10": "shifts-the-places",
+       "1": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "110",
+      "a": "6",
+      "no": {
+       "3": "reads-from-the-wrong-end",
+       "2": "counts-the-ones",
+       "4": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "1000",
+      "a": "8",
+      "no": {
+       "16": "shifts-the-places",
+       "1000": "reads-it-as-decimal",
+       "10": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "111",
+      "a": "7",
+      "no": {
+       "3": "counts-the-ones",
+       "14": "shifts-the-places",
+       "111": "reads-it-as-decimal"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "100",
+      "a": "4",
+      "no": {
+       "1": "reads-from-the-wrong-end",
+       "8": "shifts-the-places",
+       "2": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "11",
+      "a": "3",
+      "no": {
+       "2": "counts-the-ones",
+       "6": "shifts-the-places",
+       "1": "slips-by-one-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "write-the-bits",
+   "can": "write",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "write",
+    "items": [
+     {
+      "id": "i1",
+      "show": "32",
+      "a": "100000",
+      "no": {
+       "100010": "slips-by-one-place",
+       "100100": "slips-by-one-place",
+       "1000000": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "39",
+      "a": "100111",
+      "no": {
+       "111001": "reads-from-the-wrong-end",
+       "10111": "drops-a-zero",
+       "1001110": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "27",
+      "a": "11011",
+      "no": {
+       "1111": "drops-a-zero",
+       "11001": "slips-by-one-place",
+       "11111": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "24",
+      "a": "11000",
+      "no": {
+       "11": "reads-from-the-wrong-end",
+       "1100": "drops-a-zero",
+       "10000": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "21",
+      "a": "10101",
+      "no": {
+       "10111": "slips-by-one-place",
+       "101010": "shifts-the-places",
+       "11101": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "51",
+      "a": "110011",
+      "no": {
+       "11011": "drops-a-zero",
+       "110111": "slips-by-one-place",
+       "1100110": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "60",
+      "a": "111100",
+      "no": {
+       "1111": "reads-from-the-wrong-end",
+       "11110": "drops-a-zero",
+       "111110": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "25",
+      "a": "11001",
+      "no": {
+       "1101": "drops-a-zero",
+       "10011": "reads-from-the-wrong-end",
+       "11000": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "53",
+      "a": "110101",
+      "no": {
+       "110111": "slips-by-one-place",
+       "1101010": "shifts-the-places",
+       "111101": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "46",
+      "a": "101110",
+      "no": {
+       "11110": "drops-a-zero",
+       "1011100": "shifts-the-places",
+       "101111": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "15",
+      "a": "1111",
+      "no": {
+       "1101": "slips-by-one-place",
+       "1011": "slips-by-one-place",
+       "11110": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "52",
+      "a": "110100",
+      "no": {
+       "1011": "reads-from-the-wrong-end",
+       "11100": "drops-a-zero",
+       "110000": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "49",
+      "a": "110001",
+      "no": {
+       "110011": "slips-by-one-place",
+       "110101": "slips-by-one-place",
+       "1100010": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "17",
+      "a": "10001",
+      "no": {
+       "1001": "drops-a-zero",
+       "10011": "slips-by-one-place",
+       "10101": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "37",
+      "a": "100101",
+      "no": {
+       "10101": "drops-a-zero",
+       "101001": "reads-from-the-wrong-end",
+       "100001": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "59",
+      "a": "111011",
+      "no": {
+       "110111": "reads-from-the-wrong-end",
+       "11111": "drops-a-zero",
+       "111001": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "34",
+      "a": "100010",
+      "no": {
+       "100110": "slips-by-one-place",
+       "1000100": "shifts-the-places",
+       "100011": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "36",
+      "a": "100100",
+      "no": {
+       "10100": "drops-a-zero",
+       "100110": "slips-by-one-place",
+       "1001000": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "22",
+      "a": "10110",
+      "no": {
+       "1101": "reads-from-the-wrong-end",
+       "1110": "drops-a-zero",
+       "101100": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "30",
+      "a": "11110",
+      "no": {
+       "1111": "reads-from-the-wrong-end",
+       "11100": "slips-by-one-place",
+       "11010": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "11",
+      "a": "1011",
+      "no": {
+       "1101": "reads-from-the-wrong-end",
+       "1111": "slips-by-one-place",
+       "10110": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "58",
+      "a": "111010",
+      "no": {
+       "10111": "reads-from-the-wrong-end",
+       "111110": "slips-by-one-place",
+       "1110100": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "12",
+      "a": "1100",
+      "no": {
+       "110": "drops-a-zero",
+       "11": "reads-from-the-wrong-end",
+       "1110": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "43",
+      "a": "101011",
+      "no": {
+       "11011": "drops-a-zero",
+       "101001": "slips-by-one-place",
+       "101010": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "18",
+      "a": "10010",
+      "no": {
+       "10110": "slips-by-one-place",
+       "100100": "shifts-the-places",
+       "10011": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "28",
+      "a": "11100",
+      "no": {
+       "1110": "drops-a-zero",
+       "11110": "slips-by-one-place",
+       "111000": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "61",
+      "a": "111101",
+      "no": {
+       "101111": "reads-from-the-wrong-end",
+       "11111": "drops-a-zero",
+       "111111": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "48",
+      "a": "110000",
+      "no": {
+       "11000": "drops-a-zero",
+       "11": "reads-from-the-wrong-end",
+       "110010": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "41",
+      "a": "101001",
+      "no": {
+       "101011": "slips-by-one-place",
+       "101101": "slips-by-one-place",
+       "1010010": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "38",
+      "a": "100110",
+      "no": {
+       "10110": "drops-a-zero",
+       "1001100": "shifts-the-places",
+       "100111": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "35",
+      "a": "100011",
+      "no": {
+       "10011": "drops-a-zero",
+       "110001": "reads-from-the-wrong-end",
+       "100001": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "31",
+      "a": "11111",
+      "no": {
+       "11101": "slips-by-one-place",
+       "11011": "slips-by-one-place",
+       "11110": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "57",
+      "a": "111001",
+      "no": {
+       "111011": "slips-by-one-place",
+       "111101": "slips-by-one-place",
+       "1110010": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "20",
+      "a": "10100",
+      "no": {
+       "1100": "drops-a-zero",
+       "10110": "slips-by-one-place",
+       "101000": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "16",
+      "a": "10000",
+      "no": {
+       "1": "reads-from-the-wrong-end",
+       "1000": "drops-a-zero",
+       "10010": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "50",
+      "a": "110010",
+      "no": {
+       "10011": "reads-from-the-wrong-end",
+       "11010": "drops-a-zero",
+       "110000": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i37",
+      "show": "63",
+      "a": "111111",
+      "no": {
+       "111101": "slips-by-one-place",
+       "111011": "slips-by-one-place",
+       "1111110": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i38",
+      "show": "45",
+      "a": "101101",
+      "no": {
+       "11101": "drops-a-zero",
+       "101111": "slips-by-one-place",
+       "1011010": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i39",
+      "show": "23",
+      "a": "10111",
+      "no": {
+       "11101": "reads-from-the-wrong-end",
+       "1111": "drops-a-zero",
+       "10101": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i40",
+      "show": "42",
+      "a": "101010",
+      "no": {
+       "10101": "reads-from-the-wrong-end",
+       "11010": "drops-a-zero",
+       "101000": "slips-by-one-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "rules-of-the-row",
+   "can": "rules",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rules",
+    "items": [
+     {
+      "id": "i1",
+      "show": "101 becomes 1010",
+      "a": "it doubles",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal",
+       "it grows by one": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1011 becomes 10110",
+      "a": "it doubles",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal",
+       "it grows by one": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "1101 becomes 11010",
+      "a": "it doubles",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal",
+       "it grows by one": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "10110 becomes 101100",
+      "a": "it doubles",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal",
+       "it grows by one": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "110 becomes 0110",
+      "a": "it stays the same",
+      "no": {
+       "it doubles": "mixes-up-the-rule",
+       "it is cut in half": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "1001 becomes 01001",
+      "a": "it stays the same",
+      "no": {
+       "it doubles": "mixes-up-the-rule",
+       "it is cut in half": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "1110 becomes 01110",
+      "a": "it stays the same",
+      "no": {
+       "it doubles": "mixes-up-the-rule",
+       "it is cut in half": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "10101 becomes 010101",
+      "a": "it stays the same",
+      "no": {
+       "it doubles": "mixes-up-the-rule",
+       "it is cut in half": "mixes-up-the-rule",
+       "it becomes ten times as large": "reads-it-as-decimal"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "3 bits",
+      "a": "7",
+      "no": {
+       "8": "mixes-up-the-rule",
+       "6": "mixes-up-the-rule",
+       "4": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "4 bits",
+      "a": "15",
+      "no": {
+       "16": "mixes-up-the-rule",
+       "8": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "5 bits",
+      "a": "31",
+      "no": {
+       "32": "mixes-up-the-rule",
+       "10": "mixes-up-the-rule",
+       "16": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "6 bits",
+      "a": "63",
+      "no": {
+       "64": "mixes-up-the-rule",
+       "12": "mixes-up-the-rule",
+       "32": "shifts-the-places"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "2 switches, each on or off",
+      "a": "4",
+      "no": {
+       "3": "mixes-up-the-rule",
+       "6": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "3 switches, each on or off",
+      "a": "8",
+      "no": {
+       "7": "mixes-up-the-rule",
+       "6": "mixes-up-the-rule",
+       "9": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "4 switches, each on or off",
+      "a": "16",
+      "no": {
+       "15": "mixes-up-the-rule",
+       "8": "mixes-up-the-rule",
+       "18": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "5 switches, each on or off",
+      "a": "32",
+      "no": {
+       "31": "mixes-up-the-rule",
+       "10": "mixes-up-the-rule",
+       "25": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "11?1?",
+      "a": "nothing about odd or even",
+      "no": {
+       "it is odd": "mixes-up-the-rule",
+       "it is even": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1?00",
+      "a": "it is even",
+      "no": {
+       "it is odd": "mixes-up-the-rule",
+       "nothing about odd or even": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "1??1",
+      "a": "it is odd",
+      "no": {
+       "it is even": "mixes-up-the-rule",
+       "nothing about odd or even": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "?0?1",
+      "a": "it is odd",
+      "no": {
+       "it is even": "mixes-up-the-rule",
+       "nothing about odd or even": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "111 + 1",
+      "a": "1000",
+      "no": {
+       "112": "reads-it-as-decimal",
+       "1111": "mixes-up-the-rule",
+       "1001": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "1011 + 1",
+      "a": "1100",
+      "no": {
+       "1012": "reads-it-as-decimal",
+       "10111": "mixes-up-the-rule",
+       "1101": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "1111 + 1",
+      "a": "10000",
+      "no": {
+       "1112": "reads-it-as-decimal",
+       "11111": "mixes-up-the-rule",
+       "10001": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "10011 + 1",
+      "a": "10100",
+      "no": {
+       "10012": "reads-it-as-decimal",
+       "100111": "mixes-up-the-rule",
+       "10101": "slips-by-one-place"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "1000\n111",
+      "a": "1000, the upper one",
+      "no": {
+       "111, the lower one": "counts-the-ones",
+       "they are equal": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "10000\n1111",
+      "a": "10000, the upper one",
+      "no": {
+       "1111, the lower one": "counts-the-ones",
+       "they are equal": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1100\n1011",
+      "a": "1100, the upper one",
+      "no": {
+       "1011, the lower one": "counts-the-ones",
+       "they are equal": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "10100\n1111",
+      "a": "10100, the upper one",
+      "no": {
+       "1111, the lower one": "counts-the-ones",
+       "they are equal": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1021, 0011, 1110, 1001",
+      "a": "1021",
+      "no": {
+       "0011": "mixes-up-the-rule",
+       "1110": "mixes-up-the-rule",
+       "1001": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "0011, 1001, 1301, 10101",
+      "a": "1301",
+      "no": {
+       "0011": "mixes-up-the-rule",
+       "1001": "mixes-up-the-rule",
+       "10101": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "11012, 1110, 1001, 10101",
+      "a": "11012",
+      "no": {
+       "1110": "mixes-up-the-rule",
+       "1001": "mixes-up-the-rule",
+       "10101": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "0011, 10101, 4110, 1110",
+      "a": "4110",
+      "no": {
+       "0011": "mixes-up-the-rule",
+       "10101": "mixes-up-the-rule",
+       "1110": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "11000 becomes 1100",
+      "a": "it is cut in half",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule",
+       "it gets smaller by one": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "101000 becomes 10100",
+      "a": "it is cut in half",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule",
+       "it gets smaller by one": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "1100 becomes 110",
+      "a": "it is cut in half",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule",
+       "it gets smaller by one": "mixes-up-the-rule"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "110100 becomes 11010",
+      "a": "it is cut in half",
+      "no": {
+       "it stays the same": "mixes-up-the-rule",
+       "it doubles": "mixes-up-the-rule",
+       "it gets smaller by one": "mixes-up-the-rule"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "first-wrong-line",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "find",
+    "items": [
+     {
+      "id": "i1",
+      "show": "10011 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 2 and 1\n3. Together: 19",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "1111 in decimal\n1. Places: 16, 8, 4, 2\n2. Places with a 1: 16 and 8 and 4 and 2\n3. Together: 30",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "10010 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 2\n3. Together: 18",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "1110 in decimal\n1. Places: 16, 8, 4, 2\n2. Places with a 1: 16 and 8 and 4\n3. Together: 28",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "1101 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 4 and 1\n3. Together: 13",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "11011 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 8 and 4 and 2 and 1\n3. Together: 31",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "10111 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 4 and 2 and 1\n3. Together: 22",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "11001 in decimal\n1. Places: 1, 2, 4, 8, 16\n2. Places with a 1: 1 and 2 and 16\n3. Together: 19",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "1010 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 2\n3. Together: 12",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "1011 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 2 and 1\n3. Together: 12",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "10011 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 8 and 2 and 1\n3. Together: 27",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "10001 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 1\n3. Together: 19",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "11001 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 8 and 1\n3. Together: 25",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "11000 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 8\n3. Together: 24",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "1011 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 2\n3. Together: 10",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "1001 in decimal\n1. Places: 1, 2, 4, 8\n2. Places with a 1: 1 and 8\n3. Together: 9",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "10100 in decimal\n1. Places: 10, 8, 6, 4, 2\n2. Places with a 1: 10 and 6\n3. Together: 16",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "11100 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 8 and 4\n3. Together: 27",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "11110 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 8 and 4 and 2\n3. Together: 30",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "1111 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 4 and 2\n3. Together: 14",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1101 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 4 and 2 and 1\n3. Together: 15",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "11000 in decimal\n1. Places: 32, 16, 8, 4, 2\n2. Places with a 1: 32 and 16\n3. Together: 48",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "10100 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 4\n3. Together: 21",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "10110 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 4 and 2\n3. Together: 24",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "10110 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 4 and 2 and 1\n3. Together: 23",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "10101 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 4 and 1\n3. Together: 23",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "1110 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 4 and 2\n3. Together: 14",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "11110 in decimal\n1. Places: 10, 8, 6, 4, 2\n2. Places with a 1: 10 and 8 and 6 and 4\n3. Together: 28",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "1100 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 4 and 2\n3. Together: 14",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "1100 in decimal\n1. Places: 1, 2, 4, 8\n2. Places with a 1: 1 and 2\n3. Together: 3",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "11010 in decimal\n1. Places: 16, 8, 4, 2, 1\n2. Places with a 1: 16 and 8 and 2\n3. Together: 26",
+      "a": "no line: all is right",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 2": "blames-a-right-line",
+       "line 3": "blames-a-right-line"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "1001 in decimal\n1. Places: 8, 4, 2, 1\n2. Places with a 1: 8 and 4 and 1\n3. Together: 13",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-a-right-line",
+       "line 3": "blames-a-right-line",
+       "no line: all is right": "trusts-a-wrong-line"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "five-numbers-one-picture",
+   "can": "pixel",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "pic": "a heart",
+      "nums": "10, 31, 31, 14, 4",
+      "bits": "01010 / 11111 / 11111 / 01110 / 00100"
+     },
+     {
+      "pic": "an arrow up",
+      "nums": "4, 14, 21, 4, 4",
+      "bits": "00100 / 01110 / 10101 / 00100 / 00100"
+     },
+     {
+      "pic": "a cup",
+      "nums": "30, 31, 31, 30, 0",
+      "bits": "11110 / 11111 / 11111 / 11110 / 00000"
+     },
+     {
+      "pic": "a letter K",
+      "nums": "18, 20, 24, 20, 18",
+      "bits": "10010 / 10100 / 11000 / 10100 / 10010"
+     }
+    ]
+   },
+   "materials": "squared paper and pencil",
+   "setup": "draw a grid of 5 by 5 boxes; over the columns write 16, 8, 4, 2, 1; the five rows hold these numbers from top to bottom: {nums}",
+   "ask": "write each number in binary with five digits: put zeros on at the left where they are needed | blacken a box for each 1 | you should see {pic}; the rows are {bits} | now draw a picture of your own in a new grid and turn it into five numbers | give a partner only the numbers, or put them away and draw it back tomorrow | how many different rows of five boxes are there? say why",
+   "watch": [
+    {
+     "see": "one row is pushed to the left or right",
+     "means": "the zeros at the left are missing",
+     "next": "write all five digits"
+    },
+    {
+     "see": "the picture is mirrored",
+     "means": "the places run from right to left, 1 at the right end",
+     "next": "write the place values over the columns again"
+    },
+    {
+     "see": "you say 32 different rows",
+     "means": "five boxes, each black or white: 2 × 2 × 2 × 2 × 2",
+     "next": "then find how many whole pictures there are: 2 multiplied by itself 25 times"
+    },
+    {
+     "see": "a picture comes out as other than planned",
+     "means": "one wrong bit changes one box",
+     "next": "find the box, then the bit"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "one-short-every-time",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "8",
+      "row": "1 + 2 + 4",
+      "p": "three"
+     },
+     {
+      "n": "16",
+      "row": "1 + 2 + 4 + 8",
+      "p": "four"
+     },
+     {
+      "n": "32",
+      "row": "1 + 2 + 4 + 8 + 16",
+      "p": "five"
+     },
+     {
+      "n": "64",
+      "row": "1 + 2 + 4 + 8 + 16 + 32",
+      "p": "six"
+     }
+    ]
+   },
+   "materials": "a strip of paper, a pencil, a ruler",
+   "setup": "the claim: {row} is always one short of {n}",
+   "ask": "check it by adding | draw a bar that is {n} boxes long | cut off half of it with a line, then half of what is left, and so on, until one box is left | write the size of each piece in it; which box is in no piece? | now say in two sentences why it must happen for every number of places | use it: what is the largest number with {p} bits? | a partner may ask: and with one more place? answer without adding",
+   "watch": [
+    {
+     "see": "you only add up",
+     "means": "that shows this case, not every case",
+     "next": "point to the box that is left over and say why there is always exactly one"
+    },
+    {
+     "see": "you say the largest number is {n}",
+     "means": "{n} needs one more place",
+     "next": "write {n} in binary"
+    },
+    {
+     "see": "you explain it with doubling: twice the row, minus the row",
+     "means": "that is a full proof as well",
+     "next": "write it down with letters if you like"
+    },
+    {
+     "see": "the pieces do not fit",
+     "means": "each cut halves only what is left",
+     "next": "begin again at the whole bar"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "typed answers with fresh numbers": "needs a generator (baseConvert); named in the report",
+  "adding binary numbers": "binary-arithmetic",
+  "negative numbers": "twos-complement"
+ },
+ "sources": [
+  "https://experts.illinois.edu/en/publications/how-do-students-misunderstand-number-representations/ (summary only)",
+  "all conversions computed by script"
+ ],
+ "lines": {
+  "read.i1": "this number is binary; which number is it in decimal?",
+  "read.i1.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 8 + 4 + 2 = 14.",
+  "read.i2": "this number is binary; which number is it in decimal?",
+  "read.i2.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 4 + 2 = 22.",
+  "read.i3": "this number is binary; which number is it in decimal?",
+  "read.i3.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 + 4 + 2 = 30.",
+  "read.i4": "this number is binary; which number is it in decimal?",
+  "read.i4.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 2 = 18.",
+  "read.i5": "this number is binary; which number is it in decimal?",
+  "read.i5.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 = 24.",
+  "read.i6": "this number is binary; which number is it in decimal?",
+  "read.i6.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 8 + 4 + 2 + 1 = 15.",
+  "read.i7": "this number is binary; which number is it in decimal?",
+  "read.i7.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 + 2 + 1 = 27.",
+  "read.i8": "this number is binary; which number is it in decimal?",
+  "read.i8.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 + 4 + 2 + 1 = 31.",
+  "read.i9": "this number is binary; which number is it in decimal?",
+  "read.i9.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 1 = 17.",
+  "read.i10": "this number is binary; which number is it in decimal?",
+  "read.i10.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 4 + 2 + 1 = 23.",
+  "read.i11": "this number is binary; which number is it in decimal?",
+  "read.i11.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 8 + 4 = 12.",
+  "read.i12": "this number is binary; which number is it in decimal?",
+  "read.i12.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 8 + 1 = 9.",
+  "read.i13": "this number is binary; which number is it in decimal?",
+  "read.i13.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 4 = 20.",
+  "read.i14": "this number is binary; which number is it in decimal?",
+  "read.i14.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 + 1 = 25.",
+  "read.i15": "this number is binary; which number is it in decimal?",
+  "read.i15.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 + 2 = 26.",
+  "read.i16": "this number is binary; which number is it in decimal?",
+  "read.i16.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 8 + 2 = 10.",
+  "read.i17": "this number is binary; which number is it in decimal?",
+  "read.i17.why": "Only the place worth 16 has a 1.",
+  "read.i18": "this number is binary; which number is it in decimal?",
+  "read.i18.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 + 4 + 1 = 29.",
+  "read.i19": "this number is binary; which number is it in decimal?",
+  "read.i19.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 8 + 4 = 28.",
+  "read.i20": "this number is binary; which number is it in decimal?",
+  "read.i20.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 16 + 2 + 1 = 19.",
+  "read.i21": "this number is binary; which number is it in decimal?",
+  "read.i21.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 8 + 4 + 2 = 46.",
+  "read.i22": "this number is binary; which number is it in decimal?",
+  "read.i22.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 16 + 8 = 56.",
+  "read.i23": "this number is binary; which number is it in decimal?",
+  "read.i23.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 16 + 8 + 1 = 57.",
+  "read.i24": "this number is binary; which number is it in decimal?",
+  "read.i24.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 16 + 8 + 4 + 2 + 1 = 63.",
+  "read.i25": "this number is binary; which number is it in decimal?",
+  "read.i25.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 16 + 4 = 52.",
+  "read.i26": "this number is binary; which number is it in decimal?",
+  "read.i26.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 8 + 4 + 2 + 1 = 47.",
+  "read.i27": "this number is binary; which number is it in decimal?",
+  "read.i27.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 2 = 34.",
+  "read.i28": "this number is binary; which number is it in decimal?",
+  "read.i28.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 8 + 2 + 1 = 43.",
+  "read.i29": "this number is binary; which number is it in decimal?",
+  "read.i29.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 16 + 2 = 50.",
+  "read.i30": "this number is binary; which number is it in decimal?",
+  "read.i30.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 16 = 48.",
+  "read.i31": "this number is binary; which number is it in decimal?",
+  "read.i31.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 4 = 36.",
+  "read.i32": "this number is binary; which number is it in decimal?",
+  "read.i32.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 8 + 4 = 44.",
+  "read.i33": "this number is binary; which number is it in decimal?",
+  "read.i33.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 1 = 33.",
+  "read.i34": "this number is binary; which number is it in decimal?",
+  "read.i34.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 32 + 4 + 1 = 37.",
+  "read.i35": "this number is binary; which number is it in decimal?",
+  "read.i35.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 4 + 1 = 5.",
+  "read.i36": "this number is binary; which number is it in decimal?",
+  "read.i36.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 4 + 2 = 6.",
+  "read.i37": "this number is binary; which number is it in decimal?",
+  "read.i37.why": "Only the place worth 8 has a 1.",
+  "read.i38": "this number is binary; which number is it in decimal?",
+  "read.i38.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 4 + 2 + 1 = 7.",
+  "read.i39": "this number is binary; which number is it in decimal?",
+  "read.i39.why": "Only the place worth 4 has a 1.",
+  "read.i40": "this number is binary; which number is it in decimal?",
+  "read.i40.why": "Places from the right: 1, 2, 4, 8 and so on. The ones stand at 2 + 1 = 3.",
+  "write.i1": "write this number in binary",
+  "write.i1.why": "32 is itself the worth of a place. That place gets a 1, every place to its right gets a 0.",
+  "write.i2": "write this number in binary",
+  "write.i2.why": "39 = 32 + 4 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i3": "write this number in binary",
+  "write.i3.why": "27 = 16 + 8 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i4": "write this number in binary",
+  "write.i4.why": "24 = 16 + 8. Those places get a 1, every other place gets a 0.",
+  "write.i5": "write this number in binary",
+  "write.i5.why": "21 = 16 + 4 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i6": "write this number in binary",
+  "write.i6.why": "51 = 32 + 16 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i7": "write this number in binary",
+  "write.i7.why": "60 = 32 + 16 + 8 + 4. Those places get a 1, every other place gets a 0.",
+  "write.i8": "write this number in binary",
+  "write.i8.why": "25 = 16 + 8 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i9": "write this number in binary",
+  "write.i9.why": "53 = 32 + 16 + 4 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i10": "write this number in binary",
+  "write.i10.why": "46 = 32 + 8 + 4 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i11": "write this number in binary",
+  "write.i11.why": "15 = 8 + 4 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i12": "write this number in binary",
+  "write.i12.why": "52 = 32 + 16 + 4. Those places get a 1, every other place gets a 0.",
+  "write.i13": "write this number in binary",
+  "write.i13.why": "49 = 32 + 16 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i14": "write this number in binary",
+  "write.i14.why": "17 = 16 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i15": "write this number in binary",
+  "write.i15.why": "37 = 32 + 4 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i16": "write this number in binary",
+  "write.i16.why": "59 = 32 + 16 + 8 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i17": "write this number in binary",
+  "write.i17.why": "34 = 32 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i18": "write this number in binary",
+  "write.i18.why": "36 = 32 + 4. Those places get a 1, every other place gets a 0.",
+  "write.i19": "write this number in binary",
+  "write.i19.why": "22 = 16 + 4 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i20": "write this number in binary",
+  "write.i20.why": "30 = 16 + 8 + 4 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i21": "write this number in binary",
+  "write.i21.why": "11 = 8 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i22": "write this number in binary",
+  "write.i22.why": "58 = 32 + 16 + 8 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i23": "write this number in binary",
+  "write.i23.why": "12 = 8 + 4. Those places get a 1, every other place gets a 0.",
+  "write.i24": "write this number in binary",
+  "write.i24.why": "43 = 32 + 8 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i25": "write this number in binary",
+  "write.i25.why": "18 = 16 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i26": "write this number in binary",
+  "write.i26.why": "28 = 16 + 8 + 4. Those places get a 1, every other place gets a 0.",
+  "write.i27": "write this number in binary",
+  "write.i27.why": "61 = 32 + 16 + 8 + 4 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i28": "write this number in binary",
+  "write.i28.why": "48 = 32 + 16. Those places get a 1, every other place gets a 0.",
+  "write.i29": "write this number in binary",
+  "write.i29.why": "41 = 32 + 8 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i30": "write this number in binary",
+  "write.i30.why": "38 = 32 + 4 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i31": "write this number in binary",
+  "write.i31.why": "35 = 32 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i32": "write this number in binary",
+  "write.i32.why": "31 = 16 + 8 + 4 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i33": "write this number in binary",
+  "write.i33.why": "57 = 32 + 16 + 8 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i34": "write this number in binary",
+  "write.i34.why": "20 = 16 + 4. Those places get a 1, every other place gets a 0.",
+  "write.i35": "write this number in binary",
+  "write.i35.why": "16 is itself the worth of a place. That place gets a 1, every place to its right gets a 0.",
+  "write.i36": "write this number in binary",
+  "write.i36.why": "50 = 32 + 16 + 2. Those places get a 1, every other place gets a 0.",
+  "write.i37": "write this number in binary",
+  "write.i37.why": "63 = 32 + 16 + 8 + 4 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i38": "write this number in binary",
+  "write.i38.why": "45 = 32 + 8 + 4 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i39": "write this number in binary",
+  "write.i39.why": "23 = 16 + 4 + 2 + 1. Those places get a 1, every other place gets a 0.",
+  "write.i40": "write this number in binary",
+  "write.i40.why": "42 = 32 + 8 + 2. Those places get a 1, every other place gets a 0.",
+  "rules.i1": "a 0 is put on at the right end; what happens to the number?",
+  "rules.i1.why": "Each 1 moves to a place worth twice as much. 5 becomes 10.",
+  "rules.i2": "a 0 is put on at the right end; what happens to the number?",
+  "rules.i2.why": "Each 1 moves to a place worth twice as much. 11 becomes 22.",
+  "rules.i3": "a 0 is put on at the right end; what happens to the number?",
+  "rules.i3.why": "Each 1 moves to a place worth twice as much. 13 becomes 26.",
+  "rules.i4": "a 0 is put on at the right end; what happens to the number?",
+  "rules.i4.why": "Each 1 moves to a place worth twice as much. 22 becomes 44.",
+  "rules.i5": "a 0 is put on at the left end; what happens to the number?",
+  "rules.i5.why": "The new place has a 0 and adds nothing. Both are 6.",
+  "rules.i6": "a 0 is put on at the left end; what happens to the number?",
+  "rules.i6.why": "The new place has a 0 and adds nothing. Both are 9.",
+  "rules.i7": "a 0 is put on at the left end; what happens to the number?",
+  "rules.i7.why": "The new place has a 0 and adds nothing. Both are 14.",
+  "rules.i8": "a 0 is put on at the left end; what happens to the number?",
+  "rules.i8.why": "The new place has a 0 and adds nothing. Both are 21.",
+  "rules.i9": "what is the largest number that you can write with this many bits?",
+  "rules.i9.why": "All ones: 4 + 2 + 1 = 7, one less than 8.",
+  "rules.i10": "what is the largest number that you can write with this many bits?",
+  "rules.i10.why": "All ones: 8 + 4 + 2 + 1 = 15, one less than 16.",
+  "rules.i11": "what is the largest number that you can write with this many bits?",
+  "rules.i11.why": "All ones: 16 + 8 + 4 + 2 + 1 = 31, one less than 32.",
+  "rules.i12": "what is the largest number that you can write with this many bits?",
+  "rules.i12.why": "All ones: 32 + 16 + 8 + 4 + 2 + 1 = 63, one less than 64.",
+  "rules.i13": "how many different patterns can they show?",
+  "rules.i13.why": "Each switch doubles the number of patterns: 2 × 2 = 4. All off counts too.",
+  "rules.i14": "how many different patterns can they show?",
+  "rules.i14.why": "Each switch doubles the number of patterns: 2 × 2 × 2 = 8. All off counts too.",
+  "rules.i15": "how many different patterns can they show?",
+  "rules.i15.why": "Each switch doubles the number of patterns: 2 × 2 × 2 × 2 = 16. All off counts too.",
+  "rules.i16": "how many different patterns can they show?",
+  "rules.i16.why": "Each switch doubles the number of patterns: 2 × 2 × 2 × 2 × 2 = 32. All off counts too.",
+  "rules.i17": "some bits are hidden; what can you still say for sure?",
+  "rules.i17.why": "Only the last place, worth 1, can make a number odd. It is hidden here.",
+  "rules.i18": "some bits are hidden; what can you still say for sure?",
+  "rules.i18.why": "Only the last place, worth 1, can make a number odd. It holds a 0 here.",
+  "rules.i19": "some bits are hidden; what can you still say for sure?",
+  "rules.i19.why": "Only the last place, worth 1, can make a number odd. It holds a 1 here.",
+  "rules.i20": "some bits are hidden; what can you still say for sure?",
+  "rules.i20.why": "Only the last place, worth 1, can make a number odd. It holds a 1 here.",
+  "rules.i21": "what comes next when you count up by one?",
+  "rules.i21.why": "1 + 1 is 10 in binary: write 0, carry 1. 7 + 1 = 8.",
+  "rules.i22": "what comes next when you count up by one?",
+  "rules.i22.why": "1 + 1 is 10 in binary: write 0, carry 1. 11 + 1 = 12.",
+  "rules.i23": "what comes next when you count up by one?",
+  "rules.i23.why": "1 + 1 is 10 in binary: write 0, carry 1. 15 + 1 = 16.",
+  "rules.i24": "what comes next when you count up by one?",
+  "rules.i24.why": "1 + 1 is 10 in binary: write 0, carry 1. 19 + 1 = 20.",
+  "rules.i25": "which of the two numbers is larger?",
+  "rules.i25.why": "The places from the left decide, not how many ones there are. The numbers are 8 and 7.",
+  "rules.i26": "which of the two numbers is larger?",
+  "rules.i26.why": "The places from the left decide, not how many ones there are. The numbers are 16 and 15.",
+  "rules.i27": "which of the two numbers is larger?",
+  "rules.i27.why": "The places from the left decide, not how many ones there are. The numbers are 12 and 11.",
+  "rules.i28": "which of the two numbers is larger?",
+  "rules.i28.why": "The places from the left decide, not how many ones there are. The numbers are 20 and 15.",
+  "rules.i29": "which of these cannot be a binary number?",
+  "rules.i29.why": "Binary has the digits 0 and 1 only. The digit 2 does not exist there.",
+  "rules.i30": "which of these cannot be a binary number?",
+  "rules.i30.why": "Binary has the digits 0 and 1 only. The digit 3 does not exist there.",
+  "rules.i31": "which of these cannot be a binary number?",
+  "rules.i31.why": "Binary has the digits 0 and 1 only. The digit 2 does not exist there.",
+  "rules.i32": "which of these cannot be a binary number?",
+  "rules.i32.why": "Binary has the digits 0 and 1 only. The digit 4 does not exist there.",
+  "rules.i33": "the last 0 is taken away; what happens to the number?",
+  "rules.i33.why": "Each 1 moves one place to the right, where it is worth half. 24 becomes 12.",
+  "rules.i34": "the last 0 is taken away; what happens to the number?",
+  "rules.i34.why": "Each 1 moves one place to the right, where it is worth half. 40 becomes 20.",
+  "rules.i35": "the last 0 is taken away; what happens to the number?",
+  "rules.i35.why": "Each 1 moves one place to the right, where it is worth half. 12 becomes 6.",
+  "rules.i36": "the last 0 is taken away; what happens to the number?",
+  "rules.i36.why": "Each 1 moves one place to the right, where it is worth half. 52 becomes 26.",
+  "find.i1": "where is the first mistake?",
+  "find.i1.why": "Every line follows from the one above. The right way: places 16, 8, 4, 2, 1; then 16 + 2 + 1 = 19.",
+  "find.i2": "where is the first mistake?",
+  "find.i2.why": "The places are wrong. The right way: places 8, 4, 2, 1; then 8 + 4 + 2 + 1 = 15.",
+  "find.i3": "where is the first mistake?",
+  "find.i3.why": "Every line follows from the one above. The right way: places 16, 8, 4, 2, 1; then 16 + 2 = 18.",
+  "find.i4": "where is the first mistake?",
+  "find.i4.why": "The places are wrong. The right way: places 8, 4, 2, 1; then 8 + 4 + 2 = 14.",
+  "find.i5": "where is the first mistake?",
+  "find.i5.why": "Every line follows from the one above. The right way: places 8, 4, 2, 1; then 8 + 4 + 1 = 13.",
+  "find.i6": "where is the first mistake?",
+  "find.i6.why": "The places are right, but line 2 does not match the digits. The right way: places 16, 8, 4, 2, 1; then 16 + 8 + 2 + 1 = 27.",
+  "find.i7": "where is the first mistake?",
+  "find.i7.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 16, 8, 4, 2, 1; then 16 + 4 + 2 + 1 = 23.",
+  "find.i8": "where is the first mistake?",
+  "find.i8.why": "The places are wrong. The right way: places 16, 8, 4, 2, 1; then 16 + 8 + 1 = 25.",
+  "find.i9": "where is the first mistake?",
+  "find.i9.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 8, 4, 2, 1; then 8 + 2 = 10.",
+  "find.i10": "where is the first mistake?",
+  "find.i10.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 8, 4, 2, 1; then 8 + 2 + 1 = 11.",
+  "find.i11": "where is the first mistake?",
+  "find.i11.why": "The places are right, but line 2 does not match the digits. The right way: places 16, 8, 4, 2, 1; then 16 + 2 + 1 = 19.",
+  "find.i12": "where is the first mistake?",
+  "find.i12.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 16, 8, 4, 2, 1; then 16 + 1 = 17.",
+  "find.i13": "where is the first mistake?",
+  "find.i13.why": "Every line follows from the one above. The right way: places 16, 8, 4, 2, 1; then 16 + 8 + 1 = 25.",
+  "find.i14": "where is the first mistake?",
+  "find.i14.why": "Every line follows from the one above. The right way: places 16, 8, 4, 2, 1; then 16 + 8 = 24.",
+  "find.i15": "where is the first mistake?",
+  "find.i15.why": "The places are right, but line 2 does not match the digits. The right way: places 8, 4, 2, 1; then 8 + 2 + 1 = 11.",
+  "find.i16": "where is the first mistake?",
+  "find.i16.why": "The places are wrong. The right way: places 8, 4, 2, 1; then 8 + 1 = 9.",
+  "find.i17": "where is the first mistake?",
+  "find.i17.why": "The places are wrong. The right way: places 16, 8, 4, 2, 1; then 16 + 4 = 20.",
+  "find.i18": "where is the first mistake?",
+  "find.i18.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 16, 8, 4, 2, 1; then 16 + 8 + 4 = 28.",
+  "find.i19": "where is the first mistake?",
+  "find.i19.why": "Every line follows from the one above. The right way: places 16, 8, 4, 2, 1; then 16 + 8 + 4 + 2 = 30.",
+  "find.i20": "where is the first mistake?",
+  "find.i20.why": "The places are right, but line 2 does not match the digits. The right way: places 8, 4, 2, 1; then 8 + 4 + 2 + 1 = 15.",
+  "find.i21": "where is the first mistake?",
+  "find.i21.why": "The places are right, but line 2 does not match the digits. The right way: places 8, 4, 2, 1; then 8 + 4 + 1 = 13.",
+  "find.i22": "where is the first mistake?",
+  "find.i22.why": "The places are wrong. The right way: places 16, 8, 4, 2, 1; then 16 + 8 = 24.",
+  "find.i23": "where is the first mistake?",
+  "find.i23.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 16, 8, 4, 2, 1; then 16 + 4 = 20.",
+  "find.i24": "where is the first mistake?",
+  "find.i24.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 16, 8, 4, 2, 1; then 16 + 4 + 2 = 22.",
+  "find.i25": "where is the first mistake?",
+  "find.i25.why": "The places are right, but line 2 does not match the digits. The right way: places 16, 8, 4, 2, 1; then 16 + 4 + 2 = 22.",
+  "find.i26": "where is the first mistake?",
+  "find.i26.why": "Lines 1 and 2 are right, but the sum is not. The right way: places 16, 8, 4, 2, 1; then 16 + 4 + 1 = 21.",
+  "find.i27": "where is the first mistake?",
+  "find.i27.why": "Every line follows from the one above. The right way: places 8, 4, 2, 1; then 8 + 4 + 2 = 14.",
+  "find.i28": "where is the first mistake?",
+  "find.i28.why": "The places are wrong. The right way: places 16, 8, 4, 2, 1; then 16 + 8 + 4 + 2 = 30.",
+  "find.i29": "where is the first mistake?",
+  "find.i29.why": "The places are right, but line 2 does not match the digits. The right way: places 8, 4, 2, 1; then 8 + 4 = 12.",
+  "find.i30": "where is the first mistake?",
+  "find.i30.why": "The places are wrong. The right way: places 8, 4, 2, 1; then 8 + 4 = 12.",
+  "find.i31": "where is the first mistake?",
+  "find.i31.why": "Every line follows from the one above. The right way: places 16, 8, 4, 2, 1; then 16 + 8 + 2 = 26.",
+  "find.i32": "where is the first mistake?",
+  "find.i32.why": "The places are right, but line 2 does not match the digits. The right way: places 8, 4, 2, 1; then 8 + 1 = 9."
+ }
+}

@@ -23,61 +23,77 @@ status: validated
 # Development of Secular Art Movements and Non-Religious Aesthetics
 
 ## Core Idea
-The rise of secular art—landscape, portraiture, still life, genre scenes—emerged as merchant and aristocratic patronage displaced Church dominance, literacy spread, and printing technology created new markets for images. Secular movements emphasized naturalism, individualism, and formal experiment over religious content. This shift accelerated in the Renaissance, intensified during the Enlightenment, and culminated in Modernism's rejection of narrative in favor of form, color, and abstraction.
+Secular means worldly, not made for a faith. Worldly art shows daily life, places, things and people for their own sake. It is old: Pompeii had painted fruit, China had painted horses and Edo had actors. It did not replace religious art, since both have been made side by side. A plain thing can also carry a message, as a skull does.
 
 ## How It's Best Learned
-Compare three works in sequence: a Renaissance altarpiece with donor portraits kneeling at the edges, an independent portrait of a Florentine merchant, and a Dutch interior painted for sale on the open market. For each, ask who paid, where it hung and what it was for. Then sort a mixed set of Dutch still lifes and genre scenes, noting which still carry moral messages beneath secular subjects.
+1. Choose one theme, such as food.
+2. Find three pictures of it: one religious, one worldly and one with a message.
+3. Ask of each: what is there, where did it hang and who bought it?
+4. Look for signs, such as a story from a holy book, a skull or a saying.
+5. Look for one picture from outside Europe.
+
+If you get stuck, tell the picture to somebody on the phone and say only what can be seen. Then ask what it was for.
 
 ## Common Misconceptions
-- Before the Renaissance, all European art was religious. (Greek and Roman art included portraits, still lifes and scenes of daily life, and medieval courts commissioned secular works such as tapestries and illustrated romances.)
-- A secular subject means the picture carries no religious or moral meaning. (Dutch still lifes and genre scenes often hold moral messages, as in vanitas pictures about mortality.)
-- Protestant countries banned religious painting. (Reformed churches removed images from worship, but religious subjects still circulated in homes and prints, and Rembrandt painted many biblical scenes.)
+- “Worldly art was invented in Holland.” Pompeii had still lifes by the year 79.
+- “Worldly pictures show that people had lost their faith.” Dutch buyers prayed, and they bought cows.
+- “Religious art is over.” New windows and temples are made today.
+- “Every apple means something.” Only if a sign in the picture says so.
+- “Abstract art has nothing to do with faith.” Hilma af Klint meant hers spiritually.
 
 ## Questions
 
 ```yaml
-- question: "Why did genre scenes, still lifes, and landscapes flourish specifically in 17th-century Netherlands rather than in contemporaneous France or Spain?"
+- question: "Why did households in the Dutch Republic buy so many pictures of cows, ships and kitchens?"
   type: multiple-choice
   options:
-    - "Dutch artists were technically superior to French and Spanish painters of the period"
-    - "The Protestant Reformation prohibited religious imagery in the Netherlands, so artists were forced to paint secular subjects"
-    - "The Dutch mercantile middle class created a new buyer pool that demanded subjects reflecting their own domestic and commercial world"
-    - "The Dutch government subsidized secular art production as a form of national identity promotion"
-  answer: 2
-  explanation: "The decisive factor was patronage: the Dutch Republic's Protestant, mercantile middle class — without a strong court or Church patronage system — needed different kinds of pictures for their homes and businesses. They wanted paintings of domestic interiors, taverns, seascapes, and still lifes that reflected their own values and aspirations. Option B overstates the case; Dutch Protestant iconoclasm reduced religious art in churches but didn't prohibit religious painting for private homes. The shift was economic and social, not regulatory."
+    - "They had all stopped believing in any God by then."
+    - "They had money and liked to have such scenes at home."
+    - "The church paid painters to make these for them."
+    - "Bible scenes were forbidden in private homes there."
+  answer: 1
+  explanation: "Most of them were believers. Their churches were plain and ordered hardly any pictures, and Bible scenes hung in homes too."
 
-- question: "A student claims: 'Rembrandt painted so many everyday scenes because he personally rejected religion.' What is the more accurate historical explanation?"
+- question: "Which picture is most clearly a warning about how to live?"
   type: multiple-choice
   options:
-    - "The student is correct — Rembrandt's secular output reflects his private atheism"
-    - "Rembrandt only painted religious subjects; the secular attribution is a common error"
-    - "Rembrandt painted whatever his market demanded — secular buyers created secular commissions, regardless of his personal beliefs"
-    - "All Dutch Golden Age artists were forbidden from accepting religious commissions by guild rules"
-  answer: 2
-  explanation: "Attributing secular artistic output to individual irreligion misunderstands how art production works. Artists painted what patrons commissioned and markets rewarded. Rembrandt himself painted both deeply religious works and secular portraits and genre scenes. The shift toward secular subjects in Dutch Golden Age painting reflects who was buying art and what they wanted to hang in their homes — a structural, economic explanation, not a biographical one."
+    - "A great wave before a far mountain"
+    - "A wrestler in a print from Edo"
+    - "A laid table with bread and cheese"
+    - "A skull beside a candle that is out"
+  answer: 3
+  explanation: "A skull and a dead candle say that all passes. The other three show a thing or person for itself and give no such sign."
 
-- question: "The rise of secular art in 17th-century Netherlands was partly driven by a change in who was buying art, not just by artists choosing to paint new subjects."
+- question: "Pictures of plain things such as fruit and bread existed already in ancient Pompeii."
   type: true-false
   answer: true
-  explanation: "True. This is the central argument of patronage-based art history. When merchant and middle-class buyers replaced the Church as the primary market for paintings, demand shifted toward subjects that reflected their own world: domestic interiors, commerce, landscape, and material culture. Artists responded to economic incentives. The point is not that individual artists had no agency, but that the structural change in the patron base drove the change in subject matter at scale."
+  explanation: "The town was buried in the year 79. Walls there show loaves, fruit and fish, so worldly pictures are no modern invention."
 
-- question: "Modernist abstraction — Kandinsky, Mondrian, Malevich — was the first genuinely secular art movement in Western history."
+- question: "Whoever paints circles and squares and no objects cannot mean anything religious by it."
   type: true-false
   answer: false
-  explanation: "False. Secular art had been developing for centuries before Modernism. Genre scenes, portraiture, still life, and landscape — fully secular subjects — flourished in the 17th century Dutch Republic. Realism and Impressionism in the 19th century were also secular. Modernism represents a culmination of the secular trend (art that doesn't need to depict anything from the external world), not its beginning, though Kandinsky, Mondrian and Malevich themselves framed abstraction in spiritual terms. Secular subjects are far older still: Greek and Roman art included portraits and still lifes, and Renaissance merchant patronage revived and expanded them."
+  explanation: "Hilma af Klint and Kandinsky meant their forms spiritually. A window of colored squares hangs in the cathedral of Cologne."
 
-- question: "Why does understanding patronage systems help explain what subjects artists painted in different historical periods?"
+- question: "A picture shows bread and wine on a table. What would you have to know before you call it religious or worldly?"
   type: short-answer
-  answer: "Patronage systems determine not just who funds art but what gets made — subjects, formats, scale, and iconography all follow from what patrons want and what markets will bear. When the Church was the primary patron, sacred narratives dominated because those were the commissions available. When merchant families and middle-class buyers became patrons, they wanted portraits, domestic scenes, and secular subjects. Artists responded to these economic realities. Understanding patronage explains why art changed when and how it did, rather than relying on vague claims about 'the spirit of the age' or individual artists' personal beliefs."
-  explanation: "This is the practical application of the prerequisite concept. Patronage analysis moves art history from biography and aesthetics to economics and social structure, providing a more systematic explanatory framework. It also explains why similar artists in different economic contexts produced very different bodies of work."
+  answer: "Look for a sign of a story or faith in it. Find out where it hung, such as on an altar or in a living room. Ask who ordered it and for what."
+  explanation: "The things alone do not decide. Use and place belong to the meaning."
 ```
 
 ## Explainer
 
-For roughly a thousand years of European art history, the Church was the dominant patron, and sacred subjects — the life of Christ, the Virgin Mary, saints, and biblical narratives — defined what art was for. Understanding secular art's emergence requires grasping a prerequisite concept: **patronage systems** determine not just who pays for art but what art depicts and what forms it takes. When the primary patron changes, art changes with it. The story of secular art is fundamentally a story about who was buying pictures and why.
+Think of one loaf of bread in three pictures: on an altar, in a baker’s ad and beside a skull. It is the same loaf, but it says something different in each place.
 
-The first major shift came during the Renaissance, when wealthy merchant families like the Medici began commissioning art that celebrated human achievement, classical learning, and worldly beauty alongside (and eventually instead of) religious devotion. Portraiture flourished because successful merchants and princes wanted their likenesses recorded for posterity — an assertion of individual identity that medieval art had largely confined to donor figures, tomb effigies and royal images. Still, most Renaissance art retained religious subjects even when funded by secular patrons, because the cultural framework remained Christian. The break was gradual, not sudden.
+Secular means worldly. The word speaks of the work and not of the painter’s faith.
 
-The decisive turn came in the 17th-century Netherlands. The Dutch Republic — Protestant, mercantile, and without a powerful court or church patronage system — developed a thriving art market where middle-class buyers purchased paintings for their homes. This created demand for subjects that reflected daily life: **genre scenes** of domestic interiors, taverns, and markets; **still lifes** celebrating (and moralizing about) material abundance; **landscapes** depicting the Dutch countryside; and **marine paintings** honoring the seafaring economy. These new genres were not inferior substitutes for religious art — they were a new artistic language for a society that located meaning in commerce, domesticity, science, and the natural world rather than in sacred narrative.
+Pictures come in three kinds here: a religious subject, a worldly one shown for itself and a worldly one with a message.
 
-The Enlightenment accelerated the process by providing an intellectual framework that valued reason, observation, and human progress over revelation and tradition. Art increasingly served secular purposes: documenting scientific discoveries, celebrating national identity, critiquing social conditions, and exploring the artist's individual vision. By the 19th century, the academic hierarchy that still officially ranked history painting above all other genres was collapsing under the weight of Realism, Impressionism, and the sheer commercial success of secular subjects. Modernism completed the transformation: when Kandinsky, Mondrian, and Malevich pursued pure abstraction in the early 20th century, art had moved so far from its sacred origins that it no longer needed to represent *anything* from the external world — religious or secular. The subject was form itself. Even so, all three described their abstraction in spiritual terms: Kandinsky wrote *Concerning the Spiritual in Art* (1911), and Mondrian drew on Theosophy.
+Worldly pictures are old and found everywhere. Pompeii had loaves and fruit before the year 79. Han Gan painted a horse in China, and Mansur painted a zebra in India. Edo, now Tokyo, had prints of actors and wrestlers. A prayer book of the Duke of Berry shows farm work.
+
+Now work through one case, the Dutch Republic around 1650. First, what was bought? People bought cows, ships, kitchens, flowers, faces and Bible scenes. Second, who bought? Households in towns did. Third, what did the churches order? They ordered hardly anything, for their faith wanted plain walls. Fourth, did people therefore believe less? No, that does not follow. Fifth, what changed? The buyer and the place changed.
+
+Is there a hidden message or not? A skull, an hourglass, a dead candle or a written saying says yes. Cheese and bread without such a sign stay cheese and bread. They may have a meaning, but without a sign that is a guess. Clara Peeters put her own tiny face in the lid of a jug.
+
+Art did not march in one line from holy to worldly. Religious art is made today. Abstract art, which shows no objects, can be meant spiritually, as with Hilma af Klint from 1906 on.
+
+The words holy and worldly do not fit everywhere. Chinese mountain landscapes show no god and are still more than a view. So look first at what is shown, then at what it was for and who bought it.

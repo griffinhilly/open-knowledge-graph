@@ -1,0 +1,205 @@
+{
+ "title": "Reading damage outside a house",
+ "intro": "You are learning to look at a house from the ground and tell water, wear and dirt apart. Then you put what you find in order of urgency.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "You may have treated something safe and simple as an emergency.",
+   "next": "Write down what was seen and what changed. Compare with last time."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "water-wear-or-dirt": {
+   "title": "Water, wear or dirt?",
+   "about": "This checks that you can tell what a sign outside a house points to."
+  },
+  "sign-and-next-step": {
+   "title": "Sign and next step",
+   "about": "This checks that you can choose what a sign means and what to do next."
+  },
+  "walk-and-rank": {
+   "title": "Walk and rank",
+   "about": "This checks that you know the order of looking, mending and how damage spreads."
+  },
+  "ranked-list": {
+   "title": "Make the ranked list",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "The notes of one walk:\n{f}",
+   "say": "Sort them under four headings: “danger to people”, “water”, “wear” and “dirt”.\nUnder each heading, put the most urgent one first.\nWrite beside each one who acts: you, a grown-up or a trade.\nCompare:\n{k}\nTurn the first two lines into a message to the owner or landlord, with place, size and date.",
+   "watch": [
+    {
+     "see": "If water stands above danger to people:",
+     "means": "A wall can wait a day, a head cannot.",
+     "next": "Put falling and tripping hazards on top."
+    },
+    {
+     "see": "If everything is urgent:",
+     "means": "Then nothing is.",
+     "next": "Ask of each: what happens if it waits a month?"
+    },
+    {
+     "see": "If dirt has got a repair:",
+     "means": "Look again at what is under it.",
+     "next": "Write “clean and look again”."
+    },
+    {
+     "see": "If you wrote yourself down for the roof:",
+     "means": "Your place is the ground.",
+     "next": "Write “roofer” and add your zoom photo."
+    }
+   ],
+   "safety": "Paper only. Outside: Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. Stay at least 35 feet from a fallen wire, and call 911. Keep away from places under loose parts. Do not touch peeling paint or old gray shingles.",
+   "values": {
+    "chalky paint on the south wall; a bent metal strip over the porch; a loose brick above the front path; webs at the lamp": "“chalky paint on the south wall”\n“a bent metal strip over the porch”\n“a loose brick above the front path”\n“webs at the lamp”",
+    "a downspout that ends at the wall; faded shutters; a missing shingle; mud on the steps; soft wood at one stair": "“a downspout that ends at the wall”\n“faded shutters”\n“a missing shingle”\n“mud on the steps”\n“soft wood at one stair”",
+    "salt on the basement wall; a torn joint at a window; gray cedar; a gate that squeaks": "“salt on the basement wall”\n“a torn joint at a window”\n“gray cedar”\n“a gate that squeaks”",
+    "flaking paint near the sandbox, house from 1950; an overflowing gutter; a pale door": "The house is from 1950.\n“flaking paint near the sandbox”\n“an overflowing gutter”\n“a pale door”",
+    "brick: it can fall on someone; strip: water gets in; paint: plan it; webs: broom": "Brick: it can fall on someone.\nStrip: water gets in.\nPaint: plan it.\nWebs: use a broom.",
+    "stair: someone can fall; shingle and downspout: water; shutters: plan; mud: rinse": "Stair: someone can fall.\nShingle and downspout: water.\nShutters: plan.\nMud: rinse.",
+    "joint and salt: water, look for its way; cedar: only gray; gate: oil for the hinge, by a grown-up": "Joint and salt: water, so look for its way.\nCedar: only gray.\nGate: a grown-up oils the hinge.",
+    "sandbox: all children keep away and the paint is tested for lead; gutter: water; door: plan": "Sandbox: all children keep away, and the paint is tested for lead.\nGutter: water.\nDoor: plan."
+   }
+  }
+ },
+ "lines": {
+  "ext": "A sign on the outside of a house. What does it tell you first? Tap one. Then tap the check mark.",
+  "ext.a": "There is a way in, or a trace of water behind the surface.",
+  "ext.b": "The surface wears; plan its renewal.",
+  "ext.c": "Dirt or a harmless change that needs no repair.",
+  "ext.w1": "The window or its joint lets rain in.",
+  "ext.w2": "This strip leads water out, and now it leads it in.",
+  "ext.w3": "Water passes through the wall and leaves salt behind.",
+  "ext.w4": "Driving rain reaches the inside of the wall.",
+  "ext.w5": "There is a bare place on the roof; a roofer looks.",
+  "ext.w6": "It is wet from behind or deep inside.",
+  "ext.w7": "The second layer is open to the rain.",
+  "ext.w8": "Water stands against the base of the house.",
+  "ext.w9": "It has been wet for a long time.",
+  "ext.w10": "Water is under the cover.",
+  "ext.w11": "Sunlight bleaches color.",
+  "ext.w12": "The top of the paint is weathering.",
+  "ext.w13": "It has aged; replace it before it opens.",
+  "ext.w14": "Its time is nearly over.",
+  "ext.w15": "Sun and rain change the surface only.",
+  "ext.w16": "Use has worn it.",
+  "ext.w17": "It weathers evenly.",
+  "ext.w18": "Sunlight breaks it down.",
+  "ext.w19": "Many years have made it brittle; on an old house leave it alone, it may hold lead.",
+  "ext.w20": "It is due for a new coat, after a look at its age.",
+  "ext.w21": "The next rain takes most of it away.",
+  "ext.w22": "It is dirt on the paint.",
+  "ext.w23": "A broom reaches them.",
+  "ext.w24": "It dries and can be rinsed off.",
+  "ext.w25": "Leaf color fades by itself.",
+  "ext.w26": "They were fired that way.",
+  "ext.w27": "Fog settles on cold metal.",
+  "ext.w28": "Warm air comes out there, as it should.",
+  "ext.w29": "Water removes it.",
+  "ext.w30": "They are made to let water out; nobody should close them.",
+  "next.i1": "What does that suggest? Tap one. Then tap the check mark.",
+  "next.i1.why": "Water vapor can go through a wall and push paint off from behind.",
+  "next.i2": "What question is missing? Tap one. Then tap the check mark.",
+  "next.i2.why": "New paint fails as well if water is the cause; on an old house a lead test comes first.",
+  "next.i3": "What can they see that a dry day hides? Tap one. Then tap the check mark.",
+  "next.i3.why": "Overflow, drips and puddles show themselves; in thunder everybody goes inside.",
+  "next.i4": "What do you do? Tap one. Then tap the check mark.",
+  "next.i4.why": "Roofs are for trained people.",
+  "next.i5": "What is right? Tap one. Then tap the check mark.",
+  "next.i5.why": "Flakes may hold lead. Small children stay away too, and a grown-up asks a certified worker.",
+  "next.i6": "What do you do? Tap one. Then tap the check mark.",
+  "next.i6.why": "Treat every fallen wire as live, and stay at least 35 feet away.",
+  "next.i7": "What goes on top? Tap one. Then tap the check mark.",
+  "next.i7.why": "Rain can enter there today.",
+  "next.i8": "What do you look at next? Tap one. Then tap the check mark.",
+  "next.i8.why": "Follow the water upward to its source.",
+  "next.i9": "Is there time? Tap one. Then tap the check mark.",
+  "next.i9.why": "A dry wall today does not promise a dry one after winter.",
+  "next.i10": "What makes the pair valuable? Tap one. Then tap the check mark.",
+  "next.i10.why": "One photo is a state, two are a trend.",
+  "next.i11": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "next.i11.why": "A serious worker gives a written estimate and time to think.",
+  "next.i12": "What are they for? Tap one. Then tap the check mark.",
+  "next.i12.why": "These openings drain the hollow behind the bricks.",
+  "next.i13": "What does that mean? Tap one. Then tap the check mark.",
+  "next.i13.why": "The salt is harmless, the water that brings it is the question.",
+  "next.i14": "Why do inspectors begin at the top? Tap one. Then tap the check mark.",
+  "next.i14.why": "A leak high up explains many stains lower down.",
+  "next.i15": "What is it? Tap one. Then tap the check mark.",
+  "next.i15.why": "The shade explains it. On newer paint, a grown-up washes it off gently.",
+  "next.i16": "What do you do with the piece? Tap one. Then tap the check mark.",
+  "next.i16.why": "Old cement shingles may hold asbestos; a trained person takes the sample.",
+  "next.i17": "How many times as much is that? Tap one. Then tap the check mark.",
+  "next.i17.why": "1,600 divided by 8 is 200.",
+  "next.i18": "What does this show? Tap one. Then tap the check mark.",
+  "next.i18.why": "The outside is one clue among several.",
+  "next.i19": "What do they do? Tap one. Then tap the check mark.",
+  "next.i19.why": "Without flashing, rain runs into the corner between wall and roof.",
+  "next.i20": "What explains it? Tap one. Then tap the check mark.",
+  "next.i20.why": "Sun and wind-driven rain hit one side harder.",
+  "next.i21": "Why is this better than “trim bad”? Tap one. Then tap the check mark.",
+  "next.i21.why": "Someone else can find it again and see whether it grows.",
+  "next.i22": "What might you miss? Tap one. Then tap the check mark.",
+  "next.i22.why": "Go again on a wet day, from a dry and safe place.",
+  "next.i23": "What does it hide? Tap one. Then tap the check mark.",
+  "next.i23.why": "A gardener or grown-up cuts it back; pulling can tear off siding.",
+  "next.i24": "What do you do with that? Tap one. Then tap the check mark.",
+  "next.i24.why": "This skill serves your own list and is no grade for others.",
+  "order1": "An inspection from the ground. Tap them in order. Then tap the check mark.",
+  "order1.why": "From top to bottom, as the water runs.",
+  "order2": "From a peeling wall to new paint, house from 1960. Tap them in order. Then tap the check mark.",
+  "order2.why": "Test before dust, and cause before paint.",
+  "order3": "How rain gets from a gap into a room. Tap them in order. Then tap the check mark.",
+  "order3.why": "Each step needs the one before it."
+ }
+}

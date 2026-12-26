@@ -1,0 +1,602 @@
+{
+ "topic": "area-of-parallelograms",
+ "learner": "self",
+ "understand": {
+  "rule": "area = base × height; the height is the straight distance between the two parallel sides, at a right angle to the base",
+  "why": "cut a triangle off one end, move it to the other: a rectangle with the same base and height",
+  "slant": "the slanted side is longer than the height, except in a rectangle, where they are the same",
+  "any": "any side can be the base; each has its own height; the height may stand outside the shape",
+  "frame": "a pushed frame keeps its sides and loses area; a pushed stack keeps base and height and so its area"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "finds the area from a drawing with one number too many"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "uses the rule backwards, on the grid, in stories; finds slips; sees what leaning changes"
+  },
+  "cut": {
+   "claim": "explain",
+   "does": "turns a paper parallelogram into a rectangle and says why the area stays"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "draws different parallelograms with one area"
+  }
+ },
+ "errors": {
+  "pairs-the-wrong-base-and-height": {
+   "looks": "uses the height of another side",
+   "suggests": "each base has a height of its own",
+   "next": "draw the line straight across from the side you chose"
+  },
+  "drops-the-base": {
+   "looks": "leaves out the base",
+   "suggests": "may think only of the two numbers that look alike",
+   "next": "which two numbers make the rectangle?"
+  },
+  "thinks-leaning-adds-area": {
+   "looks": "says that leaning makes the area larger",
+   "suggests": "the slanted side does get longer",
+   "next": "compare base and height before and after"
+  },
+  "thinks-leaning-changes-nothing": {
+   "looks": "says that nothing changes",
+   "suggests": "may look at the sides only",
+   "next": "measure the height before and after"
+  },
+  "mixes-up-area-and-perimeter": {
+   "looks": "swaps the area and the distance around",
+   "suggests": "the two can change separately",
+   "next": "one is a string around the edge, the other counts squares inside"
+  },
+  "takes-every-lean-for-a-frame": {
+   "looks": "says that leaning always costs area",
+   "suggests": "that is true for a frame of sticks",
+   "next": "does the height stay? then the area stays"
+  },
+  "gives-a-length-for-an-area": {
+   "looks": "gives a length",
+   "suggests": "may have left out the word square",
+   "next": "what do you count: steps or squares?"
+  },
+  "scales-the-wrong-number-of-times": {
+   "looks": "doubles too often or not often enough",
+   "suggests": "may have looked at one of the two numbers",
+   "next": "try it with 6 and 4"
+  },
+  "thinks-the-height-must-lie-inside": {
+   "looks": "looks for the height inside only",
+   "suggests": "most drawings show it inside",
+   "next": "make the base line longer"
+  },
+  "thinks-the-base-is-the-bottom": {
+   "looks": "takes only the lowest side as the base",
+   "suggests": "most drawings stand on the base",
+   "next": "turn the page"
+  },
+  "pairs-the-wrong-numbers": {
+   "looks": "multiplies numbers that are not base and height",
+   "suggests": "may have taken coordinates as lengths",
+   "next": "how long is the side? how far apart are the two sides?"
+  },
+  "uses-the-rule-too-widely": {
+   "looks": "uses the rule for shapes without two pairs of parallel sides",
+   "suggests": "may think of all shapes with four sides",
+   "next": "can you cut and move it into a rectangle?"
+  },
+  "forgets-the-units": {
+   "looks": "multiplies feet by inches",
+   "suggests": "may have read past the units",
+   "next": "change both to one unit first"
+  },
+  "gives-the-area-itself": {
+   "looks": "gives the right area, not the difference",
+   "suggests": "read past the words too large",
+   "next": "what is asked?"
+  },
+  "mixes-up-the-shapes": {
+   "looks": "names a shape that does not fit the sides",
+   "suggests": "may mix up the names",
+   "next": "a rhombus has four equal sides"
+  },
+  "does-not-see-the-reason": {
+   "looks": "names something that is no reason",
+   "suggests": "the cut-and-move step explains it",
+   "next": "what does the rectangle look like at the end?"
+  },
+  "gives-the-whole": {
+   "looks": "gives the area of the whole shape for a part",
+   "suggests": "may have left out the last step",
+   "next": "read again which part is asked, and count how many equal parts there are"
+  },
+  "overlooks-a-possible-area": {
+   "looks": "calls an area impossible that one position of the sides gives",
+   "suggests": "may not have pictured every way in which the sides can lean",
+   "next": "push a frame of sticks in your mind: the height goes from the full side down to almost nothing"
+  }
+ },
+ "tasks": [
+  {
+   "id": "area-from-a-drawing",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "areaOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "parallelogram"
+    ]
+   }
+  },
+  {
+   "id": "what-leaning-changes",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "lean",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Base 9 cm, slanted side 7 cm, height 6 cm.",
+      "a": "7 cm",
+      "no": {
+       "9 cm": "drops-the-base",
+       "6 cm": "takes-the-slanted-side-for-the-height"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Base 12 inches, slanted side 5 inches. Nothing else is given.",
+      "a": "It is less than 60 square inches, unless the corners are right angles.",
+      "no": {
+       "It is exactly 60 square inches, whatever the corners are like.": "takes-the-slanted-side-for-the-height",
+       "It is more than 60 square inches, because the sides lean.": "thinks-leaning-adds-area"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A frame of four sticks is a rectangle, 10 by 6. You push it sideways until it leans.",
+      "a": "only the area",
+      "no": {
+       "only the distance around": "mixes-up-area-and-perimeter",
+       "neither of them": "thinks-leaning-changes-nothing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A stack of cards is a rectangle from the side. You push it so that it leans.",
+      "a": "It stays the same.",
+      "no": {
+       "It gets smaller.": "takes-every-lean-for-a-frame",
+       "It gets larger.": "thinks-leaning-adds-area"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two parallelograms have the base 8 and the height 5. One leans a little, the other a lot.",
+      "a": "neither of them",
+      "no": {
+       "the one that leans more": "thinks-leaning-adds-area",
+       "the one that leans less": "takes-every-lean-for-a-frame"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "One pair of sides is 10 long and 4 apart. The other pair is 8 long.",
+      "a": "5",
+      "no": {
+       "4": "pairs-the-wrong-base-and-height",
+       "2": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Area 63 square feet, base 9 feet.",
+      "a": "7 feet",
+      "no": {
+       "54 feet": "subtracts-instead-of-dividing",
+       "14 feet": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Base 6, height 4. Jo writes: 6 × 4 ÷ 2 = 12.",
+      "a": "The half belongs to a triangle.",
+      "no": {
+       "The height has to be halved, not the area.": "halves-without-reason",
+       "Sides must be added, not multiplied.": "goes-around-instead"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Base 7 m, height 5 m.",
+      "a": "35 square meters",
+      "no": {
+       "35 meters": "gives-a-length-for-an-area",
+       "24 meters": "goes-around-instead"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You double the base and keep the height.",
+      "a": "It doubles.",
+      "no": {
+       "It gets four times as large.": "scales-the-wrong-number-of-times",
+       "It grows by 2.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You double both the base and the height.",
+      "a": "It gets four times as large.",
+      "no": {
+       "It doubles.": "scales-the-wrong-number-of-times",
+       "It grows by 4.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You double the base and halve the height.",
+      "a": "It stays the same.",
+      "no": {
+       "It doubles.": "scales-the-wrong-number-of-times",
+       "It gets half as large.": "scales-the-wrong-number-of-times"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The parallelogram leans so far that the top does not lie above the base at all.",
+      "a": "Make the base line longer and measure straight up from it.",
+      "no": {
+       "There is no height, so it has no area formula.": "thinks-the-height-must-lie-inside",
+       "Measure along the slanted side.": "takes-the-slanted-side-for-the-height"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A parallelogram stands on its short side, 5 cm. The long sides are 9 cm.",
+      "a": "Yes, with the height that belongs to it.",
+      "no": {
+       "No, the base is always the side at the bottom.": "thinks-the-base-is-the-bottom",
+       "Yes, with the same height as before.": "pairs-the-wrong-base-and-height"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Corners at (0, 0), (6, 0), (8, 3) and (2, 3).",
+      "a": "18",
+      "no": {
+       "48": "pairs-the-wrong-numbers",
+       "24": "pairs-the-wrong-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Corners at (1, 1), (1, 6), (4, 8) and (4, 3).",
+      "a": "15",
+      "no": {
+       "21": "pairs-the-wrong-numbers",
+       "25": "pairs-the-wrong-numbers"
+      }
+     },
+     {
+      "id": "i17",
+      "a": "the area",
+      "no": {
+       "the distance around": "mixes-up-area-and-perimeter",
+       "the slanted sides": "mixes-up-area-and-perimeter"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Tom: A = b × h works for rectangles only.",
+      "a": "It also works for every parallelogram.",
+      "no": {
+       "He is right: other shapes need one half.": "halves-without-reason",
+       "It works for every shape with four sides.": "uses-the-rule-too-widely"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Base 2 feet, height 6 inches.",
+      "a": "144 square inches",
+      "no": {
+       "12 square inches": "forgets-the-units",
+       "12 square feet": "forgets-the-units"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A parking space is a parallelogram. Along the curb it is 10 feet long, and it reaches 18 feet out from the curb, measured straight. The painted lines are 20 feet long.",
+      "a": "180 square feet",
+      "no": {
+       "200 square feet": "takes-the-slanted-side-for-the-height",
+       "360 square feet": "pairs-the-wrong-numbers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Two equal triangles, each with the base 8 and the height 3, make a parallelogram.",
+      "a": "24",
+      "no": {
+       "12": "halves-without-reason",
+       "22": "goes-around-instead"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A parallelogram has the area 20. A line from corner to corner cuts it into two triangles.",
+      "a": "10",
+      "no": {
+       "20": "gives-the-whole",
+       "5": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Lea measures the slanted side, 13 cm, and the base, 20 cm. The height is 12 cm.\nShe writes 20 × 13 = 260.",
+      "a": "20 square cm",
+      "no": {
+       "1 square cm": "gives-a-length-for-an-area",
+       "240 square cm": "gives-the-area-itself"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A rhombus has sides of 5 cm. Two sides that face each other are 4 cm apart.",
+      "a": "20 square cm",
+      "no": {
+       "25 square cm": "takes-the-slanted-side-for-the-height",
+       "10 square cm": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Four sides: 6, 5, 6, 5. The area is 30.",
+      "a": "a rectangle",
+      "no": {
+       "one that leans": "takes-the-slanted-side-for-the-height",
+       "a rhombus": "mixes-up-the-shapes"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Four sides: 6, 5, 6, 5.",
+      "a": "32",
+      "no": {
+       "30": "overlooks-a-possible-area",
+       "6": "overlooks-a-possible-area"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Base 4.5 cm, height 2 cm.",
+      "a": "9 square cm",
+      "no": {
+       "13 square cm": "goes-around-instead",
+       "4.5 square cm": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i28",
+      "a": "Because the finished rectangle is that tall.",
+      "no": {
+       "Because slanted lines cannot be measured.": "does-not-see-the-reason",
+       "Because it is always drawn dashed.": "does-not-see-the-reason"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A wall painting is a leaning stripe from the floor to the ceiling. It is 3 feet wide along the floor, and the wall is 8 feet high.",
+      "a": "24 square feet",
+      "no": {
+       "It is more, because the stripe leans.": "thinks-leaning-adds-area",
+       "12 square feet": "halves-without-reason"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A parallelogram and a rectangle have the same base and the same area.",
+      "a": "the height",
+      "no": {
+       "the other side": "takes-the-slanted-side-for-the-height",
+       "the distance around": "mixes-up-area-and-perimeter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut-and-move",
+   "can": "cut",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "10",
+      "h": "6",
+      "s": "2",
+      "x": "60"
+     },
+     {
+      "b": "8",
+      "h": "5",
+      "s": "3",
+      "x": "40"
+     },
+     {
+      "b": "12",
+      "h": "4",
+      "s": "5",
+      "x": "48"
+     },
+     {
+      "b": "7",
+      "h": "8",
+      "s": "3",
+      "x": "56"
+     }
+    ]
+   },
+   "materials": "squared paper, a pencil, a ruler, blunt scissors (or fold sharply and tear along the fold)",
+   "setup": "draw a line {b} boxes long; {h} boxes higher draw another one just as long, moved {s} boxes to the right; join the ends: a parallelogram; cut it out",
+   "ask": "draw a line straight down from the left end of the top side; it cuts off a triangle | cut there and move the triangle to the other end: which shape do you get? | count its boxes: {x} | measure the slanted side with a strip of squared paper: is it longer than {h} boxes? | say why {b} times the slanted side is too much | cut off the triangle at another place along the top: does it still work? | tell the reason in three sentences, as to somebody who multiplies the two sides",
+   "watch": [
+    {
+     "see": "the pieces make a rectangle",
+     "means": "its sides are the base and the height",
+     "next": "point at both in the first drawing"
+    },
+    {
+     "see": "the triangle was turned over",
+     "means": "it has only to slide",
+     "next": "move it {b} boxes to the right without turning it"
+    },
+    {
+     "see": "the count is not {x}",
+     "means": "a cut may be a little off",
+     "next": "count full boxes, then join the parts"
+    },
+    {
+     "see": "the answer is “because the formula says so”",
+     "means": "the formula is the short form of what you just did",
+     "next": "name what stays the same when you move a piece"
+    }
+   ],
+   "safety": "sit at a table to cut; put the scissors away afterward"
+  },
+  {
+   "id": "one-area-many-shapes",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "24"
+     },
+     {
+      "n": "36"
+     },
+     {
+      "n": "18"
+     },
+     {
+      "n": "30"
+     }
+    ]
+   },
+   "materials": "squared paper and a pencil",
+   "setup": "the area is {n} boxes",
+   "ask": "draw four parallelograms with the area {n}: one is a rectangle, one leans a little, one leans so far that its height stands outside, one has another base | write base and height into each | which one has the longest way around? can it get longer still? | is there a largest one? why not? | give one drawing without numbers to a partner, or look at it tomorrow: find the area by counting",
+   "watch": [
+    {
+     "see": "all four have the same base",
+     "means": "right, but there are more pairs",
+     "next": "which two numbers also give {n}?"
+    },
+    {
+     "see": "the one that leans far looks larger",
+     "means": "its slanted sides are longer, its area is not",
+     "next": "count the boxes"
+    },
+    {
+     "see": "the height was measured along the slanted side",
+     "means": "then the area is less than {n}",
+     "next": "count straight up from the base line"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "height from an angle": "needs sine, later",
+  "triangles and trapezoids": "own topics; two triangles in one item"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/geometry/area-of-a-parallelogram/",
+  "https://im.kendallhunt.com/MS/teachers/1/1/5/preparation.html"
+ ],
+ "lines": {
+  "lean.i1": "Which number do you not need for the area?",
+  "lean.i1.why": "Area is base times height. The slanted side is needed only for the distance around.",
+  "lean.i2": "What can you say about the area?",
+  "lean.i2.why": "The height is at most as long as the slanted side.",
+  "lean.i3": "Which of these two changes: the area or the distance around?",
+  "lean.i3.why": "The sticks keep their lengths. The height gets smaller, so the area does too.",
+  "lean.i4": "What happens to the area of the side view?",
+  "lean.i4.why": "Base and height stay. Only the slanted edges get longer.",
+  "lean.i5": "Which one has the larger area?",
+  "lean.i5.why": "Both have 8 × 5 = 40.",
+  "lean.i6": "How far apart are the sides of length 8?",
+  "lean.i6.why": "The area is 10 × 4 = 40 either way. So 40 ÷ 8 = 5.",
+  "lean.i7": "What is the height?",
+  "lean.i7.why": "9 times the height is 63.",
+  "lean.i8": "What is wrong?",
+  "lean.i8.why": "A parallelogram has the area of a whole rectangle: 24.",
+  "lean.i9": "What is the area?",
+  "lean.i9.why": "You count squares of 1 m by 1 m. A length alone is no area.",
+  "lean.i10": "What happens to the area?",
+  "lean.i10.why": "2 × b × h is twice b × h.",
+  "lean.i11": "What happens to the area?",
+  "lean.i11.why": "Each of the two doublings doubles the area: 2 × 2 = 4.",
+  "lean.i12": "What happens to the area?",
+  "lean.i12.why": "Twice and half cancel out. Try 6 × 4 and 12 × 2.",
+  "lean.i13": "How do you find the height?",
+  "lean.i13.why": "The height is the distance between the two parallel lines. It may stand outside.",
+  "lean.i14": "May you use a 9 cm side as the base?",
+  "lean.i14.why": "Any side can be the base. Its height is the distance to the side across.",
+  "lean.i15": "What is the area?",
+  "lean.i15.why": "The base goes from 0 to 6, the height from 0 to 3.",
+  "lean.i16": "What is the area?",
+  "lean.i16.why": "Take the upright side of length 5 as the base. The sides are 3 apart.",
+  "lean.i17": "You cut a triangle off one end and move it to the other. What stays the same?",
+  "lean.i17.why": "No paper is lost. But the slanted edges are gone, so the distance around changes.",
+  "lean.i18": "What do you answer?",
+  "lean.i18.why": "Cut and move turns any parallelogram into a rectangle. A kite or a trapezoid needs another rule.",
+  "lean.i19": "What is the area?",
+  "lean.i19.why": "2 feet are 24 inches, and 24 × 6 = 144.",
+  "lean.i20": "What is its area?",
+  "lean.i20.why": "Straight out from the curb is the height: 10 × 18.",
+  "lean.i21": "What is the area of the parallelogram?",
+  "lean.i21.why": "Each triangle has 12. Together they have 24, which is 8 × 3.",
+  "lean.i22": "What is the area of one of them?",
+  "lean.i22.why": "The two triangles are equal, so each is half.",
+  "lean.i23": "By how much is her answer too large?",
+  "lean.i23.why": "The right area is 20 × 12 = 240. She has 20 more.",
+  "lean.i24": "What is its area?",
+  "lean.i24.why": "A rhombus is a parallelogram with four equal sides. So base times height: 5 × 4.",
+  "lean.i25": "What kind of parallelogram is it?",
+  "lean.i25.why": "With base 6 the height must be 5, as long as the side. So the side stands upright.",
+  "lean.i26": "Which area is impossible?",
+  "lean.i26.why": "The height is never longer than the side 5. So the area is at most 30.",
+  "lean.i27": "What is the area?",
+  "lean.i27.why": "4.5 × 2 = 9.",
+  "lean.i28": "Why does the height have to meet the base at a right angle?",
+  "lean.i28.why": "After cutting and moving you have a rectangle. Its height is the straight distance.",
+  "lean.i29": "How large is the painted area?",
+  "lean.i29.why": "Its base is 3, its height 8. Leaning does not change that.",
+  "lean.i30": "What else is the same?",
+  "lean.i30.why": "Area divided by base gives the height, for both."
+ }
+}

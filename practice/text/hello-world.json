@@ -1,0 +1,284 @@
+{
+ "title": "Hello, World!",
+ "intro": "You are learning what a program is and how a computer follows it. You can do all of it on paper.",
+ "errors": {
+  "prints-the-quotes": {
+   "means": "You put the quotation marks on the screen. They may look like part of the text.",
+   "next": "Use the marks only to find where the text starts and ends."
+  },
+  "works-out-the-text": {
+   "means": "You worked out a sum inside quotation marks. Numbers seem to ask to be added.",
+   "next": "Treat everything inside quotation marks as text."
+  },
+  "copies-the-sum": {
+   "means": "You copied something that has no quotation marks. You may take everything in parentheses as text.",
+   "next": "Look for marks. Without them, Python works it out or looks up the name."
+  },
+  "takes-a-text-for-a-value": {
+   "means": "You mixed up a text, a number and a stored value. Python treats each in its own way.",
+   "next": "Ask of each part: marks, number or name?"
+  },
+  "reads-the-note-as-an-order": {
+   "means": "You read a note as an order, or you skipped too much. The sign # is easy to overlook.",
+   "next": "Skip only what stands after # on that line."
+  },
+  "mixes-up-the-letters": {
+   "means": "You changed capitals or small letters. People read both alike, but a computer does not.",
+   "next": "Copy each letter as it stands."
+  },
+  "misses-the-new-line": {
+   "means": "You joined two lines or cut one. Normally each print ends its own line.",
+   "next": "Give one print one line, unless the program says otherwise."
+  },
+  "misses-a-space": {
+   "means": "You added or lost a space. A comma in print adds one, and a plus does not.",
+   "next": "Copy the text sign by sign."
+  },
+  "mixes-up-the-order": {
+   "means": "You changed the order. The lines run from top to bottom.",
+   "next": "Cover the lines below the one you are at."
+  },
+  "overlooks-the-mistake": {
+   "means": "This program stops. Your eye may repair a small mistake, but Python does not.",
+   "next": "Check the name of the order, both parentheses and both marks."
+  },
+  "sees-a-mistake-too-many": {
+   "means": "This program runs. It may look unusual, but it follows the rules.",
+   "next": "Ask which rule it breaks. If you find none, it runs."
+  },
+  "mixes-up-the-two-errors": {
+   "means": "You took one kind of error for the other. Both stop the program.",
+   "next": "Ask: can the text be read at all? If it can, look for an unknown name."
+  }
+ },
+ "tasks": {
+  "exactly-this-on-the-screen": {
+   "title": "What appears?",
+   "about": "This checks that you can say exactly what a short program puts on the screen."
+  },
+  "runs-or-stops": {
+   "title": "Runs or stops?",
+   "about": "This checks that you can tell a program that runs from one that stops."
+  },
+  "program-for-this-screen": {
+   "title": "Which program?",
+   "about": "This checks that you can pick the program that gives a wanted screen."
+  },
+  "be-the-computer": {
+   "title": "Be the computer",
+   "materials": "squared paper and a pencil",
+   "setup": "You are the computer. You do exactly what stands here, and no more.\nThe program:\n{p}",
+   "say": "Draw a frame for the screen. Go line by line, with a finger on your line. Write each sign of the output in its own box, spaces too. If a line stores something, note the name and value beside the frame.\nThen compare sign by sign:\n{o}\nChange one thing in the program. Say what will change on the screen. With Python on a computer, or a grown-up’s computer, run both and compare.",
+   "watch": [
+    {
+     "see": "If you wrote quotation marks on the screen:",
+     "means": "They belong to the program, not to the text.",
+     "next": "Cross them out."
+    },
+    {
+     "see": "If you put in a space that is not there:",
+     "means": "People read words, but a computer copies signs.",
+     "next": "Point to the sign in the program that makes each space."
+    },
+    {
+     "see": "If you skipped a line because it seemed senseless:",
+     "means": "A computer carries it out all the same.",
+     "next": "Begin again with your finger on line 1."
+    },
+    {
+     "see": "If your guess about the change was wrong:",
+     "means": "A small change is there to test your guess.",
+     "next": "Say which rule you now know better."
+    }
+   ]
+  },
+  "a-program-of-your-own": {
+   "title": "Your own program",
+   "materials": "paper and a pencil; a computer only if you have one",
+   "setup": "Write a Python program for this:\n{k}",
+   "say": "First write what the screen should show. Then write the program, with print, parentheses and matching marks. Test it by hand, sign by sign. Ask of each line: does it run, and is every name known?\nHide one mistake in a copy for a partner, or find it yourself tomorrow.\nJavaScript writes the same idea like this:\nconsole.log(\"Hello, World!\");\nWhat stays the same, and what changes?",
+   "watch": [
+    {
+     "see": "If your stairs of stars stand in one line:",
+     "means": "Each step needs a print of its own.",
+     "next": "Write one print for *, one for **, and so on."
+    },
+    {
+     "see": "If your program does something other than you planned:",
+     "means": "It does what it says.",
+     "next": "Read it as the machine would, not as its writer."
+    },
+    {
+     "see": "When you use a made-up name for a person:",
+     "means": "That is right for a shared program.",
+     "next": "Keep your real name, address and passwords out of it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "output.i1": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i1.why": "The marks show where the text begins and ends. Only what is between them appears.",
+  "output.i2": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i2.why": "Two orders, one after the other. Each print ends its line.",
+  "output.i3": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i3.why": "In quotation marks 2 + 3 is text and is not worked out.",
+  "output.i4": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i4.why": "No quotation marks: Python works out the sum and prints 5.",
+  "output.i5": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i5.why": "Both are texts. Plus joins texts end to end: 2 and 3 become 23.",
+  "output.i6": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i6.why": "A comma between two things makes print put one space there.",
+  "output.i7": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i7.why": "Plus joins two texts with nothing between them.",
+  "output.i8": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i8.why": "Three orders give three lines, in the order of the program.",
+  "output.i9": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i9.why": "Python takes single and double marks. Neither is printed.",
+  "output.i10": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i10.why": "Two orders give two lines. The colon is only a sign in the text.",
+  "output.i11": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i11.why": "The star means times, and there are no marks: 7 times 6 is worked out.",
+  "output.i12": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i12.why": "The first part is text and is copied. The second part is worked out.",
+  "output.i13": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i13.why": "A text times 3 is the same text three times, with no spaces.",
+  "output.i14": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i14.why": "“print()” with nothing inside prints an empty line.",
+  "output.i15": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i15.why": "In quotation marks even the word “print” is only text.",
+  "output.i16": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i16.why": "Every space between the marks is copied, and none is added.",
+  "output.i17": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i17.why": "“name” has no marks, so Python takes what is stored under that name.",
+  "output.i18": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i18.why": "With marks, “name” is just a text of four letters.",
+  "output.i19": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i19.why": "The text is copied, “name” is replaced by Lin, and the comma gives a space.",
+  "output.i20": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i20.why": "Nothing stops an order from coming again. Three orders, three lines.",
+  "output.i21": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i21.why": "A line that starts with # is a note for people. Python skips it.",
+  "output.i22": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i22.why": "Everything after # is a note and does not appear.",
+  "output.i23": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i23.why": "Worked out from left to right: 10 − 4 = 6, then 6 − 3 = 3.",
+  "output.i24": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i24.why": "Both are texts, so plus joins them: 104.",
+  "output.i25": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i25.why": "Two numbers with a comma: both are printed, with a space between.",
+  "output.i26": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i26.why": "In marks the comma is part of the text.",
+  "output.i27": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i27.why": "The name x stands for 5, and 5 + 1 is worked out.",
+  "output.i28": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i28.why": "In marks x + 1 is text. The stored 5 is not used.",
+  "output.i29": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i29.why": "The second order puts 8 in the place of 5. Only then comes the print.",
+  "output.i30": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i30.why": "The part end=\" \" ends the first print with a space, not a new line.",
+  "output.i31": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i31.why": "Each print has its own line, also when the words belong together.",
+  "output.i32": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i32.why": "Capitals and small letters are copied as they stand.",
+  "output.i33": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i33.why": "Python follows the order of the lines, not the sense of the words.",
+  "output.i34": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i34.why": "The first line adds numbers. The second joins two texts.",
+  "output.i35": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i35.why": "Plus joins the two stored texts with no space.",
+  "output.i36": "What appears on the screen? Tap one. Then tap the check mark.",
+  "output.i36.why": "The order in the print counts: first b, then a.",
+  "runs": "What does Python 3 do with this program? Run each one alone. Tap one. Then tap the check mark.",
+  "runs.ok": "Every sign is in its place and every name is known.",
+  "runs.sx": "The text breaks a rule of the language, so nothing runs.",
+  "runs.nm": "It can be read, but Python meets a name it does not know.",
+  "runs.r1": "One order, two parentheses, two marks: all there.",
+  "runs.r2": "Single marks work as well, as long as they match.",
+  "runs.r3": "Spaces inside the parentheses do no harm.",
+  "runs.r4": "A text may be empty. The result is an empty line.",
+  "runs.r5": "In marks any word is allowed.",
+  "runs.r6": "A sum needs no marks. It prints 8.",
+  "runs.r7": "A sum in marks is a text, and that is allowed.",
+  "runs.r8": "Two texts with a comma are fine.",
+  "runs.r9": "The single mark stands inside double marks, so the text does not end there.",
+  "runs.r10": "Two texts side by side are joined. It prints HiBo.",
+  "runs.r11": "Nothing inside is allowed. It prints an empty line.",
+  "runs.r12": "The name is given a value before it is used.",
+  "runs.r13": "A space before the parenthesis is not pretty, but it runs.",
+  "runs.r14": "The closing parenthesis is missing.",
+  "runs.r15": "The closing quotation mark is missing.",
+  "runs.r16": "Python 3 needs parentheses round the text.",
+  "runs.r17": "The text begins with a double mark and must end with one.",
+  "runs.r18": "There is one closing parenthesis too many.",
+  "runs.r19": "The mark in “It’s” ends the text too early.",
+  "runs.r20": "Two bare words side by side cannot be read as Python.",
+  "runs.r21": "The second double mark ends the text too early.",
+  "runs.r22": "Nothing stands between plus and the equals sign.",
+  "runs.r23": "Square brackets were opened and never closed.",
+  "runs.r24": "After the plus something is missing.",
+  "runs.r25": "The name has to stand at the left: x = 5.",
+  "runs.r26": "A name cannot contain a space.",
+  "runs.r27": "Capitals count. Python knows “print”, not “Print”.",
+  "runs.r28": "Two letters are swapped, so Python does not know the name.",
+  "runs.r29": "Without marks “Hi” is a name, and nothing is stored under it.",
+  "runs.r30": "Python knows “print” in small letters only.",
+  "runs.r31": "A letter is missing. No such name exists.",
+  "runs.r32": "“hello” has no marks and was never given a value.",
+  "runs.r33": "The name is used one line before it gets its value.",
+  "runs.r34": "The stored name is “name”. Nothing is stored under “nam”.",
+  "runs.r35": "“Name” and “name” are two different names.",
+  "runs.r36": "Python has no order called “say”, unless you make one.",
+  "runs.r37": "The first is a text. “Bo” has no marks and is unknown.",
+  "runs.r38": "The order has this name in some other languages, but not in Python.",
+  "runs.r39": "Capital X is not the same name as x.",
+  "change.i1": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i1.why": "Two lines on the screen need two prints here, in this order.",
+  "change.i2": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i2.why": "The comma puts a space between, and both stay on one line.",
+  "change.i3": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i3.why": "Plus joins the two texts with nothing between.",
+  "change.i4": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i4.why": "Only without marks is the sum worked out.",
+  "change.i5": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i5.why": "Two texts are joined: 4 and 2 give 42.",
+  "change.i6": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i6.why": "The whole sum is a text, so it is copied.",
+  "change.i7": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i7.why": "First a text that is copied, then a sum that is worked out.",
+  "change.i8": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i8.why": "Commas give the spaces, and one print gives one line.",
+  "change.i9": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i9.why": "Times 3 repeats the text with no spaces.",
+  "change.i10": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i10.why": "To show double marks, put them inside single ones.",
+  "change.i11": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i11.why": "Only with marks is the word itself printed.",
+  "change.i12": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i12.why": "Without marks, name gives what is stored.",
+  "change.i13": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i13.why": "The comma stands in the text, and print adds the space.",
+  "change.i14": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i14.why": "“print()” with nothing inside gives the empty line.",
+  "change.i15": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i15.why": "The order of the lines is the order on the screen.",
+  "change.i16": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i16.why": "Without marks, x gives the stored 9.",
+  "change.i17": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i17.why": "With marks, x is only a letter.",
+  "change.i18": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i18.why": "The name x stands for 9, and 9 + 1 is worked out.",
+  "change.i19": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i19.why": "Here 9 and 1 are texts, and plus joins them.",
+  "change.i20": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i20.why": "Capitals are copied, and each print ends its line.",
+  "change.i21": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i21.why": "The line with # is skipped, so only the 7 appears.",
+  "change.i22": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i22.why": "The part end=\" \" puts a space where the line would have ended.",
+  "change.i23": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i23.why": "Two numbers with a comma appear with a space between.",
+  "change.i24": "Which program gives exactly this? Tap one. Then tap the check mark.",
+  "change.i24.why": "The slash divides: 3 / 2 is one and a half, written 1.5."
+ }
+}

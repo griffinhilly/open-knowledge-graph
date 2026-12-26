@@ -17,62 +17,81 @@ status: validated
 # Points, Lines, and Planes
 
 ## Core Idea
-Points, lines, and planes are the three undefined terms of Euclidean geometry. A point has no dimension (just location), a line extends infinitely in one dimension, and a plane extends infinitely in two dimensions. All other geometric objects are defined in terms of these three building blocks, making them the axiomatic foundation of the entire subject.
+A “point” is a place without size. A “line” is straight, has no width and goes on without end both ways. A “plane” is flat, has no thickness and goes on without end on all sides. Geometry does not define these three words; it starts with them and says how they behave. For example, exactly one line goes through two points, and all other shapes are built from these three.
 
 ## How It's Best Learned
-Start with physical intuition: a point is a dot, a line is a taut string extended forever, a plane is an infinite flat surface. Then introduce the key postulates: two points determine a unique line, three noncollinear points determine a unique plane. Use diagrams heavily, emphasizing that drawings are imperfect representations of ideal objects. Practice identifying collinear and coplanar points.
+1. Look around. A corner of the room stands for a point. The edge of two walls stands for a line, and a wall for a plane. Say what is wrong with each: it has size, an end or thickness.
+2. Draw two dots and a line through them. Try to draw a second straight line through both. It is the same one.
+3. Hold a book on three fingertips: it lies still. Put the fingertips in a row: it tips over.
+4. Use two pencils. Let them meet, then make them parallel. Then hold one high above the other, pointing another way. Such lines are called “skew.”
+5. Lean two books together. They share a line.
+
+If you are stuck, build it with pencils and cardboard before you draw it.
 
 ## Common Misconceptions
-- Thinking a point has size or a line has width; these are idealized objects with zero thickness.
-- Confusing a line (infinite) with a line segment (finite) or a ray (half-infinite).
-- Believing two planes can intersect at a single point; two distinct planes either are parallel or intersect along a line.
-- Assuming that because we draw planes as rectangles, they have edges; planes extend infinitely.
+- “A point is a small dot.” The dot only marks the place, and a point has no size.
+- “A line ends where the drawing ends.” That is a segment. A ray has one end, and a line has none.
+- “Lines that never meet are parallel.” Only in one plane. In space they can be skew, like a bridge over a road.
+- “Two planes can touch in one point.” Cardboard can. Planes have no corners, so they share a whole line or nothing.
+- “Undefined means that nobody knows it.” It means that geometry starts with these words.
 
 ## Questions
 
 ```yaml
-- question: "Two walls of a room meet at a corner. In geometric terms, how do these two planes intersect?"
+- question: "Two walls of a room meet. Think of them as planes. What do they share?"
   type: multiple-choice
   options:
-    - "They intersect at a single point — the corner where both walls and the ceiling meet"
-    - "They intersect along a line — the vertical edge where the two walls meet"
-    - "They intersect at two points, forming a line segment"
-    - "They do not intersect because planes extend infinitely and walls are finite"
+    - "one point, the corner at the ceiling"
+    - "a line, the upright edge"
+    - "two points, at the top and bottom"
+    - "nothing, since the walls end"
   answer: 1
-  explanation: "Two distinct, non-parallel planes always intersect along an entire line, never at a single point. The vertical edge where the two walls meet is that line of intersection. The corner where walls and ceiling all meet is actually three planes intersecting, and their pairwise intersections are the three edges meeting at that corner. The postulate is clear: the intersection of two planes is flat and one-dimensional — a line. A single point cannot be the intersection of two planes."
+  explanation: "Two different planes that meet share a whole line. A corner is a point that three planes share: two walls and the ceiling."
 
-- question: "Why is a camera tripod inherently stable on any flat surface, while a two-legged stand is not?"
+- question: "Why does a stool with three legs never rock, while one with four legs may?"
   type: multiple-choice
   options:
-    - "Three legs are lighter than four, reducing the moment of inertia"
-    - "Tripods use wider leg angles that distribute weight more effectively"
-    - "Three noncollinear points determine a unique plane, so the tripod always makes contact regardless of minor surface irregularities"
-    - "Two-legged stands rely on friction rather than geometry for stability"
-  answer: 2
-  explanation: "This is the postulate about planes made physical: three noncollinear points determine exactly one plane. No matter how uneven the surface, three contact points will always define a plane — the tripod will always sit flat. A four-legged table may wobble because four points are not guaranteed to be coplanar (one leg might be slightly longer). Two legs only fix a line, leaving the stand free to rotate around that line. The tripod's stability is a consequence of geometric postulates, not engineering."
+    - "Three legs weigh quite a lot less than four legs"
+    - "Three points not on one line lie in one plane"
+    - "Three legs always stand much wider apart than four"
+    - "Four legs press down much harder on the floor"
+  answer: 1
+  explanation: "The ends of three legs always lie in one plane, even on an uneven floor. A fourth leg end may lie above or below that plane. A stool that does not rock can still tip over."
 
 - question: "Points, lines, and planes are called 'undefined terms' in geometry because mathematicians don't actually know what they are."
   type: true-false
   answer: false
-  explanation: "They're called undefined terms not because of ignorance but because of logical necessity. Every definition requires more primitive concepts to define it. If you defined a point using some simpler object X, you'd need to define X using something even simpler, and so on without end. The solution is to accept a small set of primitive objects whose intuitive meaning is clear — point, line, plane — and then build all other geometric concepts rigorously from them using postulates and theorems. 'Undefined' is a technical term meaning 'axiomatic,' not 'unknown.'"
+  explanation: "“Undefined” means used without a definition. Every definition needs other words, so geometry has to start somewhere. It starts with point, line and plane, and rules called postulates say how they behave."
 
-- question: "Two distinct planes in three-dimensional space must either be parallel to each other or intersect along a line — they cannot intersect at exactly one point."
+- question: "Two different planes in space are parallel or share a line. They never share exactly one point."
   type: true-false
   answer: true
-  explanation: "This follows from the dimensionality of the objects involved. A plane is two-dimensional; the intersection of two planes is the set of points common to both — which is itself a geometric object. That object must have dimension less than 2 (since it's smaller than either plane) but must be consistent with lying in both planes simultaneously. A line (dimension 1) satisfies this. A single point would require the planes to tilt in every direction simultaneously around that point, which is only possible if they coincide entirely. So for two distinct planes: either they never meet (parallel) or they share an entire line."
+  explanation: "Planes have no edges and no corners. If two planes share one point, each goes on through the other, and the shared points form a straight line. Cardboard can touch at a corner only because it ends there."
 
 - question: "Why are point, line, and plane called 'undefined terms' rather than being given formal definitions? What would go wrong if you tried to define them?"
   type: short-answer
-  answer: "Every definition explains one thing in terms of something else. To define a point, you'd need a simpler geometric concept — but there is nothing simpler in geometry. You'd face an infinite regress: defining each term requires even more primitive terms, with no stopping point. The solution is to accept a small set of foundational objects whose intuitive meaning is clear and build everything else from them using postulates. 'Undefined' is a technical status meaning the terms are taken as primitive axioms, not that their meaning is unclear."
-  explanation: "This reflects a deep principle of axiomatic systems: you cannot define everything — some concepts must be taken as given. Euclid faced this problem and chose to treat point, line, and plane as primitives. All other geometric objects (segments, angles, triangles, circles) are then defined in terms of these primitives, and all geometric truths are derived from postulates about how the primitives behave. This structure — undefined terms, postulates, defined terms, theorems — is the template for all of modern mathematics."
+  answer: "Every definition needs other words, and those words would need definitions too. So geometry starts with three words: point, line and plane. Rules called postulates say how they behave."
+  explanation: "A term is a starting word, and a postulate is a starting rule. Every other shape, such as a segment or a triangle, is defined with these words."
 ```
 
 ## Explainer
 
-Every subject needs a starting point — a set of primitive ideas that are taken as given and used to define everything else. In Euclidean geometry, those starting points are **point**, **line**, and **plane**. They are called **undefined terms** not because they are mysterious, but because defining them in terms of simpler objects would require even simpler objects, leading to an infinite regress. Instead, we accept their intuitive meaning and then build everything rigorously from them.
+Try to explain “point” without another geometry word. A place? A spot? And what is a spot? You go around in a circle. So geometry starts with three words and gives rules for them.
 
-A **point** has only location — no size, no width, no area. In your earlier work with the coordinate plane, you graphed points as (x, y) pairs, and that intuition carries over: a point is a precise position in space, nothing more. A **line** is an infinite, perfectly straight, one-dimensional path. It has length but no width, and it extends without end in both directions. The dot you draw on paper and the segment you draw for a "line" are imperfect physical representations of ideal mathematical objects — the map is not the territory. A **plane** is a flat, two-dimensional surface with infinite extent in all directions and zero thickness.
+Picture them like this. A “point” is a place with no size. A “line” is like a tight thread, but without width and without end. A “plane” is like a table top, but without thickness and without any edge. A drawing only stands for these things.
 
-What makes these useful is how they interact, captured in **postulates** (accepted rules without proof). Two distinct points determine exactly one line — there's only one straight path connecting them. Three **noncollinear** points (not all on the same line) determine exactly one plane — you need a third point off the line to nail down the plane's orientation. These postulates explain why a tripod (three legs, three contact points) is inherently stable while a two-legged stool is not: three noncollinear points fix a plane; two points only fix a line, leaving rotation free.
+Two rules come first. Exactly one line goes through two different points. Exactly one plane goes through three points that are not on one line.
 
-Intersections follow from dimension. Two distinct lines in a plane are either parallel (never meet) or intersect at exactly one point. Two distinct planes are either parallel or intersect along an entire line — never at just a single point, because the intersection of two planes is itself a flat object, and a flat one-dimensional slice of two planes is a line. A line and a plane either are parallel, intersect at one point, or the line lies entirely within the plane. These rules govern all of Euclidean geometry and everything built on top of it — segments, angles, triangles, and beyond all presuppose this foundational vocabulary.
+Now you can say how things meet. Two different lines share one point or none. If they share none and lie in one plane, they are “parallel.” If no plane holds both, they are “skew.” Two different planes share a line or nothing. A line and a plane share one point, nothing or the whole line.
+
+Worked example. Why does a door on two hinges swing, but stand still once it is locked?
+
+The two hinges are two points. So they fix one line. Many planes go through that line, like the pages of a book around its spine. The door can stand in any of them, so it swings.
+
+Now add the lock. It is a third point, and it is not on the line through the hinges. Three points that are not on one line fix exactly one plane. So the door can be in one position only, and it stands still.
+
+Check the idea: would a third hinge hold the door? No. It would sit on the same line, so the door would still swing.
+
+The same rule explains a stool with three legs. The three leg ends always lie in one plane, so the stool does not rock. It can still tip over. A chair with four legs rocks if one end lies outside the plane of the other three.
+
+Pieces of a line have names too. A “segment” has two ends. A “ray” has one end and goes on without end the other way.

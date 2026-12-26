@@ -1,0 +1,158 @@
+{
+ "title": "Angle relationships",
+ "intro": "You are learning which pairs of angles belong together. Then one angle tells you the other.",
+ "errors": {
+  "gives-x-and-not-the-angle": {
+   "means": "You may have stopped at x. It is only a step on the way.",
+   "next": "Put x back into the angle. Then check the sum."
+  },
+  "adds-where-they-are-equal": {
+   "means": "You may have added two angles that are equal. Across and side by side are easy to mix up.",
+   "next": "Check whether they lie across from each other or on one straight line."
+  },
+  "thinks-neighbors-always-make-180": {
+   "means": "You gave two neighbors 180. That holds only when their outer sides make a straight line.",
+   "next": "Lay a ruler along the two outer sides."
+  },
+  "gives-the-other-angle": {
+   "means": "You gave the partner angle. The words “larger” or “smaller” may have slipped past.",
+   "next": "Read again which angle is asked."
+  },
+  "does-not-follow-the-line": {
+   "means": "The straight line already tells you something here. You may have waited for a second number.",
+   "next": "Find the straight line and see what fills it."
+  },
+  "thinks-pairs-must-touch": {
+   "means": "You may expect the two angles to lie side by side, as most drawings show them.",
+   "next": "Read the definition again. Only the sum counts."
+  },
+  "does-not-test-the-claim": {
+   "means": "The claim breaks on one example. You may not have tried numbers.",
+   "next": "Choose two angles and add them."
+  },
+  "divides-by-the-wrong-number": {
+   "means": "You divided by 3. An angle 3 times as large, plus the angle itself, makes 4 parts.",
+   "next": "Draw one box for the angle and three for the other."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you named is right.",
+   "next": "Test each line with 50 and 130."
+  },
+  "takes-the-name-for-the-look": {
+   "means": "You took “vertical” to mean upright, as in daily life.",
+   "next": "Here the word comes from “vertex,” the corner point."
+  },
+  "thinks-the-parts-are-equal": {
+   "means": "You may have expected two equal angles.",
+   "next": "Read the question again, or look at the drawing. Nothing says that they are equal."
+  },
+  "takes-the-neighbor-angle": {
+   "means": "You took the angle next to it for the angle across.",
+   "next": "Sketch the crossing. Mark which angle lies across and which lie beside it."
+  }
+ },
+ "tasks": {
+  "right-angle-or-straight-line": {
+   "title": "Find the partner",
+   "about": "This checks that you can find the other angle in a square corner or on a straight line."
+  },
+  "crossing-and-full-turn": {
+   "title": "Crossings and turns",
+   "about": "This checks that you can find angles at a crossing and around a point."
+  },
+  "pairs-and-equations": {
+   "title": "Pairs and equations",
+   "about": "This checks that you can use a pair to solve, test a claim and find a slip."
+  },
+  "two-strips-cross": {
+   "title": "Two strips cross",
+   "materials": "two strips of paper or two pencils, paper, and a protractor if you have one",
+   "setup": "Cross the strips on a sheet, with one angle about {a} degrees. Draw along both. Number the angles 1, 2, 3, 4 around the crossing.",
+   "say": "Without measuring, name the other three angles: {b}, {a}, {b}.\nTurn one strip a little. Which angles grow, and which shrink?\nProve that angles 1 and 3 are always equal. Use these two facts:\nangles 1 and 2 make a straight line\nangles 2 and 3 make a straight line\nWrite both as equations. Finish the proof in one sentence.\nBend one line at the crossing. Which step fails?",
+   "watch": [
+    {
+     "see": "If your proof uses only {a} and {b}:",
+     "means": "That is an example, and not yet a proof.",
+     "next": "Write “angle 1” in place of {a}."
+    },
+    {
+     "see": "If you called angles 1 and 2 equal:",
+     "means": "They are neighbors. They are equal only when both are 90.",
+     "next": "Look across the crossing."
+    },
+    {
+     "see": "If the bent line still gives equal angles:",
+     "means": "It happened by chance, or the bend is very small.",
+     "next": "Make a strong bend, so that neighbors no longer make 180."
+    },
+    {
+     "see": "If your measured angles miss by a degree or two:",
+     "means": "Pencil lines have width.",
+     "next": "Trust the proof and measure again with longer lines."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "pairs.i1": "How large is each of the two? Tap one. Then tap the check mark.",
+  "pairs.i1.why": "They are equal: 3x + 10 = 5x − 20, so x = 15 and 3 × 15 + 10 = 55.",
+  "pairs.i2": "How large is the larger one? Tap one. Then tap the check mark.",
+  "pairs.i2.why": "Here x + 2x = 180, so x = 60 and 2x = 120.",
+  "pairs.i3": "How large is the smaller one? Tap one. Then tap the check mark.",
+  "pairs.i3.why": "Here x + x + 20 = 90, so 2x = 70 and x = 35.",
+  "pairs.i4": "What is x? Tap one. Then tap the check mark.",
+  "pairs.i4.why": "4x + x + 30 = 180, so 5x = 150.",
+  "pairs.i5": "What are the other three? Tap one. Then tap the check mark.",
+  "pairs.i5.why": "The one across is equal. Each neighbor makes a straight line with it.",
+  "pairs.i6": "What are the others? Tap one. Then tap the check mark.",
+  "pairs.i6.why": "180 − 90 = 90 for each neighbor, and the one across is equal.",
+  "pairs.i7": "Are they complementary? Tap one. Then tap the check mark.",
+  "pairs.i7.why": "Only the sum counts. The two angles need not lie side by side.",
+  "pairs.i8": "What are they? Tap one. Then tap the check mark.",
+  "pairs.i8.why": "70 + 30 = 100, which is neither 90 nor 180.",
+  "pairs.i9": "How large is x? Tap one. Then tap the check mark.",
+  "pairs.i9.why": "All four fill the straight line: 180 − 30 − 45 − 60 = 45.",
+  "pairs.i10": "What do you say? Tap one. Then tap the check mark.",
+  "pairs.i10.why": "Both are more than 90, so together they are more than 180. And 80 is not obtuse.",
+  "pairs.i11": "Which angle is equal to its own supplement? Tap one. Then tap the check mark.",
+  "pairs.i11.why": "Here x + x = 180 gives x = 90.",
+  "pairs.i12": "Which angle has no complement? Tap one. Then tap the check mark.",
+  "pairs.i12.why": "A complement is 90 minus the angle. 90 − 95 is less than zero.",
+  "pairs.i13": "How large is the angle? Tap one. Then tap the check mark.",
+  "pairs.i13.why": "The angle and three of its kind fill 180: 4x = 180.",
+  "pairs.i14": "By how much is its supplement larger than its complement? Tap one. Then tap the check mark.",
+  "pairs.i14.why": "The supplement is 160, the complement 70. The difference is 90 for every such angle.",
+  "pairs.i15": "What follows? Tap one. Then tap the check mark.",
+  "pairs.i15.why": "Both are what C leaves of 180: A = 180 − C and B = 180 − C.",
+  "pairs.i16": "Which line is wrong? Tap one. Then tap the check mark.",
+  "pairs.i16.why": "Both sums hold angle 2, so angle 1 = angle 3. These are the vertical angles.",
+  "pairs.i17": "What probably happened? Tap one. Then tap the check mark.",
+  "pairs.i17.why": "Angles across are equal. 65 and 115 are the two scales of a protractor at the same mark.",
+  "pairs.i18": "By how many degrees must it turn to be shut? Tap one. Then tap the check mark.",
+  "pairs.i18.why": "Shut, door and wall make a straight line: 180 − 110 = 70.",
+  "pairs.i19": "What angle do the pole and the post make? Tap one. Then tap the check mark.",
+  "pairs.i19.why": "Ground and post make a right angle: 90 − 72 = 18.",
+  "pairs.i20": "How large is the smaller part? Tap one. Then tap the check mark.",
+  "pairs.i20.why": "Here x + 2x = 90, so x = 30.",
+  "pairs.i21": "How large is the large one? Tap one. Then tap the check mark.",
+  "pairs.i21.why": "The hands make 30 degrees. A full turn is 360.",
+  "pairs.i22": "What do you know about them? Tap one. Then tap the check mark.",
+  "pairs.i22.why": "Here x + x = 180, so x = 90. That is how a right angle can be folded.",
+  "pairs.i23": "What do you tell her? Tap one. Then tap the check mark.",
+  "pairs.i23.why": "The word comes from vertex, the corner point. The lines can run in any direction.",
+  "pairs.i24": "How large is x? Tap one. Then tap the check mark.",
+  "pairs.i24.why": "The three fill one side of a straight line: 180 − 110.",
+  "pairs.i25": "What is x? Tap one. Then tap the check mark.",
+  "pairs.i25.why": "They are equal: 2x = 80.",
+  "pairs.i26": "What happens to B? Tap one. Then tap the check mark.",
+  "pairs.i26.why": "The sum stays 180. What one gains, the other loses.",
+  "pairs.i27": "Which two are they? Tap one. Then tap the check mark.",
+  "pairs.i27.why": "Neighbors always make 180 here. So the two are equal: 50 each.",
+  "pairs.i28": "How large are the angles? Tap one. Then tap the check mark.",
+  "pairs.i28.why": "2x = 180, so x = 90. Then add and subtract 10.",
+  "pairs.i29": "What is still missing? Tap one. Then tap the check mark.",
+  "pairs.i29.why": "The number x is not the angle. 3 × 40 = 120, and 120 + 60 = 180.",
+  "pairs.i30": "How large is the corner of the largest slice? Tap one. Then tap the check mark.",
+  "pairs.i30.why": "Straight cuts make neighbors that add up to 180."
+ }
+}

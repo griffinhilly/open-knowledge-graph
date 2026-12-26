@@ -1,0 +1,205 @@
+{
+ "title": "Patching holes in drywall",
+ "intro": "You are learning how to choose a repair for a damaged drywall wall. You also learn when a professional looks first. You judge, measure and plan; cutting, sanding and screws are for grown-ups or professionals.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "You may have treated something safe and simple as an emergency.",
+   "next": "Write down what was seen and what changed. Compare with last time."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "filler-patch-or-pro": {
+   "title": "Filler, patch or professional?",
+   "about": "This checks that you can choose the way of repair from the size and the signs."
+  },
+  "find-the-weak-point": {
+   "title": "Find the weak point",
+   "about": "This checks that you can spot what is wrong in a repair plan."
+  },
+  "patch-in-order": {
+   "title": "Put it in order",
+   "about": "This checks that you know the order of the steps in a repair."
+  },
+  "job-note": {
+   "title": "Write the job note",
+   "materials": "Paper, pencil and ruler, and squared paper if you have it.",
+   "setup": "A made-up case:\n{c}",
+   "say": "Draw the hole from the front, with its size.\nDraw it cut through from the side and show what holds the repair.\nWrite the way of repair and who does it.\nIf there are layers, draw how far each one runs.\nCompare:\n{k}\nWrite the job note in five lines: place, size, age of the wall, signs, question.",
+   "watch": [
+    {
+     "see": "If your drawing has nothing behind the filler:",
+     "means": "It would fall into the hollow.",
+     "next": "Draw the bridge: a mesh or boards."
+    },
+    {
+     "see": "If size alone decided:",
+     "means": "Age, water and cables can stop the work.",
+     "next": "Add those three to your note."
+    },
+    {
+     "see": "If the layers end in one line:",
+     "means": "That makes a steep edge.",
+     "next": "Let each one run farther than the last."
+    },
+    {
+     "see": "If the cause is missing:",
+     "means": "The same hole will come again.",
+     "next": "Ask what made it."
+    }
+   ],
+   "safety": "Paper only: nobody cuts, drills or sands. A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.",
+   "values": {
+    "a hole 3 1/2 inches wide behind a door, dry, house from 2014; a grown-up looked in: no cable, no pipe": "A dry hole 3 1/2 inches wide sits behind a door.\nThe house is from 2014. A grown-up looked in: no cable, no pipe.",
+    "a hole 10 by 6 inches from a fallen shelf, house from 2008": "A fallen shelf left a hole of 10 by 6 inches.\nThe house is from 2008.",
+    "five nail holes, each 1/8 inch wide, house from 1961": "There are five nail holes, each 1/8 inch wide.\nThe house is from 1961.",
+    "a hole 2 inches wide with a brown, soft rim, house from 2018": "A hole 2 inches wide has a brown, soft rim.\nThe house is from 2018.",
+    "stick-on patch, about 6 inches wide, if the kit allows this hole. Layers 10, 14 and 18 inches wide if each goes 2 inches farther on every side. And a doorstop": "A stick-on patch about 6 inches wide, if the kit allows this hole.\nLayers of 10, 14 and 18 inches, if each goes 2 inches farther on every side.\nAnd a doorstop.",
+    "a professional with a new piece. The opening is 60 square inches. Ask: what is behind it, and why did the shelf fall?": "A professional sets in a new piece. The opening is 60 square inches.\nAsk what is behind it, and why the shelf fell.",
+    "tiny holes, but old paint: no sanding and no scraping before a lead test; old filler may hold asbestos": "The holes are tiny, but the paint is old.\nNo sanding and no scraping before a lead test. Old filler may hold asbestos.",
+    "water first: a plumber. The soft part counts as damage, not only the hole": "Water comes first, so a plumber looks.\nThe soft part counts as damage, not only the hole."
+   }
+  }
+ },
+ "lines": {
+  "way": "A dry drywall wall from 2015, unless the note says something else. Which way of repair fits? Tap one. Then tap the check mark.",
+  "way.f": "A small hole or dent with firm walls all around.",
+  "way.k": "The hole is too wide for filler alone, and up to about 4 inches.",
+  "way.z": "A new piece, or a danger behind or in the wall.",
+  "way.w1": "A dab closes it.",
+  "way.w2": "The edges are firm and close together.",
+  "way.w3": "There is still a solid base below.",
+  "way.w4": "The gap is narrow.",
+  "way.w5": "The board is dented and not broken through.",
+  "way.w6": "Six tiny holes, six dabs.",
+  "way.w7": "The base is firm.",
+  "way.w8": "The rim is pressed flat, then a thin layer goes on.",
+  "way.w9": "Only the surface is hurt.",
+  "way.w10": "That is less than a quarter of an inch.",
+  "way.w11": "Filler alone would drop into the hollow.",
+  "way.w12": "A golf ball is about 1 3/4 inches wide.",
+  "way.w13": "The size fits a patch, and the wires are dealt with.",
+  "way.w14": "The hole is about an inch wide and has nothing behind it.",
+  "way.w15": "The wall behind has just been looked at.",
+  "way.w16": "There is nothing for filler to rest on.",
+  "way.w17": "The hole goes through the board.",
+  "way.w18": "It is below 4 inches, and what is behind is known.",
+  "way.w19": "A patch bridges the slot.",
+  "way.w20": "Too wide for filler, small enough for a patch.",
+  "way.w21": "This needs a new piece of board.",
+  "way.w22": "The water comes first.",
+  "way.w23": "The paint may hold lead, and the filler asbestos.",
+  "way.w24": "Live parts may be in reach.",
+  "way.w25": "The board is wet inside.",
+  "way.w26": "A heavy piece may fall.",
+  "way.w27": "The coating may hold asbestos.",
+  "way.w28": "The damp and the mold are dealt with first.",
+  "way.w29": "This is gas. Everybody gets out at once and calls 911 from well away outside.",
+  "way.w30": "Far too large for a stick-on patch.",
+  "weak.i1": "What was missing? Tap one. Then tap the check mark.",
+  "weak.i1.why": "Filler holds on to a firm base, not to loose paper.",
+  "weak.i2": "What will show? Tap one. Then tap the check mark.",
+  "weak.i2.why": "Each layer should run out farther than the last.",
+  "weak.i3": "How wide is the last one? Tap one. Then tap the check mark.",
+  "weak.i3.why": "Each layer adds 4 inches in width: 8, 12, 16.",
+  "weak.i4": "Which step was left out? Tap one. Then tap the check mark.",
+  "weak.i4.why": "Cables, pipes and gas lines run inside walls.",
+  "weak.i5": "What does the size not tell? Tap one. Then tap the check mark.",
+  "weak.i5.why": "Nobody can see them; tests can.",
+  "weak.i6": "How deep is the step? Tap one. Then tap the check mark.",
+  "weak.i6.why": "1/2 is 4/8, and 4/8 minus 3/8 is 1/8.",
+  "weak.i7": "What is likely? Tap one. Then tap the check mark.",
+  "weak.i7.why": "Gray means damp; most joint compound turns white as it dries.",
+  "weak.i8": "What do you see? Tap one. Then tap the check mark.",
+  "weak.i8.why": "The mesh only bridges; layers hide it.",
+  "weak.i9": "What helps? Tap one. Then tap the check mark.",
+  "weak.i9.why": "A long slope hides better than a short one.",
+  "weak.i10": "What did the plan forget? Tap one. Then tap the check mark.",
+  "weak.i10.why": "The cause was still there.",
+  "weak.i11": "What will paint do on B? Tap one. Then tap the check mark.",
+  "weak.i11.why": "Paint follows the surface.",
+  "weak.i12": "What is wrong? Tap one. Then tap the check mark.",
+  "weak.i12.why": "Filler dust may hold silica.",
+  "weak.i13": "What follows? Tap one. Then tap the check mark.",
+  "weak.i13.why": "The middle would hang free; a professional sets a new piece.",
+  "weak.i14": "How far does the patch reach past the hole on each side? Tap one. Then tap the check mark.",
+  "weak.i14.why": "4 minus 2 is 2, shared by two sides.",
+  "weak.i15": "Is it free for sanding? Tap one. Then tap the check mark.",
+  "weak.i15.why": "A lead test does not show asbestos.",
+  "weak.i16": "What is the real size of the damage? Tap one. Then tap the check mark.",
+  "weak.i16.why": "Wet board has lost its strength.",
+  "weak.i17": "What does the worker watch? Tap one. Then tap the check mark.",
+  "weak.i17.why": "Cold and damp slow it down.",
+  "weak.i18": "What is the best question? Tap one. Then tap the check mark.",
+  "weak.i18.why": "The piece alone is half of the work.",
+  "weak.i19": "What do you do? Tap one. Then tap the check mark.",
+  "weak.i19.why": "Running water in a wall can mean a broken pipe.",
+  "weak.i20": "What is wrong? Tap one. Then tap the check mark.",
+  "weak.i20.why": "A dab of filler is enough.",
+  "weak.i21": "Why is that a poor idea? Tap one. Then tap the check mark.",
+  "weak.i21.why": "Water or pests may use it, and the lease may ask you to report it.",
+  "weak.i22": "What will the layers do? Tap one. Then tap the check mark.",
+  "weak.i22.why": "The heads have to sit just below the surface.",
+  "weak.i23": "When should one judge it? Tap one. Then tap the check mark.",
+  "weak.i23.why": "Wet filler looks smoother than it will be.",
+  "weak.i24": "Where does this break? Tap one. Then tap the check mark.",
+  "weak.i24.why": "Over a hollow it needs a bridge.",
+  "order1": "A grown-up mends a 2-inch hole in a wall from 2015. Tap them in order. Then tap the check mark.",
+  "order1.why": "Look first, bridge the hole, then thin layers.",
+  "order2": "A professional sets a new piece into a wall. Tap them in order. Then tap the check mark.",
+  "order2.why": "The wall is known before it is opened, and the seams come after the new piece is firm.",
+  "order3": "You find a hole in a wall. Tap them in order. Then tap the check mark.",
+  "order3.why": "Facts and safety before the size of the repair."
+ }
+}

@@ -19,60 +19,109 @@ status: validated
 # Paint Brush and Roller Techniques
 
 ## Core Idea
-Different paint surfaces and types require different application techniques. Brush strokes create different textures than roller work, and understanding which to use where produces professional-looking results. Proper technique includes loading, spreading, and blending paint evenly without leaving marks or drips.
+Paint is a thin wet film, and brush and roller only spread it. A brush draws edges and narrow parts, and a roller covers large flat surfaces. Two thin coats beat one thick coat. Fresh paint must meet paint that is still wet, or a line stays. You can train all of this on cardboard, and real walls come later, with a grown-up.
 
 ## How It's Best Learned
-Practice on cardboard or drop cloth first, then on an inconspicuous corner before main living areas.
+You can work alone or with any partner.
+
+1. Seal two pieces of cardboard with a coat of washable paint, and let them dry.
+2. Dip a third of the bristles, tap, and lead the paint along a pencil line.
+3. Roll a zigzag, fill the gaps, and finish with light strokes one way.
+4. Make one seam with wet paint and one after 30 minutes. Compare them with a flashlight held at the side.
+
+A real wall is only for you together with a grown-up who knows the age of the paint.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+If you are stuck, use less paint and check one stroke at a time.
 
 ## Common Misconceptions
-- 'More paint equals better coverage' (actually causes drips and uneven results).
-- 'Any brush works for any paint' (synthetic versus natural bristles matter for different paints).
+- "More paint covers better." It runs, sags and wrinkles. Thin coats cover evenly.
+- "Any brush does for any paint." Natural bristles go limp in water-based paint. Synthetic ones keep their spring.
+- "A W on the wall is a law." What counts is that the load is spread and evened out while it is wet.
+- "Dry to the touch means ready for the next coat." The time on the can counts.
 
 ## Questions
 
 ```yaml
-- question: "You rolled a 4-foot strip of wall 30 minutes ago and are now rolling adjacent to it. What is the most important concern?"
+- question: "You rolled a strip of wall 30 minutes ago. Now you roll the next one beside it. What is likely?"
   type: multiple-choice
   options:
-    - "Applying enough paint to cover the surface in one thick pass"
-    - "Rolling faster so the adjacent strip doesn't dry before you finish the wall"
-    - "Maintaining a wet edge — if the first strip has dried, rolling into it will leave a visible lap mark"
-    - "Applying a thicker second coat over the dried strip to blend the two areas"
-  answer: 2
-  explanation: "Lap marks form when you roll over partially dried paint — the overlapping area gets an extra paint layer and dries with a visible ridge or sheen difference. Maintaining a wet edge means always rolling into paint that is still wet, so the two areas blend seamlessly. Option D worsens the problem: a thicker coat risks sagging and uneven drying rather than blending the seam."
-
-- question: "When painting a room, which sequence produces the best result?"
-  type: multiple-choice
-  options:
-    - "Roll the large wall areas first, then cut in the edges with a brush while the rolled areas dry"
-    - "Cut in edges with a brush first, then roll the large field while the brushed edges are still wet"
-    - "Brush and roll simultaneously, alternating tools every few minutes"
-    - "Roll everything first, then apply a full second coat by brush for detail"
+    - "The two strips melt together."
+    - "A line shows where they overlap."
+    - "The new strip falls off the wall."
+    - "The first strip gets much lighter."
   answer: 1
-  explanation: "The correct sequence is brush edges first, then roll immediately while the brushed edges are still wet. This allows the rolled paint to blend with the wet brushed paint at the seams, hiding the transition. If you reverse this — rolling first and brushing later — you will be cutting in over dried paint, and the seam where brush meets roller will be permanently visible. The wet edge principle applies here just as it does between roller passes."
+  explanation: "By then many water-based paints have begun to set. The overlap gets one layer more and shows. Wet paint must meet wet paint."
 
-- question: "Applying a thicker, heavier coat of paint in a single pass produces better coverage and a more durable finish."
+- question: "In which order does a painter work on one wall?"
+  type: multiple-choice
+  options:
+    - "Roll the wall today and brush the edges tomorrow."
+    - "Brush every edge in the house, then start rolling."
+    - "Roll the wall twice and leave the edges bare."
+    - "Brush the edges of this wall, then roll it at once."
+  answer: 3
+  explanation: "The rolled paint blends with the brushed edge only while that edge is wet. That is why one wall at a time works."
+
+- question: "One thick coat lasts longer than two thin ones."
   type: true-false
   answer: false
-  explanation: "More paint in a single pass causes drips, sagging, and uneven drying — all of which degrade the finish. Thick coats also dry more slowly and unevenly, creating surface tension differences that can lead to cracking or peeling. The professional principle is the opposite: multiple thin coats dry uniformly, bond better to the surface and to each other, and produce a smoother, more durable result."
+  explanation: "A thick coat sags and dries on top while it is still soft inside. Thin coats dry through."
 
-- question: "Synthetic bristle brushes work equally well for both latex (water-based) and oil-based paints."
+- question: "A natural-bristle brush is a good choice for water-based paint."
   type: true-false
   answer: false
-  explanation: "Bristle type must be matched to paint type. Synthetic bristles are designed for latex (water-based) paints — natural bristles absorb water and become limp when used with water-based paint. Oil-based paints require natural bristles (like China bristle), which hold and release oil-based paint properly. Using the wrong bristle type causes the brush to behave poorly: splaying, clumping, or leaving uneven stroke marks."
+  explanation: "Natural bristles take up water and go limp. Synthetic bristles keep their shape. For oil-based paint, natural bristles work well."
 
-- question: "Why does the W or M rolling pattern produce better results than simply rolling in straight vertical stripes from top to bottom?"
+- question: "Why does a painter roll a zigzag first and straight strokes after it?"
   type: short-answer
-  answer: "The W/M pattern distributes paint across a section before it is smoothed out, preventing heavy and light areas. A freshly loaded roller carries more paint than it can deposit evenly in one straight pass. The zigzag spreads that heavy load across a wider area first, and then filling strokes smooth it into a uniform film. Rolling in straight vertical stripes deposits paint in bands that must be manually blended, increasing the chance of lap marks and uneven coverage where stripes meet."
-  explanation: "The W pattern uses the fresh roller's heavier paint load efficiently: the zigzag quickly coats a whole section before the roller dries out, and the subsequent straight fill strokes blend everything. If you start with straight stripes, the first stripe gets too much paint, the last too little, and blending them risks rolling over areas that have started to dry — producing the lap marks the W pattern is specifically designed to prevent."
+  answer: "A full roller leaves most of its paint at the start. The zigzag spreads that load over a larger patch, and light straight strokes even it out while it is wet."
+  explanation: "Straight stripes from the start give a heavy beginning and a thin end. The letter W itself is not important."
 ```
 
 ## Explainer
 
-Paint application is fundamentally about moving a liquid from container to surface in a thin, even film. The tools you use — brush or roller — and how you use them determine whether that film dries smooth and consistent or shows runs, lap marks, streaks, and texture variation. Understanding what each tool does and why it behaves the way it does gives you intuitive control rather than trial-and-error guessing.
+Paint goes on as a thin wet film. For a short time it levels itself, and then it starts to set. Brush and roller only spread it.
 
-A **paintbrush** is a precision tool for detail work: edges, corners, moldings, and narrow surfaces that a roller can't reach. Loading a brush correctly means dipping about one-third of the bristle length into the paint and tapping (not wiping) the excess off on the rim of the can. Too much paint causes drips; too little causes drag marks. The stroke direction matters for most paints: work from wet to dry, laying the brush at the edge of the existing wet area and pulling into the unpainted zone. This technique, called **cutting in**, keeps a wet edge so the paint blends at each pass rather than leaving a visible overlap. For latex (water-based) paint, use synthetic bristles; for oil-based paint or stain, natural bristles hold and release the paint better. Using the wrong bristle type causes the brush to behave poorly — splaying, clumping, or leaving uneven marks.
+**Brush.** A brush is for edges, corners and trim. Dip about a third of the bristles and tap the brush inside the can. Set it down a little away from the edge. Then lead the paint along the edge.
 
-A **roller** covers large flat surfaces quickly and evenly by depositing paint in a consistent thickness across the nap (the texture of the roller cover). The nap thickness you choose should match the wall surface: smooth walls use a short nap (3/8 inch), textured walls need a thicker nap (3/4 inch) to get paint into the recesses. Load the roller in a tray, rolling until the cover is evenly saturated without being dripping wet, then apply in a **W or M pattern** on the wall — large overlapping zigzags — before filling in the gaps with straight strokes. The W pattern distributes paint across a section before rolling it flat, preventing heavy and light areas. Maintaining a **wet edge** (always rolling into paint that hasn't yet dried) prevents lap marks, which form when you roll over partially dried paint. Keep a consistent pace and work in sections from top to bottom.
+**Roller.** A roller covers large flat surfaces. Its nap is the length of its fibers. Use about 3/8 inch for smooth walls. Use about 3/4 inch for rough stucco or brick.
 
-The sequence matters too: always brush the edges and corners first, then roll the large field while the brushed edges are still wet. If you reverse this — rolling first and then brushing edges — you will be cutting over dried paint and the seam will be visible. With both tools, the most reliable rule is that less paint applied more times beats more paint applied fewer times. Thin coats dry uniformly; heavy coats sag and peel.
+**The wet edge.** Fresh paint must meet paint that is still wet. So work on one wall at a time, and stop only in a corner. The can says when the next coat may go on.
+
+**Bristles.** Use synthetic bristles for water-based paint. Oil-based paint is a grown-up's product.
+
+**A worked example.** A wall is 12 feet wide.
+
+1. You see a dark frame around it.
+2. You ask when the edges were brushed.
+3. The answer is the day before.
+4. So the edge was dry when the roller came.
+5. On the next wall, you ask for this order: brush its edges and roll at once.
+6. Light strokes one way finish the wall.
+7. This wall has no frame.
+
+**Too much paint.** A drip, a sagging curtain under a sill or wrinkles in a corner all mean one thing. More paint lay there than the surface could hold. A brush dipped too deep drips, and its bristles clog.
+
+**Rolling.** Wet the roller all around, but not dripping. Roll a zigzag to spread the load. Fill the gaps, then finish with long, light strokes one way. Pressing hard does not replace paint. Nobody rolls or brushes an old bumpy ceiling before a trained professional has tested it for asbestos.
+
+**Cleaning up.** After water-based paint, scrape the extra back into the can and close the lid. Wash the brush in soapy water, rinse it, shape the bristles and hang it to dry. A roller cover left out overnight turns hard. Hang the cover up only when clean.
+
+**Who does what.** You practice with washable paint on cardboard. Walls, ladders and oil-based paint are for grown-ups.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+Oil-based paint, stain and finish, solvents and strippers give off vapor that harms and can burn: grown-ups only, with the gloves and eye protection the label names, windows open, no flame, cigarette, heater or pilot light near, children out until it is dry.
+
+Cloths with oil-based stain, oil paint or linseed oil can catch fire by themselves. Never leave them crumpled or in a bin. At once after use a grown-up puts them under water in a metal can with a tight lid.
+
+Ladders are for grown-ups, with no child on them or under them; the roof is for trained people.

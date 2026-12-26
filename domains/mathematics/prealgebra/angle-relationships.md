@@ -22,61 +22,111 @@ status: validated
 # Angle Relationships
 
 ## Core Idea
-Angle relationships describe how angles relate to each other based on their positions or their measures. Complementary angles sum to 90 degrees, supplementary angles sum to 180 degrees, and vertical angles (formed by intersecting lines) are always equal. These relationships allow you to find unknown angle measures using simple equations. For example, if two angles are supplementary and one is 65 degrees, the other is 180 − 65 = 115 degrees. Angle relationships are foundational for geometry proofs, triangle properties, and understanding parallel lines cut by a transversal.
+Some pairs of angles have a fixed sum, and others are equal. So one angle tells you the other one. “Complementary” angles add up to 90 degrees, and “supplementary” angles add up to 180. “Vertical” angles lie across from each other where two straight lines cross, and they are equal. For example, the supplement of 65 degrees is 180 − 65 = 115.
 
 ## How It's Best Learned
-Use protractors to measure and verify angle relationships. Draw intersecting lines and measure vertical angles to confirm they are equal. Set up and solve equations: if two complementary angles are x and (2x + 15), then x + 2x + 15 = 90. Connect to real-world contexts: clock hands, street intersections, sports angles.
+1. Draw two straight lines that cross. Number the angles 1, 2, 3, 4 around the crossing.
+2. Measure one angle. Work out the other three: neighbors make 180, and the angle across is equal. Then measure to check.
+3. Fold a square corner of a sheet (90 degrees) into two parts. These two angles are complementary, which means they add to 90.
+4. Write an equation. For complementary angles x and 2x + 15:
+x + 2x + 15 = 90
+x = 25
+The angles are 25 and 65. Check: 25 + 65 = 90.
+5. Explain aloud why the two angles across from each other are equal.
+
+If you are stuck, ask where the straight line or the square corner is, and what fills it.
 
 ## Common Misconceptions
-- Confusing complementary (90 degrees) with supplementary (180 degrees).
-- Thinking adjacent angles are always supplementary (they are only supplementary if they form a straight line).
-- Assuming vertical angles are "next to each other" when they are actually across from each other.
+- “Complementary angles add up to 180.” They add up to 90, and supplementary ones to 180. Think “c for corner, s for straight.”
+- “Two angles side by side make 180.” That is true only if their outer sides make a straight line.
+- “Vertical angles stand upright.” The word comes from “vertex,” the corner. They lie across from each other.
+- “Vertical angles add up to 180.” They are equal. It is the neighbors at a crossing that add up to 180.
+- “Complementary angles must touch.” Only the sum counts.
+- “x = 15, so the angle is 15.” Put x back first: 3x + 10 is 55.
 
 ## Questions
 
 ```yaml
-- question: "Two vertical angles at an intersection are labeled (5x − 8)° and (3x + 14)°. What is the measure of each angle?"
+- question: "Two vertical angles are 5x − 8 and 3x + 14 degrees. How large is each one?"
   type: multiple-choice
   options:
-    - "89° — because vertical angles are supplementary: (5x−8) + (3x+14) = 180"
-    - "47° — because vertical angles are equal: 5x−8 = 3x+14, giving x = 11"
-    - "55° — because vertical angles together equal 110° (half the full rotation)"
-    - "22° — because vertical angles are complementary: (5x−8) + (3x+14) = 90"
+    - "11°"
+    - "47°"
+    - "89°"
+    - "133°"
   answer: 1
-  explanation: "Vertical angles are equal to each other, not supplementary. Set 5x − 8 = 3x + 14: subtract 3x to get 2x − 8 = 14, add 8 to get 2x = 22, so x = 11. Each angle measures 5(11) − 8 = 47°. Check: 3(11) + 14 = 47°. ✓ Option A shows the most common error — treating vertical angles as supplementary instead of equal."
+  explanation: "Vertical angles are equal, so 5x − 8 = 3x + 14. Then 2x = 22 and x = 11, and 5 × 11 − 8 = 47. Check: 3 × 11 + 14 = 47. The number 11 is x and not the angle. A neighbor of 47° would be 133°."
 
-- question: "One angle formed by two intersecting lines measures 130°. What is the measure of an adjacent angle at the same intersection?"
+- question: "Two straight lines cross, and one angle is 130 degrees. How large is the angle next to it?"
   type: multiple-choice
   options:
-    - "130° — adjacent angles at an intersection are always equal to each other"
-    - "50° — adjacent angles at an intersection are supplementary, summing to 180°"
-    - "65° — adjacent angles split the remaining degrees equally"
-    - "230° — together the two angles make a full rotation of 360°"
+    - "130°"
+    - "50°"
+    - "65°"
+    - "230°"
   answer: 1
-  explanation: "Adjacent angles formed at an intersection lie on a straight line together, making them supplementary: they sum to 180°. So 180° − 130° = 50°. The 130° angle's vertical angle (directly across) is also 130°, but the angles next to it (adjacent) are each 50°. Option A is the common confusion between vertical angles (equal) and adjacent angles (supplementary) — they are different relationships at the same intersection."
+  explanation: "Neighbors at a crossing make a straight line, so the angle is 180 − 130 = 50 degrees. 130° is the angle across. 230° is what remains of a full turn. Nothing says that 130° has to be halved."
 
 - question: "Vertical angles are the two angles at an intersection that share a side (a common ray)."
   type: true-false
   answer: false
-  explanation: "Vertical angles share only the vertex — the intersection point — not a side. They are the angles directly across from each other, formed on opposite sides of the intersection. Angles that share a side are adjacent angles. The misconception is thinking 'vertical' means 'side by side,' but in geometry, vertical angles are the non-adjacent pair that are equal in measure."
+  explanation: "Vertical angles share only the corner point, not a side. They lie across from each other at the crossing. Two angles that share a side are called adjacent. The word “vertical” comes from “vertex,” the corner point."
 
 - question: "If two angles are both supplementary to the same angle, then the two angles must be equal to each other."
   type: true-false
   answer: true
-  explanation: "If angle A is supplementary to angle C, then A = 180° − C. If angle B is also supplementary to angle C, then B = 180° − C. Since A and B both equal 180° − C, they equal each other. This follows directly from the definition of supplementary angles and properties of equality. The same logic applies to complementary angles: two angles both complementary to the same angle are also equal to each other."
+  explanation: "Call the angles A and B, and the angle they share C. Then A = 180 − C and B = 180 − C, so A and B are equal. It works the same way with 90: two angles that are complementary to the same angle are equal too."
 
-- question: "Explain why vertical angles must always be equal. Use the supplementary angle relationship in your explanation."
+- question: "Explain why vertical angles must always be equal. Use the fact that neighbors at a crossing add up to 180 degrees."
   type: short-answer
-  answer: "When two lines intersect, they form four angles. Take any angle — call it angle A with measure x°. The angle adjacent to A (sharing a side, forming a straight line with A) is supplementary to A, so it measures 180° − x°. The angle directly across from A (the vertical angle) is also adjacent to the 180° − x° angle. Since it's supplementary to that angle, it measures 180° − (180° − x°) = x°. So the vertical angle equals x° — the same as angle A. Vertical angles are equal because they are each the supplement of the same adjacent angle."
-  explanation: "This proof uses a chain of supplementary relationships: A and its neighbor are supplementary, and A's vertical angle and that same neighbor are also supplementary. Two angles supplementary to the same angle must be equal to each other. This is the logical structure behind the vertical angles theorem."
+  answer: "Number the angles 1, 2, 3 and 4 around the crossing. Angles 1 and 2 make a straight line, so angle 1 is 180 − angle 2. Angles 3 and 2 make a straight line too, so angle 3 is 180 − angle 2. Both are the same number, so angles 1 and 3 are equal."
+  explanation: "The proof names no number of degrees, so it holds for every crossing. Measuring one drawing would show only one case."
 ```
 
 ## Explainer
 
-You already know how to add and subtract integers, and how to solve a one-step equation like x + 65 = 180. Angle relationships are exactly the context where those skills become useful in geometry. The core idea is that certain pairs of angles have a fixed sum or a fixed equality, which turns every angle problem into an equation you already know how to solve.
+You know one angle, and you get others for nothing, if you know how they lie.
 
-**Complementary angles** are two angles whose measures add to exactly 90°. Think of the corner of a square: if you split that right angle into two pieces, those pieces are complementary. If one piece is 30°, the other must be 60°, because 30 + 60 = 90. **Supplementary angles** add to 180° — the measure of a straight line. A straight line can be thought of as a "flat angle," and any two angles that together fill that straight line are supplementary. If one is 110°, the other is 70°, because 110 + 70 = 180. A memory trick: "C" in complementary looks like a 9 (90°); "S" in supplementary looks like an 8 (180°).
+“Complementary” angles add up to 90 degrees, like the two parts of a square corner. 30 and 60 are such a pair. “Supplementary” angles add up to 180 degrees, like two angles on a straight line. 110 and 70 are such a pair. To keep them apart, think “c for corner, s for straight.” The two angles of a pair do not need to touch.
 
-**Vertical angles** arise at an intersection of two straight lines. When two lines cross, they form four angles. The angles directly across from each other — sharing only the vertex, not a side — are vertical angles. They are always equal. To see why: the two angles on one side of line 1 are supplementary (they form a straight line), so if angle A is x°, its supplement is 180 − x°. The angle across from A is also supplementary to 180 − x°, which gives x° again. Vertical angles are equal because they are both the supplement of the same angle.
+“Adjacent” angles lie side by side and share one ray, which is a line that starts at the corner. The word says nothing about their sum. Angles of 70 and 30 can lie side by side.
 
-These three relationships — complementary, supplementary, vertical — become your tools for writing equations. When angles are described as complementary, write their sum equal to 90. When supplementary, write their sum equal to 180. When vertical, set them equal to each other. Then solve the resulting equation. For instance, if two vertical angles are labeled (3x + 10)° and (5x − 20)°, set 3x + 10 = 5x − 20 and solve: 30 = 2x, so x = 15, and each angle is 55°. This pattern — identify the relationship, write the equation, solve — is the blueprint for virtually every angle problem in geometry.
+Now let two straight lines cross. You get four angles around one point. Two neighbors make a straight line, so they add up to 180. The angles across from each other are called “vertical” angles, and they are equal.
+
+Here is why. Number the angles 1, 2, 3 and 4 around the point. Then:
+
+angle 1 + angle 2 = 180
+
+angle 3 + angle 2 = 180
+
+So angle 1 and angle 3 are both 180 − angle 2. That makes them equal, however the lines are turned.
+
+Worked example. Two vertical angles are 3x + 10 and 5x − 20 degrees. How large are the angles at this crossing?
+
+Name the pair: they are vertical, so they are equal. Write:
+
+3x + 10 = 5x − 20
+
+Add 20 to both sides:
+
+3x + 30 = 5x
+
+Take away 3x from both sides:
+
+30 = 2x
+
+So x = 15. Now put x back, because x is not the angle yet:
+
+3 × 15 + 10 = 55
+
+Check with the other side:
+
+5 × 15 − 20 = 55
+
+Both vertical angles are 55 degrees. Each neighbor is 180 − 55 = 125 degrees.
+
+The same steps serve the other pairs. Name the pair. Write the sum as 90 or as 180. Solve for x. Put x back.
+
+Then read the question once more. It may ask for x, for one angle or for both angles.
+
+One warning: a drawing may look as if it shows a straight line. Use that only if the question says so or marks it.

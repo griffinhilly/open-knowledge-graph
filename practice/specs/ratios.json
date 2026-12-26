@@ -1,0 +1,933 @@
+{
+ "topic": "ratios",
+ "learner": "self",
+ "understand": {
+  "idea": "a ratio compares two amounts by asking how much of one there is for each amount of the other",
+  "scale": "multiply or divide both parts by the same number: the ratio stays; add or take away the same number: it changes (unless both parts are equal)",
+  "whole": "part to part and part to whole answer two questions: 3:2 red to blue is 3:5 red to all",
+  "order": "the order of the numbers follows the order of the words",
+  "limits": "not every pair of changing amounts keeps a ratio: at equal speed a head start stays a fixed difference"
+ },
+ "can": {
+  "simple": {
+   "claim": "produce",
+   "does": "writes a ratio in simplest form, in the right order"
+  },
+  "share": {
+   "claim": "produce",
+   "does": "shares an amount in a given ratio"
+  },
+  "compare": {
+   "claim": "explain",
+   "does": "says which of two mixtures has more of one thing, or whether they match"
+  },
+  "slip": {
+   "claim": "transfer",
+   "does": "reads a situation, picks part or whole, finds a mistake, sees where no ratio is kept"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "builds equal ratios and shows why adding fails"
+  }
+ },
+ "errors": {
+  "goes-by-the-larger-number": {
+   "looks": "goes by the side with the larger numbers",
+   "suggests": "may look at the amounts, not at how they compare",
+   "next": "bring both to the same second number, then compare the first"
+  },
+  "looks-at-one-number-only": {
+   "looks": "uses only one of the two numbers",
+   "suggests": "may have left the other number out",
+   "next": "say it as a sentence: ... for every ..."
+  },
+  "takes-the-ratio-for-the-amounts": {
+   "looks": "takes the two numbers of the ratio as the real amounts",
+   "suggests": "may not see that 2:3 also fits 20 and 30",
+   "next": "write three more pairs with the same ratio"
+  },
+  "forgets-to-add-the-parts": {
+   "looks": "takes a multiple of one part as the total",
+   "suggests": "may have left out the other part",
+   "next": "how many are in one whole group?"
+  },
+  "adds-ratios-like-numbers": {
+   "looks": "adds or strings together the parts of two ratios",
+   "suggests": "may treat a ratio like a pair of amounts",
+   "next": "find the real amounts first"
+  },
+  "mixes-up-number-and-price": {
+   "looks": "gives the ratio of the numbers of things for the ratio of prices",
+   "suggests": "if you get more of something for the same money, one of them costs less",
+   "next": "choose a total price and work out both prices"
+  },
+  "scales-where-the-difference-stays": {
+   "looks": "multiplies though the lead stays the same",
+   "suggests": "may expect a ratio in every question on this page",
+   "next": "who is faster? if nobody is, the lead cannot grow"
+  },
+  "misses-an-equal-ratio": {
+   "looks": "calls an equal ratio different",
+   "suggests": "may have gone by the size of the numbers",
+   "next": "divide both parts by the same number"
+  },
+  "forgets-the-units": {
+   "looks": "compares numbers with different units",
+   "suggests": "may have read past the words inches and feet",
+   "next": "change both to the same unit first"
+  },
+  "finds-the-slip-too-late": {
+   "looks": "names a line that only carries the mistake on",
+   "suggests": "the first wrong line spoils those after it",
+   "next": "check each line on its own, from the top"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or one of the groups is not clear yet",
+   "next": "say the reason aloud before you tap"
+  }
+ },
+ "tasks": [
+  {
+   "id": "simplest-form",
+   "can": "simple",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "simplify"
+    ]
+   }
+  },
+  {
+   "id": "share-in-a-ratio",
+   "can": "share",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "share"
+    ]
+   }
+  },
+  {
+   "id": "stronger-or-the-same",
+   "can": "compare",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "mix",
+    "groups": {
+     "A": "more in A",
+     "same": "the same in both",
+     "B": "more in B"
+    },
+    "items": [
+     {
+      "t": "A: 3 cups of juice, 4 cups of water\nB: 5 cups of juice, 6 cups of water",
+      "g": "B",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "A": "wrong-group"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "A: 2 spoons of cocoa, 3 spoons of milk\nB: 4 spoons of cocoa, 6 spoons of milk",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A: 5 cans of blue paint, 6 cans of white paint\nB: 3 cans of blue paint, 4 cans of white paint",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "wrong-group"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A: 6 boxes of red beads, 4 boxes of gold beads\nB: 9 boxes of red beads, 6 boxes of gold beads",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A: 1 bucket of sand, 3 buckets of gravel\nB: 2 buckets of sand, 4 buckets of gravel",
+      "g": "B",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "A": "wrong-group"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A: 4 cups of oats, 6 cups of raisins\nB: 6 cups of oats, 9 cups of raisins",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "A: 4 wins, 5 losses\nB: 2 wins, 3 losses",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "wrong-group"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A: 1 spoon of oil, 4 spoons of vinegar\nB: 3 spoons of oil, 12 spoons of vinegar",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A: 2 black tiles, 5 white tiles\nB: 4 black tiles, 7 white tiles",
+      "g": "B",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "A": "wrong-group"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "A: 8 cups of juice, 10 cups of water\nB: 12 cups of juice, 15 cups of water",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A: 3 spoons of cocoa, 5 spoons of milk\nB: 2 spoons of cocoa, 4 spoons of milk",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "wrong-group"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "A: 10 cans of blue paint, 4 cans of white paint\nB: 5 cans of blue paint, 2 cans of white paint",
+      "g": "same",
+      "e": {
+       "A": "goes-by-the-larger-number",
+       "B": "wrong-group"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A: 5 boxes of red beads, 3 boxes of gold beads\nB: 7 boxes of red beads, 5 boxes of gold beads",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "goes-by-the-larger-number"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A: 6 buckets of sand, 8 buckets of gravel\nB: 9 buckets of sand, 12 buckets of gravel",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A: 1 cup of oats, 2 cups of raisins\nB: 4 cups of oats, 9 cups of raisins",
+      "g": "A",
+      "e": {
+       "same": "wrong-group",
+       "B": "goes-by-the-larger-number"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A: 3 wins, 9 losses\nB: 5 wins, 12 losses",
+      "g": "B",
+      "e": {
+       "same": "wrong-group",
+       "A": "wrong-group"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A: 5 spoons of oil, 7 spoons of vinegar\nB: 3 spoons of oil, 5 spoons of vinegar",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "wrong-group"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A: 7 black tiles, 8 white tiles\nB: 4 black tiles, 4 white tiles",
+      "g": "B",
+      "e": {
+       "same": "wrong-group",
+       "A": "goes-by-the-larger-number"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A: 2 cups of juice, 6 cups of water\nB: 3 cups of juice, 7 cups of water",
+      "g": "B",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "A": "wrong-group"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A: 6 spoons of cocoa, 10 spoons of milk\nB: 9 spoons of cocoa, 15 spoons of milk",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A: 4 cans of blue paint, 3 cans of white paint\nB: 6 cans of blue paint, 5 cans of white paint",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "goes-by-the-larger-number"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A: 2 boxes of red beads, 7 boxes of gold beads\nB: 4 boxes of red beads, 10 boxes of gold beads",
+      "g": "B",
+      "e": {
+       "same": "wrong-group",
+       "A": "wrong-group"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A: 8 buckets of sand, 9 buckets of gravel\nB: 5 buckets of sand, 6 buckets of gravel",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "wrong-group"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A: 12 cups of oats, 8 cups of raisins\nB: 3 cups of oats, 2 cups of raisins",
+      "g": "same",
+      "e": {
+       "A": "goes-by-the-larger-number",
+       "B": "wrong-group"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A: 3 wins, 8 losses\nB: 4 wins, 10 losses",
+      "g": "B",
+      "e": {
+       "same": "wrong-group",
+       "A": "wrong-group"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A: 5 spoons of oil, 10 spoons of vinegar\nB: 8 spoons of oil, 16 spoons of vinegar",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A: 7 black tiles, 4 white tiles\nB: 5 black tiles, 2 white tiles",
+      "g": "B",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "A": "goes-by-the-larger-number"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A: 8 cups of juice, 3 cups of water\nB: 6 cups of juice, 2 cups of water",
+      "g": "B",
+      "e": {
+       "same": "wrong-group",
+       "A": "goes-by-the-larger-number"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A: 6 spoons of cocoa, 9 spoons of milk\nB: 5 spoons of cocoa, 8 spoons of milk",
+      "g": "A",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "B": "wrong-group"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A: 10 cans of blue paint, 6 cans of white paint\nB: 5 cans of blue paint, 3 cans of white paint",
+      "g": "same",
+      "e": {
+       "A": "goes-by-the-larger-number",
+       "B": "wrong-group"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A: 1 box of red beads, 5 boxes of gold beads\nB: 2 boxes of red beads, 6 boxes of gold beads",
+      "g": "B",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "A": "wrong-group"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A: 8 buckets of sand, 12 buckets of gravel\nB: 10 buckets of sand, 15 buckets of gravel",
+      "g": "same",
+      "e": {
+       "B": "goes-by-the-larger-number",
+       "A": "wrong-group"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A: 9 cups of oats, 7 cups of raisins\nB: 6 cups of oats, 4 cups of raisins",
+      "g": "B",
+      "e": {
+       "same": "adds-instead-of-scaling",
+       "A": "goes-by-the-larger-number"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A: 4 wins, 20 losses\nB: 3 wins, 15 losses",
+      "g": "same",
+      "e": {
+       "A": "goes-by-the-larger-number",
+       "B": "wrong-group"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "A: 7 spoons of oil, 10 spoons of vinegar\nB: 3 spoons of oil, 5 spoons of vinegar",
+      "g": "A",
+      "e": {
+       "same": "wrong-group",
+       "B": "wrong-group"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A: 2 black tiles, 3 white tiles\nB: 7 black tiles, 12 white tiles",
+      "g": "A",
+      "e": {
+       "same": "wrong-group",
+       "B": "goes-by-the-larger-number"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "part-whole-or-no-ratio",
+   "can": "slip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "slip",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A box holds 12 red beads and 8 blue beads.",
+      "a": "3:5",
+      "no": {
+       "3:2": "compares-with-the-other-part",
+       "5:3": "swaps-the-two-parts"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A box holds 12 red beads and 8 blue beads.",
+      "a": "3:2",
+      "no": {
+       "3:5": "compares-with-the-whole",
+       "2:3": "swaps-the-two-parts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A recipe: 2 cups of lemon juice to 5 cups of water.",
+      "a": "20 cups",
+      "no": {
+       "11 cups": "adds-instead-of-scaling",
+       "40 cups": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A photo is 4 inches wide and 6 inches tall. You make it 10 inches wide.",
+      "a": "15 inches",
+      "no": {
+       "12 inches": "adds-instead-of-scaling",
+       "60 inches": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sam writes: 3:4 and 5:6 are equal, because in both the second number is 1 more.",
+      "a": "Equal differences do not make equal ratios.",
+      "no": {
+       "The numbers are right, but the colon should be a minus sign.": "adds-instead-of-scaling",
+       "Nothing. The second number is 1 more in both, so they are equal.": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Ana scored 6 goals in 8 games. Ben scored 9 goals in 12 games.",
+      "a": "neither of them",
+      "no": {
+       "Ben, with 9 goals": "goes-by-the-larger-number",
+       "Ana, with fewer games": "looks-at-one-number-only"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In a club there are 5 girls for every 4 boys.",
+      "a": "27",
+      "no": {
+       "25": "forgets-to-add-the-parts",
+       "20": "forgets-to-add-the-parts"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In a shelter the ratio of cats to dogs is 2:3.",
+      "a": "There are fewer cats than dogs.",
+      "no": {
+       "There are 2 cats and 3 dogs in the shelter.": "takes-the-ratio-for-the-amounts",
+       "Two thirds of these animals are cats.": "compares-with-the-other-part"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In a shelter the ratio of cats to dogs is 2:3. There are 18 dogs.",
+      "a": "12",
+      "no": {
+       "17": "adds-instead-of-scaling",
+       "27": "swaps-the-two-parts"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A rope of 35 feet is cut in the ratio 2:5.",
+      "a": "25 feet",
+      "no": {
+       "7 feet": "divides-by-one-part",
+       "10 feet": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Share 24 in the ratio 1:3.\nLine 1: 24 ÷ 3 = 8\nLine 2: 1 × 8 = 8\nLine 3: 3 × 8 = 24",
+      "a": "Line 1",
+      "no": {
+       "Line 2": "finds-the-slip-too-late",
+       "Line 3": "finds-the-slip-too-late"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Mei simplifies 10:15. She takes 5 from both numbers and writes 5:10.",
+      "a": "2:3",
+      "no": {
+       "5:10": "adds-instead-of-scaling",
+       "3:2": "swaps-the-two-parts"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "3 of the 11 players on a team are left-handed.",
+      "a": "3:8",
+      "no": {
+       "3:11": "compares-with-the-whole",
+       "8:3": "swaps-the-two-parts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two jugs hold 1 cup each. In one, syrup to water is 1:2. In the other it is 1:3. You pour them together.",
+      "a": "7:17",
+      "no": {
+       "2:5": "adds-ratios-like-numbers",
+       "1:5": "adds-ratios-like-numbers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "On a map, 2 inches stand for 15 miles.",
+      "a": "45",
+      "no": {
+       "19": "adds-instead-of-scaling",
+       "90": "multiplies-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A screen is 16 units wide for every 9 units of height.",
+      "a": "27 inches",
+      "no": {
+       "41 inches": "adds-instead-of-scaling",
+       "3 inches": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "5 pens cost as much as 2 notebooks.",
+      "a": "2:5",
+      "no": {
+       "5:2": "mixes-up-number-and-price",
+       "5:7": "compares-with-the-whole"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Bo runs 3 laps in the time in which Kim runs 4. Both keep their speed.",
+      "a": "16",
+      "no": {
+       "13": "adds-instead-of-scaling",
+       "9": "swaps-the-two-parts"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Bo and Kim run equally fast. Kim started earlier. When Bo has run 3 laps, Kim has run 4.",
+      "a": "13",
+      "no": {
+       "16": "scales-where-the-difference-stays",
+       "9": "scales-where-the-difference-stays"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A dough has sugar and flour in the ratio 1:4 and nothing else.",
+      "a": "1/5",
+      "no": {
+       "1/4": "compares-with-the-other-part",
+       "4/5": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "In a choir the ratio of adults to children is 1:1.",
+      "a": "There are as many adults as children.",
+      "no": {
+       "The choir has two members in all.": "takes-the-ratio-for-the-amounts",
+       "For every 2 adults there is 1 child.": "swaps-the-two-parts"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "3 teachers go with 45 students.",
+      "a": "4",
+      "no": {
+       "18": "adds-instead-of-scaling",
+       "15": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The length and width of a room are in the ratio 7:5. The width is 10 feet.",
+      "a": "48 feet",
+      "no": {
+       "44 feet": "adds-instead-of-scaling",
+       "24 feet": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i24",
+      "a": "8:11",
+      "no": {
+       "2:3": "misses-an-equal-ratio",
+       "12:18": "misses-an-equal-ratio"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The ratio of a to b is 3:1.",
+      "a": "a is 3 times b",
+      "no": {
+       "b is 3 times a": "swaps-the-two-parts",
+       "a is 3 more than b": "adds-instead-of-scaling"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "In a bag, red to green is 2:3, and green to blue is 3:4.",
+      "a": "1:2",
+      "no": {
+       "2:3": "stops-one-step-early",
+       "5:7": "adds-ratios-like-numbers"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A jug has 1 cup of juice and 3 cups of water. You add 1 more cup of each.",
+      "a": "It gets stronger.",
+      "no": {
+       "It stays the same.": "adds-instead-of-scaling",
+       "It gets weaker.": "goes-by-the-larger-number"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A drink is 1 part syrup to 4 parts water.",
+      "a": "2 cups",
+      "no": {
+       "2 1/2 cups": "compares-with-the-other-part",
+       "8 cups": "gives-the-other-part"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A ribbon is 60 inches long, another is 5 feet long.",
+      "a": "1:1",
+      "no": {
+       "12:1": "forgets-the-units",
+       "60:5": "forgets-the-units"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Lea: I doubled both numbers of 3:7, so my ratio is now twice as large.",
+      "a": "No, 6:14 is the same ratio as 3:7.",
+      "no": {
+       "Yes, because 6 and 14 are twice as large.": "goes-by-the-larger-number",
+       "No, the ratio is now half as large as before.": "looks-at-one-number-only"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-strips",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "2",
+      "b": "3",
+      "x": "cups of juice and cups of water",
+      "l": "2:3, 4:6, 6:9, 8:12",
+      "p": "3:4",
+      "r": "3:4 is 9:12, but 2:3 is 8:12"
+     },
+     {
+      "a": "1",
+      "b": "4",
+      "x": "spoons of cocoa and cups of milk",
+      "l": "1:4, 2:8, 3:12, 4:16",
+      "p": "2:5",
+      "r": "2:5 is 8:20, but 1:4 is 5:20"
+     },
+     {
+      "a": "3",
+      "b": "5",
+      "x": "dark squares and light squares in a pattern",
+      "l": "3:5, 6:10, 9:15, 12:20",
+      "p": "4:6",
+      "r": "4:6 is 20:30, but 3:5 is 18:30"
+     },
+     {
+      "a": "4",
+      "b": "1",
+      "x": "parts of sand and parts of cement",
+      "l": "4:1, 8:2, 12:3, 16:4",
+      "p": "5:2",
+      "r": "5:2 is 2.5:1, but 4:1 is 4:1"
+     }
+    ]
+   },
+   "materials": "paper and a pencil",
+   "setup": "the ratio {a}:{b} for {x}; on paper only, nothing is mixed | draw two lines of equal length, one above the other; the upper one is for the first number, the lower one for the second",
+   "ask": "mark both lines at equal steps: {l} | what do you do to get from one pair to the next? | now add 1 to both numbers of {a}:{b}: you get {p}; does it fit anywhere between your marks? | show with numbers why not: {r} | when would adding the same number to both keep a ratio? (only when both numbers are equal) | write a question about {x} in which somebody has to choose between part and whole, and solve it",
+   "watch": [
+    {
+     "see": "the marks on the upper line stand above those on the lower line",
+     "means": "both lines grow in step",
+     "next": "read one pair aloud: ... for every ..."
+    },
+    {
+     "see": "{p} seems to fit because it looks close",
+     "means": "close is not equal",
+     "next": "bring both ratios to the same second number"
+    },
+    {
+     "see": "the pairs were made by adding {a} above and {b} below",
+     "means": "right: that adds a whole group each time",
+     "next": "compare it with adding 1 to both"
+    },
+    {
+     "see": "the new question can be read in two ways",
+     "means": "it does not say part or whole",
+     "next": "add the words “to all” or “to the others”"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "unit rates, speed, price of one": "topic unit-rates",
+  "x in a proportion, cross products": "topic proportions",
+  "three-part ratios": "later"
+ },
+ "sources": [
+  "https://dergipark.org.tr/en/download/article-file/2247576",
+  "https://files.eric.ed.gov/fulltext/EJ1187432.pdf"
+ ],
+ "lines": {
+  "mix": "Compare the first thing with the second in A and in B. Where is there more of the first thing for the same amount of the second?",
+  "mix.A": "belongs to: more in A",
+  "mix.same": "belongs to: the same in both",
+  "mix.B": "belongs to: more in B",
+  "mix.r1": "With 12 water in each, A would have 9 and B 10. So B has more juice for the same amount.",
+  "mix.r2": "With 6 milk in each, A would have 4 and B 4. That is the same.",
+  "mix.r3": "With 12 white paint in each, A would have 10 and B 9. So A has more blue paint for the same amount.",
+  "mix.r4": "With 12 gold beads in each, A would have 18 and B 18. That is the same.",
+  "mix.r5": "With 12 gravel in each, A would have 4 and B 6. So B has more sand for the same amount.",
+  "mix.r6": "With 18 raisins in each, A would have 12 and B 12. That is the same.",
+  "mix.r7": "With 15 losses in each, A would have 12 and B 10. So A has more wins for the same amount.",
+  "mix.r8": "With 12 vinegar in each, A would have 3 and B 3. That is the same.",
+  "mix.r9": "With 35 white tiles in each, A would have 14 and B 20. So B has more black tiles for the same amount.",
+  "mix.r10": "With 30 water in each, A would have 24 and B 24. That is the same.",
+  "mix.r11": "With 20 milk in each, A would have 12 and B 10. So A has more cocoa for the same amount.",
+  "mix.r12": "With 4 white paint in each, A would have 10 and B 10. That is the same.",
+  "mix.r13": "With 15 gold beads in each, A would have 25 and B 21. So A has more red beads for the same amount.",
+  "mix.r14": "With 24 gravel in each, A would have 18 and B 18. That is the same.",
+  "mix.r15": "With 18 raisins in each, A would have 9 and B 8. So A has more oats for the same amount.",
+  "mix.r16": "With 36 losses in each, A would have 12 and B 15. So B has more wins for the same amount.",
+  "mix.r17": "With 35 vinegar in each, A would have 25 and B 21. So A has more oil for the same amount.",
+  "mix.r18": "With 8 white tiles in each, A would have 7 and B 8. So B has more black tiles for the same amount.",
+  "mix.r19": "With 42 water in each, A would have 14 and B 18. So B has more juice for the same amount.",
+  "mix.r20": "With 30 milk in each, A would have 18 and B 18. That is the same.",
+  "mix.r21": "With 15 white paint in each, A would have 20 and B 18. So A has more blue paint for the same amount.",
+  "mix.r22": "With 70 gold beads in each, A would have 20 and B 28. So B has more red beads for the same amount.",
+  "mix.r23": "With 18 gravel in each, A would have 16 and B 15. So A has more sand for the same amount.",
+  "mix.r24": "With 8 raisins in each, A would have 12 and B 12. That is the same.",
+  "mix.r25": "With 40 losses in each, A would have 15 and B 16. So B has more wins for the same amount.",
+  "mix.r26": "With 80 vinegar in each, A would have 40 and B 40. That is the same.",
+  "mix.r27": "With 4 white tiles in each, A would have 7 and B 10. So B has more black tiles for the same amount.",
+  "mix.r28": "With 6 water in each, A would have 16 and B 18. So B has more juice for the same amount.",
+  "mix.r29": "With 72 milk in each, A would have 48 and B 45. So A has more cocoa for the same amount.",
+  "mix.r30": "With 6 white paint in each, A would have 10 and B 10. That is the same.",
+  "mix.r31": "With 30 gold beads in each, A would have 6 and B 10. So B has more red beads for the same amount.",
+  "mix.r32": "With 60 gravel in each, A would have 40 and B 40. That is the same.",
+  "mix.r33": "With 28 raisins in each, A would have 36 and B 42. So B has more oats for the same amount.",
+  "mix.r34": "With 60 losses in each, A would have 12 and B 12. That is the same.",
+  "mix.r35": "With 10 vinegar in each, A would have 7 and B 6. So A has more oil for the same amount.",
+  "mix.r36": "With 12 white tiles in each, A would have 8 and B 7. So A has more black tiles for the same amount.",
+  "slip.i1": "What is the ratio of red beads to all beads?",
+  "slip.i1.why": "There are 20 beads in all. 12:20 is 3:5.",
+  "slip.i2": "What is the ratio of red beads to blue beads?",
+  "slip.i2.why": "Red comes first, and no total is asked: 12:8 is 3:2.",
+  "slip.i3": "You have 8 cups of lemon juice. How much water do you need?",
+  "slip.i3.why": "8 is 4 times 2. So the water is 4 times 5.",
+  "slip.i4": "How tall must it be, so that nothing looks stretched?",
+  "slip.i4.why": "10 is 2.5 times 4, and 2.5 times 6 is 15.",
+  "slip.i5": "What is wrong?",
+  "slip.i5.why": "3:4 is 9:12, and 5:6 is 10:12. They differ.",
+  "slip.i6": "Who scored more goals per game?",
+  "slip.i6.why": "Both made 3 goals for every 4 games.",
+  "slip.i7": "Which number of members is possible?",
+  "slip.i7.why": "Each group has 5 + 4 = 9 members. So the total is a multiple of 9.",
+  "slip.i8": "What do you know for certain?",
+  "slip.i8.why": "2:3 also fits 20 cats and 30 dogs. Cats are 2 of every 5 animals.",
+  "slip.i9": "How many cats are there?",
+  "slip.i9.why": "18 is 6 times 3. So there are 6 times 2 cats.",
+  "slip.i10": "How long is the longer piece?",
+  "slip.i10.why": "2 + 5 = 7 shares of 5 feet each. The longer piece has 5 of them.",
+  "slip.i11": "Which line has the first mistake?",
+  "slip.i11.why": "There are 1 + 3 = 4 shares. So 24 has to be divided by 4.",
+  "slip.i12": "What should she have written?",
+  "slip.i12.why": "Divide both numbers by 5. Taking away changes the ratio.",
+  "slip.i13": "What is the ratio of left-handed players to the others?",
+  "slip.i13.why": "The others are 11 − 3 = 8 players.",
+  "slip.i14": "What is the ratio of syrup to water now?",
+  "slip.i14.why": "Syrup: 1/3 + 1/4 = 7/12 cup. Water: 2/3 + 3/4 = 17/12 cups.",
+  "slip.i15": "How many miles do 6 inches stand for?",
+  "slip.i15.why": "6 is 3 times 2, and 3 times 15 is 45.",
+  "slip.i16": "A screen of this shape is 48 inches wide. How tall is it?",
+  "slip.i16.why": "48 is 3 times 16. So the height is 3 times 9.",
+  "slip.i17": "What is the ratio of the price of one pen to the price of one notebook?",
+  "slip.i17.why": "If both sets cost 10 dollars, a pen costs 2 dollars and a notebook 5.",
+  "slip.i18": "Bo has run 12 laps. How many has Kim run?",
+  "slip.i18.why": "12 is 4 times 3. So Kim has run 4 times 4 laps.",
+  "slip.i19": "Bo has run 12 laps. How many has Kim run?",
+  "slip.i19.why": "Same speed, earlier start: Kim stays exactly 1 lap ahead. This is not a case for a ratio.",
+  "slip.i20": "What fraction of the dough is sugar?",
+  "slip.i20.why": "1 part of 1 + 4 = 5 parts is sugar.",
+  "slip.i21": "What does that tell you?",
+  "slip.i21.why": "1:1 means one for one. It fits 2 members or 200.",
+  "slip.i22": "The ratio stays the same. How many teachers go with 60 students?",
+  "slip.i22.why": "There is 1 teacher for every 15 students, and 60 ÷ 15 = 4.",
+  "slip.i23": "What is the distance around the room?",
+  "slip.i23.why": "The length is 14 feet. Twice 14 + 10 is 48.",
+  "slip.i24": "Which ratio is not equal to 6:9?",
+  "slip.i24.why": "Multiplying or dividing both parts keeps a ratio. Adding 2 to both changes it.",
+  "slip.i25": "What must be true?",
+  "slip.i25.why": "For every 1 in b there are 3 in a.",
+  "slip.i26": "What is the ratio of red to blue?",
+  "slip.i26.why": "With 3 green ones there are 2 red and 4 blue. 2:4 is 1:2.",
+  "slip.i27": "How does the taste change?",
+  "slip.i27.why": "1:3 becomes 2:4, which is 1:2. There is more juice for each cup of water.",
+  "slip.i28": "How much syrup is in 10 cups of the drink?",
+  "slip.i28.why": "The drink has 1 + 4 = 5 parts, and 10 ÷ 5 = 2.",
+  "slip.i29": "What is the ratio of their lengths?",
+  "slip.i29.why": "5 feet are 60 inches. Use the same unit before you compare lengths.",
+  "slip.i30": "Is she right?",
+  "slip.i30.why": "Doubling both parts changes the amounts, not the ratio."
+ }
+}

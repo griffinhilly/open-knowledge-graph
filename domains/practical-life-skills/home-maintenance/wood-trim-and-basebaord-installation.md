@@ -24,59 +24,108 @@ status: validated
 # Wood Trim and Baseboard Installation
 
 ## Core Idea
-Installing baseboards and trim is adult work with power tools; a learner helps with measuring and planning. Old baseboard, paint and wall come first. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Pulling off old painted trim makes such dust too, so the same rule holds for it. Installing baseboards and trim requires accurate measuring, cutting at proper angles for inside and outside corners, securing with nails or screws into studs, and filling gaps with caulk or wood filler for a finished appearance.
+Trim covers the gap between wall and floor or around a door. A clean result depends on measuring, because real corners are seldom exactly 90 degrees. At an outer corner each piece takes half of the angle. In a hollow corner one piece runs through and the next is cut to its shape. You measure, draw and test with cardboard, and saws and nailers belong to a trained grown-up.
 
 ## How It's Best Learned
-Cut strips of cardboard with scissors for one inside and one outside corner, test-fit them on a box, and change the angle until no gap is left. Measure one room and draw a cutting plan. The miter saw and the nailer are only for an adult who has read the manual and been shown how, with children out of the room. Hands at least 6 inches from the blade, work held by a clamp, eye and ear protection, blade stopped before the hand moves in, cord out before a change.
+You can work alone or with any partner.
+
+1. Draw a room from above and number the walls.
+2. Measure each wall along the floor, twice.
+3. Write the kind of both ends: outer corner, hollow corner or flat.
+4. Cut cardboard strips and fit them around the corner of a box. Change the angle until no gap is left.
+5. Fold a paper corner to find half of an angle.
+6. Give the list to a grown-up and explain it.
+
+Power tools are only for a trained grown-up.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+Pulling off old painted trim makes such dust too, so the same rule holds for it.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+If you are stuck, ask whether the corner points at you or away from you.
 
 ## Common Misconceptions
-All corners are exactly 45-degree angles (real corners are often imperfect); gaps between trim and walls are acceptable (they should be caulked); trim doesn't need to be secured well if it's glued.
+- "Every corner has 90 degrees." Measure it, because 88 or 92 is common.
+- "Caulk hides a bad cut." At an outer corner it cracks when the wood moves.
+- "Glue holds the board, nails are extra." Baseboard is fastened to the solid wood behind the wall.
+- "Old trim comes off with a quick pull." If the paint is from before 1978, or nobody knows, a lead test comes first.
 
 ## Questions
 
 ```yaml
-- question: "You are installing baseboard in the corner where two walls meet inward (inside corner). What is the preferred joint technique and why?"
+- question: "Two walls meet in a hollow corner. Why do carpenters often cope the second piece?"
   type: multiple-choice
   options:
-    - "Miter both pieces at 45 degrees — inside corners are always 90 degrees so this gives a clean joint"
-    - "Cope the second piece — cut one piece straight to the wall and shape the second piece to overlap the first's profile"
-    - "Butt both pieces straight — inside corners don't require angled cuts"
-    - "Use a biscuit joint to keep both pieces flush before nailing"
-  answer: 1
-  explanation: "Carpenters prefer coped joints at inside corners because miter joints open up as wood expands, contracts, or framing settles — leaving a visible gap. A coped joint has one piece run straight to the wall while the second piece is cut to the profile of the first; the overlap hides any seasonal movement. Option A is tempting but wrong: real corners are almost never exactly 90 degrees, and even if they were, the seasonal movement problem makes miters unreliable at inside corners."
+    - "It takes less time than a square cut."
+    - "It makes the board a little longer."
+    - "It hides a gap when the wood moves."
+    - "It saves all the nails in that corner."
+  answer: 2
+  explanation: "The second piece follows the shape of the first and lies over it. If the wood shrinks, the gap stays hidden. It also forgives a corner that is not square."
 
-- question: "When installing outside corner trim and your solution requires nailing through the miter on both sides at opposing angles, what is this technique accomplishing?"
+- question: "An outer corner measures 96 degrees. Which angle does each of the two pieces take?"
   type: multiple-choice
   options:
-    - "It prevents the trim from splitting by distributing fastener load"
-    - "It 'cross-nails' the joint to resist the opening force and keep the miter tight"
-    - "It substitutes for caulk by mechanically sealing the corner gap"
-    - "It secures the trim to drywall anchors rather than studs"
-  answer: 1
-  explanation: "Outside corner miters are under stress because wood naturally expands and contracts, and the two angled pieces push against each other. Driving nails at opposing angles through the miter from each side creates mechanical resistance against the joint opening — the 'cross-nail' technique. This is distinct from splitting prevention (option A) and cannot substitute for caulk (option C). Nails should always go into studs, not drywall anchors (option D), which aren't rated for the sustained tension trim creates."
+    - "45 degrees"
+    - "90 degrees"
+    - "96 degrees"
+    - "48 degrees"
+  answer: 3
+  explanation: "Half of 96 is 48. Two pieces cut at 45 make only 90 degrees and leave a gap."
 
-- question: "Outside corner miter joints should not be caulked, even if a small gap is visible, because caulk will crack as the joint moves seasonally."
-  type: true-false
-  answer: true
-  explanation: "At outside corners, the miter joint flexes as wood expands and contracts with humidity changes. Caulk applied to an outside miter will crack and look worse than no caulk at all. The correct approach is to ensure the miter fits tightly before fastening, cross-nail the joint for mechanical hold, and prime before painting so the paint film bridges the joint. Caulk is appropriate at inside corners, between trim and wall surfaces, and between trim and floors — not at outside miters."
-
-- question: "Because room corners are architectural features, they can be assumed to measure exactly 90 degrees, and inside corner baseboard can generally be cut at 45 degrees for a clean fit."
+- question: "A thick bead of caulk is a good way to close a gaping outer corner."
   type: true-false
   answer: false
-  explanation: "Real corners are almost never exactly 90 degrees — framing shifts, drywall thickness varies, and settling changes angles over time. Assuming 45 degrees will typically produce a joint that either gaps or binds. The correct practice is to measure the actual corner angle (with a digital protractor or a scrap-wood test bevel) and cut to that measurement. For inside corners, the cope joint sidesteps the angle problem entirely: one piece runs straight to the wall and the second is shaped to overlap it, accommodating imperfect angles automatically."
+  explanation: "The pieces move with the seasons, and the caulk cracks. A tight fit is better."
 
-- question: "Why do carpenters prefer coped joints over mitered joints for inside corners, even when the corner appears to be a perfect 90 degrees?"
+- question: "Corners in real rooms may be 88 or 93 degrees."
+  type: true-false
+  answer: true
+  explanation: "Walls lean a little, and drywall is thicker at its seams. That is why the angle is measured."
+
+- question: "What does a good cutting list say about each piece, and why?"
   type: short-answer
-  answer: "A coped joint is more durable over time because it hides the effects of wood movement. As humidity changes seasonally, wood expands and contracts; a miter joint that fits perfectly when installed will open as the pieces move, leaving a visible gap. A coped joint has one piece overlapping the other, so any movement simply shifts the overlap slightly rather than opening a gap. The cope also accommodates corners that aren't exactly 90 degrees without requiring precise angle measurement."
-  explanation: "The key insight is that wood is a living material that moves with its environment — the joint that fits today may not fit next winter. Coping builds the tolerance for movement into the geometry of the joint itself. This is why experienced carpenters default to coping inside corners even when a miter would look fine on day one."
+  answer: "The wall, the length with its unit, and the kind of both ends. The same length with slanted or square ends is a different piece."
+  explanation: "Most waste comes from a missing unit or a forgotten corner, not from the saw."
 ```
 
 ## Explainer
 
-With your hand tool skills and knowledge of fastener selection, you have what you need to install trim — but the skill that separates clean results from frustrating failures is accurate angle measurement and the patience to test-fit before fastening. Baseboard installation is fundamentally a geometry problem: you are covering the gap between a vertical wall surface and a horizontal floor surface using pieces of molding that must connect cleanly at corners. The challenge is that walls are not perfectly plumb, floors are not perfectly level, and corners are almost never exactly 90 degrees. Your job is to measure what actually exists and cut to fit it.
+Trim is the wooden edge that covers a gap. Baseboard runs where the wall meets the floor. Other trim frames a door. It looks clean only when the pieces meet well.
 
-The two corner types require different cuts. **Inside corners** — where two walls meet inward, like the corner of a room — are best handled with a **cope joint**, not a miter. A coped joint cuts one piece straight (butt cut) against the wall, then cuts the second piece to the profile of the first, so the second piece overlaps the first. The reason carpenters prefer coping over mitering inside corners is that miter joints open up when the wood moves with humidity changes or the framing settles, leaving a visible gap. A coped joint remains tight because the overlap hides any movement. **Outside corners** — where walls project outward — require mitered joints; both pieces are cut at opposing 45-degree angles (or whatever the actual corner angle measures, which you determine with a digital protractor or a scrap-wood test bevel). Cut outside miters a little long and trim in small steps; never saw a piece too short to clamp.
+**Three places.**
 
-Fastening correctly keeps trim from pulling away from the wall over time. Cables and pipes run beside and through the studs, above all near outlets, switches, baths and kitchens. Use a detector that shows live cables, and put no nail there; use nails only long enough to reach the stud. If a nail hits something hard or water comes: stop, turn the breaker or water off, call a professional. A smell or hiss of gas: everyone out at once, then call 911 from outside. Your stud-finder locates the framing behind drywall — nails or screws driven into studs hold far better than drywall anchors, which are not rated for the constant tension trim creates as wood expands and contracts seasonally. An adult with eye protection may use a **finish nailer** (never aimed at anybody, other hand well away from the trim end, battery or air hose off before clearing a jam), or drive **16-gauge finish nails** by hand and set them below the surface with a nail set. For outside corners where the joint must stay tight under stress, drive a nail through the miter on each side at opposing angles — this "cross nails" the joint and prevents it from opening. Fill nail holes with painter's putty or wood filler, allow to dry fully, then wipe or sand the new filler flush: an adult, dust mask on. No sanding of old paint before the lead test.
+- **Outer corner:** it points at you. Two slanted cuts, called a miter, meet there.
+- **Hollow corner:** it points away from you. One piece runs into the corner. The next is cut to its shape, which is called coping.
+- **Flat end:** the board stops against a frame or cupboard with a plain square cut.
 
-The final step — caulking and painting — is what makes the installation look professional. **Paintable latex caulk** fills the inevitable small gaps between trim and wall surface, trim and floor, and at inside corners. Run a thin bead, smooth it with a wet finger, and wipe away excess before it skins over. Do not caulk outside corner miter joints — caulk there will crack as the joint moves; instead, ensure the miter fits tightly and prime the joint before painting. Prime all cut ends of paint-grade wood molding before installation to prevent moisture absorption from the end grain, which causes swelling and paint failure. Smooth the new primer lightly (adult, dust mask, only new wood and new primer), then finish-paint for a crisp, durable result.
+**Angles.** Each piece of a miter takes half of the angle you measure. A corner of 90 gives 45. A corner of 96 gives 48, and 135 gives 67.5.
+
+**Wood moves.** It shrinks in dry air and swells in damp air. A coped joint hides the small gap that opens.
+
+**A worked example.** A room measures 10 by 12 feet and has one door of 3 feet.
+
+1. The distance around is 44 feet.
+2. Take away the door, and 41 feet are left.
+3. Add 10 percent for cuts, which makes 45.1 feet.
+4. Boards are 8 feet long. Five boards hold only 40 feet.
+5. So you need at least 6 boards.
+6. Then you check whether the pieces fit on those boards.
+
+**A good list.** Write the wall, the length with its unit, and the kind of both ends. The same length with slanted or square ends is a different piece. Measure twice. If the two numbers differ, measure a third time. Test each corner with cardboard before any wood is cut. A cut piece that is a little long can be trimmed, but a short one cannot grow. A long wall may need two boards. Plan where they join, over solid wood behind the wall.
+
+**Behind the wall.** A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it. A smell of rotten eggs or a hiss of gas: everyone goes out at once. Touch no switch, light no flame and use no phone inside. Call 911 from well away outside.
+
+Power tools are only for a trained grown-up. Hands at least 6 inches from the blade, work held by a clamp, eye and ear protection, battery or cord out before a change.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+Pulling off old painted trim makes such dust too, so the same rule holds for it.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.

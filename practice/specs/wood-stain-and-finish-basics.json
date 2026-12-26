@@ -1,0 +1,814 @@
+{
+ "topic": "wood-stain-and-finish-basics",
+ "learner": "self",
+ "understand": {
+  "jobs": "stain gives color; a finish gives protection; some outdoor stains and one-step products do both, and the label says so",
+  "film": "polyurethane and varnish form a film on top; oils soak in",
+  "grain": "end grain drinks more than the face, so it turns darker",
+  "test": "a test on a scrap of the same wood shows the real color",
+  "fire": "oily cloths can catch fire by themselves; oil-based products are for grown-ups"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells stain, film finish and soaking oil apart by what they do"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the wrong step or claim about stain and finish and gives the reason"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the steps of finishing a new bare board in order"
+  },
+  "card": {
+   "claim": "transfer",
+   "does": "chooses a product for a described piece and defends it from the label"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way round",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "color-film-or-oil",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "coat",
+    "groups": {
+     "s": "stain: it colors",
+     "f": "polyurethane: a film on top",
+     "o": "pure oil: it soaks in"
+    },
+    "items": [
+     {
+      "t": "A pale pine shelf becomes walnut brown and stays as rough as before.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "You wipe off the rest after a few minutes. The longer you wait, the darker it gets.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Its label shows twelve pieces of wood in twelve shades.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "On the end of a board it looks almost black.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "It turns pine blotchy, because soft and hard parts take it differently.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The label says: “Color only. Apply a clear coat for protection.”",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "It makes a new board match an old brown table.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A water ring appears at once on wood that got only this.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "It shows every scratch, because color settles in the grooves.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Maple hardly changes, however long it is left on.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "It dries to a clear skin that you can feel with a fingernail.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "After a hard knock, a flake chips off like thin glass.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "Brush marks and bubbles can dry into it.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Three thin coats build up a thicker and thicker shield.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "It is the usual choice for a wood floor with many feet on it.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "When it wears through, the edge of the worn place is easy to see.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Water stands on it in round drops for a long time.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "To mend one spot invisibly is hard, because the patch has an edge.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "It peels if it was put over dust or wax.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A water-based kind stays clear, an oil-based kind turns yellowish with time.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "o": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "It disappears into the wood, and the pores stay open to the touch.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "What the wood has not taken up is wiped off, or it stays sticky.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A worn place is freshened by rubbing in a little more.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "It looks natural and dull, and it protects less against water rings.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "It is pressed from flax seeds or tung nuts.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The wood still feels like wood, and the label tells you to renew it now and then.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "It cannot peel, because there is nothing on top to come off.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "It gives a warm tone with no added pigment, and a soft glow instead of a shine.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A wooden spoon maker likes it, because it does not chip into the soup.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Cloths used with it have started fires on their own.",
+      "g": "o",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "finish-check",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fin",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A table got brown stain and nothing else. A wet glass leaves a dark ring.",
+      "a": "A finish",
+      "no": {
+       "A darker stain with more pigment in it": "more-is-better",
+       "A second week of drying in the sun": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A store sample is honey brown. On your board it looks orange.",
+      "a": "A test on a scrap of it",
+      "no": {
+       "A card from the store": "goes-by-the-look",
+       "A brighter lamp": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The end of the board is much darker than its face.",
+      "a": "Open fibers drink more",
+      "no": {
+       "It is another tree": "does-not-know-it-yet",
+       "Stain runs down": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“Stain never protects wood.”",
+      "a": "Pigmented deck stain",
+      "no": {
+       "Food color on a spoon": "does-not-know-it-yet",
+       "Dark tea on a pine board": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The label: “Stain and polyurethane in one”.",
+      "a": "It colors and forms a film",
+      "no": {
+       "It colors twice": "more-is-better",
+       "It only cleans the wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A varnish for indoor furniture was used on a garden bench.",
+      "a": "It cracks and peels",
+      "no": {
+       "It gets harder and protects better": "old-rule",
+       "It soaks in and turns into oil": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Finish goes on over dusty wood.",
+      "a": "Little bumps in the film",
+      "no": {
+       "A deeper brown": "goes-by-the-look",
+       "A faster drying": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A grown-up sanded across the grain and then stained the board.",
+      "a": "Dark scratch lines",
+      "no": {
+       "A soft pattern": "does-not-know-it-yet",
+       "No change, sanding is sanding": "old-rule"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Cloths with linseed oil lie crumpled in a bin on a cool evening.",
+      "a": "They catch fire by themselves",
+      "no": {
+       "They dry hard": "old-rule",
+       "Nothing at all": "old-rule"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A can says: “Vapors may ignite. Keep away from pilot lights.”",
+      "a": "A grown-up, aired, no flame",
+      "no": {
+       "You, very quickly": "stays-in-danger",
+       "Anyone, lid half shut": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Coat two goes on while coat one is still tacky.",
+      "a": "A soft, wrinkled film",
+      "no": {
+       "A film that is twice as strong": "more-is-better",
+       "A film that dries faster than one coat": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A bowl for salad needs a finish.",
+      "a": "That it suits food contact",
+      "no": {
+       "That it suits boats": "does-not-know-it-yet",
+       "That it shines most": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Pine turned blotchy.",
+      "a": "A wood conditioner before staining",
+      "no": {
+       "Twice as much stain in one go": "more-is-better",
+       "A hair dryer on the dark places": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An old brown dresser from 1940 has a worn finish. A cousin wants to sand it.",
+      "a": "A lead test",
+      "no": {
+       "A very fine paper and a light hand": "stays-in-danger",
+       "A look at the price of new dressers": "goes-by-price"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "You compare two finishes. A was tested on oak, B on pine.",
+      "a": "The wood is different too",
+      "no": {
+       "Two finishes can never be compared": "old-rule",
+       "Pine is not a real wood": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The floor needs a hard surface. The oil is easier to mend.",
+      "a": "How much wear it gets",
+      "no": {
+       "The nicer can": "goes-by-the-look",
+       "The better smell": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A label gives: “Dry in 2 hours. Recoat after 4. Full hardness in 7 days.”",
+      "a": "After 7 days",
+      "no": {
+       "After 2 hours, because it feels dry": "goes-by-the-look",
+       "After 4 hours, because the next coat could go on": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Polyurethane needs 3 coats. One can covers 100 square feet once. The top has 30 square feet.",
+      "a": "Yes, 90 is less than 100",
+      "no": {
+       "No, 33 is too much": "wrong-number",
+       "No, each coat needs a can of its own": "wrong-number"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Oil protects as well as a film, it is just invisible.”",
+      "a": "A drop of water left on both",
+      "no": {
+       "A look at both from three steps away": "goes-by-the-look",
+       "A sniff at both after a week": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "You are 12. In the shed stands a can of paint thinner.",
+      "a": "Leave it closed, tell a grown-up",
+      "no": {
+       "Use a few drops to clean a brush": "stays-in-danger",
+       "Pour it down the drain so it is gone": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A new board was stained. The color rubs off on a white cloth the next day.",
+      "a": "Wiping off the extra",
+      "no": {
+       "Shaking the board": "does-not-know-it-yet",
+       "Choosing a lighter wood": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A stained board is lighter than the sample after five minutes.",
+      "a": "Leave it on longer",
+      "no": {
+       "Rub harder with a dry cloth": "more-is-better",
+       "Put the finish on first and stain later": "swaps-two-steps"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Water-based means that it washes off with water.”",
+      "a": "Not once it has dried",
+      "no": {
+       "Yes, at any time": "old-rule",
+       "It is true if the water is warm": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Two coats look the same in the shop light.",
+      "a": "Hold a lamp low from the side",
+      "no": {
+       "Look with one eye": "does-not-know-it-yet",
+       "Touch each spot while it is wet": "jumps-to-the-end"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "from-bare-to-done",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "The board is sanded along the grain.",
+       "The dust is taken off with a slightly damp cloth.",
+       "The stain is spread.",
+       "The extra stain is wiped off.",
+       "The stain dries for the time on the label.",
+       "The clear finish goes on in thin coats."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "You ask which wood the piece is made of.",
+       "You get a scrap of the same wood.",
+       "A grown-up wipes three stains on in three stripes.",
+       "The stripes dry.",
+       "A clear coat goes over all three.",
+       "You choose in daylight."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "The last oil is wiped off the board.",
+       "A grown-up puts the cloth into a metal can.",
+       "Water is poured over it until it is covered.",
+       "The tight lid goes on.",
+       "The town's waste service is asked where the can belongs."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "choose-and-defend",
+   "can": "card",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "the top of a family dining table made of new oak",
+      "k": "stain if another shade is wanted, then a film finish: glasses and plates ask for a closed skin"
+     },
+     {
+      "p": "a picture frame of new pine that hangs on a wall",
+      "k": "looks decide: stain with a light finish, or an oil. It gets no water and few touches"
+     },
+     {
+      "p": "a new cedar garden bench in full sun",
+      "k": "an outdoor product with pigment: clear indoor films crack in sun and rain"
+     },
+     {
+      "p": "a small wooden box for pencils that you may finish yourself",
+      "k": "colored pencils, or water-based stain with the AP seal and a grown-up beside you; no oil, no solvent, no spray"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if a grown-up agrees, photos of two product labels from a store or its website",
+   "setup": "the piece: {p}",
+   "ask": "list what it has to stand: water, sun, knocks, food, hands | say which jobs are needed: color, protection or both | name the kind of product and the words that its label must show | write why the second-best kind loses | compare: {k} | end with a line that says who does the work and what happens to the cloths",
+   "watch": [
+    {
+     "see": "If you chose by color alone",
+     "means": "The label also tells you what it can stand.",
+     "next": "Go back to your list and mark what is still open."
+    },
+    {
+     "see": "If you wrote “stain” for protection",
+     "means": "Most indoor stains only color.",
+     "next": "Look for “clear coat needed” on the label."
+    },
+    {
+     "see": "If the losing product has no strong point",
+     "means": "The comparison is not fair yet.",
+     "next": "Write one thing that it does better."
+    },
+    {
+     "see": "If your last line is empty",
+     "means": "The cloths are the most forgotten danger.",
+     "next": "Write who puts them under water, and where."
+    }
+   ],
+   "safety": "Oil-based paint, stain and finish, solvents and strippers give off vapor that harms and can burn: grown-ups only, with the gloves and eye protection the label names, windows open, no flame, cigarette, heater or pilot light near, children out until it is dry. | Cloths with oil-based stain, oil paint or linseed oil can catch fire by themselves. Never leave them crumpled or in a bin. At once after use a grown-up puts them under water in a metal can with a tight lid. | paper and labels only: open no can"
+  }
+ ],
+ "left_out": {
+  "decks and fences": "deck-and-fence-stain-and-sealant",
+  "floors": "hardwood-floor-care-and-refinishing",
+  "old furniture": "may hold lead; tested first"
+ },
+ "lines": {
+  "coat": "Three products for indoor wood. Which one does this describe?",
+  "coat.s": "it brings color into the wood",
+  "coat.f": "it hardens into a thin layer on the surface",
+  "coat.o": "it goes into the wood and builds no thick layer",
+  "coat.w1": "only the color has changed",
+  "coat.w2": "more time lets more color in",
+  "coat.w3": "shades are chosen for color",
+  "coat.w4": "open fibers take up much more color",
+  "coat.w5": "pigment and dye collect where the wood is softest",
+  "coat.w6": "this product does one job",
+  "coat.w7": "matching the shade is a matter of color",
+  "coat.w8": "color alone keeps no water out",
+  "coat.w9": "the lines hold more pigment and stand out",
+  "coat.w10": "dense wood takes up little color",
+  "coat.w11": "the layer sits on the wood",
+  "coat.w12": "a hard layer can break away",
+  "coat.w13": "marks stay in a layer that hardens on top",
+  "coat.w14": "each coat lies on the last",
+  "coat.w15": "a hard layer takes the wear",
+  "coat.w16": "the layer ends there, and bare wood begins",
+  "coat.w17": "the closed skin keeps water away from the fibers",
+  "coat.w18": "a new layer shows where it begins",
+  "coat.w19": "a layer needs a clean surface to hold on to",
+  "coat.w20": "both kinds harden into a skin",
+  "coat.w21": "nothing is left lying on the surface",
+  "coat.w22": "the wood is full, and the rest cannot harden well",
+  "coat.w23": "there is no edge of a layer to hide",
+  "coat.w24": "without a skin, water reaches the wood sooner",
+  "coat.w25": "linseed and tung are plant products",
+  "coat.w26": "what has soaked in wears out slowly",
+  "coat.w27": "peeling needs a layer",
+  "coat.w28": "it wets the fibers, and no glossy skin forms",
+  "coat.w29": "with no layer there is nothing to flake",
+  "coat.w30": "it takes up oxygen as it hardens and gives off heat",
+  "fin.i1": "What is missing?",
+  "fin.i1.why": "color alone keeps no water out",
+  "fin.i2": "What would have shown this earlier?",
+  "fin.i2.why": "the wood's own color shines through the stain",
+  "fin.i3": "Why?",
+  "fin.i3.why": "end grain is like the cut ends of a bundle of straws",
+  "fin.i4": "Which product breaks this rule?",
+  "fin.i4.why": "outdoor stains hold pigment and water repellent, and the label says so",
+  "fin.i5": "What does this product do?",
+  "fin.i5.why": "some products do both jobs in one can",
+  "fin.i6": "What happens within a year or two?",
+  "fin.i6.why": "clear films break down fast in sun and rain",
+  "fin.i7": "What do you see and feel?",
+  "fin.i7.why": "every grain of dust stays under the skin",
+  "fin.i8": "What appears?",
+  "fin.i8.why": "scratches across the fibers hold more color",
+  "fin.i9": "What can happen?",
+  "fin.i9.why": "the oil gives off heat as it hardens, and a heap keeps the heat in",
+  "fin.i10": "Who uses it, and where?",
+  "fin.i10.why": "the vapor can travel to a flame in the next room",
+  "fin.i11": "What is likely?",
+  "fin.i11.why": "the lower coat is sealed in before it has hardened",
+  "fin.i12": "What does the label have to say?",
+  "fin.i12.why": "the maker must say that the dried finish is meant for this",
+  "fin.i13": "What evens it out next time?",
+  "fin.i13.why": "it fills the thirstiest parts a little, so that the color spreads evenly",
+  "fin.i14": "What comes first?",
+  "fin.i14.why": "old paint and varnish may hold lead; no sanding until it is tested",
+  "fin.i15": "What is wrong with this comparison?",
+  "fin.i15.why": "change one thing only",
+  "fin.i16": "Which fact decides for a busy hallway?",
+  "fin.i16.why": "many feet ask for a hard film; that is a trade against easy mending",
+  "fin.i17": "When may a heavy vase stand on it?",
+  "fin.i17.why": "dry, ready for a coat and hard are three different things",
+  "fin.i18": "Is one can enough?",
+  "fin.i18.why": "3 times 30 is 90",
+  "fin.i19": "Which test shows the difference?",
+  "fin.i19.why": "on oil the drop marks the wood sooner",
+  "fin.i20": "What do you do with it?",
+  "fin.i20.why": "its vapor harms and burns, and it never goes down a drain",
+  "fin.i21": "What was forgotten?",
+  "fin.i21.why": "what the wood does not take up dries as a loose layer",
+  "fin.i22": "What could the maker of the board change?",
+  "fin.i22.why": "time decides how much color goes in; a film on top would block it",
+  "fin.i23": "What is true?",
+  "fin.i23.why": "the word tells what thins it while wet, not how it behaves when hard",
+  "fin.i24": "What does a finisher do to see dull spots and runs?",
+  "fin.i24.why": "low light throws shadows behind every ridge",
+  "order1": "A grown-up finishes a new, bare board",
+  "order1.why": "color goes into open wood, and the film closes it, so the film comes last",
+  "order2": "You find the right color",
+  "order2.why": "the final look includes the finish, so the sample gets both",
+  "order3": "An oily cloth after work",
+  "order3.why": "the cloth never lies in a heap between use and water"
+ },
+ "sources": [
+  "https://extension.purdue.edu/extmedia/ncr/NCR-135.html (opened: clear films outdoors last barely a year; penetrating stains; cloths with oil-based stain can ignite)",
+  "https://nps.gov/articles/fire-prevention-52-spontaneous-combustion.htm (from SAFETY-FACTS.md)",
+  "practice/SAFETY-FACTS.md: oily rags, art materials, old paint",
+  "from memory, please check: conditioner on pine, maple takes little stain, finishes for food contact"
+ ]
+}

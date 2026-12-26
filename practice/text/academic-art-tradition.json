@@ -1,0 +1,212 @@
+{
+ "title": "The art academy",
+ "intro": "You are learning what an art academy was: its training, its ranking of subjects and its power. You also learn who was kept outside.",
+ "errors": {
+  "portrait-for-story": {
+   "means": "You may be mixing up a picture of one certain person with a story.",
+   "next": "Ask whether something happens, or whether you just see who it is."
+  },
+  "daily-life-for-portrait": {
+   "means": "You may be taking a nameless worker for a portrait, because one person fills the picture.",
+   "next": "Ask whether the title would give a name or a job."
+  },
+  "story-for-daily-life": {
+   "means": "The people do simple things, but the scene may come from an old story.",
+   "next": "Ask whether many would know the tale: a god, a saint, a hero or a famous day."
+  },
+  "people-or-place": {
+   "means": "You may not be sure yet whether the people or the place are the subject.",
+   "next": "Cover the people with your thumb and ask whether a picture is still there."
+  },
+  "ranking-is-quality": {
+   "means": "The rank of a subject does not tell you how good the work is.",
+   "next": "Ask whether a bad battle scene could be worse than a good bowl of plums."
+  },
+  "refused-means-bad": {
+   "means": "A jury can refuse work that is made with skill.",
+   "next": "Ask what the jury looked for and what it did not look for."
+  },
+  "all-academic-is-bad": {
+   "means": "You may be throwing out the whole training along with the power behind it.",
+   "next": "Find out where the rebels learned to draw."
+  },
+  "not-allowed-not-able": {
+   "means": "Being kept out is one thing, and being unable is another.",
+   "next": "Ask who was allowed to draw from the live model."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the text gives.",
+   "next": "Underline what the text says, and keep to that."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Say in your own words what each group asks for, then try again."
+  }
+ },
+ "tasks": {
+  "which-rank": {
+   "title": "Which rank?",
+   "about": "This checks that you can place a picture in the academy’s ranking."
+  },
+  "how-the-system-worked": {
+   "title": "How it worked",
+   "about": "This checks that you can explain training, prizes and the big show."
+  },
+  "a-small-academy": {
+   "title": "A small academy",
+   "materials": "four sheets of paper, a pencil, an eraser, a lamp or a window",
+   "setup": "Take four steps, about ten minutes each.",
+   "say": "Step 1: copy {a}. Draw outlines and the darkest shade only.\nStep 2: draw {b}. Squint, and put in the three largest patches of light and dark first.\nStep 3: draw something alive: {c}.\nStep 4: draw this scene, stick figures allowed: {d}. Choose who stands in the middle and where all are looking.\nLay the sheets side by side. What did each step teach that the next one needed? Which would the academy have praised most? Which do you like best?",
+   "watch": [
+    {
+     "see": "If the hand looks wrong:",
+     "means": "Nearly everybody’s does at first.",
+     "next": "Measure how many times the thumb fits into the longest finger."
+    },
+    {
+     "see": "If step 1 went best:",
+     "means": "Copying is easier, since the picture is already flat.",
+     "next": "Notice that this is why it came first."
+    },
+    {
+     "see": "If all three people stand in a row:",
+     "means": "Then nobody leads the eye.",
+     "next": "Move one forward and let two look at that one."
+    },
+    {
+     "see": "If you want to give up at step 3:",
+     "means": "Living things move.",
+     "next": "Draw for one minute, three times over."
+    }
+   ]
+  },
+  "be-the-jury": {
+   "title": "You are the jury",
+   "materials": "paper and pencil",
+   "setup": "You run a contest for {w}. Somebody proposes these rules: {r}.",
+   "say": "Say one good thing about what the rules reward.\nNow somebody sends in {e}. The rules say no. Write two sentences to the maker: the reason, and what you liked.\nWhich kinds of work will nobody send next year because of the rules?\nKeep one rule, drop one and add one.\nWho sits on your jury, and what do they all share? Add one person who would see something else.\nLast, describe a “show of the refused” for your contest.",
+   "watch": [
+    {
+     "see": "If you throw out all the rules:",
+     "means": "Then the jury decides by mood.",
+     "next": "Write one question that every work must answer."
+    },
+    {
+     "see": "If the odd work wins just for being odd:",
+     "means": "Being refused proves nothing.",
+     "next": "Ask what it does better than the others."
+    },
+    {
+     "see": "If you cannot find anybody who is shut out:",
+     "means": "People who never came are hard to see.",
+     "next": "Think of people with less time, less money or another taste."
+    },
+    {
+     "see": "If your note to the maker sounds harsh:",
+     "means": "A refusal can hurt a lot.",
+     "next": "Begin with what you saw in the work."
+    }
+   ],
+   "safety": "This is a game on paper. Take no pictures of other people for it."
+  }
+ },
+ "lines": {
+  "rank": "Where would the old academy file this picture? Tap one. Then tap the check mark.",
+  "rank.hist": "A story from religion, myth or history is told.",
+  "rank.port": "It is about the looks and standing of one certain person.",
+  "rank.daily": "Nameless people do ordinary things.",
+  "rank.things": "No person is needed for this picture.",
+  "rank.r1": "It is an old Roman legend. History painting stood at the top.",
+  "rank.r2": "This is a story from the Bible. Henry Ossawa Tanner showed it at the Salon of 1896.",
+  "rank.r3": "A famous death from history. Edmonia Lewis carved it in marble.",
+  "rank.r4": "It looks like country life, but it is the myth of Paris.",
+  "rank.r5": "A quiet scene, yet a well-known one: Mary and Jesus on the run.",
+  "rank.r6": "A great moment from the past is told, not just a face.",
+  "rank.r7": "One second of a Greek myth, on which everything depends.",
+  "rank.r8": "The giver is Saint Martin. The beggar alone would be daily life.",
+  "rank.r9": "Dress and dog tell who she is and what she can afford.",
+  "rank.r10": "Adélaïde Labille-Guiard painted herself so in 1785.",
+  "rank.r11": "One certain man and his manner. Nothing happens.",
+  "rank.r12": "No battle is told. It shows a man and his rank.",
+  "rank.r13": "A group portrait: each of the six could be named.",
+  "rank.r14": "We see who he is, not what he went through.",
+  "rank.r15": "She has a name, and the picture is about her.",
+  "rank.r16": "It was sent to show how the boy looks.",
+  "rank.r17": "We learn her work, not her name.",
+  "rank.r18": "Something happens, but it is from no famous tale.",
+  "rank.r19": "They stand for all who did such work.",
+  "rank.r20": "It could be any family on any day.",
+  "rank.r21": "Street life, with nobody whom we should know.",
+  "rank.r22": "Tanner painted this quiet lesson in 1893. No names are given.",
+  "rank.r23": "A type from the market, not an ordered likeness.",
+  "rank.r24": "The work is the subject. The five have no names.",
+  "rank.r25": "A still life. Félibien put such things at the very bottom.",
+  "rank.r26": "The sky is the subject. Take the cart away, and the picture stays.",
+  "rank.r27": "Kitchen things and game are laid out for the eye.",
+  "rank.r28": "Water and light carry the picture.",
+  "rank.r29": "Pure landscape. It ranked below every picture with people.",
+  "rank.r30": "Flowers, however finely painted, ranked low. Rachel Ruysch still earned fame with them.",
+  "rank.r31": "A place without people.",
+  "rank.r32": "Things only. They speak of death, and still count as a still life.",
+  "system.i1": "What comes next in the training? Tap one. Then tap the check mark.",
+  "system.i1.why": "From flat to round, from still to living. Large scenes came at the end.",
+  "system.i2": "Why plaster before people? Tap one. Then tap the check mark.",
+  "system.i2.why": "Shade comes first, then breath and movement. The casts also trained the taste for ancient art.",
+  "system.i3": "What did pupils at the school in Paris hardly learn before 1863? Tap one. Then tap the check mark.",
+  "system.i3.why": "It sounds odd for an art school. Drawing was held to be the thinking part.",
+  "system.i4": "Why did history painting stand on top? Tap one. Then tap the check mark.",
+  "system.i4.why": "The ranking has a reason. One can understand it and still disagree.",
+  "system.i5": "What is the weak step? Tap one. Then tap the check mark.",
+  "system.i5.why": "People of his own time already praised Chardin. A low subject can be painted with the highest skill.",
+  "system.i6": "How could a portrait painter climb a little? Tap one. Then tap the check mark.",
+  "system.i6.why": "He used the ranking for his own ends.",
+  "system.i7": "Why was it a blow to be refused by the Salon? Tap one. Then tap the check mark.",
+  "system.i7.why": "One show was school report, newspaper and market in one.",
+  "system.i8": "What did the emperor do in 1863? Tap one. Then tap the check mark.",
+  "system.i8.why": "Many came to laugh. But the jury was no longer the only voice.",
+  "system.i9": "What does the laughter prove? Tap one. Then tap the check mark.",
+  "system.i9.why": "Much of what was laughed at then is forgotten. Laughter proves neither good nor bad.",
+  "system.i10": "Why did so few women paint history scenes? Tap one. Then tap the check mark.",
+  "system.i10.why": "First the door was shut. Then people said: see, no women in there.",
+  "system.i11": "What did this painting argue? Tap one. Then tap the check mark.",
+  "system.i11.why": "She had been a member of the academy for two years. She asked for more places for women.",
+  "system.i12": "What happened to her proposal? Tap one. Then tap the check mark.",
+  "system.i12.why": "More than half a century passed, and women were still knocking.",
+  "system.i13": "What does Rosa Bonheur’s way show? Tap one. Then tap the check mark.",
+  "system.i13.why": "She gave herself the hard training that the school refused her.",
+  "system.i14": "What did the prize of Rome ask for? Tap one. Then tap the check mark.",
+  "system.i14.why": "The prize paid for what stood on top of the ranking. So the ranking fed itself.",
+  "system.i15": "How did ranking and money hang together? Tap one. Then tap the check mark.",
+  "system.i15.why": "An opinion becomes a power when prizes hang on it.",
+  "system.i16": "What is unfair about this sentence? Tap one. Then tap the check mark.",
+  "system.i16.why": "Degas and Matisse had drawn casts and models too. The training gave tools that one could turn against it.",
+  "system.i17": "What did the critics of the system really dislike? Tap one. Then tap the check mark.",
+  "system.i17.why": "Few of them were against skill. They were against being told what to use it for.",
+  "system.i18": "What does the smooth surface stand for? Tap one. Then tap the check mark.",
+  "system.i18.why": "To the jury visible strokes looked unfinished. Later painters left them on purpose.",
+  "system.i19": "Is an academy a European invention? Tap one. Then tap the check mark.",
+  "system.i19.why": "The first academy of art in Italy dates from 1563. Rulers elsewhere had long picked and trained painters.",
+  "system.i20": "What did a founding abroad bring with it? Tap one. Then tap the check mark.",
+  "system.i20.why": "Pupils learned a lot. That their own old art was not on the plan was part of the lesson as well.",
+  "system.i21": "What did Tanner find in Paris? Tap one. Then tap the check mark.",
+  "system.i21.why": "The same system that shut some out gave him what his own country had refused.",
+  "system.i22": "Why did two members appear only as pictures on the wall? Tap one. Then tap the check mark.",
+  "system.i22.why": "They were members and could still not take part in everything.",
+  "system.i23": "Which sentence describes a jury best? Tap one. Then tap the check mark.",
+  "system.i23.why": "More eyes with the same training do not see more kinds of things.",
+  "system.i24": "What is wrong with this proof? Tap one. Then tap the check mark.",
+  "system.i24.why": "Loose strokes and a picnic instead of a hero were enough for a no.",
+  "system.i25": "What was new about the show of 1874? Tap one. Then tap the check mark.",
+  "system.i25.why": "They paid the rent and took the risk. The group later became known as the Impressionists.",
+  "system.i26": "What do art schools of today still share with the academy? Tap one. Then tap the check mark.",
+  "system.i26.why": "What lost its force was the power to set one taste for all.",
+  "system.i27": "Which find would speak against “the jury refused all scenes of poor people”? Tap one. Then tap the check mark.",
+  "system.i27.why": "The claim says “all”. One such picture on the wall breaks it.",
+  "system.i28": "Why draw the same hand twenty times? Tap one. Then tap the check mark.",
+  "system.i28.why": "The hand stays as it is. What grows is the eye.",
+  "system.i29": "What does the place on the wall say? Tap one. Then tap the check mark.",
+  "system.i29.why": "A small picture near the ceiling was as good as refused.",
+  "system.i30": "What would you answer? Tap one. Then tap the check mark.",
+  "system.i30.why": "The academy shows both halves: strong training, and harm where nothing else was allowed."
+ }
+}

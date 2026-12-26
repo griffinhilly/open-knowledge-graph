@@ -1,0 +1,901 @@
+{
+ "topic": "cultural-exchange-art-trade-routes",
+ "learner": "self",
+ "understand": {
+  "travels": "three things travel: materials (cobalt, lapis), patterns and looks (a dragon, a cloud band), ways of making (batik, tin glaze, printing)",
+  "all": "things go in all directions, often back and forth: Iraq, China, Persia, Turkey, the Netherlands, Mexico; no place is the end of the line",
+  "change": "what arrives is changed: other clay, other buyers, other uses",
+  "who": "buyers far away shape what is made: Chinese potters worked for the Islamic lands, Benin and Sapi ivory carvers for Portuguese ships",
+  "terms": "trade was seldom among equals: bans, monopolies, armed ships, copied knowledge without pay",
+  "proof": "how to show contact: a find on a shipwreck, a foreign material, a dated piece, an order; looking alike alone is weak proof"
+ },
+ "can": {
+  "what": {
+   "claim": "recognize",
+   "does": "says what traveled: a material, a look or a way of making"
+  },
+  "infer": {
+   "claim": "explain",
+   "does": "says what a find proves about contact and what it does not"
+  },
+  "map": {
+   "claim": "produce",
+   "does": "draws the route of one kind of object and says what changed at each stop"
+  },
+  "home": {
+   "claim": "transfer",
+   "does": "traces the travels behind a thing at home"
+  }
+ },
+ "errors": {
+  "mixes-material-and-technique": {
+   "looks": "mixes up a stuff and a way of working",
+   "suggests": "both are needed for the same thing",
+   "next": "ask: could you put it in a sack? then it is a material"
+  },
+  "mixes-look-and-technique": {
+   "looks": "mixes up how a thing looks and how it is made",
+   "suggests": "a look can be copied by quite another technique",
+   "next": "ask: could you learn it from a picture alone? then it is a look"
+  },
+  "mixes-material-and-look": {
+   "looks": "takes the picture on a thing for its stuff",
+   "suggests": "the sentence names both",
+   "next": "ask what came in the ship itself: the stuff or the idea for the picture"
+  },
+  "one-way-street": {
+   "looks": "thinks that ideas flow from one center to the rest",
+   "suggests": "many school books tell it so",
+   "next": "draw an arrow for each trip; look for arrows that go back"
+  },
+  "alike-means-copied": {
+   "looks": "takes likeness for proof of contact",
+   "suggests": "people far apart can find the same simple shape",
+   "next": "look for a foreign material, a date or a route"
+  },
+  "forgets-the-terms": {
+   "looks": "tells trade as a friendly swap",
+   "suggests": "the goods are pretty, the terms are not visible",
+   "next": "ask who set the price, who had the guns, who was paid"
+  },
+  "goes-beyond-the-find": {
+   "looks": "says more than the find shows",
+   "suggests": "one find seldom proves a whole story",
+   "next": "underline what lies on the table and what is your guess"
+  },
+  "pure-tradition": {
+   "looks": "thinks that a borrowed thing is not really one’s own",
+   "suggests": "takes a tradition for something that never changes",
+   "next": "ask what the new makers did that nobody had done before"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-traveled",
+   "can": "what",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "what",
+    "groups": {
+     "stuff": "a material",
+     "look": "a look or a pattern",
+     "way": "a way of making"
+    },
+    "items": [
+     {
+      "t": "Cobalt from Persia reaches the kilns of Jingdezhen in China.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Blue stone from mines in Afghanistan is ground for paint in Venice.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A new blue powder from Berlin comes to Japan on Dutch ships.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Brass rings from Portuguese ships are melted down in Benin.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Raw silk goes west by camel and is woven in Syria.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Ivory leaves West Africa uncarved.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Red dye made from insects sails from Mexico to Spain.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Sheets of paper from Samarkand are sold in Baghdad.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Fine white clay is shipped to a pottery that has only brown clay.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Gold leaf from one kingdom ends up on the altars of another.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Shells from the Indian Ocean are set into a box in Korea.",
+      "g": "stuff",
+      "e": {
+       "look": "mixes-material-and-look",
+       "way": "mixes-material-and-technique"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Turkish tiles show the grapes of a Chinese plate, in the local clay.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Dutch potters paint dragons that none of them has seen in any story.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A cloud band from China curls round a Persian prince.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A Benin carver sets a Portuguese ship on top of an ivory salt holder.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "A Chinese plate bears the coat of arms of a family in England.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "In the 1700s chairs in Europe get curved legs like those of Chinese tables.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Paris wallpaper shows Indian flowers, printed with French blocks.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "In an Italian church, a painted robe has a hem like Arabic writing that says nothing.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The dog on the Mexican jar sits like the lion on a Chinese vase.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A Japanese screen gives the Portuguese captain baggy trousers and a long nose.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A weaver in Peru puts a Spanish lion between her own old patterns.",
+      "g": "look",
+      "e": {
+       "stuff": "mixes-material-and-look",
+       "way": "mixes-look-and-technique"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Potters in Mexico learn from Spaniards how to make a white tin glaze.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Captured Korean potters show their craft to new masters in Japan.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A French officer writes home, step by step, how Indians dye cotton so that it stays bright.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Factories in the Netherlands imitate the wax method of Java with machines.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A Japanese artist makes etchings after reading a Dutch handbook.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Persian masters teach the painters at the Mughal court to work as a team.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A glassblower leaves Venice in secret and opens a workshop in the north.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Italian painters begin to bind their colors with oil, as the Flemish do.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Monks bring the art of ink painting from China to Japan.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A German finds out how to fire hard white porcelain, long after China.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Weavers who flee their country set up their kind of loom in the next.",
+      "g": "way",
+      "e": {
+       "stuff": "mixes-material-and-technique",
+       "look": "mixes-look-and-technique"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-find-prove",
+   "can": "infer",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "infer",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A ship sank near Indonesia around the year 830. It was built like ships of the Arab world and full of Chinese bowls.",
+      "a": "Chinese goods went west by sea in large numbers.",
+      "no": {
+       "Arabs invented the bowl.": "goes-beyond-the-find",
+       "China had no ships of its own.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In the 9th century potters in Basra, Iraq, imitated white Chinese bowls and painted them blue. Blue-and-white porcelain from Jingdezhen came around 1300.",
+      "a": "The blue-painted bowls of Basra",
+      "no": {
+       "The porcelain of Jingdezhen": "one-way-street",
+       "Neither: both began around 1300": "one-way-street"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A vase from Jingdezhen, 14th century: Chinese clay and dragons, cobalt from Persia, many buyers in Islamic lands.",
+      "a": "Its blue and many of its buyers came from abroad.",
+      "no": {
+       "It was in truth painted by Persian artists who lived in China.": "goes-beyond-the-find",
+       "A vase with foreign paint does not count as Chinese at all.": "pure-tradition"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two tall blue-and-white vases carry a written gift to a temple, with a date that means 1351.",
+      "a": "The date is part of the painting.",
+      "no": {
+       "They look much older than all others.": "alike-means-copied",
+       "They are tall.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "After 1620 unrest in China cut the supply of porcelain. Dutch buyers still wanted it.",
+      "a": "To fill a gap in the market with something of its own",
+      "no": {
+       "To teach the Chinese how porcelain should look": "one-way-street",
+       "To use up a clay that was the same as in China": "mixes-material-and-technique"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Delft copied Chinese porcelain. Later, potters in China and Japan copied Delft for buyers in Europe.",
+      "a": "Influence can come back to where it began.",
+      "no": {
+       "Asia had forgotten how to paint pots.": "one-way-street",
+       "Copies are always worse than what they copy.": "pure-tradition"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mexico: potters put blue on white after seeing Ming bowls from the Manila ships. Turkey: potters in Iznik painted Chinese grapes.",
+      "a": "Both made something of their own from it.",
+      "no": {
+       "Both lost their own style by it.": "pure-tradition",
+       "Both had got the idea for it from the Dutch.": "one-way-street"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two peoples on two continents both decorate baskets with zigzags.",
+      "a": "No: weaving easily gives a zigzag by itself.",
+      "no": {
+       "Yes: nobody finds a zigzag alone.": "alike-means-copied",
+       "Yes: baskets are light and travel well on ships.": "alike-means-copied"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "You want to know if an old town in East Africa traded with China.",
+      "a": "Pieces of Chinese bowls in its rubbish",
+      "no": {
+       "A tale that says the sea is very wide": "goes-beyond-the-find",
+       "Round houses such as one also sees elsewhere": "alike-means-copied"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "On an island in Sweden, in the workshops of an old trading town, lay a small bronze Buddha from South Asia.",
+      "a": "That the last owner was a Buddhist",
+      "no": {
+       "That goods could travel over such distances": "goes-beyond-the-find",
+       "That it came from far away": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Dutch factories copied the wax cloth of Java by machine and shipped it to Java. Hardly anybody there wanted it.",
+      "a": "People in Java knew the real thing too well.",
+      "no": {
+       "People in Java had never seen cloth like that.": "one-way-street",
+       "Machines cannot print any color but blue.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Wax prints were first made in Europe, after a method from Java. West Africans bought them, named the patterns and gave them meanings.",
+      "a": "By its use, its names and its meaning there",
+      "no": {
+       "By its method, which was invented there": "pure-tradition",
+       "By its makers, who were there from the beginning": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Around 1700 printed cotton from India was loved in Europe. In 1720 England banned it.",
+      "a": "Its own weavers feared for their income.",
+      "no": {
+       "Flowers were against the law.": "goes-beyond-the-find",
+       "The colors washed out in the very first rain.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In 1734 a French officer in India wrote down how the dyers worked. He sent samples of each step to a chemist in France.",
+      "a": "A craft can travel on paper, without the craft workers.",
+      "no": {
+       "Indian dyers had learned the craft in France.": "one-way-street",
+       "The dyers wanted to close their workshops.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Ivory salt holder, West Africa, 16th century. It was made for a buyer from Europe, probably a Portuguese. A carver in Benin gave it figures with big heads and patterned clothes.",
+      "a": "Both the buyer and the carver, each in part",
+      "no": {
+       "The buyer alone, since he paid for it": "forgets-the-terms",
+       "Neither: ships have no influence on art": "pure-tradition"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "On Japanese folding screens from around 1600, Portuguese merchants walk ashore with tall hats and strange dogs. The screens have gold clouds, as Japanese screens do.",
+      "a": "How the visitors looked to Japanese eyes",
+      "no": {
+       "How Portuguese painters saw themselves in Japan": "one-way-street",
+       "How Japanese painters gave up their own way of painting": "pure-tradition"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“In the age of sail, the peoples of the world happily exchanged their treasures.”",
+      "a": "Force, unequal prices and people sold as slaves",
+      "no": {
+       "The names of the winds that the ships had to use": "goes-beyond-the-find",
+       "That ships are faster than camels on a long trip": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "“In 1498 Europe discovered Indian cotton.”",
+      "a": "Others had worn and sold it for ages.",
+      "no": {
+       "Cotton does not grow in India.": "goes-beyond-the-find",
+       "It came only two hundred years later.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A pearl from the Persian Gulf sits in a crown made in France.",
+      "a": "The pearl traveled; more we do not know.",
+      "no": {
+       "The goldsmith came from Persia.": "mixes-material-and-technique",
+       "The king himself had once been to the Gulf.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Paper was made in China first. Then it came to Samarkand, to Baghdad, to Spain and to Italy.",
+      "a": "Paper reached Italy last of these places.",
+      "no": {
+       "Paper reached Samarkand last of these places.": "goes-beyond-the-find",
+       "All of these places had it at the same time.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Potters in Jingdezhen paid about twice as much for Persian cobalt as for gold of the same weight.",
+      "a": "The foreign blue mattered very much to them.",
+      "no": {
+       "Gold was worth nothing in China.": "goes-beyond-the-find",
+       "They used the blue only to repair broken pots.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Large round dishes, 40 cm across, were made in China. Chinese families ate from small bowls.",
+      "a": "Guests in the Middle East ate from one big dish.",
+      "no": {
+       "Chinese potters could not make small things.": "goes-beyond-the-find",
+       "Big dishes break less often on a ship.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "For centuries no one in Europe knew how to make hard white porcelain. In 1710 a factory in Meissen, Germany, began to make it.",
+      "a": "Whoever is alone in selling a thing can set the price.",
+      "no": {
+       "Porcelain is dangerous if made in the wrong place.": "goes-beyond-the-find",
+       "Potters in China did not know how they did it.": "one-way-street"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Cobalt: Persia to China. Bowls: China to Turkey, Holland, Mexico, East Africa. Tiles: Holland to many ports.",
+      "a": "A net with many knots",
+      "no": {
+       "A road that ends in Europe": "one-way-street",
+       "A circle round one capital city": "one-way-street"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Somebody asks: “So who really owns blue-and-white?”",
+      "a": "Many places made it their own.",
+      "no": {
+       "Only the first one to paint blue on white has it.": "pure-tradition",
+       "Nobody, because everything in art is just copied.": "pure-tradition"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Around 1600 workshops in Japan made chests with rounded lids, such as Europeans used, covered with lacquer and shell.",
+      "a": "Craft from Japan in a shape for foreign buyers",
+      "no": {
+       "A European craft that Japan had to learn": "one-way-street",
+       "A chest for use in a Japanese house": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "In 1653 the potters of Puebla, Mexico, wrote rules: only the best ware may use the costly blue.",
+      "a": "The blue had become a sign of quality in Mexico.",
+      "no": {
+       "Potters in Mexico disliked the color blue and wished to ban it.": "goes-beyond-the-find",
+       "The rules had been written in China and only sent to Puebla.": "one-way-street"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Potters in Iznik looked at Chinese plates. They kept the grapes, changed the border and added red.",
+      "a": "They “chose and changed”.",
+      "no": {
+       "They “obeyed and copied”.": "one-way-street",
+       "They “forgot and lost”.": "pure-tradition"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "“Silk was found in Rome. So Romans had been to China.”",
+      "a": "Goods can go where their buyers never go.",
+      "no": {
+       "Silk was not known in the days of Rome.": "goes-beyond-the-find",
+       "Rome lies too far north for silk.": "goes-beyond-the-find"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Everything in a wreck went down on one day.",
+      "a": "It shows what was in use and on sale at the same time.",
+      "no": {
+       "It shows who was the best potter of his time.": "goes-beyond-the-find",
+       "It shows the end of the trade.": "goes-beyond-the-find"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-one-thing",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "blue-and-white pots",
+      "s": "9th century, Basra in Iraq: blue paint on white glaze, after white bowls from China\n14th century, Jingdezhen in China: porcelain with cobalt from Persia\n16th century, Iznik in Turkey: Chinese grapes on Turkish dishes\n17th century, Delft in the Netherlands: common clay with white glaze, dragons and later windmills\n17th century, Puebla in Mexico: Spanish glaze, Chinese blue"
+     },
+     {
+      "o": "wax cloth",
+      "s": "Java in Indonesia: patterns drawn by hand with wax, then dyed; the method is called batik\n1850s, the Netherlands: machines imitate it with resin\nin Java hardly anybody buys it\nfrom the 1880s, ports of West Africa: a great success\nwomen there use the patterns as messages\nlater: prints designed and made in Africa"
+     },
+     {
+      "o": "printed cotton from India",
+      "s": "India: cotton painted and printed in colors that do not wash out\nfrom about 1600: Portuguese and Dutch ships bring some to Europe\naround 1680: more than a million pieces a year go to England\n1686 and 1720: France and England ban it\n1734: a French officer sends the steps of the work to France\nafter 1759: mills in France print it themselves"
+     }
+    ]
+   },
+   "materials": "paper, two colors, a world map to look at",
+   "setup": "the travels of {o}:\n{s}",
+   "ask": "sketch the lands roughly and put a dot for each stop | draw an arrow for each trip, one color for things, the other for know-how | at each stop write what was new there | mark an arrow where somebody lost by it: a ban, a copy without pay, a price set by the stronger | look at the whole: is there one center? | tell the story in four sentences, and begin once at another stop than the first",
+   "watch": [
+    {
+     "see": "all arrows point to Europe",
+     "means": "that is only the part best known in many books",
+     "next": "look for the trip that goes elsewhere or comes back"
+    },
+    {
+     "see": "a stop has only the word “copied”",
+     "means": "something always changes: clay, buyer, pattern or use",
+     "next": "ask what a visitor from the stop before would find strange"
+    },
+    {
+     "see": "the map is not exact",
+     "means": "it need not be",
+     "next": "the order and the direction count"
+    },
+    {
+     "see": "asks who was the first",
+     "means": "a good question with a short answer",
+     "next": "ask next what the others added"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-traveler-at-home",
+   "can": "home",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "a plate, a cup or a tile",
+      "a": "is it blue and white? does it show a bird, a blossom or a landscape? is it called china?",
+      "n": "the word china for dishes comes from the country"
+     },
+     {
+      "t": "a piece of clothing with a pattern",
+      "a": "flowers, checks, a drop with a curled tip, zigzags, animal spots?",
+      "n": "the drop with a curled tip began in Iran, came to Europe on shawls from Kashmir and is named after Paisley, a town in Scotland that copied them"
+     },
+     {
+      "t": "a rug, a curtain or a pillow",
+      "a": "stars, vines, a border with corners, a print that looks woven?",
+      "n": "many carpet patterns from Persia and Turkey are printed or woven all over the world today"
+     }
+    ]
+   },
+   "materials": "one thing at home; paper and pencil; if you like, a museum website",
+   "setup": "choose {t}",
+   "ask": "look closely: {a} | write three guesses: where might the material come from, where the pattern, where the way of making? | a hint: {n} | look up one of the three on a museum or encyclopedia page and note where you read it | mark each guess: shown, likely, only a guess | write one sentence for the thing: I am from ..., but my pattern ...",
+   "watch": [
+    {
+     "see": "takes the label “made in” for the whole answer",
+     "means": "it names the last stop",
+     "next": "ask for the pattern and the material separately"
+    },
+    {
+     "see": "finds nothing",
+     "means": "plain things travel as well",
+     "next": "take the material: where does cotton grow, where does clay come from?"
+    },
+    {
+     "see": "sees a likeness and calls it proof",
+     "means": "a likeness is a guess",
+     "next": "look for a date or a route"
+    },
+    {
+     "see": "several sources disagree",
+     "means": "that is common",
+     "next": "write down both and who says so"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "Japanese prints and French painters, African sculpture and Picasso, looted works": "cross-cultural-artistic-exchange",
+  "why museums sort by nation": "national-schools-painting-traditions",
+  "the Silk Road as history": "the history page on the trade network"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Blue_and_white_pottery",
+  "https://en.wikipedia.org/wiki/Delftware",
+  "https://en.wikipedia.org/wiki/Chintz",
+  "https://en.wikipedia.org/wiki/African_wax_prints",
+  "https://en.wikipedia.org/wiki/Nanban_art",
+  "https://en.wikipedia.org/wiki/Talavera_pottery",
+  "https://en.wikipedia.org/wiki/Ultramarine",
+  "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+  "https://en.wikipedia.org/wiki/Saltcellar_with_Portuguese_Figures (summary only)",
+  "https://en.wikipedia.org/wiki/Belitung_shipwreck",
+  "https://en.wikipedia.org/wiki/Cochineal",
+  "https://digitalbenin.org/catalogue/5_Af1878110148ac (summary only)"
+ ],
+ "lines": {
+  "what": "what traveled here?",
+  "what.stuff": "Something you could put in a sack made the trip.",
+  "what.look": "The idea for the picture or the shape made the trip.",
+  "what.way": "The knowledge of how to do it made the trip.",
+  "what.r1": "Cobalt is the blue mineral itself. It was worth more than gold there.",
+  "what.r2": "The stone, lapis lazuli, was carried all the way.",
+  "what.r3": "Prussian blue is a pigment. Hokusai used it for his Great Wave.",
+  "what.r4": "The metal was bought. The art of casting it was already at home in Benin.",
+  "what.r5": "Only the thread traveled. The weaving was done on the spot.",
+  "what.r6": "It left as raw tusk, so neither look nor skill went with it.",
+  "what.r7": "The dye is a dried stuff called cochineal. It traveled in sacks.",
+  "what.r8": "Here the finished paper is sold. How to make it is another trip.",
+  "what.r9": "A shipload of clay is a material.",
+  "what.r10": "The metal itself changed hands.",
+  "what.r11": "The shells came by sea. The box was planned and made in Korea.",
+  "what.r12": "Clay and hands are local. The grapes came as a picture.",
+  "what.r13": "They knew the dragons from Chinese dishes.",
+  "what.r14": "The painter took over the shape of the clouds and nothing else.",
+  "what.r15": "The ship and the cup shape come from abroad. The carving is Benin work.",
+  "what.r16": "The family sent a drawing, and the painter copied it.",
+  "what.r17": "The curve is an idea for a shape.",
+  "what.r18": "Tools and paper are French. The flowers follow Indian cloth.",
+  "what.r19": "The painter liked the look of the letters and could not read them.",
+  "what.r20": "The pose was copied from an import.",
+  "what.r21": "The foreigners are a new subject. The painter works in the Japanese way.",
+  "what.r22": "The lion is a borrowed figure. Loom and wool are hers.",
+  "what.r23": "A recipe and a skill were passed on.",
+  "what.r24": "The knowledge came with people, and not by their own choice. It happened in the war of the 1590s.",
+  "what.r25": "His letters of 1734 carried the steps of the work, not the cloth.",
+  "what.r26": "Batik, drawing with wax before dyeing, is a method.",
+  "what.r27": "Shiba Kokan learned the process from a book.",
+  "what.r28": "Teachers moved to India and brought their way of working.",
+  "what.r29": "The secret in his hands was what others wanted.",
+  "what.r30": "Oil as a binder changes how one paints.",
+  "what.r31": "Brush, ink and how to handle them were taught and learned.",
+  "what.r32": "Meissen could make it only when the process was known.",
+  "what.r33": "Refugees took a working method with them.",
+  "infer.i1": "What does the wreck prove?",
+  "infer.i1.why": "Cargo and ship together show the trade. They say nothing on who invented what.",
+  "infer.i2": "Which of the two in this text came first?",
+  "infer.i2.why": "The 9th century comes long before 1300. A few blue-and-white dishes were made in China in the 9th century too, so the very first is hard to name.",
+  "infer.i3": "Why is “purely Chinese” not quite right for this vase?",
+  "infer.i3.why": "It is Chinese work, made with a foreign material and for a wide market.",
+  "infer.i4": "What makes the date sure?",
+  "infer.i4.why": "The words were painted on before the glaze was fired. Other vases can be compared with it.",
+  "infer.i5": "Why did Delft make blue-and-white?",
+  "infer.i5.why": "Delft did not have the right clay for porcelain. It used common clay under a white tin glaze.",
+  "infer.i6": "What does this turn show?",
+  "infer.i6.why": "Each side watched what sold.",
+  "infer.i7": "What do the two cases have in common?",
+  "infer.i7.why": "Local clay, local buyers and local flowers changed the model.",
+  "infer.i8": "Is this good proof of contact?",
+  "infer.i8.why": "Simple patterns are found again and again. One would need a route, a date or a foreign material.",
+  "infer.i9": "Which find is the best proof of contact?",
+  "infer.i9.why": "Porcelain could not be made there. It must have come by ship, perhaps through many hands.",
+  "infer.i10": "What can you not conclude?",
+  "infer.i10.why": "The figure shows a long chain of trade. What it meant to its last owner is unknown.",
+  "infer.i11": "What went wrong for the sellers?",
+  "infer.i11.why": "It did not even smell right. The cloth found its buyers in West Africa instead.",
+  "infer.i12": "Some call this cloth African. How can they explain it?",
+  "infer.i12.why": "Where a thing starts and what it becomes are two questions. Others go by the start.",
+  "infer.i13": "Why did England forbid a flower print?",
+  "infer.i13.why": "The Indian prints were better and brighter. That was the trouble.",
+  "infer.i14": "What do the letters from India show?",
+  "infer.i14.why": "Later mills in Europe printed such cloth themselves. The dyers had no share in it.",
+  "infer.i15": "Who shaped this object?",
+  "infer.i15.why": "The cup shape follows the buyer’s table. The figures follow the style of Benin.",
+  "infer.i16": "What do Namban screens tell us?",
+  "infer.i16.why": "For once the Europeans are the odd strangers in the picture.",
+  "infer.i17": "What is missing from this sentence?",
+  "infer.i17.why": "Some trade was free. Much of it went under the guns of armed companies.",
+  "infer.i18": "Why does the word “discovered” disturb here?",
+  "infer.i18.why": "It was new to Europe only. Traders from East Africa to Indonesia knew it well.",
+  "infer.i19": "What does the pearl on the crown prove?",
+  "infer.i19.why": "A material can pass through twenty hands. It does not bring the skill with it.",
+  "infer.i20": "Which order is right?",
+  "infer.i20.why": "It took many centuries. Printing and drawing changed wherever it arrived.",
+  "infer.i21": "What does the price tell?",
+  "infer.i21.why": "Nobody pays such a price for something that can be left out.",
+  "infer.i22": "Which wish of a buyer do you see here?",
+  "infer.i22.why": "The size fits the table of the buyer. The market shaped the pot.",
+  "infer.i23": "Why was the secret so well kept?",
+  "infer.i23.why": "Meissen guarded the secret as well. In 1717 a worker sold it to Vienna.",
+  "infer.i24": "What does a map of trade look like?",
+  "infer.i24.why": "Every town on it both takes and gives.",
+  "infer.i25": "What is the honest answer?",
+  "infer.i25.why": "To say who began is one thing. What each place added is another.",
+  "infer.i26": "What does the lacquer chest show?",
+  "infer.i26.why": "Japanese houses had other boxes. The rounded lid was made for export.",
+  "infer.i27": "What makes the story of the guild rules interesting?",
+  "infer.i27.why": "A taste that had crossed two oceans was now a local law.",
+  "infer.i28": "Which word is fairer than “influenced by”?",
+  "infer.i28.why": "“Influenced by” sounds as if things just happened to them. They made decisions.",
+  "infer.i29": "What is the weak step?",
+  "infer.i29.why": "Merchants along the road each carried it a part of the way.",
+  "infer.i30": "Why is a dated shipwreck so useful?",
+  "infer.i30.why": "Pots from old rubbish heaps may lie centuries apart. A wreck is one moment."
+ }
+}

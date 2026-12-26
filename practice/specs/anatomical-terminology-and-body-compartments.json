@@ -1,0 +1,1597 @@
+{
+ "topic": "anatomical-terminology-and-body-compartments",
+ "learner": "self",
+ "understand": {
+  "pos": "all direction words are meant for one agreed posture, the anatomical position: standing, facing forward, arms at the sides, palms forward; it is a way of speaking and says nothing about how anybody stands, sits or lies",
+  "pairs": "superior (toward the head) and inferior (toward the feet); anterior (front) and posterior (back); medial (toward the midline) and lateral (away from it); superficial (near the surface) and deep; on a limb proximal (nearer to where the limb joins the trunk) and distal (farther from it)",
+  "side": "left and right are those of the drawn person, not of the one who looks at the drawing",
+  "planes": "sagittal plane: parts left from right; frontal (coronal) plane: front from back; transverse plane: upper from lower",
+  "rooms": "cranial cavity: brain; vertebral cavity: spinal cord; thoracic cavity: heart and lungs; below the diaphragm the abdominal cavity: stomach, liver, most of the bowel; the pelvic cavity: bladder, rectum and, depending on the body, uterus and ovaries or prostate or others; there is no wall between the abdominal and the pelvic cavity",
+  "every": "the words fit every body: with limbs of any length, with one arm, in a wheelchair, and whatever organs a body has"
+ },
+ "can": {
+  "dirs": {
+   "claim": "recognize",
+   "does": "picks the direction word that fits two marked parts"
+  },
+  "part": {
+   "claim": "produce",
+   "does": "finds the part to which a direction word leads"
+  },
+  "room": {
+   "claim": "recognize",
+   "does": "says in which cavity an organ lies"
+  },
+  "plane": {
+   "claim": "recognize",
+   "does": "names the plane of a cut"
+  },
+  "pos": {
+   "claim": "explain",
+   "does": "explains why the words do not change when somebody lies down"
+  },
+  "draw": {
+   "claim": "transfer",
+   "does": "describes a place on a drawn figure so that somebody else finds it"
+  }
+ },
+ "errors": {
+  "mixes-up-top-and-front": {
+   "looks": "mixes up superior and anterior",
+   "suggests": "both sound like in front or on top",
+   "next": "superior: toward the head; anterior: toward the face side"
+  },
+  "turns-the-pair-around": {
+   "looks": "takes the opposite word",
+   "suggests": "the two words of a pair are learned together",
+   "next": "say it as a sentence: the first part is … than the second"
+  },
+  "mixes-up-the-axes": {
+   "looks": "takes a word of another pair",
+   "suggests": "several words are learned at once",
+   "next": "ask first: up and down, front and back, or middle and side?"
+  },
+  "uses-the-wrong-reference": {
+   "looks": "starts from the wrong part",
+   "suggests": "in: A is … to B, B is the starting point",
+   "next": "put a finger on B of the drawing and move to A"
+  },
+  "takes-the-lookers-side": {
+   "looks": "takes the left of the one who looks",
+   "suggests": "a drawing that faces you seems like a mirror",
+   "next": "the drawn person’s right hand is on your left"
+  },
+  "turns-the-words-with-the-body": {
+   "looks": "changes the words when the figure lies down",
+   "suggests": "in daily life up is toward the ceiling",
+   "next": "stand the figure up in your mind first"
+  },
+  "mixes-up-the-rooms": {
+   "looks": "names the cavity next to it",
+   "suggests": "the cavities lie one above another",
+   "next": "is it above or below the diaphragm? deep down between the hip bones?"
+  },
+  "mixes-up-the-planes": {
+   "looks": "names another plane",
+   "suggests": "the words say little to begin with",
+   "next": "ask what the cut parts from what"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-word-fits",
+   "can": "dirs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "dirs",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "superior",
+      "no": {
+       "inferior": "turns-the-pair-around",
+       "anterior": "mixes-up-top-and-front"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "inferior",
+      "no": {
+       "superior": "turns-the-pair-around",
+       "posterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "anterior",
+      "no": {
+       "posterior": "turns-the-pair-around",
+       "superior": "mixes-up-top-and-front"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "posterior",
+      "no": {
+       "anterior": "turns-the-pair-around",
+       "medial": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "medial",
+      "no": {
+       "lateral": "turns-the-pair-around",
+       "posterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "lateral",
+      "no": {
+       "medial": "turns-the-pair-around",
+       "anterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "superior",
+      "no": {
+       "inferior": "turns-the-pair-around",
+       "posterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "inferior",
+      "no": {
+       "superior": "turns-the-pair-around",
+       "anterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "anterior",
+      "no": {
+       "posterior": "turns-the-pair-around",
+       "lateral": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "posterior",
+      "no": {
+       "anterior": "turns-the-pair-around",
+       "medial": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "medial",
+      "no": {
+       "lateral": "turns-the-pair-around",
+       "posterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "lateral",
+      "no": {
+       "medial": "turns-the-pair-around",
+       "superior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "superior",
+      "no": {
+       "inferior": "turns-the-pair-around",
+       "lateral": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "inferior",
+      "no": {
+       "superior": "turns-the-pair-around",
+       "posterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "anterior",
+      "no": {
+       "posterior": "turns-the-pair-around",
+       "inferior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "posterior",
+      "no": {
+       "anterior": "turns-the-pair-around",
+       "inferior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "medial",
+      "no": {
+       "lateral": "turns-the-pair-around",
+       "inferior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "lateral",
+      "no": {
+       "medial": "turns-the-pair-around",
+       "anterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "superior",
+      "no": {
+       "inferior": "turns-the-pair-around",
+       "lateral": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "inferior",
+      "no": {
+       "superior": "turns-the-pair-around",
+       "medial": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "anterior",
+      "no": {
+       "posterior": "turns-the-pair-around",
+       "superior": "mixes-up-top-and-front"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "posterior",
+      "no": {
+       "anterior": "turns-the-pair-around",
+       "superior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "distal",
+      "no": {
+       "proximal": "turns-the-pair-around",
+       "superior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "proximal",
+      "no": {
+       "distal": "turns-the-pair-around",
+       "inferior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "proximal",
+      "no": {
+       "distal": "turns-the-pair-around",
+       "inferior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "distal",
+      "no": {
+       "proximal": "turns-the-pair-around",
+       "superior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "proximal",
+      "no": {
+       "distal": "turns-the-pair-around",
+       "inferior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "distal",
+      "no": {
+       "proximal": "turns-the-pair-around",
+       "superior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "superficial",
+      "no": {
+       "deep": "turns-the-pair-around",
+       "distal": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "deep",
+      "no": {
+       "superficial": "turns-the-pair-around",
+       "distal": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "deep",
+      "no": {
+       "superficial": "turns-the-pair-around",
+       "distal": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "superficial",
+      "no": {
+       "deep": "turns-the-pair-around",
+       "distal": "mixes-up-the-axes"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-the-word-lead",
+   "can": "part",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "part",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the middle of the mouth",
+      "no": {
+       "the navel": "uses-the-wrong-reference",
+       "the breastbone": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "a hip joint",
+      "no": {
+       "an ear": "uses-the-wrong-reference",
+       "the middle of the mouth": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "an eye",
+      "no": {
+       "the lower spine": "uses-the-wrong-reference",
+       "a shoulder blade": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the back of the head",
+      "no": {
+       "the chin": "uses-the-wrong-reference",
+       "the middle of the mouth": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the breastbone",
+      "no": {
+       "a shoulder joint": "uses-the-wrong-reference",
+       "a hip joint": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "a shoulder joint",
+      "no": {
+       "the lower spine": "uses-the-wrong-reference",
+       "the breastbone": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the middle of the forehead",
+      "no": {
+       "the nape of the neck": "uses-the-wrong-reference",
+       "the middle of the mouth": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "a shoulder blade",
+      "no": {
+       "the back of the head": "uses-the-wrong-reference",
+       "the crown of the head": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the tip of the nose",
+      "no": {
+       "the nape of the neck": "uses-the-wrong-reference",
+       "a shoulder blade": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the nape of the neck",
+      "no": {
+       "the chin": "uses-the-wrong-reference",
+       "an eye": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "a shoulder joint",
+      "no": {
+       "the lower spine": "uses-the-wrong-reference",
+       "the back of the head": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "an ear",
+      "no": {
+       "the chin": "uses-the-wrong-reference",
+       "the lower spine": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the lower spine",
+      "no": {
+       "the middle of the forehead": "uses-the-wrong-reference",
+       "the crown of the head": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the navel",
+      "no": {
+       "a shoulder blade": "uses-the-wrong-reference",
+       "the lower spine": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the nape of the neck",
+      "no": {
+       "the middle of the mouth": "uses-the-wrong-reference",
+       "the tip of the nose": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the chin",
+      "no": {
+       "the navel": "uses-the-wrong-reference",
+       "a hip joint": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the chin",
+      "no": {
+       "an ear": "uses-the-wrong-reference",
+       "the crown of the head": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A figure is drawn from the front, standing, palms forward.",
+      "a": "the tip of the nose",
+      "no": {
+       "a shoulder blade": "uses-the-wrong-reference",
+       "the nape of the neck": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The figure’s left arm ends a little below the elbow.",
+      "a": "the end of the arm",
+      "no": {
+       "the elbow": "uses-the-wrong-reference",
+       "the shoulder": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The figure’s left arm ends a little below the elbow.",
+      "a": "the shoulder",
+      "no": {
+       "the end of the arm": "turns-the-pair-around",
+       "the other hand": "uses-the-wrong-reference"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The figure wears an artificial leg from the knee down.",
+      "a": "a mark at the distal end",
+      "no": {
+       "a mark at the proximal end": "turns-the-pair-around",
+       "a mark at the medial end": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A figure is drawn from the front. It faces you.",
+      "a": "on your left",
+      "no": {
+       "on your right": "takes-the-lookers-side",
+       "you cannot tell": "takes-the-lookers-side"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A figure is drawn from the back.",
+      "a": "on your right",
+      "no": {
+       "on your left": "takes-the-lookers-side",
+       "you cannot tell": "takes-the-lookers-side"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The figure lies on its back on a bed.",
+      "a": "toward the ceiling",
+      "no": {
+       "toward the head of the bed": "mixes-up-top-and-front",
+       "toward the mattress": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The figure lies on its back on a bed.",
+      "a": "yes, as before",
+      "no": {
+       "no, both are now at one height": "turns-the-words-with-the-body",
+       "no, now it is anterior only": "turns-the-words-with-the-body"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The figure stands on its hands.",
+      "a": "inferior",
+      "no": {
+       "superior": "turns-the-words-with-the-body",
+       "anterior": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The figure sits in a wheelchair.",
+      "a": "superior",
+      "no": {
+       "lateral": "mixes-up-the-axes",
+       "inferior": "turns-the-pair-around"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A drawn cat walks on four legs.",
+      "a": "a cat’s body lies level when it stands",
+      "no": {
+       "a cat has no front and no back": "mixes-up-the-axes",
+       "people’s words are a secret": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A note says: “a scratch above the knee”.",
+      "a": "it does not say which knee or which side of it",
+      "no": {
+       "above is not an English word": "mixes-up-the-axes",
+       "scratches have no place": "mixes-up-the-axes"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The figure lies on its left side.",
+      "a": "lateral",
+      "no": {
+       "superior": "turns-the-words-with-the-body",
+       "medial": "turns-the-pair-around"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-room-is-it-in",
+   "can": "room",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "room",
+    "groups": {
+     "c": "cranial cavity",
+     "t": "thoracic cavity",
+     "a": "abdominal cavity",
+     "p": "pelvic cavity"
+    },
+    "items": [
+     {
+      "t": "The cerebrum, the largest part of the brain",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The cerebellum, which helps with balance",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The pituitary gland, as small as a pea",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The thalamus, a relay in the middle of the brain",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The hypothalamus, which helps to steer body heat",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The two halves of the brain with their folds",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The heart",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The left lung",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The right lung",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The place where the windpipe parts in two",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The arch of the aorta, just above the heart",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The thymus, a gland behind the breastbone",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The stomach",
+      "g": "a",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The liver",
+      "g": "a",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The gallbladder",
+      "g": "a",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The spleen",
+      "g": "a",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Most of the small intestine",
+      "g": "a",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The part of the large intestine that crosses from right to left",
+      "g": "a",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The urinary bladder when it is empty",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The rectum, the last part of the bowel",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A uterus, in bodies that have one",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "An ovary, in bodies that have one",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A prostate, in bodies that have one",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The glands behind the bladder that add fluid to semen, in bodies that have them",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The frontal lobe of the brain, behind the forehead",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The midbrain, a short piece between larger parts of the brain",
+      "g": "c",
+      "e": {
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Most of the esophagus, the tube from throat to stomach",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The branch of the windpipe that leads to the left lung",
+      "g": "t",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The jejunum, the middle part of the small intestine",
+      "g": "a",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "p": "mixes-up-the-rooms"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A uterine tube, in bodies that have one",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-the-rooms",
+       "t": "mixes-up-the-rooms",
+       "a": "mixes-up-the-rooms"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-was-it-cut",
+   "can": "plane",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plane",
+    "groups": {
+     "s": "sagittal plane",
+     "f": "frontal plane",
+     "t": "transverse plane"
+    },
+    "items": [
+     {
+      "t": "One piece has the left ear, the other the right ear.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The cut goes down the middle of the nose, and each piece has one eye.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Each piece has one arm and one leg.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The cut runs from head to foot, a little left of the navel.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "On the cut face you see a profile, like a head on a coin.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The left hip is on one piece, the navel and the right hip on the other.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The right eye is on one piece, the left eye on the other.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The left lung is in one piece, the right lung in the other.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "One piece has the face, the other the back of the head.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "One piece has the toes, the other the heels.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "One piece has the breastbone, the other the shoulder blades.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The cut runs through both ears and both shoulders, from top to bottom.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "One piece has the navel, the other the spine.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "On the cut face you see both lungs side by side, as in a chest picture from the front.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "One piece has both kneecaps, the other the backs of both knees.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The palms are on one piece, the backs of the hands on the other, in the agreed posture.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "One piece has the head, the other the feet.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The cut is level, just above the navel.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "One piece has both shoulders, the other both knees.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "On the cut face you see an oval with the spine at one end.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The cut face is level, like a tabletop.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The heart is in one piece, the bladder in the other.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "One piece has both eyes, the other the mouth.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The cut goes through both thighs at the same height.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "One piece has the left knee, the other the right knee.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The cut runs from head to foot, between the left eye and the nose.",
+      "g": "s",
+      "e": {
+       "f": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "One piece has the chest, the other the back.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The cut runs from head to foot, just in front of both ears.",
+      "g": "f",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "t": "mixes-up-the-planes"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "One piece has both elbows, the other both ankles.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The cut parts the chest from the belly.",
+      "g": "t",
+      "e": {
+       "s": "mixes-up-the-planes",
+       "f": "mixes-up-the-planes"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-cross",
+   "can": "draw",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "on the front of the right forearm, nearer to the wrist",
+      "f": "right arm, anterior, distal to the elbow, proximal to the wrist"
+     },
+     {
+      "x": "on the back, just to the right of the spine, at the height of the shoulder blades",
+      "f": "trunk, right side, posterior, lateral to the spine, superior to the lower back"
+     },
+     {
+      "x": "on the left side of the forehead",
+      "f": "head, left side, anterior, superior to the eye, lateral to the midline"
+     },
+     {
+      "x": "on the outer side of the left lower leg, just below the knee",
+      "f": "left leg, lateral, distal to the knee, proximal to the ankle"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "draw a simple figure like a gingerbread person, once from the front and once from the back; it stands, palms forward; put a cross {x}",
+   "ask": "write under it a description that uses at least three direction words | one good description: {f} | remember: left and right are those of the figure | give the description, without the drawing, to a partner who puts the cross on an empty figure; alone: lay the drawing away and do it yourself an hour later | lay the two drawings side by side: how far apart are the crosses? which word was missing?",
+   "watch": [
+    {
+     "see": "the cross is on the wrong side",
+     "means": "the figure’s left was mixed up with yours",
+     "next": "write L and R on the hands of the figure"
+    },
+    {
+     "see": "the cross is on the right limb but too high",
+     "means": "proximal and distal need a starting point",
+     "next": "add: about how far from the elbow or the knee"
+    },
+    {
+     "see": "the description is long and still not clear",
+     "means": "more words do not help if the starting point is missing",
+     "next": "begin with the part, then the side, then the direction"
+    }
+   ],
+   "safety": "only the drawn figure is described, nobody’s own body"
+  },
+  {
+   "id": "the-map-does-not-turn",
+   "can": "pos",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "on its back",
+      "a": "anterior",
+      "u": "the ceiling"
+     },
+     {
+      "p": "on its front",
+      "a": "posterior",
+      "u": "the ceiling"
+     },
+     {
+      "p": "on its left side",
+      "a": "the right side",
+      "u": "the ceiling"
+     },
+     {
+      "p": "upside down on its hands",
+      "a": "inferior",
+      "u": "the ceiling"
+     }
+    ]
+   },
+   "materials": "paper, pencil, scissors or a careful tear",
+   "setup": "draw and cut out a paper figure; write superior, inferior, anterior and posterior on it (back and front of the paper), and R and L on its right and left side; now place it {p}",
+   "ask": "which of your words points to {u} now? ({a}) | ask: did any word on the figure change? | write a sentence about two parts of the figure that is true in every position | write one with up or down in it that is true only in one position | explain in two sentences what the agreed posture is good for; the arrow for north on a map may help you",
+   "watch": [
+    {
+     "see": "you want to write a new word on it",
+     "means": "in daily life up means toward the ceiling",
+     "next": "the words are written on the figure, not on the room"
+    },
+    {
+     "see": "you say: then people have to stand like that",
+     "means": "nobody has to; it is only agreed for speaking",
+     "next": "think of a map: the land does not turn when you turn the page"
+    },
+    {
+     "see": "front and back got mixed up with top and bottom",
+     "means": "superior is toward the head, anterior toward the face side",
+     "next": "draw a nose on the front"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "kidneys and pancreas": "they lie behind the lining of the abdominal cavity; books sort them in different ways, so they are not asked",
+  "oblique plane, mediastinum, regions and quadrants": "left for the next topic",
+  "your own body": "never needed: everything is shown on a drawn figure"
+ },
+ "sources": [
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology (opened)",
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system (midbrain, opened 2026-12-25)",
+  "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines (jejunum, opened 2026-12-25)",
+  "all direction questions checked against a model with coordinates"
+ ],
+ "lines": {
+  "dirs.i1": "which word fits: the back of the head is … to a hip joint?",
+  "dirs.i1.why": "Superior means toward the head. From the head down, the back of the head comes before a hip joint.",
+  "dirs.i2": "which word fits: the navel is … to the nape of the neck?",
+  "dirs.i2.why": "Inferior means toward the feet. From the head down, the nape of the neck comes first and the navel later.",
+  "dirs.i3": "which word fits: the breastbone is … to the back of the head?",
+  "dirs.i3.why": "Anterior means toward the front. The breastbone lies at the front, the back of the head at the back.",
+  "dirs.i4": "which word fits: a shoulder blade is … to an eye?",
+  "dirs.i4.why": "Posterior means toward the back. A shoulder blade lies at the back, an eye at the front.",
+  "dirs.i5": "which word fits: the middle of the mouth is … to an ear?",
+  "dirs.i5.why": "Medial means toward the midline. The middle of the mouth lies on the midline, an ear at the side of the head.",
+  "dirs.i6": "which word fits: a shoulder joint is … to the middle of the mouth?",
+  "dirs.i6.why": "Lateral means away from the midline. A shoulder joint lies far out at the side, the middle of the mouth on the midline.",
+  "dirs.i7": "which word fits: a shoulder joint is … to the lower spine?",
+  "dirs.i7.why": "Superior means toward the head. From the head down, a shoulder joint comes before the lower spine.",
+  "dirs.i8": "which word fits: the nape of the neck is … to an eye?",
+  "dirs.i8.why": "Inferior means toward the feet. From the head down, an eye comes first and the nape of the neck later.",
+  "dirs.i9": "which word fits: the navel is … to a shoulder blade?",
+  "dirs.i9.why": "Anterior means toward the front. The navel lies at the front, a shoulder blade at the back.",
+  "dirs.i10": "which word fits: a shoulder joint is … to the tip of the nose?",
+  "dirs.i10.why": "Posterior means toward the back. A shoulder joint lies halfway between front and back, the tip of the nose at the front.",
+  "dirs.i11": "which word fits: the breastbone is … to a shoulder blade?",
+  "dirs.i11.why": "Medial means toward the midline. The breastbone lies on the midline, a shoulder blade on the side of the back.",
+  "dirs.i12": "which word fits: a shoulder joint is … to an ear?",
+  "dirs.i12.why": "Lateral means away from the midline. A shoulder joint lies far out at the side, an ear at the side of the head.",
+  "dirs.i13": "which word fits: an ear is … to a hip joint?",
+  "dirs.i13.why": "Superior means toward the head. From the head down, an ear comes before a hip joint.",
+  "dirs.i14": "which word fits: the breastbone is … to the crown of the head?",
+  "dirs.i14.why": "Inferior means toward the feet. From the head down, the crown of the head comes first and the breastbone later.",
+  "dirs.i15": "which word fits: the middle of the mouth is … to the lower spine?",
+  "dirs.i15.why": "Anterior means toward the front. The middle of the mouth lies at the front, the lower spine at the back.",
+  "dirs.i16": "which word fits: the back of the head is … to the middle of the mouth?",
+  "dirs.i16.why": "Posterior means toward the back. The back of the head lies at the back, the middle of the mouth at the front.",
+  "dirs.i17": "which word fits: the crown of the head is … to an ear?",
+  "dirs.i17.why": "Medial means toward the midline. The crown of the head lies on the midline, an ear at the side of the head.",
+  "dirs.i18": "which word fits: a shoulder blade is … to the middle of the forehead?",
+  "dirs.i18.why": "Lateral means away from the midline. A shoulder blade lies on the side of the back, the middle of the forehead on the midline.",
+  "dirs.i19": "which word fits: the crown of the head is … to a hip joint?",
+  "dirs.i19.why": "Superior means toward the head. From the head down, the crown of the head comes before a hip joint.",
+  "dirs.i20": "which word fits: a hip joint is … to the tip of the nose?",
+  "dirs.i20.why": "Inferior means toward the feet. From the head down, the tip of the nose comes first and a hip joint later.",
+  "dirs.i21": "which word fits: the tip of the nose is … to the crown of the head?",
+  "dirs.i21.why": "Anterior means toward the front. The tip of the nose lies at the front, the crown of the head halfway between front and back.",
+  "dirs.i22": "which word fits: the nape of the neck is … to the tip of the nose?",
+  "dirs.i22.why": "Posterior means toward the back. The nape of the neck lies at the back, the tip of the nose at the front.",
+  "dirs.i23": "which word fits, along the same limb: the wrist is … to the elbow?",
+  "dirs.i23.why": "Distal means farther from the trunk. Along the limb the row is: the shoulder, the elbow, the wrist, the fingertips.",
+  "dirs.i24": "which word fits, along the same limb: the elbow is … to the fingertips?",
+  "dirs.i24.why": "Proximal means nearer to the trunk. Along the limb the row is: the shoulder, the elbow, the wrist, the fingertips.",
+  "dirs.i25": "which word fits, along the same limb: the knee is … to the ankle?",
+  "dirs.i25.why": "Proximal means nearer to the trunk. Along the limb the row is: the hip, the knee, the ankle, the tips of the toes.",
+  "dirs.i26": "which word fits, along the same limb: the tips of the toes are … to the knee?",
+  "dirs.i26.why": "Distal means farther from the trunk. Along the limb the row is: the hip, the knee, the ankle, the tips of the toes.",
+  "dirs.i27": "which word fits, along the same limb: the shoulder is … to the elbow?",
+  "dirs.i27.why": "Proximal means nearer to the trunk. Along the limb the row is: the shoulder, the elbow, the wrist, the fingertips.",
+  "dirs.i28": "which word fits, along the same limb: the ankle is … to the hip?",
+  "dirs.i28.why": "Distal means farther from the trunk. Along the limb the row is: the hip, the knee, the ankle, the tips of the toes.",
+  "dirs.i29": "which word fits: the skin of the chest is … to the ribs?",
+  "dirs.i29.why": "Superficial means nearer to the surface. The skin covers the ribs.",
+  "dirs.i30": "which word fits: the heart is … to the ribs?",
+  "dirs.i30.why": "Deep means farther from the surface. The ribs lie in front of the heart, nearer to the surface.",
+  "dirs.i31": "which word fits: the bone of the thigh is … to the muscles of the thigh?",
+  "dirs.i31.why": "Deep means farther from the surface. The muscles lie around the bone.",
+  "dirs.i32": "which word fits: the skull is … to the brain?",
+  "dirs.i32.why": "Superficial means nearer to the surface. The skull encloses the brain.",
+  "part.i1": "superior: which of these lies superior to a shoulder joint?",
+  "part.i1.why": "Superior means toward the head. From the head down, the middle of the mouth comes before a shoulder joint.",
+  "part.i2": "inferior: which of these lies inferior to the lower spine?",
+  "part.i2.why": "Inferior means toward the feet. From the head down, the lower spine comes first and a hip joint later.",
+  "part.i3": "anterior: which of these lies anterior to an ear?",
+  "part.i3.why": "Anterior means toward the front. An eye lies at the front, an ear halfway between front and back.",
+  "part.i4": "posterior: which of these lies posterior to a shoulder joint?",
+  "part.i4.why": "Posterior means toward the back. The back of the head lies at the back, a shoulder joint halfway between front and back.",
+  "part.i5": "medial: which of these lies medial to an ear?",
+  "part.i5.why": "Medial means toward the midline. The breastbone lies on the midline, an ear at the side of the head.",
+  "part.i6": "lateral: which of these lies lateral to a shoulder blade?",
+  "part.i6.why": "Lateral means away from the midline. A shoulder joint lies far out at the side, a shoulder blade on the side of the back.",
+  "part.i7": "superior: which of these lies superior to an ear?",
+  "part.i7.why": "Superior means toward the head. From the head down, the middle of the forehead comes before an ear.",
+  "part.i8": "inferior: which of these lies inferior to the chin?",
+  "part.i8.why": "Inferior means toward the feet. From the head down, the chin comes first and a shoulder blade later.",
+  "part.i9": "anterior: which of these lies anterior to the crown of the head?",
+  "part.i9.why": "Anterior means toward the front. The tip of the nose lies at the front, the crown of the head halfway between front and back.",
+  "part.i10": "posterior: which of these lies posterior to the crown of the head?",
+  "part.i10.why": "Posterior means toward the back. The nape of the neck lies at the back, the crown of the head halfway between front and back.",
+  "part.i11": "lateral: which of these lies lateral to a hip joint?",
+  "part.i11.why": "Lateral means away from the midline. A shoulder joint lies far out at the side, a hip joint out at the side.",
+  "part.i12": "superior: which of these lies superior to the middle of the mouth?",
+  "part.i12.why": "Superior means toward the head. From the head down, an ear comes before the middle of the mouth.",
+  "part.i13": "inferior: which of these lies inferior to an eye?",
+  "part.i13.why": "Inferior means toward the feet. From the head down, an eye comes first and the lower spine later.",
+  "part.i14": "anterior: which of these lies anterior to a hip joint?",
+  "part.i14.why": "Anterior means toward the front. The navel lies at the front, a hip joint halfway between front and back.",
+  "part.i15": "posterior: which of these lies posterior to a hip joint?",
+  "part.i15.why": "Posterior means toward the back. The nape of the neck lies at the back, a hip joint halfway between front and back.",
+  "part.i16": "superior: which of these lies superior to the breastbone?",
+  "part.i16.why": "Superior means toward the head. From the head down, the chin comes before the breastbone.",
+  "part.i17": "inferior: which of these lies inferior to the middle of the mouth?",
+  "part.i17.why": "Inferior means toward the feet. From the head down, the middle of the mouth comes first and the chin later.",
+  "part.i18": "anterior: which of these lies anterior to a shoulder joint?",
+  "part.i18.why": "Anterior means toward the front. The tip of the nose lies at the front, a shoulder joint halfway between front and back.",
+  "part.i19": "which part of this arm is most distal?",
+  "part.i19.why": "Distal means farther from the trunk. The word works for a limb of any length.",
+  "part.i20": "what lies proximal to the elbow?",
+  "part.i20.why": "Proximal means nearer to the trunk, along the same limb.",
+  "part.i21": "how do you say: a mark near its foot end?",
+  "part.i21.why": "The words can be used for the artificial leg too: distal is the end farther from the trunk.",
+  "part.i22": "on which side of the picture is its right hand?",
+  "part.i22.why": "It faces you as a person across the table does.",
+  "part.i23": "on which side of the picture is its right hand?",
+  "part.i23.why": "You look the same way as the figure does, so the sides agree.",
+  "part.i24": "where is anterior now?",
+  "part.i24.why": "Anterior stays the front of the body. It happens to face the ceiling.",
+  "part.i25": "is its nose still superior to its chin?",
+  "part.i25.why": "The words belong to the agreed standing posture and not to the bed.",
+  "part.i26": "which word fits: its feet are … to its knees?",
+  "part.i26.why": "In the agreed posture the feet are below the knees. A handstand changes nothing in the words.",
+  "part.i27": "which word fits: its head is … to its chest?",
+  "part.i27.why": "Sitting or standing: superior is toward the head.",
+  "part.i28": "why do vets like other words, such as “toward the tail”?",
+  "part.i28.why": "Superior and inferior were chosen for bodies that stand upright. For animals one says cranial (toward the head) and caudal (toward the tail).",
+  "part.i29": "why is it not exact enough?",
+  "part.i29.why": "Better: front of the right thigh, 5 centimeters proximal to the knee.",
+  "part.i30": "which word fits: its right hip is … to its navel?",
+  "part.i30.why": "The hip points to the ceiling, but in the agreed posture it lies to the side of the navel.",
+  "room": "in which cavity of the body does this lie?",
+  "room.c": "The skull encloses this space. The brain and its parts lie in it.",
+  "room.t": "It lies in the chest, above the diaphragm.",
+  "room.a": "It lies below the diaphragm and above the basin of the hip bones.",
+  "room.p": "It lies lowest, in the basin of the hip bones.",
+  "room.r1": "All parts of the brain lie in the skull.",
+  "room.r2": "It is a part of the brain, low at the back.",
+  "room.r3": "It hangs from the underside of the brain.",
+  "room.r4": "It lies deep inside the brain.",
+  "room.r5": "It is a small part of the brain.",
+  "room.r6": "The skull protects them.",
+  "room.r7": "It lies between the lungs.",
+  "room.r8": "The lungs fill most of this space.",
+  "room.r9": "The ribs surround it.",
+  "room.r10": "The two branches lead to the lungs.",
+  "room.r11": "The great artery begins at the heart.",
+  "room.r12": "Behind the breastbone means: in the chest.",
+  "room.r13": "It lies just under the diaphragm.",
+  "room.r14": "It lies under the diaphragm, mostly on the right.",
+  "room.r15": "It lies on the underside of the liver.",
+  "room.r16": "It lies on the left, beside the stomach.",
+  "room.r17": "Its loops fill the middle of the belly.",
+  "room.r18": "It crosses below the stomach.",
+  "room.r19": "It lies behind the front of the hip bones.",
+  "room.r20": "It lies in front of the lowest part of the spine.",
+  "room.r21": "It lies between bladder and rectum.",
+  "room.r22": "It lies at the side, low in the basin.",
+  "room.r23": "It lies just below the bladder.",
+  "room.r24": "They lie between bladder and rectum.",
+  "plane": "a clay figure stands upright and is cut once, straight; along which plane?",
+  "plane.s": "It parts left from right.",
+  "plane.f": "It parts front from back. Its other name is coronal plane.",
+  "plane.t": "It parts upper from lower.",
+  "plane.r1": "The cut runs between the ears.",
+  "plane.r2": "Exactly in the middle it is called midsagittal.",
+  "plane.r3": "Left and right have been parted.",
+  "plane.r4": "It need not go through the middle.",
+  "plane.r5": "A side view shows up when left is parted from right.",
+  "plane.r6": "The cut lies between middle and left side.",
+  "plane.r7": "The eyes lie side by side.",
+  "plane.r8": "The lungs lie side by side.",
+  "plane.r9": "The front has been taken from the back.",
+  "plane.r10": "Toes lie in front, heels behind.",
+  "plane.r11": "Breastbone in front, shoulder blades behind.",
+  "plane.r12": "Ears and shoulders stay in the cut. Face and back part.",
+  "plane.r13": "The spine lies behind the navel.",
+  "plane.r14": "A front view shows up when front is parted from back.",
+  "plane.r15": "Kneecaps lie in front.",
+  "plane.r16": "The palms face forward.",
+  "plane.r17": "Upper has been parted from lower.",
+  "plane.r18": "A level cut through a standing figure.",
+  "plane.r19": "Shoulders above, knees below.",
+  "plane.r20": "This is how a slice of the trunk looks from above or below.",
+  "plane.r21": "A level cut parts upper from lower.",
+  "plane.r22": "The heart lies far above the bladder.",
+  "plane.r23": "The eyes lie above the mouth.",
+  "plane.r24": "Two round faces appear.",
+  "plane.r25": "The knees lie side by side.",
+  "plane.r26": "What lies left of the cut is parted from what lies right of it.",
+  "plane.r27": "The chest is in front, the back behind.",
+  "plane.r28": "The face comes off in front, the ears stay behind.",
+  "plane.r29": "Elbows above, ankles below.",
+  "plane.r30": "The chest lies above the belly.",
+  "room.r25": "It is a part of the brain.",
+  "room.r26": "It is a part of the brain.",
+  "room.r27": "It runs down behind the heart.",
+  "room.r28": "It lies beside the heart and ends in the lung.",
+  "room.r29": "A fold of tissue holds it to the back wall of the belly.",
+  "room.r30": "It leads from the ovary to the uterus."
+ }
+}

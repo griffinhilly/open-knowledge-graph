@@ -1,0 +1,922 @@
+{
+ "topic": "art-history-iconography",
+ "learner": "self",
+ "understand": {
+  "steps": "three steps, named by Erwin Panofsky: describe (what is there), identify (what it means by custom), interpret (what it tells about its time)",
+  "names": "iconography is the second step, iconology the third; many writers today use one word for both",
+  "order": "do them in order, so that others can check you",
+  "over": "not everything is a sign: ask for support from texts, similar pictures and the place",
+  "group": "a sign has the meaning that its own group gave it",
+  "limits": "critics say that the method looks too little at form and fits some traditions better than others",
+  "twin": "this page: the method and its limits; who is who in the images of living faiths is on religious-iconography-in-art-history"
+ },
+ "can": {
+  "step": {
+   "claim": "recognize",
+   "does": "says to which step a sentence belongs"
+  },
+  "test": {
+   "claim": "explain",
+   "does": "finds the missing support, the skipped step or the wrong transfer"
+  },
+  "three": {
+   "claim": "transfer",
+   "does": "reads an everyday object in three steps"
+  },
+  "argue": {
+   "claim": "produce",
+   "does": "argues for and against a hidden meaning"
+  }
+ },
+ "errors": {
+  "see": {
+   "looks": "stays with what the eye sees",
+   "suggests": "may think that a description needs no knowledge at all",
+   "next": "ask: would a visitor from another planet know this?"
+  },
+  "mean": {
+   "looks": "takes it for the meaning by custom",
+   "suggests": "may call every meaning a symbol",
+   "next": "ask: could it stand in a list of signs?"
+  },
+  "time": {
+   "looks": "takes it for a statement about a whole time",
+   "suggests": "may feel that a big word makes a deep reading",
+   "next": "ask: does it speak of one sign or of the people who used it?"
+  },
+  "over": {
+   "looks": "reads a meaning into a detail without support",
+   "suggests": "may think that everything in an old picture is a code",
+   "next": "ask: which text or other picture supports it?"
+  },
+  "under": {
+   "looks": "throws out a well-supported meaning",
+   "suggests": "may trust only what can be seen",
+   "next": "ask what people of that time would have said"
+  },
+  "skip": {
+   "looks": "jumps over a step",
+   "suggests": "may have the end in mind already",
+   "next": "do the three steps in order, aloud"
+  },
+  "transfer": {
+   "looks": "carries a meaning into another place or time",
+   "suggests": "may think that signs travel unchanged",
+   "next": "ask when and where the work was made"
+  }
+ },
+ "tasks": [
+  {
+   "id": "see-know-ask",
+   "can": "step",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "step",
+    "groups": {
+     "s": "describe: what is there to be seen",
+     "k": "identify: what it means by custom",
+     "t": "interpret: what it tells about its time"
+    },
+    "items": [
+     {
+      "t": "A woman holds a wheel with spikes.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Thirteen people sit on one side of a long table.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A small dog stands between the couple and looks at us.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "One candle burns in the lamp, although it is day.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "The mirror on the wall is round and bulges outward.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "On a coin a bird spreads its wings and holds twigs.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A man lifts his hat off his head and looks toward you.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A white flower stands in a small jug on the floor between an angel and a girl.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The left side of the room is much darker than the right side near the window.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Two hands, one with a ring, shake in front of a dark flag with small stars.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A small child sits on the lap of a woman in blue.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The clock on the poster shows five minutes to twelve.",
+      "g": "s",
+      "e": {
+       "k": "mean",
+       "t": "time"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The man with the keys is Saint Peter.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Thirteen at a table, bread and wine: this is the Last Supper.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The lily stands for the purity of Mary.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Lifting the hat for a moment is a greeting among people who know each other.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The skull reminds the viewer of death.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The bird with the twigs stands for the United States.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "On a poster, five to twelve means that there is hardly any time left.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The dove above the girl is the Holy Spirit.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The scales in her hand and the cloth over her eyes show that she is Justice.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The red cross on white says: here the wounded are helped, do not attack.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The laurel wreath means that he has won.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The old man with the scythe is Time.",
+      "g": "k",
+      "e": {
+       "s": "see",
+       "t": "time"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "So many skulls were painted because rich people were asked to think of their end.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The merchant is painted as large as a prince: the cities have a new pride.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "With a god beside him, the ruler on the coin wants to end all doubts.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The makers of the poster trusted fear more than numbers.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "For this family in church clothes, faith and rank belonged together.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "With Justice on its market, the city says: we have our own courts.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "Saints wear the clothes of the day: the holy was felt to be near.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "The hero of the film is always alone; this fits a time that admires single persons.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w32"
+     },
+     {
+      "t": "With his own land in the middle, the maker of the map shows his view of the world.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w33"
+     },
+     {
+      "t": "Only boys do experiments in this book of 1950: little was expected of girls.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w34"
+     },
+     {
+      "t": "Hats came off lower for the rich, so ranks were felt sharply.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w35"
+     },
+     {
+      "t": "After the plague, more people paid for pictures of helpers against illness.",
+      "g": "t",
+      "e": {
+       "s": "see",
+       "k": "mean"
+      },
+      "w": "w36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-picture-say-that",
+   "can": "test",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "test",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“There is a dog in the portrait. So the couple was faithful.”",
+      "a": "a reason to read it as a sign",
+      "no": {
+       "a second dog on the other side of the couple": "over",
+       "the exact name of the breed": "under"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Old paintings are codes. Every object means something.”",
+      "a": "a chair to sit on",
+      "no": {
+       "a skull on a pile of books": "under",
+       "keys in the hand of a saint": "under"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“Pictures mean nothing. Keys are just keys.”",
+      "a": "Many old men with keys are labeled Peter.",
+      "no": {
+       "Real keys were made of iron.": "under",
+       "Some old men in pictures have no keys.": "skip"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A reading says: “The green dress stands for hope.”",
+      "a": "a text from that town that says so",
+      "no": {
+       "a green dress in the window of a modern shop": "transfer",
+       "your own feeling about green": "over"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A lotus appears in a painting from Japan. A book on French flowers says: lotus means laziness.",
+      "a": "It belongs to another tradition.",
+      "no": {
+       "It is about flowers and not about art.": "under",
+       "It is not old enough to be true.": "over"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A student begins: “This picture is about fear of war.”",
+      "a": "saying what can be seen in it",
+      "no": {
+       "reading the life of the painter": "skip",
+       "asking who owns the picture today": "skip"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Describe first: “A man in dark clothes raises his right hand.” Somebody writes: “A man takes an oath.”",
+      "a": "The second one has skipped a step.",
+      "no": {
+       "The second one looked longer.": "skip",
+       "The first one has made a mistake.": "under"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two scholars read the same mirror in different ways. Both know the painting well.",
+      "a": "More than one reading is possible.",
+      "no": {
+       "One of them must be lying about the mirror.": "under",
+       "All readings of it are equally good.": "over"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“Jan van Eyck was here 1434” is written on the wall in a painting. In 1934 a scholar read this as the signature of a witness to a wedding.",
+      "a": "The couple usually named married only in 1447.",
+      "no": {
+       "The writing is hard to read from far away.": "under",
+       "Painters never wrote on their pictures.": "transfer"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "One lit candle in daylight. A scholar says: “The eye of God.” Another says: “A custom at weddings.”",
+      "a": "“The candle may be a sign.”",
+      "no": {
+       "“The candle is certainly the eye of God.”": "over",
+       "“The candle was forgotten by the servant.”": "over"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A man lifts his hat to you in the street. A visitor from a land without this custom sees it.",
+      "a": "that he raised his hat",
+      "no": {
+       "that he is greeting": "skip",
+       "that he is a polite person": "skip"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You learn: people there lift hats only to those of higher rank.",
+      "a": "What does it tell about ranks?",
+      "no": {
+       "Which hand does he use to lift the hat?": "skip",
+       "Is it a hat, a cap or a helmet?": "skip"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A woman holds scales, a sword and wears a blindfold.",
+      "a": "Justice, by three signs",
+      "no": {
+       "a shopkeeper who sells swords": "under",
+       "a game of hide and seek": "under"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In a painting, the king's shoes are red.",
+      "a": "if a rule kept shoes of this color for kings",
+      "no": {
+       "if red happens to be your favorite color": "over",
+       "if the shoes look comfortable": "skip"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A painter used the only blue in the workshop. Later a writer finds a deep meaning in this blue.",
+      "a": "which colors could be had",
+      "no": {
+       "how deep the sea is near that town": "over",
+       "whether blue is a cold color": "transfer"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "An altar painting shows the family of the buyer, small, kneeling at the side.",
+      "a": "These are the people who paid.",
+      "no": {
+       "They were very short people.": "under",
+       "They came too late for the painting.": "over"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "An emoji shows two hands pressed together. Some use it for thanks, some for prayer, some for a high five.",
+      "a": "The users of a sign make its meaning.",
+      "no": {
+       "One of the groups is wrong.": "transfer",
+       "Emojis have no meaning at all.": "under"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A poster from 1917 shows a man who points at you: “I want you!”",
+      "a": "It treats joining the army as your personal duty.",
+      "no": {
+       "The man has a white beard.": "skip",
+       "The man is Uncle Sam.": "skip"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A stamp shows a dove with a branch.",
+      "a": "It stands for peace.",
+      "no": {
+       "A bird carries a twig.": "skip",
+       "The state wanted to look peaceful after a war.": "skip"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A family photograph shows everybody in black.",
+      "a": "what black meant for them",
+      "no": {
+       "how expensive the camera was": "over",
+       "whether black suits the people": "over"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A scholar says: “The artist did not know that he showed the pride of his city.”",
+      "a": "Yes, a picture can show habits nobody notices.",
+      "no": {
+       "No, only what the artist planned counts.": "under",
+       "Yes, and it needs no proof at all.": "over"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A reading rests on one single picture. Another rests on forty pictures and two letters.",
+      "a": "the second, since chance is less likely",
+      "no": {
+       "the first, since it is simpler": "over",
+       "neither, since pictures cannot be read": "under"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Apple means sin.” You see an apple in a bowl of fruit in a kitchen scene.",
+      "a": "a snake or Adam and Eve nearby",
+      "no": {
+       "an apple tree behind the house": "over",
+       "a second bowl with pears": "over"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A student uses the meaning of a Christian lily for a lily on an Aztec stone.",
+      "a": "a meaning carried into another culture",
+      "no": {
+       "too much time spent on looking": "skip",
+       "a wrong count of the flowers": "skip"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A page has a list: owl, wisdom. In a Dutch painting an owl sits beside a drunken man.",
+      "a": "look at other owls there",
+      "no": {
+       "write wisdom beside the man": "transfer",
+       "leave the owl out of your text": "under"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Somebody writes: “The painter was sad, since the sky is gray.”",
+      "a": "A gray sky can have other reasons.",
+      "no": {
+       "The sky is not gray enough.": "over",
+       "Sad people never paint.": "under"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Three sentences: 1 A lamb carries a flag. 2 The lamb is Jesus. 3 The town put it on its seal to stand under his protection.",
+      "a": "see, know, ask",
+      "no": {
+       "ask, know, see": "skip",
+       "know, see, ask": "skip"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A guide in a museum tells a thrilling secret about a painting.",
+      "a": "“How do we know that?”",
+      "no": {
+       "“Can you tell another one?”": "over",
+       "“Why did they keep it secret?”": "over"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "An X-ray shows that the dog was added at the very end.",
+      "a": "The dog was not part of the first plan.",
+      "no": {
+       "It proves that the dog means nothing.": "under",
+       "It proves that the dog means everything.": "over"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You find no source for a meaning that you like very much.",
+      "a": "“It reminds me of ...”",
+      "no": {
+       "“It was meant as ...”": "over",
+       "“Everybody knew that ...”": "over"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "three-steps-with-things-at-hand",
+   "can": "three",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "a coin or a banknote",
+      "q": "why did the state want this picture in everybody's pocket?"
+     },
+     {
+      "o": "the picture on a food package",
+      "q": "what does it promise that the food cannot give?"
+     },
+     {
+      "o": "the cover of a book or a game",
+      "q": "for whom was it made, and how can you tell?"
+     },
+     {
+      "o": "a traffic sign or the sign on a door",
+      "q": "what does it expect from the people who pass?"
+     }
+    ]
+   },
+   "materials": "the object, paper and pencil",
+   "setup": "look at {o}",
+   "ask": "step 1: write five sentences about what is there, with no meaning in them | step 2: which of these things are signs that you have learned? say what each one means and to whom | step 3: {q} | mark one detail that is probably only a detail | give a partner your first step; can they draw it? alone: draw it from your words",
+   "watch": [
+    {
+     "see": "step one holds words like holy, happy or powerful",
+     "means": "these are already readings",
+     "next": "replace each by what you see: a ring of light, raised corners of the mouth"
+    },
+    {
+     "see": "step three only repeats step two",
+     "means": "it needs a question about people",
+     "next": "begin with: they chose this because"
+    },
+    {
+     "see": "no detail is left without a meaning",
+     "means": "that is reading too much",
+     "next": "look for something that is there for beauty, use or space"
+    }
+   ],
+   "safety": "keep names, numbers and addresses on letters and cards out of what you write"
+  },
+  {
+   "id": "the-sceptic-and-the-reader",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "a small dog stands between a couple in a portrait of 1434",
+      "r": "dogs lie at the feet of couples on tombs and stand for loyalty",
+      "s": "rich people had small dogs, and one may simply have been painted"
+     },
+     {
+      "d": "an orange lies on the window sill in a northern city in 1434",
+      "r": "it recalls the fruit of paradise",
+      "s": "oranges were costly there and show wealth"
+     },
+     {
+      "d": "a lute with one broken string lies among books in a portrait of 1533",
+      "r": "it stands for a quarrel, in the years when the church split",
+      "s": "strings do break, and a painter likes to show how well he can paint one"
+     },
+     {
+      "d": "a map hangs on the wall behind a woman who reads a letter",
+      "r": "it stands for somebody who is far away",
+      "s": "many houses in that town had maps on the wall"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or two chairs",
+   "setup": "the detail: {d}",
+   "ask": "play the reader: {r} | play the sceptic: {s} | let each speak for one minute; alone: change the chair | write down for each side which find would help it: a letter, a list of the things in the house, similar pictures | write one sentence for a museum label that both could sign",
+   "watch": [
+    {
+     "see": "one side sounds foolish",
+     "means": "then it did not get its best reason",
+     "next": "give it one more fact"
+    },
+    {
+     "see": "says that nobody can know anything",
+     "means": "some readings are better supported than others",
+     "next": "name the find that would settle it"
+    },
+    {
+     "see": "the label takes one side",
+     "means": "a label may lean, if it says so",
+     "next": "add may, or according to"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "attributes of saints and gods": "religious-iconography-in-art-history",
+  "what the Arnolfini Portrait really means": "open; only what follows from a given fact is scored",
+  "Freudian and other later methods": "too far for this age",
+  "style and brushwork": "art-history-style-and-period"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Iconology",
+  "https://en.wikipedia.org/wiki/Iconography",
+  "https://en.wikipedia.org/wiki/Arnolfini_Portrait",
+  "https://en.wikipedia.org/wiki/The_Ambassadors_(Holbein)",
+  "https://journals.lub.lu.se/ico/article/download/27022/23620/71549 (search summary only: the example of the lifted hat)",
+  "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+  "from memory, please check: red cross sign agreed in 1864; Uncle Sam poster of 1917; dove with branch from the story of Noah; owl as a sign of foolishness in Dutch sayings; lotus and laziness is an invented entry of an invented book; school book of 1950 and plague sentences are examples of the kind of claim; man in the double portrait wears a dark fur-lined coat"
+ ],
+ "lines": {
+  "step": "which step of reading a picture is this?",
+  "step.s": "No knowledge of signs is needed, only of everyday things.",
+  "step.k": "You must have learned the sign or the story.",
+  "step.t": "It asks why these people wanted this picture.",
+  "step.w1": "Woman, wheel and spikes are named, nothing more.",
+  "step.w2": "You can count them without knowing who they are.",
+  "step.w3": "It says what the dog does, not what it stands for.",
+  "step.w4": "Both facts are in the picture. What they mean comes later.",
+  "step.w5": "Shape and place can be seen.",
+  "step.w6": "The kind of thing is named, not the state it speaks for.",
+  "step.w7": "A movement is described. That it is a greeting is the next step.",
+  "step.w8": "Flower, jug and place are named.",
+  "step.w9": "Light and dark can be seen by anybody.",
+  "step.w10": "The hands and the flag are there. Who agrees with whom is not said.",
+  "step.w11": "Mary and Jesus are not named yet.",
+  "step.w12": "It is only the time on the clock so far.",
+  "step.w13": "Keys as the sign of Peter have to be learned.",
+  "step.w14": "You need the story to name the scene.",
+  "step.w15": "It is an agreed sign in Christian painting.",
+  "step.w16": "The custom comes from one part of the world and has to be known.",
+  "step.w17": "In European pictures of the 1600s this was common knowledge.",
+  "step.w18": "The eagle is the sign on its coat of arms.",
+  "step.w19": "It is a saying, not a clock reading.",
+  "step.w20": "The sign goes back to a story in the Gospels.",
+  "step.w21": "A person who stands for an idea has fixed signs.",
+  "step.w22": "The sign was agreed on in 1864.",
+  "step.w23": "The wreath was a prize in ancient Greece.",
+  "step.w24": "The figure and its tool belong together by custom.",
+  "step.w25": "It links many pictures with a worry of their owners.",
+  "step.w26": "The size is read as a sign of a change in society.",
+  "step.w27": "It asks what the coin was meant to do to people.",
+  "step.w28": "It speaks about the beliefs of those who made the poster.",
+  "step.w29": "It explains the choice by the values of the family.",
+  "step.w30": "It asks why the city wanted this figure there.",
+  "step.w31": "It reads a habit as a sign of how people believed.",
+  "step.w32": "Many films together tell something about their public.",
+  "step.w33": "The place in the middle is read as a view of the world.",
+  "step.w34": "The book is read as a witness of its time.",
+  "step.w35": "The custom is read as a sign of a whole society.",
+  "step.w36": "It links a rise in one subject with an event.",
+  "test.i1": "What is missing?",
+  "test.i1.why": "The dog may be a sign, a pet or both. A text of the time or similar portraits would help.",
+  "test.i2": "Which object speaks against it?",
+  "test.i2.why": "Some things are there because the scene needs them.",
+  "test.i3": "Which finding speaks against it?",
+  "test.i3.why": "When a sign returns with the same name again and again, it is a custom and not chance.",
+  "test.i4": "Which find would support it best?",
+  "test.i4.why": "The support must come from the time and place of the picture.",
+  "test.i5": "What is wrong with using this book?",
+  "test.i5.why": "A sign has the meaning that its own people gave it.",
+  "test.i6": "What should have come first?",
+  "test.i6.why": "Without a description nobody can check the reading.",
+  "test.i7": "What has happened?",
+  "test.i7.why": "Oath is already a meaning. It could also be a greeting.",
+  "test.i8": "What follows?",
+  "test.i8.why": "Compare what each reading can explain and what it leaves out.",
+  "test.i9": "What makes the reading weaker?",
+  "test.i9.why": "If the usual names are right, the wedding came thirteen years after the painting. So scholars look for other explanations.",
+  "test.i10": "What is the honest label?",
+  "test.i10.why": "A label should show how sure we are.",
+  "test.i11": "What can the visitor know without help?",
+  "test.i11.why": "The movement can be seen. The greeting has to be learned.",
+  "test.i12": "Which question belongs to the third step?",
+  "test.i12.why": "The third step asks about the people behind the sign.",
+  "test.i13": "Which reading is best supported?",
+  "test.i13.why": "One sign may deceive. Three that belong together seldom do.",
+  "test.i14": "When is this worth a reading?",
+  "test.i14.why": "A sign needs a rule and a difference: these wear it, those do not.",
+  "test.i15": "What should the writer have checked?",
+  "test.i15.why": "Sometimes the reason lies in the shop, not in a symbol.",
+  "test.i16": "What does step two tell you?",
+  "test.i16.why": "Small kneeling figures at the edge were a known form for donors.",
+  "test.i17": "Which lesson from art history fits?",
+  "test.i17.why": "Ask who sends it to whom.",
+  "test.i18": "Which is step three?",
+  "test.i18.why": "The first two steps say what is there and who he is. The third says what the poster asks of people.",
+  "test.i19": "Which is step two?",
+  "test.i19.why": "The dove with a branch goes back to the story of Noah and became a sign of peace.",
+  "test.i20": "Before you say “a funeral”, what do you check?",
+  "test.i20.why": "In some places and times black was the color for feasts.",
+  "test.i21": "Can such a reading make sense?",
+  "test.i21.why": "We also speak with an accent that we do not hear. But the claim still needs evidence.",
+  "test.i22": "Which one do you trust more, and why?",
+  "test.i22.why": "Many cases and texts together are hard to explain by accident.",
+  "test.i23": "What would make the meaning likely here?",
+  "test.i23.why": "A sign gets its strength from its neighbors.",
+  "test.i24": "Which mistake is this?",
+  "test.i24.why": "Each tradition has its own signs.",
+  "test.i25": "What should you do?",
+  "test.i25.why": "In Dutch sayings of that time the owl could stand for foolishness.",
+  "test.i26": "What is the weak link?",
+  "test.i26.why": "It may be weather, custom or a wish of the buyer.",
+  "test.i27": "Which order do they follow?",
+  "test.i27.why": "First what is there, then what it means, then why these people chose it.",
+  "test.i28": "What is your best question?",
+  "test.i28.why": "A good guide has an answer: a letter, a contract, a similar picture.",
+  "test.i29": "What does this do to a reading that rests on the dog?",
+  "test.i29.why": "Late does not mean unimportant. But the reading must now explain the change.",
+  "test.i30": "What may you write?",
+  "test.i30.why": "Your own thought is welcome, if you mark it as your own."
+ }
+}

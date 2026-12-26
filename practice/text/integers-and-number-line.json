@@ -1,0 +1,190 @@
+{
+ "title": "Integers and the number line",
+ "intro": "You are learning numbers below zero. On a number line you can see which is greater and how far apart two are.",
+ "errors": {
+  "thinks-all-below-zero-is-the-same": {
+   "means": "Numbers below zero differ from one another.",
+   "next": "Ask who needs more to get back to zero."
+  },
+  "thinks-both-ends-never-stop": {
+   "means": "The negative numbers have no least one, but toward zero they do stop.",
+   "next": "Find the negative integer next to zero."
+  },
+  "puts-zero-on-a-side": {
+   "means": "Zero is on neither side.",
+   "next": "Picture zero as the place where the two sides meet."
+  },
+  "thinks-numbers-start-at-zero": {
+   "means": "That is true for counting things, but the line goes on.",
+   "next": "Go one more step to the left."
+  },
+  "thinks-zero-is-nothing": {
+   "means": "Zero is a place on the line.",
+   "next": "Point at it: it is a mark like the others."
+  },
+  "takes-the-whole-distance-for-each": {
+   "means": "Zero lies in the middle, so each number gets half.",
+   "next": "Halve the distance."
+  },
+  "forgets-what-opposite-means": {
+   "means": "The opposite is as far from zero, on the other side.",
+   "next": "Fold the line at zero and see what meets."
+  },
+  "turns-only-once": {
+   "means": "There is a second “opposite” in the question.",
+   "next": "Fold twice."
+  },
+  "takes-the-sign-for-the-place": {
+   "means": "The letter itself may stand for a negative number.",
+   "next": "Put in −2 for a."
+  },
+  "finds-one-side-only": {
+   "means": "A distance can go both ways.",
+   "next": "Try the other direction."
+  },
+  "gives-the-depth": {
+   "means": "A height above the sea floor is asked.",
+   "next": "Draw both places on an upright line."
+  },
+  "ignores-the-direction": {
+   "means": "The words “up” and “down” change the answer.",
+   "next": "Mark each stop on the line."
+  },
+  "thinks-negative-is-always-far": {
+   "means": "Both sides of zero have equal steps.",
+   "next": "Count the steps from zero."
+  },
+  "does-not-count-the-steps": {
+   "means": "The steps were not all counted.",
+   "next": "Count the steps to zero, then the steps beyond."
+  },
+  "leaves-out-the-start": {
+   "means": "The start is not always zero.",
+   "next": "Put a finger on the start first."
+  },
+  "loses-the-minus": {
+   "means": "You may have counted right and missed the side.",
+   "next": "Check whether the place is left or right of zero."
+  },
+  "counts-the-wrong-way": {
+   "means": "The digits below zero grow to the left, so left can feel like more.",
+   "next": "Say it as weather: colder is left and warmer is right."
+  },
+  "counts-the-ends-too": {
+   "means": "You counted one end or both, but only the numbers between are asked.",
+   "next": "Write down the numbers between, without the two ends."
+  }
+ },
+ "tasks": {
+  "read-the-point": {
+   "title": "Read the point",
+   "about": "This checks that you can read a point and find its opposite."
+  },
+  "how-far": {
+   "title": "How far?",
+   "about": "This checks that you can find distances on the number line."
+  },
+  "least-greatest-nearest": {
+   "title": "Least and greatest",
+   "about": "This checks that you can put integers in order."
+  },
+  "moves-and-claims": {
+   "title": "Moves and claims",
+   "about": "This checks that you can follow moves on the line and test claims."
+  },
+  "walk-across-zero": {
+   "title": "Walk across zero",
+   "materials": "paper, a pencil and a small thing to move, such as a button or a bit of paper",
+   "setup": "Draw a line from −10 to 10 with equal steps. Put the small thing on {s}.",
+   "say": "Your moves: {m}.\nBefore each one, say where you will land. Then move and check.\nThe places, from the start: {e}.\nTell each move as weather or as an elevator ride.\nWhich moves crossed zero? For one of them, count the steps to zero and beyond.\nWrite three moves that end where they began. Must the steps left and right be equal? Why?\nSomebody says that −8 is more than −6. Explain with the line and a story.",
+   "watch": [
+    {
+     "see": "If you count the mark you stand on as step one:",
+     "means": "Every landing is then one off.",
+     "next": "Say “zero” while you stand still and “one” when you land."
+    },
+    {
+     "see": "If you go right for “5 colder” because the digits grow:",
+     "means": "The digits grow to the left while the numbers get smaller.",
+     "next": "Tell it as a weather story."
+    },
+    {
+     "see": "If your three moves end one off:",
+     "means": "One step was lost at zero.",
+     "next": "Treat zero as a place like the others."
+    },
+    {
+     "see": "If your explanation uses a rule only:",
+     "means": "A rule is easy to forget.",
+     "next": "Add one real case, such as frost."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "moves.i1": "What is the temperature now? Tap one. Then tap the check mark.",
+  "moves.i1.why": "Colder means to the left: from −3 five steps to −8.",
+  "moves.i2": "What is the temperature now? Tap one. Then tap the check mark.",
+  "moves.i2.why": "Warmer means to the right: from −6 four steps to −2. Zero is not reached.",
+  "moves.i3": "Where is the diver now? Tap one. Then tap the check mark.",
+  "moves.i3.why": "Deeper means farther below zero: −4 − 6 = −10.",
+  "moves.i4": "How many floors down does it go? Tap one. Then tap the check mark.",
+  "moves.i4.why": "Five floors down to 0, then two more.",
+  "moves.i5": "By how much did it rise? Tap one. Then tap the check mark.",
+  "moves.i5.why": "7 steps up to zero, then 4 more.",
+  "moves.i6": "Which one is colder, and by how much? Tap one. Then tap the check mark.",
+  "moves.i6.why": "The number −12 lies farther left. From −12 to −5 there are 7 steps.",
+  "moves.i7": "Written as numbers, who has more? Tap one. Then tap the check mark.",
+  "moves.i7.why": "On the line −3 lies to the right of −8. Owing less is having more.",
+  "moves.i8": "What did he compare? Tap one. Then tap the check mark.",
+  "moves.i8.why": "The number −9 is farther from zero, but it lies to the left of −4. So it is less.",
+  "moves.i9": "Which list goes from least to greatest? Tap one. Then tap the check mark.",
+  "moves.i9.why": "Read the line from left to right.",
+  "moves.i10": "How many integers lie between them? Tap one. Then tap the check mark.",
+  "moves.i10.why": "They are −2, −1, 0 and 1. The two ends do not count.",
+  "moves.i11": "Which is the greatest negative integer? Tap one. Then tap the check mark.",
+  "moves.i11.why": "It lies right next to zero on the left. Zero itself is not negative.",
+  "moves.i12": "Which is the least integer? Tap one. Then tap the check mark.",
+  "moves.i12.why": "From every integer you can go one more step to the left.",
+  "moves.i13": "What is true of zero? Tap one. Then tap the check mark.",
+  "moves.i13.why": "Zero has its own place on the line. It is neither positive nor negative.",
+  "moves.i14": "Which numbers are they? Tap one. Then tap the check mark.",
+  "moves.i14.why": "Both are the same distance from zero, so each is half of 14 away.",
+  "moves.i15": "What is the opposite of the opposite of −5? Tap one. Then tap the check mark.",
+  "moves.i15.why": "The opposite of −5 is 5, and the opposite of 5 is −5.",
+  "moves.i16": "Is −a always negative? Tap one. Then tap the check mark.",
+  "moves.i16.why": "The minus sign here says the opposite of a. If a is negative, its opposite is positive.",
+  "moves.i17": "Where is A? Tap one. Then tap the check mark.",
+  "moves.i17.why": "From −4 to 2 there are 6 steps. Three steps from −4 is −1.",
+  "moves.i18": "Where are you? Tap one. Then tap the check mark.",
+  "moves.i18.why": "From −2 to −5, then up to 2.",
+  "moves.i19": "Where did you start? Tap one. Then tap the check mark.",
+  "moves.i19.why": "Go back 4 steps to the right from −1.",
+  "moves.i20": "Which number can it be? Tap one. Then tap the check mark.",
+  "moves.i20.why": "You can go 6 steps to the right or to the left.",
+  "moves.i21": "How high is the mountain above the sea floor? Tap one. Then tap the check mark.",
+  "moves.i21.why": "Both are below zero, so the distance is 300 − 120.",
+  "moves.i22": "What can x be? Tap one. Then tap the check mark.",
+  "moves.i22.why": "Here x lies between the two numbers, and they do not belong to it.",
+  "moves.i23": "What went wrong? Tap one. Then tap the check mark.",
+  "moves.i23.why": "Nine numbers have eight steps between them.",
+  "moves.i24": "What is the score? Tap one. Then tap the check mark.",
+  "moves.i24.why": "0, 6, −3, −1.",
+  "moves.i25": "How far apart are they? Tap one. Then tap the check mark.",
+  "moves.i25.why": "30 steps to zero and 14 more.",
+  "moves.i26": "Which one is nearest to zero? Tap one. Then tap the check mark.",
+  "moves.i26.why": "The dot at −2 is 2 steps away, the dot at 3 is 3 steps away.",
+  "moves.i27": "What is wrong? Tap one. Then tap the check mark.",
+  "moves.i27.why": "On a number line each step has the same length, on both sides of zero.",
+  "moves.i28": "Which change is the largest? Tap one. Then tap the check mark.",
+  "moves.i28.why": "That is 8 steps. The other two are 7 steps each.",
+  "moves.i29": "How much does it fall in one hour? Tap one. Then tap the check mark.",
+  "moves.i29.why": "From 2 to −6 there are 8 steps, and 8 ÷ 4 = 2.",
+  "moves.i30": "What is always true of them? Tap one. Then tap the check mark.",
+  "moves.i30.why": "Closer to zero means farther to the right."
+ },
+ "words": {
+  "Ravi: −9 is greater than −4, because 9 is greater than 4.": "Ravi says:\n−9 is greater than −4, because 9 is greater than 4.",
+  "−5 < x and x < −1. x is an integer.": "x is an integer, and:\n−5 < x and x < −1"
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "title": "Mending the siding of a house",
+ "intro": "You are learning to name a kind of siding, to find why it broke and to write a clear brief. You look from the ground; siding work belongs to grown-ups who know it, or to a siding worker.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  }
+ },
+ "tasks": {
+  "which-siding": {
+   "title": "Which siding?",
+   "about": "This checks that you can name a siding material from its signs."
+  },
+  "weak-repair": {
+   "title": "Find the weak repair",
+   "about": "This checks that you can see what a repair leaves out or does wrong."
+  },
+  "area-of-a-gable": {
+   "title": "Area of a gable",
+   "about": "This checks that you can work out the area of a triangle or trapezoid."
+  },
+  "brief-for-two-workers": {
+   "title": "Brief two workers",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "The case:\n{c}\nThe answers:\n{a}",
+   "say": "Write the brief that both workers should get, in five lines: material, age, size, height and what you saw.\nMark what is missing in each answer.\nWrite one question to each.\nCompare:\n{k}\nWrite the sentence that explains your choice to the person who pays.",
+   "watch": [
+    {
+     "see": "If the material is missing in your brief:",
+     "means": "It decides about tool, dust and price.",
+     "next": "Put it in the first line."
+    },
+    {
+     "see": "If you chose by price alone:",
+     "means": "The cheaper answer may leave out the cause.",
+     "next": "Write what each price covers."
+    },
+    {
+     "see": "If the age is missing:",
+     "means": "Lead and asbestos depend on it.",
+     "next": "Write “built in ...” or “age not known”."
+    },
+    {
+     "see": "If you asked “Is it good?”:",
+     "means": "Everyone says yes to that.",
+     "next": "Ask how the dust, the water or the edges are dealt with."
+    }
+   ],
+   "safety": "Paper only. At a real wall: Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. Hard gray cement siding on an older house may hold asbestos. Nobody can tell by looking. Do not cut, break, drill, sand or wash it with pressure; a trained professional takes a sample.",
+   "values": {
+    "vinyl from 2009; one sheet of 12 feet cracked by hail, 5 feet above the ground": "The siding is vinyl from 2009.\nHail cracked one sheet of 12 feet, 5 feet above the ground.",
+    "painted wood from 1955; two soft boards under a gutter that spills over": "The siding is painted wood from 1955.\nTwo boards are soft under a gutter that spills over.",
+    "cement board from 2015; one corner broken by a ladder": "The siding is cement board from 2015.\nA ladder broke one corner.",
+    "hard gray shingles from 1938; three are cracked": "The siding is hard gray shingles from 1938.\nThree of them are cracked.",
+    "A: “new sheet, color may differ, 180 dollars”; B: “new front wall, 4,200 dollars”": "A: “new sheet, color may differ, 180 dollars”\nB: “new front wall, 4,200 dollars”",
+    "A: “2 boards, paint, 450 dollars”; B: “lead test, gutter, 2 boards, cuts primed, 900 dollars”": "A: “2 boards, paint, 450 dollars”\nB: “lead test, gutter, 2 boards, cuts primed, 900 dollars”",
+    "A: “cut on site, 300 dollars”; B: “cut with vacuum saw, edges primed, 360 dollars”": "A: “cut on site, 300 dollars”\nB: “cut with vacuum saw, edges primed, 360 dollars”",
+    "A: “pull off, throw away, 250 dollars”; B: “take a sample first, 90 dollars, then decide”": "A: “pull off, throw away, 250 dollars”\nB: “take a sample first, 90 dollars, then decide”",
+    "A fits. Ask A whether a sheet from a hidden wall can go to the front. Ask B why one crack needs a wall": "A fits.\nAsk A whether a sheet from a hidden wall can go to the front.\nAsk B why one crack needs a new wall.",
+    "B names lead and the cause. Ask A: who tests the paint, and what happens to the water?": "B names lead and the cause.\nAsk A who tests the paint, and what happens to the water.",
+    "B answers the two important points: dust and bare edges. Ask A about both": "B answers the two important points: dust and bare edges.\nAsk A about both.",
+    "B. The shingles may hold asbestos, and pulling them off breaks them. Nobody touches them until the result is there": "Choose B.\nThe shingles may hold asbestos, and pulling them off breaks them.\nNobody touches them until the result is there."
+   }
+  }
+ },
+ "lines": {
+  "side": "What is this siding made of? Tap one. Then tap the check mark.",
+  "side.p": "Thin plastic sheets that hook into one another.",
+  "side.b": "Boards or shingles cut from trees.",
+  "side.q": "Hard boards of cement and fibers.",
+  "side.w1": "Cold plastic breaks into thin, sharp bits.",
+  "side.w2": "Heat softened the plastic.",
+  "side.w3": "Plastic grows a lot when it warms up.",
+  "side.w4": "The color is mixed into the plastic.",
+  "side.w5": "The sheets only hook together.",
+  "side.w6": "Some windows focus the sun like a mirror.",
+  "side.w7": "Thin sheets hang loosely on their nails.",
+  "side.w8": "Plastic needs no paint and loses color in the sun.",
+  "side.w9": "The grain is pressed into thin plastic.",
+  "side.w10": "It is thin and hollow behind.",
+  "side.w11": "Birds look for insects in wood.",
+  "side.w12": "This material rots when it stays wet.",
+  "side.w13": "They were cut from trees.",
+  "side.w14": "It splits along its fibers.",
+  "side.w15": "They tunnel in soft, damp boards.",
+  "side.w16": "Sun and rain loosen the fibers.",
+  "side.w17": "The fibers take up water from the air.",
+  "side.w18": "Cedar is a tree.",
+  "side.w19": "There is a knot below.",
+  "side.w20": "The other two materials did not exist then.",
+  "side.w21": "Cement is stiff and brittle.",
+  "side.w22": "Cutting makes silica dust.",
+  "side.w23": "Cement and sand hold silica.",
+  "side.w24": "It weighs far more than plastic.",
+  "side.w25": "There is mostly cement and sand in it.",
+  "side.w26": "The body is cement.",
+  "side.w27": "It is hard and brittle.",
+  "side.w28": "That is the usual mixture.",
+  "side.w29": "Old cement shingles may hold asbestos, so nobody touches or breaks them.",
+  "side.w30": "The material does not give way.",
+  "rep.i1": "Why? Tap one. Then tap the check mark.",
+  "rep.i1.why": "Long plastic sheets move with the temperature.",
+  "rep.i2": "What is the first question? Tap one. Then tap the check mark.",
+  "rep.i2.why": "The new board stands in the same wet place.",
+  "rep.i3": "What will it do in summer? Tap one. Then tap the check mark.",
+  "rep.i3.why": "The slots in the sheet are there so that it can move.",
+  "rep.i4": "What is wrong? Tap one. Then tap the check mark.",
+  "rep.i4.why": "The dust scars the lungs. The worker's saw needs a vacuum, and others stay away.",
+  "rep.i5": "What do you say? Tap one. Then tap the check mark.",
+  "rep.i5.why": "The jet breaks fibers loose; a trained person takes a sample first.",
+  "rep.i6": "What comes before the repair? Tap one. Then tap the check mark.",
+  "rep.i6.why": "Falling boards hurt people; use another door until it is fixed.",
+  "rep.i7": "Is that a mistake by the worker? Tap one. Then tap the check mark.",
+  "rep.i7.why": "A worker may take a sheet from a hidden wall for the front.",
+  "rep.i8": "Why does the worker mend it first? Tap one. Then tap the check mark.",
+  "rep.i8.why": "Some water always gets behind siding, and the layer below leads it out.",
+  "rep.i9": "Where does the rain go? Tap one. Then tap the check mark.",
+  "rep.i9.why": "Each piece has to cover the top of the one below.",
+  "rep.i10": "What happens there? Tap one. Then tap the check mark.",
+  "rep.i10.why": "The factory coat covers faces, not fresh cuts.",
+  "rep.i11": "What does the maker's way look like? Tap one. Then tap the check mark.",
+  "rep.i11.why": "A hooked tool opens the lock, and the sheet is changed.",
+  "rep.i12": "What may be enough for some years? Tap one. Then tap the check mark.",
+  "rep.i12.why": "Small damage does not need a big repair, but it has to be closed.",
+  "rep.i13": "What does B do that A does not? Tap one. Then tap the check mark.",
+  "rep.i13.why": "Without the cause the 200 dollars may be spent twice.",
+  "rep.i14": "What is wise? Tap one. Then tap the check mark.",
+  "rep.i14.why": "One sheet can usually be changed alone.",
+  "rep.i15": "Who may do it? Tap one. Then tap the check mark.",
+  "rep.i15.why": "Before 1978 the paint may hold lead.",
+  "rep.i16": "How large is it? Tap one. Then tap the check mark.",
+  "rep.i16.why": "30 times 8 is 240, and a triangle is half of that.",
+  "rep.i17": "How much siding is needed, without waste? Tap one. Then tap the check mark.",
+  "rep.i17.why": "24 minus 6 is 18.",
+  "rep.i18": "What is the cheapest repair for next time? Tap one. Then tap the check mark.",
+  "rep.i18.why": "Heat bends plastic; the maker's sheet and the grill's manual name the distance.",
+  "rep.i19": "What has to be known first? Tap one. Then tap the check mark.",
+  "rep.i19.why": "A wildlife worker checks; you keep away from the hole.",
+  "rep.i20": "What can no longer get out? Tap one. Then tap the check mark.",
+  "rep.i20.why": "The open lower edge lets the wall drain and dry.",
+  "rep.i21": "Why wait for a warmer day? Tap one. Then tap the check mark.",
+  "rep.i21.why": "Warm plastic gives way, cold plastic snaps.",
+  "rep.i22": "What do you do? Tap one. Then tap the check mark.",
+  "rep.i22.why": "Rain gets in where the sheet is missing.",
+  "rep.i23": "What does the worker still need? Tap one. Then tap the check mark.",
+  "rep.i23.why": "With these facts the right tool and piece come along.",
+  "rep.i24": "What has to happen before new siding? Tap one. Then tap the check mark.",
+  "rep.i24.why": "A wall that is closed while wet goes on rotting."
+ }
+}

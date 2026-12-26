@@ -1,0 +1,201 @@
+{
+ "title": "Light and color in painting",
+ "intro": "You are learning why the Impressionists painted the colors they did. Light, neighbors, distance and time all play a part.",
+ "errors": {
+  "light-for-eye": {
+   "means": "You may be taking an effect in the eye for one in the light.",
+   "next": "Ask whether it comes from the light, or from a neighbor or the distance."
+  },
+  "clock-for-light": {
+   "means": "You may be mixing up which color there is and how much time there is.",
+   "next": "Ask whether the sentence is about color or about hurry."
+  },
+  "shadow-is-black": {
+   "means": "A shadow may not be just darker or black.",
+   "next": "Ask which light still reaches it."
+  },
+  "mixing-makes-brighter": {
+   "means": "Dots side by side do not add up to more light.",
+   "next": "Remember that an average cannot be brighter than its brightest part."
+  },
+  "one-true-color": {
+   "means": "A thing may not have one color in every light.",
+   "next": "Hold a leaf against the sky, then under a lamp."
+  },
+  "could-not-finish": {
+   "means": "Open strokes are not a sign of too little skill or time.",
+   "next": "Ask what would be lost if the picture were smooth."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case shows.",
+   "next": "Stay with what is told."
+  }
+ },
+ "tasks": {
+  "light-eye-or-clock": {
+   "title": "Light, eye or clock?",
+   "about": "This checks that you can tell which reason lies behind a painter’s choice."
+  },
+  "what-will-it-look-like": {
+   "title": "What will it look like?",
+   "about": "This checks that you can predict a color and say why."
+  },
+  "one-shadow-two-times": {
+   "title": "One shadow, two times",
+   "materials": "white paper; {o}; colored pencils, crayons or watercolors; a second paper with a pea-sized hole",
+   "setup": "Put {o} on white paper near a window, so that it throws a shadow. Time 1: {a}. Time 2: {b}.",
+   "say": "At time 1, guess the shadow’s color and write it down. Look through the hole at the shadow, then at the white paper. Which is warmer? Color a patch for the lit paper, the shadow and their edge. Use no black or gray pencil.\nMark where the paper lies, and repeat at time 2.\nWhat changed? Was your guess a color that you saw, or one that you knew?",
+   "watch": [
+    {
+     "see": "If you see only gray:",
+     "means": "Your brain may be correcting the color.",
+     "next": "Compare through the hole with a gray pencil mark."
+    },
+    {
+     "see": "If your patches are far too strong:",
+     "means": "The differences are small.",
+     "next": "Press very lightly and look for warmer or cooler."
+    },
+    {
+     "see": "If the shadow is not bluish:",
+     "means": "Another light reaches it, perhaps from a colored wall.",
+     "next": "Look for the thing that colors it."
+    },
+    {
+     "see": "If you have only a lamp:",
+     "means": "The shadow gets its light from the room.",
+     "next": "Switch on a second lamp and see how the shadow changes."
+    }
+   ],
+   "safety": "Never look at the sun, not even when it is low, and not through the hole either. Look only at the paper."
+  },
+  "stripes-near-and-far": {
+   "title": "Stripes near and far",
+   "materials": "white paper, felt pens or colored pencils, ruler, scissors, tape, a gray strip of paper",
+   "setup": "Test 1 mixes by distance: {c}. Test 2 is about neighbors: {n} and {m}.",
+   "say": "Test 1: rule 2-millimeter stripes, in turn {c}, over a card-sized patch. Guess the look from far away. Tape it up, check that the way behind is free, and step back until the stripes merge. Is it brighter than the lighter stripe?\nTest 2: color a {n} square and cut it in two. Lay one half on {m}, one on a near-{n} patch. Which glows more? Lay the gray strip across both. Is it the same gray?\nWhich effect suits a sunny field, which a tiny boat?",
+   "watch": [
+    {
+     "see": "If the stripes never run together:",
+     "means": "They are too wide.",
+     "next": "Make them thinner, go farther back or half close your eyes."
+    },
+    {
+     "see": "If the mixed color looks dull:",
+     "means": "That is right, since an average is not extra light.",
+     "next": "Compare it with the lighter stripe up close."
+    },
+    {
+     "see": "If the gray looks the same on both:",
+     "means": "The patches are too pale.",
+     "next": "Make them stronger and leave no white edge."
+    },
+    {
+     "see": "If you think that the paint has changed:",
+     "means": "It is your eye.",
+     "next": "Lay both halves side by side again."
+    }
+   ],
+   "safety": "Cut away from your hand. Look behind you before you step back."
+  }
+ },
+ "lines": {
+  "reason": "Which reason is behind it? Tap one. Then tap the check mark.",
+  "reason.light": "The scene itself receives other light.",
+  "reason.eye": "It happens between the paint and the person who looks.",
+  "reason.clock": "The moment passes, and the work must keep up.",
+  "reason.r1": "The sun does not reach it, but the blue sky does.",
+  "reason.r2": "Low sun has lost much of its blue on the long way through the air.",
+  "reason.r3": "Sun one day, mist the other: other light, other colors.",
+  "reason.r4": "Light comes through leaves and bounces off grass, and it tints the cloth.",
+  "reason.r5": "Clouds send light from all sides.",
+  "reason.r6": "Water mirrors what stands round it.",
+  "reason.r7": "The scarf throws its own light up onto the skin.",
+  "reason.r8": "Only the light of the sky falls on the front.",
+  "reason.r9": "The drops scatter light between us and the bridge.",
+  "reason.r10": "A lamp gives warmer light than the sky.",
+  "reason.r11": "The sun stands high.",
+  "reason.r12": "Orange and blue make each other stronger.",
+  "reason.r13": "At a distance the eye no longer parts the dabs.",
+  "reason.r14": "A strong color pushes its neighbor toward the opposite.",
+  "reason.r15": "Opposites side by side strengthen each other.",
+  "reason.r16": "The surroundings decide how light it seems.",
+  "reason.r17": "Light goes through the thin layer and comes back from the pale ground.",
+  "reason.r18": "They are too narrow to be seen one by one from there.",
+  "reason.r19": "In Monet’s sunrise the eye notices the orange, not more brightness.",
+  "reason.r20": "Opposite paints dull each other and keep the dark tone colorful.",
+  "reason.r21": "The strokes are neither quite apart nor quite one.",
+  "reason.r22": "The surface of the paint itself plays with light where it hangs.",
+  "reason.r23": "Each canvas is for one stage of the light.",
+  "reason.r24": "Drying takes days, and the cloud is gone in minutes.",
+  "reason.r25": "They walk on. The painter catches where they are and how they move.",
+  "reason.r26": "Only then does the light stand as it did.",
+  "reason.r27": "The patches will change soonest, so they come first.",
+  "reason.r28": "No grinding and no jars, and more of the morning is left.",
+  "reason.r29": "What leaves first is painted first.",
+  "reason.r30": "A large one could not be covered before dark.",
+  "reason.r31": "If he went on, two different hours would be mixed.",
+  "reason.r32": "Monet did this in 1891. The money bought him time.",
+  "reason.r33": "Wind and light would not hold still for the veins.",
+  "predict.i1": "Which color will the shadow have? Tap one. Then tap the check mark.",
+  "predict.i1.why": "Without any light you could not see the snow in it. The blue sky is the lamp that is left.",
+  "predict.i2": "And when the sky is covered? Tap one. Then tap the check mark.",
+  "predict.i2.why": "The blue came from the sky. Now the sky is gray and shines from all sides.",
+  "predict.i3": "What will the shadow on this ground look like? Tap one. Then tap the check mark.",
+  "predict.i3.why": "The sky sends bluish light, but the sand throws back mostly orange. Both have a say.",
+  "predict.i4": "Why is this rule wrong? Tap one. Then tap the check mark.",
+  "predict.i4.why": "The point was to look each time. A fixed recipe is just what they wanted to leave behind.",
+  "predict.i5": "Which boat will glow more? Tap one. Then tap the check mark.",
+  "predict.i5.why": "Blue and orange are opposites. Side by side they strengthen each other.",
+  "predict.i6": "Will the mix be brighter? Tap one. Then tap the check mark.",
+  "predict.i6.why": "The eye takes an average. It lies between light yellow and dark blue.",
+  "predict.i7": "What do the separate strokes give, then? Tap one. Then tap the check mark.",
+  "predict.i7.why": "Stirred together, the paints would dull each other. Side by side, each keeps its force.",
+  "predict.i8": "What is the weak step? Tap one. Then tap the check mark.",
+  "predict.i8.why": "They mixed many tones and set them side by side. Strict work with pure dots came later, with Seurat.",
+  "predict.i9": "Why does the sun in this picture seem to pulse? Tap one. Then tap the check mark.",
+  "predict.i9.why": "The gray photo proves it. The part of our sight that sees only light and dark hardly finds the sun.",
+  "predict.i10": "How can one check that? Tap one. Then tap the check mark.",
+  "predict.i10.why": "Without color only lightness is left. If both turn the same gray, you were right.",
+  "predict.i11": "What did Monet want with 25 canvases of haystacks? Tap one. Then tap the check mark.",
+  "predict.i11.why": "If the subject stays the same, the light becomes the subject. It is like a fair test.",
+  "predict.i12": "Were they painted outdoors from start to end? Tap one. Then tap the check mark.",
+  "predict.i12.why": "He wanted the series to fit together. Fresh-looking and quickly done are two things.",
+  "predict.i13": "What did the tin tube change? Tap one. Then tap the check mark.",
+  "predict.i13.why": "Some had sketched outdoors in oil before. The tube made it handy. It did not make the style.",
+  "predict.i14": "Is the tube the cause of Impressionism? Tap one. Then tap the check mark.",
+  "predict.i14.why": "If a tool were the cause, all its users would paint alike.",
+  "predict.i15": "Why does the lemon look different? Tap one. Then tap the check mark.",
+  "predict.i15.why": "We say “yellow” to both, since the brain corrects. A painter tries to see before the correction.",
+  "predict.i16": "Why do we rarely notice blue shadows? Tap one. Then tap the check mark.",
+  "predict.i16.why": "Look through a small hole in a piece of paper: without surroundings the blue shows.",
+  "predict.i17": "What does the hole in the paper do? Tap one. Then tap the check mark.",
+  "predict.i17.why": "Seen alone, a patch shows the color of the light that comes from it.",
+  "predict.i18": "What did this critic miss? Tap one. Then tap the check mark.",
+  "predict.i18.why": "To him finished meant smooth. The painter wanted the haze of one early hour.",
+  "predict.i19": "What would be lost if it were smooth? Tap one. Then tap the check mark.",
+  "predict.i19.why": "Hard, separate dabs are the glitter. Blended, the water looks like fog.",
+  "predict.i20": "How would you darken this green without black? Tap one. Then tap the check mark.",
+  "predict.i20.why": "Red dulls green, and blue draws it into shade. The dark tone stays a color.",
+  "predict.i21": "Did all of them give up black? Tap one. Then tap the check mark.",
+  "predict.i21.why": "A group is not a law. Manet, a friend of the group, kept his black.",
+  "predict.i22": "Which claim about snow holds? Tap one. Then tap the check mark.",
+  "predict.i22.why": "A white surface throws back all kinds of light. So it shows best what the light is like.",
+  "predict.i23": "What happens to the gray? Tap one. Then tap the check mark.",
+  "predict.i23.why": "On red the gray leans to green, on green to red. The neighbor does it, not the paint.",
+  "predict.i24": "Why is evening light warm? Tap one. Then tap the check mark.",
+  "predict.i24.why": "What is left over is yellow, orange and red. The haystacks glow in it.",
+  "predict.i25": "Which test is fair? Tap one. Then tap the check mark.",
+  "predict.i25.why": "Change only one thing, the time. Then the difference must come from it.",
+  "predict.i26": "What did scientists of the time add? Tap one. Then tap the check mark.",
+  "predict.i26.why": "Customers had complained about weak blacks. The dye was fine. The neighbors were to blame.",
+  "predict.i27": "How far does this proof go? Tap one. Then tap the check mark.",
+  "predict.i27.why": "Earlier in time is not yet a cause. One would need a letter or a note.",
+  "predict.i28": "What do you paint first? Tap one. Then tap the check mark.",
+  "predict.i28.why": "What passes first is painted first. The fence will still be there tomorrow.",
+  "predict.i29": "Why do the windows of the far house look like that? Tap one. Then tap the check mark.",
+  "predict.i29.why": "The painter gives what reaches the eye, and not what we know about windows.",
+  "predict.i30": "Which sentence sums it up best? Tap one. Then tap the check mark.",
+  "predict.i30.why": "The thing stays, the light goes. They painted the second."
+ }
+}

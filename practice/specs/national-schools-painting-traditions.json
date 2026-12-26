@@ -1,0 +1,912 @@
+{
+ "topic": "national-schools-painting-traditions",
+ "learner": "self",
+ "understand": {
+  "school": "a “school” in art history is a group of painters with common habits, mostly from one place; it is a tool for sorting, not a thing in nature",
+  "local": "local causes that can be checked: who trains whom, guild rules, materials, climate, buyers, what one could see in town",
+  "contact": "styles travel: painters, prints, pigments and brides cross borders; hardly any school is pure",
+  "label": "many national labels are younger than the art: nations sorted old painters into their own past in the 18th to 20th century; a gallery in Vienna was hung by schools around 1780",
+  "limit": "“it is in their blood” explains nothing: habits are learned, and painters in one town differ",
+  "world": "schools elsewhere: Kano in Japan (a family workshop for centuries), Nihonga (a name from the 1880s against Western-style painting), the Bengal School, Mexican muralism",
+  "cases": "El Greco: Crete, Venice, Rome, Toledo; van Eyck claimed by several nations"
+ },
+ "can": {
+  "cause": {
+   "claim": "recognize",
+   "does": "tells a local cause, a contact and a later label apart"
+  },
+  "check": {
+   "claim": "explain",
+   "does": "checks a claim about a school"
+  },
+  "rehang": {
+   "claim": "produce",
+   "does": "hangs one group of works in two orders"
+  },
+  "label": {
+   "claim": "transfer",
+   "does": "writes a wall label for somebody with several homes"
+  }
+ },
+ "errors": {
+  "label-for-cause": {
+   "looks": "takes a later name for a cause at the time",
+   "suggests": "the name sounds old",
+   "next": "ask: who used the name first, and when?"
+  },
+  "cause-for-label": {
+   "looks": "takes a cause at the time for a later label",
+   "suggests": "both contain the name of a place",
+   "next": "does it say how people worked or what they were called later?"
+  },
+  "contact-for-local": {
+   "looks": "takes something that came from outside for home-grown",
+   "suggests": "it is typical of the place today",
+   "next": "where did the person, the paint or the print come from?"
+  },
+  "in-the-blood": {
+   "looks": "explains a style by the nature of a people",
+   "suggests": "one hears it often",
+   "next": "who taught them? what would a foreigner paint who learned there?"
+  },
+  "all-the-same": {
+   "looks": "thinks that all painters of a place painted alike",
+   "suggests": "the label is in the singular",
+   "next": "compare two painters from the same street"
+  },
+  "only-one-home": {
+   "looks": "wants to give a painter exactly one country",
+   "suggests": "museum labels have only one line",
+   "next": "list the stops of the life"
+  },
+  "schools-are-nothing": {
+   "looks": "throws the idea of a school out altogether",
+   "suggests": "the borders are blurred",
+   "next": "which habits did they share, and from whom?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the case gives",
+   "suggests": "a guess fills a gap",
+   "next": "stay with what is told"
+  }
+ },
+ "tasks": [
+  {
+   "id": "cause-contact-label",
+   "can": "cause",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "cause",
+    "groups": {
+     "local": "a local cause that one can check",
+     "contact": "a contact: somebody or something traveled",
+     "label": "a label that was put on later"
+    },
+    "items": [
+     {
+      "t": "In this town every painter must first spend three years with a master of the guild.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The damp air of Venice ruins wall paintings, so painters there turn to canvas.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "In the Kano workshop pupils copy the models of the house for years.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Dutch churches order hardly any pictures, but households buy many small ones.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "In Delft two painters live in the same street and see each other’s work.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The guild allows only members to sell paintings in the city.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The painters of this valley make their red from the earth of the hill behind the village.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Father, daughter and grandson use the same book of patterns.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The academy in the capital sets the same exam for all.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The town hall has a famous picture, and every pupil in the city copies it.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The prince pays only those who paint in the manner that he likes.",
+      "g": "local",
+      "e": {
+       "contact": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Two Persian masters come to the court of India and teach there.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Dürer goes across the Alps to Venice and comes home with new ideas.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Prints from Antwerp reach Mexico, and painters there use them as models.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A young man leaves Crete, learns in Venice and settles in Toledo.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The deep blue stone comes from the mountains of Afghanistan to Italy.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A princess marries abroad and brings her painter with her.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Japanese prints wrapped in a parcel land in a studio in Paris.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Yokoyama Taikan travels from Tokyo to Calcutta, and painters there try out his soft washes.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Chinese ink paintings hang in Japanese temples. The first Kano masters study them.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "An Italian buys an altar in Bruges and sets it up in Florence, where painters crowd round it.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Refugees from Antwerp open studios in Haarlem.",
+      "g": "contact",
+      "e": {
+       "local": "contact-for-local",
+       "label": "cause-for-label"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "In 1902 a large show calls painters of the 15th century “Flemish Primitives”.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A gallery in Vienna is rehung around 1780: one room for each school.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "In the 1880s people in Japan need a word for painting that is not Western: Nihonga.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A textbook of 1900 calls van Eyck a German.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The museum moves the picture from the Italian room to the Spanish one.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "After the war a new state prints a stamp: “Our national painter”.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A critic in the 19th century writes that the people of the north are born to paint details.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The auction list says “Spanish school”, for nobody knows who painted it.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Two countries quarrel over whose artist he was, 300 years after his death.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "An encyclopedia sorts painters by today’s borders.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "On the map in the catalog all of 1500 is colored in modern nations.",
+      "g": "label",
+      "e": {
+       "local": "label-for-cause",
+       "contact": "label-for-cause"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "does-the-claim-hold",
+   "can": "check",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "check",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“The Dutch loved small, quiet pictures. That is simply how they are.”",
+      "a": "It names no buyers, no guilds, no churches.",
+      "no": {
+       "It should have said that they loved large ones.": "goes-too-far",
+       "It forgets that the Dutch had no painters.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Somebody says: “Only a person born in Venice can use color like that.”",
+      "a": "A foreigner who trained in Venice and paints that way",
+      "no": {
+       "A Venetian who has never learned to paint at all": "in-the-blood",
+       "A picture of Venice by someone who was never there": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Born on Crete in 1541, he learned to paint icons there. Then he worked in Venice and Rome. From 1577 on he lived in Toledo. He signed in Greek letters.",
+      "a": "To several places, and the label should say so",
+      "no": {
+       "To Greece only, for one belongs where one is born": "only-one-home",
+       "To Spain only, for his best-known works hang there": "only-one-home"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Books call El Greco a Greek painter. When he was born, Crete was ruled by Venice.",
+      "a": "To Venice, so today’s map misleads",
+      "no": {
+       "To the state of Greece as it is today": "label-for-cause",
+       "To Spain, since he later lived there": "only-one-home"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "He worked in Bruges, for the duke of Burgundy, in the 15th century. In the 19th century writers called him German, Flemish or Belgian.",
+      "a": "Each wanted a great ancestor.",
+      "no": {
+       "He had changed his country three times.": "only-one-home",
+       "He had written it so in his will.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Around 1780 Christian von Mechel hung the emperor’s pictures in Vienna by schools and by time. Before, they had hung by size and effect.",
+      "a": "Visitors walked through a history of peoples.",
+      "no": {
+       "Visitors saw fewer pictures than ever before.": "goes-too-far",
+       "Painters had to change their manner to fit.": "cause-for-label"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A critic says: “Sorting by schools is nonsense.”",
+      "a": "One can see who learned from whom.",
+      "no": {
+       "One can see which people is the best.": "in-the-blood",
+       "One can see that all in a room are alike.": "all-the-same"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A room is called “French School”. In it hangs a painter from Flanders who worked in Paris and learned from Italians.",
+      "a": "It hides the journeys.",
+      "no": {
+       "It shows too many painters from Paris.": "goes-too-far",
+       "It proves that Paris had no painters of its own.": "schools-are-nothing"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Vasari from Florence wrote the lives of the painters in 1550. He praises Florence above all. Venice gets little room.",
+      "a": "Vasari on Venice: he had a favorite.",
+      "no": {
+       "Vasari on everything: he made it all up.": "schools-are-nothing",
+       "Nobody, for he was there at the time.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“Florence draws, Venice paints in color.”",
+      "a": "Painters in both cities did both.",
+      "no": {
+       "Neither city had any painters.": "schools-are-nothing",
+       "It was the other way round.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "In Japan sons, and also gifted pupils who were adopted, took over the workshop. They copied model books and worked for the shoguns.",
+      "a": "By training, adoption and steady orders",
+      "no": {
+       "By blood alone, from father to son": "in-the-blood",
+       "By a law that forbade other painters": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Before 1590 one member painted huge trees and lions for castles. In the 17th century Kiyohara Yukinobu, a woman from its circle, painted fine birds and ladies on silk.",
+      "a": "Yes, one school had several manners.",
+      "no": {
+       "No, a school means that all paint alike.": "all-the-same",
+       "No, so it was not really a school.": "schools-are-nothing"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Up to the 1870s painters in Japan simply painted. Then schools began to teach oil painting in the Western way.",
+      "a": "To mark a difference that was new",
+      "no": {
+       "To name a style that had just been brought from Paris": "contact-for-local",
+       "To say that they had stopped painting altogether": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Nihonga painters used old pigments, silk and paper. Some also took up light and space from Western painting.",
+      "a": "No, it was old and new together.",
+      "no": {
+       "Yes, nothing at all had been changed in it.": "label-for-cause",
+       "No, it was Western painting under another name.": "contact-for-local"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "India was under British rule. At the art schools Greek casts were drawn. Around 1905 Abanindranath Tagore looked to Mughal and Japanese painting instead.",
+      "a": "An art that did not copy the rulers",
+      "no": {
+       "An art with no foreign influence whatever": "contact-for-local",
+       "An art that would please London the most": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "From 1922 on the state had walls painted with the history of the land, from the Aztecs to the workers. Rivera had learned in Mexico City, Spain, Paris and Italy.",
+      "a": "The subject was a program, the skill had traveled.",
+      "no": {
+       "Everything in them came from Mexico alone.": "contact-for-local",
+       "Everything in them came from Europe alone.": "schools-are-nothing"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "For a long time people said: “Van Eyck from Flanders invented oil painting.” Then paint with oil was found in caves in Afghanistan, some 800 years older.",
+      "a": "He perfected it, but he did not invent it.",
+      "no": {
+       "He had been in Afghanistan himself.": "goes-too-far",
+       "He did not paint with oil after all.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "It shows 20 paintings made in Antwerp around 1620: by locals, by a guest from Italy, by a woman who had trained at home.",
+      "a": "“Painted in Antwerp around 1620”",
+      "no": {
+       "“The Soul of the Belgian Nation”": "in-the-blood",
+       "“Paintings without Any Connection”": "schools-are-nothing"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Hals and Vermeer both belong to the “Dutch school”. Hals sets down quick, open strokes. Vermeer works slowly, with soft edges.",
+      "a": "Buyers and subjects more than the brush",
+      "no": {
+       "The brush more than anything else": "all-the-same",
+       "Nothing at all, not even the time": "schools-are-nothing"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "“German painters of 1500 are harsher than Italian ones.”",
+      "a": "Compare many works that were chosen by lot",
+      "no": {
+       "Compare the harshest German one with the softest Italian": "all-the-same",
+       "Ask one German and one Italian what they think": "in-the-blood"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You see five altars from Siena, about 1330: gold ground, slender figures, similar faces.",
+      "a": "Teachers, model drawings and buyers were shared.",
+      "no": {
+       "All of the people in Siena had such faces.": "in-the-blood",
+       "The painters had agreed on a national style.": "label-for-cause"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A princess from Prague marries the king of England in 1382. A writer sees new forms in English art of those years and says: “She brought them.”",
+      "a": "It may be a contact, but one marriage is not yet a proof.",
+      "no": {
+       "It proves that all English painting comes from Prague.": "goes-too-far",
+       "It shows nothing, since brides do not paint.": "contact-for-local"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Painters in Cuzco in Peru, many of them Indigenous, took Flemish prints as models. They added gold patterns and local birds.",
+      "a": "One of their own, made from several sources",
+      "no": {
+       "Flemish, since the prints came from there": "contact-for-local",
+       "No one’s, since it is mixed": "schools-are-nothing"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A museum has rooms for “French”, “Italian” and “Dutch” art, and one for “Africa”.",
+      "a": "When a continent gets one drawer and a country gets one too",
+      "no": {
+       "When the letters on the door are too small to be read": "goes-too-far",
+       "When there are more than three rooms in a museum": "schools-are-nothing"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You now know journeys, later names and exceptions.",
+      "a": "A useful tool, if one asks who made it",
+      "no": {
+       "Nothing, for all painters worked quite alone": "schools-are-nothing",
+       "Everything, for exceptions prove the rule": "all-the-same"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "You find an unsigned picture from about 1650.",
+      "a": "Where did the painter learn, and who bought it?",
+      "no": {
+       "Which nation has such feelings?": "in-the-blood",
+       "Which country would like to have it now?": "label-for-cause"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A country puts a painter on a stamp who died 200 years before the country was founded.",
+      "a": "Something about the country today",
+      "no": {
+       "Something about his passport": "label-for-cause",
+       "Something about his way of painting": "cause-for-label"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Antwerp and Haarlem lie some 130 kilometers apart. After 1600 Antwerp painted huge altars, Haarlem small landscapes.",
+      "a": "One was Catholic with church orders, the other was not.",
+      "no": {
+       "The people of one town have more feeling than the other.": "in-the-blood",
+       "The air changes completely over that distance.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A text says: “The painters of X were influenced by Y.”",
+      "a": "One should add how: by person, print or trade",
+      "no": {
+       "One should add that X was weaker than Y": "in-the-blood",
+       "One should add nothing, for it says all": "goes-too-far"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "You have looked at eight pictures from Venice.",
+      "a": "“Seven of these eight have warm, soft color.”",
+      "no": {
+       "“Venetians have always loved warm color.”": "in-the-blood",
+       "“All Venetian pictures have soft color.”": "all-the-same"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "hang-it-twice",
+   "can": "rehang",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "six songs that you like",
+      "o": "country of the singer",
+      "p": "who learned from whom, or who played with whom"
+     },
+     {
+      "m": "six dishes that are eaten at your home",
+      "o": "the country they are named for",
+      "p": "where the main ingredient first grew"
+     },
+     {
+      "m": "six pictures from a museum website",
+      "o": "country of birth",
+      "p": "the town where they were painted"
+     },
+     {
+      "m": "six comics, films or games",
+      "o": "country of the company",
+      "p": "who took ideas from whom"
+     }
+    ]
+   },
+   "materials": "six slips of paper, a pencil; a book or a website",
+   "setup": "your collection: {m}. Write one on each slip",
+   "ask": "order 1: lay them out by {o}; give each group a sign for the door | what does this order make visible? what does it hide? | order 2: lay them out by {p}; look up what you do not know | which slip has moved the farthest? tell its journey in three sentences | which slip fits nowhere? do not force it, but write why | which order would you choose for visitors who have ten minutes, and what would you write beside the door as a warning?",
+   "watch": [
+    {
+     "see": "the first order seems the natural one",
+     "means": "one is used to it",
+     "next": "ask who drew those borders, and when"
+    },
+    {
+     "see": "one slip belongs into two groups",
+     "means": "that is the find",
+     "next": "cut the slip in half or draw an arrow"
+    },
+    {
+     "see": "cannot find out who learned from whom",
+     "means": "often it is not known",
+     "next": "write not known; do not invent a teacher"
+    },
+    {
+     "see": "says: so all sorting is wrong",
+     "means": "every order shows something",
+     "next": "name one good question for each order"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "more-than-one-home",
+   "can": "label",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "Domenikos Theotokopoulos, called El Greco",
+      "s": "born 1541 on Crete, which Venice ruled; learned to paint icons; then Venice and Rome; from 1577 Toledo in Spain; signed in Greek; died 1614"
+     },
+     {
+      "n": "Edmonia Lewis",
+      "s": "born 1844 in the state of New York, father Black, mother of Ojibwe and African American descent; school in Ohio; studio in Boston; from 1866 Rome; marble statues; died 1907 in London"
+     },
+     {
+      "n": "Kuroda Seiki",
+      "s": "born 1866 in Kagoshima in Japan; went to Paris in 1884 to study law; turned to painting; back in Japan in 1893; taught Western-style painting in Tokyo; died 1924"
+     },
+     {
+      "n": "Sofonisba Anguissola",
+      "s": "born about 1532 in Cremona in Italy; from 1559 at the court of Spain; later Sicily and Genoa; still gave advice to young painters in old age; died 1625 in Palermo"
+     }
+    ]
+   },
+   "materials": "paper, pencil, an outline of a map if you have one",
+   "setup": "the person: {n}. The life: {s}",
+   "ask": "draw the stops as a line with years, or on a map | under each stop write what the person could learn or sell there; write a question mark where you guess | now the wall label, at most 60 words: no “was a … painter” with one country only | write also the label that a proud nation would hang there; what does it leave out? | in which room would you hang the work? give a reason | your own label: which places, languages and teachers would have to be on it? keep it for yourself if you like",
+   "watch": [
+    {
+     "see": "the label is only a list of places",
+     "means": "then the art is missing",
+     "next": "say of one stop what it changed in the work"
+    },
+    {
+     "see": "picks the place of birth as the real one",
+     "means": "learning often counts more",
+     "next": "ask where the hand was trained"
+    },
+    {
+     "see": "uses today’s names of states",
+     "means": "the borders were others",
+     "next": "write: today in ..."
+    },
+    {
+     "see": "guesses become facts",
+     "means": "the life has gaps",
+     "next": "write perhaps, or put a question mark"
+    }
+   ],
+   "safety": "your own label is private: do not post it online"
+  }
+ ],
+ "left_out": {
+  "one trade route and what it carried": "cultural-exchange-art-trade-routes",
+  "art under state orders": "political-propaganda-art-history",
+  "Renaissance in Italy and the North in depth": "the Renaissance pages",
+  "national character": "not scored as an opinion; only the missing cause is"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/El_Greco",
+  "https://en.wikipedia.org/wiki/Kan%C5%8D_school",
+  "https://en.wikipedia.org/wiki/Nihonga",
+  "https://en.wikipedia.org/wiki/Bengal_School_of_Art",
+  "https://en.wikipedia.org/wiki/Early_Netherlandish_painting",
+  "https://en.wikipedia.org/wiki/Christian_von_Mechel",
+  "https://en.wikipedia.org/wiki/Mexican_muralism",
+  "https://en.wikipedia.org/wiki/Cusco_School",
+  "https://en.wikipedia.org/wiki/Portinari_Altarpiece",
+  "https://en.wikipedia.org/wiki/Lives_of_the_Most_Excellent_Painters,_Sculptors,_and_Architects",
+  "https://en.wikipedia.org/wiki/Anne_of_Bohemia",
+  "https://en.wikipedia.org/wiki/Kan%C5%8D_Eitoku"
+ ],
+ "lines": {
+  "cause": "what is this sentence about?",
+  "cause.local": "It names how people on the spot learned, worked or bought.",
+  "cause.contact": "Something crossed a border and changed the art.",
+  "cause.label": "Later people did the naming or sorting.",
+  "cause.r1": "A rule of training passes on common habits.",
+  "cause.r2": "Climate and material explain a habit.",
+  "cause.r3": "That is how a style lasts for generations in Japan.",
+  "cause.r4": "The buyers on the spot shape what is painted.",
+  "cause.r5": "Neighbors learn from neighbors.",
+  "cause.r6": "The rule keeps strangers out and the local manner in.",
+  "cause.r7": "A material on the spot gives the pictures a common tone.",
+  "cause.r8": "A family hands down its habits.",
+  "cause.r9": "One exam forms one taste.",
+  "cause.r10": "A common model makes for likeness.",
+  "cause.r11": "His purse shapes the court’s style.",
+  "cause.r12": "So Mughal painting began: Persian teachers, Indian painters.",
+  "cause.r13": "The painter traveled, and his art changed.",
+  "cause.r14": "Paper is light and travels far.",
+  "cause.r15": "El Greco carried two arts along to a third place.",
+  "cause.r16": "The pigment has a longer journey than the painter.",
+  "cause.r17": "Weddings moved artists from court to court.",
+  "cause.r18": "They changed how painters there cut their scenes.",
+  "cause.r19": "So Japan and the Bengal School met soon after 1900.",
+  "cause.r20": "The most “Japanese” school began with Chinese models.",
+  "cause.r21": "The Portinari Altarpiece did just that in 1483.",
+  "cause.r22": "War moved people, and they brought their skills.",
+  "cause.r23": "The name became popular some 450 years after the works.",
+  "cause.r24": "The new order in the rooms made the schools look like facts.",
+  "cause.r25": "It means Japanese painting. Before, nobody had needed the word.",
+  "cause.r26": "He could not have known the Germany of that book.",
+  "cause.r27": "The picture has stayed the same. The sorting has changed.",
+  "cause.r28": "The state is younger than he is.",
+  "cause.r29": "He sorts by a supposed nature and names no teacher or buyer.",
+  "cause.r30": "Here the word stands for a guess.",
+  "cause.r31": "The quarrel is about pride today, not about his brush.",
+  "cause.r32": "The borders of today were not there in their time.",
+  "cause.r33": "The map puts later states into an earlier time.",
+  "check.i1": "What is the weak step?",
+  "check.i1.why": "Homes bought small pictures, and churches ordered none. That can be checked. “How they are” cannot.",
+  "check.i2": "Which test would show that a style is learned?",
+  "check.i2.why": "El Greco from Crete is such a case. If a newcomer can do it, birth is not the cause.",
+  "check.i3": "Where does El Greco belong?",
+  "check.i3.why": "Each stop left something in his pictures. One line on the wall is too short for him.",
+  "check.i4": "What did Crete belong to in 1541?",
+  "check.i4.why": "The Greek state dates from the 19th century. His language was Greek all the same.",
+  "check.i5": "Why was van Eyck claimed by several nations?",
+  "check.i5.why": "Belgium was founded in 1830. A famous painter makes a young nation look old.",
+  "check.i6": "What did the new way of hanging do?",
+  "check.i6.why": "An order on the wall teaches without a word. Many museums still follow it.",
+  "check.i7": "What was good about it?",
+  "check.i7.why": "Teacher and pupil hang side by side. As a tool it works well.",
+  "check.i8": "And what is bad about it?",
+  "check.i8.why": "The sign tells where he ended up, not what he brought along.",
+  "check.i9": "Whom should one read with care here?",
+  "check.i9.why": "He knew a great deal. But he was also cheering for his own city.",
+  "check.i10": "What does this contrast hide?",
+  "check.i10.why": "As a rule of thumb it helps. Look at single works, and exceptions turn up everywhere.",
+  "check.i11": "How did the Kano school last for over 300 years?",
+  "check.i11.why": "Adoption shows it: the hand counted, not the birth.",
+  "check.i12": "Was there room for difference in the Kano school?",
+  "check.i12.why": "What they shared was training and models. What they made of it differed.",
+  "check.i13": "Why was the word Nihonga needed?",
+  "check.i13.why": "One often names one’s own only when something else arrives.",
+  "check.i14": "Was Nihonga simply the old way?",
+  "check.i14.why": "A tradition that is defended changes as well.",
+  "check.i15": "What did the Bengal School want?",
+  "check.i15.why": "National did not mean closed. It chose other partners.",
+  "check.i16": "Why do the murals of Mexico count as national art?",
+  "check.i16.why": "He studied wall painting in Italy and ancient Mexican art at home.",
+  "check.i17": "What does this find change?",
+  "check.i17.why": "National pride likes to have inventors. Mostly there is a longer story.",
+  "check.i18": "What is a fair title for this room?",
+  "check.i18.why": "Place and time are certain. A soul cannot be checked, and Belgium was not founded until 1830.",
+  "check.i19": "What do the two have in common?",
+  "check.i19.why": "The label holds together a market. It does not describe one hand.",
+  "check.i20": "How would you check this sentence?",
+  "check.i20.why": "Whoever picks extremes always finds a difference.",
+  "check.i21": "Why do paintings from one town look related?",
+  "check.i21.why": "Siena was a city state. Nobody there painted “Italian”.",
+  "check.i22": "What does the marriage explain?",
+  "check.i22.why": "It is likely that new forms came with her court. To show it, one would have to find a painter, a book or a bill that made the trip.",
+  "check.i23": "Whose tradition is it?",
+  "check.i23.why": "Spain had conquered the land and brought the church orders. The painters made something new under those terms.",
+  "check.i24": "When does a label do harm?",
+  "check.i24.why": "Over fifty countries and thousands of years do not fit into one drawer.",
+  "check.i25": "What is left of the idea of schools?",
+  "check.i25.why": "A map is useful as well, although it is not the land.",
+  "check.i26": "Which question helps more than “which country?”",
+  "check.i26.why": "Wood, canvas, pigments and old bills can give answers. Feelings have no passport.",
+  "check.i27": "What does the stamp say?",
+  "check.i27.why": "That may well be meant kindly. Still it is a statement of the present.",
+  "check.i28": "Why did two neighbors paint differently?",
+  "check.i28.why": "Border, faith and buyers had come apart. Before 1580 the two had been much closer.",
+  "check.i29": "What does it mean to say “influenced by”?",
+  "check.i29.why": "Without a way the word is only a guess. And those who take something up choose it.",
+  "check.i30": "Which sentence is the most careful?",
+  "check.i30.why": "It gives the number and leaves room for the eighth."
+ }
+}

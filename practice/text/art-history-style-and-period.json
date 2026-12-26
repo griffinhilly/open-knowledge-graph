@@ -1,0 +1,197 @@
+{
+ "title": "Style and its names",
+ "intro": "You are learning to describe the look of a work, and to ask who gave its style a name.",
+ "errors": {
+  "lin": {
+   "means": "You may be looking at the subject and not at the edges.",
+   "next": "Ask: could you trace each form with a finger?"
+  },
+  "pai": {
+   "means": "You may take every painting for painterly.",
+   "next": "Ask: where does one form end and the next begin?"
+  },
+  "clo": {
+   "means": "You may be thinking of a closed room.",
+   "next": "Ask: does everything find its place inside the frame?"
+  },
+  "opn": {
+   "means": "You may be thinking of open air.",
+   "next": "Ask: does something go on beyond the edge?"
+  },
+  "self": {
+   "means": "Today groups often name themselves, so you may expect that.",
+   "next": "Ask: who used the word first, and when?"
+  },
+  "neutral": {
+   "means": "Old insults lose their sting, so a name can sound plain.",
+   "next": "Look up what the word meant at first."
+  },
+  "form": {
+   "means": "The look is what is in front of you, so it may seem enough.",
+   "next": "Ask who paid, who was allowed to learn and what was believed."
+  },
+  "context": {
+   "means": "You may have forgotten to look.",
+   "next": "Ask what in the picture shows it."
+  },
+  "absent": {
+   "means": "You may trust a list to be complete.",
+   "next": "Ask who made the list, and from what."
+  }
+ },
+ "tasks": {
+  "edges-and-frames": {
+   "title": "Edges and frames",
+   "about": "This checks that you can describe a look with pairs of words."
+  },
+  "who-made-the-label": {
+   "title": "Who made the label?",
+   "about": "This checks that you can tell what a style name can and cannot say."
+  },
+  "twice-the-same-picture": {
+   "title": "Twice the same picture",
+   "materials": "Paper and pencil",
+   "setup": "The picture in words:\n{w}",
+   "say": "Describe it only by its look: linear or painterly, closed or open, flat or deep. Now read what is known:\n{x}\nDescribe it again, only by its time: who made it, for whom and why. Underline what each text cannot say. Join the two in five sentences. Which of your words would its makers understand?",
+   "watch": [
+    {
+     "see": "If your first text explains why:",
+     "means": "The time has slipped in.",
+     "next": "Cross out “because” and what follows it."
+    },
+    {
+     "see": "If your second text could fit any picture:",
+     "means": "The look has got lost.",
+     "next": "Tie each fact to something you can see."
+    },
+    {
+     "see": "If one of the pairs does not fit:",
+     "means": "The pairs were made for European painting.",
+     "next": "Say so; that is a finding."
+    }
+   ]
+  },
+  "name-your-own-time": {
+   "title": "Name your own time",
+   "materials": "Paper and pencil",
+   "setup": "You give our time a style name, in the voice of {v}.",
+   "say": "Collect six things made in the last years, such as a poster, game, chair, song cover, building and shoe. Describe what at least four of them share. Find the name: {q}\nWrite three sentences for a schoolbook of the future. Then ask: which of the six does not fit? What happens to it in the book?",
+   "watch": [
+    {
+     "see": "If your name fits everything:",
+     "means": "Then it sorts nothing.",
+     "next": "Name something from today that it shuts out."
+    },
+    {
+     "see": "If all six things are from one shop:",
+     "means": "The sample makes the style.",
+     "next": "Swap two of them."
+    },
+    {
+     "see": "If your name makes fun of people:",
+     "means": "Many old names did.",
+     "next": "Mock the look, not a group of people."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "form": "Which of these four words fits the description best? Tap one. Then tap the check mark.",
+  "form.l": "You could trace each form with a finger.",
+  "form.p": "Light and color run into one another, and edges get lost.",
+  "form.c": "The picture rests in itself.",
+  "form.o": "The frame cuts something or a line leads out.",
+  "form.w1": "Each fold has an edge.",
+  "form.w2": "The outline alone would tell who it is.",
+  "form.w3": "Nothing melts into its neighbor.",
+  "form.w4": "Their edges are complete.",
+  "form.w5": "Lines make the forms, and color fills them.",
+  "form.w6": "Even the dark parts are bounded.",
+  "form.w7": "The parts are told apart by lines.",
+  "form.w8": "The forms do not depend on distance.",
+  "form.w9": "Patches of paint, not lines, make the cloth.",
+  "form.w10": "The edge is lost on purpose.",
+  "form.w11": "You see a crowd, though no figure is outlined.",
+  "form.w12": "Tones flow into one another.",
+  "form.w13": "The eye completes what is not drawn.",
+  "form.w14": "Surfaces melt together.",
+  "form.w15": "It is built from wet tones.",
+  "form.w16": "Light and dark count more than contour.",
+  "form.w17": "Their lines lead back to one another.",
+  "form.w18": "The sides close the picture.",
+  "form.w19": "Nothing pulls out of the frame.",
+  "form.w20": "The figures answer the shape of the frame.",
+  "form.w21": "The looks stay inside.",
+  "form.w22": "Nothing is cut off.",
+  "form.w23": "Level lines repeat the frame and calm it.",
+  "form.w24": "The flower rests within its border.",
+  "form.w25": "We think of what lies outside.",
+  "form.w26": "The cause lies beyond the frame.",
+  "form.w27": "The road does not end where the picture ends.",
+  "form.w28": "The look leads out into our space.",
+  "form.w29": "It looks like a chance view of something larger.",
+  "form.w30": "The border is crossed on purpose.",
+  "form.w31": "The street goes on, and the picture took a slice.",
+  "form.w32": "Its force does not begin in the picture.",
+  "who.i1": "What happened to the insult?",
+  "who.i1.why": "A name can change its sense when the people it was meant to hurt take it over.",
+  "who.i2": "What did the builders of those churches call it, as far as we know?",
+  "who.i2.why": "The Goths had nothing to do with it. The name came centuries later, from someone who disliked the style.",
+  "who.i3": "What did the word do then?",
+  "who.i3.why": "Only later did scholars use it without blame.",
+  "who.i4": "What was new in this?",
+  "who.i4.why": "Many writers before him had treated Baroque as a decline.",
+  "who.i5": "What are such pairs good for?",
+  "who.i5.why": "They sharpen the eye. They do not tell causes or worth.",
+  "who.i6": "What does the critic miss in the pairs?",
+  "who.i6.why": "Buyers, churches, wars and tools are not in the pairs.",
+  "who.i7": "Which sentence stays with the look?",
+  "who.i7.why": "The other two may be true, but they are about the world outside the picture.",
+  "who.i8": "What kind of explanation is this?",
+  "who.i8.why": "It gives a reason from the time. It must still be shown for each work.",
+  "who.i9": "What kind of reason is this?",
+  "who.i9.why": "Tools and supports belong to the world around a picture too.",
+  "who.i10": "Which sentence about Vermeer is right?",
+  "who.i10.why": "The label came after his death.",
+  "who.i11": "What does this show?",
+  "who.i11.why": "So always given later is false. Look at each case.",
+  "who.i12": "What follows?",
+  "who.i12.why": "A list shows the choice of its maker.",
+  "who.i13": "What changed in between?",
+  "who.i13.why": "The paintings stayed the same. Interest in her came back in the 20th century.",
+  "who.i14": "What does this do to a study of his style?",
+  "who.i14.why": "If the pile is wrong, the description of the style is wrong as well.",
+  "who.i15": "What does this explain?",
+  "who.i15.why": "A closed door is not a lack of talent.",
+  "who.i16": "What will the class think?",
+  "who.i16.why": "Examples make the picture of a style. Spain, Flanders, Mexico and Peru had their own Baroque.",
+  "who.i17": "What does this do to the idea “Baroque is European”?",
+  "who.i17.why": "Local artists, many of them Indigenous, made something of their own out of it.",
+  "who.i18": "What does the plan of the rooms say without words?",
+  "who.i18.why": "The plan is an opinion made of walls. Several museums have begun to change theirs.",
+  "who.i19": "Which one?",
+  "who.i19.why": "Japanese prints have a history of their own, with makers, buyers and disputes.",
+  "who.i20": "What does the filter copy?",
+  "who.i20.why": "Yellow tones and scratches are quickly copied. The time itself is not.",
+  "who.i21": "What does this teach?",
+  "who.i21.why": "Describing the look is the first step. The reasons lie elsewhere.",
+  "who.i22": "What does the sentence show?",
+  "who.i22.why": "People work, labels sort. If three labels are needed, talk about the work.",
+  "who.i23": "Which is the same kind of event?",
+  "who.i23.why": "Both names began as mockery and stayed.",
+  "who.i24": "When do the two heaps teach most?",
+  "who.i24.why": "Where the heaps differ, a question begins.",
+  "who.i25": "What is she here?",
+  "who.i25.why": "One case breaks the word typical, if it means all. The sentence tells more about its writer.",
+  "who.i26": "What had been the choice?",
+  "who.i26.why": "The name was there. Leaving it out was a decision.",
+  "who.i27": "What do you do?",
+  "who.i27.why": "If others can use it without you, the name says something.",
+  "who.i28": "Which label would mislead?",
+  "who.i28.why": "The look is borrowed. The date and the purpose are new.",
+  "who.i29": "What do both do?",
+  "who.i29.why": "Rebirth sounds like morning, middle sounds like a gap.",
+  "who.i30": "What would a good user of labels say?",
+  "who.i30.why": "A map is not the land either, and still you take it along."
+ }
+}

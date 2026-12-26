@@ -1,0 +1,930 @@
+{
+ "topic": "political-propaganda-art-history",
+ "learner": "self",
+ "understand": {
+  "what": "propaganda is a picture or text made on purpose to steer what many people think or do for somebody’s cause; it can lie, but it can also use true things and choose among them",
+  "how": "four common means: make a person greater than life; leave out or change; speak straight to the viewer; turn against an opponent",
+  "who": "it is found on all sides and in all ages: Augustus, Darius, Napoleon, both sides in the world wars, the Soviet Union, China, the United States, protest groups",
+  "not_all": "not every political picture is propaganda in the same degree: a picture that asks questions, names its maker and lets others answer is something else; the border is argued about",
+  "effect": "that a poster is famous does not show that it worked; one needs figures from before and after",
+  "power": "the difference lies also in power: a state that forbids all other pictures, or a voice among many",
+  "skill": "a well-made picture can serve a bad cause; one may admire the skill and reject the aim",
+  "ask": "questions: who made it, for whom, what am I to do, what is missing, who could answer back?"
+ },
+ "can": {
+  "means": {
+   "claim": "recognize",
+   "does": "tells by which means a picture works"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "explains how it works and checks claims on aim and effect"
+  },
+  "apart": {
+   "claim": "produce",
+   "does": "takes a poster apart with fixed questions"
+  },
+  "twist": {
+   "claim": "transfer",
+   "does": "shows one harmless event in a fair and in a slanted way"
+  }
+ },
+ "errors": {
+  "means-confused": {
+   "looks": "mixes up two of the means",
+   "suggests": "a picture often uses several",
+   "next": "ask: what does it do with the hero, the facts, me, the other?"
+  },
+  "misses-the-change": {
+   "looks": "does not notice that something was changed or left out",
+   "suggests": "one cannot see what is missing",
+   "next": "compare with another report of the same day"
+  },
+  "all-lies": {
+   "looks": "thinks that propaganda always lies",
+   "suggests": "the word sounds like a lie",
+   "next": "can a true picture be chosen so as to mislead?"
+  },
+  "only-the-others": {
+   "looks": "sees it only on the other side",
+   "suggests": "one’s own side seems simply right",
+   "next": "look for an example from your own side"
+  },
+  "famous-so-it-worked": {
+   "looks": "takes fame for effect",
+   "suggests": "one has seen the picture everywhere",
+   "next": "what did people do before and after? what else happened?"
+  },
+  "skill-is-truth": {
+   "looks": "takes skill for truth, or a bad aim for bad skill",
+   "suggests": "beauty persuades",
+   "next": "judge twice: how well is it made? what is it for?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the case shows",
+   "suggests": "a guess fills a gap",
+   "next": "stay with what is told"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-means",
+   "can": "means",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "means",
+    "groups": {
+     "great": "makes a person greater than life",
+     "cut": "leaves out or changes what happened",
+     "you": "speaks straight to the viewer",
+     "foe": "turns against an opponent"
+    },
+    "items": [
+     {
+      "t": "The statue gives the emperor the flawless body of a young god.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "At his feet rides a little god of love. It hints that he comes from the gods.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The king is carved far larger than everybody else on the rock.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The names of two great generals are carved in the stone under his horse. His own stands in front.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Rays of the sun go out from the leader’s head.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "On every square stands the same bronze man with his arm raised.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Children bring the president flowers. He alone is painted in color.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The young leader walks alone over the hilltops, clouds at his feet.",
+      "g": "great",
+      "e": {
+       "cut": "means-confused",
+       "you": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The day was sunny and the animal was a mule. The painting has a storm and a horse.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "In the new print of the photo the man beside the leader is gone. Water is where he stood.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The film shows the full half of the square. The empty half is never seen.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The caption says: “Today at the front.” The photo is four years old and from another land.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The mural of the strike shows only the end, not that others had led it.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The graph of the new jobs begins at 90 and not at zero.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Two photos have been joined. It looks as if the two politicians had met.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The brochure shows the new housing blocks. The camp behind them has been trimmed away.",
+      "g": "cut",
+      "e": {
+       "great": "misses-the-change",
+       "you": "misses-the-change",
+       "foe": "misses-the-change"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A finger points out of the poster at whoever walks by.",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "“Have YOU signed up yet?” asks the soldier and looks you in the eye.",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The poster asks: “What will you tell your children that you did?”",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A worker rolls up her sleeve: “We can do it!”",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "“Your coin builds the ship.” Below there is a slot in the wood.",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A mirror hangs in the frame: “This person can stop the fire.”",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "“Save water. It depends on you,” says the tap with a face.",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The four freedoms are shown as scenes from any small town, and below: buy bonds.",
+      "g": "you",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "foe": "means-confused"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The other party is a fox in the henhouse.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The enemy has no face, only a shadow and a claw.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Works that the rulers hate hang crowded, without frames, and mocking words stand on the wall.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The rival is drawn tiny, on a throne far too large, with his feet dangling.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The rival lies on his back in the dust, and the text below calls him a liar.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A photomontage shows a dictator whose speech turns coins into tin.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "“They want to take everything from you”: a dark hand reaches over the map.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Two lists: on our side only good words, on theirs only bad ones.",
+      "g": "foe",
+      "e": {
+       "great": "means-confused",
+       "cut": "means-confused",
+       "you": "means-confused"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "aim-means-effect",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "judge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In 1800 Napoleon crossed the Alps on a mule, led by a guide, in fine weather. David painted a fiery horse and a storm. Napoleon had asked to be shown calm on a fiery horse.",
+      "a": "He painted the image, not the day.",
+      "no": {
+       "He had been given a false report of the day.": "all-lies",
+       "He could not paint mules as well as horses.": "skill-is-truth"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In 1850 Delaroche paints Napoleon tired, on a mule, in the snow.",
+      "a": "No, it also wants to show him in a certain way.",
+      "no": {
+       "Yes, for a mule cannot be used for propaganda.": "all-lies",
+       "No, for it was ordered by Napoleon himself.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“This poster only shows true things. So it is not propaganda.”",
+      "a": "True things can be chosen so as to mislead.",
+      "no": {
+       "A poster cannot show anything that is true.": "all-lies",
+       "Propaganda must have words, not only pictures.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Britain, 1914: a poster with the pointing Lord Kitchener becomes famous. In September more men volunteer than ever before or after. The poster spreads further, and still the numbers fall.",
+      "a": "Its fame is no proof of its effect.",
+      "no": {
+       "It proves that posters win wars.": "famous-so-it-worked",
+       "It proves that nobody ever saw it.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“We Can Do It!” hung for two weeks in 1943 in the factories of one company. It was meant to keep up the workers’ spirits. In the 1980s it became a sign of the women’s movement.",
+      "a": "A picture can get a new job later.",
+      "no": {
+       "It was made for the women’s movement.": "goes-too-far",
+       "It was famous all through the war.": "famous-so-it-worked"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The finger that points at you: Britain 1914, USA 1917, Germany 1919, Soviet Russia 1920.",
+      "a": "The means works for any cause.",
+      "no": {
+       "The four countries had the same aims.": "goes-too-far",
+       "Only the first was propaganda, the others were art.": "only-the-others"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In 1937 the government of the Spanish Republic, in the middle of a civil war, ordered a picture from Picasso for a world’s fair. Then planes that fought for its enemies bombed the town of Guernica. He painted that. It hung under his name, and people argued about it.",
+      "a": "It accuses under a known name, and others could answer.",
+      "no": {
+       "It takes no side and only reports.": "goes-too-far",
+       "It cannot persuade, since it has no colors.": "skill-is-truth"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Munich, 1937: 650 modern works are crowded into narrow rooms, many without frames, with mocking words on the walls. They had been taken out of the museums. Next door there is a show of approved art.",
+      "a": "Visitors should laugh at modern art.",
+      "no": {
+       "Visitors should make up their own minds.": "goes-too-far",
+       "The artists should become better known.": "famous-so-it-worked"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two million people came to that show against modern art. About half as many came to the approved art.",
+      "a": "That many came, not why",
+      "no": {
+       "That all of them hated modern art": "famous-so-it-worked",
+       "That all of them loved it in secret": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "In 1940 an official of the Soviet leader Stalin was shot. Afterward the man was painted out of a photo that showed both.",
+      "a": "To change the past",
+      "no": {
+       "To make the photo sharper": "misses-the-change",
+       "To protect the man’s family": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You have two prints of the same scene from two years.",
+      "a": "Compare them bit by bit",
+      "no": {
+       "Take the later one, since it is newer": "misses-the-change",
+       "Take the more beautiful one": "skill-is-truth"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Under the Roman emperors most silver coins bore the ruler’s head, often with a short text on his deeds.",
+      "a": "His face goes everywhere.",
+      "no": {
+       "They make him richer with every sale.": "goes-too-far",
+       "They let the people vote on him.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Darius of Persia had his victory carved at Behistun, a hundred meters above the road, in three languages. Nobody could read it from below. Copies went through the empire.",
+      "a": "The rock impresses, and the copies tell.",
+      "no": {
+       "The writers had made a mistake with the height.": "goes-too-far",
+       "It was to stay a secret from the people.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "At Behistun Darius says that all who rose against him were liars.",
+      "a": "That of the winner",
+      "no": {
+       "That of the rebels": "goes-too-far",
+       "That of a neutral judge": "misses-the-change"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Soviet Union, from 1934 on: only one style is allowed. It must be easy to grasp and show the bright future.",
+      "a": "Whoever paints otherwise is shut out.",
+      "no": {
+       "Many painters like the same style.": "goes-too-far",
+       "Some of the pictures are well painted.": "skill-is-truth"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Harvest: all laugh, corn stands high, the machines gleam. In those years there was famine in parts of the country.",
+      "a": "No, it shows a wish as if it were already a fact.",
+      "no": {
+       "Yes, since corn is painted leaf by leaf.": "skill-is-truth",
+       "No, since farmers cannot be shown in art.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A poster of 1967 shows young Mao alone on his way to a strike. Some 900 million copies were made. The strike had also been led by others, such as Liu Shaoqi. He had just fallen from favor.",
+      "a": "The share of a rival",
+      "no": {
+       "The place of the strike": "goes-too-far",
+       "The name of the paper mill": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "USA, 1943: freedom from want is a family dinner, freedom of speech a man who stands up at a meeting. The tour of the pictures brought in more than 130 million dollars in war bonds.",
+      "a": "A big idea gets a kitchen table.",
+      "no": {
+       "It frightens people with the enemy.": "means-confused",
+       "It hides that money is wanted.": "misses-the-change"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Rockwell’s dinner of 1943 shows a white family. The army of the USA was segregated then.",
+      "a": "Many who were fighting for that freedom",
+      "no": {
+       "Only people from other countries": "only-the-others",
+       "Nobody, for the table is full": "misses-the-change"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "John Heartfield cut photos and put them together so that a dictator’s big words looked hollow. A weekly printed them for hundreds of thousands. In 1933 he had to flee.",
+      "a": "With the same tools, turned against power",
+      "no": {
+       "By never using photos or posters themselves": "all-lies",
+       "By asking the dictator for permission": "goes-too-far"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "City A: the mayor’s party hangs posters, and so do the others. City B: only the leader’s posters are allowed.",
+      "a": "In A one can compare, in B one cannot.",
+      "no": {
+       "In A the posters are true, in B they are lies.": "all-lies",
+       "In A they are art, in B they are propaganda.": "only-the-others"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A poster for a cruel regime is brilliantly drawn.",
+      "a": "Yes, and say at once what it served",
+      "no": {
+       "No, for bad aims make bad drawings": "skill-is-truth",
+       "Yes, and so the aim no longer matters": "skill-is-truth"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A health office hangs posters: “Wash your hands.” It says who it is and gives the reason.",
+      "a": "It steers too, but it does so openly and with reasons.",
+      "no": {
+       "No, it steers no one, for it is for the good.": "only-the-others",
+       "Yes, and so one had better not wash.": "all-lies"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You see a poster that makes you angry at once.",
+      "a": "Who wants me to be angry, and what for?",
+      "no": {
+       "Whom can I send it to as fast as possible?": "goes-too-far",
+       "Is it printed on good paper?": "skill-is-truth"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The same head hangs in school, office and station for twenty years.",
+      "a": "What one always sees comes to seem natural.",
+      "no": {
+       "What one always sees gets more true each day.": "skill-is-truth",
+       "What one always sees nobody can remember.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "A monument thanks a general for “order in the south”. It does not say that villages were burned for it.",
+      "a": "Those who suffered are missing.",
+      "no": {
+       "The general’s nose is too long.": "skill-is-truth",
+       "The word “south” is too short.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A town wants to know whether its “save water” poster works.",
+      "a": "Compare use with a like town that has no poster",
+      "no": {
+       "Ask the designer whether the poster is good": "famous-so-it-worked",
+       "Count how many people have photographed it": "famous-so-it-worked"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Augustus in marble, a pointing finger, a retouched photo, a fox in the henhouse",
+      "a": "Somebody wants many to think a certain thing.",
+      "no": {
+       "Somebody has told a lie in each of them.": "all-lies",
+       "Somebody from the same country made them.": "only-the-others"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You have one election poster in front of you, and nothing else.",
+      "a": "“It wants the candidate to look calm and safe.”",
+      "no": {
+       "“It won the candidate the election.”": "famous-so-it-worked",
+       "“It shows that the candidate is calm.”": "skill-is-truth"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pupil has collected ten posters. All ten come from countries that were enemies of her own.",
+      "a": "One’s own side is the hardest to see.",
+      "no": {
+       "One’s own side did it in the worst way.": "goes-too-far",
+       "One’s own side did not need any.": "only-the-others"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-a-poster-apart",
+   "can": "apart",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "a poster of an office or charity in your town: water, health, traffic",
+      "h": "means can serve a good cause: look for them all the same"
+     },
+     {
+      "p": "“We Can Do It!”, USA 1943 (in an online encyclopedia)",
+      "h": "for whom was it made then, and who uses it today?"
+     },
+     {
+      "p": "David’s Napoleon Crossing the Alps, 1801 (in an online encyclopedia)",
+      "h": "what did the real day look like? the article tells"
+     },
+     {
+      "p": "an advertisement for a drink or a phone",
+      "h": "it sells a thing and not a leader, but with the same tools"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "your picture: {p}. A hint: {h}",
+   "ask": "look for ten seconds, then away: what stuck? how do you feel? | write down: who made it? for whom? | what am I to think or do? | which means do you find: a person made greater, something left out, a straight look at me, an opponent made bad? circle the spot | what would I need to know that is not there? where could I look it up? | judge twice: how well is it made, from 1 to 5? how fair is it, from 1 to 5?",
+   "watch": [
+    {
+     "see": "says: that is just an ad",
+     "means": "the tools are the same",
+     "next": "go through the four means one by one"
+    },
+    {
+     "see": "the grade for made and the grade for fair are always alike",
+     "means": "skill and fairness are two things",
+     "next": "think of a clumsy poster for a good cause"
+    },
+    {
+     "see": "finds a lie nowhere",
+     "means": "there may be none",
+     "next": "then ask for the choice: what else would have been true?"
+    },
+    {
+     "see": "is unsure who made it",
+     "means": "that too is a finding",
+     "next": "write: maker not named"
+    }
+   ],
+   "safety": "choose posters from the list or from your street; do not go looking for hateful pictures"
+  },
+  {
+   "id": "two-versions-of-a-small-event",
+   "can": "twist",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "e": "the cat has knocked over a glass",
+      "s": "the cat, hero of the kitchen, frees the table from a danger"
+     },
+     {
+      "e": "the school team lost 1 to 2",
+      "s": "our unbeaten will; the score is nowhere to be found"
+     },
+     {
+      "e": "it rained on the picnic",
+      "s": "the Sun Party promised sunshine; vote for the umbrella"
+     },
+     {
+      "e": "somebody forgot to water the plant",
+      "s": "the plant fought to the last leaf; which of you will take over the can?"
+     }
+    ]
+   },
+   "materials": "two sheets, pencil or felt pens",
+   "setup": "the event: {e}. It is harmless on purpose",
+   "ask": "sheet 1: a fair report, one drawing and two sentences; who, what, when, and what one does not know | sheet 2: a poster that steers; choose two of the four means: make somebody greater, leave out, speak to the viewer, make an opponent look bad. One idea: {s} | write on the back of sheet 2 which spot does what | show sheet 2 alone to somebody, if you like, and ask what happened; then show sheet 1 | which sheet took longer? which one would be shared more? | write across the bottom of sheet 2: exercise",
+   "watch": [
+    {
+     "see": "sheet 2 contains a plain lie",
+     "means": "one can do that, but it is the weakest trick",
+     "next": "try it with nothing but true things"
+    },
+    {
+     "see": "the opponent is a real person",
+     "means": "then the game hurts",
+     "next": "take the rain, the dust or the clock"
+    },
+    {
+     "see": "sheet 1 is boring",
+     "means": "fair does not mean dull",
+     "next": "begin with the most surprising true detail"
+    },
+    {
+     "see": "is proud of how well sheet 2 works",
+     "means": "rightly so",
+     "next": "ask: where did somebody last do this with me?"
+    }
+   ],
+   "safety": "no real persons or groups as opponents; do not post sheet 2 without the word exercise"
+  }
+ ],
+ "left_out": {
+  "hateful pictures and slogans": "described at most as “a dark hand”; none is quoted or shown",
+  "Triumph of the Will and other films": "left out of the quiz; one line on skill and aim is enough",
+  "protest art as such": "political-activist-art",
+  "who pays for art in general": "patronage-systems-and-artistic-production",
+  "today’s parties": "no real party or person of today"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Augustus_of_Prima_Porta",
+  "https://en.wikipedia.org/wiki/Behistun_Inscription",
+  "https://en.wikipedia.org/wiki/Napoleon_Crossing_the_Alps",
+  "https://en.wikipedia.org/wiki/Censorship_of_images_in_the_Soviet_Union",
+  "https://en.wikipedia.org/wiki/We_Can_Do_It!",
+  "https://en.wikipedia.org/wiki/Lord_Kitchener_Wants_You",
+  "https://en.wikipedia.org/wiki/Four_Freedoms_(Rockwell)",
+  "https://en.wikipedia.org/wiki/Chairman_Mao_Goes_to_Anyuan",
+  "https://en.wikipedia.org/wiki/Degenerate_Art_exhibition",
+  "https://en.wikipedia.org/wiki/Guernica_(Picasso)",
+  "https://en.wikipedia.org/wiki/John_Heartfield",
+  "https://en.wikipedia.org/wiki/Socialist_realism",
+  "https://en.wikipedia.org/wiki/Nikolai_Yezhov"
+ ],
+ "lines": {
+  "means": "by which means does this picture work?",
+  "means.great": "The person is raised above all others.",
+  "means.cut": "The viewer gets another past than the one that was.",
+  "means.you": "You are to feel meant and to act.",
+  "means.foe": "The other side is made to look bad, foolish or dangerous.",
+  "means.r1": "Augustus was shown young and flawless all his life.",
+  "means.r2": "The small Cupid beside Augustus points to Venus as an ancestor.",
+  "means.r3": "So Darius had himself carved at Behistun. Size stands for rank.",
+  "means.r4": "In David’s picture Bonaparte is set beside Hannibal and Charlemagne.",
+  "means.r5": "The light makes him look like a holy figure.",
+  "means.r6": "He seems to be everywhere and to watch over all.",
+  "means.r7": "All looks and all color go to him.",
+  "means.r8": "So a poster of 1967 shows Mao. He looks chosen.",
+  "means.r9": "Weather and animal were changed. So David painted Napoleon’s crossing of the Alps in 1800.",
+  "means.r10": "This was done in the Soviet Union after an official had fallen from favor.",
+  "means.r11": "Each shot is real. What matters was left out.",
+  "means.r12": "The picture is real, but the words change what it shows.",
+  "means.r13": "Somebody’s share has been dropped from the story.",
+  "means.r14": "The cut axis makes a small step look like a leap.",
+  "means.r15": "The meeting never took place.",
+  "means.r16": "The edge of the photo decides what we learn.",
+  "means.r17": "It was used in Britain in 1914, then in the USA, Germany and Russia.",
+  "means.r18": "Look and question make it hard to walk on.",
+  "means.r19": "It works with shame in advance.",
+  "means.r20": "The “we” takes the viewer in. In 1943 it hung for two weeks in a few factories.",
+  "means.r21": "You are given something to do at once.",
+  "means.r22": "The viewer becomes the picture.",
+  "means.r23": "A good cause uses the same means.",
+  "means.r24": "Rockwell’s pictures of 1943 brought it home, so that people would give money.",
+  "means.r25": "An animal is to replace every argument.",
+  "means.r26": "Whoever has no face is easier to fear.",
+  "means.r27": "In 1937 the Nazi state ran a show like this against modern art.",
+  "means.r28": "He is to look ridiculous.",
+  "means.r29": "At Behistun the losers are shown as liars and prisoners.",
+  "means.r30": "John Heartfield mocked those in power this way. Mockery is a weapon of the weak as well.",
+  "means.r31": "The danger is drawn. A proof is not given.",
+  "means.r32": "No side is all good or all bad.",
+  "judge.i1": "What did David change, and why?",
+  "judge.i1.why": "The aim was a legend. Some fifty years later another painter showed the mule.",
+  "judge.i2": "Is a picture with a mule free of any aim?",
+  "judge.i2.why": "It is closer to the facts. Even so it chooses: a man who endures.",
+  "judge.i3": "What is the weak step?",
+  "judge.i3.why": "Ask what a viewer would need to know as well.",
+  "judge.i4": "What can we say about the effect?",
+  "judge.i4.why": "If the poster alone did it, the numbers should not have fallen. The start of the war, friends and pay played a part.",
+  "judge.i5": "What does this story show?",
+  "judge.i5.why": "In the war hardly anybody knew it. We know it from T-shirts.",
+  "judge.i6": "Why was the same gesture used on all sides?",
+  "judge.i6.why": "So the means does not tell you whether a cause is good.",
+  "judge.i7": "What sets this picture apart from a poster that names no maker?",
+  "judge.i7.why": "It takes sides, and a government paid for it. So some call it propaganda too. But you can see who speaks, and you may disagree.",
+  "judge.i8": "What did the rulers want with this show?",
+  "judge.i8.why": "The way of hanging gave the verdict before anybody could look.",
+  "judge.i9": "What does the number of visitors prove?",
+  "judge.i9.why": "Some may have come to scoff, others to see the pictures one last time. A count gives no reason.",
+  "judge.i10": "Why remove a man from a photo?",
+  "judge.i10.why": "Whoever holds the pictures holds the memory. Older prints gave it away.",
+  "judge.i11": "How can a fake like this be found?",
+  "judge.i11.why": "Shadows, railings and hands betray the gap. A second source is worth more than a sharp eye.",
+  "judge.i12": "What do coins do for a ruler?",
+  "judge.i12.why": "Nobody can do without money. No statue travels that far.",
+  "judge.i13": "Why three languages, high up on a cliff?",
+  "judge.i13.why": "The two do different jobs: awe on the spot, the story in every province.",
+  "judge.i14": "Whose report do we have here?",
+  "judge.i14.why": "He had every reason to call them so. Some historians doubt his story of how he came to the throne.",
+  "judge.i15": "What is a sign that a state steers art?",
+  "judge.i15.why": "Liking the same thing is not yet force. The ban is.",
+  "judge.i16": "Is “Socialist Realism” realism?",
+  "judge.i16.why": "Exact painting and a false picture go together very well.",
+  "judge.i17": "What did this poster leave out?",
+  "judge.i17.why": "Nothing in the picture is wrong by itself. The gap makes the claim.",
+  "judge.i18": "What does Rockwell’s way do?",
+  "judge.i18.why": "It is persuasion, by a democracy, for a cause that many find good. One may still ask who does not sit at the table.",
+  "judge.i19": "Who does not sit at the table?",
+  "judge.i19.why": "To ask this does not make the picture worthless. One sees what it promised, and to whom.",
+  "judge.i20": "How did artists hit back?",
+  "judge.i20.why": "His pictures persuade too. But it was he who risked his life, not the reader.",
+  "judge.i21": "What is the difference between the two?",
+  "judge.i21.why": "Posters in A can lie as well. But somebody may answer there.",
+  "judge.i22": "May one admire the skill?",
+  "judge.i22.why": "Two questions, two answers. Whoever sees the skill is less easily caught by it.",
+  "judge.i23": "Is this propaganda as well?",
+  "judge.i23.why": "Some people keep the word for bad aims, others do not. What helps is to say how it steers.",
+  "judge.i24": "Which question comes first?",
+  "judge.i24.why": "Anger is often the aim. A pause gives you back the choice.",
+  "judge.i25": "What does repeating do?",
+  "judge.i25.why": "Nobody is persuaded on one day. Habit does the work.",
+  "judge.i26": "How can a statue mislead without a false word?",
+  "judge.i26.why": "Ask those who are not on the base. Many cities now add a second plate.",
+  "judge.i27": "What would be a fair test of the effect?",
+  "judge.i27.why": "One changes one thing and keeps the rest alike. Rain could also be the cause otherwise.",
+  "judge.i28": "What do all these have in common?",
+  "judge.i28.why": "The means differ. The aim to steer many is what joins them.",
+  "judge.i29": "Which sentence is the most careful?",
+  "judge.i29.why": "One can see the aim in the picture. One cannot see the effect or the truth.",
+  "judge.i30": "Why look for examples from one’s own side?",
+  "judge.i30.why": "What agrees with us does not look like persuasion."
+ }
+}

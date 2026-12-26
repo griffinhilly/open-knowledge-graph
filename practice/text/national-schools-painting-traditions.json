@@ -1,0 +1,204 @@
+{
+ "title": "Schools of painting",
+ "intro": "You are learning what a national school of painting is. You ask which habits have causes and which names came later.",
+ "errors": {
+  "label-for-cause": {
+   "means": "You may be taking a later name for a cause at the time.",
+   "next": "Ask who used the name first, and when."
+  },
+  "cause-for-label": {
+   "means": "Both may name a place, but one is a cause and one a label.",
+   "next": "Ask whether it says how people worked or what they were called later."
+  },
+  "contact-for-local": {
+   "means": "Something typical of a place may have come from outside.",
+   "next": "Ask where the person, the paint or the print came from."
+  },
+  "in-the-blood": {
+   "means": "A style is not explained by the nature of a people.",
+   "next": "Ask who taught them, and what a newcomer taught there would paint."
+  },
+  "all-the-same": {
+   "means": "The painters of one place did not all paint alike.",
+   "next": "Compare two painters from the same street."
+  },
+  "only-one-home": {
+   "means": "A painter may have more than one home.",
+   "next": "List the stops of the life."
+  },
+  "schools-are-nothing": {
+   "means": "Blurred borders do not make a school useless.",
+   "next": "Name the habits that were shared, and where they came from."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case gives.",
+   "next": "Stay with what is told."
+  }
+ },
+ "tasks": {
+  "cause-contact-label": {
+   "title": "Cause, contact or label?",
+   "about": "This checks that you can tell a cause at the time from a contact or a later label."
+  },
+  "does-the-claim-hold": {
+   "title": "Does the claim hold?",
+   "about": "This checks that you can test a claim about where a style comes from."
+  },
+  "hang-it-twice": {
+   "title": "Hang it twice",
+   "materials": "six slips of paper, a pencil; a book or a website",
+   "setup": "Your collection: {m}. Write one on each slip.",
+   "say": "Order 1: lay them out by {o}. Give each group a door sign. What does this order show, and what does it hide?\nOrder 2: lay them out by {p}. Look up what you do not know.\nWhich slip moved farthest? Tell its journey in three sentences. Which slip fits nowhere? Do not force it; write why.\nFor visitors with ten minutes, which order would you choose? Write a warning beside the door.",
+   "watch": [
+    {
+     "see": "If the first order seems the natural one:",
+     "means": "You may simply be used to it.",
+     "next": "Ask who drew those borders, and when."
+    },
+    {
+     "see": "If one slip belongs in two groups:",
+     "means": "That is a real find.",
+     "next": "Cut the slip in half or draw an arrow."
+    },
+    {
+     "see": "If you cannot find who learned from whom:",
+     "means": "Often nobody knows.",
+     "next": "Write “not known” and invent no teacher."
+    },
+    {
+     "see": "If you decide that all sorting is wrong:",
+     "means": "Every order shows something.",
+     "next": "Name one good question for each order."
+    }
+   ]
+  },
+  "more-than-one-home": {
+   "title": "More than one home",
+   "materials": "paper, pencil, an outline of a map if you have one",
+   "setup": "The person: {n}. The life: {s}.",
+   "say": "Draw the stops as a line with years, or on a map. Under each stop, write what the person could learn or sell there. Mark guesses with “?”.\nWrite a wall label of at most 60 words, never with just one country.\nWrite the label a proud nation might hang. What does it leave out?\nIn which room would you hang the work, and why?\nWhat would your own label hold: places, languages, teachers?",
+   "watch": [
+    {
+     "see": "If your label is only a list of places:",
+     "means": "The art is missing.",
+     "next": "Say what one stop changed in the work."
+    },
+    {
+     "see": "If you pick the birthplace as the real home:",
+     "means": "Learning often counts more.",
+     "next": "Ask where the hand was trained."
+    },
+    {
+     "see": "If you use today’s names of states:",
+     "means": "The borders were different then.",
+     "next": "Write “today in” before the name."
+    },
+    {
+     "see": "If your guesses turn into facts:",
+     "means": "The life has gaps.",
+     "next": "Write “perhaps” or add a question mark."
+    }
+   ],
+   "safety": "Your own label is private. Do not post it online."
+  }
+ },
+ "lines": {
+  "cause": "What is this sentence about? Tap one. Then tap the check mark.",
+  "cause.local": "It names how people on the spot learned, worked or bought.",
+  "cause.contact": "Something crossed a border and changed the art.",
+  "cause.label": "Later people did the naming or sorting.",
+  "cause.r1": "A rule of training passes on common habits.",
+  "cause.r2": "Climate and material explain a habit.",
+  "cause.r3": "That is how a style lasts for generations in Japan.",
+  "cause.r4": "The buyers on the spot shape what is painted.",
+  "cause.r5": "Neighbors learn from neighbors.",
+  "cause.r6": "The rule keeps strangers out and the local manner in.",
+  "cause.r7": "A material on the spot gives the pictures a common tone.",
+  "cause.r8": "A family hands down its habits.",
+  "cause.r9": "One exam forms one taste.",
+  "cause.r10": "A common model makes for likeness.",
+  "cause.r11": "His purse shapes the court’s style.",
+  "cause.r12": "So Mughal painting began: Persian teachers, Indian painters.",
+  "cause.r13": "The painter traveled, and his art changed.",
+  "cause.r14": "Paper is light and travels far.",
+  "cause.r15": "El Greco carried two arts along to a third place.",
+  "cause.r16": "The pigment has a longer journey than the painter.",
+  "cause.r17": "Weddings moved artists from court to court.",
+  "cause.r18": "They changed how painters there cut their scenes.",
+  "cause.r19": "So Japan and the Bengal School met soon after 1900.",
+  "cause.r20": "The most “Japanese” school began with Chinese models.",
+  "cause.r21": "The Portinari Altarpiece did just that in 1483.",
+  "cause.r22": "War moved people, and they brought their skills.",
+  "cause.r23": "The name became popular some 450 years after the works.",
+  "cause.r24": "The new order in the rooms made the schools look like facts.",
+  "cause.r25": "It means Japanese painting. Before, nobody had needed the word.",
+  "cause.r26": "He could not have known the Germany of that book.",
+  "cause.r27": "The picture has stayed the same. The sorting has changed.",
+  "cause.r28": "The state is younger than he is.",
+  "cause.r29": "He sorts by a supposed nature and names no teacher or buyer.",
+  "cause.r30": "Here the word stands for a guess.",
+  "cause.r31": "The quarrel is about pride today, not about his brush.",
+  "cause.r32": "The borders of today were not there in their time.",
+  "cause.r33": "The map puts later states into an earlier time.",
+  "check.i1": "What is the weak step? Tap one. Then tap the check mark.",
+  "check.i1.why": "Homes bought small pictures, and churches ordered none. That can be checked. “How they are” cannot.",
+  "check.i2": "Which test would show that a style is learned? Tap one. Then tap the check mark.",
+  "check.i2.why": "El Greco from Crete is such a case. If a newcomer can do it, birth is not the cause.",
+  "check.i3": "Where does El Greco belong? Tap one. Then tap the check mark.",
+  "check.i3.why": "Each stop left something in his pictures. One line on the wall is too short for him.",
+  "check.i4": "What did Crete belong to in 1541? Tap one. Then tap the check mark.",
+  "check.i4.why": "The Greek state dates from the 19th century. His language was Greek all the same.",
+  "check.i5": "Why was van Eyck claimed by several nations? Tap one. Then tap the check mark.",
+  "check.i5.why": "Belgium was founded in 1830. A famous painter makes a young nation look old.",
+  "check.i6": "What did the new way of hanging do? Tap one. Then tap the check mark.",
+  "check.i6.why": "An order on the wall teaches without a word. Many museums still follow it.",
+  "check.i7": "What was good about it? Tap one. Then tap the check mark.",
+  "check.i7.why": "Teacher and pupil hang side by side. As a tool it works well.",
+  "check.i8": "And what is bad about it? Tap one. Then tap the check mark.",
+  "check.i8.why": "The sign tells where he ended up, not what he brought along.",
+  "check.i9": "Whom should one read with care here? Tap one. Then tap the check mark.",
+  "check.i9.why": "He knew a great deal. But he was also cheering for his own city.",
+  "check.i10": "What does this contrast hide? Tap one. Then tap the check mark.",
+  "check.i10.why": "As a rule of thumb it helps. Look at single works, and exceptions turn up everywhere.",
+  "check.i11": "How did the Kano school last for over 300 years? Tap one. Then tap the check mark.",
+  "check.i11.why": "Adoption shows it: the hand counted, not the birth.",
+  "check.i12": "Was there room for difference in the Kano school? Tap one. Then tap the check mark.",
+  "check.i12.why": "What they shared was training and models. What they made of it differed.",
+  "check.i13": "Why was the word Nihonga needed? Tap one. Then tap the check mark.",
+  "check.i13.why": "One often names one’s own only when something else arrives.",
+  "check.i14": "Was Nihonga simply the old way? Tap one. Then tap the check mark.",
+  "check.i14.why": "A tradition that is defended changes as well.",
+  "check.i15": "What did the Bengal School want? Tap one. Then tap the check mark.",
+  "check.i15.why": "National did not mean closed. It chose other partners.",
+  "check.i16": "Why do the murals of Mexico count as national art? Tap one. Then tap the check mark.",
+  "check.i16.why": "He studied wall painting in Italy and ancient Mexican art at home.",
+  "check.i17": "What does this find change? Tap one. Then tap the check mark.",
+  "check.i17.why": "National pride likes to have inventors. Mostly there is a longer story.",
+  "check.i18": "What is a fair title for this room? Tap one. Then tap the check mark.",
+  "check.i18.why": "Place and time are certain. A soul cannot be checked, and Belgium was not founded until 1830.",
+  "check.i19": "What do the two have in common? Tap one. Then tap the check mark.",
+  "check.i19.why": "The label holds together a market. It does not describe one hand.",
+  "check.i20": "How would you check this sentence? Tap one. Then tap the check mark.",
+  "check.i20.why": "Whoever picks extremes always finds a difference.",
+  "check.i21": "Why do paintings from one town look related? Tap one. Then tap the check mark.",
+  "check.i21.why": "Siena was a city state. Nobody there painted “Italian”.",
+  "check.i22": "What does the marriage explain? Tap one. Then tap the check mark.",
+  "check.i22.why": "It is likely that new forms came with her court. To show it, one would have to find a painter, a book or a bill that made the trip.",
+  "check.i23": "Whose tradition is it? Tap one. Then tap the check mark.",
+  "check.i23.why": "Spain had conquered the land and brought the church orders. The painters made something new under those terms.",
+  "check.i24": "When does a label do harm? Tap one. Then tap the check mark.",
+  "check.i24.why": "Over fifty countries and thousands of years do not fit into one drawer.",
+  "check.i25": "What is left of the idea of schools? Tap one. Then tap the check mark.",
+  "check.i25.why": "A map is useful as well, although it is not the land.",
+  "check.i26": "Which question helps more than “which country?” Tap one. Then tap the check mark.",
+  "check.i26.why": "Wood, canvas, pigments and old bills can give answers. Feelings have no passport.",
+  "check.i27": "What does the stamp say? Tap one. Then tap the check mark.",
+  "check.i27.why": "That may well be meant kindly. Still it is a statement of the present.",
+  "check.i28": "Why did two neighbors paint differently? Tap one. Then tap the check mark.",
+  "check.i28.why": "Border, faith and buyers had come apart. Before 1580 the two had been much closer.",
+  "check.i29": "What does it mean to say “influenced by”? Tap one. Then tap the check mark.",
+  "check.i29.why": "Without a way the word is only a guess. And those who take something up choose it.",
+  "check.i30": "Which sentence is the most careful? Tap one. Then tap the check mark.",
+  "check.i30.why": "It gives the number and leaves room for the eighth."
+ }
+}

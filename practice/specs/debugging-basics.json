@@ -1,0 +1,1589 @@
+{
+ "topic": "debugging-basics",
+ "learner": "self",
+ "understand": {
+  "bug": "a bug is a place where the program does something else than its writer wanted",
+  "kinds": "syntax error: the text cannot be read, nothing runs; error while running: it starts and then stops; logic error: it runs to the end and gives a wrong result with no message",
+  "trace": "tracing: a table with one column for each name; go line by line and write each new value",
+  "hunt": "compare what you expect with what is there; the bug lies between the last place that is right and the first that is wrong",
+  "guess": "make one guess, say what it foretells, change one thing, look again",
+  "first": "a wrong program can often be mended in more than one place; the line to look for is the one where the first wrong value is made",
+  "place": "the line where it stops is where it shows, not always where it began"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "tells the three kinds of error apart"
+  },
+  "trace": {
+   "claim": "produce",
+   "does": "follows the values through a short program"
+  },
+  "where": {
+   "claim": "explain",
+   "does": "finds the line to change"
+  },
+  "next": {
+   "claim": "transfer",
+   "does": "says what a test result proves about the place of the bug"
+  },
+  "table": {
+   "claim": "produce",
+   "does": "makes a trace table by hand"
+  },
+  "report": {
+   "claim": "explain",
+   "does": "writes down a bug so that somebody else can find it"
+  }
+ },
+ "errors": {
+  "mixes-up-the-kinds": {
+   "looks": "names another kind of error",
+   "suggests": "two questions sort them: does it start? does it say anything?",
+   "next": "ask: can it be read? does it reach the end? is the result right?"
+  },
+  "overlooks-the-wrong-result": {
+   "looks": "takes a finished run for a right one",
+   "suggests": "no message does not mean no bug",
+   "next": "work out the result by hand and compare"
+  },
+  "one-round-off": {
+   "looks": "counts one round too many or too few",
+   "suggests": "the end of a range is not reached: range(1, 4) gives 1, 2, 3",
+   "next": "write the values of the counter down first"
+  },
+  "keeps-the-old-value": {
+   "looks": "uses the value from before the change",
+   "suggests": "a name holds only its newest value",
+   "next": "cross out the old value in your table"
+  },
+  "stops-too-early": {
+   "looks": "gives a value from the middle of the run",
+   "suggests": "the loop may have been left one step early",
+   "next": "say after each line: which line comes next?"
+  },
+  "joins-or-adds-wrongly": {
+   "looks": "mixes up adding and replacing",
+   "suggests": "= puts a new value in the place of the old one",
+   "next": "read the line aloud: total becomes total plus n"
+  },
+  "blames-the-wrong-line": {
+   "looks": "points at a line that is right",
+   "suggests": "the line where it shows is not always the line that caused it",
+   "next": "trace from the top, and stop at the first wrong value"
+  },
+  "looks-before-the-right-place": {
+   "looks": "searches before a place where all is still right",
+   "suggests": "a right value clears everything that made it",
+   "next": "cross out the lines before the last right value"
+  },
+  "looks-after-the-wrong-place": {
+   "looks": "searches after the first wrong value",
+   "suggests": "later lines only pass the mistake on",
+   "next": "the first wrong value marks the end of the search"
+  },
+  "changes-at-random": {
+   "looks": "changes several things, or without a guess",
+   "suggests": "it may help once, but you do not learn why",
+   "next": "one guess, one change, one test"
+  }
+ },
+ "tasks": [
+  {
+   "id": "follow-the-values",
+   "can": "trace",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "trace",
+    "items": [
+     {
+      "id": "i1",
+      "show": "total = 0\nfor n in [2, 5, 3]:\n    total = total + n\nprint(total)",
+      "a": "10",
+      "no": {
+       "7": "stops-too-early",
+       "3": "joins-or-adds-wrongly",
+       "0": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "total = 0\nfor n in [4, 1, 6]:\n    total = n\nprint(total)",
+      "a": "6",
+      "no": {
+       "11": "joins-or-adds-wrongly",
+       "5": "stops-too-early",
+       "0": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "count = 0\nfor n in range(1, 5):\n    count = count + 1\nprint(count)",
+      "a": "4",
+      "no": {
+       "5": "one-round-off",
+       "3": "one-round-off",
+       "10": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "x = 3\ny = x\nx = 10\nprint(y)",
+      "a": "3",
+      "no": {
+       "10": "keeps-the-old-value",
+       "13": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "x = 2\nfor n in range(3):\n    x = x * 2\nprint(x)",
+      "a": "16",
+      "no": {
+       "8": "one-round-off",
+       "32": "one-round-off",
+       "6": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "a = 1\nb = 2\na = b\nb = a\nprint(a, b)",
+      "a": "2 2",
+      "no": {
+       "2 1": "keeps-the-old-value",
+       "1 2": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "a = 1\nb = 2\nold = a\na = b\nb = old\nprint(a, b)",
+      "a": "2 1",
+      "no": {
+       "2 2": "keeps-the-old-value",
+       "1 2": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "total = 10\nfor n in [1, 2, 3]:\n    total = total - n\nprint(total)",
+      "a": "4",
+      "no": {
+       "7": "stops-too-early",
+       "6": "joins-or-adds-wrongly",
+       "16": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "best = 0\nfor n in [4, 9, 6]:\n    if n > best:\n        best = n\nprint(best)",
+      "a": "9",
+      "no": {
+       "6": "keeps-the-old-value",
+       "4": "stops-too-early",
+       "19": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "best = 0\nfor n in [4, 9, 6]:\n    if n < best:\n        best = n\nprint(best)",
+      "a": "0",
+      "no": {
+       "4": "overlooks-the-wrong-result",
+       "9": "overlooks-the-wrong-result"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "word = \"\"\nfor c in \"abc\":\n    word = c + word\nprint(word)",
+      "a": "cba",
+      "no": {
+       "abc": "joins-or-adds-wrongly",
+       "c": "keeps-the-old-value",
+       "ba": "stops-too-early"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "word = \"\"\nfor c in \"abc\":\n    word = word + c\nprint(word)",
+      "a": "abc",
+      "no": {
+       "cba": "joins-or-adds-wrongly",
+       "c": "keeps-the-old-value",
+       "ab": "stops-too-early"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "n = 20\nwhile n > 5:\n    n = n - 6\nprint(n)",
+      "a": "2",
+      "no": {
+       "8": "stops-too-early",
+       "5": "one-round-off",
+       "-4": "one-round-off"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "n = 1\nwhile n < 20:\n    n = n * 3\nprint(n)",
+      "a": "27",
+      "no": {
+       "9": "stops-too-early",
+       "18": "one-round-off",
+       "81": "one-round-off"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "count = 0\nfor n in [3, 8, 5, 12]:\n    if n > 5:\n        count = count + 1\nprint(count)",
+      "a": "2",
+      "no": {
+       "3": "one-round-off",
+       "20": "joins-or-adds-wrongly",
+       "4": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "count = 0\nfor n in [3, 8, 5, 12]:\n    if n >= 5:\n        count = count + 1\nprint(count)",
+      "a": "3",
+      "no": {
+       "2": "one-round-off",
+       "4": "keeps-the-old-value",
+       "25": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "total = 0\nfor n in range(4):\n    total = total + n\nprint(total)",
+      "a": "6",
+      "no": {
+       "10": "one-round-off",
+       "4": "joins-or-adds-wrongly",
+       "3": "stops-too-early"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "total = 0\nfor n in range(1, 4):\n    total = total + n\nprint(total)",
+      "a": "6",
+      "no": {
+       "10": "one-round-off",
+       "3": "one-round-off",
+       "4": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "x = 5\nif x > 3:\n    x = x + 1\nif x > 5:\n    x = x * 2\nprint(x)",
+      "a": "12",
+      "no": {
+       "6": "stops-too-early",
+       "10": "keeps-the-old-value",
+       "5": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "x = 5\nif x > 3:\n    x = x + 1\nelif x > 4:\n    x = x * 2\nprint(x)",
+      "a": "6",
+      "no": {
+       "12": "joins-or-adds-wrongly",
+       "10": "keeps-the-old-value",
+       "5": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "p = 100\nfor day in [1, 2]:\n    p = p // 2\nprint(p)",
+      "a": "25",
+      "no": {
+       "50": "one-round-off",
+       "0": "joins-or-adds-wrongly",
+       "12": "one-round-off"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "items = [7, 8, 9]\nprint(items[1])",
+      "a": "8",
+      "no": {
+       "7": "one-round-off",
+       "9": "one-round-off"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "items = [7, 8, 9]\nitems[0] = 5\nprint(items[0] + items[2])",
+      "a": "14",
+      "no": {
+       "16": "keeps-the-old-value",
+       "13": "one-round-off",
+       "12": "one-round-off"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "def double(n):\n    return n * 2\nx = 4\ndouble(x)\nprint(x)",
+      "a": "4",
+      "no": {
+       "8": "overlooks-the-wrong-result",
+       "16": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "def double(n):\n    return n * 2\nx = 4\nx = double(x)\nprint(x)",
+      "a": "8",
+      "no": {
+       "4": "keeps-the-old-value",
+       "16": "one-round-off",
+       "2": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "total = 0\nfor n in [2, 5, 3]:\n    total = 0\n    total = total + n\nprint(total)",
+      "a": "3",
+      "no": {
+       "10": "overlooks-the-wrong-result",
+       "0": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "a = 6\nb = a - 2\na = b - 1\nprint(a + b)",
+      "a": "7",
+      "no": {
+       "10": "keeps-the-old-value",
+       "9": "keeps-the-old-value",
+       "4": "stops-too-early"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "row = 1\nfor n in range(2, 5):\n    row = row * n\nprint(row)",
+      "a": "24",
+      "no": {
+       "120": "one-round-off",
+       "6": "stops-too-early",
+       "9": "joins-or-adds-wrongly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "n = 7\nsteps = 0\nwhile n > 1:\n    n = n // 2\n    steps = steps + 1\nprint(steps)",
+      "a": "2",
+      "no": {
+       "3": "one-round-off",
+       "1": "stops-too-early",
+       "7": "keeps-the-old-value"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "left = 9\nfor bag in range(2):\n    left = left - 4\nprint(left)",
+      "a": "1",
+      "no": {
+       "5": "stops-too-early",
+       "-3": "one-round-off",
+       "7": "joins-or-adds-wrongly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-kind-of-trouble",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "kind",
+    "groups": {
+     "s": "nothing runs: it cannot be read",
+     "r": "it stops while running",
+     "l": "it ends, but the result is wrong"
+    },
+    "items": [
+     {
+      "t": "Wanted: show Bus 12\nprint(\"Bus 12\"",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Wanted: show 1 and 2\nfor n in [1, 2]\n    print(n)",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Wanted: show yes\nif 3 > 2:\nprint(\"yes\")",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "Wanted: show 4\nx = = 4\nprint(x)",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Wanted: show cost: 5\nprint(\"cost: 5)",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "Wanted: show 5\nx = (2 + 3\nprint(x)",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Wanted: show 3\ndef add(a, b)\n    return a + b\nprint(add(1, 2))",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "Wanted: show the list\nitems = [1, 2, 3\nprint(items)",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Wanted: count to 3\nwhile x < 3 print(x)",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Wanted: show 10\n2x = 10\nprint(2x)",
+      "g": "s",
+      "e": {
+       "r": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Wanted: show a quotient\nprint(10 / 0)",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Wanted: show the last number\nitems = [4, 5, 6]\nprint(items[3])",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Wanted: show 13\nage = \"12\"\nprint(age + 1)",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Wanted: show two lines\nprint(\"start\")\nprint(ending)",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Wanted: show 12\nn = int(\"twelve\")\nprint(n)",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Wanted: show a number\nphone = {\"Ana\": 5}\nprint(phone[\"Bo\"])",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Wanted: show the average\nscores = []\nprint(sum(scores) / len(scores))",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Wanted: show a letter\nword = \"sun\"\nprint(word[5])",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Wanted: show 5 and 6\nx = 5\nx.append(6)\nprint(x)",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Wanted: show three results\nfor n in [2, 1, 0]:\n    print(6 // n)",
+      "g": "r",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "l": "mixes-up-the-kinds"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Wanted: add 3 and 4, then double: 14\nprint(3 + 4 * 2)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Wanted: the numbers 1 to 5\nfor n in range(1, 5):\n    print(n)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Wanted: the average of 8 and 6\na = 8\nb = 6\nprint(a + b / 2)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "Wanted: the sum 5\ntotal = 0\nfor n in [2, 3]:\n    total = n\nprint(total)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Wanted: 20 dollars, 50 percent off\nprice = 20\nprint(price * 1.5)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Wanted: the area of 4 by 3\nw = 4\nh = 3\nprint(w + h)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Wanted: the word large for numbers above 9\nif 10 > 9:\n    print(\"small\")",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Wanted: the first name\nnames = [\"Ana\", \"Bo\", \"Cy\"]\nprint(names[1])",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Wanted: 90 minutes in hours\nminutes = 90\nprint(minutes / 100)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Wanted: the smallest number, 4\nlow = 0\nfor n in [7, 4, 9]:\n    if n < low:\n        low = n\nprint(low)",
+      "g": "l",
+      "e": {
+       "s": "mixes-up-the-kinds",
+       "r": "mixes-up-the-kinds"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-line-to-change",
+   "can": "where",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "where",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Wanted: the sum of the numbers\n1  total = 1\n2  for n in [2, 4]:\n3      total = total + n\n4  print(total)\nThe screen shows: 7",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Wanted: the sum of the numbers\n1  total = 0\n2  for n in [2, 4]:\n3      total = total * n\n4  print(total)\nThe screen shows: 0",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Wanted: the numbers 1, 2, 3 on one line\n1  row = \"\"\n2  for n in range(1, 3):\n3      row = row + str(n) + \" \"\n4  print(row)\nThe screen shows: 1 2",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Wanted: the largest number\n1  best = 0\n2  for n in [3, 8, 5]:\n3      if n > best:\n4          best = 8 - n\n5  print(best)\nThe screen shows: 3",
+      "a": "line 4",
+      "no": {
+       "line 3": "blames-the-wrong-line",
+       "line 5": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Wanted: the largest number\n1  best = 0\n2  for n in [3, 8, 5]:\n3      if n < best:\n4          best = n\n5  print(best)\nThe screen shows: 0",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Wanted: the average of 4 and 10\n1  a = 4\n2  b = 10\n3  total = a + b\n4  print(total / 3)\nThe screen shows: 4.666666666666667",
+      "a": "line 4",
+      "no": {
+       "line 3": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Wanted: the average of 4 and 10\n1  a = 4\n2  b = 10\n3  total = a - b\n4  print(total / 2)\nThe screen shows: -3.0",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wanted: how many numbers are above 5\n1  count = 0\n2  for n in [6, 5, 9]:\n3      if n >= 5:\n4          count = count + 1\n5  print(count)\nThe screen shows: 3",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Wanted: how many numbers are above 5\n1  count = 0\n2  for n in [6, 5, 9]:\n3      if n > 5:\n4          count = count + n\n5  print(count)\nThe screen shows: 15",
+      "a": "line 4",
+      "no": {
+       "line 3": "blames-the-wrong-line",
+       "line 5": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Wanted: the word backwards: nus\n1  word = \"\"\n2  for c in \"sun\":\n3      word = word + c\n4  print(word)\nThe screen shows: sun",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Wanted: 1, then 2, then 4\n1  x = 2\n2  for n in range(3):\n3      print(x)\n4      x = x * 2\nThe screen shows: 2, 4, 8",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Wanted: 1, then 2, then 4\n1  x = 1\n2  for n in range(3):\n3      print(x)\n4      x = x + 2\nThe screen shows: 1, 3, 5",
+      "a": "line 4",
+      "no": {
+       "line 3": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Wanted: 5 factorial, 120\n1  p = 0\n2  for n in range(1, 6):\n3      p = p * n\n4  print(p)\nThe screen shows: 0",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Wanted: 5 factorial, 120\n1  p = 1\n2  for n in range(1, 5):\n3      p = p * n\n4  print(p)\nThe screen shows: 24",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Wanted: the price with 2 dollars off\n1  price = 10\n2  off = 2\n3  price = off - price\n4  print(price)\nThe screen shows: -8",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Wanted: 90 minutes as hours: 1.5\n1  minutes = 90\n2  hours = minutes / 100\n3  print(hours)\nThe screen shows: 0.9",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Wanted: the two names swapped: Bo Ana\n1  a = \"Ana\"\n2  b = \"Bo\"\n3  old = b\n4  a = b\n5  b = old\n6  print(a, b)\nThe screen shows: Bo Bo",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Wanted: the last name, Cy\n1  names = [\"Ana\", \"Bo\", \"Cy\"]\n2  place = len(names) - 2\n3  print(names[place])\nThe screen shows: Bo",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Wanted: the three times table: 3, 6, 9\n1  for n in [1, 2, 4]:\n2      x = n * 3\n3      print(x)\nThe screen shows: 3, 6, 12",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Wanted: the area, 12\n1  w = 4\n2  h = 3\n3  area = w + h\n4  print(area)\nThe screen shows: 7",
+      "a": "line 3",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Wanted: yes, because 7 is odd\n1  n = 7\n2  if n % 2 == 0:\n3      print(\"yes\")\n4  else:\n5      print(\"no\")\nThe screen shows: no",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Wanted: the smallest number, 2\n1  low = 100\n2  for n in [7, 2, 9]:\n3      if n < low:\n4          low = n\n5  print(n)\nThe screen shows: 9",
+      "a": "line 5",
+      "no": {
+       "line 4": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Wanted: the sum 9\n1  total = 0\n2  for n in [4, 5]:\n3      total = total + n\n4  print(n)\nThe screen shows: 5",
+      "a": "line 4",
+      "no": {
+       "line 3": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line",
+       "line 1": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Wanted: long, because banana has more than 5 letters\n1  word = \"banana\"\n2  if len(word) > 8:\n3      print(\"long\")\n4  else:\n5      print(\"short\")\nThe screen shows: short",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Wanted: 3, then 2, then 1\n1  n = 3\n2  while n > 1:\n3      print(n)\n4      n = n - 1\nThe screen shows: 3, 2",
+      "a": "line 2",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Wanted: the sum of the even numbers, 6\n1  total = 0\n2  for n in [1, 2, 3, 4]:\n3      if n % 2 == 1:\n4          total = total + n\n5  print(total)\nThe screen shows: 4",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Wanted: 10 dollars, then 5 more in each of 3 rounds: 25\n1  price = 10\n2  for n in range(3):\n3      price = 10 + 5\n4  print(price)\nThe screen shows: 15",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Wanted: how often the letter a is in banana: 3\n1  count = 0\n2  for c in \"banana\":\n3      if c == \"b\":\n4          count = count + 1\n5  print(count)\nThe screen shows: 1",
+      "a": "line 3",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Wanted: the average of 3, 5 and 7\n1  total = 0\n2  for n in [3, 5, 7]:\n3      total = total + n\n4  print(total / 2)\nThe screen shows: 7.5",
+      "a": "line 4",
+      "no": {
+       "line 1": "blames-the-wrong-line",
+       "line 2": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Wanted: the largest number, -2\n1  best = 0\n2  for n in [-5, -2, -9]:\n3      if n > best:\n4          best = n\n5  print(best)\nThe screen shows: 0",
+      "a": "line 1",
+      "no": {
+       "line 2": "blames-the-wrong-line",
+       "line 3": "blames-the-wrong-line",
+       "line 4": "blames-the-wrong-line"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-test-tell",
+   "can": "next",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "next",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A program that adds up a shopping list prints its value at five places, from top to bottom.\nA: right, B: wrong, C: wrong, D: wrong, E: wrong",
+      "a": "between A and B",
+      "no": {
+       "between B and C": "looks-after-the-wrong-place",
+       "between C and D": "looks-after-the-wrong-place",
+       "between D and E": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A program that sorts books prints its value at five places, from top to bottom.\nA: right, B: right, C: wrong, D: wrong, E: wrong",
+      "a": "between B and C",
+      "no": {
+       "between A and B": "looks-before-the-right-place",
+       "between C and D": "looks-after-the-wrong-place",
+       "between D and E": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A game that counts points prints its value at five places, from top to bottom.\nA: right, B: right, C: right, D: wrong, E: wrong",
+      "a": "between C and D",
+      "no": {
+       "between A and B": "looks-before-the-right-place",
+       "between B and C": "looks-before-the-right-place",
+       "between D and E": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A program that turns miles into kilometers prints its value at five places, from top to bottom.\nA: right, B: right, C: right, D: right, E: wrong",
+      "a": "between D and E",
+      "no": {
+       "between A and B": "looks-before-the-right-place",
+       "between B and C": "looks-before-the-right-place",
+       "between C and D": "looks-before-the-right-place"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A program that plans a bus trip prints its value at five places, from top to bottom.\nA: right, B: wrong, C: wrong, D: wrong, E: wrong",
+      "a": "between A and B",
+      "no": {
+       "between B and C": "looks-after-the-wrong-place",
+       "between C and D": "looks-after-the-wrong-place",
+       "between D and E": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A weather log prints its value at five places, from top to bottom.\nA: right, B: right, C: right, D: wrong, E: wrong",
+      "a": "between C and D",
+      "no": {
+       "between A and B": "looks-before-the-right-place",
+       "between B and C": "looks-before-the-right-place",
+       "between D and E": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A quiz program prints its value at five places, from top to bottom.\nA: right, B: right, C: wrong, D: wrong, E: wrong",
+      "a": "between B and C",
+      "no": {
+       "between A and B": "looks-before-the-right-place",
+       "between C and D": "looks-after-the-wrong-place",
+       "between D and E": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A program for a school play prints its value at five places, from top to bottom.\nA: right, B: right, C: right, D: right, E: wrong",
+      "a": "between D and E",
+      "no": {
+       "between A and B": "looks-before-the-right-place",
+       "between B and C": "looks-before-the-right-place",
+       "between C and D": "looks-before-the-right-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A program has 64 lines and goes wrong somewhere. You may print the value at one line.",
+      "a": "line 32",
+      "no": {
+       "line 1": "looks-before-the-right-place",
+       "line 64": "looks-after-the-wrong-place",
+       "line 8": "changes-at-random"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A program has 100 lines and goes wrong somewhere. You may print the value at one line.",
+      "a": "line 50",
+      "no": {
+       "line 1": "looks-before-the-right-place",
+       "line 100": "looks-after-the-wrong-place",
+       "line 12": "changes-at-random"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A program has 16 lines and goes wrong somewhere. You may print the value at one line.",
+      "a": "line 8",
+      "no": {
+       "line 1": "looks-before-the-right-place",
+       "line 16": "looks-after-the-wrong-place",
+       "line 2": "changes-at-random"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A program has 40 lines and goes wrong somewhere. You may print the value at one line.",
+      "a": "line 20",
+      "no": {
+       "line 1": "looks-before-the-right-place",
+       "line 40": "looks-after-the-wrong-place",
+       "line 5": "changes-at-random"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "You change three lines at once, and now it works.",
+      "a": "at least one of them helped",
+      "no": {
+       "all three lines were wrong before": "changes-at-random",
+       "the first of them was the cause": "changes-at-random"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Your guess: the loop runs one round too many. You print a sign in each round and count 5. You wanted 5.",
+      "a": "the guess was wrong; make a new one",
+      "no": {
+       "the loop has to be made one round shorter": "changes-at-random",
+       "the test was a waste of time and paper": "changes-at-random"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Your guess: the loop runs one round too many. You print a sign in each round and count 6. You wanted 5.",
+      "a": "the guess fits: check the range",
+      "no": {
+       "the guess was wrong, so make a new one": "looks-before-the-right-place",
+       "the result is right by chance": "overlooks-the-wrong-result"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The message names line 47: a place in a list does not exist. The list was filled in line 12.",
+      "a": "in line 47 or before it",
+      "no": {
+       "only in line 47": "blames-the-wrong-line",
+       "only in the lines after line 47": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The message names line 9, but line 9 looks right. Line 8 opens a parenthesis.",
+      "a": "whether line 8 closes it",
+      "no": {
+       "whether the computer is broken": "changes-at-random",
+       "whether the lines after 9 are right": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A program works for 3 and 8. For 0 it stops.",
+      "a": "follow the 0 line by line",
+      "no": {
+       "run it once more with 3 and 8": "overlooks-the-wrong-result",
+       "a new program from the start": "changes-at-random"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A program gives the right sum for [2, 2]. You wanted a sum, and it multiplies.",
+      "a": "2 + 2 and 2 × 2 are both 4",
+      "no": {
+       "the program was right that day": "overlooks-the-wrong-result",
+       "tests never show bugs": "changes-at-random"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The program ends with no message.",
+      "a": "that it reached the end",
+      "no": {
+       "that the result is right": "overlooks-the-wrong-result",
+       "that there is no logic error": "overlooks-the-wrong-result"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Yesterday it worked. Today you changed two lines, and now it stops.",
+      "a": "at the two changed lines",
+      "no": {
+       "at the oldest part of the program": "looks-before-the-right-place",
+       "at the message only": "changes-at-random"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A function gives back the right value. The screen shows a wrong one.",
+      "a": "after the function",
+      "no": {
+       "inside the function": "looks-before-the-right-place",
+       "before the function was called": "looks-before-the-right-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The value is already wrong when it goes into a function.",
+      "a": "before the function is called",
+      "no": {
+       "inside the function, in its first line": "looks-after-the-wrong-place",
+       "after the function": "looks-after-the-wrong-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "You explain the program to a friend line by line. At line 6 you stop: that is not what it says.",
+      "a": "you found where to look",
+      "no": {
+       "your friend found the bug": "changes-at-random",
+       "line 6 is always the worst": "blames-the-wrong-line"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A bug shows only sometimes. You want to report it.",
+      "a": "the exact input that fails",
+      "no": {
+       "how angry it has made you": "changes-at-random",
+       "that it happens far too often": "changes-at-random"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two bugs are in one program. You mend one, and the result is still wrong.",
+      "a": "it may still have been a real bug",
+      "no": {
+       "the line you mended was right before": "changes-at-random",
+       "the mending must be undone": "changes-at-random"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-table-that-never-lies",
+   "can": "table",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "total = 0\nfor n in [5, 1, 4]:\n    total = total + n\n    print(total)\nprint(\"end\", total)",
+      "o": "5\n6\n10\nend 10"
+     },
+     {
+      "c": "x = 1\nfor n in range(1, 5):\n    x = x * n\nprint(x)",
+      "o": "24"
+     },
+     {
+      "c": "small = 50\nfor n in [31, 47, 12]:\n    if n < small:\n        small = n\nprint(small)",
+      "o": "12"
+     },
+     {
+      "c": "n = 10\nturns = 0\nwhile n > 0:\n    n = n - 4\n    turns = turns + 1\nprint(turns, n)",
+      "o": "3 -2"
+     }
+    ]
+   },
+   "materials": "squared paper and pencil",
+   "setup": "follow this program by hand:\n{c}",
+   "ask": "make a table with one column for each name, and one for the screen | go line by line; each time a name gets a value, write it in a new row and cross out the old one | at the end compare your screen with this:\n{o} | now change one line so that the result becomes wrong, with no message | let a partner find the line with a table of their own; or put it away and find it tomorrow | say at which row of the table the wrong value first shows",
+   "watch": [
+    {
+     "see": "your table skips a round",
+     "means": "the last or the first round is the one that gets lost",
+     "next": "write the values of the counter above the table before you begin"
+    },
+    {
+     "see": "two values stand for one name",
+     "means": "only the newest counts",
+     "next": "cross out the old one each time"
+    },
+    {
+     "see": "your planted bug makes the program stop",
+     "means": "then it is another kind of error",
+     "next": "plant one that runs to the end"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-report-that-helps",
+   "can": "report",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "b": "A calculator app shows 7 for 1 + 2 × 3, and Sam wanted 9.",
+      "q": "is it a bug at all? times comes first, so 7 is right; Sam may want parentheses"
+     },
+     {
+      "b": "A clock app adds 45 minutes to 10:30 and shows 10:75.",
+      "q": "expected 11:15; the minutes do not carry over at 60"
+     },
+     {
+      "b": "A list app shows 9 names after ten were typed in; the first one is missing.",
+      "q": "expected ten; perhaps the count starts at 1 where the places start at 0"
+     },
+     {
+      "b": "A game says You win when the score is 100, but not when it jumps from 90 to 110.",
+      "q": "expected a win from 100 on; perhaps it tests for equal to 100 in place of at least 100"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody says: it does not work! the case: {b}",
+   "ask": "write a report in four lines: what I did; what I expected; what I got; how to make it happen again | add one guess, and a test that could show the guess to be wrong | compare with this: {q} | write two more inputs that you would try, and why | give the report to a partner: can they act out the bug with it alone?",
+   "watch": [
+    {
+     "see": "the report says only that it is broken",
+     "means": "nobody can repeat that",
+     "next": "add the exact input and the exact output"
+    },
+    {
+     "see": "the guess stands as a fact",
+     "means": "it is still a guess",
+     "next": "write: I think, because"
+    },
+    {
+     "see": "your two inputs are much alike",
+     "means": "they test the same thing",
+     "next": "take one that is ordinary and one at the edge, such as 0 or 60"
+    }
+   ],
+   "safety": "use invented examples; a real report never holds passwords or private data"
+  }
+ ],
+ "left_out": {
+  "typed traces with fresh programs": "needs a generator (tracePrint); named in the report",
+  "working a debugger": "needs a computer; the page says what a breakpoint is",
+  "handling exceptions": "error-handling-exceptions"
+ },
+ "sources": [
+  "https://docs.python.org/3/tutorial/errors.html (opened)",
+  "every program run with Python 3.14",
+  "https://arxiv.org/html/2508.14833v1 (summary only)",
+  "https://zilles.web.engr.illinois.edu/papers/hassan_tracing_sigcse_2022.pdf (summary only)"
+ ],
+ "lines": {
+  "trace.i1": "what appears on the screen at the end?",
+  "trace.i1.why": "total goes 0, 2, 7, 10.",
+  "trace.i2": "what appears on the screen at the end?",
+  "trace.i2.why": "Each round puts n in the place of the old total: 4, 1, 6.",
+  "trace.i3": "what appears on the screen at the end?",
+  "trace.i3.why": "range(1, 5) gives 1, 2, 3, 4: four rounds.",
+  "trace.i4": "what appears on the screen at the end?",
+  "trace.i4.why": "y got the 3 when line 2 ran. Changing x later does not touch it.",
+  "trace.i5": "what appears on the screen at the end?",
+  "trace.i5.why": "Three rounds: 4, 8, 16.",
+  "trace.i6": "what appears on the screen at the end?",
+  "trace.i6.why": "Line 3 makes a = 2. Then b gets a, which is 2 already.",
+  "trace.i7": "what appears on the screen at the end?",
+  "trace.i7.why": "The old value of a is kept in a third name, so the swap works.",
+  "trace.i8": "what appears on the screen at the end?",
+  "trace.i8.why": "total goes 10, 9, 7, 4.",
+  "trace.i9": "what appears on the screen at the end?",
+  "trace.i9.why": "best becomes 4, then 9. 6 is not larger, so 9 stays.",
+  "trace.i10": "what appears on the screen at the end?",
+  "trace.i10.why": "No number is less than 0, so best never changes.",
+  "trace.i11": "what appears on the screen at the end?",
+  "trace.i11.why": "Each letter goes in front: a, ba, cba.",
+  "trace.i12": "what appears on the screen at the end?",
+  "trace.i12.why": "Each letter goes to the end: a, ab, abc.",
+  "trace.i13": "what appears on the screen at the end?",
+  "trace.i13.why": "n goes 20, 14, 8, 2. 2 is not above 5, so the loop ends.",
+  "trace.i14": "what appears on the screen at the end?",
+  "trace.i14.why": "n goes 1, 3, 9, 27. The check comes before each round.",
+  "trace.i15": "what appears on the screen at the end?",
+  "trace.i15.why": "8 and 12 are above 5. The 5 itself is not.",
+  "trace.i16": "what appears on the screen at the end?",
+  "trace.i16.why": "8, 5 and 12 count, because >= takes the 5 as well.",
+  "trace.i17": "what appears on the screen at the end?",
+  "trace.i17.why": "range(4) gives 0, 1, 2, 3, and their sum is 6.",
+  "trace.i18": "what appears on the screen at the end?",
+  "trace.i18.why": "range(1, 4) gives 1, 2, 3. The 4 is left out.",
+  "trace.i19": "what appears on the screen at the end?",
+  "trace.i19.why": "5 becomes 6. Then 6 > 5, so it becomes 12.",
+  "trace.i20": "what appears on the screen at the end?",
+  "trace.i20.why": "Only the first branch that fits is taken: 6.",
+  "trace.i21": "what appears on the screen at the end?",
+  "trace.i21.why": "Halved twice: 50, then 25.",
+  "trace.i22": "what appears on the screen at the end?",
+  "trace.i22.why": "Counting starts at 0, so place 1 holds the 8.",
+  "trace.i23": "what appears on the screen at the end?",
+  "trace.i23.why": "Place 0 now holds 5, and place 2 holds 9.",
+  "trace.i24": "what appears on the screen at the end?",
+  "trace.i24.why": "The result of double(x) is never stored, so x stays 4.",
+  "trace.i25": "what appears on the screen at the end?",
+  "trace.i25.why": "Here the result is stored back in x.",
+  "trace.i26": "what appears on the screen at the end?",
+  "trace.i26.why": "Every round sets total back to 0, so only the last 3 is left.",
+  "trace.i27": "what appears on the screen at the end?",
+  "trace.i27.why": "b is 4 and a becomes 3, so the sum is 7.",
+  "trace.i28": "what appears on the screen at the end?",
+  "trace.i28.why": "2, 3 and 4 come in: 2, 6, 24.",
+  "trace.i29": "what appears on the screen at the end?",
+  "trace.i29.why": "n goes 7, 3, 1: two rounds.",
+  "trace.i30": "what appears on the screen at the end?",
+  "trace.i30.why": "Two rounds: 5, then 1.",
+  "kind": "what happens when this program is run in Python 3?",
+  "kind.s": "A syntax error is found before the first line is carried out.",
+  "kind.r": "The text can be read. The trouble comes when a line is carried out.",
+  "kind.l": "A logic error. No message comes, only a wrong result.",
+  "kind.r1": "A closing parenthesis is missing.",
+  "kind.r2": "The colon after the list is missing.",
+  "kind.r3": "The line under the if must be moved to the right.",
+  "kind.r4": "Two equals signs with a space cannot be read.",
+  "kind.r5": "The text has no closing mark.",
+  "kind.r6": "The parenthesis in line 1 is never closed.",
+  "kind.r7": "The colon after add(a, b) is missing.",
+  "kind.r8": "The square bracket is never closed.",
+  "kind.r9": "Colon and new line are missing.",
+  "kind.r10": "A name may not begin with a digit.",
+  "kind.r11": "It can be read, but nothing can be divided by 0.",
+  "kind.r12": "The places are 0, 1 and 2. There is no place 3.",
+  "kind.r13": "A text and a number cannot be added.",
+  "kind.r14": "The first line runs. Then an unknown name stops it.",
+  "kind.r15": "int can read 12 written in digits, not in letters.",
+  "kind.r16": "Bo is not in the list of names, so Python stops.",
+  "kind.r17": "The list is empty, so it divides by 0.",
+  "kind.r18": "sun has no letter at place 5.",
+  "kind.r19": "A number is no list, so nothing can be appended.",
+  "kind.r20": "Two rounds work. The third divides by 0.",
+  "kind.r21": "Times comes before plus, so it shows 11. Parentheses are missing.",
+  "kind.r22": "The end of the range is left out, so the 5 is missing.",
+  "kind.r23": "Only the 6 is divided. It shows 11.0, not 7.",
+  "kind.r24": "total is replaced and never added to. It shows 3.",
+  "kind.r25": "Times 1.5 makes it dearer. It shows 30.0, not 10.",
+  "kind.r26": "An area is a product. It shows 7, not 12.",
+  "kind.r27": "The test is right but the word is wrong.",
+  "kind.r28": "Places are counted from 0, so it shows Bo.",
+  "kind.r29": "An hour has 60 minutes. It shows 0.9, not 1.5.",
+  "kind.r30": "low begins at 0 and nothing is less, so it shows 0.",
+  "where.i1": "which line holds the mistake? find the first value that goes wrong",
+  "where.i1.why": "The first value is already wrong: a sum starts at 0.",
+  "where.i2": "which line holds the mistake? find the first value that goes wrong",
+  "where.i2.why": "Lines 1 and 2 are right. Line 3 multiplies in place of adding.",
+  "where.i3": "which line holds the mistake? find the first value that goes wrong",
+  "where.i3.why": "The range ends too early: 3 is left out.",
+  "where.i4": "which line holds the mistake? find the first value that goes wrong",
+  "where.i4.why": "The test is right, but the wrong value is stored.",
+  "where.i5": "which line holds the mistake? find the first value that goes wrong",
+  "where.i5.why": "The sign looks the wrong way, so nothing is ever stored.",
+  "where.i6": "which line holds the mistake? find the first value that goes wrong",
+  "where.i6.why": "total is 14 and right. Two numbers are divided by 2.",
+  "where.i7": "which line holds the mistake? find the first value that goes wrong",
+  "where.i7.why": "a and b are right. Line 3 takes away.",
+  "where.i8": "which line holds the mistake? find the first value that goes wrong",
+  "where.i8.why": "The 5 is counted too. Above 5 means > 5.",
+  "where.i9": "which line holds the mistake? find the first value that goes wrong",
+  "where.i9.why": "Counting adds 1 each time, not the number.",
+  "where.i10": "which line holds the mistake? find the first value that goes wrong",
+  "where.i10.why": "To turn it around, each new letter goes in front.",
+  "where.i11": "which line holds the mistake? find the first value that goes wrong",
+  "where.i11.why": "The first output is wrong already, so the start is wrong.",
+  "where.i12": "which line holds the mistake? find the first value that goes wrong",
+  "where.i12.why": "The first output is right. The step should double.",
+  "where.i13": "which line holds the mistake? find the first value that goes wrong",
+  "where.i13.why": "0 times anything stays 0. A product starts at 1.",
+  "where.i14": "which line holds the mistake? find the first value that goes wrong",
+  "where.i14.why": "The 5 never comes in, because the end is left out.",
+  "where.i15": "which line holds the mistake? find the first value that goes wrong",
+  "where.i15.why": "The two are the wrong way around: it gives −8.",
+  "where.i16": "which line holds the mistake? find the first value that goes wrong",
+  "where.i16.why": "An hour has 60 minutes.",
+  "where.i17": "which line holds the mistake? find the first value that goes wrong",
+  "where.i17.why": "The value that would be lost is a, so a must be kept.",
+  "where.i18": "which line holds the mistake? find the first value that goes wrong",
+  "where.i18.why": "There are 3 names, and the last stands at place 2.",
+  "where.i19": "which line holds the mistake? find the first value that goes wrong",
+  "where.i19.why": "The third value of n should be 3, not 4.",
+  "where.i20": "which line holds the mistake? find the first value that goes wrong",
+  "where.i20.why": "Width and height are right. An area is a product.",
+  "where.i21": "which line holds the mistake? find the first value that goes wrong",
+  "where.i21.why": "The rest after dividing an odd number by 2 is 1.",
+  "where.i22": "which line holds the mistake? find the first value that goes wrong",
+  "where.i22.why": "low is 2 and right. The last line shows the counter instead.",
+  "where.i23": "which line holds the mistake? find the first value that goes wrong",
+  "where.i23.why": "total is 9 and right. The last line shows the counter instead.",
+  "next.i1": "where should you look for the bug?",
+  "next.i1.why": "At A all is still right, and at B it is wrong. Something between them did it.",
+  "next.i2": "where should you look for the bug?",
+  "next.i2.why": "At B all is still right, and at C it is wrong. Something between them did it.",
+  "next.i3": "where should you look for the bug?",
+  "next.i3.why": "At C all is still right, and at D it is wrong. Something between them did it.",
+  "next.i4": "where should you look for the bug?",
+  "next.i4.why": "At D all is still right, and at E it is wrong. Something between them did it.",
+  "next.i5": "where should you look for the bug?",
+  "next.i5.why": "At A all is still right, and at B it is wrong. Something between them did it.",
+  "next.i6": "where should you look for the bug?",
+  "next.i6.why": "At C all is still right, and at D it is wrong. Something between them did it.",
+  "next.i7": "where should you look for the bug?",
+  "next.i7.why": "At B all is still right, and at C it is wrong. Something between them did it.",
+  "next.i8": "where should you look for the bug?",
+  "next.i8.why": "At D all is still right, and at E it is wrong. Something between them did it.",
+  "next.i9": "which line rules out the most, whatever it shows?",
+  "next.i9.why": "In the middle, either answer rules out half of the 64 lines.",
+  "next.i10": "which line rules out the most, whatever it shows?",
+  "next.i10.why": "In the middle, either answer rules out half of the 100 lines.",
+  "next.i11": "which line rules out the most, whatever it shows?",
+  "next.i11.why": "In the middle, either answer rules out half of the 16 lines.",
+  "next.i12": "which line rules out the most, whatever it shows?",
+  "next.i12.why": "In the middle, either answer rules out half of the 40 lines.",
+  "next.i13": "what do you know?",
+  "next.i13.why": "Nobody can tell which change did it. Take two back, one at a time, and look.",
+  "next.i14": "what follows?",
+  "next.i14.why": "The number of rounds is right. That is a result: the bug is somewhere else.",
+  "next.i15": "what follows?",
+  "next.i15.why": "Six rounds in place of five is just what the guess foretold.",
+  "next.i16": "where may the cause be?",
+  "next.i16.why": "It shows in line 47. The list may have been filled wrongly long before.",
+  "next.i17": "what should you check first?",
+  "next.i17.why": "Python notices a missing sign only when it reads on. The cause often stands just before.",
+  "next.i18": "what should you try next?",
+  "next.i18.why": "The one case that fails shows the way. Trace just that one.",
+  "next.i19": "why did the test not show it?",
+  "next.i19.why": "Choose test numbers for which a mistake gives another result, such as 2 and 3.",
+  "next.i20": "what is proved?",
+  "next.i20.why": "A wrong result comes without a message. Compare it with one worked out by hand.",
+  "next.i21": "where do you look first?",
+  "next.i21.why": "What worked before is less likely to be the cause. The change is the first suspect, not the only one.",
+  "next.i22": "where is the bug?",
+  "next.i22.why": "The value was still right when it left the function. So something later spoils it.",
+  "next.i23": "where is the bug?",
+  "next.i23.why": "The function got a wrong value. Whatever made that value comes earlier.",
+  "next.i24": "what has happened?",
+  "next.i24.why": "Saying each line aloud makes you compare what is there with what you meant.",
+  "next.i25": "what helps most?",
+  "next.i25.why": "With the input, somebody else can make it happen again and trace it.",
+  "next.i26": "what follows?",
+  "next.i26.why": "One wrong result can have two causes. Trace again from the top.",
+  "where.i24": "which line holds the mistake? find the first value that goes wrong",
+  "where.i24.why": "len gives 6, and that is right. The test asks for more than 8, not more than 5.",
+  "where.i25": "which line holds the mistake? find the first value that goes wrong",
+  "where.i25.why": "The 1 never comes, because the loop ends when n is 1.",
+  "where.i26": "which line holds the mistake? find the first value that goes wrong",
+  "where.i26.why": "The rest 1 belongs to odd numbers, so 1 and 3 are added.",
+  "where.i27": "which line holds the mistake? find the first value that goes wrong",
+  "where.i27.why": "Each round starts at 10 again. It should add 5 to the price so far.",
+  "where.i28": "which line holds the mistake? find the first value that goes wrong",
+  "where.i28.why": "The loop is right, but the test looks for b.",
+  "where.i29": "which line holds the mistake? find the first value that goes wrong",
+  "where.i29.why": "The total of 15 is right. There are three numbers, so divide by 3.",
+  "where.i30": "which line holds the mistake? find the first value that goes wrong",
+  "where.i30.why": "No number here is above 0, so the start value stays. Start with the first number."
+ }
+}

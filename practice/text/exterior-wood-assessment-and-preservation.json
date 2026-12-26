@@ -1,0 +1,205 @@
+{
+ "title": "Keeping outdoor wood from rotting",
+ "intro": "You are learning where outdoor wood stays wet, why it rots there and how to rank what you find. You look, sketch and rank; testing and repair belong to grown-ups or a carpenter.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "why-at-risk": {
+   "title": "Why is it at risk?",
+   "about": "This checks that you can name the main way water reaches a piece of wood."
+  },
+  "wood-care-check": {
+   "title": "Wood care check",
+   "about": "This checks that you can judge choices about rot, coatings and repair."
+  },
+  "find-stop-mend": {
+   "title": "Find, stop, mend",
+   "about": "This checks that you know the order of finding, stopping the water and mending."
+  },
+  "risk-map": {
+   "title": "Map the risks",
+   "materials": "Paper and pencil, and a photo of a house from a magazine if you like.",
+   "setup": "A made-up place:\n{h}",
+   "say": "Draw it. Mark risky spots S for “sits”, E for “end or joint”, G for “ground”.\nRank them: danger to people, water into the building, the rest.\nWrite for each spot who acts and what stops the water.\nCompare:\n{k}\nSay why paint alone is not on top.",
+   "watch": [
+    {
+     "see": "If every spot has the same letter:",
+     "means": "Two reasons can meet in one place, but look again.",
+     "next": "Ask where the water comes from in each."
+    },
+    {
+     "see": "If looks decide your ranking:",
+     "means": "Gray wood can be sound.",
+     "next": "Put danger to people first."
+    },
+    {
+     "see": "If your cure is “paint it”:",
+     "means": "Paint over wet wood keeps the water in.",
+     "next": "Write how the wood gets dry."
+    },
+    {
+     "see": "If you gave yourself a tool or a ladder:",
+     "means": "Your part is eyes, pencil and camera.",
+     "next": "Hand that step to a grown-up."
+    }
+   ],
+   "safety": "Paper only. At a real house: Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. Do not press, poke or scrape painted wood. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. A deck that sags, sways or pulls away from the house, or has a soft or rotten post, stair, joist, railing or ledger board: everybody stays off it and out from under it until a professional has inspected and repaired it.",
+   "values": {
+    "a wooden house with two window boxes, mulch against the front wall, and a gutter that spills over the porch": "A wooden house has two window boxes.\nMulch lies against the front wall.\nA gutter spills over the porch.",
+    "a shed set on bare soil, with a flat door sill and fresh, uncoated cuts on its boards": "A shed stands on bare soil.\nIts door sill is flat.\nIts boards have fresh cuts with no coating.",
+    "a fence with square-cut posts in wet soil, and a top rail with a long crack": "A fence has square-cut posts in wet soil.\nIts top rail has a long crack.",
+    "a porch with a dark lower stair on the lawn, a split joint at the railing, and leaves in one corner": "A porch has a dark lower stair on the lawn.\nThere is a split joint at the railing, and leaves lie in one corner.",
+    "mulch: touches wet ground; boxes: water sits; gutter: water sits on the porch. Cheap and first: a grown-up moves mulch and boxes, and sees to the gutter": "Mulch: touches wet ground.\nBoxes: water sits.\nGutter: water sits on the porch.\nMoving mulch and boxes is cheap and comes first. A grown-up does that, and sees to the gutter.",
+    "floor beams on soil: ground; flat sill: water sits; cuts: ends drink. The beams are the most serious, since they carry the shed": "Floor beams on soil: ground.\nFlat sill: water sits.\nCuts: ends drink.\nThe beams are the most serious, since they carry the shed.",
+    "posts: ends drink at the top, ground at the foot; rail: the crack drinks. Caps on the posts are cheap, the feet decide how long it lasts": "Posts: ends drink at the top, and ground at the foot.\nRail: the crack drinks.\nCaps on the posts are cheap, but the feet decide how long it lasts.",
+    "stair: ground, and people walk there: keep off, carpenter; joint: drinks, and the railing must hold: keep off the porch until a professional has inspected and repaired it; leaves: sweep after that": "Stair: ground, and people walk there. Everybody keeps off, and a carpenter comes.\nJoint: it drinks, and the railing must hold. Keep off the porch until a professional has inspected and repaired it.\nLeaves: sweep them after that."
+   }
+  }
+ },
+ "lines": {
+  "risk": "Outdoor wood that may rot. What is the main reason in this place? Tap one. Then tap the check mark.",
+  "risk.s": "The surface is flat, hollow or covered, so water stays.",
+  "risk.e": "Water enters through cut fibers or a gap.",
+  "risk.g": "Soil or a wet base keeps it damp from below.",
+  "risk.w1": "The water cannot run off.",
+  "risk.w2": "They hold water like a sponge.",
+  "risk.w3": "Rain collects in the hollow.",
+  "risk.w4": "The wood below never dries.",
+  "risk.w5": "It melts slowly on flat wood.",
+  "risk.w6": "The wet cushion covers the wood.",
+  "risk.w7": "Water stands until the sun takes it.",
+  "risk.w8": "Moss holds rain against the wood.",
+  "risk.w9": "Water stays in the dip.",
+  "risk.w10": "More water arrives than can run off.",
+  "risk.w11": "Cut fibers work like straws.",
+  "risk.w12": "Rain finds the gap and gets behind the trim.",
+  "risk.w13": "The open end drinks each rain.",
+  "risk.w14": "Water runs into the gap.",
+  "risk.w15": "The bare cut takes up water.",
+  "risk.w16": "Water follows the hole into the wood.",
+  "risk.w17": "Splashing rain is drawn up into the cut end.",
+  "risk.w18": "The crack leads water inside.",
+  "risk.w19": "The contact line stays damp and is hard to dry.",
+  "risk.w20": "Water runs into each socket.",
+  "risk.w21": "Damp soil keeps the foot of the post wet.",
+  "risk.w22": "Mulch stays damp and touches the wall.",
+  "risk.w23": "Grass and soil keep it damp from below.",
+  "risk.w24": "Its floor beams touch the soil.",
+  "risk.w25": "The feet take up water from the bed.",
+  "risk.w26": "The lowest logs and the wall stay wet.",
+  "risk.w27": "The board now lies against soil.",
+  "risk.w28": "Its lower half never dries.",
+  "risk.w29": "Clay stays wet for a long time.",
+  "risk.w30": "The lower edge is wet after each rain.",
+  "out.i1": "What was forgotten? Tap one. Then tap the check mark.",
+  "out.i1.why": "New wood in the same wet place rots too.",
+  "out.i2": "What could a carpenter still find? Tap one. Then tap the check mark.",
+  "out.i2.why": "Water may come in from the joint or from behind.",
+  "out.i3": "What is the problem? Tap one. Then tap the check mark.",
+  "out.i3.why": "Outdoor paint stretches with the wood and holds substances against sun and mildew.",
+  "out.i4": "What do you do? Tap one. Then tap the check mark.",
+  "out.i4.why": "The paint may hold lead; breaking it sets chips and dust free.",
+  "out.i5": "What are the choices? Tap one. Then tap the check mark.",
+  "out.i5.why": "The size of the damage decides, after the water is stopped.",
+  "out.i6": "Why does it come first? Tap one. Then tap the check mark.",
+  "out.i6.why": "Danger to people comes before cost.",
+  "out.i7": "Which will last longer? Tap one. Then tap the check mark.",
+  "out.i7.why": "The tag tells what the treatment is made for.",
+  "out.i8": "What do you report? Tap one. Then tap the check mark.",
+  "out.i8.why": "Beetles and ants leave such traces; a trained person names them.",
+  "out.i9": "What does the grown-up do? Tap one. Then tap the check mark.",
+  "out.i9.why": "Rain spoils a coating that has not dried.",
+  "out.i10": "What does the difference show? Tap one. Then tap the check mark.",
+  "out.i10.why": "Below about 20 percent moisture, rot fungi cannot grow.",
+  "out.i11": "Where will the water go in? Tap one. Then tap the check mark.",
+  "out.i11.why": "End grain takes up far more water than the face.",
+  "out.i12": "What do 3 coats cost? Tap one. Then tap the check mark.",
+  "out.i12.why": "3 times 60 is 180, still less than half of one new sill.",
+  "out.i13": "What does the pair of photos prove? Tap one. Then tap the check mark.",
+  "out.i13.why": "One photo shows a state, two show a change.",
+  "out.i14": "Why not? Tap one. Then tap the check mark.",
+  "out.i14.why": "Wood treated before 2004 may hold it.",
+  "out.i15": "What works better outdoors? Tap one. Then tap the check mark.",
+  "out.i15.why": "Pigment keeps sunlight away from the wood.",
+  "out.i16": "What is the cheapest cure? Tap one. Then tap the check mark.",
+  "out.i16.why": "Dry air can then reach the boards.",
+  "out.i17": "What is that good for? Tap one. Then tap the check mark.",
+  "out.i17.why": "A slanted top holds no puddle; a cap does the same job.",
+  "out.i18": "What did it skip? Tap one. Then tap the check mark.",
+  "out.i18.why": "The rot goes on under the putty.",
+  "out.i19": "Which example speaks against it? Tap one. Then tap the check mark.",
+  "out.i19.why": "Wood that can dry after rain lasts for generations.",
+  "out.i20": "How do you get a closer look? Tap one. Then tap the check mark.",
+  "out.i20.why": "Your feet stay on the ground, and you do not lean out.",
+  "out.i21": "What does the place suggest? Tap one. Then tap the check mark.",
+  "out.i21.why": "A bad can would show on the whole wall.",
+  "out.i22": "What comes first? Tap one. Then tap the check mark.",
+  "out.i22.why": "A rotten step can break; a carpenter repairs it.",
+  "out.i23": "Which one gets the first line? Tap one. Then tap the check mark.",
+  "out.i23.why": "Soft wood lets water into the wall; gray is only the surface.",
+  "out.i24": "What is still true for it? Tap one. Then tap the check mark.",
+  "out.i24.why": "The treatment does not reach the middle of thick pieces.",
+  "order1": "A window sill has gone soft, home from 2001. Tap them in order. Then tap the check mark.",
+  "order1.why": "The water is stopped before new wood goes in.",
+  "order2": "A walk around the house, eyes only. Tap them in order. Then tap the check mark.",
+  "order2.why": "From top to bottom, as the water runs.",
+  "order3": "How a cut end rots. Tap them in order. Then tap the check mark.",
+  "order3.why": "Each step needs the one before it."
+ }
+}

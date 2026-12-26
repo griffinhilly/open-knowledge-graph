@@ -1,0 +1,206 @@
+{
+ "title": "Dutch painting of the 1600s",
+ "intro": "You are learning what Dutch citizens hung on their walls, how to read it, and where the money came from.",
+ "errors": {
+  "hist": {
+   "means": "You may take any group of people for a story.",
+   "next": "Ask: is it a known story from the Bible, a myth or the past?"
+  },
+  "port": {
+   "means": "You may take any person for a portrait.",
+   "next": "Ask: was somebody paid to show this very person?"
+  },
+  "genre": {
+   "means": "You may take any room for an everyday scene.",
+   "next": "Ask: do nameless people do something ordinary?"
+  },
+  "land": {
+   "means": "You may be looking at the background only.",
+   "next": "Ask: is the place itself the subject?"
+  },
+  "still": {
+   "means": "You may be looking at one object only.",
+   "next": "Ask: are there people who act?"
+  },
+  "money": {
+   "means": "You may have heard only one side.",
+   "next": "List grain, ships, trade, conquest and slavery, and ask what each brought."
+  },
+  "code": {
+   "means": "You may have learned one list of symbols and read it into everything.",
+   "next": "Ask for support outside the picture."
+  },
+  "bare": {
+   "means": "You may trust the lifelike look too far.",
+   "next": "Look for a skull, a watch or a text."
+  },
+  "number": {
+   "means": "You may have skipped a step in counting.",
+   "next": "Write the numbers under one another."
+  },
+  "legend": {
+   "means": "Good stories travel faster than corrections.",
+   "next": "Ask which paper or test shows it."
+  }
+ },
+ "tasks": {
+  "what-hangs-on-the-wall": {
+   "title": "What hangs on the wall?",
+   "about": "This checks that you can tell five kinds of picture apart."
+  },
+  "behind-the-shine": {
+   "title": "Behind the shine",
+   "about": "This checks that you can judge what a picture and its history really show."
+  },
+  "a-still-life-of-now": {
+   "title": "A still life of now",
+   "materials": "Five things from the room, a table, a sheet as background, a lamp or a window; paper and pencil or a camera",
+   "setup": "The message: {m}\nThings that could help: {o}",
+   "say": "Choose at most five things. Let light come from one side only. Place them so that the most important one is not in the middle. Draw or photograph it. Ask a partner what they read in it. Alone, write the message on a slip, hide it and look again tomorrow. Find out from a label where one thing was made, and by whom, if it says. What can the picture not show about it?",
+   "watch": [
+    {
+     "see": "If a written word gives the message away at once:",
+     "means": "The word did the work.",
+     "next": "Cover the word and try again."
+    },
+    {
+     "see": "If nobody finds the message:",
+     "means": "The things are too private.",
+     "next": "Take one thing that everybody connects with it."
+    },
+    {
+     "see": "If your partner finds another message:",
+     "means": "Pictures without a text stay open.",
+     "next": "Write it down; perhaps it is better than yours."
+    }
+   ],
+   "safety": "Use a lamp that does not get hot. Use no burning candle and no broken glass. Take no photographs of other people without asking them."
+  },
+  "whose-golden-age": {
+   "title": "Whose golden age?",
+   "materials": "Paper and pencil",
+   "setup": "The words over the exhibition are “The Golden Age”.\nYou look at them as {r}.\nWhat you know: {f}",
+   "say": "Write three sentences this person might say, without jokes and without insults. Do the same for one more person, from the list or of your own. Write a title and a text of 50 words for the exhibition. Hide neither the paintings nor the people. Check: does the text say where the money came from? Does it say who was enslaved, and by whom? Read it aloud. Which word would you still change?",
+   "watch": [
+    {
+     "see": "If your text says only that everything was terrible:",
+     "means": "The visitor does not learn why people look at these paintings.",
+     "next": "Add one sentence on what the painters could do."
+    },
+    {
+     "see": "If your text speaks of trade and leaves it there:",
+     "means": "The word can hide conquest and trade in people.",
+     "next": "Say it plainly in one sentence."
+    },
+    {
+     "see": "If you wrote “slaves” where a person is meant:",
+     "means": "The words “enslaved people” say that somebody did this to them.",
+     "next": "Try the sentence both ways and listen."
+    },
+    {
+     "see": "When the topic is close to your own family:",
+     "means": "You do not have to play a part.",
+     "next": "Write as the curator, or stop here."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "type": "Which kind of picture is described? Tap one. Then tap the check mark.",
+  "type.h": "A known story is told.",
+  "type.p": "It shows certain people who wanted or paid for it.",
+  "type.g": "Nameless people do ordinary things.",
+  "type.l": "The place is the subject.",
+  "type.s": "Things are the subject, and nobody acts.",
+  "type.w1": "It is the story of the lost son from the Bible.",
+  "type.w2": "It is the story of Abraham and Isaac.",
+  "type.w3": "An event from the time of the Romans is told, as in Rembrandt's work for the town hall.",
+  "type.w4": "The sea is there, but the Gospel story is the subject.",
+  "type.w5": "David plays for Saul.",
+  "type.w6": "Isaac and Jacob, from the first book of the Bible.",
+  "type.w7": "These officials ordered the picture together. The servant was painted with them.",
+  "type.w8": "Age and year were noted for a certain person.",
+  "type.w9": "It looks like a story, but it is a group portrait.",
+  "type.w10": "A couple had itself painted as a pair.",
+  "type.w11": "A self-portrait is a portrait too.",
+  "type.w12": "The surgeons of the town paid to be shown.",
+  "type.w13": "Nobody was meant to know her name.",
+  "type.w14": "It could be any family.",
+  "type.w15": "A type of scene that everybody knew.",
+  "type.w16": "We are not told who she is or who wrote.",
+  "type.w17": "Jan Steen liked such noisy scenes.",
+  "type.w18": "An ordinary moment, without names.",
+  "type.w19": "The people in the boat are tiny.",
+  "type.w20": "The town itself is the subject.",
+  "type.w21": "No single person counts. It is a view of winter.",
+  "type.w22": "Pictures of the sea were a branch of their own.",
+  "type.w23": "The building is shown, not a service.",
+  "type.w24": "Nothing happens. The land is enough.",
+  "type.w25": "Such pictures were called little breakfasts.",
+  "type.w26": "The things speak of time and death. The type is called vanitas.",
+  "type.w27": "The bunch was put together in the workshop.",
+  "type.w28": "Costly things from far away show wealth and trade.",
+  "type.w29": "Hunted animals were a type of still life.",
+  "type.w30": "Somebody has left, and only things remain.",
+  "behind.i1": "Who bought most of the paintings?",
+  "behind.i1.why": "Merchants, bakers and brewers hung paintings in their homes.",
+  "behind.i2": "What risk did the painter take?",
+  "behind.i2.why": "On an open market you guess what people will like.",
+  "behind.i3": "About how many is that per year?",
+  "behind.i3.why": "1,300,000 : 20 = 65,000. It is an estimate, not a count.",
+  "behind.i4": "How much is one share?",
+  "behind.i4.why": "1,600 : 16 = 100.",
+  "behind.i5": "Which sentence about the wealth fits?",
+  "behind.i5.why": "The grain trade was very large. Conquest and slavery were part of it too. Both belong in the text.",
+  "behind.i6": "Why does this belong in a lesson on paintings?",
+  "behind.i6.why": "Most pictures do not show it. That silence is worth a question.",
+  "behind.i7": "What does a nutmeg in a still life not tell you?",
+  "behind.i7.why": "A picture shows the thing and leaves out its road.",
+  "behind.i8": "What was its reason?",
+  "behind.i8.why": "It was golden for some. For many others it was not.",
+  "behind.i9": "Which reason do they give?",
+  "behind.i9.why": "Many use the name and add what was dark about it. The debate is about a word and what it hides.",
+  "behind.i10": "What do we learn about the painter's work?",
+  "behind.i10.why": "Drawings of single flowers were combined.",
+  "behind.i11": "Which reading is well supported?",
+  "behind.i11.why": "Several signs point the same way, and such pictures were called vanitas at the time or soon after.",
+  "behind.i12": "What would you ask?",
+  "behind.i12.why": "Perhaps she simply pours milk. Scholars disagree about hidden lessons in such scenes.",
+  "behind.i13": "How strong is the reading as a lesson?",
+  "behind.i13.why": "A text inside the picture is the best support you can get.",
+  "behind.i14": "Which sentence is fair?",
+  "behind.i14.why": "Some effects look like those of a lens. Papers about it are missing.",
+  "behind.i15": "What would still be Vermeer's own work if he had used one?",
+  "behind.i15.why": "The box gives a faint picture. It does not choose the light or the moment.",
+  "behind.i16": "What did people find out?",
+  "behind.i16.why": "The name is a mistake that stayed.",
+  "behind.i17": "What must we be careful with today?",
+  "behind.i17.why": "Two men on the left are gone. The middle is not where it was planned.",
+  "behind.i18": "What had happened to her name?",
+  "behind.i18.why": "A false Hals signature lay over her sign. Her work had been known in her lifetime.",
+  "behind.i19": "Did the pictures get better on that day?",
+  "behind.i19.why": "What we see depends on the pictures. What we think depends on the label too.",
+  "behind.i20": "What can a museum do?",
+  "behind.i20.why": "Several museums now look for such names and put them on the label.",
+  "behind.i21": "Why did this matter?",
+  "behind.i21.why": "A guild decided who might run a workshop.",
+  "behind.i22": "What follows for many painters?",
+  "behind.i22.why": "Some kept an inn or sold tulips. Vermeer dealt in paintings and died in debt.",
+  "behind.i23": "What does this show about art?",
+  "behind.i23.why": "People in fear do not buy landscapes.",
+  "behind.i24": "Why was this useful on a full market?",
+  "behind.i24.why": "A specialist works fast and is known for one thing.",
+  "behind.i25": "What does the difference show?",
+  "behind.i25.why": "Looking real is an effect that takes planning.",
+  "behind.i26": "How may a buyer have read such a portrait?",
+  "behind.i26.why": "Plain cut and costly dye could say two things together.",
+  "behind.i27": "Which sentence is wrong?",
+  "behind.i27.why": "One counterexample is enough, and here are thousands.",
+  "behind.i28": "Which test helps?",
+  "behind.i28.why": "From a distance the rough strokes join into skin and gold.",
+  "behind.i29": "What may the painter have done?",
+  "behind.i29.why": "The look is exact, and the room is partly wish.",
+  "behind.i30": "What does the family save with heads?",
+  "behind.i30.why": "4 × 50 = 200, 4 × 20 = 80, and 200 − 80 = 120."
+ }
+}

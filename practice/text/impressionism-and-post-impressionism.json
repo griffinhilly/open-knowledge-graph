@@ -1,0 +1,203 @@
+{
+ "title": "Impressionism and after",
+ "intro": "You are learning who the Impressionists were and what painters after them wanted. You learn to tell four aims apart.",
+ "errors": {
+  "moment-or-build": {
+   "means": "You may be mixing up the light of a moment with a lasting build.",
+   "next": "Ask whether it would be another picture an hour later."
+  },
+  "feeling-or-seeing": {
+   "means": "You may be taking a color chosen for feeling for one that was seen.",
+   "next": "Ask whether the thing could have looked so in any light."
+  },
+  "dots-or-dabs": {
+   "means": "Loose dabs can look like dots from far away.",
+   "next": "Ask whether the marks are even, planned and laid by rule."
+  },
+  "label-is-a-group": {
+   "means": "The later four may sound like a club because they share a name.",
+   "next": "Ask who gave the name, and when."
+  },
+  "later-is-better": {
+   "means": "“Post” means after. It does not mean better.",
+   "next": "Find out what Monet did after 1886."
+  },
+  "laughed-at-so-great": {
+   "means": "Mockery is no proof, either of bad work or of great work.",
+   "next": "Ask how many who were mocked are now forgotten."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case gives.",
+   "next": "Stay with what is told."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or the groups may not be clear to you yet.",
+   "next": "Say in your own words what each group asks for, then try again."
+  }
+ },
+ "tasks": {
+  "which-aim": {
+   "title": "Which aim?",
+   "about": "This checks that you can tell four aims of painting apart."
+  },
+  "group-label-legend": {
+   "title": "Group, label or legend?",
+   "about": "This checks that you can tell what happened from what is only a label or a legend."
+  },
+  "one-thing-four-aims": {
+   "title": "One thing, four aims",
+   "materials": "a sheet folded into four fields; colored pencils, crayons or felt pens; a clock",
+   "setup": "Your subject: {t}.",
+   "say": "Field 1, the moment: three minutes, no outline, only today’s light and colors.\nField 2, the build: ten minutes. Find simple solids and place firm patches.\nField 3, the feeling: choose a word, such as “lonely” or “proud.” Pick colors that say it.\nField 4, the system: make a rule, such as dots with opposite colors side by side. Keep to a matchbox-sized area.\nWrite what each field gives and leaves out. Cover your notes. Can somebody match fields to aims?",
+   "watch": [
+    {
+     "see": "If fields 1 and 3 look alike:",
+     "means": "Seen color and felt color may be mixed.",
+     "next": "Ask in field 3 which color nobody would expect."
+    },
+    {
+     "see": "If field 2 is only an outline:",
+     "means": "The build has to come from areas.",
+     "next": "Color light, middle and dark patches side by side."
+    },
+    {
+     "see": "If the dots bore you:",
+     "means": "A system asks for patience.",
+     "next": "Stop at matchbox size and look from three meters."
+    },
+    {
+     "see": "If you ask which field is the right one:",
+     "means": "Each answers another question.",
+     "next": "Say which question you like best."
+    }
+   ]
+  },
+  "mocking-review-fair-answer": {
+   "title": "Mock it, then answer",
+   "materials": "paper and pencil",
+   "setup": "The picture: {w}. What is to be seen: {d}. If you can, look it up on a museum website.",
+   "say": "Write a three-sentence mocking review, as a critic of those days who loves smooth pictures. Mock the picture, not the person.\nUnderline what the critic sees correctly.\nAnswer in four sentences: “You are right that...” “It was done because...” “Look at...” “If it were smooth, we would lose...”\nRead both aloud. Which is easier to write, and why?\nWrite one honest objection that remains.",
+   "watch": [
+    {
+     "see": "If your answer only calls the critic stupid:",
+     "means": "Then the critic has won.",
+     "next": "Begin with what the critic saw correctly."
+    },
+    {
+     "see": "If your answer says it is famous today:",
+     "means": "Fame is no reason.",
+     "next": "Name something that one can see in the picture."
+    },
+    {
+     "see": "If your mockery is about the painter’s health or looks:",
+     "means": "That says nothing about the picture.",
+     "next": "Cross it out and find something on the canvas."
+    },
+    {
+     "see": "If no objection remains:",
+     "means": "Your answer may be too smooth.",
+     "next": "Ask what you would miss if this hung in your room."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "aims": "Which aim is at work here? Tap one. Then tap the check mark.",
+  "aims.light": "It is about how something looks right now.",
+  "aims.build": "It is about what holds the thing together, in every light.",
+  "aims.feel": "The color says something that the eye did not see there.",
+  "aims.dots": "Rule and plan lead the brush, point by point.",
+  "aims.r1": "Ten minutes later the picture would be a different one.",
+  "aims.r2": "Monet did so in Rouen. Each canvas holds one hour.",
+  "aims.r3": "Berthe Morisot’s open strokes catch something passing.",
+  "aims.r4": "The next train will change it all.",
+  "aims.r5": "Light falls through moving leaves, and Renoir catches the moment.",
+  "aims.r6": "It is about one short state.",
+  "aims.r7": "Hour and weather are the subject, as in Pissarro’s views of Paris.",
+  "aims.r8": "Mary Cassatt catches a pose that does not last.",
+  "aims.r9": "Weight and form count, not a quick gleam.",
+  "aims.r10": "Cézanne painted Mont Sainte-Victoire this way more than thirty times.",
+  "aims.r11": "Lasting order is the wish. Cézanne is said to have put it like that.",
+  "aims.r12": "He bends the view for the sake of the whole.",
+  "aims.r13": "Nobody needs a hundred sittings for a passing moment.",
+  "aims.r14": "Simple solids are the frame behind the look. Cézanne advised it in a letter.",
+  "aims.r15": "No hour of the day can be read from it.",
+  "aims.r16": "Color is there to shape a solid thing.",
+  "aims.r17": "Van Gogh wrote so about his Night Café.",
+  "aims.r18": "Gauguin’s wrestling scene of 1888. The red is an idea.",
+  "aims.r19": "No sky looks so. It tells of awe and unrest.",
+  "aims.r20": "The painter says it: it was felt, not seen.",
+  "aims.r21": "Van Gogh planned a portrait this way: in place of a plain wall, infinity.",
+  "aims.r22": "The dream decides the color.",
+  "aims.r23": "It is to be read like a sign.",
+  "aims.r24": "The feeling turns up the color.",
+  "aims.r25": "Seurat worked so on A Sunday on La Grande Jatte.",
+  "aims.r26": "The rule comes before the brush.",
+  "aims.r27": "A contrast is laid on by plan.",
+  "aims.r28": "This saying is handed down from Seurat.",
+  "aims.r29": "Even points are a rule. A free dab follows the thing.",
+  "aims.r30": "One can only write down a system.",
+  "aims.r31": "What was seen outdoors is now carried out by plan.",
+  "aims.r32": "The law is named, and the points obey it.",
+  "history.i1": "Why did they hang a show of their own? Tap one. Then tap the check mark.",
+  "history.i1.why": "They shared the costs and hung what they wished.",
+  "history.i2": "Where does the name come from? Tap one. Then tap the check mark.",
+  "history.i2.why": "Names of styles are often insults at first. Gothic is another.",
+  "history.i3": "Were these four a group? Tap one. Then tap the check mark.",
+  "history.i3.why": "Some did know each other: Van Gogh and Gauguin shared a house for nine weeks. A group with a program they were not.",
+  "history.i4": "What does the name tell us? Tap one. Then tap the check mark.",
+  "history.i4.why": "A label for a poster became a chapter in every textbook.",
+  "history.i5": "What is wrong with this ladder? Tap one. Then tap the check mark.",
+  "history.i5.why": "His large water lilies are later than all that Van Gogh and Seurat made. Styles live side by side.",
+  "history.i6": "What part did these three women have in the shows? Tap one. Then tap the check mark.",
+  "history.i6.why": "Morisot was in from the start. Only Pissarro was in all eight shows.",
+  "history.i7": "Why are there so many gardens and rooms by Morisot? Tap one. Then tap the check mark.",
+  "history.i7.why": "What someone paints also depends on where that person may go.",
+  "history.i8": "What did Cézanne miss? Tap one. Then tap the check mark.",
+  "history.i8.why": "He kept their bright color and built with it.",
+  "history.i9": "Why is his table crooked? Tap one. Then tap the check mark.",
+  "history.i9.why": "He took weeks over such pictures, so haste is out. He also looked from more than one point.",
+  "history.i10": "What did Van Gogh want with red and green? Tap one. Then tap the check mark.",
+  "history.i10.why": "He says himself that it is not the true color of the place, but one that suggests a mood.",
+  "history.i11": "What does this tell about the legend of the mad genius? Tap one. Then tap the check mark.",
+  "history.i11.why": "He could hardly paint during his worst times. The pictures come from work.",
+  "history.i12": "What do we leave out if we only say “paradise”? Tap one. Then tap the check mark.",
+  "history.i12.why": "People there had names, work and a history of their own. Museums now say so beside the pictures.",
+  "history.i13": "Which account of Gauguin is fair and complete? Tap one. Then tap the check mark.",
+  "history.i13.why": "One does not cancel the other. People argue over how museums should do it, not over whether it happened.",
+  "history.i14": "Dab or system? Tap one. Then tap the check mark.",
+  "history.i14.why": "Evenness and planned opposites are the signs.",
+  "history.i15": "What went wrong with Seurat’s science? Tap one. Then tap the check mark.",
+  "history.i15.why": "The theory was on paper, and the chemistry was in the tube. Today we see a duller lawn than he did.",
+  "history.i16": "What does the size say? Tap one. Then tap the check mark.",
+  "history.i16.why": "With the light of a moment it shares the place and not the aim.",
+  "history.i17": "What did Japan have to do with it? Tap one. Then tap the check mark.",
+  "history.i17.why": "Flat color and bold cuts went west, bright outdoor light went east.",
+  "history.i18": "What does the mockery prove? Tap one. Then tap the check mark.",
+  "history.i18.why": "We remember the mocked who became famous. The others we do not count.",
+  "history.i19": "Was all the press against them? Tap one. Then tap the check mark.",
+  "history.i19.why": "A good story likes to leave out the friendly reviews.",
+  "history.i20": "Why did buyers come in the end? Tap one. Then tap the check mark.",
+  "history.i20.why": "Fame needs work, and also people who show and pay.",
+  "history.i21": "What did photography do to painting then? Tap one. Then tap the check mark.",
+  "history.i21.why": "It is one reason among several. Painters also learned bold cuts from photos.",
+  "history.i22": "Which remark fits Monet rather than Cézanne? Tap one. Then tap the check mark.",
+  "history.i22.why": "Mist lasts minutes. Weight and a hundred sittings belong to lasting build.",
+  "history.i23": "Which remark fits Gauguin? Tap one. Then tap the check mark.",
+  "history.i23.why": "The first is an idea, the second an observation, the third a rule.",
+  "history.i24": "What do all of them share? Tap one. Then tap the check mark.",
+  "history.i24.why": "That is the common ground. What each did with it differs.",
+  "history.i25": "What is the best use of the label “Post-Impressionism”? Tap one. Then tap the check mark.",
+  "history.i25.why": "Labels help one to find things. They do not explain them.",
+  "history.i26": "Who is missing in this story? Tap one. Then tap the check mark.",
+  "history.i26.why": "Morisot, Cassatt and Bracquemond belonged to it. Kuroda in Tokyo and others made their own thing of it.",
+  "history.i27": "What makes Mary Cassatt’s mothers and children new? Tap one. Then tap the check mark.",
+  "history.i27.why": "She studied Japanese prints closely. And she took a daily task as seriously as others took battles.",
+  "history.i28": "What would speak against “they all painted outdoors”? Tap one. Then tap the check mark.",
+  "history.i28.why": "Degas made fun of open-air painters. He still helped to organize the shows.",
+  "history.i29": "What does the copy show? Tap one. Then tap the check mark.",
+  "history.i29.why": "He compared it with music himself. He did not hide whose pictures they were.",
+  "history.i30": "Which sentence is safe? Tap one. Then tap the check mark.",
+  "history.i30.why": "It says what one can see in four works. The rest would need many more."
+ }
+}

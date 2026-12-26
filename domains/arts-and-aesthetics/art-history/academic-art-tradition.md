@@ -24,61 +24,77 @@ status: validated
 # Academic Art Training and the System of Genres
 
 ## Core Idea
-The École des Beaux-Arts formalized artistic training through systematic drawing from casts of antique sculpture, live models, and historical subjects, with a clear hierarchy of genres privileging history painting above landscape and still life. This academic tradition dominated Western art education from the 17th century until Impressionism challenged its authority and exclusivity.
+An art academy was a school with power. It taught, gave prizes and said what counted as good art. In Paris, from 1648 on, you went from copying prints to drawing casts and then live models. Subjects were ranked, with great stories at the top and fruit and flowers at the bottom. The training gave real skill, but one taste decided who got in, was shown and could sell.
 
 ## How It's Best Learned
-Study the curriculum of academic training: how students progressed from cast drawing through figure study to compositional exercises. Examine salon paintings that exemplify academic ideals of finish, historical subject matter, and moral grandeur. Research the Prix de Rome and how academic institutions controlled artistic legitimacy.
+1. Learn the ranking by heart: story, portrait, daily life, landscape, animals, still life.
+2. Find ten pictures on a museum website and sort them by it.
+3. Draw for ten minutes each: a picture of a statue, a cup and your own hand. That follows the old order of training.
+4. Look at one story scene. Find the figure in the middle, see where the light falls and check how smooth the surface is.
+5. Look up one artist who had to find another way in, such as Rosa Bonheur or Henry Ossawa Tanner.
+
+If you get stuck while sorting, ask three things. Does something happen? Does the person have a name? Are people needed at all?
 
 ## Common Misconceptions
-- Academic training was rigid and stifling—academic instruction in drawing and anatomy produced skilled artists; the limitation was the narrow canon of acceptable subjects. - Academic art is inherently inferior—many academically trained artists (Ingres, Delacroix) produced great work; the issue was institutionalized taste. - The academy disappeared—academic institutions still exist; what changed was their monopoly on defining artistic legitimacy.
+- “Academic training was useless.” Many rebels had learned to draw that way.
+- “A high rank meant a good picture.” The rank belonged to the subject, and Chardin painted pots with the highest skill.
+- “Refused by the Salon means badly painted.” The jury also judged subject and finish.
+- “Women did not want to paint great scenes.” They were kept out of the class with the live model.
+- “Only Europe had academies.” Emperor Huizong of China tested painters for his painting house around 1100.
 
 ## Questions
 
 ```yaml
-- question: "A student claims that the Impressionists were rejected from the Salon simply because they lacked technical skill compared to academic painters. What is a more accurate characterization?"
+- question: "A friend says: “The Salon refused the Impressionists, so they could not paint.” What is the best answer?"
   type: multiple-choice
   options:
-    - "The student is correct — academic training produced far more technically skilled painters than the Impressionists could achieve"
-    - "The Impressionists were rejected because their visible brushwork, modern subjects, and lack of 'finish' violated the academic canon — they were challenging institutional authority, not failing a neutral technical test"
-    - "The Impressionists were rejected on personal grounds by jury members who had prior disputes with them"
-    - "The Impressionists chose to exhibit elsewhere because they preferred the intimacy of smaller gallery shows"
+    - "The jury never got to see any of their pictures."
+    - "The jury judged subject and finish too, not only skill."
+    - "They had not wanted to be shown at the Salon at any time."
+    - "All refused painters were better than all the others."
   answer: 1
-  explanation: "Impressionist painters demonstrated considerable technical ability, but their work violated academic standards in ways that weren't purely technical: visible brushwork, unblended color, and modern subject matter (leisure scenes, contemporary landscapes) all transgressed the canon. The Salon jury, composed of Académie members, enforced a value system — not just a skill threshold. Being rejected was a professional and institutional setback, not just an aesthetic judgment."
+  explanation: "Loose strokes and scenes of modern life broke the rules of taste. The painters had sent pictures in, and the jury had seen them. Being refused does not prove that somebody is better, either."
 
-- question: "In the academic hierarchy of genres, why was history painting ranked above landscape and still life?"
+- question: "Why did the academy place a scene from Roman history above a bowl of fruit?"
   type: multiple-choice
   options:
-    - "History painting was most profitable because wealthy patrons exclusively preferred historical subjects"
-    - "History painting required mastery of the human figure, compositional complexity, and moral imagination — it was judged the most intellectually and morally serious form"
-    - "History painting was the easiest to evaluate objectively, making it a clear and fair measure of technical skill"
-    - "History painting was the oldest form of Western art, making it most traditional and therefore most prestigious"
-  answer: 1
-  explanation: "The hierarchy was grounded in a theory of intellectual and moral seriousness. History painting — depicting mythology, religion, or classical history — required the most demanding combination of skills: accurate figure drawing, complex multi-figure composition, narrative staging, and moral imagination. Still life and landscape, requiring no human figures and less compositional complexity, were considered intellectually lesser. The hierarchy was not arbitrary tradition but a coherent theory about what demanded most of an artist."
+    - "Pictures of fruit were much cheaper to put in a frame."
+    - "Fruit had never been painted by anybody before that."
+    - "History scenes were far easier for a jury to judge."
+    - "A story with many people asks more of the mind."
+  answer: 3
+  explanation: "So argued Félibien in 1667: people count more than things, and a story more than one figure. Fruit had been painted already in ancient Rome. The ranking was about the subject, not the price."
 
-- question: "The Salon system gave academic institutions power over artists' careers because Salon placement determined an artist's access to the marketplace and public reputation."
+- question: "At the Salon in Paris a refusal could cost a painter buyers."
   type: true-false
   answer: true
-  explanation: "The annual Salon was not merely an exhibition — it was the primary arena in which artistic reputations were made or destroyed, where buyers commissioned works, and where critics established taste. A favorable placement (eye level, main galleries) could launch a career; rejection or poor placement could end one. This gave the jury, composed of Académie members, enormous gatekeeping power over who could participate in the mainstream art market."
+  explanation: "Hundreds of thousands of people came, and buyers trusted what hung there. In 1863 the refused works were shown next door for the first time."
 
-- question: "The academic tradition was primarily a teaching method that had little influence on which artworks were considered acceptable or which artists succeeded professionally."
+- question: "Pupils began with painting in oil and came to drawing at the end."
   type: true-false
   answer: false
-  explanation: "Academic training and institutional gatekeeping were inseparable. Through the Salon jury, the Prix de Rome, and Académie membership, the tradition controlled access to public exhibition, prestigious commissions, and professional legitimacy. The curriculum defined the standards, and the standards controlled careers. Artists who mastered academic technique but produced work outside the approved canon — wrong subjects, wrong finish — could still be excluded. Teaching method and institutional authority were a unified system."
+  explanation: "It was the other way round: prints, then plaster casts, then the live model. At the school in Paris painting was not even taught until after 1863."
 
-- question: "Why did the genre hierarchy in academic art connect directly to an artist's career prospects, not just to aesthetic evaluation?"
+- question: "Name one good thing and one bad thing about the academy, each with an example."
   type: short-answer
-  answer: "Because the Salon jury enforced the hierarchy in determining which works were exhibited and how prominently — and the Salon controlled access to commissions, prizes, and reputation. History painters had the best chance of winning the Prix de Rome and receiving major patronage; landscape and still life painters competed for lower-status placement regardless of the quality of their work."
-  explanation: "The hierarchy wasn't a theoretical ranking that existed in criticism alone — it had material consequences. Prizes, fellowships, government commissions, and academic appointments were concentrated around history painting. The institutional structure of the Académie and the Salon translated aesthetic judgment into economic reality. This is why the Impressionists' exclusion was not just an aesthetic setback but a professional one — and why understanding the system is necessary to understand what they were rebelling against."
+  answer: "Good: thorough training from simple to hard, for example from casts to live models. Bad: one taste ruled. For example, women were kept from the model class, or still lifes ranked low however good they were."
+  explanation: "A fair answer keeps the training and the power apart."
 ```
 
 ## Explainer
 
-If you have studied Neoclassicism and Romanticism, you have already seen how European art oscillated between rational idealism and emotional intensity. The academic tradition was the institutional engine behind the classical side of that oscillation — and understanding it means understanding how Western art was taught, judged, and controlled for over two centuries.
+Three brothers swear an oath with swords. Three peaches lie beside a knife. In Paris around 1780, a picture of the brothers ranked far above a picture of the peaches. That was settled before anybody looked at how well they were painted.
 
-The **académie** system, centered on the French Académie royale de peinture et de sculpture (founded 1648) and its successor the École des Beaux-Arts, established a rigorous, sequential curriculum. Students began by copying engravings and drawings by recognized masters. They then progressed to drawing from plaster casts of ancient Greek and Roman sculpture, learning to render idealized human anatomy with precision. Only after years of this preparatory work were students admitted to the **life class**, where they drew from nude models. The final stage was composing multi-figure narrative scenes, typically drawn from classical mythology, the Bible, or ancient history. At every stage, technical skill was paramount: clean contours, accurate proportions, smooth finish, and anatomical correctness defined excellence.
+Who decided this? An academy, which was a school and a club with power. France got its royal academy of art in 1648. There were older ones. Florence had one from 1563. In China, Emperor Huizong had a painting house around 1100.
 
-This curriculum reflected a strict **hierarchy of genres** that ranked subject matter by its perceived intellectual and moral seriousness. **History painting** — depicting scenes from mythology, religion, or classical history — stood at the apex, considered the most challenging and noble because it required mastery of the human figure, compositional complexity, and moral imagination. Below it came portraiture, then genre painting (scenes of everyday life), then landscape, and finally still life at the bottom. This hierarchy was not merely theoretical; it determined which artists received prestigious commissions, won the coveted **Prix de Rome** (a fellowship to study in Italy), and had their work hung at eye level in the annual **Salon** — the juried exhibition that functioned as the primary marketplace and arena of artistic reputation.
+The training went step by step. First you copied prints. Then you drew plaster casts, which are white copies of statues. They keep still and have one color. Next you drew a live model, a person who holds a pose. Then you planned a scene with many people. Paint came last.
 
-The Salon system gave academic institutions extraordinary power over artistic careers. The jury, composed of Académie members, decided which works were exhibited and where they were hung. A favorable placement could make a career; rejection could end one. This gatekeeping function meant that the academic tradition did not merely teach technique — it defined what counted as legitimate art. Subjects the Académie deemed trivial (peasant life, modern urban scenes) and techniques it considered unfinished (visible brushwork, unblended color) were systematically excluded. When the Impressionists were repeatedly rejected from the Salon in the 1860s and 1870s, they were not just failing to meet a technical standard; they were challenging the entire institutional structure that defined artistic value.
+Subjects also had ranks. In 1667 a writer named Félibien gave the reason. People count more than things, and a story with many figures asks the most of the mind.
 
-The academic tradition's legacy is paradoxical. Its training methods produced some of the most technically accomplished artists in Western history — Ingres's draftsmanship, Bouguereau's figure painting, and Gérôme's narrative compositions represent extraordinary levels of skill. Yet its institutional rigidity and narrow canon of acceptable subjects eventually provoked the very revolutions (Impressionism, Post-Impressionism, the avant-garde) that dismantled its authority. Understanding the academic system is essential because modern art is largely defined by what it rejected — and you cannot understand the rejection without first understanding what was being rejected.
+Follow one picture through the system. A pupil wants to paint Orpheus, a musician in an old Greek story. First, the subject is a myth, so it gets the top rank. Second, each figure is drawn from a model. Third, the pupil plans the scene: who stands in the middle and where the light falls. Fourth, the paint goes on so smoothly that no brushstroke shows. Fifth, the jury of the Salon, a big yearly or two-yearly show, accepts it and hangs it at eye level. Sixth, buyers come. A bowl of plums by the same hand would have hung near the ceiling.
+
+Some people stood outside. Women were kept from the live model. Adélaïde Labille-Guiard got into the academy in 1783 and asked for more places for women. Rosa Bonheur learned by drawing at horse markets. Henry Ossawa Tanner was the only Black student at the academy in Philadelphia. In 1897 he won a medal in Paris.
+
+In 1863 the jury refused more than 2,000 works. The emperor had them shown next door. In 1874 a group of painters hung a show with no jury at all.
+
+What stays? The training helped even those who rebelled. What fell was the power of one taste.

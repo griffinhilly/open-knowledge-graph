@@ -17,62 +17,116 @@ status: validated
 # Factorial
 
 ## Core Idea
-The factorial of a non-negative integer n, written n!, is the product of all positive integers from 1 to n: n! = n × (n−1) × (n−2) × ... × 2 × 1. For example, 5! = 5 × 4 × 3 × 2 × 1 = 120. By convention, 0! = 1 (this is not arbitrary — it's required for combinatorial formulas to work correctly and is consistent with the empty product). Factorials grow extremely fast: 10! = 3,628,800 and 20! exceeds 2.4 × 10¹⁸. Factorials are fundamental to counting problems because n! counts the number of ways to arrange n distinct objects in a sequence (permutations), making them the building block for permutations, combinations, and the binomial theorem.
+Take a whole number n of 1 or more. Then “n!” is the product of all whole numbers from n down to 1. You read it “n factorial.” For example, 5! = 5 × 4 × 3 × 2 × 1 = 120. It counts in how many orders you can put n different things. By agreement 0! is 1, which fits the pattern, and factorials grow very fast: 10! is 3,628,800.
 
 ## How It's Best Learned
-Start with a concrete counting problem: "How many ways can 3 people line up?" List all 6 arrangements, then show the multiplication principle (3 choices × 2 choices × 1 choice = 3! = 6). Extend to 4 and 5 people to build the pattern. Introduce the notation and the recursive definition: n! = n × (n−1)!. Address 0! = 1 by showing it's needed for formulas like C(n,0) = n!/0!n! = 1 to work. Practice computing factorials by hand for small values, then discuss how quickly they grow. Connect to permutations and combinations as the immediate applications.
+1. Write all orders of A, B, C. There are 6. Count the choices: 3, then 2, then 1.
+2. Think of a fourth letter. It can go into 4 places in each order, so there are 4 × 6 = 24.
+3. Make a list. Each step multiplies by the next number:
+1! = 1
+2! = 2
+3! = 6
+4! = 24
+5! = 120
+4. Read the list downward, dividing by 4, then 3, then 2, then 1. So 0! = 1.
+5. Simplify 8!/6!:
+8!/6! = 8 × 7 × 6! / 6! = 56
+
+If you are stuck, write the products out in full. In a story, ask whether each choice leaves one fewer.
 
 ## Common Misconceptions
-- Thinking 0! = 0 — it equals 1 by definition, and this is essential for combinatorial formulas to remain consistent.
-- Confusing n! with n × ! or treating the exclamation point as emphasis rather than a mathematical operation.
-- Not recognizing how to simplify factorial expressions like 8!/6! = 8 × 7 = 56 (canceling common factors instead of computing both factorials separately).
-- Underestimating factorial growth — students often don't realize that 20! is astronomically large while 20² is just 400.
+- “0! is 0.” It is 1. Going down from 1! = 1, you divide by 1.
+- “6!/3! is 2!.” Write it out: 6 × 5 × 4 = 120.
+- “3! + 4! is 7!.” The left side is 6 + 24 = 30, while 7! is 5,040.
+- “2 × 4! is 8!.” The mark belongs to the 4 only, so the value is 48.
+- “Every counting question is a factorial.” Only if all things are different, all are used and none comes twice.
+- “20! is a little more than 20².” 20² is 400, but 20! has 19 digits.
 
 ## Questions
 
 ```yaml
-- question: "Which of the following correctly simplifies 10!/8! without expanding either factorial in full?"
+- question: "What is 10!/8!?"
   type: multiple-choice
   options:
-    - "10!/8! = 10 × 9 × 8 = 720"
-    - "10!/8! = 10 × 9 = 90"
-    - "10!/8! = 2! = 2"
-    - "10!/8! cannot be simplified without a calculator because both factorials must be computed first"
+    - "2"
+    - "90"
+    - "720"
+    - "18"
   answer: 1
-  explanation: "When dividing factorials, factors common to both numerator and denominator cancel. 10! = 10 × 9 × 8 × 7 × ... × 1 and 8! = 8 × 7 × ... × 1. Everything from 8 down to 1 appears in both and cancels, leaving only 10 × 9 = 90. This cancellation pattern is fundamental to combinatorics: permutation and combination formulas always reduce to a short product of consecutive integers, never requiring you to compute the full factorial values."
+  explanation: "10! = 10 × 9 × 8!, and 8! cancels, so you get 10 × 9 = 90. The number 2 subtracts the two numbers. 720 keeps one factor too many, 10 × 9 × 8. 18 is 10 + 8."
 
-- question: "A student claims that 0! = 0 because 'the product of no numbers is zero.' What is wrong with this reasoning?"
+- question: "Somebody says that 0! is 0, because there is nothing to multiply. What is the best answer?"
   type: multiple-choice
   options:
-    - "The student is right — 0! = 0 follows from the same logic that 0 × anything equals 0"
-    - "0! is undefined because you cannot meaningfully multiply zero numbers together"
-    - "0! = 1 because the empty product equals 1 by mathematical convention, and this is required for combinatorial formulas like C(n,0) = 1 to remain consistent"
-    - "0! = 1 is purely a convenient definition with no deeper mathematical justification"
+    - "Right, a product with no factors has to be zero"
+    - "No, 0! has no value at all, so nothing is there"
+    - "No, it is 1, as the pattern 3!, 2!, 1! shows"
+    - "No, it is 1, because you get it from 0 + 1 = 1"
   answer: 2
-  explanation: "The 'product of no numbers' is not zero — it is 1. This is the empty product convention: multiplying zero factors together gives the multiplicative identity (1), just as summing zero terms gives the additive identity (0). There are also two independent justifications: first, C(n,0) = n!/(0! · n!) must equal 1 (there is exactly one way to choose nothing), which requires 0! = 1; second, working backward from n! = n × (n-1)! gives 1!/1 = 0!, so 0! = 1. If 0! = 0, every combinatorial formula involving 'choosing zero' would be undefined or wrong."
+  explanation: "Start at 3! = 6. Divide by 3 to get 2! = 2, divide by 2 to get 1! = 1, and divide by 1 to get 0! = 1. There is also exactly one way to put nothing in order."
 
 - question: "For large values of n, n! grows much faster than 2^n."
   type: true-false
   answer: true
-  explanation: "Factorial growth is superexponential. At n=10: 2^10 = 1,024 while 10! = 3,628,800. At n=20: 2^20 ≈ 1,000,000 while 20! ≈ 2.4 × 10^18. The reason is that 2^n multiplies by a constant factor (2) at each step, while n! multiplies by an increasing factor (n) at each step. Once n > 2, each factorial step multiplies by more than the exponential step, and the gap widens rapidly. This explosive growth is why 52! (shufflings of a card deck) is astronomically large — roughly 8 × 10^67."
+  explanation: "At n = 10, 2^10 = 1,024 while 10! = 3,628,800. At n = 20, 2^20 is about 1,000,000 while 20! is about 2.4 × 10^18. Going up one step, 2^n always multiplies by 2. n! multiplies by n, a larger number than the step before. So the gap gets wider and wider. That is also why 52!, the number of orders of a pack of cards, is about 8 × 10^67."
 
-- question: "0! = 0 because zero factorial means multiplying zero copies of a number, which produces zero."
+- question: "There is exactly one way to put zero things in order, and that fits 0! = 1."
   type: true-false
-  answer: false
-  explanation: "This is the most common misconception about factorials. The 'product of no numbers' is 1 (the empty product), not 0. Intuition: there is exactly one way to arrange zero objects — the empty arrangement — so the count of arrangements is 1, matching 0! = 1. Algebraically, working backward from 1! = 1 using the rule n! = n × (n-1)! gives 1!/1 = 0! = 1. Practically: setting 0! = 0 would break C(n,0) = n!/(0! × n!) = 1, a formula that must equal 1 for every n."
+  answer: true
+  explanation: "n! counts the orders of n things. With one thing there is one order. With none there is also one: the empty row. Taking 0! as 0 would break the step n! = n × (n − 1)! for n = 1."
 
-- question: "Explain why the number of ways to arrange n distinct objects in a sequence equals n!, using the multiplication principle."
+- question: "Explain why n different things can stand in a row in exactly n! orders."
   type: short-answer
-  answer: "When placing n distinct objects in a row, you have n choices for the first position. Once placed, n−1 objects remain, giving n−1 choices for the second position. Continuing this way: n−2 choices for the third, n−3 for the fourth, and so on down to exactly 1 choice for the final position. The multiplication principle states that the total number of distinct sequences equals the product of the choices at each independent step: n × (n−1) × (n−2) × ... × 2 × 1 = n!. Each multiplication reflects the fact that every choice at one position combines with every possible choice at all other positions."
-  explanation: "This derivation reveals why n! is more than just a notation shorthand — it is the direct answer to a concrete counting problem about arrangements. Every application of factorials in permutations and combinations traces back to this same reasoning about how many independent choices exist at each sequential step."
+  answer: "For the first place you can choose any of the n things. Then n − 1 are left for the second place, n − 2 for the third, and so on, down to 1 for the last place. Every choice for one place goes with every choice for the next, so you multiply: n × (n − 1) × ... × 2 × 1 = n!."
+  explanation: "With 3 books that is 3 × 2 × 1 = 6 orders. You multiply and do not add, because each first choice opens a full set of second choices."
 ```
 
 ## Explainer
 
-Factorials emerge from a single concrete question: in how many different orders can you arrange a set of distinct objects? Suppose you have three books to place on a shelf. The first slot can hold any of the 3 books. Once placed, 2 books remain for the second slot. One book is left for the third. The **multiplication principle** — the number of sequences equals the product of choices at each step — gives 3 × 2 × 1 = 6. This is 3! (read "three factorial"). For n distinct objects, the count of possible orderings is n! = n × (n−1) × (n−2) × … × 2 × 1. Every factorial is answering this arrangement-counting question.
+In how many orders can three books stand on a shelf? Call them A, B and C. For the first place you have 3 choices. For the second you have 2 left. For the third there is 1. You multiply, because each first choice goes with every second one:
 
-The growth of factorials is explosive compared to the other functions you've worked with. Polynomial growth (n², n³) and even exponential growth (2^n) are left behind quickly: 2^10 = 1,024, but 10! = 3,628,800. By 20!, you exceed 2.4 × 10¹⁸ — roughly the number of grains of sand on Earth. This explosive growth is why factorials appear in probability: a standard deck of 52 cards can be shuffled into 52! ≈ 8 × 10⁶⁷ possible orders, so a randomly shuffled deck has almost certainly never been in that exact arrangement before. Developing intuition for factorial magnitude helps you know when a result is plausible.
+3 × 2 × 1 = 6
 
-The convention **0! = 1** is not arbitrary. Think of it this way: "How many ways can you arrange zero objects?" There is exactly one way — the empty arrangement. This matches the general pattern: 1! = 1 (one arrangement of one object), and moving from n! to (n−1)! divides by n. Working backward: 1!/1 = 0! must equal 1. More practically, 0! = 1 is required for combinatorial formulas to be consistent. The combination C(n, 0) = n!/(0! · n!) must equal 1 (there is exactly one way to choose nothing from n items). If 0! = 0, this formula would be undefined, breaking every counting formula that uses it.
+This product is written 3! and read “three factorial.” In general, n! is the product of all whole numbers from n down to 1.
 
-A critical computational skill is **canceling factorials** rather than expanding both. To compute 8!/6!, do not calculate each separately. Instead: 8!/6! = (8 × 7 × 6 × 5 × … × 1)/(6 × 5 × … × 1). Everything from 6 down to 1 appears in both numerator and denominator and cancels, leaving 8 × 7 = 56. This pattern is universal in combinatorics: the permutation formula P(n, r) = n!/(n−r)! always reduces to a product of exactly r consecutive integers from n downward. Recognizing and applying this cancellation transforms computations that would otherwise be intractable into one-step arithmetic.
+Now add one more book. In each of the 6 orders it can go into 4 places. So:
+
+4! = 4 × 6 = 24
+
+The same step always works:
+
+n! = n × (n − 1)!
+
+Factorials grow very fast. 5! is 120, and 10! is already 3,628,800. A pack of 52 cards has 52! orders, a number with 68 digits. A well-shuffled pack has almost surely never been in that order before.
+
+What about 0!? Go down the list and divide:
+
+24 ÷ 4 = 6
+
+6 ÷ 3 = 2
+
+2 ÷ 2 = 1
+
+1 ÷ 1 = 1
+
+So 0! = 1. That fits: there is one way to order nothing.
+
+Worked example. There are 9 runners, and only the first three places count. In how many ways can those places go?
+
+For first place there are 9 choices, then 8, then 7:
+
+9 × 8 × 7 = 504
+
+You can write the same thing with factorials:
+
+9!/6! = 9 × 8 × 7 × 6! / 6!
+
+Cancel 6!, and 9 × 8 × 7 = 504 is left. Check it without canceling:
+
+362,880 ÷ 720 = 504
+
+Canceling is much quicker than working out both factorials.
+
+Why is 504 so much smaller than 9!? All 9 runners could finish in 362,880 orders. But you care only about the first three places. The other 6 runners can finish behind them in 6! = 720 ways, and all of those count as one.
+
+A factorial does not fit every counting question. Things may come again, as digits can in a code. Things may look alike, as the two E in SEE do. And some choices do not use each other up: picking a shirt takes no pair of pants away. Before you use n!, ask whether each choice really leaves one fewer.

@@ -20,59 +20,107 @@ status: validated
 # Interior Finish Damage Types and Assessment
 
 ## Core Idea
-Interior surfaces (walls, ceilings, trim) are damaged in predictable ways: nail holes, cracks, gouges, water stains, and paint failure. Recognizing damage type helps you select the right repair material and assess whether a problem is cosmetic or signals larger issues like water intrusion.
+A mark on a wall or ceiling is a clue. A knock leaves a dent or a hole, and movement leaves a crack. Water leaves a ring, a bubble or a soft place. Find the cause before anyone hides the sign. Most thin cracks are harmless, but a wide or growing one needs an engineer.
 
 ## How It's Best Learned
-Examine different damage types in your home and compare: nail holes, hairline cracks, large cracks, water rings, and peeling paint. Visit a hardware store and match damage photos to repair product labels. Practice a repair on a spare piece of new drywall from the store, not on the wall. On the walls at home, only look and photograph: do not scrape or pick at peeling paint, which may hold lead in a home from before 1978.
+You can work alone or with any partner.
+
+1. Choose three marks at home or in photos.
+2. Describe each one without naming a cause: place, shape and size.
+3. Take a photo with a ruler and the date. Stay on the floor: zoom in on a high mark and guess its size.
+4. List two causes that would fit, and the sign that would decide.
+
+Only look and photograph: no scraping, no picking, no poking. Write down what you would look at next. Say who could check it.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional.
+
+If you are stuck, ask what is above, behind and beside the mark.
 
 ## Common Misconceptions
-- All wall damage requires replacing the entire drywall sheet. - All cracks indicate structural problems. - Paint failure is purely cosmetic. - Stains will disappear if you paint over them.
+- "Every crack means that the house is failing." Most hairline cracks come from wood that swells and shrinks.
+- "Paint makes a stain go away." The water comes back, and so does the stain.
+- "Peeling paint is only ugly." It can point to moisture, and in an old home it may hold lead.
+- "A dry stain is an old story." It may return with the next rain.
 
 ## Questions
 
 ```yaml
-- question: "You apply two coats of premium paint over a brown water stain on your ceiling. Three weeks later the stain reappears. What was the critical mistake?"
+- question: "A brown stain on the ceiling was painted over. Three weeks later it is back. What was the main mistake?"
   type: multiple-choice
   options:
-    - "You used the wrong paint sheen — flat paint should have been used"
-    - "You skipped stain-blocking primer, so water-soluble tannins bled through the regular paint"
-    - "You didn't apply enough coats — four or five are required to cover water stains"
-    - "The ceiling drywall was too saturated and needs replacement"
-  answer: 1
-  explanation: "Standard paint cannot block the water-soluble tannins in a water stain — they will continue to bleed through no matter how many coats are applied. Stain-blocking primer (shellac-based is most reliable) encapsulates the tannins and creates a barrier that paint can then cover successfully. This step cannot be substituted with extra coats of regular paint. Option D might also be true if water damage was severe, but the described sequence (painted, seemed covered, reappeared) is the classic symptom of skipped stain-blocking primer."
+    - "Nobody found and stopped the water."
+    - "The paint was not bright enough."
+    - "The room was not aired for long enough."
+    - "One coat of paint was missing."
+  answer: 0
+  explanation: "More paint does not stop water, and water-soluble stains come through ordinary paint. The order is: stop the water, let it dry, stain-blocking primer, paint."
 
-- question: "You see a hairline crack running diagonally from the upper corner of a door frame. What is the most likely cause and appropriate response?"
+- question: "A hairline crack runs from the corner of a door frame. It has kept its width for a year. What fits best?"
   type: multiple-choice
   options:
-    - "Foundation failure — this pattern indicates differential settlement requiring a structural engineer"
-    - "Seasonal wood framing movement from humidity changes — fill with flexible paintable caulk"
-    - "Water damage from a roof leak — investigate the source before any cosmetic repair"
-    - "Original drywalling error — the seam was not properly taped during installation"
+    - "The foundation under the house has failed."
+    - "The wood moves a little with the seasons."
+    - "The roof above it has started to leak."
+    - "Somebody hit the wall hard at that spot."
   answer: 1
-  explanation: "Hairline cracks at the corners of door and window frames are almost universally cosmetic. They form because wood framing expands and contracts seasonally with humidity changes, creating stress at the corners of openings. Flexible paintable caulk (not spackling compound, which is rigid and will crack again) accommodates this movement. By contrast, diagonal cracks that widen over time, step along masonry joints, or appear in basement walls horizontally are red flags for structural issues."
+  explanation: "Corners of openings are weak spots. If the crack grows, reaches about 1/4 inch or the door begins to stick, an engineer should look."
 
-- question: "Before repairing a ceiling water stain cosmetically, you must first identify and resolve the source of the water intrusion."
+- question: "The source of the water must be found before a ceiling stain is painted."
   type: true-false
   answer: true
-  explanation: "The surface stain is evidence that water traveled from somewhere else — a plumbing leak, roof flashing failure, or condensation issue. If you paint over an active or intermittent water stain without fixing the source, moisture will continue to penetrate and the stain will reappear within weeks. The correct sequence is: fix source → allow full drying (often 1–2 weeks) → apply stain-blocking primer → paint. Skipping the source-fix step makes all subsequent cosmetic work temporary at best."
+  explanation: "As long as water comes, stain, peeling and mold return. A dry ceiling comes first, then the primer."
 
-- question: "Most cracks in interior walls indicate structural problems and should be assessed by a structural engineer before any cosmetic repair."
+- question: "Every crack in a wall must be checked by an engineer."
   type: true-false
   answer: false
-  explanation: "Most interior wall cracks are cosmetic. Hairline cracks at the corners of doors and windows are the result of normal seasonal wood movement and require only flexible caulk. The red flags that warrant professional assessment are: cracks that widen measurably over time, diagonal cracks that step along masonry mortar joints, horizontal cracks in basement walls (possible lateral soil pressure), or cracks accompanied by doors or windows that suddenly stick. Learning to distinguish these patterns is one of the most valuable skills in home ownership."
+  explanation: "Thin cracks that do not grow are common. Wide, growing or stepped cracks, or a door that begins to stick, are the ones to report."
 
-- question: "Why is the repair strategy for a wall hole determined primarily by its size, and what does each size category require?"
+- question: "You see a crack above a window. How can you find out whether it grows, without touching the wall?"
   type: short-answer
-  answer: "Hole size determines how much structural support the repair needs. Small holes under ¼ inch (nail/screw holes) need only a dab of spackling compound smoothed flush. Medium holes up to 4 inches can be filled with lightweight joint compound or a mesh patch kit that bridges the gap. Large holes over 4 inches cannot be filled: they need a square patch of drywall with a backing behind it, screwed in, with tape and joint compound over the seams. Before anybody cuts: in a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. Wires and pipes run inside walls, so an experienced adult looks into the hole first, with the breaker off, or a professional does the job."
-  explanation: "The organizing principle is that patch materials need something solid to adhere to. Small holes are surrounded by intact drywall. Medium holes can be bridged by a mesh patch or backing material. Large holes have nothing for compound to bond to on the interior side, so you must create a structural backer before applying any surface treatment. Each method is learnable with basic tools — the size determines the method, not the difficulty."
+  answer: "Take a photo with a ruler and the date. Measure the same spot again after three months and compare the two numbers."
+  explanation: "One look tells only how the crack is today. Growth shows when you compare."
 ```
 
 ## Explainer
 
-Interior walls and ceilings are finished surfaces — drywall or plaster covered with joint compound, primer, and paint — and they sustain predictable damage over time from mechanical impact, settling, moisture, and normal wear. The first skill in any repair is correct identification: knowing what type of damage you're looking at tells you which repair material and method to use, and whether the damage is purely cosmetic or a symptom of a larger problem worth investigating.
+A mark on a wall or ceiling is a clue. Ask what made it before anyone hides it. There are three main causes.
 
-The most common damage types form a rough severity spectrum. **Nail holes and small punctures** (under ¼ inch) are the simplest repairs: a dab of spackling compound, smoothed flush and painted over. **Screw holes and medium holes** (¼ to 4 inches) require a bit more material — typically lightweight joint compound applied in thin coats, or a small mesh patch kit for holes up to a few inches. **Large holes** (over 4 inches) need a drywall patch: a clean square cut, a backing, a new piece screwed in, and seams taped and smoothed. The size of the hole decides the method. Cutting is the step that can hurt: in a home built before 1978, or if the age is not known, no cutting, sanding, scraping or power tool on old paint, filler or caulk until lead and asbestos have been tested; nobody can tell by looking. Before a cut, an experienced adult looks for wires and pipes, with the breaker off; otherwise hire a professional.
+- **A knock, a scrape or a pull:** a dent from a door handle, or small holes where a shelf hung.
+- **Movement of the house:** a hairline crack at a door corner, or a fine line where two boards meet. Small bumps in a row show where nails worked loose as the studs dried.
+- **Water:** a brown ring on a ceiling, or a soft, swollen wall. White salts on a basement wall are another sign.
 
-**Cracks** require more diagnostic judgment. Hairline cracks at the corners of door and window frames are almost universally cosmetic — they result from wood framing expanding and contracting seasonally with humidity changes, and they respond to flexible paintable caulk (not spackling, which will crack again). Photograph and date them all the same. A crack that is wider than 1/4 inch, steps along mortar joints in masonry, has one side standing out, or widens over months is a different category: it may indicate differential settlement or foundation movement and warrants a closer look, potentially by a structural engineer. A horizontal crack in a basement wall (especially in masonry) is a red flag for lateral soil pressure. Learning to distinguish these patterns is one of the most valuable diagnostic skills in home ownership.
+**Second signs decide.** What lies above the mark? Does a door stick nearby? Does the mark grow with rain or with long showers?
 
-**Water damage** is in a class of its own because the surface stain is rarely the actual problem — it's evidence of water that traveled from somewhere else. A brown ring on the ceiling typically means a slow leak above, either from plumbing or from roof flashing. If the ceiling sags, bulges or drips, do not touch it: wet drywall is heavy and can fall. Keep everybody out from under it, stay away from lights and switches near the water, and call a professional. Before any cosmetic repair, you must identify and resolve the source. Painting over an active or intermittent water stain with standard paint will fail: moisture will bleed through, and the stain will reappear within weeks. The correct sequence is fix the source, let the area dry fully (often one to two weeks), apply a **stain-blocking primer** (shellac-based is most reliable), then paint. Shellac primer gives off fumes that burn easily: open the windows, and have no flame, pilot light or cigarette near. The stain-blocking primer encapsulates the water-soluble tannins in the stain and prevents bleed-through — this step cannot be skipped or substituted with an extra coat of regular paint.
+**Cracks that need an engineer.** Report a crack about 1/4 inch wide, or one that grows. Report one side standing out, steps in brick, or a level crack in a basement wall.
+
+**A worked example.** A ring shows on a ceiling under a bathroom.
+
+1. Seen: the ring was 8 inches wide in May and is 12 inches in June.
+2. Guess: water from the bathroom.
+3. Second sign: the ring grows after long showers.
+4. Next step: a grown-up calls a plumber.
+5. After the repair, the ceiling dries fully. Then comes stain-blocking primer, a first coat that holds stains back, and paint.
+
+The size of a hole decides how it is repaired. Small holes are on the page about minor wall damage.
+
+**Write what you see before what you think.** “A brown ring, 8 inches wide” is something you saw. “The roof leaks” is a guess. Give each mark its place and size. A photo with a ruler and the date lets you compare later. One measurement shows how a crack is today. Two measurements show whether it grows.
+
+**Cause before repair.** Paint does not stop water. Filler does not stop a house from moving. A doorstop, not more filler, ends the dent behind a door. Think of a crack above a door. If the door also sticks, two signs point to one movement. A round dent at handle height points to a knock. A brown ring under a bathroom points to water. Ask what lies above, behind and beside each mark before you name a cause.
+
+If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional.
+
+Mold: you keep away and tell a grown-up. EPA gives about 10 square feet, a patch of 3 by 3 feet, as the size above which a professional comes; also after sewage or much water. Paint does not stop mold.
+
+Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up.
+
+1978 is the year for the US; elsewhere ask, and be careful with any old paint. No heat gun and no torch on old paint. Do not touch or pick at peeling paint.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

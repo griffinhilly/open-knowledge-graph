@@ -1,0 +1,202 @@
+{
+ "title": "Paint and its history",
+ "intro": "You are learning what paint is made of, how each kind behaves, and how materials help to date a picture.",
+ "errors": {
+  "bind": {
+   "means": "You may think that the binder gives the color.",
+   "next": "Ask: would it be sticky without any color in it?"
+  },
+  "pig": {
+   "means": "You may take every powder or paste for a pigment.",
+   "next": "Ask: does it give the color?"
+  },
+  "base": {
+   "means": "You may count everything in a workshop as part of the paint.",
+   "next": "Ask: does it end up in the paint or under it?"
+  },
+  "way": {
+   "means": "You may be mixing up what a thing is with what is done with it.",
+   "next": "Look for a verb: laying, scraping or waiting."
+  },
+  "date": {
+   "means": "You may be mixing up “not before” and “not after”.",
+   "next": "Say: this did not exist before then."
+  },
+  "cause": {
+   "means": "A new tool makes a good story, so it can seem to explain the style.",
+   "next": "Ask who had the same tool and painted differently."
+  },
+  "newer": {
+   "means": "Newer is often better with machines, but not by itself in art.",
+   "next": "Ask: better for what?"
+  },
+  "eur": {
+   "means": "Many books are full of Europe.",
+   "next": "Look for the same thing in Asia, Africa or America."
+  },
+  "proof": {
+   "means": "A fitting sign can feel like a proof.",
+   "next": "Say: it fits, but it could also be later."
+  },
+  "number": {
+   "means": "You may have skipped a step in counting.",
+   "next": "Write one line for each step."
+  }
+ },
+ "tasks": {
+  "what-is-it-in-the-paint": {
+   "title": "What is in the paint?",
+   "about": "This checks that you can tell binder, pigment, base and way of working apart."
+  },
+  "the-paint-detective": {
+   "title": "The paint detective",
+   "about": "This checks that you can say what materials prove about a date."
+  },
+  "fast-paint-slow-paint": {
+   "title": "Fast paint, slow paint",
+   "materials": "Washable paint with the AP seal and no warning on the label, oil pastels or wax crayons, paper, brush, water, an old shirt",
+   "setup": "Paint this twice, as large as your palm:\n{g}",
+   "say": "First use the washable paint; look at a clock when each patch is dry. Then use the pastel or crayon; rub it with a finger or a paper towel. On the painted one, hatch the shadow: small strokes side by side. Answer: {h}\nFor each material, write what is easy, hard and impossible. Which wish of a painter fits which one?",
+   "watch": [
+    {
+     "see": "If you judge which picture is prettier:",
+     "means": "The question is what each material allows.",
+     "next": "Ask what was easy with it."
+    },
+    {
+     "see": "If you fight the material until it is mud:",
+     "means": "That tells something too.",
+     "next": "Write it under “hard” and take a new sheet."
+    },
+    {
+     "see": "If you say that one is better:",
+     "means": "Better for what?",
+     "next": "Finish your sentence with the word “for”."
+    }
+   ],
+   "safety": "Use no powder colors, no oil from a bottle and no raw egg. Use no solvents. Wash your hands before eating."
+  },
+  "report-on-a-doubtful-picture": {
+   "title": "A doubtful picture",
+   "materials": "Paper and pencil",
+   "setup": "The label says {l}.\nThe findings: {f}\nDates that help: Prussian blue from about 1706, paint tubes from 1841, titanium white only in modern times.",
+   "say": "Make two columns: “fits the label” and “does not fit”. For each finding ask where it sits: in the first layer, on top or at the edge. Write “not before”, “not after” or “cannot say”. Name the one test you would order next. Write a report of 60 words. Use “certain”, “likely” and “open” in the right places. Read it as the owner: which sentence would you attack?",
+   "watch": [
+    {
+     "see": "If you call it a fake because of one late color:",
+     "means": "It may be a repair.",
+     "next": "Look where it sits."
+    },
+    {
+     "see": "If you call it real because all fits:",
+     "means": "Old materials can be bought.",
+     "next": "Write “no contradiction found”."
+    },
+    {
+     "see": "If your report names a painter:",
+     "means": "Nothing in the findings does.",
+     "next": "Cross out the name."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "part": "What is it: binder, pigment, base or tool, or a way of working? Tap one. Then tap the check mark.",
+  "part.b": "It sticks the grains to one another and to the ground.",
+  "part.p": "These are the colored grains.",
+  "part.t": "It carries the paint or moves it.",
+  "part.w": "It is an action, not a thing.",
+  "part.w1": "It dries fast and holds the grains.",
+  "part.w2": "It hardens slowly in the air.",
+  "part.w3": "It dissolves in water again and again.",
+  "part.w4": "It is a plastic that joins into a film as the water leaves.",
+  "part.w5": "It was warmed so that it flowed and held the color.",
+  "part.w6": "It holds the soot together.",
+  "part.w7": "Without it the color would come off as dust.",
+  "part.w8": "It yellows less than linseed oil.",
+  "part.w9": "It gives the blue called ultramarine.",
+  "part.w10": "It is among the oldest colors people used.",
+  "part.w11": "The fine black grains make the ink black.",
+  "part.w12": "It gave a strong and cheap blue.",
+  "part.w13": "The color comes from a plant and is fixed to a white powder.",
+  "part.w14": "It gives white and has mostly taken the place of poisonous lead white.",
+  "part.w15": "It is a green stone.",
+  "part.w16": "The grains give the yellow.",
+  "part.w17": "The paint lies on it.",
+  "part.w18": "Canvas is light and can be rolled.",
+  "part.w19": "It takes in the wet color.",
+  "part.w20": "It moves the paint and leaves broad marks.",
+  "part.w21": "It keeps the paint fresh and easy to carry.",
+  "part.w22": "It steadies the hand and leaves no color.",
+  "part.w23": "It carries the watercolor.",
+  "part.w24": "It is what the paint is laid on.",
+  "part.w25": "This is called glazing.",
+  "part.w26": "This is called hatching.",
+  "part.w27": "This is called impasto.",
+  "part.w28": "This is called wet into wet.",
+  "part.w29": "In ink and watercolor bare paper is the white.",
+  "part.w30": "It gives a broken, dusty line.",
+  "part.w31": "This is the ideal in much ink painting.",
+  "part.w32": "Some painters of the 20th century worked like this.",
+  "detect.i1": "What do you conclude?",
+  "detect.i1.why": "It was painted in 1706 or later. How much later, the blue does not tell.",
+  "detect.i2": "What is likely?",
+  "detect.i2.why": "Look where the sign sits, not only whether it is there.",
+  "detect.i3": "What does this prove about its age?",
+  "detect.i3.why": "Old colors can still be bought today. A fitting sign is no proof.",
+  "detect.i4": "What does the first layer tell?",
+  "detect.i4.why": "A layer on top cannot be older than the one below.",
+  "detect.i5": "Which sentence is careful?",
+  "detect.i5.why": "Many painters had tubes and painted in the old way. A tool opens a door and does not push anyone through.",
+  "detect.i6": "What does this disprove?",
+  "detect.i6.why": "It was harder, yet people did it.",
+  "detect.i7": "Which sentence falls?",
+  "detect.i7.why": "He is still a master of it. But not the first.",
+  "detect.i8": "What does this do to “Lifelike faces began in the Renaissance”?",
+  "detect.i8.why": "They are more than a thousand years older.",
+  "detect.i9": "What does this show?",
+  "detect.i9.why": "The blue came from outside. What was done with it did not.",
+  "detect.i10": "Why was that written down?",
+  "detect.i10.why": "The color itself was an honor and a sign of wealth. The contract kept a cheaper blue out.",
+  "detect.i11": "What could change after that?",
+  "detect.i11.why": "What everybody can buy no longer shows wealth.",
+  "detect.i12": "Which wish fits oil better?",
+  "detect.i12.why": "Slow is a fault for one wish and a gift for another.",
+  "detect.i13": "For whom is this a drawback?",
+  "detect.i13.why": "Newer paint is better for some things and worse for others.",
+  "detect.i14": "What is the better sentence?",
+  "detect.i14.why": "Soft tones and depth were wanted. Icons want something else.",
+  "detect.i15": "How does this shape the training?",
+  "detect.i15.why": "The habit of planning the stroke is part of the art.",
+  "detect.i16": "What reason did many of them give?",
+  "detect.i16.why": "The material was chosen, not forced.",
+  "detect.i17": "What does this suggest?",
+  "detect.i17.why": "Changes speak for an inventor. But a copyist can make changes too, so it is a sign and not a proof.",
+  "detect.i18": "What is right?",
+  "detect.i18.why": "You cannot paint on a board from a tree that is still standing.",
+  "detect.i19": "What is the mistake?",
+  "detect.i19.why": "His pupils had the same paints in the same workshop.",
+  "detect.i20": "How many days pass before the fifth can be laid on?",
+  "detect.i20.why": "Four layers must dry first: 4 × 3 = 12.",
+  "detect.i21": "How much green is on the canvas?",
+  "detect.i21.why": "3 × 40 = 120. A third is 40, so 80 are left.",
+  "detect.i22": "What does the house show?",
+  "detect.i22.why": "With the same paint both were possible.",
+  "detect.i23": "Why is it not used by beginners today?",
+  "detect.i23.why": "It harmed those who made it and those who ground it. Safer whites have taken its place.",
+  "detect.i24": "What should a book about “the good old colors” add?",
+  "detect.i24.why": "Some reds, yellows, greens and whites were poisonous.",
+  "detect.i25": "What is wrong?",
+  "detect.i25.why": "1841 − 1434 = 407.",
+  "detect.i26": "Which reason fits?",
+  "detect.i26.why": "Material, climate and trade worked together.",
+  "detect.i27": "What helped later painters who wanted to pour?",
+  "detect.i27.why": "Acrylic paint can lie on raw canvas directly and does not harm it.",
+  "detect.i28": "What takes the place of the pigment?",
+  "detect.i28.why": "The dots of the screen send colored light. A print of the picture needs ink again.",
+  "detect.i29": "Why?",
+  "detect.i29.why": "Plant colors above all lose strength. So the picture is shown for a short time only.",
+  "detect.i30": "What should be written there instead?",
+  "detect.i30.why": "New ways are added. The old ones are still used by those who want what they can do."
+ }
+}

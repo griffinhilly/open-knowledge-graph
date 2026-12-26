@@ -1,0 +1,830 @@
+{
+ "topic": "exterior-wood-assessment-and-preservation",
+ "learner": "self",
+ "understand": {
+  "rot": "rot is the work of fungi, and they need wet wood; wood that stays dry does not rot",
+  "where": "look where water sits, where cut ends drink, and where wood touches soil",
+  "first": "stop the water, let the wood dry, then mend",
+  "paint": "paint can look whole while the wood behind it is soft",
+  "who": "you look from the ground, sketch and rank; testing with a tool, scraping and repair belong to grown-ups or a carpenter, and on old paint only after a lead test"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "says which weakness puts a piece of outdoor wood at risk"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the wrong step in care of outdoor wood and gives the reason"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts finding, stopping and mending in order"
+  },
+  "map": {
+   "claim": "transfer",
+   "does": "draws a risk map of a house and ranks the places"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed trade",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way round",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-at-risk",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "risk",
+    "groups": {
+     "s": "water sits on it",
+     "e": "an open end or joint drinks",
+     "g": "it touches wet ground"
+    },
+    "items": [
+     {
+      "t": "A window sill slopes toward the glass, and a puddle stays there.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Wet leaves lie on the top rail of a fence all fall.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A flat board on top of a wall has bent into a shallow bowl.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A flower box stands right on the sill.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Snow lies on a wide, level handrail for weeks.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A cushion stays on the wooden bench through the rain.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The upper side of a thick decorative ledge has no slope.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Moss covers the north side of a shingle.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A plate-sized dip in a picnic table is always dark.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A gutter spills over, and the ledge under it is wet for days.",
+      "g": "s",
+      "e": {
+       "e": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The sawn end of a deck board was never coated.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The caulk between window trim and siding has split.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A post was cut off square, and its top lies open to the sky.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Two pieces of trim meet at a corner, and the joint has opened.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "New siding was cut to length, and nobody primed the cuts.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A nail hole in the trim was left open.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The bottom ends of the door frame show bare, dark wood.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A crack runs along the grain from the end of the rail.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "The rail is screwed to its post, and water creeps in where they meet.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The slats of a shutter are loose where they enter the frame.",
+      "g": "e",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "g": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The fence post stands in soil that is wet all spring.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Mulch is piled up against the wooden siding.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The lowest stair rests on the lawn.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A shed was set right on the earth, with no stones under it.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A garden bench has dark feet that stand in the flower bed.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Firewood is stacked against the wall, on bare soil.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A new garden bed was filled up to the first board of the house.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A wooden edging lies half buried along the path.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The foot of the arbor is sunk in damp clay.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The gate drags over the ground and has taken up mud.",
+      "g": "g",
+      "e": {
+       "s": "mixes-up-near-ones",
+       "e": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wood-care-check",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "out",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A rotten sill was cut out and replaced. Three years later the new one is rotten.",
+      "a": "The water that caused it",
+      "no": {
+       "A thicker layer of varnish": "more-is-better",
+       "A harder kind of nail": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“The paint is whole, so the wood is fine.”",
+      "a": "Soft wood behind the paint",
+      "no": {
+       "Paint that is too young": "does-not-know-it-yet",
+       "Wood that is too dry": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Leftover living room paint is to go on the garden gate.",
+      "a": "It was not made for sun and frost",
+      "no": {
+       "It is too thick for a brush": "does-not-know-it-yet",
+       "It attracts more rain than other paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The house is from 1949. A neighbor says: “Press a screwdriver into the sill.”",
+      "a": "Look only, and ask a grown-up",
+      "no": {
+       "Press gently where it is hidden": "stays-in-danger",
+       "Scrape a little to see the wood": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A sill feels soft to the carpenter for 2 inches at one end. The rest is hard.",
+      "a": "Mend that end, or replace the sill",
+      "no": {
+       "Paint it twice as thick": "treats-the-sign",
+       "Take down the whole wall": "more-is-better"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A house has four damp places. Only one lies over the front steps, where people walk.",
+      "a": "Someone could get hurt there",
+      "no": {
+       "It can be seen by the neighbors": "goes-by-the-look",
+       "It is the smallest one": "goes-by-price"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Post A: treated for ground contact. Post B: treated for use above ground. Both go into soil.",
+      "a": "Post A",
+      "no": {
+       "Post B, since it is lighter": "does-not-know-it-yet",
+       "Both the same, treated is treated": "old-rule"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "You see fine sawdust under a beam and small round holes.",
+      "a": "Maybe insects: someone should look",
+      "no": {
+       "Someone drilled here in the night": "jumps-to-the-end",
+       "The beam is only shedding its dust": "waits-too-long"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A can says: “Do not apply when rain is expected within 24 hours.” The forecast says rain tonight.",
+      "a": "Wait for a dry spell",
+      "no": {
+       "Put it on twice as thick": "more-is-better",
+       "Start with the wet north side": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Wood rots at 100 percent humidity in a tropical forest, but dry beams in a desert last for ages.",
+      "a": "Fungi need water",
+      "no": {
+       "Deserts have no wood": "does-not-know-it-yet",
+       "Heat makes wood into stone": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The owner coats the face of new boards, but not the sawn ends.",
+      "a": "At the ends",
+      "no": {
+       "Through the middle of the face": "goes-by-the-look",
+       "Nowhere, the face protects them": "old-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A coat costs 60 dollars every 5 years. A new sill costs 450 dollars.",
+      "a": "180 dollars",
+      "no": {
+       "300 dollars": "wrong-number",
+       "65 dollars": "wrong-number"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A photo from 2024 shows a finger-long dark spot. In 2026 it is as long as a hand.",
+      "a": "The damage grows",
+      "no": {
+       "The camera is better now": "goes-by-the-look",
+       "Dark wood is healthy": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Old boards from a deck built in 1996 are to be burned at a camp.",
+      "a": "The smoke may hold arsenic",
+      "no": {
+       "They burn too slowly": "does-not-know-it-yet",
+       "They are worth money": "goes-by-price"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Clear varnish on a sunny garden table peels every year.",
+      "a": "A finish with pigment",
+      "no": {
+       "A second layer of the same": "more-is-better",
+       "Furniture wax for the parlor": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Mulch touches the siding.",
+      "a": "Pull the mulch back",
+      "no": {
+       "New siding in a darker color": "goes-by-the-look",
+       "A stronger paint every month": "more-is-better"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The top of a post is cut at a slant.",
+      "a": "Rain runs off",
+      "no": {
+       "Birds slip off": "goes-by-the-look",
+       "The post gets lighter": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A video fills rotten wood with putty and paints it the same day.",
+      "a": "Drying, and the source of the water",
+      "no": {
+       "Two kinds of brush": "mixes-up-near-ones",
+       "A louder saw": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "“Wood always rots outdoors. Nothing helps.”",
+      "a": "Old barns with dry, airy walls",
+      "no": {
+       "Logs in a wet ditch": "mixes-up-near-ones",
+       "New boards in the store": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A second-floor window frame looks dark from the lawn.",
+      "a": "Zoom in with a camera",
+      "no": {
+       "Lean out of the window": "stays-in-danger",
+       "Climb up a ladder": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Paint peels only below the bathroom window, not elsewhere.",
+      "a": "Water near that window",
+      "no": {
+       "Paint from a bad can": "goes-by-the-look",
+       "Wind from the east": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "A stair of the porch gives way under a foot.",
+      "a": "Keep everybody off it",
+      "no": {
+       "Paint it with a warning color and use it": "stays-in-danger",
+       "Turn the board over": "does-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "You write a list for the owner: sill soft, gate rubs, fence gray.",
+      "a": "The soft sill",
+      "no": {
+       "The gray fence": "goes-by-the-look",
+       "The rubbing gate": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“Treated wood never needs care.”",
+      "a": "Cut ends and cracks need protection",
+      "no": {
+       "It must be sanded each year": "stays-in-danger",
+       "It turns into plastic": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-stop-mend",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "You see a dark spot from outside.",
+       "A grown-up finds that the sill is soft.",
+       "A carpenter finds the gap that lets water in, and closes it.",
+       "New wood replaces the bad part, with all cuts primed.",
+       "The sill is painted."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "You look at the roof edge and the gutter from the lawn.",
+       "You look at the upper windows.",
+       "You look at the lower windows and doors.",
+       "You look at the lowest board.",
+       "You look where wood and soil meet.",
+       "You rank what you found."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "A board is sawn and left bare at the end.",
+       "Rain is drawn into the open fibers.",
+       "The wood stays damp for weeks.",
+       "Fungi begin to grow in it.",
+       "The fibers lose their strength.",
+       "The end crumbles."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "risk-map",
+   "can": "map",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "a wooden house with two window boxes, mulch against the front wall, and a gutter that spills over the porch",
+      "k": "mulch: touches wet ground; boxes: water sits; gutter: water sits on the porch. Cheap and first: a grown-up moves mulch and boxes, and sees to the gutter"
+     },
+     {
+      "h": "a shed set on bare soil, with a flat door sill and fresh, uncoated cuts on its boards",
+      "k": "floor beams on soil: ground; flat sill: water sits; cuts: ends drink. The beams are the most serious, since they carry the shed"
+     },
+     {
+      "h": "a fence with square-cut posts in wet soil, and a top rail with a long crack",
+      "k": "posts: ends drink at the top, ground at the foot; rail: the crack drinks. Caps on the posts are cheap, the feet decide how long it lasts"
+     },
+     {
+      "h": "a porch with a dark lower stair on the lawn, a split joint at the railing, and leaves in one corner",
+      "k": "stair: ground, and people walk there: keep off, carpenter; joint: drinks, and the railing must hold: keep off the porch until a professional has inspected and repaired it; leaves: sweep after that"
+     }
+    ]
+   },
+   "materials": "paper and pencil; if you like, a photo of a house from a magazine",
+   "setup": "a made-up place: {h}",
+   "ask": "draw it and mark each risky spot with S for sits, E for end or joint, G for ground | rank the spots: first what could hurt someone, then what lets water into the building, then the rest | write for each spot who acts and what stops the water | compare: {k} | explain to a partner, or aloud to yourself, why paint alone is not on top of your list",
+   "watch": [
+    {
+     "see": "If every spot has the same letter",
+     "means": "Two reasons can meet in one place, but look again.",
+     "next": "Ask where the water comes from in each."
+    },
+    {
+     "see": "If looks decide your ranking",
+     "means": "Gray wood can be sound.",
+     "next": "Put danger to people first."
+    },
+    {
+     "see": "If your cure is “paint it”",
+     "means": "Paint over wet wood keeps the water in.",
+     "next": "Write how the wood gets dry."
+    },
+    {
+     "see": "If you gave yourself a tool or a ladder",
+     "means": "Your part is eyes, pencil and camera.",
+     "next": "Hand that step to a grown-up."
+    }
+   ],
+   "safety": "paper only | at a real house: Look from the ground only. Ladders are for grown-ups, with no child on them or under them; the roof is for trained people. | do not press, poke or scrape painted wood | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. | A deck that sags, sways or pulls away from the house, or has a soft or rotten post, stair, joist, railing or ledger board: everybody stays off it and out from under it until a professional has inspected and repaired it."
+  }
+ ],
+ "left_out": {
+  "signs in paint and siding": "exterior-finish-damage-types-and-assessment",
+  "decks": "deck-and-patio-maintenance",
+  "repair of siding": "siding-patch-and-repair"
+ },
+ "lines": {
+  "risk": "Outdoor wood that may rot. What is the main reason in this place?",
+  "risk.s": "the surface is flat, hollow or covered, so water stays",
+  "risk.e": "water enters through cut fibers or a gap",
+  "risk.g": "soil or a wet base keeps it damp from below",
+  "risk.w1": "the water cannot run off",
+  "risk.w2": "they hold water like a sponge",
+  "risk.w3": "rain collects in the hollow",
+  "risk.w4": "the wood below never dries",
+  "risk.w5": "it melts slowly on flat wood",
+  "risk.w6": "the wet cushion covers the wood",
+  "risk.w7": "water stands until the sun takes it",
+  "risk.w8": "moss holds rain against the wood",
+  "risk.w9": "water stays in the dip",
+  "risk.w10": "more water arrives than can run off",
+  "risk.w11": "cut fibers work like straws",
+  "risk.w12": "rain finds the gap and gets behind the trim",
+  "risk.w13": "the open end drinks each rain",
+  "risk.w14": "water runs into the gap",
+  "risk.w15": "the bare cut takes up water",
+  "risk.w16": "water follows the hole into the wood",
+  "risk.w17": "splashing rain is drawn up into the cut end",
+  "risk.w18": "the crack leads water inside",
+  "risk.w19": "the contact line stays damp and is hard to dry",
+  "risk.w20": "water runs into each socket",
+  "risk.w21": "damp soil keeps the foot of the post wet",
+  "risk.w22": "mulch stays damp and touches the wall",
+  "risk.w23": "grass and soil keep it damp from below",
+  "risk.w24": "its floor beams touch the soil",
+  "risk.w25": "the feet take up water from the bed",
+  "risk.w26": "the lowest logs and the wall stay wet",
+  "risk.w27": "the board now lies against soil",
+  "risk.w28": "its lower half never dries",
+  "risk.w29": "clay stays wet for a long time",
+  "risk.w30": "the lower edge is wet after each rain",
+  "out.i1": "What was forgotten?",
+  "out.i1.why": "new wood in the same wet place rots too",
+  "out.i2": "What could a carpenter still find?",
+  "out.i2.why": "water may come in from the joint or from behind",
+  "out.i3": "What is the problem?",
+  "out.i3.why": "outdoor paint stretches with the wood and holds substances against sun and mildew",
+  "out.i4": "What do you do?",
+  "out.i4.why": "the paint may hold lead; breaking it sets chips and dust free",
+  "out.i5": "What are the choices?",
+  "out.i5.why": "the size of the damage decides, after the water is stopped",
+  "out.i6": "Why does it come first?",
+  "out.i6.why": "danger to people comes before cost",
+  "out.i7": "Which will last longer?",
+  "out.i7.why": "the tag tells what the treatment is made for",
+  "out.i8": "What do you report?",
+  "out.i8.why": "beetles and ants leave such traces; a trained person names them",
+  "out.i9": "What does the grown-up do?",
+  "out.i9.why": "rain spoils a coating that has not dried",
+  "out.i10": "What does the difference show?",
+  "out.i10.why": "below about 20 percent moisture, rot fungi cannot grow",
+  "out.i11": "Where will the water go in?",
+  "out.i11.why": "end grain takes up far more water than the face",
+  "out.i12": "What do 3 coats cost?",
+  "out.i12.why": "3 times 60 is 180, still less than half of one new sill",
+  "out.i13": "What does the pair of photos prove?",
+  "out.i13.why": "one photo shows a state, two show a change",
+  "out.i14": "Why not?",
+  "out.i14.why": "wood treated before 2004 may hold it",
+  "out.i15": "What works better outdoors?",
+  "out.i15.why": "pigment keeps sunlight away from the wood",
+  "out.i16": "What is the cheapest cure?",
+  "out.i16.why": "dry air can then reach the boards",
+  "out.i17": "What is that good for?",
+  "out.i17.why": "a slanted top holds no puddle; a cap does the same job",
+  "out.i18": "What did it skip?",
+  "out.i18.why": "the rot goes on under the putty",
+  "out.i19": "Which example speaks against it?",
+  "out.i19.why": "wood that can dry after rain lasts for generations",
+  "out.i20": "How do you get a closer look?",
+  "out.i20.why": "your feet stay on the ground, and you do not lean out",
+  "out.i21": "What does the place suggest?",
+  "out.i21.why": "a bad can would show on the whole wall",
+  "out.i22": "What comes first?",
+  "out.i22.why": "a rotten step can break; a carpenter repairs it",
+  "out.i23": "Which one gets the first line?",
+  "out.i23.why": "soft wood lets water into the wall; gray is only the surface",
+  "out.i24": "What is still true for it?",
+  "out.i24.why": "the treatment does not reach the middle of thick pieces",
+  "order1": "A window sill has gone soft, home from 2001",
+  "order1.why": "the water is stopped before new wood goes in",
+  "order2": "A walk around the house, eyes only",
+  "order2.why": "from top to bottom, as the water runs",
+  "order3": "How a cut end rots",
+  "order3.why": "each step needs the one before it"
+ },
+ "sources": [
+  "https://research.fs.usda.gov/download/treesearch/56748.pdf (summary only: rot fungi need about 20 percent moisture)",
+  "https://extension.purdue.edu/extmedia/ncr/NCR-135.html (opened: clear films outdoors, water repellent on ends and joints)",
+  "https://extension.purdue.edu/extmedia/ncr/NCR-133.html (opened: water enters at joints and end grain)",
+  "https://www.epa.gov/ingredients-used-pesticide-products/chromated-arsenicals-cca (opened: do not burn, before 2004)",
+  "from memory, please check: treatment does not reach the middle of thick pieces; prices are made up"
+ ]
+}

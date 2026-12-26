@@ -1,0 +1,777 @@
+{
+ "topic": "religious-iconography-in-art-history",
+ "learner": "self",
+ "understand": {
+  "signs": "religious images use signs that a group shares: things in the hand, animals, gestures, colors",
+  "several": "read several signs together; one sign alone is weak",
+  "inside": "say what an image is for in words that its own people would accept",
+  "christian": "saints have attributes: keys, wheel, lion; gold in icons is the light of heaven",
+  "hindu": "several arms hold signs of several powers",
+  "buddhist": "gestures of the hands tell which moment or message is meant",
+  "islam": "mosques and copies of the Quran have writing and patterns, no figures; palaces and books often had figures",
+  "jewish": "the menorah recalls the Temple; some synagogues had paintings with people",
+  "twin": "this page: who and what is shown in living faiths; the method of reading in three steps is on art-history-iconography"
+ },
+ "can": {
+  "name": {
+   "claim": "recognize",
+   "does": "names a figure from several signs"
+  },
+  "fair": {
+   "claim": "explain",
+   "does": "finds the explanation that members would accept, and the counterexample to an always or never"
+  },
+  "key": {
+   "claim": "transfer",
+   "does": "makes a key for a described work and a fair label"
+  },
+  "make": {
+   "claim": "produce",
+   "does": "invents signs and tests whether they work"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "takes a figure from the same tradition",
+   "suggests": "one sign fits both a little",
+   "next": "look for the second sign in the description"
+  },
+  "does-not-know-it-yet": {
+   "looks": "takes a figure from quite another tradition",
+   "suggests": "may be guessing",
+   "next": "first ask which tradition the setting belongs to"
+  },
+  "one": {
+   "looks": "gives a sign one meaning for all times and places",
+   "suggests": "may use a list of symbols like a dictionary",
+   "next": "ask: where, when and for whom?"
+  },
+  "yard": {
+   "looks": "measures one faith by the rules of another",
+   "suggests": "may know one tradition best",
+   "next": "say what the image is for in the eyes of those who use it"
+  },
+  "idol": {
+   "looks": "says that believers pray to the object itself",
+   "suggests": "may repeat what outsiders have said",
+   "next": "ask how members describe what they do"
+  },
+  "all": {
+   "looks": "says always or never where practice differs",
+   "suggests": "may think that a faith has one rule for all",
+   "next": "add when, where and in which building"
+  },
+  "photo": {
+   "looks": "reads a holy image like a photograph",
+   "suggests": "may look for real places and ages",
+   "next": "ask what the gold, the size or the extra arms tell"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-it",
+   "can": "name",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "ask": "sign",
+    "pairs": [
+     {
+      "q": "an old man with a beard and two large keys",
+      "a": "Peter, an apostle",
+      "near": [
+       "James, an apostle",
+       "Jerome, a scholar"
+      ],
+      "w": "w1"
+     },
+     {
+      "q": "a pilgrim with a staff, a broad hat and a scallop shell",
+      "a": "James, an apostle",
+      "near": [
+       "Peter, an apostle",
+       "Jerome, a scholar"
+      ],
+      "w": "w2"
+     },
+     {
+      "q": "a crowned young woman beside a broken wheel with spikes",
+      "a": "Catherine of Alexandria",
+      "near": [
+       "Mary, mother of Jesus",
+       "Peter, an apostle"
+      ],
+      "w": "w3"
+     },
+     {
+      "q": "a thin old man at a desk with books; a lion lies at his feet",
+      "a": "Jerome, a scholar",
+      "near": [
+       "James, an apostle",
+       "Luke, who wrote a Gospel"
+      ],
+      "w": "w4"
+     },
+     {
+      "q": "a man writes; behind him stands an ox with wings",
+      "a": "Luke, who wrote a Gospel",
+      "near": [
+       "Mark, who wrote a Gospel",
+       "John, who wrote a Gospel"
+      ],
+      "w": "w5"
+     },
+     {
+      "q": "a man writes; behind him stands a lion with wings",
+      "a": "Mark, who wrote a Gospel",
+      "near": [
+       "Luke, who wrote a Gospel",
+       "Jerome, a scholar"
+      ],
+      "w": "w6"
+     },
+     {
+      "q": "a man writes; an eagle holds his inkpot",
+      "a": "John, who wrote a Gospel",
+      "near": [
+       "Mark, who wrote a Gospel",
+       "Luke, who wrote a Gospel"
+      ],
+      "w": "w7"
+     },
+     {
+      "q": "a young woman looks up from a book; an angel kneels with a lily",
+      "a": "Mary, mother of Jesus",
+      "near": [
+       "Catherine of Alexandria",
+       "Peter, an apostle"
+      ],
+      "w": "w8"
+     },
+     {
+      "q": "a knight on a horse, a dragon under his spear",
+      "a": "George, a soldier saint",
+      "near": [
+       "James, an apostle",
+       "Mark, who wrote a Gospel"
+      ],
+      "w": "w9"
+     },
+     {
+      "q": "four arms holding a conch, a disc, a mace and a lotus",
+      "a": "Vishnu, who keeps the world",
+      "near": [
+       "Shiva as lord of the dance",
+       "Krishna, the flute player"
+      ],
+      "w": "w10"
+     },
+     {
+      "q": "a dancer in a ring of flames, a small drum in one hand, fire in another",
+      "a": "Shiva as lord of the dance",
+      "near": [
+       "Vishnu, who keeps the world",
+       "Durga, who fights evil"
+      ],
+      "w": "w11"
+     },
+     {
+      "q": "an elephant's head with one broken tusk, a bowl of sweets, a mouse",
+      "a": "Ganesha, who clears the way",
+      "near": [
+       "Vishnu, who keeps the world",
+       "Hanuman, the helper of Rama"
+      ],
+      "w": "w12"
+     },
+     {
+      "q": "four arms: a stringed instrument across the lap, a book, a string of beads; a white swan",
+      "a": "Saraswati, goddess of learning",
+      "near": [
+       "Lakshmi, goddess of good fortune",
+       "Durga, who fights evil"
+      ],
+      "w": "w13"
+     },
+     {
+      "q": "a woman on a lotus; coins stream from one open hand; elephants pour water",
+      "a": "Lakshmi, goddess of good fortune",
+      "near": [
+       "Saraswati, goddess of learning",
+       "Durga, who fights evil"
+      ],
+      "w": "w14"
+     },
+     {
+      "q": "a woman with many arms, a weapon in each, riding a lion or a tiger",
+      "a": "Durga, who fights evil",
+      "near": [
+       "Lakshmi, goddess of good fortune",
+       "Saraswati, goddess of learning"
+      ],
+      "w": "w15"
+     },
+     {
+      "q": "a young man with blue skin and a peacock feather, playing a flute; cows listen",
+      "a": "Krishna, the flute player",
+      "near": [
+       "Vishnu, who keeps the world",
+       "Shiva as lord of the dance"
+      ],
+      "w": "w16"
+     },
+     {
+      "q": "a figure with a monkey's face kneels, hands together, or carries a whole mountain",
+      "a": "Hanuman, the helper of Rama",
+      "near": [
+       "Ganesha, who clears the way",
+       "Krishna, the flute player"
+      ],
+      "w": "w17"
+     },
+     {
+      "q": "a seated monk-like figure; the right hand reaches down and touches the ground",
+      "a": "the Buddha at his awakening",
+      "near": [
+       "the Buddha at his first teaching",
+       "a bodhisattva of compassion"
+      ],
+      "w": "w18"
+     },
+     {
+      "q": "a seated figure; both hands before the chest form a wheel; two deer below",
+      "a": "the Buddha at his first teaching",
+      "near": [
+       "the Buddha at his awakening",
+       "a bodhisattva of compassion"
+      ],
+      "w": "w19"
+     },
+     {
+      "q": "a figure with a crown, eleven heads and many helping hands",
+      "a": "a bodhisattva of compassion",
+      "near": [
+       "the Buddha at his awakening",
+       "the Buddha at his first teaching"
+      ],
+      "w": "w20"
+     }
+    ]
+   }
+  },
+  {
+   "id": "in-the-words-of-the-people",
+   "can": "fair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "fair",
+    "items": [
+     {
+      "id": "i1",
+      "show": "An Orthodox Christian kisses an icon of Jesus.",
+      "a": "The love goes to Jesus, not to the wood.",
+      "no": {
+       "The painted wood itself is a god to them.": "idol",
+       "The kiss keeps the paint clean and bright.": "photo"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In a Hindu temple people bring flowers to an image.",
+      "a": "God is present and greeted here.",
+      "no": {
+       "The stone was a living person long ago.": "idol",
+       "It is only decoration for a festival.": "yard"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A mosque has verses in flowing script, stars and vines, but no people or animals.",
+      "a": "The word of God has the first place.",
+      "no": {
+       "Our artists have never learned to draw people.": "yard",
+       "Pictures of people are found nowhere in Muslim lands.": "all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A palace in a Muslim country has wall paintings with hunters and musicians.",
+      "a": "Mosque and palace had different habits.",
+      "no": {
+       "The palace cannot have been built by Muslims.": "all",
+       "The painters did not know any rules.": "yard"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A Buddhist bows before a statue of the Buddha.",
+      "a": "as thanks and respect for a teacher",
+      "no": {
+       "as a prayer to a piece of metal": "idol",
+       "as a greeting to a king of India": "photo"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Early Buddhist reliefs show an empty seat, a wheel, a tree and footprints.",
+      "a": "the Buddha and his teaching",
+      "no": {
+       "a garden without any visitors": "photo",
+       "a cart that had lost its wheel": "photo"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Gold fills the space behind a saint.",
+      "a": "the light of heaven",
+      "no": {
+       "a sunset over the sea": "photo",
+       "the wealth of the painter": "one"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A menorah, a lampstand with seven arms, is laid in the floor of an old synagogue.",
+      "a": "the Temple in Jerusalem",
+      "no": {
+       "the seven rooms of the house": "photo",
+       "a birthday in the family": "photo"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "On the walls of a synagogue at Dura-Europos, built about 245, scenes from the Bible were painted with many people.",
+      "a": "Jews never made pictures of people.",
+      "no": {
+       "Some Jews avoided pictures.": "all",
+       "The Bible speaks about images.": "all"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A swastika stands on the chest of an old statue of the Buddha.",
+      "a": "as an old sign of good luck",
+      "no": {
+       "as a sign of the Nazi party, put on later": "one",
+       "as damage by a visitor": "photo"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Red is the color of a robe.",
+      "a": "It depends on the work.",
+      "no": {
+       "It always means the blood of martyrs.": "one",
+       "It always means bad luck.": "one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "White is worn at a funeral in one land and at a wedding in another.",
+      "a": "Each group agrees on what a color means.",
+      "no": {
+       "One of the two lands has made a mistake.": "yard",
+       "White has no meaning in either of them.": "one"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A statue has eight arms.",
+      "a": "how many powers are at work",
+      "no": {
+       "that people with eight arms once lived": "photo",
+       "that several carvers disagreed": "yard"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A student writes: “Icons are flat because the painters could not do shadows.”",
+      "a": "The style leaves the everyday world.",
+      "no": {
+       "Shadows had not yet been discovered at that time.": "yard",
+       "Wood does not take any shadows.": "photo"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“Islamic patterns are only decoration.”",
+      "a": "Order without end can point to God.",
+      "no": {
+       "They hide a picture of a person.": "idol",
+       "They are a secret script.": "one"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“This statue is unfinished: it has no eyes yet.” In a Buddhist workshop the eyes are painted last.",
+      "a": "Then the image is ready to be honored.",
+      "no": {
+       "Eyes are the most costly part of the whole statue.": "photo",
+       "The painter waits for a photograph.": "photo"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A museum shows a statue of a god behind glass. Some visitors leave flowers.",
+      "a": "For some it is still a holy image.",
+      "no": {
+       "The visitors take it for a grave.": "idol",
+       "The glass should be painted.": "photo"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A group asks a museum to give back a holy figure that was taken from its temple.",
+      "a": "What is it for in the temple?",
+      "no": {
+       "Who signed the paper?": "yard",
+       "In which year was it sold?": "yard"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A lamb with a flag stands in a church window.",
+      "a": "look at the text beside it",
+      "no": {
+       "count the legs of the lamb and the stars": "photo",
+       "think of what lambs mean to you": "one"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A skull lies at the foot of a cross in an old painting.",
+      "a": "the hill Golgotha and Adam",
+      "no": {
+       "a robbery on the road": "photo",
+       "the painter's own bad luck": "one"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A teacher says: “Medieval pictures were only made for people who could not read.”",
+      "a": "a tiny picture in a prayer book",
+      "no": {
+       "a large window in a church": "all",
+       "a statue on a market square": "all"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In the year 730 or so, a ruler in Constantinople forbade icons. In 843 they came back for good.",
+      "a": "Christians argued about images too.",
+      "no": {
+       "Icons were invented in the year 843.": "all",
+       "Nobody cared for pictures then.": "all"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A Sikh place of worship has a book on a raised seat under a canopy, and no statue.",
+      "a": "the holy book, honored as a teacher",
+      "no": {
+       "an empty chair for a guest": "photo",
+       "a statue that has been stolen": "yard"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A label says: “Idol of the elephant god.”",
+      "a": "Ganesha, who removes obstacles",
+      "no": {
+       "Statue with the head of an animal": "yard",
+       "Eastern figure, name unknown": "yard"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A label says: “Islamic art is behind, since it has no figures.”",
+      "a": "It measures by another tradition.",
+      "no": {
+       "Islamic art is younger than all other kinds of art.": "all",
+       "Figures are easy to draw.": "yard"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Two museums show the same figure. One says goddess of mercy, the other says bodhisattva of compassion.",
+      "a": "ask the people who honor her",
+      "no": {
+       "take the shorter name, since it is easier": "one",
+       "say that one label must be a lie": "one"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A painter shows the birth of Jesus in a snowy village.",
+      "a": "to bring the story close to the viewers' own lives",
+      "no": {
+       "to report the weather in Bethlehem": "photo",
+       "to show that the Bible is wrong": "yard"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Mary wears blue in one painting and red in another.",
+      "a": "Blue is frequent, not a law.",
+      "no": {
+       "One of the two is not Mary.": "one",
+       "Red shows that she is angry.": "one"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You see one hand raised, palm outward, on a statue of the Buddha.",
+      "a": "Do not be afraid.",
+      "no": {
+       "Come closer and listen.": "photo",
+       "I am waiting for a gift.": "photo"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "An artist invents a new saint's sign that nobody knows.",
+      "a": "viewers who know it",
+      "no": {
+       "a brighter color": "one",
+       "a larger wall": "photo"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "read-the-altar",
+   "can": "key",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "on the left an old man with two keys; on the right a crowned woman, one hand on a broken wheel; in the middle a woman in blue with an infant; behind them gold",
+      "k": "Peter with the keys, Catherine with the wheel, Mary with Jesus; the gold is the light of heaven",
+      "n": "who stands closest to the middle, and why?"
+     },
+     {
+      "w": "a bronze ring of flames; inside it a dancer on one leg; one hand holds a small drum, one holds fire, one is raised with the palm outward; a small figure lies under the foot",
+      "k": "Shiva as lord of the dance: the drum makes, the fire ends, the raised hand says do not fear, the small figure is ignorance",
+      "n": "which sign calms you, which one warns?"
+     },
+     {
+      "w": "a stone relief: an empty seat under a tree, a wheel above it, two deer below, people with joined hands on both sides",
+      "k": "the Buddha is present without being shown; tree: his awakening; wheel and deer: his first teaching",
+      "n": "whom are the people greeting?"
+     },
+     {
+      "w": "the wall of a mosque: a niche that points toward Mecca, a band of writing round it, stars that repeat without an end",
+      "k": "the niche shows the direction of prayer; the writing is from the Quran; the pattern has no figure and no end",
+      "n": "where would you find the most honored part?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the picture in words: {w}",
+   "ask": "underline each thing that could be a sign | make a key: sign, what it points to, how sure you are | compare with this: {k} | answer: {n} | choose one sign and say what it could mean in quite another place | write a label of 40 words that a person of this faith would accept",
+   "watch": [
+    {
+     "see": "writes: they worship a statue",
+     "means": "it is how outsiders have put it",
+     "next": "ask what the image leads to for them"
+    },
+    {
+     "see": "gives every detail a meaning",
+     "means": "some things are there because a picture needs them",
+     "next": "mark what you can support"
+    },
+    {
+     "see": "leaves out what you do not know",
+     "means": "an open question is better than a gap",
+     "next": "write: not known to me yet"
+    },
+    {
+     "see": "it is your own faith",
+     "means": "then you may know more than the page",
+     "next": "add it, if you like; nobody has to"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "make-a-set-of-signs",
+   "can": "make",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "g": "a library, a fire station, a bakery and a school",
+      "r": "no words, no real logos"
+     },
+     {
+      "g": "four characters of a story you know",
+      "r": "each gets one thing in the hand and one color"
+     },
+     {
+      "g": "the four seasons as persons",
+      "r": "nothing that is true only where you live"
+     },
+     {
+      "g": "courage, patience, luck and curiosity as persons",
+      "r": "each can be known without its face"
+     }
+    ]
+   },
+   "materials": "paper and pencil, colors if you like",
+   "setup": "four figures that somebody should recognize by their signs: {g}; the rule: {r}",
+   "ask": "give each figure one sign that belongs only to it | draw simple figures, or describe them in one sentence each | show or read them to a partner, who names them; alone: put them away and test yourself tomorrow | which sign failed? change it so that it is known faster | now write down who would not understand your signs, and why",
+   "watch": [
+    {
+     "see": "the sign needs an explanation",
+     "means": "nobody has learned it yet",
+     "next": "use something that people already connect with it"
+    },
+    {
+     "see": "two figures could be swapped",
+     "means": "their signs are too close",
+     "next": "change one of them completely"
+    },
+    {
+     "see": "uses a holy sign as a joke",
+     "means": "it can hurt people",
+     "next": "choose a sign from daily life"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "the three steps of Panofsky, reading too much into a picture": "art-history-iconography",
+  "images of Muhammad": "not described and not asked for; the page says only that mosques and copies of the Quran have no figures",
+  "how saints died": "told in half a sentence at most",
+  "which faith is right": "never asked",
+  "only 20 figures in the first game": "each figure must be known from its signs beyond doubt; more would need signs that are less certain"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Saint_symbolism",
+  "https://en.wikipedia.org/wiki/Catherine_of_Alexandria",
+  "https://en.wikipedia.org/wiki/Jerome",
+  "https://en.wikipedia.org/wiki/Vaikuntha_Chaturmurti",
+  "https://en.wikipedia.org/wiki/Nataraja",
+  "https://en.wikipedia.org/wiki/Ganesha",
+  "https://en.wikipedia.org/wiki/Saraswati",
+  "https://en.wikipedia.org/wiki/Mudra",
+  "https://en.wikipedia.org/wiki/Buddhist_symbolism",
+  "https://en.wikipedia.org/wiki/Aniconism_in_Islam",
+  "https://en.wikipedia.org/wiki/Jewish_art",
+  "https://en.wikipedia.org/wiki/Icon",
+  "https://en.wikipedia.org/wiki/Annunciation_in_Christian_art",
+  "from memory, please check: George and the dragon; Lakshmi with coins and elephants; Durga with lion or tiger; Krishna with flute, feather and cows; Hanuman with the mountain; eleven-headed bodhisattva and Guanyin; ceremony of painting the eyes; Guru Granth Sahib on its raised seat; swastika as an old sign of good fortune; Golgotha and the grave of Adam; niche toward Mecca; processions with bronze figures",
+  "https://www.nationalgallery.org.uk/paintings/glossary/attribute",
+  "https://www.nationalgallery.org.uk/paintings/glossary/evangelists",
+  "https://www.nationalgallery.org.uk/paintings/glossary/saint-james-the-greater",
+  "https://asia-archive.si.edu/wp-content/uploads/2018/11/iconography_shiva.pdf",
+  "https://tricycle.org/magazine/mudra/",
+  "https://www.clevelandart.org/art/150723",
+  "https://www.ebsco.com/research-starters/religion-and-philosophy/saraswati-deity"
+ ],
+ "lines": {
+  "sign": "who is shown? Read all the signs before you choose.",
+  "sign.why": "The signs together point to this figure.",
+  "sign.w1": "Jesus gives Peter the keys of heaven in the Gospel of Matthew.",
+  "sign.w2": "Pilgrims on the way to his church in Spain wore this shell.",
+  "sign.w3": "The wheel meant to kill her broke, the legend says. Later a sword is added.",
+  "sign.w4": "He translated the Bible. A legend says that he healed the lion's paw.",
+  "sign.w5": "Each Gospel writer has his own winged sign. The ox is that of Luke.",
+  "sign.w6": "Wings make the difference: a lion with wings is the sign of Mark.",
+  "sign.w7": "The eagle is the sign of John among the four.",
+  "sign.w8": "This scene is called the Annunciation: the angel brings a message.",
+  "sign.w9": "The dragon belongs to the legend of George.",
+  "sign.w10": "These four things are the usual signs of Vishnu.",
+  "sign.w11": "The drum beats the time of making, the fire ends things. The figure under his foot stands for ignorance.",
+  "sign.w12": "Many Hindus turn to him before they begin something new.",
+  "sign.w13": "Music and book stand for the arts and for knowledge.",
+  "sign.w14": "Coins and lotus often stand for wealth and blessing.",
+  "sign.w15": "She defeats a demon in the shape of a buffalo.",
+  "sign.w16": "Feather, flute and cows belong to the stories of his youth.",
+  "sign.w17": "He brought a mountain because a healing herb grew on it.",
+  "sign.w18": "He calls the earth as a witness. The gesture is called the earth touching.",
+  "sign.w19": "The wheel stands for the teaching. The first one took place in a deer park.",
+  "sign.w20": "More heads see more need, and more hands can help. The name in Sanskrit is Avalokiteshvara.",
+  "fair.i1": "How would they explain it?",
+  "fair.i1.why": "Their church says: honor given to the image passes to the one it shows.",
+  "fair.i2": "What would many of them say?",
+  "fair.i2.why": "Before worship the presence is invited into the image. Outsiders have often called this stone worship, which misses what is meant.",
+  "fair.i3": "What would a guide of the mosque say?",
+  "fair.i3.why": "The words of the Quran take the place of honor.",
+  "fair.i4": "What does it show?",
+  "fair.i4.why": "Mosques and copies of the Quran have no figures. Palaces and books often do.",
+  "fair.i5": "How do many Buddhists describe it?",
+  "fair.i5.why": "The bow also trains the one who bows.",
+  "fair.i6": "What did they point to?",
+  "fair.i6.why": "Many scholars say that he was at first not shown as a person. Some doubt that this was a rule.",
+  "fair.i7": "What does it mean in an icon?",
+  "fair.i7.why": "The scene is lifted out of place and time.",
+  "fair.i8": "What did it recall?",
+  "fair.i8.why": "After the Temple was destroyed, the lampstand became a sign of the Jewish people.",
+  "fair.i9": "Which sentence does this disprove?",
+  "fair.i9.why": "A rule against images was read in different ways at different times.",
+  "fair.i10": "How do you read it?",
+  "fair.i10.why": "The sign is thousands of years old in Asia. The Nazis misused it in the 20th century. Say both.",
+  "fair.i11": "What does red mean in religious art?",
+  "fair.i11.why": "Fire, blood, love, joy or a wedding: the setting decides.",
+  "fair.i12": "What does this teach about colors?",
+  "fair.i12.why": "A color says what a group of people has learned to hear.",
+  "fair.i13": "What do the arms tell a Hindu viewer?",
+  "fair.i13.why": "Each hand holds a sign. It is a way to show more than one deed.",
+  "fair.i14": "What is the better reason?",
+  "fair.i14.why": "The saint looks at the one who prays. Weight and shadow are not the point.",
+  "fair.i15": "What would many Muslim artists add?",
+  "fair.i15.why": "The pattern could go on beyond the frame. Many see in this a sign of the endless.",
+  "fair.i16": "Why?",
+  "fair.i16.why": "In several countries there is a special ceremony for it.",
+  "fair.i17": "What does this tell the museum?",
+  "fair.i17.why": "An object can be art for one visitor and a presence for another.",
+  "fair.i18": "Which question is about the faith and not about the law?",
+  "fair.i18.why": "A figure that is dressed, fed and visited has a job that a museum cannot give it.",
+  "fair.i19": "How do you find out what it means there?",
+  "fair.i19.why": "In churches it often stands for Jesus. The setting confirms it.",
+  "fair.i20": "What did Christian viewers think of?",
+  "fair.i20.why": "Golgotha means the place of the skull. An old story puts Adam's grave there.",
+  "fair.i21": "What is the counterexample?",
+  "fair.i21.why": "The owner of a book could read it. The picture served prayer.",
+  "fair.i22": "What does the long quarrel show?",
+  "fair.i22.why": "The question of images is not a question of one faith alone.",
+  "fair.i23": "What stands at the center?",
+  "fair.i23.why": "The Guru Granth Sahib is honored as a living teacher.",
+  "fair.i24": "Which label would a Hindu visitor find fair?",
+  "fair.i24.why": "It gives the name and what he means to those who honor him.",
+  "fair.i25": "Where is the mistake?",
+  "fair.i25.why": "You could as well say that figures are behind, since they have no geometry.",
+  "fair.i26": "What should you do first?",
+  "fair.i26.why": "In China she is called Guanyin. The words are attempts to translate her role.",
+  "fair.i27": "What was the point?",
+  "fair.i27.why": "Artists in many lands give holy figures the houses and faces of their own country.",
+  "fair.i28": "Which sentence is right?",
+  "fair.i28.why": "Look for the book, the angel or the infant. One color is not enough.",
+  "fair.i29": "What does the gesture say?",
+  "fair.i29.why": "The gesture is called abhaya, which means without fear.",
+  "fair.i30": "What is missing?",
+  "fair.i30.why": "A sign works because a group shares it."
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "title": "Pictures that steer",
+ "intro": "You are learning how propaganda works in pictures. You learn to ask who made a picture, for whom, and what is missing.",
+ "errors": {
+  "means-confused": {
+   "means": "You may be mixing up two of the means, since a picture often uses several.",
+   "next": "Ask what it does with the hero, the facts, you and the other side."
+  },
+  "misses-the-change": {
+   "means": "Something may be changed or left out, and that is hard to see.",
+   "next": "Compare with another report of the same day."
+  },
+  "all-lies": {
+   "means": "Propaganda does not always lie.",
+   "next": "Ask whether a true picture can be chosen so as to mislead."
+  },
+  "only-the-others": {
+   "means": "Your own side can use it too.",
+   "next": "Look for an example from your own side."
+  },
+  "famous-so-it-worked": {
+   "means": "A famous picture need not have worked.",
+   "next": "Ask what people did before and after, and what else happened."
+  },
+  "skill-is-truth": {
+   "means": "Skill, truth and a good aim are separate things.",
+   "next": "Judge twice: how well is it made, and what is it for?"
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case shows.",
+   "next": "Stay with what is told."
+  }
+ },
+ "tasks": {
+  "which-means": {
+   "title": "Which means?",
+   "about": "This checks that you can tell four ways a picture steers its viewers."
+  },
+  "aim-means-effect": {
+   "title": "Aim, means and effect",
+   "about": "This checks that you can tell what a picture aims at, how it works and what is not known."
+  },
+  "take-a-poster-apart": {
+   "title": "Take a poster apart",
+   "materials": "paper and pencil",
+   "setup": "Your picture: {p}. A hint: {h}.",
+   "say": "Look for ten seconds, then look away. What stuck? How do you feel?\nWho made it, and for whom? What should you think or do?\nCircle where it makes a person greater, leaves something out, looks straight at you or makes an opponent look bad.\nWhat would you need to know that is not there, and where could you look?\nJudge twice, from 1 to 5: how well is it made, and how fair is it?",
+   "watch": [
+    {
+     "see": "If you say it is just an ad:",
+     "means": "The tools are the same.",
+     "next": "Go through the four means one by one."
+    },
+    {
+     "see": "If your two grades are always alike:",
+     "means": "Skill and fairness are two things.",
+     "next": "Think of a clumsy poster for a good cause."
+    },
+    {
+     "see": "If you find no lie anywhere:",
+     "means": "There may be none.",
+     "next": "Ask what was chosen, and what else would also be true."
+    },
+    {
+     "see": "If you are unsure who made it:",
+     "means": "That is a finding too.",
+     "next": "Write “maker not named.”"
+    }
+   ],
+   "safety": "Choose posters from the list or from your street. Do not go looking for hateful pictures."
+  },
+  "two-versions-of-a-small-event": {
+   "title": "Two versions",
+   "materials": "two sheets, pencil or felt pens",
+   "setup": "The event: {e}. It is harmless on purpose.",
+   "say": "Sheet 1 is a fair report: a drawing and two sentences with who, what, when and what is unknown.\nSheet 2 is a poster that steers. Use two means: make somebody greater, leave something out, speak to the viewer or make an opponent look bad. One idea: {s}.\nOn its back, note which spot does what. Show sheet 2 alone, if you like, and ask what happened. Then show sheet 1. Which took longer? Which would be shared more? Write “exercise” across sheet 2.",
+   "watch": [
+    {
+     "see": "If sheet 2 holds a plain lie:",
+     "means": "That works, but it is the weakest trick.",
+     "next": "Try it with only true things."
+    },
+    {
+     "see": "If your opponent is a real person:",
+     "means": "Then the game can hurt.",
+     "next": "Take the rain, the dust or the clock."
+    },
+    {
+     "see": "If sheet 1 is boring:",
+     "means": "Fair does not mean dull.",
+     "next": "Begin with the most surprising true detail."
+    },
+    {
+     "see": "If you are proud of how well sheet 2 works:",
+     "means": "You have reason to be.",
+     "next": "Ask where somebody last did this to you."
+    }
+   ],
+   "safety": "Use no real persons or groups as opponents. Do not post sheet 2 without the word “exercise.”"
+  }
+ },
+ "lines": {
+  "means": "By which means does this picture work? Tap one. Then tap the check mark.",
+  "means.great": "The person is raised above all others.",
+  "means.cut": "The viewer gets another past than the one that was.",
+  "means.you": "You are to feel meant and to act.",
+  "means.foe": "The other side is made to look bad, foolish or dangerous.",
+  "means.r1": "Augustus was shown young and flawless all his life.",
+  "means.r2": "The small Cupid beside Augustus points to Venus as an ancestor.",
+  "means.r3": "So Darius had himself carved at Behistun. Size stands for rank.",
+  "means.r4": "In David’s picture Bonaparte is set beside Hannibal and Charlemagne.",
+  "means.r5": "The light makes him look like a holy figure.",
+  "means.r6": "He seems to be everywhere and to watch over all.",
+  "means.r7": "All looks and all color go to him.",
+  "means.r8": "So a poster of 1967 shows Mao. He looks chosen.",
+  "means.r9": "Weather and animal were changed. So David painted Napoleon’s crossing of the Alps in 1800.",
+  "means.r10": "This was done in the Soviet Union after an official had fallen from favor.",
+  "means.r11": "Each shot is real. What matters was left out.",
+  "means.r12": "The picture is real, but the words change what it shows.",
+  "means.r13": "Somebody’s share has been dropped from the story.",
+  "means.r14": "The cut axis makes a small step look like a leap.",
+  "means.r15": "The meeting never took place.",
+  "means.r16": "The edge of the photo decides what we learn.",
+  "means.r17": "It was used in Britain in 1914, then in the USA, Germany and Russia.",
+  "means.r18": "Look and question make it hard to walk on.",
+  "means.r19": "It works with shame in advance.",
+  "means.r20": "The “we” takes the viewer in. In 1943 it hung for two weeks in a few factories.",
+  "means.r21": "You are given something to do at once.",
+  "means.r22": "The viewer becomes the picture.",
+  "means.r23": "A good cause uses the same means.",
+  "means.r24": "Rockwell’s pictures of 1943 brought it home, so that people would give money.",
+  "means.r25": "An animal is to replace every argument.",
+  "means.r26": "Whoever has no face is easier to fear.",
+  "means.r27": "In 1937 the Nazi state ran a show like this against modern art.",
+  "means.r28": "He is to look ridiculous.",
+  "means.r29": "At Behistun the losers are shown as liars and prisoners.",
+  "means.r30": "John Heartfield mocked those in power this way. Mockery is a weapon of the weak as well.",
+  "means.r31": "The danger is drawn. A proof is not given.",
+  "means.r32": "No side is all good or all bad.",
+  "judge.i1": "What did David change, and why? Tap one. Then tap the check mark.",
+  "judge.i1.why": "The aim was a legend. Some fifty years later another painter showed the mule.",
+  "judge.i2": "Is a picture with a mule free of any aim? Tap one. Then tap the check mark.",
+  "judge.i2.why": "It is closer to the facts. Even so it chooses: a man who endures.",
+  "judge.i3": "What is the weak step? Tap one. Then tap the check mark.",
+  "judge.i3.why": "Ask what a viewer would need to know as well.",
+  "judge.i4": "What can we say about the effect? Tap one. Then tap the check mark.",
+  "judge.i4.why": "If the poster alone did it, the numbers should not have fallen. The start of the war, friends and pay played a part.",
+  "judge.i5": "What does this story show? Tap one. Then tap the check mark.",
+  "judge.i5.why": "In the war hardly anybody knew it. We know it from T-shirts.",
+  "judge.i6": "Why was the same gesture used on all sides? Tap one. Then tap the check mark.",
+  "judge.i6.why": "So the means does not tell you whether a cause is good.",
+  "judge.i7": "What sets this picture apart from a poster that names no maker? Tap one. Then tap the check mark.",
+  "judge.i7.why": "It takes sides, and a government paid for it. So some call it propaganda too. But you can see who speaks, and you may disagree.",
+  "judge.i8": "What did the rulers want with this show? Tap one. Then tap the check mark.",
+  "judge.i8.why": "The way of hanging gave the verdict before anybody could look.",
+  "judge.i9": "What does the number of visitors prove? Tap one. Then tap the check mark.",
+  "judge.i9.why": "Some may have come to scoff, others to see the pictures one last time. A count gives no reason.",
+  "judge.i10": "Why remove a man from a photo? Tap one. Then tap the check mark.",
+  "judge.i10.why": "Whoever holds the pictures holds the memory. Older prints gave it away.",
+  "judge.i11": "How can a fake like this be found? Tap one. Then tap the check mark.",
+  "judge.i11.why": "Shadows, railings and hands betray the gap. A second source is worth more than a sharp eye.",
+  "judge.i12": "What do coins do for a ruler? Tap one. Then tap the check mark.",
+  "judge.i12.why": "Nobody can do without money. No statue travels that far.",
+  "judge.i13": "Why three languages, high up on a cliff? Tap one. Then tap the check mark.",
+  "judge.i13.why": "The two do different jobs: awe on the spot, the story in every province.",
+  "judge.i14": "Whose report do we have here? Tap one. Then tap the check mark.",
+  "judge.i14.why": "He had every reason to call them so. Some historians doubt his story of how he came to the throne.",
+  "judge.i15": "What is a sign that a state steers art? Tap one. Then tap the check mark.",
+  "judge.i15.why": "Liking the same thing is not yet force. The ban is.",
+  "judge.i16": "Is “Socialist Realism” realism? Tap one. Then tap the check mark.",
+  "judge.i16.why": "Exact painting and a false picture go together very well.",
+  "judge.i17": "What did this poster leave out? Tap one. Then tap the check mark.",
+  "judge.i17.why": "Nothing in the picture is wrong by itself. The gap makes the claim.",
+  "judge.i18": "What does Rockwell’s way do? Tap one. Then tap the check mark.",
+  "judge.i18.why": "It is persuasion, by a democracy, for a cause that many find good. One may still ask who does not sit at the table.",
+  "judge.i19": "Who does not sit at the table? Tap one. Then tap the check mark.",
+  "judge.i19.why": "To ask this does not make the picture worthless. One sees what it promised, and to whom.",
+  "judge.i20": "How did artists hit back? Tap one. Then tap the check mark.",
+  "judge.i20.why": "His pictures persuade too. But it was he who risked his life, not the reader.",
+  "judge.i21": "What is the difference between the two? Tap one. Then tap the check mark.",
+  "judge.i21.why": "Posters in A can lie as well. But somebody may answer there.",
+  "judge.i22": "May one admire the skill? Tap one. Then tap the check mark.",
+  "judge.i22.why": "Two questions, two answers. Whoever sees the skill is less easily caught by it.",
+  "judge.i23": "Is this propaganda as well? Tap one. Then tap the check mark.",
+  "judge.i23.why": "Some people keep the word for bad aims, others do not. What helps is to say how it steers.",
+  "judge.i24": "Which question comes first? Tap one. Then tap the check mark.",
+  "judge.i24.why": "Anger is often the aim. A pause gives you back the choice.",
+  "judge.i25": "What does repeating do? Tap one. Then tap the check mark.",
+  "judge.i25.why": "Nobody is persuaded on one day. Habit does the work.",
+  "judge.i26": "How can a statue mislead without a false word? Tap one. Then tap the check mark.",
+  "judge.i26.why": "Ask those who are not on the base. Many cities now add a second plate.",
+  "judge.i27": "What would be a fair test of the effect? Tap one. Then tap the check mark.",
+  "judge.i27.why": "One changes one thing and keeps the rest alike. Rain could also be the cause otherwise.",
+  "judge.i28": "What do all these have in common? Tap one. Then tap the check mark.",
+  "judge.i28.why": "The means differ. The aim to steer many is what joins them.",
+  "judge.i29": "Which sentence is the most careful? Tap one. Then tap the check mark.",
+  "judge.i29.why": "One can see the aim in the picture. One cannot see the effect or the truth.",
+  "judge.i30": "Why look for examples from one’s own side? Tap one. Then tap the check mark.",
+  "judge.i30.why": "What agrees with us does not look like persuasion."
+ }
+}

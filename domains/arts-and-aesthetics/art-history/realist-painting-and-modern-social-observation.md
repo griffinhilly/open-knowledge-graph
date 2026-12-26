@@ -23,61 +23,75 @@ status: validated
 # Realist Painting and Modern Social Observation
 
 ## Core Idea
-Nineteenth-century Realism abandoned academic idealization to depict contemporary life, ordinary people, and visible material reality with unflinching detail. As a democratic challenge to academic subject-matter hierarchies, Realism positioned artists as critical observers of industrial modernity rather than servants of aristocratic taste.
+Realism was a movement from the 1840s on. Its painters showed ordinary people of their own time as they were. They gave them the size and care once kept for heroes and saints. Realism does not mean sharp detail, so a finely painted angel is not Realism. A painter who observes still chooses, and each choice says something.
 
 ## How It's Best Learned
-Look at Courbet's A Burial at Ornans alongside the agricultural fair scene in Flaubert's Madame Bovary, and list which details of provincial life each one chooses to show. Then study a Daumier lithograph satirizing lawyers or politicians, and ask how a cheap, widely circulated caricature criticizes society differently from a huge Salon canvas.
+1. Look up Courbet’s Burial at Ornans and read its size. It is 6.6 meters wide, so walk that length.
+2. List five things in it that a flattering painter would have left out.
+3. Look at a print by Daumier. What is too large, too small or too many?
+4. Compare the two. Who could see and buy each?
+5. Sit ten minutes at a window and write down what is there, with no word of judgment.
+
+If you get stuck, ask three questions. Is something cleaned up? Is something blown up? Or neither?
 
 ## Common Misconceptions
-- Realism was only about rural peasants. (Realists also observed cities and institutions; Daumier, for example, satirized the urban bourgeoisie, lawyers and politicians.)
-- Realist painters recorded the world without taking any point of view. (Choosing which subjects to show, at what scale and how, expressed a stance, as Daumier's caricatures make plain.)
-- Realism was a painting movement cut off from other fields. (It ran parallel to realist fiction by writers such as Balzac and Flaubert, in a climate that prized observation and empirical evidence.)
+- “Realism means painted like a photo.” The movement was about subjects: life as it is.
+- “Realism is about poor farmers.” Trains, hospitals, lawyers and ladies belong to it too.
+- “Whoever only observes has no opinion.” Choice, size and place already say something.
+- “People were angry because it was badly painted.” They were angry about who was shown so large.
+- “Satire is the same as Realism.” Satire blows things up in order to mock.
 
 ## Questions
 
 ```yaml
-- question: "Courbet's A Burial at Ornans was scandalous to the French art establishment primarily because:"
+- question: "Why did Courbet’s painting of a village funeral cause an uproar in 1850?"
   type: multiple-choice
   options:
-    - "It was technically inferior to academic paintings of the same period"
-    - "It depicted a religious ceremony without church authorization"
-    - "It gave monumental scale and heroic treatment to an ordinary village funeral and common people, violating the subject-matter hierarchy"
-    - "It used an unconventional color palette that violated academic standards"
-  answer: 2
-  explanation: "The scandal was not about technique — Courbet was a skilled painter by academic standards. The outrage was that he applied the monumental scale and serious treatment previously reserved for history painting (biblical scenes, classical mythology, great events) to an unremarkable village funeral with ordinary, plain-looking people. This violated the subject-matter hierarchy that defined artistic seriousness. Choosing *what* to paint at that scale was the radical political act."
+    - "It was much too small to be noticed at the Salon."
+    - "It showed plain people at the size of heroes."
+    - "His pupils had painted it for him in secret."
+    - "It made cruel fun of the man who had died."
+  answer: 1
+  explanation: "The canvas is 6.6 meters wide, a size meant for kings and saints. The skill was not the problem, and nobody is mocked."
 
-- question: "What was the primary political implication of Millet's paintings of peasants working in the fields?"
+- question: "Which of these pictures is closest to Realism as a movement?"
   type: multiple-choice
   options:
-    - "That rural life was morally superior to the corruption of urban industrialism"
-    - "That artists should work outdoors to observe their subjects directly rather than paint from imagination"
-    - "That ordinary laborers deserved the same serious, dignified artistic attention previously reserved for kings, gods, and historical heroes"
-    - "That the French government should provide financial support to agricultural workers"
-  answer: 2
-  explanation: "By giving monumental gravity to peasants at work — subjects that the academic hierarchy classified as low genre — Millet made a democratic claim: these people and this labor are worth the same serious artistic attention as the grand subjects of history painting. Conservatives found this threatening precisely because elevating the dignity of manual laborers carried revolutionary implications in the political climate of 19th-century France."
+    - "A dragon, each scale painted sharply"
+    - "A king whom the painter made look younger"
+    - "A shepherdess in a clean silk dress"
+    - "A tired cook resting on a back step"
+  answer: 3
+  explanation: "The cook is somebody of the painter’s own time, shown without polish. The dragon is sharp but invented. King and shepherdess are made prettier."
 
-- question: "Courbet's reported declaration 'Show me an angel and I'll paint one' was a challenge to the academic tradition's preference for idealized subjects drawn from mythology and religion."
+- question: "A painter who only shows what he sees still tells us something about his view."
   type: true-false
   answer: true
-  explanation: "Courbet's statement was a direct attack on the subject-matter hierarchy enforced by the French Academy. History painting — which depicted religious figures, angels, mythological heroes, and grand historical events — sat at the top of the hierarchy. By saying he would only paint what he could actually observe, Courbet rejected the legitimacy of idealizing subjects that don't exist in visible, material reality. This was both an aesthetic and a political position."
+  explanation: "He chooses whom to show, how large and from where. All this carries a view."
 
-- question: "Realism was primarily a technical innovation in painting technique — a new method of rendering surfaces and textures more accurately — rather than a challenge to academic conventions about what subjects deserved serious treatment."
+- question: "The more exactly a picture is painted, the more it belongs to the Realist movement."
   type: true-false
   answer: false
-  explanation: "The radical core of Realism was not the technique but the choice of subject matter. The Realists' fundamental claim was that ordinary people, everyday scenes, and contemporary life deserve the same artistic seriousness as the mythological and historical subjects the Academy elevated. Courbet was technically capable of painting in the academic style — the scandal was what he chose to paint at monumental scale, not how he applied paint. Technique in service of the wrong subjects was the provocation."
+  explanation: "Exactness is a matter of skill. The movement asked for ordinary life of its own time, and a rough sketch can belong to it."
 
-- question: "What did Courbet mean by 'Show me an angel and I'll paint one,' and why was this statement a challenge to the academic tradition?"
+- question: "Daumier went to prison for a print of the king. Why did a cheap print worry the government more than a large painting?"
   type: short-answer
-  answer: "Courbet meant that he would only paint what he could directly observe — real people, places, and events in the visible material world. Since no one could show him an actual angel, he would not paint one. This was a challenge to the French Academy's hierarchy of subjects, which placed history painting (scenes from religion, mythology, and grand historical events) at the pinnacle of artistic achievement. The Academy prized idealized subjects that elevated viewers above ordinary reality. Courbet rejected this, insisting that art's proper subject was contemporary, observable life — which was both an aesthetic position (paint what is real) and a political one (ordinary life is as worthy of serious attention as the deeds of gods and heroes)."
-  explanation: "The statement encapsulates Realism's core argument: artistic value should come from rigorous observation of the world as it is, not from conformity to inherited hierarchies of noble vs. base subjects. This repositioned the artist from a craftsman serving aristocratic and religious taste to an independent observer and critic of modern society."
+  answer: "Thousands could buy and see a print, even those who never went to the Salon. It also mocked the king himself. A painting hangs in one place."
+  explanation: "Who can see a picture is part of what it does."
 ```
 
 ## Explainer
 
-Before Realism, the official art world operated under a strict hierarchy of subjects. **History painting** — depicting scenes from the Bible, classical mythology, or great historical events — sat at the top, followed by portraiture, genre scenes, landscape, and still life at the bottom. The French Academy enforced this hierarchy through its Salon system, where paintings were accepted, rejected, and ranked according to how well they conformed to established ideals of noble subjects rendered in a polished, idealized style. A peasant could appear in an academic painting, but only as a picturesque figure in a pastoral scene — cleaned up, sentimentalized, and subordinated to a larger narrative.
+Think of a photo of a birthday cake and one of the kitchen afterward. Which would you send? The Realist painters sent the kitchen.
 
-Gustave Courbet shattered these conventions in the 1850s. His monumental painting *A Burial at Ornans* (1849–50) depicted an ordinary village funeral at the heroic scale previously reserved for history painting — life-sized figures of plain-looking farmers, priests, and mourners arranged without dramatic composition or ennobling sentiment. The art establishment was scandalized not because the painting was poorly executed but because it treated common people and everyday death as worthy of the grandest artistic treatment. Courbet reportedly declared, "Show me an angel and I'll paint one" — insisting that art's proper subject was the visible, material world as it actually appeared, not idealized visions of what it should look like.
+Realism was a movement, a shared way of working, from the 1840s on in France. Its painters included Gustave Courbet, Jean-François Millet, Honoré Daumier and Rosa Bonheur. Later came Ilya Repin in Russia and Thomas Eakins and Henry Ossawa Tanner in America.
 
-This was a profoundly political gesture. By giving monumental dignity to laborers, laundresses, and stone breakers, Realist painters made a democratic claim: ordinary life deserves the same serious artistic attention as the deeds of kings and gods. **Jean-François Millet** painted peasants at work in the fields with a gravity that alarmed conservatives who saw revolutionary implications in dignifying manual labor. **Honoré Daumier** turned his sharp eye on the urban bourgeoisie, lawyers, and politicians with a satirical precision that functioned as social criticism. The Realist painter was no longer a craftsman serving aristocratic taste or religious devotion — the artist became an independent observer and critic of modern society.
+Look closely at one painting, Courbet’s A Burial at Ornans, from 1849 to 1850. First, what is there? You see a hole in the ground, a priest and village people in a long row. A dog looks away. Second, what is not there? There is no hero, no ray from heaven and no beautiful grief. Third, the size is 3.15 by 6.6 meters, a size kept for kings and saints. Fourth, the reaction: critics called it ugly and too large. Fifth, the meaning: the size says that these people matter.
 
-Realism also reflected the broader intellectual currents of its time: positivism in philosophy, empiricism in science, and the rise of the novel as a literary form devoted to depicting social reality. Just as Balzac and Flaubert documented the textures of French society in prose, painters like Courbet documented it visually. This commitment to depicting the contemporary world as it actually looked — industrial cities, working conditions, class divisions — laid the groundwork for Impressionism, which would take Realism's attention to visible reality and push it further into the study of light, color, and perception itself.
+Painters can show people in three ways. Observed means as they are. Idealized means nobler or prettier than life, like a shepherdess in silk. Satire sharpens things to mock them. Daumier drew the king swallowing the coins of the poor and got six months in prison for that print.
+
+Realism is not the same as lifelike. A finely painted angel is lifelike and no Realism.
+
+Observing is also choosing. Repin studied men who hauled ships on the Volga River and then chose eleven of them. A fellow painter objected that hundreds pulled one ship. Bonheur went to the horse market for months, in trousers, so that she was less stared at. Tanner showed a Black teacher and pupil with respect, at a time when jokes about them were common.
+
+So when somebody says, “I only show what is there,” ask two things. What stands in the middle, and what was left out?

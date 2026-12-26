@@ -1,0 +1,1049 @@
+{
+ "topic": "engineering-careers-overview",
+ "learner": "self",
+ "understand": {
+  "what": "engineers use science, mathematics and tests to design things and processes that solve a problem within limits",
+  "fields": "civil: roads, bridges, buildings, water; mechanical: machines, engines, heat; electrical and electronics: power, circuits, devices; chemical: processes that turn raw materials into goods; and many more, such as biomedical, environmental, aerospace, materials, industrial, software",
+  "mix": "real projects need several fields at once; the borders are not sharp",
+  "way": "BLS (2026) lists a bachelor’s degree as the usual start for engineers and an associate degree for most engineering technologists and technicians; there are other ways in, and rules differ by state and country",
+  "license": "in the US a Professional Engineer (PE) license is needed to sign and seal certain plans and to offer services to the public; beginners do not need it (BLS and NCEES)",
+  "who": "people of every sex, origin and body do this work, some with little formal training in their field; what is needed can be learned"
+ },
+ "can": {
+  "field": {
+   "claim": "recognize",
+   "does": "says which field is mainly in charge"
+  },
+  "others": {
+   "claim": "recognize",
+   "does": "matches less known fields with their work"
+  },
+  "facts": {
+   "claim": "explain",
+   "does": "tells what a fact about the job shows and what it does not"
+  },
+  "team": {
+   "claim": "transfer",
+   "does": "puts together a team for a thing"
+  },
+  "ask": {
+   "claim": "produce",
+   "does": "prepares good questions for somebody who does the work"
+  }
+ },
+ "errors": {
+  "mixes-up-the-fields": {
+   "looks": "names another field",
+   "suggests": "most things need several fields; the sentence tells which part is meant",
+   "next": "ask: is it built on the ground, does it move, does current flow, or are materials changed?"
+  },
+  "says-more-than-the-fact": {
+   "looks": "reads more out of the fact than is in it",
+   "suggests": "a number about many people says little about one",
+   "next": "underline what the fact names: who, where, when"
+  },
+  "turns-the-fact-around": {
+   "looks": "takes the opposite from the fact",
+   "suggests": "the words not and only are easy to skip",
+   "next": "say the fact in your own words first"
+  },
+  "judges-by-the-person": {
+   "looks": "ties the job to a kind of person",
+   "suggests": "pictures and films show few kinds of engineers",
+   "next": "ask what the work needs, then whether that can be learned"
+  },
+  "mixes-up-near-ones": {
+   "looks": "names a neighbor field",
+   "suggests": "some fields share their tools",
+   "next": "look for the one word in the clue that belongs to one field only"
+  },
+  "does-not-know-it-yet": {
+   "looks": "does not know this field yet",
+   "suggests": "many of these fields are seldom named at school",
+   "next": "read the list on the page once more"
+  }
+ },
+ "tasks": [
+  {
+   "id": "who-is-mainly-in-charge",
+   "can": "field",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "field",
+    "groups": {
+     "c": "civil engineering",
+     "m": "mechanical engineering",
+     "e": "electrical or electronics engineering",
+     "h": "chemical engineering"
+    },
+    "items": [
+     {
+      "t": "How thick must the pillars of a bridge be?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Where does the rain go when a new road is laid?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Will the soil carry a ten-story building?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "How does a town keep the river out of its streets?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "At what angle should a highway bend?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "How are water mains led to a new part of town?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Can this old tunnel stay open?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "How much can the concrete floor of a parking garage carry?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "How long must the runway of a small airport be, and how is it built?",
+      "g": "c",
+      "e": {
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Which gears make a bicycle easy to ride uphill?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "How does the arm of a digger lift a ton without tipping over?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "How is the heat led out of an engine?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "What shape should the blades of a fan have?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Which spring brings a door handle back?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "How does an elevator brake hold the cabin if a rope breaks?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "How can the hinge of a knee brace move smoothly?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "How does a pump push water up to the tenth floor?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "How is a folding wheelchair made to lock firmly when it is open?",
+      "g": "m",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "How thin can the wire be before it gets too hot from the current?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "How does power from a wind farm get onto the grid?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "How does a hearing aid make a weak signal stronger?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "Which circuit charges a battery and stops in time?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "How can two radios work side by side without disturbing each other?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "How does a street lamp switch itself on at dusk?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "How is the voltage brought down for homes?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Which chip reads the sensor of a smoke alarm?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "How does a screen light up millions of tiny points?",
+      "g": "e",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "h": "mixes-up-the-fields"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "How is salt taken out of sea water by the ton, step by step?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "How does a lab recipe for a medicine become a process for a million tablets?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "At what heat and pressure does the ammonia plant give most?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "How is used cooking oil made into fuel in a plant?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "How does a paper mill bleach pulp and use its chemicals again?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "How is soap mixed evenly in a tank as large as a room?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "How can a plant win back the solvent from its waste stream?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "How is milk turned into powder without spoiling its taste, tons a day?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "How does a plant make plastic from small molecules?",
+      "g": "h",
+      "e": {
+       "c": "mixes-up-the-fields",
+       "m": "mixes-up-the-fields",
+       "e": "mixes-up-the-fields"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "less-known-fields",
+   "can": "others",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "matchUp",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "others",
+    "flip": true,
+    "pairs": [
+     {
+      "q": "designs aircraft, spacecraft and satellites",
+      "a": "aerospace engineering",
+      "near": [
+       "marine engineering"
+      ],
+      "w": "m1"
+     },
+     {
+      "q": "designs ships and what drives them",
+      "a": "marine engineering",
+      "near": [
+       "aerospace engineering"
+      ],
+      "w": "m2"
+     },
+     {
+      "q": "makes devices and software for medicine, such as an artificial hip",
+      "a": "biomedical engineering",
+      "near": [
+       "materials engineering"
+      ],
+      "w": "m3"
+     },
+     {
+      "q": "develops and tests new metals, ceramics and plastics",
+      "a": "materials engineering",
+      "near": [
+       "chemical engineering",
+       "nuclear engineering"
+      ],
+      "w": "m4"
+     },
+     {
+      "q": "plans ways of making things with less waste of time, energy and work",
+      "a": "industrial engineering",
+      "near": [
+       "health and safety engineering"
+      ],
+      "w": "m5"
+     },
+     {
+      "q": "keeps soil, air and water clean, and cleans them up",
+      "a": "environmental engineering",
+      "near": [
+       "agricultural engineering"
+      ],
+      "w": "m6"
+     },
+     {
+      "q": "works on machines, buildings and water for farms",
+      "a": "agricultural engineering",
+      "near": [
+       "environmental engineering"
+      ],
+      "w": "m7"
+     },
+     {
+      "q": "plans safe ways to get ore out of the ground",
+      "a": "mining engineering",
+      "near": [
+       "petroleum engineering",
+       "nuclear engineering"
+      ],
+      "w": "m8"
+     },
+     {
+      "q": "finds ways to get oil and gas out of deep rock",
+      "a": "petroleum engineering",
+      "near": [
+       "mining engineering"
+      ],
+      "w": "m9"
+     },
+     {
+      "q": "works on reactors and on what becomes of their waste",
+      "a": "nuclear engineering",
+      "near": [
+       "environmental engineering"
+      ],
+      "w": "m10"
+     },
+     {
+      "q": "designs processors and other parts inside a computer",
+      "a": "computer hardware engineering",
+      "near": [
+       "software engineering"
+      ],
+      "w": "m11"
+     },
+     {
+      "q": "plans, writes and tests large programs",
+      "a": "software engineering",
+      "near": [
+       "computer hardware engineering"
+      ],
+      "w": "m12"
+     },
+     {
+      "q": "keeps people from being hurt by machines and products",
+      "a": "health and safety engineering",
+      "near": [
+       "industrial engineering"
+      ],
+      "w": "m13"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-fact-says",
+   "can": "facts",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "facts",
+    "items": [
+     {
+      "id": "i1",
+      "show": "BLS, 2026: a bachelor’s degree is the usual start for most engineers.",
+      "a": "most engineers have studied at a college",
+      "no": {
+       "nobody without a degree has ever designed anything": "says-more-than-the-fact",
+       "a degree makes sure that you find a job": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "BLS, 2026: about 174,800 openings a year are expected in architecture and engineering, 2025 to 2035.",
+      "a": "it is an estimate for the country",
+      "no": {
+       "every graduate will get one of these jobs": "says-more-than-the-fact",
+       "each of these is a newly made job": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "BLS, 2026: beginners in civil engineering do not need a license.",
+      "a": "a beginner can work before getting one",
+      "no": {
+       "a license is of no use to a civil engineer": "turns-the-fact-around",
+       "civil engineers can never get one": "turns-the-fact-around"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "NCEES: only a licensed engineer may sign and seal engineering drawings.",
+      "a": "somebody has to answer for the plan by name",
+      "no": {
+       "only licensed people may draw a plan at all": "says-more-than-the-fact",
+       "sealed plans can never be wrong": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "BLS, 2026: civil engineers split their time between offices and building sites.",
+      "a": "the work has more than one place",
+      "no": {
+       "they are outdoors all day": "turns-the-fact-around",
+       "each of them spends half the week outside": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "BLS, 2026: an associate degree is the usual start for most engineering technologists and technicians.",
+      "a": "there are jobs in engineering that start with a shorter course",
+      "no": {
+       "technicians know less about machines": "judges-by-the-person",
+       "it is the first half of every engineer’s course": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Mary Golda Ross, a Cherokee engineer, was a founding member of a secret design group at Lockheed.",
+      "a": "she worked in a team",
+      "no": {
+       "she was the only engineer in the group": "says-more-than-the-fact",
+       "all about her work is known today": "turns-the-fact-around"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ross first studied mathematics and learned engineering later.",
+      "a": "one can come to engineering by a detour",
+      "no": {
+       "mathematics is all that engineers need": "says-more-than-the-fact",
+       "one has to choose the field at school": "turns-the-fact-around"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Jerry Lawson repaired TV sets as a teenager, left college without a degree, and led the team behind an early game console with cartridges.",
+      "a": "part of what he knew came from doing the work",
+      "no": {
+       "college is a waste of time": "says-more-than-the-fact",
+       "repairing TV sets always leads to a job like that": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Ralph Braun, who used a wheelchair, designed a lift that brings a wheelchair into a van.",
+      "a": "he knew the problem himself",
+      "no": {
+       "only wheelchair users can design lifts": "judges-by-the-person",
+       "he needed others to do the designing": "turns-the-fact-around"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A film shows ten engineers. All are men in white coats.",
+      "a": "the film shows them so",
+      "no": {
+       "engineering is work for men": "judges-by-the-person",
+       "engineers have to wear white coats": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "An advertisement says: engineers wanted, must be good at working in teams.",
+      "a": "teamwork counts in this job",
+      "no": {
+       "mathematics does not matter to them": "says-more-than-the-fact",
+       "people who like quiet cannot do it": "judges-by-the-person"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A deaf engineer leads meetings with an interpreter and shared notes.",
+      "a": "a team can change its habits so that all take part",
+      "no": {
+       "she must be the best in the world": "judges-by-the-person",
+       "meetings are not needed there": "turns-the-fact-around"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A student had low marks in algebra at 13 and is a mechanical engineer today.",
+      "a": "a low mark at 13 does not settle what comes later",
+      "no": {
+       "algebra is of no use to a mechanical engineer at work": "turns-the-fact-around",
+       "low marks help in the long run": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Two of five workers in a small team are software engineers.",
+      "a": "this team has two of them",
+      "no": {
+       "two of five engineers write software": "says-more-than-the-fact",
+       "software matters less than the rest": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A bridge plan is checked by a second engineer before it is built.",
+      "a": "one person’s check is not the only one",
+      "no": {
+       "the first engineer is not trusted": "judges-by-the-person",
+       "the second one has to find a mistake": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "BLS, 2026: civil engineering had about 380,600 jobs in 2025.",
+      "a": "the number is for one country in one year",
+      "no": {
+       "the number will be the same in 2035": "says-more-than-the-fact",
+       "it counts all civil engineers in the whole world": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "An engineer spends a morning writing a report for the town council.",
+      "a": "explaining is part of the work",
+      "no": {
+       "she is not doing engineering that day": "judges-by-the-person",
+       "engineers write more than they design": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A company writes: degree in engineering or similar experience.",
+      "a": "there are two ways in",
+      "no": {
+       "experience does not count there": "turns-the-fact-around",
+       "every company has this rule": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Rules for the title engineer differ from country to country.",
+      "a": "you have to look up the rule for your place",
+      "no": {
+       "the title means nothing anywhere": "turns-the-fact-around",
+       "the American rule holds in all the other countries": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "An engineer changed from cars to artificial limbs at the age of 45.",
+      "a": "a change of field is possible",
+      "no": {
+       "cars and limbs are the same thing": "says-more-than-the-fact",
+       "one should change jobs at 45": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a survey of one class, 9 of 24 students name engineering as a job they might like.",
+      "a": "it shows what this class said on that day",
+      "no": {
+       "9 of them will become engineers": "says-more-than-the-fact",
+       "15 of them dislike engineering": "turns-the-fact-around"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A PE license needs examinations and, in most states, about four years of experience (NCEES).",
+      "a": "it takes work experience",
+      "no": {
+       "you can get it straight after school": "turns-the-fact-around",
+       "after four years it comes by itself": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "An electric bus was designed by people from five fields.",
+      "a": "one thing can need many kinds of knowledge",
+      "no": {
+       "each did a fifth of the work": "says-more-than-the-fact",
+       "one field alone would have done the whole job better": "turns-the-fact-around"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A blind programmer tests whether a ticket machine speaks clearly enough.",
+      "a": "the test can find things that others miss",
+      "no": {
+       "he can only test machines that speak": "judges-by-the-person",
+       "the machine is meant for blind people only": "says-more-than-the-fact"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Some engineers work at night when a plant is started up.",
+      "a": "working hours differ from job to job",
+      "no": {
+       "all engineers work at night": "says-more-than-the-fact",
+       "night work is a sign of poor planning": "says-more-than-the-fact"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "who-must-be-in-the-room",
+   "can": "team",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a playground that children in wheelchairs can use too",
+      "f": "civil (ground, ramps), mechanical (moving parts), materials (surface), health and safety"
+     },
+     {
+      "x": "a hand-cranked radio for places without power",
+      "f": "mechanical (crank), electrical (circuit), industrial (making many of them)"
+     },
+     {
+      "x": "a machine that turns old bottles into thread for clothes",
+      "f": "chemical (cleaning, melting), mechanical (the machine), materials (thread), environmental (waste water)"
+     },
+     {
+      "x": "an app-steered artificial hand",
+      "f": "biomedical, mechanical (joints), electrical (sensors), software"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the task: {x}",
+   "ask": "write down five questions that have to be answered before it can be built | write behind each question the field that would lead (one possible team: {f}) | add two people who are no engineers but must be heard, and say why | two of your people disagree: write what each one wants, and find a way that serves both | which question would you like best yourself? the answer binds you to nothing",
+   "watch": [
+    {
+     "see": "one field answers everything",
+     "means": "most things need several",
+     "next": "look for power, material, safety and cost"
+    },
+    {
+     "see": "nobody who will use the thing is asked",
+     "means": "a frequent mistake in real projects",
+     "next": "add a user to your two people"
+    },
+    {
+     "see": "your team differs from the one given",
+     "means": "the borders are not sharp",
+     "next": "give a reason for each member"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "ten-good-minutes",
+   "can": "ask",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "somebody who repairs or tests machines",
+      "q": "What did you learn on the job that no course taught you?"
+     },
+     {
+      "w": "somebody who plans roads, pipes or buildings",
+      "q": "What do you do when two people want opposite things from the same plan?"
+     },
+     {
+      "w": "somebody who writes programs",
+      "q": "How do you find out that your work is wrong?"
+     },
+     {
+      "w": "somebody who came to the work by a detour",
+      "q": "What from your first job helps you today?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "get ready for a talk with {w}: a relative, a neighbor your family knows, a guest at school; no such person near: use a printed or library interview and look for the answers there",
+   "ask": "write five questions that cannot be answered by yes or no; for example: {q} | ask about a day that went badly, and about what they had to learn | leave out pay and private life unless the person brings it up | put the questions in order: easy first | try them out on yourself or on a partner: which one gives the longest answer? | after the talk write three facts and one thing that surprised you",
+   "watch": [
+    {
+     "see": "the answers are short",
+     "means": "the question may have allowed a yes or no",
+     "next": "begin with how, what or tell me about"
+    },
+    {
+     "see": "you ask only what you know already",
+     "means": "that feels safe",
+     "next": "add one question whose answer you cannot guess"
+    },
+    {
+     "see": "one talk shapes your whole picture",
+     "means": "it is one person’s view",
+     "next": "compare it with a second one"
+    }
+   ],
+   "safety": "talk only with people whom you and your family know, or at school; never meet or write to a stranger for this without a parent or teacher"
+  }
+ ],
+ "left_out": {
+  "pay": "left out on purpose: it changes each year and is no promise",
+  "which field suits you": "nobody else can score that",
+  "typed answers": "the topic has none"
+ },
+ "sources": [
+  "https://www.bls.gov/ooh/architecture-and-engineering/ (opened, page of August 27, 2026)",
+  "https://www.bls.gov/ooh/architecture-and-engineering/civil-engineers.htm (opened, page of August 27, 2026)",
+  "https://ncees.org/licensure/ (opened)",
+  "https://home.nps.gov/people/mary-g-ross.htm (opened 2026-12-25)",
+  "https://www.npr.org/2021/09/17/1037911107/jerry-lawson-video-game-fairchild-channel-f-black-engineer (summary only)",
+  "https://www.braunability.com/ralph-braun/ (opened 2026-12-25)"
+ ],
+ "lines": {
+  "field": "several fields may help; which one is mainly in charge of this question?",
+  "field.c": "Civil engineers plan and look after what is built for the public: roads, bridges, buildings, water systems.",
+  "field.m": "Mechanical engineers design machines and devices that move, or that give or use heat.",
+  "field.e": "Electrical and electronics engineers design circuits, power systems and electronic devices.",
+  "field.h": "Chemical engineers design the processes that turn raw materials into goods in large amounts.",
+  "field.r1": "Pillars carry a built structure.",
+  "field.r2": "Road and drain are planned together.",
+  "field.r3": "This branch is called geotechnical engineering, a part of civil engineering.",
+  "field.r4": "Dikes and flood walls are public works.",
+  "field.r5": "Laying out roads is transportation engineering, a part of civil engineering.",
+  "field.r6": "Water systems belong to the works of a town.",
+  "field.r7": "Checking and mending built works is part of the job.",
+  "field.r8": "Loads on buildings are a matter of structural engineering.",
+  "field.r9": "A runway is built much like a road.",
+  "field.r10": "Gears pass on motion and force.",
+  "field.r11": "It is a machine that moves.",
+  "field.r12": "Engines and heat are classic themes of this field.",
+  "field.r13": "The blades move and push the air.",
+  "field.r14": "A spring stores the push and gives it back.",
+  "field.r15": "The brake grips by moving parts.",
+  "field.r16": "A hinge is a moving joint.",
+  "field.r17": "The pump itself is a machine.",
+  "field.r18": "The lock and the joints are moving parts.",
+  "field.r19": "The current heats the wire, so the wire has to suit it.",
+  "field.r20": "Grids carry electric power.",
+  "field.r21": "An electronic amplifier does this.",
+  "field.r22": "A charging circuit measures and switches.",
+  "field.r23": "Radio waves are made and picked up by circuits.",
+  "field.r24": "A light sensor and a circuit do it.",
+  "field.r25": "Transformers do this in the power grid.",
+  "field.r26": "Sensor and chip form an electronic circuit.",
+  "field.r27": "Each point is switched by its own circuit.",
+  "field.r28": "A process with many steps changes the material.",
+  "field.r29": "Going from a glass to a plant is the heart of the field.",
+  "field.r30": "The conditions of a reaction are chosen here.",
+  "field.r31": "One material is turned into another.",
+  "field.r32": "It is a process that changes a material, with a loop.",
+  "field.r33": "Mixing at large scale is a process question.",
+  "field.r34": "Separating mixtures is a main task of the field.",
+  "field.r35": "Food plants run such processes.",
+  "field.r36": "A reaction joins them, and the process has to be steered.",
+  "others": "which field does this?",
+  "others.flip": "what does this field do?",
+  "others.why": "each field is named after what it works on",
+  "others.m1": "Aerospace engineering designs aircraft, spacecraft and satellites.",
+  "others.m2": "Marine engineering designs ships and what drives them.",
+  "others.m3": "Biomedical engineering makes devices and software for medicine, such as an artificial hip.",
+  "others.m4": "Materials engineering develops and tests new metals, ceramics and plastics.",
+  "others.m5": "Industrial engineering plans ways of making things with less waste of time, energy and work.",
+  "others.m6": "Environmental engineering keeps soil, air and water clean, and cleans them up.",
+  "others.m7": "Agricultural engineering works on machines, buildings and water for farms.",
+  "others.m8": "Mining engineering plans safe ways to get ore out of the ground.",
+  "others.m9": "Petroleum engineering finds ways to get oil and gas out of deep rock.",
+  "others.m10": "Nuclear engineering works on reactors and on what becomes of their waste.",
+  "others.m11": "Computer hardware engineering designs processors and other parts inside a computer.",
+  "others.m12": "Software engineering plans, writes and tests large programs.",
+  "others.m13": "Health and safety engineering keeps people from being hurt by machines and products.",
+  "facts.i1": "what can you say for sure from this alone?",
+  "facts.i1.why": "Usual is not the same as always, and the fact promises no job.",
+  "facts.i2": "what can you say for sure from this alone?",
+  "facts.i2.why": "Many openings come up because people leave. An estimate promises nothing to one person.",
+  "facts.i3": "what can you say for sure from this alone?",
+  "facts.i3.why": "The license comes later, with experience and examinations. It is needed for certain work.",
+  "facts.i4": "what can you say for sure from this alone?",
+  "facts.i4.why": "The seal is a duty to answer for the work. It is no proof that the work is free of mistakes.",
+  "facts.i5": "what can you say for sure from this alone?",
+  "facts.i5.why": "The fact names two places and no exact share.",
+  "facts.i6": "what can you say for sure from this alone?",
+  "facts.i6.why": "It is a job of its own with its own knowledge: they build, measure and test.",
+  "facts.i7": "what can you say for sure from this alone?",
+  "facts.i7.why": "A founding member is one of several. Much of the work was secret for a long time.",
+  "facts.i8": "what can you say for sure from this alone?",
+  "facts.i8.why": "She changed her field after her first degree. One life shows that it is possible, not that it is usual.",
+  "facts.i9": "what can you say for sure from this alone?",
+  "facts.i9.why": "It tells about one person’s way. It says nothing against college.",
+  "facts.i10": "what can you say for sure from this alone?",
+  "facts.i10.why": "Knowing the problem from one’s own life helps. It is not the only way to know it.",
+  "facts.i11": "what can you say for sure from this alone?",
+  "facts.i11.why": "A film shows what its makers chose. It is no count of real engineers.",
+  "facts.i12": "what can you say for sure from this alone?",
+  "facts.i12.why": "The line names one need and leaves out others. Quiet people work well in teams too.",
+  "facts.i13": "what can you say for sure from this alone?",
+  "facts.i13.why": "Tools and habits can be changed so that all take part. Nobody has to be a wonder for that.",
+  "facts.i14": "what can you say for sure from this alone?",
+  "facts.i14.why": "Mathematics is needed and can be learned later than planned. One case shows only that it can happen.",
+  "facts.i15": "what can you say for sure from this alone?",
+  "facts.i15.why": "Five people are not all engineers. A small team does not stand for the whole field.",
+  "facts.i16": "what can you say for sure from this alone?",
+  "facts.i16.why": "Checks are a rule of the work, whoever did the first plan.",
+  "facts.i17": "what can you say for sure from this alone?",
+  "facts.i17.why": "BLS counts for the United States. A count for 2025 says nothing about later.",
+  "facts.i18": "what can you say for sure from this alone?",
+  "facts.i18.why": "A plan that nobody understands cannot be decided on. One morning tells no average.",
+  "facts.i19": "what can you say for sure from this alone?",
+  "facts.i19.why": "The word or opens a second way, at this company.",
+  "facts.i20": "what can you say for sure from this alone?",
+  "facts.i20.why": "In some places the title is protected by law, in others it is not.",
+  "facts.i21": "what can you say for sure from this alone?",
+  "facts.i21.why": "Forces, joints and materials come up in both. New things had to be learned as well.",
+  "facts.i22": "what can you say for sure from this alone?",
+  "facts.i22.why": "Might like is no plan. Not naming a job is not the same as disliking it.",
+  "facts.i23": "what can you say for sure from this alone?",
+  "facts.i23.why": "Experience is one part. The examinations are another.",
+  "facts.i24": "what can you say for sure from this alone?",
+  "facts.i24.why": "The bus needs motor, battery, frame, program and production. Shares are not named.",
+  "facts.i25": "what can you say for sure from this alone?",
+  "facts.i25.why": "He knows from practice what a good voice output needs. Many others profit from it too.",
+  "facts.i26": "what can you say for sure from this alone?",
+  "facts.i26.why": "Some means some. The start of a plant cannot always wait for the morning."
+ }
+}

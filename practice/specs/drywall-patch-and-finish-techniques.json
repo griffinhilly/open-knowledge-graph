@@ -1,0 +1,829 @@
+{
+ "topic": "drywall-patch-and-finish-techniques",
+ "learner": "self",
+ "understand": {
+  "size": "the size of the hole decides: filler alone, a patch across it, or a new piece by a professional",
+  "back": "filler needs something to hold on to; over an open hole it falls or cracks",
+  "stop": "some walls are stopped before the size matters: old, damp, bumpy, or with cables or pipes near",
+  "wide": "each layer runs wider and thinner, so that no edge shows",
+  "who": "you measure from photos, sketch and plan; cutting, sanding and screws are for grown-ups or professionals"
+ },
+ "can": {
+  "way": {
+   "claim": "recognize",
+   "does": "chooses the way of repair from size and signs"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the weak point in a patch and says what it lacks"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts a patch repair in order"
+  },
+  "work": {
+   "claim": "transfer",
+   "does": "works out the size of layers and writes a job note"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way round",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "filler-patch-or-pro",
+   "can": "way",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "way",
+    "groups": {
+     "f": "filler alone",
+     "k": "a stick-on patch, then thin layers",
+     "z": "a professional looks first"
+    },
+    "items": [
+     {
+      "t": "A pin from a calendar left a dot.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A picture nail came out, and the hole is as wide as a pencil lead.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A chair scraped a shallow groove. The paper is dented, not torn through.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A screw as thick as a matchstick has been taken out.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A toy car hit the wall and left a dent as deep as a coin.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A thumbtack row from an old poster shows as six dots.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A fingernail-sized flake of filler fell out of an old dent.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A nail hole 1/8 inch wide has a rough rim.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A shallow scratch from a dog's claw runs to the door.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "A curtain hook left two holes, each 3/16 inch wide.",
+      "g": "f",
+      "e": {
+       "k": "more-is-better",
+       "z": "too-careful"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A door handle went through and left a hole of 2 inches.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A towel bar tore out and left a gap as wide as a golf ball.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A round hole, 3 inches across, was left by an old lamp. An electrician has taken out the box and the wires.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A broomstick was pushed right through.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A plumber made a check hole of 2 1/2 inches, found all dry, and left.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A chair back broke a hole as wide as an egg.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "An anchor tore out a crater of 1 1/2 inches, right through.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A ball left a hole of 3 1/2 inches. A grown-up looked in: no pipe, no cable.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A corner of a bed went through and left a slot of 1 by 2 inches.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "A cable hole as wide as a plum is no longer used. The cable is gone.",
+      "g": "k",
+      "e": {
+       "f": "treats-the-sign",
+       "z": "too-careful"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A shelf fell and tore out a piece as large as a book.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The hole is as small as a pea, and water drips from it.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The home is from 1957. The hole is 2 inches wide.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A hole of 3 inches lies right beside an outlet, and a cable can be seen.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The wall around a dent is soft and brown.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A hole of 5 inches is in the ceiling, and the board around it sags.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The nail hole is in a bumpy ceiling from 1972.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Mold spots surround a hole of 2 inches.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The hole hisses, and there is a smell of rotten eggs.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "The kick of a horse left a hole of 9 by 7 inches in the barn office.",
+      "g": "z",
+      "e": {
+       "f": "stays-in-danger",
+       "k": "stays-in-danger"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-weak-point",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "weak",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A 3-inch hole was stuffed with paper and filler. It cracked in a circle.",
+      "a": "Something firm across the hole",
+      "no": {
+       "A thicker plug of filler": "more-is-better",
+       "A hotter room for the filler to dry in": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Three layers over a patch: 6, 6 and 6 inches wide.",
+      "a": "A steep edge",
+      "no": {
+       "A hole in the middle": "mixes-up-near-ones",
+       "A darker color": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A patch 4 inches wide gets three layers. Each one goes 2 inches farther on every side.",
+      "a": "16 inches",
+      "no": {
+       "10 inches": "wrong-number",
+       "8 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A person cuts a square out of the wall and hits a cable.",
+      "a": "Finding out what is behind",
+      "no": {
+       "Choosing a sharper saw": "more-is-better",
+       "Drawing a straighter line to cut along": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“The hole is only 2 inches. That cannot be dangerous.” The home is from 1948.",
+      "a": "Whether lead or asbestos is there",
+      "no": {
+       "Whether the hole is round": "goes-by-the-look",
+       "Whether the wall is painted": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The new piece of board is thinner than the wall, 3/8 inch in a 1/2 inch wall.",
+      "a": "1/8 inch",
+      "no": {
+       "1/4 inch": "wrong-number",
+       "7/8 inch": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The second layer went on when the first was still gray.",
+      "a": "Cracks and soft filler",
+      "no": {
+       "A brighter white": "goes-by-the-look",
+       "A stronger bond than usual": "more-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A stick-on mesh patch was painted right away, without filler.",
+      "a": "The pattern of the mesh",
+      "no": {
+       "A perfect wall": "goes-by-the-look",
+       "A drip in the middle of the hole": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Light from the window shows a hill where the patch is.",
+      "a": "A wider last layer",
+      "no": {
+       "A smaller last layer": "mixes-up-near-ones",
+       "A darker paint": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A door handle broke the wall again, a month after the repair.",
+      "a": "A doorstop",
+      "no": {
+       "A second patch on top": "more-is-better",
+       "A softer handle color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Patch A was smoothed with a damp sponge, patch B not at all.",
+      "a": "Show every ridge",
+      "no": {
+       "Fill the ridges": "old-rule",
+       "Dry in half the time": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A video shows a father and a girl of 11 sanding a patch without masks.",
+      "a": "Dust for both, and she should be outside",
+      "no": {
+       "Only the color of the paper": "goes-by-the-look",
+       "Nothing, it is a small patch and soon finished": "old-rule"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A patch kit says: “for holes up to 4 inches”. The hole is 6 inches wide.",
+      "a": "The kit does not fit",
+      "no": {
+       "Two kits side by side": "more-is-better",
+       "The kit fits if you press hard": "more-is-better"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The hole is 2 inches wide, and the kit is 4 by 4 inches.",
+      "a": "1 inch",
+      "no": {
+       "2 inches": "wrong-number",
+       "4 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A lead test was clean. The old filler is from 1965.",
+      "a": "No, asbestos is another test",
+      "no": {
+       "Yes, clean is clean": "old-rule",
+       "Yes, if the dust is white": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A wall is soft for a foot around a small hole.",
+      "a": "As far as the soft part goes",
+      "no": {
+       "Only the hole": "goes-by-the-look",
+       "The size of the kit": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“Mud” is dry after 24 hours in summer. It is a cold, damp week.",
+      "a": "The color of the mud",
+      "no": {
+       "The calendar": "old-rule",
+       "The neighbor's wall outside": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The estimate for a hole of 8 inches: “Patch: 150 dollars.”",
+      "a": "Are layers, primer and paint included?",
+      "no": {
+       "Is the patch white?": "goes-by-the-look",
+       "Can it be 140?": "goes-by-price"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You hear water in the wall behind the hole.",
+      "a": "Tell a grown-up at once",
+      "no": {
+       "Put an ear closer and wait": "waits-too-long",
+       "Close it so it is quiet": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A person fills a 1/8 inch hole by cutting out a big square first.",
+      "a": "Far too much for a tiny hole",
+      "no": {
+       "The square should be round": "goes-by-the-look",
+       "Nothing, large is safer": "more-is-better"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A mirror hangs over an unmended hole. Nobody told the landlord.",
+      "a": "Damage behind it can grow unseen",
+      "no": {
+       "Mirrors make holes wider": "does-not-know-it-yet",
+       "The hole lets out too much light": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Screws of the new piece stand above the paper.",
+      "a": "Leave a bump over each screw",
+      "no": {
+       "Push the screws in": "does-not-know-it-yet",
+       "Turn the screws white": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Four layers were rushed in one day. The last looked fine at night.",
+      "a": "When it is white and dry, with side light",
+      "no": {
+       "Right after the last stroke": "jumps-to-the-end",
+       "Under the ceiling lamp": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Someone says: “Spackle is spackle. It does for any hole.”",
+      "a": "At a hole with nothing behind it",
+      "no": {
+       "At a pin hole": "mixes-up-near-ones",
+       "At a white wall": "goes-by-the-look"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "patch-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "They look into the hole for cables and pipes.",
+       "They clear loose crumbs from the rim.",
+       "They stick the mesh patch over the hole.",
+       "They spread a thin layer over the patch.",
+       "They let it dry until it is white.",
+       "They spread a wider, thinner layer.",
+       "They prime the dry, smooth patch."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "The paint and filler are tested.",
+       "The breaker is turned off.",
+       "A clean square is cut out.",
+       "Boards are fixed behind the edges.",
+       "The new piece is screwed on.",
+       "Tape and thin layers cover the seams."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "You look without touching: water, smell, sound, cables?",
+       "You take a photo with a ruler next to it.",
+       "You write a note with size, signs and the age of the wall.",
+       "A grown-up chooses the way of repair."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "job-note",
+   "can": "work",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a hole 3 1/2 inches wide behind a door, dry, house from 2014; a grown-up looked in: no cable, no pipe",
+      "k": "stick-on patch, about 6 inches wide, if the kit allows this hole. Layers 10, 14 and 18 inches wide if each goes 2 inches farther on every side. And a doorstop"
+     },
+     {
+      "c": "a hole 10 by 6 inches from a fallen shelf, house from 2008",
+      "k": "a professional with a new piece. The opening is 60 square inches. Ask: what is behind it, and why did the shelf fall?"
+     },
+     {
+      "c": "five nail holes, each 1/8 inch wide, house from 1961",
+      "k": "tiny holes, but old paint: no sanding and no scraping before a lead test; old filler may hold asbestos"
+     },
+     {
+      "c": "a hole 2 inches wide with a brown, soft rim, house from 2018",
+      "k": "water first: a plumber. The soft part counts as damage, not only the hole"
+     }
+    ]
+   },
+   "materials": "paper, pencil and ruler; squared paper if you have it",
+   "setup": "a made-up case: {c}",
+   "ask": "draw the hole from the front, with its size | draw it cut through from the side and show what holds the repair | write the way of repair and who does it | if there are layers, draw how far each one runs | compare: {k} | write the job note in five lines: place, size, age of the wall, signs, question",
+   "watch": [
+    {
+     "see": "If your drawing has nothing behind the filler",
+     "means": "It would fall into the hollow.",
+     "next": "Draw the bridge: a mesh or boards."
+    },
+    {
+     "see": "If size alone decided",
+     "means": "Age, water and cables can stop the work.",
+     "next": "Add those three to your note."
+    },
+    {
+     "see": "If the layers end in one line",
+     "means": "That makes a steep edge.",
+     "next": "Let each one run farther than the last."
+    },
+    {
+     "see": "If the cause is missing",
+     "means": "The same hole will come again.",
+     "next": "Ask what made it."
+    }
+   ],
+   "safety": "paper only: nobody cuts, drills or sands | A wall can hide live cables, pipes and gas lines. Nobody cuts, drills or screws into it before knowing what is behind it. | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample."
+  }
+ ],
+ "left_out": {
+  "nail holes, primer and sheen in detail": "minor-wall-damage-filling-and-finishing",
+  "tape and seams": "drywall-repair-taping",
+  "cutting out board": "a professional"
+ },
+ "lines": {
+  "way": "A dry drywall wall from 2015, unless the note says something else. Which way of repair fits?",
+  "way.f": "a small hole or dent with firm walls all around",
+  "way.k": "the hole is too wide for filler alone, and up to about 4 inches",
+  "way.z": "a new piece, or a danger behind or in the wall",
+  "way.w1": "a dab closes it",
+  "way.w2": "the edges are firm and close together",
+  "way.w3": "there is still a solid base below",
+  "way.w4": "the gap is narrow",
+  "way.w5": "the board is dented and not broken through",
+  "way.w6": "six tiny holes, six dabs",
+  "way.w7": "the base is firm",
+  "way.w8": "the rim is pressed flat, then a thin layer goes on",
+  "way.w9": "only the surface is hurt",
+  "way.w10": "that is less than a quarter of an inch",
+  "way.w11": "filler alone would drop into the hollow",
+  "way.w12": "a golf ball is about 1 3/4 inches wide",
+  "way.w13": "the size fits a patch, and the wires are dealt with",
+  "way.w14": "the hole is about an inch wide and has nothing behind it",
+  "way.w15": "the wall behind has just been looked at",
+  "way.w16": "there is nothing for filler to rest on",
+  "way.w17": "the hole goes through the board",
+  "way.w18": "it is below 4 inches, and what is behind is known",
+  "way.w19": "a patch bridges the slot",
+  "way.w20": "too wide for filler, small enough for a patch",
+  "way.w21": "this needs a new piece of board",
+  "way.w22": "the water comes first",
+  "way.w23": "the paint may hold lead, and the filler asbestos",
+  "way.w24": "live parts may be in reach",
+  "way.w25": "the board is wet inside",
+  "way.w26": "a heavy piece may fall",
+  "way.w27": "the coating may hold asbestos",
+  "way.w28": "the damp and the mold are dealt with first",
+  "way.w29": "this is gas. Everybody gets out at once and calls 911 from well away outside",
+  "way.w30": "far too large for a stick-on patch",
+  "weak.i1": "What was missing?",
+  "weak.i1.why": "filler holds on to a firm base, not to loose paper",
+  "weak.i2": "What will show?",
+  "weak.i2.why": "each layer should run out farther than the last",
+  "weak.i3": "How wide is the last one?",
+  "weak.i3.why": "each layer adds 4 inches in width: 8, 12, 16",
+  "weak.i4": "Which step was left out?",
+  "weak.i4.why": "cables, pipes and gas lines run inside walls",
+  "weak.i5": "What does the size not tell?",
+  "weak.i5.why": "nobody can see them; tests can",
+  "weak.i6": "How deep is the step?",
+  "weak.i6.why": "1/2 is 4/8, and 4/8 minus 3/8 is 1/8",
+  "weak.i7": "What is likely?",
+  "weak.i7.why": "gray means damp; most joint compound turns white as it dries",
+  "weak.i8": "What do you see?",
+  "weak.i8.why": "the mesh only bridges; layers hide it",
+  "weak.i9": "What helps?",
+  "weak.i9.why": "a long slope hides better than a short one",
+  "weak.i10": "What did the plan forget?",
+  "weak.i10.why": "the cause was still there",
+  "weak.i11": "What will paint do on B?",
+  "weak.i11.why": "paint follows the surface",
+  "weak.i12": "What is wrong?",
+  "weak.i12.why": "filler dust may hold silica",
+  "weak.i13": "What follows?",
+  "weak.i13.why": "the middle would hang free; a professional sets a new piece",
+  "weak.i14": "How far does the patch reach past the hole on each side?",
+  "weak.i14.why": "4 minus 2 is 2, shared by two sides",
+  "weak.i15": "Is it free for sanding?",
+  "weak.i15.why": "a lead test does not show asbestos",
+  "weak.i16": "What is the real size of the damage?",
+  "weak.i16.why": "wet board has lost its strength",
+  "weak.i17": "What does the worker watch?",
+  "weak.i17.why": "cold and damp slow it down",
+  "weak.i18": "What is the best question?",
+  "weak.i18.why": "the piece alone is half of the work",
+  "weak.i19": "What do you do?",
+  "weak.i19.why": "running water in a wall can mean a broken pipe",
+  "weak.i20": "What is wrong?",
+  "weak.i20.why": "a dab of filler is enough",
+  "weak.i21": "Why is that a poor idea?",
+  "weak.i21.why": "water or pests may use it, and the lease may ask you to report it",
+  "weak.i22": "What will the layers do?",
+  "weak.i22.why": "the heads have to sit just below the surface",
+  "weak.i23": "When should one judge it?",
+  "weak.i23.why": "wet filler looks smoother than it will be",
+  "weak.i24": "Where does this break?",
+  "weak.i24.why": "over a hollow it needs a bridge",
+  "order1": "A grown-up mends a 2-inch hole in a wall from 2015",
+  "order1.why": "look first, bridge the hole, then thin layers",
+  "order2": "A professional sets a new piece into a wall",
+  "order2.why": "the wall is known before it is opened, and the seams come after the new piece is firm",
+  "order3": "You find a hole in a wall",
+  "order3.why": "facts and safety before the size of the repair"
+ },
+ "sources": [
+  "https://archive.cdc.gov/www_cdc_gov/niosh/docs/99-113/ (opened)",
+  "https://www.epa.gov/lead/lead-safe-renovations-diyers and https://www.cpsc.gov/safety-education/safety-guides/home/asbestos-home (from SAFETY-FACTS.md)",
+  "from memory, please check: stick-on patches up to about 4 inches (also on the present page); drying compound turns from gray to white",
+  "patch size: kits differ (search summary: one 3M kit up to 3 inches, others 5 to 7), so \"about 4 inches\" goes with \"the kit's label decides\""
+ ]
+}

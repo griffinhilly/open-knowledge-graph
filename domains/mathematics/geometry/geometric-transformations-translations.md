@@ -18,61 +18,101 @@ status: validated
 # Geometric Transformations: Translations
 
 ## Core Idea
-A translation slides every point of a figure the same distance in the same direction. It is defined by a translation vector (a, b), which maps each point (x, y) to (x+a, y+b). Translations are rigid motions (isometries): they preserve distance, angle measure, and orientation. The image is congruent to the preimage. Translations can be described using vector notation or coordinate rules.
+A “translation” is a slide: every point of a shape moves the same way and the same distance. You write it with two numbers, (a, b), which mean a to the right and b up. Negative numbers mean left and down. So the point (x, y) lands on (x + a, y + b). Lengths and angles stay, so the image is “congruent” to the first shape, with the same size and form.
 
 ## How It's Best Learned
-Start with sliding physical shapes on grid paper. Introduce vector notation and the coordinate rule. Practice translating individual points, then entire figures. Verify that distances and angles are preserved. Connect to real-world examples (sliding a puzzle piece, scrolling a screen).
+1. Draw axes on squared paper and a triangle with corners (1, 1), (4, 1) and (1, 3).
+2. Slide it by (−5, 2). Take 5 from each x and add 2 to each y:
+(−4, 3), (−1, 3), (−4, 5)
+Draw the image.
+3. Trace the first triangle and slide the tracing on top of the image. It must fit without turning.
+4. Go backward. Which slide takes (−4, 3) to (1, 1)? It is 5 right and 2 down.
+5. Do two slides in a row. Then find the single slide that does the same.
+
+Read the scale on the axes before you count boxes. If you are stuck, follow one corner only: right or left first, then up or down.
 
 ## Common Misconceptions
-- Confusing translation direction (positive y is up, not down).
-- Thinking translations change the size or shape of the figure.
-- Mixing up the coordinate rule signs (adding when should subtract, or vice versa).
+- “(−5, 4) means go to the point (−5, 4).” It means go 5 left and 4 up from where you are.
+- “Sliding makes a shape larger or smaller.” All points move the same way, so distances stay.
+- “The gap between the two shapes is the slide.” Measure from a corner to its own image.
+- “x − 4 has a minus, so the shape is flipped.” It only goes left. It takes −x to flip.
+- “One box is always one step.” Read the numbers on the axes first.
 
 ## Questions
 
 ```yaml
-- question: "Point A is at (3, −2). It is translated by vector (−5, 4). What are the coordinates of A'?"
+- question: "Point A(3, −2) is slid by (−5, 4). Where is its image A′?"
   type: multiple-choice
   options:
     - "(8, −6)"
     - "(−2, 2)"
+    - "(7, −7)"
     - "(−15, −8)"
-    - "(3, −2) — a translation doesn't change coordinates"
   answer: 1
-  explanation: "Apply the rule (x + a, y + b): (3 + (−5), −2 + 4) = (−2, 2). Option A adds 5 instead of −5 — a sign error that is the most common mistake. Option C multiplies instead of adds, confusing translation with dilation. Option D misunderstands what a translation does. A translation always adds the vector components; it never multiplies or leaves coordinates unchanged (unless the vector is (0, 0))."
+  explanation: "3 − 5 = −2 and −2 + 4 = 2, so A′ is (−2, 2). (8, −6) goes the wrong way. (7, −7) adds the numbers in the wrong places. (−15, −8) multiplies."
 
 - question: "A triangle with side lengths 3, 4, and 5 is translated 20 units to the left. What are the side lengths of the image?"
   type: multiple-choice
   options:
-    - "3, 4, and 5 — translations preserve all distances"
-    - "23, 24, and 25 — the translation distance is added to each side"
-    - "−17, −16, and −15 — moving left subtracts from the measurements"
-    - "It depends on the orientation of the triangle"
+    - "3, 4, and 5, since a slide keeps every distance"
+    - "23, 24, and 25, since 20 is added to each side"
+    - "−17, −16, and −15, since left means subtract"
+    - "It depends on the way the triangle is turned"
   answer: 0
-  explanation: "Translations are isometries — they preserve all distances. Side lengths are unchanged regardless of how far or in what direction the figure moves. Only dilations change size. The translation vector affects position, not shape or size. A common misconception conflates moving a figure with scaling it."
+  explanation: "A slide moves every point the same way, so all distances stay. The sides are unchanged, however far the shape moves. The numbers of the slide change the position, not the size or form."
 
-- question: "Two consecutive translations — first by vector (3, −1) and then by (−7, 4) — produce the same result as a single translation by (−4, 3)."
+- question: "A slide of (3, −1) followed by a slide of (−7, 4) is the same as the single slide (−4, 3)."
   type: true-false
   answer: true
-  explanation: "Translations compose by vector addition: (3 + (−7), −1 + 4) = (−4, 3). The combined effect is always another translation. This works because each translation applies the same constant addition to every point, and additions accumulate linearly. The set of all translations forms a group under composition — a structure where combining two elements always yields another element of the same type."
+  explanation: "Add the first numbers, 3 − 7 = −4, and the second numbers, −1 + 4 = 3. Every point gets the same numbers added, in either order."
 
-- question: "Translating a figure can change its orientation — for example, a clockwise-oriented triangle may become counterclockwise-oriented after translation."
+- question: "Sliding a shape can change the direction around it: a triangle named clockwise may become counterclockwise."
   type: true-false
   answer: false
-  explanation: "Translations preserve orientation. Every point moves by the same displacement, so there is no flipping or rotating. Clockwise stays clockwise; counterclockwise stays counterclockwise. Orientation reversal is caused by reflections (which flip the figure), not translations. This is one of the key distinctions between translation and reflection as types of rigid motions."
+  explanation: "Every point moves the same way and the same distance, so nothing is flipped or turned. Clockwise stays clockwise. A reflection is what turns the direction around."
 
-- question: "Explain why a translation is called an isometry, and what this guarantees about the relationship between a figure and its translated image."
+- question: "Explain why a translation keeps every distance, and what this tells you about a shape and its image."
   type: short-answer
-  answer: "An isometry is a transformation that preserves all distances. In a translation by vector (a, b), every point (x, y) maps to (x+a, y+b). If two points P and Q are distance d apart, their images P' and Q' are still distance d apart — the added constants (a, b) cancel when you compute the distance between them. Since all distances are preserved, angle measures are also preserved (angles depend only on distances between three points). The image is therefore congruent to the preimage: same shape, same size, different location."
-  explanation: "Congruence is the practical payoff of isometry. Whenever you need to prove two figures are congruent in geometry, demonstrating they are related by a translation (or other isometry) is a valid proof strategy. The isometry property is also what distinguishes translations from dilations, which scale distances and produce similar but not congruent images."
+  answer: "A translation by (a, b) moves every point (x, y) to (x + a, y + b). Two points get the same numbers added, so the differences between them stay, and so does their distance. The angles stay too. The image is congruent to the first shape: same size and form, in another place."
+  explanation: "A move that keeps every distance is called an “isometry.” So to show that two shapes are congruent, you can show that a slide takes one to the other. A move that changes size does not keep distances."
 ```
 
 ## Explainer
 
-You already know how to plot points and navigate the coordinate plane — now you can use that knowledge to move entire figures with mathematical precision. A **translation** is the simplest geometric transformation: every point in the figure slides the same distance in the same direction. If you translate a triangle 3 units right and 2 units up, every vertex moves exactly 3 right and 2 up. The shape does not rotate, flip, or resize — it simply relocates.
+Push a book across a table without turning it. Every corner goes the same way and the same distance. In geometry such a slide is called a “translation.”
 
-The coordinate rule captures this precisely. A translation by **vector (a, b)** maps every point (x, y) to (x + a, y + b). If a is positive, points move right; if negative, they move left. If b is positive, points move up; if negative, they move down. To translate a whole figure, apply the rule to each vertex and reconnect. For example, translating the point (2, 5) by vector (−3, 4) gives (2 + (−3), 5 + 4) = (−1, 9). The vector tells you both direction and distance in one compact notation.
+Two numbers say it all. In (a, b), a tells you right or left, and b tells you up or down. In words: go a to the right and b up, where negative numbers mean left and down. As a rule:
 
-Because every point moves by the same displacement, translations are **isometries** — they preserve distance, angle measure, and shape. The translated figure (called the **image**) is congruent to the original (the **preimage**). You can verify this with coordinates: if two points P and Q are distance d apart, their images P' and Q' are still distance d apart, because adding the same constant to both coordinates cancels out in the distance formula. **Orientation** is also preserved — clockwise stays clockwise — which distinguishes translations from reflections, which flip orientation.
+(x, y) → (x + a, y + b)
 
-Translations appear everywhere in mathematics and its applications. In computer graphics, sliding an object across the screen is a translation. In physics, a rigid body moving without rotating undergoes pure translation. In more advanced geometry, you will find that two translations compose to another translation (just add the vectors), but a translation followed by a rotation produces a more complex transformation. These composition rules make the set of all translations a group under composition — a structure that becomes important in abstract algebra. For now, the key intuition is that a translation is the purest kind of motion: everything moves together, nothing changes shape, and the rule is just addition.
+A positive a means right, and a positive b means up. Say the move in words first, then write the rule. The shape you start with is moved to a new place. The result is called the “image,” and its corners are marked A′, B′, C′.
+
+Worked example. A triangle has the corners A(2, 5), B(6, 5) and C(2, 2). Slide it by (−3, 4), which means 3 left and 4 up.
+
+For A:
+
+2 − 3 = −1 and 5 + 4 = 9, so A′(−1, 9)
+
+Do the same for the other corners:
+
+B′(3, 9)
+
+C′(−1, 6)
+
+Check two sides. AB is 4 long. A′B′ goes from −1 to 3, which is 4 long too. AC is 3 long. A′C′ goes from 6 to 9, which is 3 long.
+
+Why do lengths stay? Both ends of a side get the same number added. So the difference between them is the same as before.
+
+What stays and what changes? Lengths, angles and area stay. So does the direction in which you read A, B, C around the shape. Only the place changes.
+
+If you know a point and its image, you can find the slide: image minus start. From (2, 5) to (−1, 9):
+
+−1 − 2 = −3
+
+9 − 5 = 4
+
+So the slide is (−3, 4).
+
+Two slides in a row make one slide: add their numbers. To get back, turn both signs. The way back from (−3, 4) is (3, −4).
+
+A mirror or a turn moves different points in different ways. Then it is not a slide. Check by following two corners: in a slide they travel along parallel paths of equal length, or along one line.

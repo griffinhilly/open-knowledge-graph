@@ -1,0 +1,874 @@
+{
+ "topic": "gcf-and-lcm",
+ "learner": "self",
+ "understand": {
+  "gcf": "greatest common factor (GCF): the largest whole number that divides both; never larger than the smaller number",
+  "lcm": "least common multiple (LCM): the smallest number above zero that both divide; never smaller than the larger number",
+  "prime": "from the prime factors: GCF takes what both have, LCM takes each prime as often as the number that has more of it",
+  "link": "for two numbers GCF × LCM = product; so the LCM is the product only when the GCF is 1",
+  "use": "cutting or sharing into equal parts: GCF; things that repeat until they meet: LCM"
+ },
+ "can": {
+  "gcf": {
+   "claim": "produce",
+   "does": "finds the greatest common factor"
+  },
+  "lcm": {
+   "claim": "produce",
+   "does": "finds the least common multiple"
+  },
+  "which": {
+   "claim": "transfer",
+   "does": "tells from a story whether the GCF, the LCM or neither is asked"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "tests general statements, finds slips, uses prime factors"
+  },
+  "make": {
+   "claim": "explain",
+   "does": "shows the GCF as the largest square that fills a rectangle"
+  }
+ },
+ "errors": {
+  "misses-the-common-number": {
+   "looks": "says that neither is needed, though both numbers must fit at once",
+   "suggests": "may have looked for a sum or a difference",
+   "next": "what must the answer do with both numbers: divide them, or be divided by them?"
+  },
+  "sees-a-common-number-that-is-not-asked": {
+   "looks": "looks for a GCF or LCM in a simple story",
+   "suggests": "may expect one on this page",
+   "next": "Tell the story in your own words, then write the calculation."
+  },
+  "forgets-the-case-of-a-factor": {
+   "looks": "forgets pairs in which one number divides the other",
+   "suggests": "may have tried pairs such as 4 and 6 only",
+   "next": "test 4 and 12"
+  },
+  "does-not-test-the-pair": {
+   "looks": "chooses something that one try would rule out",
+   "suggests": "may not have tried it with numbers",
+   "next": "list the factors or multiples and look"
+  },
+  "thinks-1-does-not-count": {
+   "looks": "says there is no common factor",
+   "suggests": "1 is easy to overlook",
+   "next": "1 divides every whole number"
+  },
+  "thinks-1-is-the-only-choice": {
+   "looks": "gives 1 though one number divides the other",
+   "suggests": "may think a number is not a factor of itself",
+   "next": "7 = 7 × 1, so 7 is a factor of 7"
+  },
+  "adds-the-primes": {
+   "looks": "adds the shared primes",
+   "suggests": "factors are multiplied to build a number",
+   "next": "which number do 2 and 3 build as factors?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "names a line that is right",
+   "suggests": "may have trusted a feeling",
+   "next": "check each line by dividing"
+  },
+  "mixes-up-factor-and-multiple": {
+   "looks": "swaps factor and multiple",
+   "suggests": "may mix up the two words",
+   "next": "a factor goes into the number; a multiple is what you reach when you count by it"
+  },
+  "does-not-see-the-reason": {
+   "looks": "does not find the general reason",
+   "suggests": "may have looked at one example only",
+   "next": "try three pairs and look for what stays"
+  },
+  "thinks-only-the-least-works": {
+   "looks": "calls a common denominator wrong because it is not the least",
+   "suggests": "may take the shortest way for the only way",
+   "next": "work it out with both and compare the results"
+  },
+  "leaves-one-number-out": {
+   "looks": "fits two of the three numbers",
+   "suggests": "may have stopped after two",
+   "next": "divide by each of the three"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or one of the groups is not clear yet",
+   "next": "say the reason aloud before you tap"
+  }
+ },
+ "tasks": [
+  {
+   "id": "greatest-common-factor",
+   "can": "gcf",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "gcfLcm",
+   "items": 8,
+   "params": {
+    "forms": [
+     "gcf"
+    ],
+    "max": 60
+   }
+  },
+  {
+   "id": "least-common-multiple",
+   "can": "lcm",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "gcfLcm",
+   "items": 8,
+   "params": {
+    "forms": [
+     "lcm"
+    ],
+    "max": 30
+   }
+  },
+  {
+   "id": "gcf-lcm-or-neither",
+   "can": "which",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "story",
+    "groups": {
+     "g": "the greatest common factor",
+     "l": "the least common multiple",
+     "n": "neither of them"
+    },
+    "items": [
+     {
+      "t": "24 pencils and 36 erasers go into identical kits. Nothing is left over. What is the greatest number of kits?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Two ribbons, 18 and 30 inches long, are cut into pieces of one length with no waste. How long can a piece be at most?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "A floor of 12 by 20 feet gets square tiles, all alike and uncut. What is the largest tile?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "You want to simplify 28/42 in one step. By which number do you divide?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "32 trumpets and 40 drums march in rows. All rows are equally long, and no row mixes the two. How long can a row be at most?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "45 apples and 60 pears fill baskets that all look alike. As many baskets as you can, please!",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Two classes of 27 and 36 split into teams of one size, each class for itself. What is the largest team?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A gardener has 24 roses and 56 tulips for equal beds, each with the same mix. How many beds at most?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A sheet of 21 by 35 inches is cut into equal squares, as large as they can be. How long is one side?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Write 15x + 25 as a number times a sum. Which is the largest number you can take out?",
+      "g": "g",
+      "e": {
+       "l": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "One bus leaves every 12 minutes, another every 18. Both leave now. When do they next leave together?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Buns come in packs of 8, sausages in packs of 10. You want as many buns as sausages. How many of each at least?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "To add 1/6 and 1/9, what is the smallest denominator that serves both?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A red lamp flashes every 4 seconds, a green one every 14. They have just flashed together. How long until the next time?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "A gear with 15 teeth turns one with 20 teeth. After how many teeth are both back at the start?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Tiles of 6 by 10 inches, all lying the same way, make a square. How long is the side of the smallest one?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Ana visits every 6 days, Ben every 8 days. Both came today. In how many days do they next meet?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Which is the smallest class that can be split into groups of 9 and also into groups of 12?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A tower of 14 cm blocks grows beside a tower of 21 cm blocks. At which height are they first level?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A song repeats a drum beat every 5 counts and a bell every 8. Both sound at the start. After how many counts do they next sound together?",
+      "g": "l",
+      "e": {
+       "g": "gives-the-other-one",
+       "n": "misses-the-common-number"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A bus holds 12 people, another 18. How many people fit into both together?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A hall has 8 rows, and every row has 12 seats. All rows are equally long. How many seats are there in the hall?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "Ana has 36 cards and Ben has 24. How many more has Ana?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "30 students ride in 6 vans. In every van there are equally many, and nobody is left behind. How many ride in each?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A film lasts 95 minutes. It starts 15 minutes late. How long after the planned start does it end?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A garden is 9 meters by 12 meters. How long is the fence around it?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A box of 48 pens costs 16 dollars. How many pens do you get for 1 dollar?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "A path of 20 feet gets a lamp every 4 feet, also at both ends. How many lamps are needed?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "You read 14 pages of a long book every day. How many pages have you read after 21 days?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "There are 40 tickets for a play. By noon 25 of them are sold. How many tickets are left for the afternoon?",
+      "g": "n",
+      "e": {
+       "g": "sees-a-common-number-that-is-not-asked",
+       "l": "sees-a-common-number-that-is-not-asked"
+      },
+      "w": "r30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "always-true-or-not",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "a": "It is at least as large as the larger number.",
+      "no": {
+       "It is the product of the two numbers.": "multiplies-the-two-numbers",
+       "It is larger than both of the numbers.": "forgets-the-case-of-a-factor"
+      }
+     },
+     {
+      "id": "i2",
+      "a": "6 and 10",
+      "no": {
+       "5 and 9": "does-not-test-the-pair",
+       "7 and 8": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "1",
+      "no": {
+       "There is none.": "thinks-1-does-not-count",
+       "120": "gives-the-other-one"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "7",
+      "no": {
+       "1": "thinks-1-is-the-only-choice",
+       "21": "gives-the-other-one"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "12 = 2 × 2 × 3\n18 = 2 × 3 × 3",
+      "a": "2 × 3",
+      "no": {
+       "2 × 2 × 3 × 3": "gives-the-other-one",
+       "2 + 3": "adds-the-primes"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "20 = 2 × 2 × 5\n30 = 2 × 3 × 5",
+      "a": "2 × 2 × 3 × 5",
+      "no": {
+       "2 × 5": "gives-the-other-one",
+       "2 × 2 × 5 × 2 × 3 × 5": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "GCF of 24 and 36\nLine 1: 4 goes into both.\nLine 2: 24 ÷ 4 = 6 and 36 ÷ 4 = 9\nLine 3: So the GCF is 4.",
+      "a": "Line 3: 6 and 9 still share the factor 3.",
+      "no": {
+       "Line 1: 4 goes into 24, but not into 36.": "finds-the-wrong-slip",
+       "Nothing: 4 divides both numbers.": "not-the-greatest"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "LCM of 8 and 12: Tom writes 96, because 8 × 12 = 96.",
+      "a": "24 is a smaller multiple of both.",
+      "no": {
+       "It is right: 96 is a multiple of both.": "not-the-least",
+       "It should be 4, which divides both.": "gives-the-other-one"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The GCF of two numbers is 6. Their product is 216.",
+      "a": "36",
+      "no": {
+       "210": "subtracts-instead",
+       "1,296": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The GCF of two numbers is 5.",
+      "a": "10 and 25",
+      "no": {
+       "10 and 20": "not-the-greatest",
+       "5 and 12": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The LCM of two numbers is 24.",
+      "a": "3 and 8",
+      "no": {
+       "4 and 6": "not-the-least",
+       "48 and 72": "gives-the-other-one"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Two whole numbers are next to each other, such as 14 and 15.",
+      "a": "always 1",
+      "no": {
+       "always the smaller one": "does-not-test-the-pair",
+       "it depends on the numbers": "does-not-see-the-reason"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Lea lists common multiples of 4 and 6: 12, 24, 36, 48 ...",
+      "a": "All are multiples of 12.",
+      "no": {
+       "All are factors of 48.": "mixes-up-factor-and-multiple",
+       "All are multiples of 24.": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The common factors of 30 and 45 are 1, 3, 5 and 15.",
+      "a": "All are factors of 15.",
+      "no": {
+       "All are multiples of 15.": "mixes-up-factor-and-multiple",
+       "All are prime numbers.": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i15",
+      "a": "No, there is always a larger one.",
+      "no": {
+       "Yes, it is 24.": "multiplies-the-two-numbers",
+       "Yes, it is 12.": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i16",
+      "a": "It is 1 for every pair.",
+      "no": {
+       "Most pairs have none.": "thinks-1-does-not-count",
+       "It is hard to find.": "does-not-see-the-reason"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Take two different even numbers.",
+      "a": "It is at least 2.",
+      "no": {
+       "It is exactly 2.": "not-the-greatest",
+       "It can be 1.": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Take two different prime numbers.",
+      "a": "their product",
+      "no": {
+       "1": "gives-the-other-one",
+       "the larger one": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You double both 9 and 12.",
+      "a": "It doubles too.",
+      "no": {
+       "It stays 3.": "does-not-see-the-reason",
+       "It becomes 5.": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A clock rings every 10 minutes, another every 15. Mia: “They ring together every 5 minutes.”",
+      "a": "She took the GCF, not the LCM.",
+      "no": {
+       "She took the LCM, not the GCF.": "mixes-up-factor-and-multiple",
+       "She should have added: 25.": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "2/9 + 1/6: Raj uses the denominator 54.",
+      "a": "Yes, but 18 would do.",
+      "no": {
+       "No, it has to be 18.": "thinks-only-the-least-works",
+       "No, it has to be 3.": "gives-the-other-one"
+      }
+     },
+     {
+      "id": "i22",
+      "a": "6",
+      "no": {
+       "3": "not-the-greatest",
+       "180": "gives-the-other-one"
+      }
+     },
+     {
+      "id": "i23",
+      "a": "12",
+      "no": {
+       "24": "multiplies-the-two-numbers",
+       "6": "leaves-one-number-out"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "a is a factor of b.",
+      "a": "GCF a, LCM b",
+      "no": {
+       "GCF b, LCM a": "mixes-up-factor-and-multiple",
+       "GCF 1, LCM a × b": "thinks-1-is-the-only-choice"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The GCF of 8 and another number is 8.",
+      "a": "It is a multiple of 8.",
+      "no": {
+       "It is a factor of 8.": "mixes-up-factor-and-multiple",
+       "It must be 8 as well.": "forgets-the-case-of-a-factor"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The LCM of 6 and another number is 6.",
+      "a": "12",
+      "no": {
+       "3": "forgets-the-case-of-a-factor",
+       "1": "forgets-the-case-of-a-factor"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Zoe divides top and bottom of 36/60 by 4 and gets 9/15.",
+      "a": "No, 3 goes into both 9 and 15.",
+      "no": {
+       "Yes, 4 goes into both 36 and 60.": "not-the-greatest",
+       "Yes, 9 and 15 are both odd.": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "There are more than 30 and fewer than 40 cards. They can be dealt out evenly to 4 players, and also to 6.",
+      "a": "36",
+      "no": {
+       "32": "does-not-test-the-pair",
+       "34": "does-not-test-the-pair"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two numbers have the GCF 4 and the LCM 24. One of them is 8.",
+      "a": "12",
+      "no": {
+       "3": "stops-one-step-early",
+       "96": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Neither of two numbers is prime, and their GCF is 1.",
+      "a": "8 and 9",
+      "no": {
+       "6 and 9": "does-not-test-the-pair",
+       "7 and 9": "does-not-test-the-pair"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "squares-in-a-rectangle",
+   "can": "make",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "12",
+      "b": "18",
+      "g": "6",
+      "s": "one square of 12 leaves 12 by 6, and that is two squares of 6",
+      "m": "36"
+     },
+     {
+      "a": "15",
+      "b": "10",
+      "g": "5",
+      "s": "one square of 10 leaves 5 by 10, and that is two squares of 5",
+      "m": "30"
+     },
+     {
+      "a": "9",
+      "b": "21",
+      "g": "3",
+      "s": "two squares of 9 leave 9 by 3, and that is three squares of 3",
+      "m": "63"
+     },
+     {
+      "a": "16",
+      "b": "12",
+      "g": "4",
+      "s": "one square of 12 leaves 4 by 12, and that is three squares of 4",
+      "m": "48"
+     }
+    ]
+   },
+   "materials": "squared paper and a pencil",
+   "setup": "draw a rectangle of {a} by {b} squares",
+   "ask": "cut off, with a pencil line, the largest square that fits; do the same with what is left, until squares fill it all: {s} | the last square has the side {g}: that is the greatest common factor of {a} and {b} | check it: fill the whole rectangle with squares of side {g}; can a larger square do it? | why must the side of such a square divide both {a} and {b}? | now put copies of the rectangle side by side, all the same way, until they make a square: its side is the least common multiple, {m} | say in one sentence each what the small square and the large square stand for",
+   "watch": [
+    {
+     "see": "a square of side 1 fills it too",
+     "means": "right: 1 is a common factor, but not the greatest",
+     "next": "try to join small squares into larger ones"
+    },
+    {
+     "see": "the last square does not fit evenly",
+     "means": "a line may be one box off",
+     "next": "count the boxes of each side again"
+    },
+    {
+     "see": "the large square is too big for the sheet",
+     "means": "it can be sketched without boxes",
+     "next": "write only the lengths on the sides"
+    },
+    {
+     "see": "GCF and LCM change places",
+     "means": "the words sound alike",
+     "next": "the factor square lies inside; the multiple square is built from outside"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "factoring expressions": "topic factoring-gcf",
+  "lists of all factors": "topic factors-and-multiples",
+  "the division method for large numbers": "the card shows its idea with squares"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/number-and-quantity/gcf-and-lcm/",
+  "https://www.syekhnurjati.ac.id/jurnal/index.php/eduma/article/view/9324"
+ ],
+ "lines": {
+  "story": "What does this question ask for?",
+  "story.g": "belongs to: the greatest common factor",
+  "story.l": "belongs to: the least common multiple",
+  "story.n": "belongs to: neither of them",
+  "story.r1": "The number of kits must divide both 24 and 36. The greatest is 12.",
+  "story.r2": "The piece must fit into both lengths a whole number of times: 6 inches.",
+  "story.r3": "The side of the tile must divide 12 and 20: 4 feet.",
+  "story.r4": "Divide top and bottom by the largest number that goes into both: 14.",
+  "story.r5": "The row length must divide 32 and 40. The largest is 8.",
+  "story.r6": "Each kind is shared equally among the baskets. That works for 15 baskets at most.",
+  "story.r7": "The size must divide 27 and 36 with nothing left over: 9.",
+  "story.r8": "The number of beds divides both 24 and 56. The greatest is 8.",
+  "story.r9": "A side of 7 inches goes evenly into both edges.",
+  "story.r10": "The number must divide 15 and 25: 5, as in 5(3x + 5).",
+  "story.r11": "The time must be a multiple of 12 and of 18. The first is 36 minutes.",
+  "story.r12": "The number must be a multiple of both 8 and 10: 40.",
+  "story.r13": "It must be a multiple of 6 and of 9. The smallest is 18.",
+  "story.r14": "Both flash at common multiples of 4 and 14, first after 28 seconds.",
+  "story.r15": "Whole turns of both gears are needed. That is after 60 teeth.",
+  "story.r16": "The side is a multiple of 6 and of 10. The smallest is 30 inches.",
+  "story.r17": "You need a multiple of 6 and of 8. The first is 24.",
+  "story.r18": "The class size is a multiple of 9 and of 12: 36.",
+  "story.r19": "Both heights are multiples of their block. The first shared one is 42 cm.",
+  "story.r20": "5 and 8 share only the factor 1, so it is 5 × 8 = 40.",
+  "story.r21": "Both buses are filled at once: 12 + 18 = 30. No common number is needed.",
+  "story.r22": "Equal rows call for multiplying: 8 × 12 = 96.",
+  "story.r23": "Here you compare by subtracting: 36 − 24 = 12.",
+  "story.r24": "One amount is shared once: 30 ÷ 6 = 5.",
+  "story.r25": "Add the delay: 95 + 15 = 110 minutes.",
+  "story.r26": "The way around is 2 × (9 + 12) = 42 meters.",
+  "story.r27": "Divide the pens by the dollars: 48 ÷ 16 = 3.",
+  "story.r28": "20 ÷ 4 = 5 gaps, and one lamp more than gaps: 6.",
+  "story.r29": "The same number each day: 14 × 21 = 294.",
+  "story.r30": "Take away what is sold: 40 − 25 = 15.",
+  "claim.i1": "Which statement about the least common multiple (LCM) of two whole numbers is always true?",
+  "claim.i1.why": "The LCM of 4 and 12 is 12: neither 48 nor larger than both.",
+  "claim.i2": "Which pair shows that the LCM is not always the product?",
+  "claim.i2.why": "The LCM of 6 and 10 is 30, not 60. The other pairs share only the factor 1.",
+  "claim.i3": "What is the greatest common factor (GCF) of 8 and 15?",
+  "claim.i3.why": "1 divides every whole number. 8 and 15 share nothing larger.",
+  "claim.i4": "What is the GCF of 7 and 21?",
+  "claim.i4.why": "7 divides itself and 21. A number can be the GCF itself.",
+  "claim.i5": "How do you get the GCF from these?",
+  "claim.i5.why": "Take only the primes that both numbers have, as often as both have them.",
+  "claim.i6": "How do you get the LCM from these?",
+  "claim.i6.why": "Take each prime as often as the number that has more of it: 60.",
+  "claim.i7": "What is wrong?",
+  "claim.i7.why": "4 × 3 = 12 divides both. The GCF is 12.",
+  "claim.i8": "What do you tell him?",
+  "claim.i8.why": "24 = 3 × 8 = 2 × 12. The product 96 is common, but not the least.",
+  "claim.i9": "What is their LCM?",
+  "claim.i9.why": "GCF times LCM equals the product. So 216 ÷ 6 = 36.",
+  "claim.i10": "Which two numbers can they be?",
+  "claim.i10.why": "10 and 20 share 10, which is more than 5. 5 does not go into 12.",
+  "claim.i11": "Which two numbers can they be?",
+  "claim.i11.why": "4 and 6 meet at 12 already. 24 is the GCF of 48 and 72.",
+  "claim.i12": "What is their GCF?",
+  "claim.i12.why": "A common factor would also divide their difference, which is 1.",
+  "claim.i13": "What do they have in common?",
+  "claim.i13.why": "Every common multiple is a multiple of the least one.",
+  "claim.i14": "What do they have in common?",
+  "claim.i14.why": "Every common factor divides the greatest one.",
+  "claim.i15": "Is there a greatest common multiple of 4 and 6?",
+  "claim.i15.why": "12, 24, 36 and so on never end. That is why we ask for the least.",
+  "claim.i16": "Why does nobody ask for the least common factor?",
+  "claim.i16.why": "1 divides every whole number, so the answer would never tell you anything.",
+  "claim.i17": "What can you say about their GCF?",
+  "claim.i17.why": "2 divides both. It can be more: 8 and 12 share 4.",
+  "claim.i18": "What is their LCM?",
+  "claim.i18.why": "Two different primes share only the factor 1. So the product is the first common multiple.",
+  "claim.i19": "What happens to the GCF?",
+  "claim.i19.why": "The GCF of 18 and 24 is 6. Both numbers got one more factor 2.",
+  "claim.i20": "What went wrong?",
+  "claim.i20.why": "After 5 minutes neither clock rings. They meet at a common multiple: 30.",
+  "claim.i21": "Is that allowed?",
+  "claim.i21.why": "Any common multiple works. The least keeps the numbers small.",
+  "claim.i22": "What is the GCF of 12, 18 and 30?",
+  "claim.i22.why": "6 divides all three, and nothing larger does.",
+  "claim.i23": "What is the LCM of 2, 3 and 4?",
+  "claim.i23.why": "12 is the first number that 2, 3 and 4 all divide.",
+  "claim.i24": "What are the GCF and the LCM of a and b?",
+  "claim.i24.why": "Try 4 and 12: the GCF is 4, the LCM is 12.",
+  "claim.i25": "What do you know about the other number?",
+  "claim.i25.why": "8 has to go into it: 8, 16, 24 and so on.",
+  "claim.i26": "Which number can the other one not be?",
+  "claim.i26.why": "The LCM of 6 and 12 is 12. But 1 and 3 divide 6, so there the LCM stays 6.",
+  "claim.i27": "Is that the simplest form?",
+  "claim.i27.why": "The GCF of 36 and 60 is 12. Dividing by 4 leaves a factor 3 in both.",
+  "claim.i28": "How many cards are there?",
+  "claim.i28.why": "The number is a multiple of 12, the LCM of 4 and 6. Between 30 and 40 that is 36.",
+  "claim.i29": "What is the other one?",
+  "claim.i29.why": "GCF times LCM equals the product: 4 × 24 = 96, and 96 ÷ 8 = 12.",
+  "claim.i30": "Which pair can it be?",
+  "claim.i30.why": "8 = 2 × 2 × 2 and 9 = 3 × 3 share no prime. 6 and 9 share 3, and 7 is prime."
+ }
+}

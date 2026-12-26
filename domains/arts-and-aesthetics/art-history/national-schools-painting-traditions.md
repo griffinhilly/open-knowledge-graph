@@ -25,61 +25,75 @@ status: validated
 # National Schools and Regional Painting Traditions
 
 ## Core Idea
-Art history recognizes distinct schools and traditions associated with regions and nations—Flemish oil painting, Dutch Golden Age realism, Italian Renaissance classicism, Spanish Baroque drama. These schools developed from local materials, climate, patron preferences, political structures, and inherited techniques. National identity in art is partly material (geographical proximity enables influence) and partly constructed (19th-century nationalism retroactively defined artistic 'schools').
+A school in art history is a group of painters with common habits, mostly from one place. Those habits have causes that you can check: teachers, guilds, materials and buyers. Painters, prints and pigments traveled, so hardly any school is pure. Many national names were given centuries later. A school is a useful tool for sorting, not a law of blood.
 
 ## How It's Best Learned
-Compare two paintings of one subject from the same decade in different regions, such as a Flemish and an Italian Annunciation from the mid-1400s. List differences in medium, support, light, space and detail, and tie each one to a cause in materials, patronage or training. Then look at how a major museum labels its galleries and ask which labels the artists themselves would have recognized.
+1. Choose one school, for example Kano in Japan or Delft in Holland.
+2. Look for three causes: who taught, who bought and which materials were used.
+3. Look for one thing that came from outside.
+4. Look up when the name was first used.
+5. Find one painter who does not fit.
+
+If you get stuck, take one painter and list the stops of that life. For each stop, ask what could be learned or sold there.
 
 ## Common Misconceptions
-- A national school expresses a people's innate character. (Regional tendencies grew from materials, patrons, religion and workshop training, which is why they shifted when those conditions changed.)
-- Painters of the past saw themselves as members of a national school. (Most worked within city guilds, workshops and court or church networks; many national labels were applied or hardened later.)
-- Each school developed in isolation from the others. (Artists and works traveled; Italian painters adopted Flemish oil technique, and Northern painters such as Dürer studied Italian perspective.)
+- “A style lies in the blood of a people.” It is learned: El Greco from Crete learned in Venice.
+- “All painters of a school paint alike.” Compare Hals and Vermeer.
+- “The schools are as old as the pictures.” The name Flemish Primitives became popular in 1902.
+- “A national art is free of foreign influence.” The Kano school began with Chinese models.
+- “So schools are nonsense.” They show who learned from whom.
 
 ## Questions
 
 ```yaml
-- question: "Dutch Golden Age painting is characterized by still lifes, domestic interiors, and landscapes rather than religious subjects. Which explanation best accounts for this?"
+- question: "Somebody claims that only people born in Venice can paint with such warm color. Which fact speaks against it most clearly?"
   type: multiple-choice
   options:
-    - "Dutch painters lacked the technical skill for religious subjects, which required Italian training"
-    - "The Dutch Republic's Calvinist culture discouraged religious imagery, and its merchant class wanted paintings of the world they knew"
-    - "The Dutch government banned religious painting by law in the 17th century"
-    - "Religious subjects were monopolized by Italian artists who held patents on iconographic traditions"
+    - "Some people from Venice never painted."
+    - "El Greco came from Crete and learned to do it in Venice."
+    - "Venice lies by the sea, has damp air and many canals between its houses."
+    - "Warm color is popular today."
   answer: 1
-  explanation: "National school characteristics arose from local conditions — religious culture, patron structures, and economic context — not from innate talent or legal restriction. Calvinist theology discouraged devotional imagery in churches, eliminating the main patron for religious art. The emergent Dutch merchant class, newly wealthy and secular, created demand for paintings of their homes, goods, and landscapes. Material subject matter followed patron demand, which followed religious and economic conditions."
+  explanation: "A newcomer learned it, so birth is not the cause. The other facts say nothing about who can learn it."
 
-- question: "The systematic organization of painting by 'national school' in museums intensified primarily during which period?"
+- question: "Which of these is a cause that worked at the time, and not a label put on later?"
   type: multiple-choice
   options:
-    - "The Renaissance, when Italian artists first began distinguishing their work from Northern European traditions"
-    - "The 19th century, when nationalism and newly unified nations sought to claim artistic traditions as expressions of national character"
-    - "The Medieval period, when guild systems organized painters strictly by city of origin"
-    - "The 20th century, following the establishment of UNESCO's cultural heritage classifications"
-  answer: 1
-  explanation: "Grouping painters by school is older (Christian von Mechel hung the Vienna Belvedere gallery by school in the 1780s), but the national framing of those schools intensified with 19th-century nationalism. Giorgio Vasari had promoted Florentine art as supreme in the 16th century, but the systematic museum classification of paintings by nation intensified when newly unified countries looked backward to claim artistic tradition as evidence of national identity. The categories we use today reflect that 19th-century ideological project as much as they reflect actual historical conditions."
+    - "A gallery hangs its pictures nation by nation."
+    - "A show of 1902 names them the Flemish Primitives."
+    - "A stamp calls a painter our great national painter."
+    - "A guild makes each painter train with a local master."
+  answer: 3
+  explanation: "The rule shaped how pupils learned. The other three sort or honor painters long after their death."
 
-- question: "The concept of distinct 'national schools' in painting accurately describes conscious, self-organized artistic movements that painters at the time understood themselves to be part of."
-  type: true-false
-  answer: false
-  explanation: "National school categories are partly constructed — retroactively imposed by 19th-century nationalism and museum organization. Artists in 17th-century Holland did not think of themselves as members of the 'Dutch national school'; they worked within workshop traditions, patron systems, and local guilds. The category 'Dutch school' was largely assigned to them later. Real material differences existed, but the national framing reflects modern ideology as much as historical reality."
-
-- question: "Real material and cultural differences between regional painting traditions existed, even though the categorical labels we apply to those traditions also carry ideological weight from 19th-century nationalism."
+- question: "The Kano school in Japan began by learning from Chinese ink paintings."
   type: true-false
   answer: true
-  explanation: "Both things are true simultaneously. Flemish painters genuinely developed distinctive oil techniques suited to their materials and climate. Italian painters genuinely favored fresco for architectural reasons. Spanish painters genuinely maintained intense religious subjects tied to Catholic patronage. These differences were real. But framing them as expressions of 'national character' and organizing museums by nation-state imposed a modern political lens onto pre-national societies."
+  explanation: "A school that now stands for Japanese painting grew out of a contact. Then training within the workshop kept its habits for over 300 years."
 
-- question: "Why is it important to understand that 'national school' categories are partly constructed rather than purely descriptive, when using them to study art history?"
+- question: "Because the borders between schools are blurred, the word school is of no use."
+  type: true-false
+  answer: false
+  explanation: "The word helps you see who learned from whom and who bought. You only have to ask who drew the border, and when."
+
+- question: "Dutch painters of the 17th century made many small pictures of daily life. Give one cause that can be checked, and say why “that is how the Dutch are” explains nothing."
   type: short-answer
-  answer: "Knowing the categories are partly constructed prevents you from treating national labels as natural containers that explain artistic differences rather than as organizational tools that themselves require explanation. If you assume 'Flemish art' is a natural category, you might misattribute regional characteristics to innate national traits rather than to specific material conditions, patron structures, and workshop networks. It also alerts you to the internal diversity that national labels flatten — 'Italian painting' covers Venice, Florence, and Rome, dramatically different traditions that the label papers over. The categories are useful starting points for comparison, not endpoints for explanation."
-  explanation: "This is a broader methodological principle in art history: the organizational tools we inherit (periodization, national schools, movements) shape what we see. Being aware of how those tools were constructed — and by whom, and for what purposes — makes you a more critical reader of art history."
+  answer: "Households bought pictures for their rooms, while churches ordered hardly any. “That is how they are” names no cause and cannot be tested."
+  explanation: "Buyers, guilds and churches have left records. A national nature has not."
 ```
 
 ## Explainer
 
-If you have studied art historical periodization, you know that art history is typically organized by era — Renaissance, Baroque, Modern. But within any given period, artists in different regions were doing dramatically different things. While Italian painters in the 1430s pursued mathematical perspective and idealized human forms, Flemish painters like Jan van Eyck were developing oil painting techniques to capture the texture of fur, the sheen of metal, and the play of light through glass. These regional differences were not accidental — they grew from distinct **national schools**, each shaped by local materials, patron demands, religious culture, and inherited workshop traditions.
+Which country do pizza, noodles and tomatoes belong to? The same kind of question comes up with painters.
 
-A **national school** is a cluster of artists in a geographic region who share techniques, subjects, and aesthetic values passed down through master-apprentice relationships. The Dutch Golden Age school, for example, developed its characteristic realism — still lifes, domestic interiors, landscapes — partly because the Dutch Republic's Calvinist culture discouraged religious imagery, and its merchant class wanted paintings of the world they knew. The Spanish school, by contrast, maintained intense religious subjects long after other regions had diversified, reflecting the Catholic Church's dominance as patron. These were not rigid boundaries — artists traveled, married across borders, and borrowed freely — but the local conditions created recognizable tendencies that art historians use to organize and compare artistic production.
+In art history, a school is a group of painters with common habits, mostly from one place. It is a tool for sorting.
 
-Understanding that **national schools are partly constructed categories** is just as important as understanding what they describe. Grouping painters by school is older (Christian von Mechel hung the Vienna Belvedere gallery by school in the 1780s), but the idea of an "Italian school" or "French school" as an expression of national character owes much to 19th-century nationalism, when newly unified nations looked backward to claim artistic traditions. Giorgio Vasari's *Lives of the Artists* (1550) already promoted Florentine art as supreme, but the systematic classification of painting by nation intensified when museums organized their galleries by country of origin — a practice that persists today. This means the categories we use are both genuinely useful (real material and cultural differences existed) and ideologically loaded (they flatten internal diversity and project modern national identities onto pre-national societies).
+You can meet three kinds of sentences about a school. A local cause is something on the spot, such as a guild, a club of craftspeople, that trains all painters. A contact is something that travels, such as a master who arrives from abroad. A later label is a name given afterward, as when a show of 1902 named some painters.
 
-The most productive way to use national school categories is as a starting point for comparison, not as fixed containers. Asking why Flemish painters favored oil on panel while Italian painters favored fresco on wet plaster leads to insights about climate, available materials, and architectural traditions. Asking why both traditions eventually converged — as Italian painters adopted Flemish oil techniques and Flemish painters adopted Italian perspective — reveals how cultural exchange through trade routes and diplomatic gifts dissolved regional boundaries even as art historians were busy constructing them.
+Follow one painter, El Greco. First, a local cause: on Crete he learns to paint icons, holy pictures, on a gold ground. Second, a contact: he goes to Venice and sees glowing color and loose strokes, then moves on to Rome. Third, from 1577 he lives in Toledo, where churches order large altars. Fourth, a later label: he is called a Spanish painter, and Greece claims him as well. Fifth, what would be fair on the wall? “Born on Crete, trained there and in Venice, painted in Toledo.”
+
+Who made the labels? Vasari, a writer, cheered for Florence in 1550. In Vienna around 1780, a gallery hung pictures by schools. In the 1800s young nations looked for great ancestors. The painter van Eyck was called German, Flemish and Belgian.
+
+There were schools elsewhere too. The Kano school in Japan lasted over 300 years through training and adoption, with Chinese models at the start. Nihonga is a word of the 1880s for Japanese painting. The Bengal School in India turned against British taste, using Mughal and Japanese models. Mexico had its great wall paintings.
+
+Schools are like a map. A map is useful, but somebody drew it, and it is not the land.

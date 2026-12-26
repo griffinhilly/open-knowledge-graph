@@ -1,0 +1,825 @@
+{
+ "topic": "paint-product-selection-by-application",
+ "learner": "self",
+ "understand": {
+  "ask": "four questions: inside or outside, what surface, how much wear, what lies below",
+  "sheen": "more sheen: easier to wipe, and it shows more flaws",
+  "primer": "primer seals bare, patched or stained places and grips on gloss",
+  "label": "the label and its data sheet decide, not the price or the picture",
+  "old": "before any new paint: how old is the paint below?",
+  "sum": "area times coats, divided by what a gallon covers"
+ },
+ "can": {
+  "product": {
+   "claim": "recognize",
+   "does": "names the product that a surface needs"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "checks a choice of paint against a label and gives the reason"
+  },
+  "price": {
+   "claim": "produce",
+   "does": "works out a price for one unit"
+  },
+  "order": {
+   "claim": "transfer",
+   "does": "writes an order for a room, with product, sheen, primer and amount"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-product",
+   "can": "product",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "prod",
+    "groups": {
+     "a": "a primer first",
+     "b": "flat indoor paint",
+     "c": "washable indoor paint with some sheen",
+     "d": "outdoor paint"
+    },
+    "items": [
+     {
+      "t": "New drywall that has never been painted.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "A clean brown ring on a ceiling. The leak was mended a month ago.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A shiny, sound kitchen door that paint slides off.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Ten patches of bare filler on a satin wall.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A black wall that is to become pale yellow.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A bare pine shelf with dark knots.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A wall with old smoke stains, washed and dry.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Bare plaster in a new room, fully dry.",
+      "g": "a",
+      "e": {
+       "b": "jumps-to-the-end",
+       "c": "jumps-to-the-end",
+       "d": "jumps-to-the-end"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A smooth bedroom ceiling, primed yesterday and dry.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The sound, painted wall of a guest room, full of small old dents.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The living room ceiling with sunlight running along it.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A formal room that is used twice a year. Its walls are a bit bumpy.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The upper wall above a high shelf in a dry study.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A slightly wavy, painted ceiling over the stairs.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "A quiet reading room with sound, painted walls. The owner hates shine.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The ceiling of a dry closet, already primed.",
+      "g": "b",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "The bathroom walls, painted before and sound, wiped each week.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The hall at the height of schoolbags and hands.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Indoor trim around a door that is grabbed all day, already primed.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The wall behind the kitchen table, already painted.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A windowsill indoors where flowerpots stand.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The baseboards along a hall that is mopped.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The playroom wall below the height of a doorknob.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A primed cupboard door in the kitchen.",
+      "g": "c",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "d": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A garden gate, already primed.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "The front of a wooden shed, primed last week.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A window frame on its weather side, primed.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A mailbox post at the street, primed.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The ceiling of an open porch with a sound old coat.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A birdhouse roof, primed, that is to hang in a tree.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     },
+     {
+      "t": "The boards of a raised porch wall, primed and dry.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w31"
+     },
+     {
+      "t": "A fence with a sound coat that has lost its color.",
+      "g": "d",
+      "e": {
+       "a": "mixes-up-near-ones",
+       "b": "mixes-up-near-ones",
+       "c": "mixes-up-near-ones"
+      },
+      "w": "w32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-the-label",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "can",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Left over: half a can of indoor paint. The shed needs a coat.",
+      "a": "It fades, cracks or grows mildew early",
+      "no": {
+       "It gets harder with each rain": "old-rule",
+       "It turns into primer": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Left over: outdoor paint. The bedroom needs a coat.",
+      "a": "It may give off more vapor in a room",
+      "no": {
+       "It is too bright for a room where people sleep": "goes-by-the-look",
+       "It dries only in rain": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A wall is full of small dents. The owner wants high gloss.",
+      "a": "Show each dent",
+      "no": {
+       "Fill the dents": "old-rule",
+       "Hide the dents in its shine": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Paint A: 60 dollars, covers in 2 coats. Paint B: 35 dollars, needs 4. One gallon does one coat here.",
+      "a": "A, at 120 dollars",
+      "no": {
+       "B, at 35 dollars": "goes-by-price",
+       "Both cost the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "A room has 420 square feet of wall. Two coats. A gallon covers 350.",
+      "a": "3",
+      "no": {
+       "2": "wrong-number",
+       "1": "wrong-number"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Room: 14 by 11 feet, 8 feet high.",
+      "a": "400 square feet",
+      "no": {
+       "1,232 square feet": "wrong-number",
+       "154 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "400 square feet of wall. One door of 20 and two windows of 15 square feet each are not painted.",
+      "a": "350 square feet",
+      "no": {
+       "365 square feet": "wrong-number",
+       "380 square feet": "wrong-number"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Premium paint needs no primer on fresh filler.”",
+      "a": "Dull spots over the filler",
+      "no": {
+       "A stronger wall": "more-is-better",
+       "A smoother filler than before": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Paint with the words “low VOC”.",
+      "a": "Less vapor, still air it",
+      "no": {
+       "No need to open a window": "old-rule",
+       "It may be eaten": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The label says “dries in 1 hour”.",
+      "a": "That the next coat may go on",
+      "no": {
+       "That paint gets dry when water leaves it": "does-not-know-it-yet",
+       "That it is wet at first": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Oil-based paint for the trim, or a water-based enamel.",
+      "a": "Less vapor, brushes wash in water",
+      "no": {
+       "It needs no drying": "does-not-know-it-yet",
+       "It works on dirty wood": "old-rule"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "You find a can without a label in the shed.",
+      "a": "Leave it shut and tell a grown-up",
+      "no": {
+       "Open it and smell": "stays-in-danger",
+       "Try it on a stone behind the shed": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A bathroom ceiling has black specks. Someone buys “bathroom paint”.",
+      "a": "Remove the mold and the damp",
+      "no": {
+       "Cover the white": "goes-by-the-look",
+       "Dry": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The store clerk asks: “What is on the wall now?” The customer shrugs.",
+      "a": "It decides about primer and grip",
+      "no": {
+       "It decides about the price of brushes": "goes-by-price",
+       "It is small talk": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Flat paint in a hall with three children.",
+      "a": "Marks that cannot be wiped off",
+      "no": {
+       "A strong shine": "mixes-up-near-ones",
+       "Drops of old paint on the floor": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The sample card is one inch wide. The wall is 15 feet.",
+      "a": "A large test sheet, moved around the room",
+      "no": {
+       "A smaller card": "goes-by-the-look",
+       "A photo of the card": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Two cans, same name: “eggshell”. One brand shines more.",
+      "a": "Sheen names are no fixed measure",
+      "no": {
+       "One can is spoiled": "jumps-to-the-end",
+       "Eggshell means the color of eggs": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The wall was painted in 1965. The new paint is safe and modern.",
+      "a": "The old paint, if it is sanded",
+      "no": {
+       "The new brush": "does-not-know-it-yet",
+       "The color white": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A quart covers 100 square feet and costs 20 dollars. A gallon covers 400 and costs 50.",
+      "a": "The gallon",
+      "no": {
+       "The quart": "goes-by-price",
+       "Both the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The job needs 90 square feet once.",
+      "a": "One quart",
+      "no": {
+       "One gallon": "more-is-better",
+       "Four quarts": "more-is-better"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A metal railing outside has rust.",
+      "a": "Metal and rust",
+      "no": {
+       "Bathrooms": "mixes-up-near-ones",
+       "Ceilings": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“The most expensive paint is the best for each job.”",
+      "a": "Top gloss on a bumpy ceiling",
+      "no": {
+       "Cheap paint that peels after a year": "goes-by-price",
+       "A gift from a friend": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Primer covers 250 square feet a gallon, the paint 400. The wall is 500 square feet, one coat of each.",
+      "a": "2 of primer, 2 of paint",
+      "no": {
+       "1 of primer, 1 of paint": "wrong-number",
+       "2 of primer, 1 of paint": "wrong-number"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Leftover paint thinner and oil paint, half a can each.",
+      "a": "To the town's collection for harmful waste",
+      "no": {
+       "Down the drain with much water": "stays-in-danger",
+       "Into the yard behind the shed": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "price-for-one",
+   "can": "price",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "ratioOf",
+   "items": 8,
+   "params": {
+    "forms": [
+     "price"
+    ]
+   }
+  },
+  {
+   "id": "write-the-order",
+   "can": "order",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a bathroom from 2010, 6 by 8 feet, 8 feet high; one door of 20 square feet; walls sound and pale; two coats; a gallon covers 350",
+      "k": "28 feet around, times 8 is 224, minus 20 is 204. Two coats are 408: 2 gallons, or 1 gallon and 1 quart, since a quart covers about 87. Satin. No primer on a sound wall"
+     },
+     {
+      "r": "a new room from 2025, bare drywall, 9 by 12 feet, 8 feet high; one door of 20, one window of 15 square feet; primer covers 250, paint 350, two coats of paint",
+      "k": "42 times 8 is 336, minus 35 is 301. Primer: 301 divided by 250 is 1.2: 2 gallons. Paint: 602 divided by 350 is 1.7: 2 gallons. Eggshell or satin"
+     },
+     {
+      "r": "a bedroom ceiling from 2005, 11 by 13 feet, clean brown stain, leak mended and dry; one coat of flat paint; a gallon covers 350",
+      "k": "143 square feet. A stain-blocking primer on the stain, then flat ceiling paint: 143 by 350 is 0.4, so 2 quarts of 87 square feet each hold 174"
+     },
+     {
+      "r": "a hall from 1968, 4 by 15 feet, 8 feet high, paint is flaking; two coats; a gallon covers 400",
+      "k": "stop before the order: a lead test comes first. The sum for later: 38 times 8 is 304, two coats are 608: 2 gallons, washable"
+     }
+    ]
+   },
+   "materials": "paper and pencil, a calculator; if you like, the website of a paint maker for a real label",
+   "setup": "the job: {r}",
+   "ask": "answer four questions: inside or outside? what surface? how much wear? what lies below? | choose product, sheen and primer, each with a reason | work out the area, the coats and the cans; doors and windows are taken away | compare: {k} | write the order so that a clerk who has never seen the room can fill it",
+   "watch": [
+    {
+     "see": "If you worked out the floor",
+     "means": "Walls are the distance around times the height.",
+     "next": "Draw the room unfolded: four walls in a row."
+    },
+    {
+     "see": "If the coats are missing",
+     "means": "One can may be only half of what you need.",
+     "next": "Multiply the area by the number of coats."
+    },
+    {
+     "see": "If your sheen is the same in each job",
+     "means": "It may fit, but give the reason.",
+     "next": "Ask who touches the surface and how often it is wiped."
+    },
+    {
+     "see": "If you ordered for a wall with flaking old paint",
+     "means": "The age of the paint comes before the color.",
+     "next": "Write “lead test” on top."
+    }
+   ],
+   "safety": "paper only: no can is opened, no wall is scraped or tested by you | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up."
+  }
+ ],
+ "left_out": {
+  "brush, roller and strokes": "paint-brush-and-roller-techniques",
+  "washing and filling": "interior-surface-preparation-and-painting",
+  "decks and fences": "deck-and-fence-stain-and-sealant"
+ },
+ "lines": {
+  "prod": "The old paint is known to be new enough and safe. Which product does this job ask for first?",
+  "prod.a": "the surface below has to be sealed or gripped",
+  "prod.b": "a dull film that hides flaws, for places that are hardly touched",
+  "prod.c": "a tighter film that stands wiping and steam",
+  "prod.d": "a film made for sun, rain and frost",
+  "prod.w1": "board and filler drink paint in different ways",
+  "prod.w2": "the stain would come through ordinary paint",
+  "prod.w3": "gloss needs a coat that grips",
+  "prod.w4": "the patches would dry dull",
+  "prod.w5": "the dark color would shine through many coats",
+  "prod.w6": "resin would stain the paint",
+  "prod.w7": "yellow marks come through ordinary paint",
+  "prod.w8": "the thirsty surface has to be sealed",
+  "prod.w9": "nobody touches it, and dull paint hides small waves",
+  "prod.w10": "a dull film shows them least",
+  "prod.w11": "shine would show every ridge",
+  "prod.w12": "there is no wear, and the bumps should not show",
+  "prod.w13": "no hands reach it",
+  "prod.w14": "dull paint sends light in all directions",
+  "prod.w15": "wear is low, and the look decides",
+  "prod.w16": "it is never wiped",
+  "prod.w17": "the film must stand steam and wiping",
+  "prod.w18": "marks have to come off",
+  "prod.w19": "fingers leave grease that must be washed off",
+  "prod.w20": "sauce splashes need wiping",
+  "prod.w21": "water drops are wiped off again and again",
+  "prod.w22": "the mop hits them",
+  "prod.w23": "crayons and hands meet it daily",
+  "prod.w24": "steam and fingers call for a tight film",
+  "prod.w25": "sun and rain work on it all year",
+  "prod.w26": "the film must move with the wood",
+  "prod.w27": "rain hits it directly",
+  "prod.w28": "road splash and sunlight reach it",
+  "prod.w29": "fog and frost reach it, though the rain does not",
+  "prod.w30": "it stands in the weather; the inside stays bare",
+  "prod.w31": "frost and sun make them swell and shrink",
+  "prod.w32": "only a film for the weather will last there",
+  "can.i1": "What will happen to it outside?",
+  "can.i1.why": "it holds less protection against sun and mildew",
+  "can.i2": "Why not?",
+  "can.i2.why": "it holds substances against mildew that nobody needs to breathe",
+  "can.i3": "What will the gloss do?",
+  "can.i3.why": "a mirror-like film makes every hollow visible",
+  "can.i4": "Which is cheaper for the wall?",
+  "can.i4.why": "2 times 60 is 120, 4 times 35 is 140",
+  "can.i5": "How many gallons, rounded up?",
+  "can.i5.why": "840 divided by 350 is 2.4",
+  "can.i6": "How large are all four walls together, doors included?",
+  "can.i6.why": "50 feet around, times 8",
+  "can.i7": "What is left?",
+  "can.i7.why": "20 and 30 are 50, and 400 minus 50 is 350",
+  "can.i8": "What will you probably see?",
+  "can.i8.why": "filler drinks the liquid from any paint; unless the label is tested for it, prime",
+  "can.i9": "What does that mean for the room?",
+  "can.i9.why": "VOC are vapors from the paint; low is not zero, and color added in the store can raise it",
+  "can.i10": "What does it not say?",
+  "can.i10.why": "look for “recoat after”, that is another time",
+  "can.i11": "What speaks for the water-based one?",
+  "can.i11.why": "today's water-based enamels also dry hard",
+  "can.i12": "What do you do?",
+  "can.i12.why": "nobody knows what is in it or how old it is",
+  "can.i13": "What does the paint not do?",
+  "can.i13.why": "mold is cleaned off and the damp stopped first. You stay away",
+  "can.i14": "Why does the clerk need to know?",
+  "can.i14.why": "paint on gloss, on bare board and on old oil paint behaves differently",
+  "can.i15": "What will annoy them after a month?",
+  "can.i15.why": "scrubbing leaves shiny spots on flat paint",
+  "can.i16": "What helps to judge the color?",
+  "can.i16.why": "light and neighbors change a color; a painted sheet of cardboard shows it without touching the wall",
+  "can.i17": "What does this show?",
+  "can.i17.why": "makers draw the lines in different places",
+  "can.i18": "What can still be harmful?",
+  "can.i18.why": "old layers may hold lead; test before anybody sands or scrapes",
+  "can.i19": "Which costs less per square foot?",
+  "can.i19.why": "20 dollars divided by 100 is 20 cents. 50 dollars divided by 400 is 12.5 cents",
+  "can.i20": "Which size do you order?",
+  "can.i20.why": "a quart covers about 90 to 100; leftovers have to be stored and brought to a collection",
+  "can.i21": "What does the label have to name?",
+  "can.i21.why": "there are primers and paints made for that",
+  "can.i22": "Which case breaks this?",
+  "can.i22.why": "a good product in the wrong place is a bad choice",
+  "can.i23": "What do you order?",
+  "can.i23.why": "500 divided by 250 is 2 gallons of primer. 500 divided by 400 is 1.25, so 2 of paint",
+  "can.i24": "Where does it go?",
+  "can.i24.why": "both can burn and poison water. A grown-up takes them there"
+ },
+ "sources": [
+  "https://www.behr.com/consumer/how-to/interior/how-to-choose-an-interior-sheen/ (search hit, not opened)",
+  "https://www.sherwin-williams.com/en-us/project-center/paint-sheen-guide.html (summary only: more sheen shows more flaws)",
+  "https://www.thisoldhouse.com/painting/21015154/how-much-paint-do-i-need (summary only: 350 to 400 square feet a gallon, 20 a door, 15 a window)",
+  "https://www.bobvila.com/articles/can-you-use-exterior-paint-inside/ (summary only)",
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened)",
+  "from memory, please check: tint can raise VOC; prices are made up",
+  "https://www.sherwin-williams.com/en-us/project-center/paint-sheen-guide.html (opened by the first checker: satin or semi-gloss for baths, flat for ceilings, satin for busy halls)"
+ ]
+}

@@ -22,44 +22,76 @@ status: validated
 # The Formal Engineering Design Cycle
 
 ## Core Idea
-The formal engineering design cycle expands the basic Ask-Imagine-Plan-Create-Improve process into a rigorous, multi-stage framework used by professional engineers. It includes problem definition, research, requirement specification, concept generation, analysis, detailed design, prototyping, testing, and evaluation. Each stage produces specific deliverables -- documents, calculations, or models -- that inform the next stage. The cycle is iterative: test results feed back into earlier stages, and the process repeats until the design meets all requirements within the given constraints.
+Engineers do not simply build and hope. They work in stages, and each stage leaves something written. They say the problem, list what the thing must do, compare ideas, build a trial piece and test it. The test result shows where to go back to, which is why it is called a cycle. The stages have different names in different books.
 
 ## How It's Best Learned
-Compare the informal "build and see what happens" approach with the formal cycle by giving students the same design challenge twice -- once with no structure, once following the formal cycle. Document each stage's output (problem statement, requirements list, concept sketches, test results). Discuss real engineering projects where skipping stages caused costly failures. Use flowcharts to visualize the cycle and its feedback loops.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Take a small task, such as a stand that holds a book open.
+2. Write the problem in one sentence: who cannot do what?
+3. Write five requirements, each with a number or a clear yes or no. Mark musts and wishes.
+4. Sketch three ideas. Give points and multiply by the weights, but drop what fails a must.
+5. Build a trial piece from paper. Test it against the list, each time in the same way.
+6. Write which stage the result sends you back to, and go around once more.
+
+If you are stuck, read your list as a stranger. Could you test it?
 
 ## Common Misconceptions
-- The formal design cycle is just a longer version of the basic design process. (It adds rigor -- formal documentation, quantitative analysis, and structured decision-making at each stage. It is not just more steps but a fundamentally more disciplined approach.)
-- Following the cycle guarantees a perfect design. (The cycle improves designs systematically, but real-world constraints like budget, time, and incomplete information mean trade-offs are always necessary.)
-- Professional engineers always follow the cycle in strict order. (Experienced engineers sometimes work on multiple stages simultaneously or revisit earlier stages based on new information. The cycle is a guide, not a rigid script.)
-- The design cycle ends when you build the product. (Testing, evaluation, and iteration continue after building. Many products go through dozens of design cycles before reaching their final form.)
+- “A requirement can say: strong and handy.” Nobody can test that. Name a load, a time and a user.
+- “The idea with most points wins.” Only if it meets every must.
+- “A failed test means a bad drawing.” The cause may lie in the test, the list or the problem itself.
+- “The stages are done once, in order.” People go back, skip ahead and work side by side.
+- “Following the stages makes a perfect design.” There are limits of time, money and knowledge. The stages make mistakes easier to find.
 
 ## Questions
 
 ```yaml
-- question: "What is the main difference between the basic design process and the formal engineering design cycle?"
+- question: "Which line says what the stool must do, so that two people could test it and agree?"
   type: multiple-choice
-  options: ["The formal cycle has more steps", "The formal cycle requires documentation, analysis, and quantitative evaluation at each stage", "The formal cycle does not allow going back to earlier steps", "The formal cycle is only used for large projects"]
+  options:
+    - "The stool should be very stable"
+    - "The stool carries 150 kilograms"
+    - "The stool should be made of beech"
+    - "The stool should please children"
   answer: 1
-  explanation: "The formal cycle adds rigor through documentation, quantitative analysis, and structured decision-making. It is not just about having more steps but about producing specific deliverables and making evidence-based decisions at each stage."
+  explanation: "A load can be tested. Stable and please are vague. Beech is a way of building it, not something it must do."
 
-- question: "The formal engineering design cycle is a linear process where each stage is completed once before moving to the next."
+- question: "Idea A has the most points but does not fit through the door, which was a must. A should still be chosen, because the points decide."
   type: true-false
   answer: false
-  explanation: "The formal design cycle is iterative. Test results and analysis often reveal issues that require revisiting earlier stages. Feedback loops are a fundamental feature, not a sign of failure."
+  explanation: "A must has to be met. Points are used only to compare the ideas that are left."
 
-- question: "Why do engineers write formal requirements before generating design concepts?"
+- question: "A lamp passes every test on the list, yet the users cannot switch it on with gloves. To which stage do you go back, and why?"
   type: short-answer
-  answer: "Requirements define what the design must achieve, providing objective criteria to evaluate and compare different concepts. Without clear requirements, there is no way to determine which concept is best."
-  explanation: "Requirements serve as the measuring stick for all design decisions. They prevent subjective preferences from driving choices and ensure the final design actually solves the original problem within its constraints."
+  answer: "To the requirements. Gloves were not on the list, so the tests could not find the trouble. Add a line, for example: can be switched on with work gloves in 3 seconds."
+  explanation: "The lamp did what the list asked. The list was not complete. Talking with users earlier could have shown it."
 ```
 
 ## Explainer
-In the Design & Build course, you learned the basic engineering design process: Ask, Imagine, Plan, Create, Improve. That process captures the essential spirit of engineering -- identify a problem, brainstorm solutions, build something, and make it better. But professional engineers working on bridges, aircraft, medical devices, or power plants need something more rigorous. They follow a **formal engineering design cycle** that adds structure, documentation, and quantitative analysis to each stage.
+Many people work on one thing. Each has to know what was decided and why. So engineers work in stages, and each stage leaves something written.
 
-The formal cycle typically includes these stages: **problem definition** (what exactly are we solving?), **research** (what solutions already exist? what science applies?), **requirements specification** (what must the design do, quantitatively?), **concept generation** (brainstorm multiple approaches), **concept evaluation** (analyze and compare using the requirements), **detailed design** (engineering drawings, calculations, material selections), **prototyping** (build a test version), **testing** (measure performance against requirements), and **evaluation** (does it meet the requirements? what needs to change?).
+- Say the problem: one problem sentence.
+- Set the requirements: a list of what the thing must do.
+- Collect ideas: sketches.
+- Choose: a table.
+- Work out the details: a drawing with measures and units.
+- Try it: a trial piece, called a prototype.
+- Test it: test notes.
 
-The critical difference from the basic process is that each stage produces **specific deliverables**. Problem definition produces a formal problem statement. Requirements specification produces a numbered list of measurable criteria ("must support 500 kg," "must cost less than $200," "must operate between -20C and 50C"). Concept evaluation produces a decision matrix comparing options against those criteria. This paper trail means every design decision can be traced back to a reason.
+Books name and count the stages differently.
 
-The cycle is **iterative** by design. When testing reveals that a bridge deflects too much under load, engineers do not simply add more material and hope for the best. They trace the failure back through the cycle -- was the requirement realistic? Was the analysis correct? Was the material choice appropriate? -- and make targeted corrections. A commercial aircraft might go through hundreds of design-test-redesign cycles before certification.
+Now follow one project from start to end: a stand that holds a book open at the table. The problem is that the reader needs both hands to eat.
 
-This formal structure might seem like overhead, but it actually saves enormous time and money. Catching a problem in the requirements stage costs almost nothing to fix. Catching it after you have built a full-scale prototype can cost millions. The formal cycle front-loads thinking so that building happens with confidence rather than guesswork.
+The list has four lines. It holds a book of 1 kilogram open (must). It folds flat to 3 centimeters (must). It costs under 5 dollars (wish). You can set it up in 10 seconds (wish).
+
+There are three ideas: a wire stand, a wooden block with a groove and folding cardboard. The block is the most stable. But it cannot fold flat, so it fails a must and is out. The wire stand is chosen.
+
+In the test, the stand holds the book, but the pages turn over by themselves. Go back to the requirements. “Pages stay open” was never written down. Add the line, add a clip and test again.
+
+A failed test is a result: it says where to go back.
+
+Units matter too. In 1999, NASA lost the Mars Climate Orbiter. One team had used English units and another metric ones. So the same number meant two different things.
+
+No way of working makes perfect things. But the stages make mistakes easier to see, and usually earlier.
+
+You can try the stages on a small task of your own. Write the problem in one sentence first. Then write what the thing must do, so that somebody else could test it. Sketch your ideas before you build. Test each time in the same way, and write the results down. When a test fails, ask which paper was wrong. Then go back to that stage.

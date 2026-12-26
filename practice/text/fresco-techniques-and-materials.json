@@ -1,0 +1,213 @@
+{
+ "title": "Fresco painting",
+ "intro": "You are learning how painters painted into wet walls, and what a wall can still tell you about their work.",
+ "errors": {
+  "starts-at-the-end": {
+   "means": "You may be thinking back from the finished picture.",
+   "next": "Ask: what must be there before the next thing can happen?"
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps, but not yet what each one needs.",
+   "next": "Ask which of the two would be impossible without the other."
+  },
+  "wet": {
+   "means": "You may be calling every wall painting a fresco.",
+   "next": "Ask: what holds the color, the wall or a glue?"
+  },
+  "dry": {
+   "means": "You may have overlooked that the plaster was fresh.",
+   "next": "Ask: how old was the plaster, a few hours or many days?"
+  },
+  "none": {
+   "means": "You may think that only the wet way counts.",
+   "next": "Ask: is there plaster under the paint?"
+  },
+  "layer": {
+   "means": "You may be reading the picture and not the plaster.",
+   "next": "Ask which patch lies over the edge of the other."
+  },
+  "glue": {
+   "means": "You may think that paint simply sits on a wall.",
+   "next": "Say where the grains of color are: in the wall or on it?"
+  },
+  "fragile": {
+   "means": "You may have heard that frescoes last for ever, or never.",
+   "next": "Ask what harms this wall: water, salt, movement or people?"
+  },
+  "number": {
+   "means": "You may have added where you needed to multiply.",
+   "next": "Write down what one day gives."
+  }
+ },
+ "tasks": {
+  "what-comes-before-what": {
+   "title": "What comes first?",
+   "about": "This checks that you can put the steps of the work in order."
+  },
+  "wet-dry-or-neither": {
+   "title": "Wet, dry or neither?",
+   "about": "This checks that you can tell painting on wet plaster from other kinds."
+  },
+  "the-plaster-tells": {
+   "title": "The plaster tells",
+   "about": "This checks that you can read the clues a wall keeps."
+  },
+  "days-of-a-wall": {
+   "title": "Days of a wall",
+   "materials": "Paper, a pencil and one colored pencil",
+   "setup": "Your wall on paper: {p}",
+   "say": "Sketch the scene simply, as large as the page. One day gives about 8 hours. Guess the hours for each part: faces and hands are slow, sky and floor are fast. Draw the seams of the day pieces in color, along outlines. Number the pieces in the order of work, from the top down. Think: {s}\nSplit any piece that needs more than 8 hours. Ask a partner, or look again tomorrow: where would a seam show badly?",
+   "watch": [
+    {
+     "see": "If all your pieces have the same size:",
+     "means": "That would fit tiles, not work.",
+     "next": "Make the piece with the face smaller."
+    },
+    {
+     "see": "If a seam runs through a face:",
+     "means": "It would show for ever.",
+     "next": "Move it to the line of the hair or the collar."
+    },
+    {
+     "see": "If piece one is at the bottom:",
+     "means": "Plaster and paint would drip on it.",
+     "next": "Begin at the top."
+    },
+    {
+     "see": "If you want to try it with real plaster:",
+     "means": "Lime burns skin and eyes, and plaster of Paris gets hot.",
+     "next": "Stay with paper; look for a film of a trained painter at work."
+    }
+   ],
+   "safety": "Use paper only: no lime, no plaster and no color powder. Lime burns skin and eyes."
+  },
+  "damp-paper-dry-paper": {
+   "title": "Damp paper, dry paper",
+   "materials": "Two pieces of thick paper, a sponge with cold water, washable watercolor with the AP seal and no warning on the label, a brush, old newspaper",
+   "setup": "Paint the same thing on a damp sheet and on a dry sheet: {m}",
+   "say": "Guess first what will differ. Wipe one sheet with the wet sponge and paint at once. Paint the same on the dry sheet. Answer: {q}\nWait ten minutes, then rub a corner of each with a damp finger. Say what this shows about wet and dry work. Then say what it does not show: paper has no lime, so nothing turns to stone here.",
+   "watch": [
+    {
+     "see": "If you say that you have made a fresco:",
+     "means": "The paper only drinks water.",
+     "next": "Name the missing part: lime that hardens round the color."
+    },
+    {
+     "see": "If both sheets look alike:",
+     "means": "The damp sheet was already dry again.",
+     "next": "Use more water and paint faster."
+    },
+    {
+     "see": "If the color comes off both sheets:",
+     "means": "Washable paint does that.",
+     "next": "Say why a dry wall needs a glue."
+    }
+   ],
+   "safety": "Use washable paint only, and do not eat it. Cover the table. Wipe up drops on the floor."
+  }
+ },
+ "lines": {
+  "wall": "A fresco with a drawing on the wall: what comes first, next and last? Tap them in order. Then tap the check mark.",
+  "wall.why": "Rough plaster, dry wall, red drawing, a thin fresh patch, paint, and last the blue on the dry wall.",
+  "paper": "A fresco with a drawing on paper: what comes first, next and last? Tap them in order. Then tap the check mark.",
+  "paper.why": "The holes must be there before soot can fall through, and the dots before the brush can follow.",
+  "lime": "How a stone becomes a wall: what comes first, next and last? Tap them in order. Then tap the check mark.",
+  "lime.why": "Heat drives a gas out of the stone, water makes a paste, and the air gives the gas back.",
+  "save": "How a museum treats a damp fresco: what comes first, next and last? Tap them in order. Then tap the check mark.",
+  "save.why": "The record shows the wall as it was found. The leak must be found before it is stopped, and the wall dries only after that. A small test comes before the whole surface.",
+  "plaster": "How was the color put on? Tap one. Then tap the check mark.",
+  "plaster.w": "The plaster was fresh, and the lime holds the color.",
+  "plaster.d": "The plaster had dried, so a glue must hold the color.",
+  "plaster.n": "Another base carries the color.",
+  "plaster.w1": "Fresh plaster needs no glue; the lime holds the color.",
+  "plaster.w2": "A day's piece is called a giornata. Only wet painting needs it.",
+  "plaster.w3": "By the next day it would be too dry to take the color.",
+  "plaster.w4": "Seams between day pieces belong to the wet way.",
+  "plaster.w5": "The lime has taken gas from the air and turned to stone round the grains.",
+  "plaster.w6": "The color has gone into the wall, so it cannot be wiped away.",
+  "plaster.w7": "A groove needs soft plaster.",
+  "plaster.w8": "Wet lime attacks some colors, but ochre stands it.",
+  "plaster.w9": "A wall that drinks color is still wet.",
+  "plaster.w10": "It sank in while the plaster was soft.",
+  "plaster.w11": "Weeks later the wall is dry, and egg is the glue.",
+  "plaster.w12": "The blue only sat on top.",
+  "plaster.w13": "He wanted to work slowly and change things. The paint soon came loose.",
+  "plaster.w14": "Glue on a finished ceiling means dry work.",
+  "plaster.w15": "After ten days the plaster no longer takes in color.",
+  "plaster.w16": "The plastic in the paint holds the color on the dry wall.",
+  "plaster.w17": "The green had a weak glue; the red is part of the wall.",
+  "plaster.w18": "One dry wall can be painted in any order and at any speed.",
+  "plaster.w19": "Many wall paintings in Egypt were made this way, though people call them frescoes.",
+  "plaster.w20": "Damp is not fresh. Old plaster has no free lime left to hold the color.",
+  "plaster.w21": "That is a mosaic: the cubes bring the color, not paint.",
+  "plaster.w22": "That is a panel painting in tempera.",
+  "plaster.w23": "The canvas carries the paint, even if it hangs on a wall for ever.",
+  "plaster.w24": "A tapestry gets its picture from colored threads.",
+  "plaster.w25": "A mural is any large picture on a wall. Here the base is brick.",
+  "plaster.w26": "Rock is no plaster, though a crust may cover the lines later.",
+  "plaster.w27": "The color is in and on the glass.",
+  "plaster.w28": "The picture was fired onto the tiles before they were put up.",
+  "plaster.w29": "Wallpaper was colored in a workshop.",
+  "plaster.w30": "The base is wood.",
+  "clue.i1": "Which patch was laid first?",
+  "clue.i1.why": "The later plaster covers the edge of the earlier one.",
+  "clue.i2": "In which order were they laid?",
+  "clue.i2.why": "What is covered came first: B under D, and both under C.",
+  "clue.i3": "Why did painters begin at the top?",
+  "clue.i3.why": "Water, plaster and paint run down. So the painter finished the top first, while the wall below was still bare.",
+  "clue.i4": "What does this tell you?",
+  "clue.i4.why": "Day pieces measure work, not area.",
+  "clue.i5": "How much was painted on one day on average?",
+  "clue.i5.why": "24 : 12 = 2. Real day pieces differ, since faces take longer.",
+  "clue.i6": "How many day pieces does the figure need at least?",
+  "clue.i6.why": "Two days give 16 hours, which is not enough. Three give 24.",
+  "clue.i7": "How many weeks does the painting take?",
+  "clue.i7.why": "40 : 5 = 8, if nothing goes wrong.",
+  "clue.i8": "What is the likely reason?",
+  "clue.i8.why": "Some blues do not stand wet lime. They were added later and hold less well.",
+  "clue.i9": "What is it?",
+  "clue.i9.why": "It is called a sinopia. It was hidden when the fine plaster went over it.",
+  "clue.i10": "What have we learned?",
+  "clue.i10.why": "The lower layer is older. So the raised hand was the first idea.",
+  "clue.i11": "How did they get there?",
+  "clue.i11.why": "The paper drawing was pricked and dusted. Then the painter followed the dots.",
+  "clue.i12": "What should be corrected?",
+  "clue.i12.why": "He painted on a dry, sealed wall with another paint. It began to flake within some twenty years.",
+  "clue.i13": "Which case speaks against it?",
+  "clue.i13.why": "Water carries salts through the wall, and they push the surface off.",
+  "clue.i14": "What is missing in this thought?",
+  "clue.i14.why": "The grains are locked in. Paint added on the dry wall can indeed come off.",
+  "clue.i15": "What was the cause?",
+  "clue.i15.why": "He cut out what was spoiled, and the recipe was changed.",
+  "clue.i16": "Which source counts most against it?",
+  "clue.i16.why": "He himself drew and described how he stood with his head bent back.",
+  "clue.i17": "What may a careful critic ask?",
+  "clue.i17.why": "Dirt and dry touches both lie on top. This was argued about at the Sistine ceiling.",
+  "clue.i18": "Which claim does this disprove?",
+  "clue.i18.why": "Mexican painters made the old method new in the 20th century.",
+  "clue.i19": "Which sentence is wrong?",
+  "clue.i19.why": "Italy made the wet method famous. It was not the first place.",
+  "clue.i20": "Which method suits this wish least?",
+  "clue.i20.why": "Wet plaster sets within hours and keeps every stroke.",
+  "clue.i21": "What will happen to the second half?",
+  "clue.i21.why": "Color needs fresh lime. On the second day the plaster no longer drinks it.",
+  "clue.i22": "Which trace could show this?",
+  "clue.i22.why": "If faces and robes lie in separate patches, two hands may have worked one after the other.",
+  "clue.i23": "What is lost, even if no color is harmed?",
+  "clue.i23.why": "Light, height and neighbors belonged to the picture.",
+  "clue.i24": "What is it?",
+  "clue.i24.why": "The paper drawing was traced with a blunt point while the plaster was soft.",
+  "clue.i25": "What does a school class use to learn about day pieces?",
+  "clue.i25.why": "Lime is for trained people with protection. The planning can be learned on paper.",
+  "clue.i26": "Why do many books still use the word?",
+  "clue.i26.why": "In daily talk the word has grown wide. In the strict sense it means the wet way.",
+  "clue.i27": "Can you tell from this which is older?",
+  "clue.i27.why": "How a wall was kept can weigh more than its age.",
+  "clue.i28": "What is at this line?",
+  "clue.i28.why": "In the evening the mason cut the edge. The next morning new plaster was pushed against it.",
+  "clue.i29": "Who may work on the dry wall?",
+  "clue.i29.why": "On a dry wall something must glue the grains. Water alone dries and leaves dust.",
+  "clue.i30": "How many days are that?",
+  "clue.i30.why": "Two days for each figure: 6 × 2 = 12."
+ }
+}

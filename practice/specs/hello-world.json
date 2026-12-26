@@ -1,0 +1,1321 @@
+{
+ "topic": "hello-world",
+ "learner": "self",
+ "understand": {
+  "program": "a program is a text with orders; the computer carries them out one by one, from top to bottom",
+  "print": "in Python, print puts what stands in the parentheses on the screen and then ends the line",
+  "quotes": "quotation marks tell where the text begins and ends; they are not printed; without them Python looks for a name or works something out",
+  "exact": "spaces, capitals and marks count: Print is not print",
+  "languages": "other languages have other rules; the idea is the same",
+  "first": "a first program shows that everything needed to write and run a program works"
+ },
+ "can": {
+  "output": {
+   "claim": "produce",
+   "does": "says exactly what a short program puts on the screen"
+  },
+  "runs": {
+   "claim": "recognize",
+   "does": "tells a program that runs from one that stops with an error"
+  },
+  "change": {
+   "claim": "transfer",
+   "does": "picks the program that gives a wanted screen"
+  },
+  "be": {
+   "claim": "explain",
+   "does": "carries out a program by hand, exactly as written"
+  },
+  "own": {
+   "claim": "produce",
+   "does": "writes a small program on paper and tests it by hand"
+  }
+ },
+ "errors": {
+  "prints-the-quotes": {
+   "looks": "shows the quotation marks on the screen",
+   "suggests": "the marks look like part of the text",
+   "next": "the marks only show Python where the text starts and ends"
+  },
+  "works-out-the-text": {
+   "looks": "works out a sum that stands in quotation marks",
+   "suggests": "numbers ask to be added",
+   "next": "in quotation marks everything is only text"
+  },
+  "copies-the-sum": {
+   "looks": "copies a sum that stands without quotation marks",
+   "suggests": "may take everything in parentheses as text",
+   "next": "no marks: Python works it out"
+  },
+  "takes-a-text-for-a-value": {
+   "looks": "mixes up a text, a number and a stored value",
+   "suggests": "each is treated in its own way: texts are joined, numbers are worked out, names give what is stored last",
+   "next": "ask of each part: marks, number or name?"
+  },
+  "reads-the-note-as-an-order": {
+   "looks": "takes a line with # as part of the program, or skips too much",
+   "suggests": "the sign # is easy to overlook",
+   "next": "everything after # on that line is only a note for people"
+  },
+  "mixes-up-the-letters": {
+   "looks": "changes capitals or small letters",
+   "suggests": "people read both alike",
+   "next": "copy each letter as it stands"
+  },
+  "misses-the-new-line": {
+   "looks": "puts two prints on one line, or cuts one print in two",
+   "suggests": "each print ends its own line",
+   "next": "one print, one line, unless the program says otherwise"
+  },
+  "misses-a-space": {
+   "looks": "puts in or leaves out a space",
+   "suggests": "a comma in print puts a space between; a plus does not",
+   "next": "copy the text sign by sign"
+  },
+  "mixes-up-the-order": {
+   "looks": "changes the order",
+   "suggests": "the lines run from top to bottom",
+   "next": "cover the lines below the one you are at"
+  },
+  "overlooks-the-mistake": {
+   "looks": "says that it runs",
+   "suggests": "the eye repairs small mistakes; Python does not",
+   "next": "check: name of the order, both parentheses, both marks"
+  },
+  "sees-a-mistake-too-many": {
+   "looks": "calls a right program wrong",
+   "suggests": "it looks unusual but follows the rules",
+   "next": "which rule does it break? if you find none, it runs"
+  },
+  "mixes-up-the-two-errors": {
+   "looks": "takes one kind of error for the other",
+   "suggests": "both stop the program",
+   "next": "syntax: the text cannot be read; name: it can be read, but a name is unknown"
+  }
+ },
+ "tasks": [
+  {
+   "id": "exactly-this-on-the-screen",
+   "can": "output",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "output",
+    "items": [
+     {
+      "id": "i1",
+      "show": "print(\"Hello, World!\")",
+      "a": "Hello, World!",
+      "no": {
+       "\"Hello, World!\"": "prints-the-quotes",
+       "print Hello, World!": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "print(\"Good morning\")\nprint(\"Ana\")",
+      "a": "Good morning\nAna",
+      "no": {
+       "Good morning Ana": "misses-the-new-line",
+       "Ana\nGood morning": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "print(\"2 + 3\")",
+      "a": "2 + 3",
+      "no": {
+       "5": "works-out-the-text",
+       "\"2 + 3\"": "prints-the-quotes"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "print(2 + 3)",
+      "a": "5",
+      "no": {
+       "2 + 3": "copies-the-sum",
+       "23": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "print(\"2\" + \"3\")",
+      "a": "23",
+      "no": {
+       "5": "works-out-the-text",
+       "2 + 3": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "print(\"Hi\", \"Omar\")",
+      "a": "Hi Omar",
+      "no": {
+       "HiOmar": "misses-a-space",
+       "Hi, Omar": "misses-a-space"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "print(\"Hi\" + \"Omar\")",
+      "a": "HiOmar",
+      "no": {
+       "Hi Omar": "misses-a-space",
+       "Hi + Omar": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "print(\"one\")\nprint(\"two\")\nprint(\"three\")",
+      "a": "one\ntwo\nthree",
+      "no": {
+       "one two three": "misses-the-new-line",
+       "three\ntwo\none": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "print('single marks')",
+      "a": "single marks",
+      "no": {
+       "'single marks'": "prints-the-quotes",
+       "\"single marks\"": "prints-the-quotes"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "print(\"She said: yes\")\nprint(\"no\")",
+      "a": "She said: yes\nno",
+      "no": {
+       "She said: yes no": "misses-the-new-line",
+       "She said:\nyes\nno": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "print(7 * 6)",
+      "a": "42",
+      "no": {
+       "7 * 6": "copies-the-sum",
+       "76": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "print(\"7 * 6 =\", 7 * 6)",
+      "a": "7 * 6 = 42",
+      "no": {
+       "7 * 6 = 7 * 6": "copies-the-sum",
+       "42 = 42": "works-out-the-text"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "print(\"ha\" * 3)",
+      "a": "hahaha",
+      "no": {
+       "ha * 3": "copies-the-sum",
+       "ha ha ha": "misses-a-space"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "print(\"Tea\")\nprint()\nprint(\"Cake\")",
+      "a": "Tea\n\nCake",
+      "no": {
+       "Tea\nCake": "misses-the-new-line",
+       "Tea Cake": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "print(\"print\")",
+      "a": "print",
+      "no": {
+       "\"print\"": "prints-the-quotes",
+       "(print)": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "print(\"a b\")\nprint(\"ab\")",
+      "a": "a b\nab",
+      "no": {
+       "ab\nab": "misses-a-space",
+       "a b ab": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "name = \"Lin\"\nprint(name)",
+      "a": "Lin",
+      "no": {
+       "name": "copies-the-sum",
+       "\"Lin\"": "prints-the-quotes"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "name = \"Lin\"\nprint(\"name\")",
+      "a": "name",
+      "no": {
+       "Lin": "takes-a-text-for-a-value",
+       "\"name\"": "prints-the-quotes"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "name = \"Lin\"\nprint(\"Hello\", name)",
+      "a": "Hello Lin",
+      "no": {
+       "Hello name": "copies-the-sum",
+       "HelloLin": "misses-a-space"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "print(\"up\")\nprint(\"down\")\nprint(\"up\")",
+      "a": "up\ndown\nup",
+      "no": {
+       "up down up": "misses-the-new-line",
+       "up\nup\ndown": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "# print(\"secret\")\nprint(\"open\")",
+      "a": "open",
+      "no": {
+       "secret\nopen": "reads-the-note-as-an-order",
+       "# secret\nopen": "reads-the-note-as-an-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "print(\"open\")  # says hello",
+      "a": "open",
+      "no": {
+       "open says hello": "reads-the-note-as-an-order",
+       "open # says hello": "reads-the-note-as-an-order"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "print(10 - 4 - 3)",
+      "a": "3",
+      "no": {
+       "\"3\"": "prints-the-quotes",
+       "10 - 4 - 3": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "print(\"10\" + \"4\")",
+      "a": "104",
+      "no": {
+       "14": "works-out-the-text",
+       "10 + 4": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "print(3, 4)",
+      "a": "3 4",
+      "no": {
+       "34": "misses-a-space",
+       "7": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "print(\"3,4\")",
+      "a": "3,4",
+      "no": {
+       "3 4": "takes-a-text-for-a-value",
+       "7": "works-out-the-text"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "x = 5\nprint(x + 1)",
+      "a": "6",
+      "no": {
+       "5 + 1": "copies-the-sum",
+       "x + 1": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x = 5\nprint(\"x + 1\")",
+      "a": "x + 1",
+      "no": {
+       "6": "works-out-the-text",
+       "5 + 1": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "x = 5\nx = 8\nprint(x)",
+      "a": "8",
+      "no": {
+       "5": "takes-a-text-for-a-value",
+       "5\n8": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "print(\"wait\", end=\" \")\nprint(\"for me\")",
+      "a": "wait for me",
+      "no": {
+       "wait\nfor me": "misses-the-new-line",
+       "waitfor me": "misses-a-space"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "print(\"Hello,\")\nprint(\"World!\")",
+      "a": "Hello,\nWorld!",
+      "no": {
+       "Hello, World!": "misses-the-new-line",
+       "Hello,World!": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "print(\"HELLO\")\nprint(\"hello\")",
+      "a": "HELLO\nhello",
+      "no": {
+       "hello\nhello": "mixes-up-the-letters",
+       "HELLO hello": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "print(\"The end.\")\nprint(\"The start.\")",
+      "a": "The end.\nThe start.",
+      "no": {
+       "The start.\nThe end.": "mixes-up-the-order",
+       "The end. The start.": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "print(100 + 1)\nprint(\"100\" + \"1\")",
+      "a": "101\n1001",
+      "no": {
+       "101\n101": "works-out-the-text",
+       "1001\n101": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "a = \"sun\"\nb = \"day\"\nprint(a + b)",
+      "a": "sunday",
+      "no": {
+       "sun day": "misses-a-space",
+       "a + b": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "a = \"sun\"\nb = \"day\"\nprint(b + a)",
+      "a": "daysun",
+      "no": {
+       "sunday": "mixes-up-the-order",
+       "day sun": "misses-a-space"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "runs-or-stops",
+   "can": "runs",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "runs",
+    "groups": {
+     "ok": "it runs",
+     "sx": "SyntaxError: it cannot be read",
+     "nm": "NameError: a name is unknown"
+    },
+    "items": [
+     {
+      "t": "print(\"Hi\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "print('Hi')",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "print( \"Hi\" )",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "print(\"\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "print(\"print\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "print(4 + 4)",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "print(\"4 + 4\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "print(\"Hi\", \"Bo\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "print(\"It's late\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "print(\"Hi\" \"Bo\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "print()",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "name = \"Bo\"\nprint(name)",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "print (\"Hi\")",
+      "g": "ok",
+      "e": {
+       "sx": "sees-a-mistake-too-many",
+       "nm": "sees-a-mistake-too-many"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "print(\"Hi\"",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "print(\"Hi)",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "print \"Hi\"",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "print(\"Hi')",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "print(\"Hi\"))",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "print('It's late')",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "print(Hi there)",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "print(\"He said \"yes\"\")",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "2 + = 3",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "print[\"Hi\"",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "print(\"Hi\" + )",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "5 = x\nprint(x)",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "my name = \"Bo\"\nprint(\"Hi\")",
+      "g": "sx",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "nm": "mixes-up-the-two-errors"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "Print(\"Hi\")",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "pritn(\"Hi\")",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "print(Hi)",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "PRINT(\"Hi\")",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "prnt(\"Hi\")",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "print(hello)",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "print(name)\nname = \"Bo\"",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "name = \"Bo\"\nprint(nam)",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "name = \"Bo\"\nprint(Name)",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "say(\"Hi\")",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r36"
+     },
+     {
+      "t": "print(\"Hi\" + Bo)",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r37"
+     },
+     {
+      "t": "write(\"Hi\")",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r38"
+     },
+     {
+      "t": "x = 5\nprint(X)",
+      "g": "nm",
+      "e": {
+       "ok": "overlooks-the-mistake",
+       "sx": "mixes-up-the-two-errors"
+      },
+      "w": "r39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "program-for-this-screen",
+   "can": "change",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "change",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Wanted on the screen:\nHi\nBo",
+      "a": "print(\"Hi\")\nprint(\"Bo\")",
+      "no": {
+       "print(\"Hi\", \"Bo\")": "misses-the-new-line",
+       "print(\"Bo\")\nprint(\"Hi\")": "mixes-up-the-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Wanted on the screen:\nHi Bo",
+      "a": "print(\"Hi\", \"Bo\")",
+      "no": {
+       "print(\"Hi\" + \"Bo\")": "misses-a-space",
+       "print(\"Hi\")\nprint(\"Bo\")": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Wanted on the screen:\nHiBo",
+      "a": "print(\"Hi\" + \"Bo\")",
+      "no": {
+       "print(\"Hi\", \"Bo\")": "misses-a-space",
+       "print(Hi + Bo)": "overlooks-the-mistake"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Wanted on the screen:\n6",
+      "a": "print(4 + 2)",
+      "no": {
+       "print(\"4 + 2\")": "copies-the-sum",
+       "print(\"4\" + \"2\")": "works-out-the-text"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Wanted on the screen:\n42",
+      "a": "print(\"4\" + \"2\")",
+      "no": {
+       "print(\"4\", \"2\")": "misses-a-space",
+       "print(4 + 2)": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Wanted on the screen:\n4 + 2",
+      "a": "print(\"4 + 2\")",
+      "no": {
+       "print(4 + 2)": "takes-a-text-for-a-value",
+       "print(\"4\" + \"2\")": "works-out-the-text"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Wanted on the screen:\n4 + 2 = 6",
+      "a": "print(\"4 + 2 =\", 4 + 2)",
+      "no": {
+       "print(4 + 2, \"=\", 4 + 2)": "takes-a-text-for-a-value",
+       "print(\"4 + 2 = 4 + 2\")": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Wanted on the screen:\ngo go go",
+      "a": "print(\"go\", \"go\", \"go\")",
+      "no": {
+       "print(\"go\" * 3)": "misses-a-space",
+       "print(\"go\")\nprint(\"go\")\nprint(\"go\")": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Wanted on the screen:\ngogogo",
+      "a": "print(\"go\" * 3)",
+      "no": {
+       "print(\"go\", \"go\", \"go\")": "misses-a-space",
+       "print(\"go * 3\")": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Wanted on the screen:\n\"yes\"",
+      "a": "print('\"yes\"')",
+      "no": {
+       "print(\"yes\")": "prints-the-quotes",
+       "print('yes')": "prints-the-quotes"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Wanted on the screen:\nname",
+      "a": "print(\"name\")",
+      "no": {
+       "name = \"Kai\"\nprint(name)": "takes-a-text-for-a-value",
+       "name = \"Kai\"\nprint(\"Kai\")": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Wanted on the screen:\nKai",
+      "a": "name = \"Kai\"\nprint(name)",
+      "no": {
+       "name = \"Kai\"\nprint(\"name\")": "copies-the-sum",
+       "name = \"Kai\"\nprint(\"+name+\")": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Wanted on the screen:\nHello, Kai",
+      "a": "name = \"Kai\"\nprint(\"Hello,\", name)",
+      "no": {
+       "name = \"Kai\"\nprint(\"Hello, name\")": "copies-the-sum",
+       "name = \"Kai\"\nprint(\"Hello,\" + name)": "misses-a-space"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Wanted on the screen:\nA\n\nB",
+      "a": "print(\"A\")\nprint()\nprint(\"B\")",
+      "no": {
+       "print(\"A\")\nprint(\"B\")": "misses-the-new-line",
+       "print(\"A\", \"B\")": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Wanted on the screen:\nB\nA",
+      "a": "print(\"B\")\nprint(\"A\")",
+      "no": {
+       "print(\"A\")\nprint(\"B\")": "mixes-up-the-order",
+       "print(\"B\", \"A\")": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Wanted on the screen:\n9",
+      "a": "x = 9\nprint(x)",
+      "no": {
+       "x = 9\nprint(\"x\")": "copies-the-sum",
+       "x = 8\nprint(\"x + 1\")": "copies-the-sum"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Wanted on the screen:\nx",
+      "a": "x = 9\nprint(\"x\")",
+      "no": {
+       "x = 9\nprint(x)": "takes-a-text-for-a-value",
+       "x = 9\nprint(x * 1)": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Wanted on the screen:\n10",
+      "a": "x = 9\nprint(x + 1)",
+      "no": {
+       "x = 9\nprint(\"x + 1\")": "copies-the-sum",
+       "x = 9\nprint(x, 1)": "takes-a-text-for-a-value"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Wanted on the screen:\n91",
+      "a": "x = \"9\"\nprint(x + \"1\")",
+      "no": {
+       "x = 9\nprint(x + 1)": "takes-a-text-for-a-value",
+       "x = \"9\"\nprint(x, \"1\")": "misses-a-space"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Wanted on the screen:\nONE\nTWO",
+      "a": "print(\"ONE\")\nprint(\"TWO\")",
+      "no": {
+       "print(\"one\")\nprint(\"two\")": "mixes-up-the-letters",
+       "print(\"ONE\", \"TWO\")": "misses-the-new-line"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Wanted on the screen:\n7",
+      "a": "# print(3)\nprint(7)",
+      "no": {
+       "print(3)\nprint(7)": "reads-the-note-as-an-order",
+       "print(\"# 7\")": "reads-the-note-as-an-order"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Wanted on the screen:\none two",
+      "a": "print(\"one\", end=\" \")\nprint(\"two\")",
+      "no": {
+       "print(\"one\")\nprint(\"two\")": "misses-the-new-line",
+       "print(\"one\" + \"two\")": "misses-a-space"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Wanted on the screen:\n3 4",
+      "a": "print(3, 4)",
+      "no": {
+       "print(3 + 4)": "takes-a-text-for-a-value",
+       "print(\"3\" + \"4\")": "misses-a-space"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Wanted on the screen:\n1.5",
+      "a": "print(3 / 2)",
+      "no": {
+       "print(\"3 / 2\")": "takes-a-text-for-a-value",
+       "print(3, 2)": "takes-a-text-for-a-value"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "be-the-computer",
+   "can": "be",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 1,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "print(\"Knock knock\")\nprint(\"Who\", \"is\", \"there?\")\nprint(\"2 + 2 =\", 2 + 2)",
+      "o": "Knock knock\nWho is there?\n2 + 2 = 4"
+     },
+     {
+      "p": "guest = \"Noor\"\nprint(\"Welcome,\", guest)\nprint(\"guest\")\nprint(guest + guest)",
+      "o": "Welcome, Noor\nguest\nNoorNoor"
+     },
+     {
+      "p": "print(\"5\" + \"5\")\nprint(5 + 5)\n# print(\"hidden\")\nprint(\"the end\")",
+      "o": "55\n10\nthe end"
+     },
+     {
+      "p": "word = \"tick\"\nprint(word)\nword = \"tock\"\nprint(word, word)",
+      "o": "tick\ntock tock"
+     }
+    ]
+   },
+   "materials": "squared paper and pencil",
+   "setup": "you are the computer; you do exactly what stands there, no more; the program:\n{p}",
+   "ask": "draw a frame: this is the screen | go line by line; keep a finger on the line you are at | write each sign of the output in a box of its own, spaces too | if a line stores something, write name and value in a small table beside it | compare sign by sign:\n{o} | now change one thing in the program and foretell what changes on the screen | if you have a computer with Python, or a grown-up shows you one, run both and compare",
+   "watch": [
+    {
+     "see": "you wrote quotation marks on the screen",
+     "means": "they belong to the program, not to the text",
+     "next": "cross them out"
+    },
+    {
+     "see": "you put in a space that is not there",
+     "means": "people read words; a computer copies signs",
+     "next": "point to the sign in the program that makes the space"
+    },
+    {
+     "see": "you skipped a line because it seemed senseless",
+     "means": "a computer does it all the same",
+     "next": "begin again with your finger on line 1"
+    },
+    {
+     "see": "your guess for the change was wrong",
+     "means": "that is what a small change is for",
+     "next": "say which rule you now know better"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-program-of-your-own",
+   "can": "own",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "k": "a poster for a lost cat with three lines and one empty line"
+     },
+     {
+      "k": "a tiny quiz: it prints a sum as text and then its result, worked out by the program"
+     },
+     {
+      "k": "a greeting that uses a stored name twice"
+     },
+     {
+      "k": "a pattern of stars in the shape of stairs, four lines high"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a computer only if you have one",
+   "setup": "write a Python program for this: {k}",
+   "ask": "write on paper first what the screen should show | write the program: print, parentheses, matching marks | test it by hand, sign by sign | ask of each line: does it run? is every name known before it is used? | hide one mistake in a copy, and let a partner find it; or put it away and find it tomorrow | the same idea in another language looks different: JavaScript has console.log(\"Hello, World!\"); what stays the same, what changes?",
+   "watch": [
+    {
+     "see": "the stairs stand in one line",
+     "means": "each step needs a print of its own",
+     "next": "one print for *, one for **, and so on"
+    },
+    {
+     "see": "your program does something other than you planned",
+     "means": "it does what it says",
+     "next": "read it as a machine, not as its writer"
+    },
+    {
+     "see": "you use a made-up name of a person",
+     "means": "right: never put your real name, address or password into a shared program",
+     "next": "keep to invented ones"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "typed output with fresh programs": "needs a generator (tracePrint); named in the report",
+  "how to install Python": "changes too often; the page works on paper",
+  "which language is best": "a matter of purpose"
+ },
+ "sources": [
+  "https://docs.python.org/3/tutorial/errors.html (opened)",
+  "every program run with Python 3.14",
+  "https://en.wikipedia.org/wiki/%22Hello,_World!%22_program (summary only)",
+  "https://scholarlypublications.universiteitleiden.nl/access/item%3A4259398/view (summary only)"
+ ],
+ "lines": {
+  "output.i1": "what appears on the screen?",
+  "output.i1.why": "The marks show where the text begins and ends. Only what is between them appears.",
+  "output.i2": "what appears on the screen?",
+  "output.i2.why": "Two orders, one after the other. Each print ends its line.",
+  "output.i3": "what appears on the screen?",
+  "output.i3.why": "In quotation marks 2 + 3 is text and is not worked out.",
+  "output.i4": "what appears on the screen?",
+  "output.i4.why": "No quotation marks: Python works out the sum and prints 5.",
+  "output.i5": "what appears on the screen?",
+  "output.i5.why": "Both are texts. Plus joins texts end to end: 2 and 3 become 23.",
+  "output.i6": "what appears on the screen?",
+  "output.i6.why": "A comma between two things makes print put one space there.",
+  "output.i7": "what appears on the screen?",
+  "output.i7.why": "Plus joins two texts with nothing between them.",
+  "output.i8": "what appears on the screen?",
+  "output.i8.why": "Three orders give three lines, in the order of the program.",
+  "output.i9": "what appears on the screen?",
+  "output.i9.why": "Python takes single and double marks. Neither is printed.",
+  "output.i10": "what appears on the screen?",
+  "output.i10.why": "Two orders, so two lines. The colon is only a sign in the text.",
+  "output.i11": "what appears on the screen?",
+  "output.i11.why": "The star means times, and there are no marks: 7 times 6 is worked out.",
+  "output.i12": "what appears on the screen?",
+  "output.i12.why": "The first part is text and is copied. The second part is worked out.",
+  "output.i13": "what appears on the screen?",
+  "output.i13.why": "A text times 3 is the same text three times, with no spaces.",
+  "output.i14": "what appears on the screen?",
+  "output.i14.why": "print() with nothing inside prints an empty line.",
+  "output.i15": "what appears on the screen?",
+  "output.i15.why": "In quotation marks even the word print is only text.",
+  "output.i16": "what appears on the screen?",
+  "output.i16.why": "Every space between the marks is copied, and none is added.",
+  "output.i17": "what appears on the screen?",
+  "output.i17.why": "name has no marks, so Python takes what is stored under that name.",
+  "output.i18": "what appears on the screen?",
+  "output.i18.why": "With marks, name is just a text of four letters.",
+  "output.i19": "what appears on the screen?",
+  "output.i19.why": "The text is copied, the name is replaced by Lin, and the comma gives a space.",
+  "output.i20": "what appears on the screen?",
+  "output.i20.why": "Nothing stops an order from coming again. Three orders, three lines.",
+  "output.i21": "what appears on the screen?",
+  "output.i21.why": "A line that starts with # is a note for people. Python skips it.",
+  "output.i22": "what appears on the screen?",
+  "output.i22.why": "Everything after # is a note and does not appear.",
+  "output.i23": "what appears on the screen?",
+  "output.i23.why": "Worked out from left to right: 10 − 4 = 6, then 6 − 3 = 3.",
+  "output.i24": "what appears on the screen?",
+  "output.i24.why": "Both are texts, so plus joins them: 104.",
+  "output.i25": "what appears on the screen?",
+  "output.i25.why": "Two numbers with a comma: both are printed, with a space between.",
+  "output.i26": "what appears on the screen?",
+  "output.i26.why": "In marks the comma is part of the text.",
+  "output.i27": "what appears on the screen?",
+  "output.i27.why": "x stands for 5, and 5 + 1 is worked out.",
+  "output.i28": "what appears on the screen?",
+  "output.i28.why": "In marks x + 1 is text. The stored 5 is not used.",
+  "output.i29": "what appears on the screen?",
+  "output.i29.why": "The second order puts 8 in the place of 5. Only then comes the print.",
+  "output.i30": "what appears on the screen?",
+  "output.i30.why": "end=\" \" ends the first print with a space in place of a new line.",
+  "output.i31": "what appears on the screen?",
+  "output.i31.why": "Each print has its own line, also when the words belong together.",
+  "output.i32": "what appears on the screen?",
+  "output.i32.why": "Capitals and small letters are copied as they stand.",
+  "output.i33": "what appears on the screen?",
+  "output.i33.why": "Python follows the order of the lines, not the sense of the words.",
+  "output.i34": "what appears on the screen?",
+  "output.i34.why": "The first line adds numbers. The second joins two texts.",
+  "output.i35": "what appears on the screen?",
+  "output.i35.why": "Plus joins the two stored texts with no space.",
+  "output.i36": "what appears on the screen?",
+  "output.i36.why": "The order in the print counts: first b, then a.",
+  "runs": "what does Python 3 do with this program? run each one alone",
+  "runs.ok": "Every sign is in its place and every name is known.",
+  "runs.sx": "The text breaks a rule of the language, so nothing runs.",
+  "runs.nm": "It can be read, but Python meets a name it does not know.",
+  "runs.r1": "One order, two parentheses, two marks: all there.",
+  "runs.r2": "Single marks work as well, as long as they match.",
+  "runs.r3": "Spaces inside the parentheses do no harm.",
+  "runs.r4": "A text may be empty. The result is an empty line.",
+  "runs.r5": "In marks any word is allowed.",
+  "runs.r6": "A sum needs no marks. It prints 8.",
+  "runs.r7": "A sum in marks is a text, and that is allowed.",
+  "runs.r8": "Two texts with a comma are fine.",
+  "runs.r9": "The single mark stands inside double marks, so the text does not end there.",
+  "runs.r10": "Two texts side by side are joined. It prints HiBo.",
+  "runs.r11": "Nothing inside is allowed. It prints an empty line.",
+  "runs.r12": "The name is given a value before it is used.",
+  "runs.r13": "A space before the parenthesis is not pretty, but it runs.",
+  "runs.r14": "The closing parenthesis is missing.",
+  "runs.r15": "The closing quotation mark is missing.",
+  "runs.r16": "Python 3 needs parentheses round the text.",
+  "runs.r17": "The text begins with a double mark and must end with one.",
+  "runs.r18": "There is one closing parenthesis too many.",
+  "runs.r19": "The mark in It’s ends the text too early.",
+  "runs.r20": "Two bare words side by side cannot be read as Python.",
+  "runs.r21": "The second double mark ends the text too early.",
+  "runs.r22": "Nothing stands between plus and the equals sign.",
+  "runs.r23": "Square brackets were opened and never closed.",
+  "runs.r24": "After the plus something is missing.",
+  "runs.r25": "The name has to stand at the left: x = 5.",
+  "runs.r26": "A name cannot contain a space.",
+  "runs.r27": "Capitals count. Python knows print, not Print.",
+  "runs.r28": "Two letters are swapped, so Python does not know the name.",
+  "runs.r29": "Without marks Hi is a name, and nothing is stored under it.",
+  "runs.r30": "Python knows print in small letters only.",
+  "runs.r31": "A letter is missing. No such name exists.",
+  "runs.r32": "hello has no marks and was never given a value.",
+  "runs.r33": "The name is used one line before it gets its value.",
+  "runs.r34": "The stored name is name. Nothing is stored under nam.",
+  "runs.r35": "Name and name are two different names.",
+  "runs.r36": "Python has no order called say, unless you make one.",
+  "runs.r37": "The first is a text. Bo has no marks and is unknown.",
+  "runs.r38": "The order has this name in some other languages, but not in Python.",
+  "runs.r39": "Capital X is not the same name as x.",
+  "change.i1": "which program gives exactly this?",
+  "change.i1.why": "Two lines on the screen need two prints here, in this order.",
+  "change.i2": "which program gives exactly this?",
+  "change.i2.why": "The comma puts a space between, and both stay on one line.",
+  "change.i3": "which program gives exactly this?",
+  "change.i3.why": "Plus joins the two texts with nothing between.",
+  "change.i4": "which program gives exactly this?",
+  "change.i4.why": "Only without marks is the sum worked out.",
+  "change.i5": "which program gives exactly this?",
+  "change.i5.why": "Two texts are joined: 4 and 2 give 42.",
+  "change.i6": "which program gives exactly this?",
+  "change.i6.why": "The whole sum is a text, so it is copied.",
+  "change.i7": "which program gives exactly this?",
+  "change.i7.why": "First a text that is copied, then a sum that is worked out.",
+  "change.i8": "which program gives exactly this?",
+  "change.i8.why": "Commas give the spaces, and one print gives one line.",
+  "change.i9": "which program gives exactly this?",
+  "change.i9.why": "Times 3 repeats the text with no spaces.",
+  "change.i10": "which program gives exactly this?",
+  "change.i10.why": "To show double marks, put them inside single ones.",
+  "change.i11": "which program gives exactly this?",
+  "change.i11.why": "Only with marks is the word itself printed.",
+  "change.i12": "which program gives exactly this?",
+  "change.i12.why": "Without marks, name gives what is stored.",
+  "change.i13": "which program gives exactly this?",
+  "change.i13.why": "The comma stands in the text, and print adds the space.",
+  "change.i14": "which program gives exactly this?",
+  "change.i14.why": "print() with nothing inside gives the empty line.",
+  "change.i15": "which program gives exactly this?",
+  "change.i15.why": "The order of the lines is the order on the screen.",
+  "change.i16": "which program gives exactly this?",
+  "change.i16.why": "Without marks, x gives the stored 9.",
+  "change.i17": "which program gives exactly this?",
+  "change.i17.why": "With marks, x is only a letter.",
+  "change.i18": "which program gives exactly this?",
+  "change.i18.why": "x stands for 9, and 9 + 1 is worked out.",
+  "change.i19": "which program gives exactly this?",
+  "change.i19.why": "Here 9 and 1 are texts, and plus joins them.",
+  "change.i20": "which program gives exactly this?",
+  "change.i20.why": "Capitals are copied, and each print ends its line.",
+  "change.i21": "which program gives exactly this?",
+  "change.i21.why": "The line with # is skipped, so only the 7 appears.",
+  "change.i22": "which program gives exactly this?",
+  "change.i22.why": "end=\" \" puts a space where the line would have ended.",
+  "change.i23": "which program gives exactly this?",
+  "change.i23.why": "Two numbers with a comma appear with a space between.",
+  "change.i24": "which program gives exactly this?",
+  "change.i24.why": "The slash divides: 3 / 2 is one and a half, written 1.5."
+ }
+}

@@ -24,59 +24,80 @@ status: validated
 # Fresco Technique and Renaissance Mural Painting
 
 ## Core Idea
-Fresco is the technique of painting on freshly laid, still-wet plaster (intonaco), allowing pigments to fuse chemically with the wall and creating permanent color. The method requires rapid execution, advance planning through preparatory drawings (sinopia), and mastery of pigments that work only in alkaline conditions.
+In a true fresco the color goes onto wet lime plaster and becomes part of the wall. The plaster stays wet for a few hours only, so the painter plans well and works in day pieces. Color put on later, on the dry wall, needs a glue and comes off more easily. The wall keeps clues about all this: seams, dots, grooves and lost blues. Lime burns skin and eyes, so you learn this with paper, not with plaster.
 
 ## How It's Best Learned
-Study the frescoes of Giotto, Masaccio, and Michelangelo to see how the technique constrains composition and style. Research the sinopia (underdrawings) revealed when frescoes are detached. Understand the difference between buon fresco (true fresco) and fresco secco (painting on dry plaster), which produce different visual qualities.
+1. Find a close-up photo of a fresco on a museum or church page, best with light from the side.
+2. Look for seams. They show where one day ended.
+3. At a seam, ask which patch lies over the other. The one on top is later.
+4. Look for lost blues and greens. They were often added dry.
+5. Look for dots or grooves along outlines. They come from the drawing on paper.
+6. Plan a small wall of your own on paper and number its day pieces.
+
+Use paper only. Lime burns skin and eyes, and only trained people with protection work with it.
+
+If you get stuck, ask what must have been there before the next thing could happen.
 
 ## Common Misconceptions
-- Fresco is simply painting on walls—the chemical process and working speed create unique aesthetic and practical constraints. - Frescoes are fragile—when properly executed, fresco is one of the most durable painting techniques. - Any wall painting is fresco—fresco secco and other techniques produce different results and longevity.
+- “Every painting on a wall is a fresco.” In the strict sense only painting on wet plaster is. Many old wall paintings were done dry.
+- “Fresco lasts for ever.” The color is locked in, but water, salts and shaking walls destroy it.
+- “You can wipe it off.” The color lies inside a skin of lime. Only parts added on the dry wall come off easily.
+- “The seams are cracks.” They are the borders of the day pieces.
+- “Fresco is Italian.” Italy is famous for it. Painted plaster is older and is found in many countries.
 
 ## Questions
 
 ```yaml
-- question: "A Renaissance fresco painted 500 years ago shows areas where blue paint has flaked away while the surrounding painted sections remain perfectly intact. What most likely explains this specific damage pattern?"
+- question: "In a fresco 500 years old the blue has flaked off, while the reds next to it are perfect. What is the most likely reason?"
   type: multiple-choice
   options:
-    - "The artist used inferior quality pigments throughout the entire fresco, and the blues degraded first"
-    - "The blue areas were applied a secco (on dry plaster) after the buon fresco cured, so they lacked the chemical bond that fused other colors into the wall"
-    - "The fresco was exposed to excessive sunlight, which degrades blue pigments more than earth tones"
-    - "The seams between giornate weakened over centuries, causing sections to separate"
-  answer: 1
-  explanation: "Certain blue pigments (like azurite) could not survive the alkaline conditions of wet lime plaster, so Renaissance artists applied them a secco — on dry plaster with a binding medium — after the buon fresco cured. These secco passages never achieved the chemical fusion with the wall that buon fresco creates, leaving them vulnerable to flaking. The surrounding buon fresco sections, where pigment is locked into the calcium carbonate crystal structure, remain intact."
+    - "All the colors were cheap, and the blue was the cheapest"
+    - "Sunlight harms blue much more than it harms red"
+    - "The blue was added on dry plaster with a glue"
+    - "The seams between the days opened over time"
+  answer: 2
+  explanation: "Some blues do not stand wet lime, so they were put on later and only stick to the surface. Open seams would harm all colors along a line."
 
-- question: "A visitor says: 'Fresco must be a fragile technique — the pigments are just painted onto the wall surface and could be wiped off.' What is fundamentally wrong with this claim?"
+- question: "“Fresco is only paint on a wall, so you could wipe it off.” What is wrong?"
   type: multiple-choice
   options:
-    - "The claim is correct — fresco is actually one of the most fragile painting techniques, which is why so few ancient examples survive"
-    - "In buon fresco, pigments are applied while the plaster is wet and become chemically fused into the calcium carbonate structure of the wall itself — they are part of the wall, not sitting on top of it"
-    - "The claim is wrong, but only because frescoes are protected by a clear sealant applied after painting"
-    - "Fresco is fragile for the first decade but becomes durable once the lime fully carbonates"
+    - "A varnish on top protects the paint from hands"
+    - "The lime has hardened round the color and holds it"
+    - "Wall paint was much thicker at that time"
+    - "It can be wiped off only in the first ten years"
   answer: 1
-  explanation: "The key to fresco's durability is the chemistry: pigments applied to wet intonaco become locked into the crystalline calcium carbonate structure formed as the lime absorbs carbon dioxide and carbonates. This is why properly executed buon fresco survives for centuries — Michelangelo's Sistine ceiling, painted in buon fresco, has remarkably preserved colors after 500 years — while oil paintings on canvas crack and flake."
+  explanation: "Color on wet plaster becomes part of its hard skin. A true fresco needs no varnish."
 
-- question: "In buon fresco, artists could only apply as much fresh plaster (intonaco) as they could paint in a single working session, because pigments must bond to the plaster while it is still wet."
+- question: "In true fresco a painter lays only as much fine plaster as can be painted in one day."
   type: true-false
   answer: true
-  explanation: "This is the defining constraint of buon fresco. The carbonation reaction that fuses pigment into the wall occurs while the plaster is drying — roughly a six-to-eight hour window. Each section painted in one session is called a giornata (a day's work). The artist must complete that section before the plaster sets; there is no coming back to a section the next day within the same fresh plaster."
+  explanation: "The color must go on while the plaster is fresh. The piece for one day is called a giornata."
 
-- question: "Because buon fresco plaster dries quickly, skilled Renaissance painters could scrape off and repaint mistakes — similar to how an oil painter corrects errors on canvas."
+- question: "In true fresco a mistake can be painted over the next morning with the same paint."
   type: true-false
   answer: false
-  explanation: "The opposite is true. In buon fresco, every brushstroke is essentially permanent — the pigment begins fusing chemically into the plaster immediately. If a mistake needed correction, the entire section of plaster had to be removed and re-laid. This is why the technique demanded extraordinary advance planning through full-scale cartoons and why bold, confident brushwork (rather than meticulous blending) became a hallmark of fresco painting."
+  explanation: "By morning the plaster is dry and no longer takes the color in. The painter cuts out the patch, or corrects it with a glue paint that holds less well."
 
-- question: "Why is a well-executed buon fresco more durable than most oil paintings, even though it superficially looks like pigments painted on a wall surface?"
+- question: "Patch B lies over the edge of patch A. The faces are in B. What do you know about the order of work, and how?"
   type: short-answer
-  answer: "In buon fresco, pigments applied to wet lime plaster become chemically fused into the wall as the lime carbonates — converting to calcium carbonate and forming a crystalline mineral matrix that encases the pigment particles. The color is not sitting on the surface; it is part of the wall's structure. Oil paints on canvas sit on top of an organic support that expands, contracts, and degrades over time, causing cracking and flaking."
-  explanation: "The chemistry is the key: lime (calcium hydroxide) + CO₂ → calcium carbonate. The pigment gets locked into this new crystal structure, which is mineralogically stable for centuries. This is fundamentally different from paint held to a surface by a binding medium, which can fail as the medium ages."
+  answer: "A was painted first and the faces later. New plaster is laid against the old and covers its edge."
+  explanation: "The plaster tells the order, whatever the picture shows. In the same way a sticker on top was put on last."
 ```
 
 ## Explainer
 
-To understand fresco, you need to think of it not as painting on a wall but as painting *into* a wall. In **buon fresco** (true fresco), the artist applies pigments mixed with water directly onto freshly laid lime plaster called **intonaco**. As the plaster dries, a chemical reaction called carbonation occurs: the lime absorbs carbon dioxide from the air and converts into calcium carbonate, essentially locking the pigment particles into a crystalline mineral surface. The color becomes part of the wall itself, which is why properly executed frescoes survive for centuries while oil paintings on canvas crack and flake.
+Think of painting into a wall, not on it. That is what a fresco painter does.
 
-This chemistry imposes severe constraints that shaped Renaissance artistic practice. The plaster dries in roughly six to eight hours, so the artist can only apply as much intonaco as can be painted in a single working session — a section called a **giornata** (literally "a day's work"). Every brushstroke is essentially permanent; unlike oil painting, you cannot scrape off and repaint. This means the entire composition must be planned in advance. Renaissance artists developed elaborate preparatory systems: full-scale drawings called **cartoons** were transferred to the wall using pouncing (pricking holes along outlines and dusting charcoal through them) or incision. Earlier artists painted preliminary sketches called **sinopia** directly on the rough underlayer of plaster, and when modern conservators detach frescoes for restoration, these sinopia are sometimes revealed — offering a fascinating window into the artist's original intentions.
+The materials are lime, sand, water and color. Lime is made from burnt limestone. A safety point comes first: lime burns skin and eyes. Only trained people with protection work with it. You plan on paper.
 
-The technique also limits the painter's palette. Only pigments that remain stable in the alkaline environment of wet lime plaster can be used in buon fresco — earth pigments like ochres, siennas, and umbers work well, but certain blues and greens must be applied **a secco** (on dry plaster with a binding medium) after the fresco has cured. This is why you sometimes see damage patterns where secco passages have flaked away while the surrounding buon fresco remains intact. Michelangelo's Sistine Chapel ceiling, for instance, was executed almost entirely in buon fresco, which accounts for the remarkable preservation of its colors after five centuries.
+The painter lays color on wet lime plaster. The lime takes carbon dioxide, a gas, from the air and turns back to stone. The color is locked in its skin.
 
-Understanding fresco helps explain why Renaissance mural painting looks the way it does. The need to work quickly encouraged bold, confident brushwork rather than meticulous blending. The giornata system meant that compositions were divided into logical sections — often a single figure or a head — and the seams between days of work are sometimes visible under raking light. The constraints of the medium did not limit artistic ambition; rather, they demanded extraordinary planning, technical mastery, and decisiveness that became hallmarks of the Renaissance workshop tradition.
+A wall has layers. On the rough layer you may find a red drawing called the sinopia. Over it goes a thin fine layer, the intonaco, laid fresh each day. One day's piece is called a giornata, about 7 to 9 hours of work. What is not painted by evening is cut away. Work goes from the top down, because of drips.
+
+For outlines, painters often used a cartoon, a full-size drawing on paper. They pricked holes along the lines and dusted soot through.
+
+Dry work is called a secco. It uses egg or glue, for blues that lime spoils and for late touches. Leonardo painted his Last Supper on a dry wall, and it flaked within some twenty years.
+
+Now read a wall with three figures. Seams show 7 patches. Patch 1 is the sky. Patches 2, 3 and 4 hold the heads and lie over its edge. Patches 5, 6 and 7 hold the robes and lie over the edges of the heads. The blue of one cloak is gone. First, the sky was painted, since the others lie over it. Second, one head was painted each day, on days 2, 3 and 4. Third, the robes came on days 5 to 7. So there were at least 7 days of painting. Last, the lost cloak was painted dry, after that.
+
+Fresco and painted plaster are not only Italian. You find wall painting in Crete about 3,600 years ago and at Ajanta in India. Diego Rivera painted in Detroit in 1932 and 1933.

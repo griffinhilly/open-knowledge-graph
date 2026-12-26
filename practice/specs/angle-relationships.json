@@ -1,0 +1,535 @@
+{
+ "topic": "angle-relationships",
+ "learner": "self",
+ "understand": {
+  "sum": "complementary: together 90 degrees; supplementary: together 180; they need not touch",
+  "cross": "where two straight lines cross, angles across from each other (vertical angles) are equal and neighbors make 180",
+  "adjacent": "adjacent means side by side with one shared ray; that alone says nothing about the sum",
+  "equation": "name the pair, write the equation, solve, put x back",
+  "why": "vertical angles are equal because each makes 180 with the same neighbor"
+ },
+ "can": {
+  "pair": {
+   "claim": "produce",
+   "does": "finds the partner in a right angle or on a straight line"
+  },
+  "cross": {
+   "claim": "produce",
+   "does": "finds angles at a crossing and around a point"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "turns a pair into an equation, tests claims, finds slips"
+  },
+  "prove": {
+   "claim": "explain",
+   "does": "shows why vertical angles are equal"
+  }
+ },
+ "errors": {
+  "gives-x-and-not-the-angle": {
+   "looks": "gives x",
+   "suggests": "x is only a step on the way",
+   "next": "put x back into the angle, then check the sum"
+  },
+  "adds-where-they-are-equal": {
+   "looks": "adds two angles that are equal, or treats equal angles as a pair with a fixed sum",
+   "suggests": "may mix up across and side by side",
+   "next": "do they lie across from each other, or on one straight line?"
+  },
+  "thinks-neighbors-always-make-180": {
+   "looks": "gives 180 to any two neighbors",
+   "suggests": "that holds only when the outer sides make a straight line",
+   "next": "lay a ruler along the two outer sides"
+  },
+  "gives-the-other-angle": {
+   "looks": "gives the partner",
+   "suggests": "may have read past larger or smaller",
+   "next": "which one is asked?"
+  },
+  "does-not-follow-the-line": {
+   "looks": "misses what the straight line tells",
+   "suggests": "may wait for a second given number",
+   "next": "where is a straight line? what fills it?"
+  },
+  "thinks-pairs-must-touch": {
+   "looks": "asks for angles side by side",
+   "suggests": "most drawings show them so",
+   "next": "read the definition: only the sum counts"
+  },
+  "does-not-test-the-claim": {
+   "looks": "goes along with a claim that one example would break",
+   "suggests": "may not have tried numbers",
+   "next": "choose two angles and add them"
+  },
+  "divides-by-the-wrong-number": {
+   "looks": "divides 180 by 3",
+   "suggests": "3 times as large plus the angle itself makes 4",
+   "next": "draw one box for the angle and three for the other"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "names a line that is right",
+   "suggests": "may have trusted a feeling",
+   "next": "check each line with 50 and 130"
+  },
+  "takes-the-name-for-the-look": {
+   "looks": "takes vertical to mean upright",
+   "suggests": "the word has that meaning in daily life",
+   "next": "here it comes from vertex, the corner"
+  },
+  "thinks-the-parts-are-equal": {
+   "looks": "takes both parts as equal",
+   "suggests": "may have expected two equal angles",
+   "next": "read again, or look at the drawing: nothing says that they are equal"
+  },
+  "takes-the-neighbor-angle": {
+   "looks": "takes the angle next to it for the angle across",
+   "suggests": "may mix up across and beside",
+   "next": "sketch the crossing and mark which angle lies across and which lie beside it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "right-angle-or-straight-line",
+   "can": "pair",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "complement",
+     "supplement"
+    ]
+   }
+  },
+  {
+   "id": "crossing-and-full-turn",
+   "can": "cross",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "angleRule",
+   "items": 8,
+   "params": {
+    "forms": [
+     "vertical",
+     "around"
+    ]
+   }
+  },
+  {
+   "id": "pairs-and-equations",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "pairs",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Two straight lines cross. Two angles across from each other are 3x + 10 and 5x − 20 degrees.",
+      "a": "55 degrees",
+      "no": {
+       "15 degrees": "gives-x-and-not-the-angle",
+       "125 degrees": "takes-the-neighbor-angle"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Two angles make a straight line. They are x and 2x degrees.",
+      "a": "120 degrees",
+      "no": {
+       "60 degrees": "gives-x-and-not-the-angle",
+       "90 degrees": "thinks-the-parts-are-equal"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two complementary angles are x and x + 20 degrees.",
+      "a": "35 degrees",
+      "no": {
+       "55 degrees": "gives-the-other-angle",
+       "80 degrees": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Two supplementary angles are 4x and x + 30 degrees.",
+      "a": "30",
+      "no": {
+       "10": "adds-where-they-are-equal",
+       "12": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Two straight lines cross. One of the four angles is 130 degrees.",
+      "a": "50, 130 and 50 degrees",
+      "no": {
+       "130, 130 and 130 degrees": "thinks-the-parts-are-equal",
+       "50, 50 and 50 degrees": "takes-the-neighbor-angle"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Two straight lines cross. One of the four angles is 90 degrees.",
+      "a": "all 90 degrees",
+      "no": {
+       "You cannot tell.": "does-not-follow-the-line",
+       "two of 90, two of 180": "does-not-follow-the-line"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Angle A is 40 degrees on this page. Angle B is 50 degrees on the next page.",
+      "a": "Yes, because 40 + 50 = 90.",
+      "no": {
+       "No, they do not touch.": "thinks-pairs-must-touch",
+       "No, 40 is not equal to 50.": "thinks-the-parts-are-equal"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Two angles lie side by side and share a ray. One is 70 degrees, the other 30.",
+      "a": "adjacent only",
+      "no": {
+       "adjacent and supplementary": "thinks-neighbors-always-make-180",
+       "adjacent and complementary": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Three rays start at one point of a straight line, all on the same side. They make four angles: 30, 45, 60 and x degrees.",
+      "a": "45 degrees",
+      "no": {
+       "225 degrees": "uses-the-wrong-total",
+       "135 degrees": "forgets-to-subtract"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Mia: Two obtuse angles can be supplementary.",
+      "a": "No, their sum is over 180.",
+      "no": {
+       "Yes, 100 and 80 are an example.": "does-not-test-the-claim",
+       "Yes, if they share a ray.": "thinks-pairs-must-touch"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "90 degrees",
+      "no": {
+       "45 degrees": "uses-the-wrong-total",
+       "180 degrees": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i12",
+      "a": "95 degrees",
+      "no": {
+       "89 degrees": "does-not-test-the-claim",
+       "45 degrees": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The supplement of an angle is 3 times as large as the angle.",
+      "a": "45 degrees",
+      "no": {
+       "60 degrees": "divides-by-the-wrong-number",
+       "135 degrees": "gives-the-other-angle"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "An angle is 20 degrees.",
+      "a": "90 degrees",
+      "no": {
+       "160 degrees": "stops-one-step-early",
+       "70 degrees": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Angles A and B are both supplementary to angle C.",
+      "a": "A and B are equal.",
+      "no": {
+       "A and B are supplementary.": "adds-where-they-are-equal",
+       "A and B are both 90 degrees.": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Lines cross. Angles 1 and 2 are neighbors, angles 2 and 3 are neighbors.\nLine 1: angle 1 + angle 2 = 180\nLine 2: angle 2 + angle 3 = 180\nLine 3: so angle 1 = angle 2",
+      "a": "Line 3",
+      "no": {
+       "Line 1": "finds-the-wrong-slip",
+       "Line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "At a crossing, Tom reads one angle as 65 and the angle across from it as 115 degrees.",
+      "a": "He read the wrong scale once.",
+      "no": {
+       "The angles just happen to differ.": "does-not-follow-the-line",
+       "Nothing: they make 180.": "adds-where-they-are-equal"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A shut door makes one straight line with the wall beside its hinges. Now the door is open. It makes 110 degrees with that wall.",
+      "a": "70",
+      "no": {
+       "20": "uses-the-wrong-total",
+       "250": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A pole leans. It makes 72 degrees with the level ground. An upright post stands at the same spot.",
+      "a": "18 degrees",
+      "no": {
+       "108 degrees": "uses-the-wrong-total",
+       "72 degrees": "thinks-the-parts-are-equal"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A ray cuts a right angle so that one part is twice the other.",
+      "a": "30 degrees",
+      "no": {
+       "45 degrees": "thinks-the-parts-are-equal",
+       "60 degrees": "gives-the-other-angle"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A clock shows 1 o’clock. The hands make a small angle, and a large one on the other side.",
+      "a": "330 degrees",
+      "no": {
+       "150 degrees": "uses-the-wrong-total",
+       "30 degrees": "gives-the-other-angle"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Two equal angles share a ray and make a straight line.",
+      "a": "Both are right angles.",
+      "no": {
+       "Both are 45 degrees.": "uses-the-wrong-total",
+       "You need one of them first.": "does-not-follow-the-line"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Ana: “Vertical angles” are angles that stand upright.",
+      "a": "They lie across from each other at a crossing.",
+      "no": {
+       "They lie next to each other and share a ray.": "takes-the-neighbor-angle",
+       "She is right: one of the sides goes straight up.": "takes-the-name-for-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Three straight lines go through one point. Three angles next to each other on one side of a line are 50, 60 and x.",
+      "a": "70 degrees",
+      "no": {
+       "110 degrees": "forgets-to-subtract",
+       "250 degrees": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "2x and 80 degrees are vertical angles.",
+      "a": "40",
+      "no": {
+       "50": "adds-where-they-are-equal",
+       "80": "stops-one-step-early"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Angles A and B are supplementary. A gets 10 degrees larger, and they stay supplementary.",
+      "a": "It gets 10 degrees smaller.",
+      "no": {
+       "It gets 10 degrees larger.": "thinks-the-parts-are-equal",
+       "It stays as it is.": "does-not-follow-the-line"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two lines cross. The sum of two angles is 100 degrees.",
+      "a": "two across from each other",
+      "no": {
+       "two side by side": "takes-the-neighbor-angle",
+       "any two of them": "does-not-test-the-claim"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "x + 10 and x − 10 degrees make a straight line.",
+      "a": "100 and 80 degrees",
+      "no": {
+       "55 and 35 degrees": "uses-the-wrong-total",
+       "90 and 90 degrees": "gives-x-and-not-the-angle"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Raj solves: 3x + 60 = 180, x = 40. The angle was called 3x.",
+      "a": "The angle: 120 degrees.",
+      "no": {
+       "Nothing: the angle is 40 degrees.": "gives-x-and-not-the-angle",
+       "The complement: 50 degrees.": "uses-the-wrong-total"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A pizza is cut from edge to edge by two straight cuts that cross. One slice has a corner of 40 degrees.",
+      "a": "140 degrees",
+      "no": {
+       "40 degrees": "thinks-the-parts-are-equal",
+       "320 degrees": "uses-the-wrong-total"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-strips-cross",
+   "can": "prove",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "50",
+      "b": "130"
+     },
+     {
+      "a": "75",
+      "b": "105"
+     },
+     {
+      "a": "110",
+      "b": "70"
+     },
+     {
+      "a": "35",
+      "b": "145"
+     }
+    ]
+   },
+   "materials": "two strips of paper or two pencils, paper; a protractor if you have one",
+   "setup": "cross the strips on a sheet so that one angle is about {a} degrees; draw along both strips; name the angles 1, 2, 3, 4 around the crossing",
+   "ask": "without measuring: what are the other three? ({b}, {a}, {b}) | turn one strip a little: which angles grow, which shrink? | now prove that angles 1 and 3 are always equal: 1 and 2 make a straight line, 2 and 3 make a straight line; write both as equations | what do the two equations share? finish the proof in one sentence | does it still hold if one of the lines has a bend at the crossing? draw it and say which step fails",
+   "watch": [
+    {
+     "see": "the proof uses {a} and {b} only",
+     "means": "that is an example, not yet a proof",
+     "next": "write “angle 1” in place of {a}"
+    },
+    {
+     "see": "angles 1 and 2 are called equal",
+     "means": "they are neighbors; they are equal only when both are 90",
+     "next": "look across the crossing"
+    },
+    {
+     "see": "with the bend you still get equal angles",
+     "means": "by chance, or the bend is very small",
+     "next": "make a strong bend: neighbors no longer make 180"
+    },
+    {
+     "see": "the measured angles miss by a degree or two",
+     "means": "pencil lines have width",
+     "next": "trust the proof, and measure again with longer lines"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "parallel lines": "topic parallel-lines-and-transversals",
+  "angle sum of a triangle": "own topic",
+  "equations with fresh numbers": "no generator yet; twelve items of the list carry them"
+ },
+ "sources": [
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/geometry/vertical-angles/",
+  "https://thirdspacelearning.com/us/math-resources/topic-guides/geometry/adjacent-angles"
+ ],
+ "lines": {
+  "pairs.i1": "How large is each of the two?",
+  "pairs.i1.why": "They are equal: 3x + 10 = 5x − 20, so x = 15 and 3 × 15 + 10 = 55.",
+  "pairs.i2": "How large is the larger one?",
+  "pairs.i2.why": "x + 2x = 180, so x = 60 and 2x = 120.",
+  "pairs.i3": "How large is the smaller one?",
+  "pairs.i3.why": "x + x + 20 = 90, so 2x = 70 and x = 35.",
+  "pairs.i4": "What is x?",
+  "pairs.i4.why": "4x + x + 30 = 180, so 5x = 150.",
+  "pairs.i5": "What are the other three?",
+  "pairs.i5.why": "The one across is equal. Each neighbor makes a straight line with it.",
+  "pairs.i6": "What are the others?",
+  "pairs.i6.why": "180 − 90 = 90 for each neighbor, and the one across is equal.",
+  "pairs.i7": "Are they complementary?",
+  "pairs.i7.why": "Only the sum counts. The two angles need not lie side by side.",
+  "pairs.i8": "What are they?",
+  "pairs.i8.why": "70 + 30 = 100, which is neither 90 nor 180.",
+  "pairs.i9": "How large is x?",
+  "pairs.i9.why": "All four fill the straight line: 180 − 30 − 45 − 60 = 45.",
+  "pairs.i10": "What do you say?",
+  "pairs.i10.why": "Both are more than 90, so together they are more than 180. And 80 is not obtuse.",
+  "pairs.i11": "Which angle is equal to its own supplement?",
+  "pairs.i11.why": "x + x = 180 gives x = 90.",
+  "pairs.i12": "Which angle has no complement?",
+  "pairs.i12.why": "A complement is 90 minus the angle. 90 − 95 is less than zero.",
+  "pairs.i13": "How large is the angle?",
+  "pairs.i13.why": "The angle and three of its kind fill 180: 4x = 180.",
+  "pairs.i14": "By how much is its supplement larger than its complement?",
+  "pairs.i14.why": "The supplement is 160, the complement 70. The difference is 90 for every such angle.",
+  "pairs.i15": "What follows?",
+  "pairs.i15.why": "Both are what C leaves of 180: A = 180 − C and B = 180 − C.",
+  "pairs.i16": "Which line is wrong?",
+  "pairs.i16.why": "Both sums hold angle 2, so angle 1 = angle 3. These are the vertical angles.",
+  "pairs.i17": "What probably happened?",
+  "pairs.i17.why": "Angles across are equal. 65 and 115 are the two scales of a protractor at the same mark.",
+  "pairs.i18": "By how many degrees must it turn to be shut?",
+  "pairs.i18.why": "Shut, door and wall make a straight line: 180 − 110 = 70.",
+  "pairs.i19": "What angle do the pole and the post make?",
+  "pairs.i19.why": "Ground and post make a right angle: 90 − 72 = 18.",
+  "pairs.i20": "How large is the smaller part?",
+  "pairs.i20.why": "x + 2x = 90, so x = 30.",
+  "pairs.i21": "How large is the large one?",
+  "pairs.i21.why": "The hands make 30 degrees. A full turn is 360.",
+  "pairs.i22": "What do you know about them?",
+  "pairs.i22.why": "x + x = 180, so x = 90. That is how a right angle can be folded.",
+  "pairs.i23": "What do you tell her?",
+  "pairs.i23.why": "The word comes from vertex, the corner point. The lines can run in any direction.",
+  "pairs.i24": "How large is x?",
+  "pairs.i24.why": "The three fill one side of a straight line: 180 − 110.",
+  "pairs.i25": "What is x?",
+  "pairs.i25.why": "They are equal: 2x = 80.",
+  "pairs.i26": "What happens to B?",
+  "pairs.i26.why": "The sum stays 180. What one gains, the other loses.",
+  "pairs.i27": "Which two are they?",
+  "pairs.i27.why": "Neighbors always make 180 here. So the two are equal: 50 each.",
+  "pairs.i28": "How large are the angles?",
+  "pairs.i28.why": "2x = 180, so x = 90. Then add and subtract 10.",
+  "pairs.i29": "What is still missing?",
+  "pairs.i29.why": "x is not the angle. 3 × 40 = 120, and 120 + 60 = 180.",
+  "pairs.i30": "How large is the corner of the largest slice?",
+  "pairs.i30.why": "Straight cuts make neighbors that add up to 180."
+ }
+}

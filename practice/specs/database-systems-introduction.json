@@ -1,0 +1,1217 @@
+{
+ "topic": "database-systems-introduction",
+ "learner": "self",
+ "understand": {
+  "what": "a database is data kept in a fixed order so that it can be searched and changed safely; the program that looks after it is the database management system (DBMS)",
+  "table": "in a relational database, the common kind, data stand in tables: a row is one thing, a column is one property, and an ID number tells rows apart",
+  "link": "tables point at one another by IDs, so each fact stands in one place only",
+  "rules": "the DBMS checks rules for what may go in; helps many people work at once; finds rows fast, often with an index; brings the data back to a sound state after a crash",
+  "limit": "a rule can refuse text where a number belongs; it cannot know that a well-formed number is false",
+  "sheet": "a spreadsheet is fine for a small list with few users; it was not built for many programs writing at once"
+ },
+ "can": {
+  "find": {
+   "claim": "produce",
+   "does": "says which rows a question finds"
+  },
+  "join": {
+   "claim": "produce",
+   "does": "follows an ID from one table to another"
+  },
+  "job": {
+   "claim": "recognize",
+   "does": "tells which service of a DBMS a story needs"
+  },
+  "design": {
+   "claim": "produce",
+   "does": "designs tables with no fact written twice"
+  },
+  "lost": {
+   "claim": "explain",
+   "does": "plays through a lost update and stops it"
+  }
+ },
+ "errors": {
+  "uses-one-condition": {
+   "looks": "checks only one of two conditions",
+   "suggests": "the second one is easy to forget",
+   "next": "put one finger on each condition"
+  },
+  "mixes-up-and-or": {
+   "looks": "takes rows that fit either condition when both are asked, or the reverse",
+   "suggests": "and, or are used loosely in speech",
+   "next": "AND: both must fit; OR: one is enough"
+  },
+  "misses-the-border": {
+   "looks": "counts or drops the border value",
+   "suggests": "more than 10 leaves out the 10; at least 10 takes it in",
+   "next": "test the border value alone"
+  },
+  "stops-at-the-id": {
+   "looks": "gives the number and not what it stands for",
+   "suggests": "the way through the second table is missing",
+   "next": "look the ID up in the other table"
+  },
+  "reads-the-wrong-row": {
+   "looks": "slips into another row",
+   "suggests": "rows stand close together",
+   "next": "lay a ruler under the row"
+  },
+  "mixes-up-the-services": {
+   "looks": "names another service",
+   "suggests": "several services work together in real life",
+   "next": "ask: who or what caused the trouble here?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-rows-come-back",
+   "can": "find",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "find",
+    "items": [
+     {
+      "id": "i1",
+      "show": "title | year | pages\nDune Map | 1998 | 120\nOwl Night | 2010 | 80\nSalt | 2010 | 200\nTin Boat | 2015 | 120\nZebra | 2021 | 95",
+      "a": "Salt",
+      "no": {
+       "Owl Night, Salt": "uses-one-condition",
+       "Dune Map, Owl Night, Salt, Tin Boat": "mixes-up-and-or",
+       "Dune Map, Salt, Tin Boat": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "title | year | pages\nDune Map | 1998 | 120\nOwl Night | 2010 | 80\nSalt | 2010 | 200\nTin Boat | 2015 | 120\nZebra | 2021 | 95",
+      "a": "Dune Map, Tin Boat",
+      "no": {
+       "Tin Boat": "uses-one-condition",
+       "Dune Map, Salt, Tin Boat": "misses-the-border",
+       "Dune Map, Owl Night, Tin Boat, Zebra": "misses-the-border"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "title | year | pages\nDune Map | 1998 | 120\nOwl Night | 2010 | 80\nSalt | 2010 | 200\nTin Boat | 2015 | 120\nZebra | 2021 | 95",
+      "a": "Tin Boat, Zebra",
+      "no": {
+       "Zebra": "uses-one-condition",
+       "Owl Night, Salt, Tin Boat, Zebra": "misses-the-border",
+       "Dune Map, Owl Night, Salt": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "title | year | pages\nDune Map | 1998 | 120\nOwl Night | 2010 | 80\nSalt | 2010 | 200\nTin Boat | 2015 | 120\nZebra | 2021 | 95",
+      "a": "Owl Night, Zebra",
+      "no": {
+       "Zebra": "uses-one-condition",
+       "Owl Night, Salt, Tin Boat, Zebra": "uses-one-condition",
+       "Dune Map, Salt, Tin Boat": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "title | year | pages\nDune Map | 1998 | 120\nOwl Night | 2010 | 80\nSalt | 2010 | 200\nTin Boat | 2015 | 120\nZebra | 2021 | 95",
+      "a": "Dune Map, Salt",
+      "no": {
+       "none": "mixes-up-and-or",
+       "Dune Map": "uses-one-condition",
+       "Salt": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "title | year | pages\nDune Map | 1998 | 120\nOwl Night | 2010 | 80\nSalt | 2010 | 200\nTin Boat | 2015 | 120\nZebra | 2021 | 95",
+      "a": "none",
+      "no": {
+       "Tin Boat": "uses-one-condition",
+       "Salt, Tin Boat": "mixes-up-and-or",
+       "Salt": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "name | town | age\nAda | Lund | 12\nBen | Orly | 14\nChi | Lund | 15\nDov | Kiel | 14\nEve | Lund | 14",
+      "a": "Chi, Eve",
+      "no": {
+       "Eve": "uses-one-condition",
+       "Ada, Chi, Eve": "uses-one-condition",
+       "Ada, Ben, Chi, Dov, Eve": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "name | town | age\nAda | Lund | 12\nBen | Orly | 14\nChi | Lund | 15\nDov | Kiel | 14\nEve | Lund | 14",
+      "a": "Ben, Dov, Eve",
+      "no": {
+       "Eve": "uses-one-condition",
+       "Ben, Chi, Dov, Eve": "misses-the-border",
+       "Ada, Ben, Dov, Eve": "misses-the-border"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "name | town | age\nAda | Lund | 12\nBen | Orly | 14\nChi | Lund | 15\nDov | Kiel | 14\nEve | Lund | 14",
+      "a": "Chi",
+      "no": {
+       "Ada, Chi, Eve": "uses-one-condition",
+       "Chi, Eve": "misses-the-border",
+       "Ada, Ben, Dov, Eve": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "name | town | age\nAda | Lund | 12\nBen | Orly | 14\nChi | Lund | 15\nDov | Kiel | 14\nEve | Lund | 14",
+      "a": "Ben, Dov",
+      "no": {
+       "Dov": "uses-one-condition",
+       "Ada, Chi, Eve": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "name | town | age\nAda | Lund | 12\nBen | Orly | 14\nChi | Lund | 15\nDov | Kiel | 14\nEve | Lund | 14",
+      "a": "Ada, Dov",
+      "no": {
+       "Dov": "uses-one-condition",
+       "none": "mixes-up-and-or",
+       "Ada": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "name | town | age\nAda | Lund | 12\nBen | Orly | 14\nChi | Lund | 15\nDov | Kiel | 14\nEve | Lund | 14",
+      "a": "none",
+      "no": {
+       "Ben": "uses-one-condition",
+       "Ben, Chi": "mixes-up-and-or",
+       "Chi": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "item | color | price\nbag | red | 20\nbelt | blue | 12\ncap | red | 9\nscarf | blue | 20\nsock | red | 4",
+      "a": "cap, sock",
+      "no": {
+       "bag, cap, sock": "uses-one-condition",
+       "bag, belt, scarf": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "item | color | price\nbag | red | 20\nbelt | blue | 12\ncap | red | 9\nscarf | blue | 20\nsock | red | 4",
+      "a": "bag, scarf",
+      "no": {
+       "scarf": "uses-one-condition",
+       "bag, belt, cap, scarf, sock": "misses-the-border",
+       "belt, cap, sock": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "item | color | price\nbag | red | 20\nbelt | blue | 12\ncap | red | 9\nscarf | blue | 20\nsock | red | 4",
+      "a": "belt",
+      "no": {
+       "none": "reads-the-wrong-row",
+       "belt, scarf": "uses-one-condition",
+       "belt, cap, scarf, sock": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "item | color | price\nbag | red | 20\nbelt | blue | 12\ncap | red | 9\nscarf | blue | 20\nsock | red | 4",
+      "a": "belt, scarf, sock",
+      "no": {
+       "sock": "uses-one-condition",
+       "none": "mixes-up-and-or",
+       "belt, scarf": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "item | color | price\nbag | red | 20\nbelt | blue | 12\ncap | red | 9\nscarf | blue | 20\nsock | red | 4",
+      "a": "scarf",
+      "no": {
+       "belt, scarf": "uses-one-condition",
+       "bag, belt, scarf": "mixes-up-and-or",
+       "bag, scarf": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "item | color | price\nbag | red | 20\nbelt | blue | 12\ncap | red | 9\nscarf | blue | 20\nsock | red | 4",
+      "a": "none",
+      "no": {
+       "bag, cap, sock": "uses-one-condition",
+       "bag": "misses-the-border",
+       "bag, belt, cap, scarf, sock": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "train | to | minutes\nT1 | Ulm | 45\nT2 | Bonn | 30\nT3 | Ulm | 60\nT4 | Jena | 45\nT5 | Bonn | 75",
+      "a": "T1",
+      "no": {
+       "none": "reads-the-wrong-row",
+       "T1, T3": "uses-one-condition",
+       "T1, T2, T3, T4": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "train | to | minutes\nT1 | Ulm | 45\nT2 | Bonn | 30\nT3 | Ulm | 60\nT4 | Jena | 45\nT5 | Bonn | 75",
+      "a": "T1, T2, T4",
+      "no": {
+       "T4": "uses-one-condition",
+       "T2": "misses-the-border",
+       "T3, T5": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "train | to | minutes\nT1 | Ulm | 45\nT2 | Bonn | 30\nT3 | Ulm | 60\nT4 | Jena | 45\nT5 | Bonn | 75",
+      "a": "T5",
+      "no": {
+       "T2, T5": "uses-one-condition",
+       "T1, T2, T3, T4, T5": "mixes-up-and-or",
+       "T1, T3, T4, T5": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "train | to | minutes\nT1 | Ulm | 45\nT2 | Bonn | 30\nT3 | Ulm | 60\nT4 | Jena | 45\nT5 | Bonn | 75",
+      "a": "T4, T5",
+      "no": {
+       "T5": "uses-one-condition",
+       "none": "mixes-up-and-or",
+       "T4": "uses-one-condition"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "train | to | minutes\nT1 | Ulm | 45\nT2 | Bonn | 30\nT3 | Ulm | 60\nT4 | Jena | 45\nT5 | Bonn | 75",
+      "a": "T2, T4",
+      "no": {
+       "T4": "uses-one-condition",
+       "T2, T4, T5": "uses-one-condition",
+       "T1, T2, T4, T5": "mixes-up-and-or"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "train | to | minutes\nT1 | Ulm | 45\nT2 | Bonn | 30\nT3 | Ulm | 60\nT4 | Jena | 45\nT5 | Bonn | 75",
+      "a": "none",
+      "no": {
+       "T4": "uses-one-condition",
+       "T2, T4": "mixes-up-and-or",
+       "T2": "uses-one-condition"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "follow-the-number",
+   "can": "join",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "join",
+    "items": [
+     {
+      "id": "i1",
+      "show": "members: ID | name\n1 | Ada\n2 | Ben\n3 | Chi\n4 | Dov\nloans: member | book\n3 | Salt\n1 | Zebra\n3 | Owl Night\n4 | Tin Boat",
+      "a": "Chi",
+      "no": {
+       "3": "stops-at-the-id",
+       "Ada": "reads-the-wrong-row",
+       "Ben": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "members: ID | name\n1 | Ada\n2 | Ben\n3 | Chi\n4 | Dov\nloans: member | book\n3 | Salt\n1 | Zebra\n3 | Owl Night\n4 | Tin Boat",
+      "a": "Ada",
+      "no": {
+       "1": "stops-at-the-id",
+       "Ben": "reads-the-wrong-row",
+       "Chi": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "members: ID | name\n1 | Ada\n2 | Ben\n3 | Chi\n4 | Dov\nloans: member | book\n3 | Salt\n1 | Zebra\n3 | Owl Night\n4 | Tin Boat",
+      "a": "Chi",
+      "no": {
+       "3": "stops-at-the-id",
+       "Ada": "reads-the-wrong-row",
+       "Ben": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "members: ID | name\n1 | Ada\n2 | Ben\n3 | Chi\n4 | Dov\nloans: member | book\n3 | Salt\n1 | Zebra\n3 | Owl Night\n4 | Tin Boat",
+      "a": "Dov",
+      "no": {
+       "4": "stops-at-the-id",
+       "Ada": "reads-the-wrong-row",
+       "Ben": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "members: ID | name\n1 | Ada\n2 | Ben\n3 | Chi\n4 | Dov\nloans: member | book\n3 | Salt\n1 | Zebra\n3 | Owl Night\n4 | Tin Boat",
+      "a": "nothing at all",
+      "no": {
+       "Zebra and Tin Boat": "reads-the-wrong-row",
+       "Zebra": "reads-the-wrong-row",
+       "2": "stops-at-the-id"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "members: ID | name\n1 | Ada\n2 | Ben\n3 | Chi\n4 | Dov\nloans: member | book\n3 | Salt\n1 | Zebra\n3 | Owl Night\n4 | Tin Boat",
+      "a": "Salt and Owl Night",
+      "no": {
+       "Salt only": "reads-the-wrong-row",
+       "Zebra and Owl Night": "reads-the-wrong-row",
+       "nothing at all": "stops-at-the-id"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "teams: ID | name\n1 | Foxes\n2 | Owls\n3 | Bears\n4 | Crows\nplayers: team | player\n2 | Ida\n4 | Jon\n2 | Kim\n1 | Leo",
+      "a": "Owls",
+      "no": {
+       "2": "stops-at-the-id",
+       "Foxes": "reads-the-wrong-row",
+       "Bears": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "teams: ID | name\n1 | Foxes\n2 | Owls\n3 | Bears\n4 | Crows\nplayers: team | player\n2 | Ida\n4 | Jon\n2 | Kim\n1 | Leo",
+      "a": "Crows",
+      "no": {
+       "4": "stops-at-the-id",
+       "Owls": "reads-the-wrong-row",
+       "Foxes": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "teams: ID | name\n1 | Foxes\n2 | Owls\n3 | Bears\n4 | Crows\nplayers: team | player\n2 | Ida\n4 | Jon\n2 | Kim\n1 | Leo",
+      "a": "Owls",
+      "no": {
+       "2": "stops-at-the-id",
+       "Bears": "reads-the-wrong-row",
+       "Foxes": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "teams: ID | name\n1 | Foxes\n2 | Owls\n3 | Bears\n4 | Crows\nplayers: team | player\n2 | Ida\n4 | Jon\n2 | Kim\n1 | Leo",
+      "a": "Foxes",
+      "no": {
+       "1": "stops-at-the-id",
+       "Crows": "reads-the-wrong-row",
+       "Owls": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "teams: ID | name\n1 | Foxes\n2 | Owls\n3 | Bears\n4 | Crows\nplayers: team | player\n2 | Ida\n4 | Jon\n2 | Kim\n1 | Leo",
+      "a": "Ida and Kim",
+      "no": {
+       "Ida only": "reads-the-wrong-row",
+       "Jon and Kim": "reads-the-wrong-row",
+       "nothing at all": "stops-at-the-id"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "teams: ID | name\n1 | Foxes\n2 | Owls\n3 | Bears\n4 | Crows\nplayers: team | player\n2 | Ida\n4 | Jon\n2 | Kim\n1 | Leo",
+      "a": "nothing at all",
+      "no": {
+       "Ida, Jon, Kim and Leo": "reads-the-wrong-row",
+       "Jon": "reads-the-wrong-row",
+       "3": "stops-at-the-id"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "rooms: ID | name\n7 | Lab\n8 | Hall\n9 | Attic\n6 | Studio\nlessons: room | lesson\n8 | music\n6 | art\n9 | chess\n8 | dance",
+      "a": "Hall",
+      "no": {
+       "8": "stops-at-the-id",
+       "Lab": "reads-the-wrong-row",
+       "Attic": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "rooms: ID | name\n7 | Lab\n8 | Hall\n9 | Attic\n6 | Studio\nlessons: room | lesson\n8 | music\n6 | art\n9 | chess\n8 | dance",
+      "a": "Studio",
+      "no": {
+       "6": "stops-at-the-id",
+       "Hall": "reads-the-wrong-row",
+       "Lab": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "rooms: ID | name\n7 | Lab\n8 | Hall\n9 | Attic\n6 | Studio\nlessons: room | lesson\n8 | music\n6 | art\n9 | chess\n8 | dance",
+      "a": "Attic",
+      "no": {
+       "9": "stops-at-the-id",
+       "Lab": "reads-the-wrong-row",
+       "Hall": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "rooms: ID | name\n7 | Lab\n8 | Hall\n9 | Attic\n6 | Studio\nlessons: room | lesson\n8 | music\n6 | art\n9 | chess\n8 | dance",
+      "a": "Hall",
+      "no": {
+       "8": "stops-at-the-id",
+       "Studio": "reads-the-wrong-row",
+       "Lab": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "rooms: ID | name\n7 | Lab\n8 | Hall\n9 | Attic\n6 | Studio\nlessons: room | lesson\n8 | music\n6 | art\n9 | chess\n8 | dance",
+      "a": "nothing at all",
+      "no": {
+       "music, art and chess": "reads-the-wrong-row",
+       "art": "reads-the-wrong-row",
+       "7": "stops-at-the-id"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "rooms: ID | name\n7 | Lab\n8 | Hall\n9 | Attic\n6 | Studio\nlessons: room | lesson\n8 | music\n6 | art\n9 | chess\n8 | dance",
+      "a": "music and dance",
+      "no": {
+       "music only": "reads-the-wrong-row",
+       "music, art and dance": "reads-the-wrong-row",
+       "nothing at all": "stops-at-the-id"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "makers: ID | name\n5 | Nor\n6 | Pax\n7 | Rio\n8 | Sol\nbikes: maker | bike\n6 | Swift\n7 | Trail 9\n5 | Hill\n6 | Dart",
+      "a": "Pax",
+      "no": {
+       "6": "stops-at-the-id",
+       "Nor": "reads-the-wrong-row",
+       "Rio": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "makers: ID | name\n5 | Nor\n6 | Pax\n7 | Rio\n8 | Sol\nbikes: maker | bike\n6 | Swift\n7 | Trail 9\n5 | Hill\n6 | Dart",
+      "a": "Rio",
+      "no": {
+       "7": "stops-at-the-id",
+       "Pax": "reads-the-wrong-row",
+       "Nor": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "makers: ID | name\n5 | Nor\n6 | Pax\n7 | Rio\n8 | Sol\nbikes: maker | bike\n6 | Swift\n7 | Trail 9\n5 | Hill\n6 | Dart",
+      "a": "Nor",
+      "no": {
+       "5": "stops-at-the-id",
+       "Rio": "reads-the-wrong-row",
+       "Pax": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "makers: ID | name\n5 | Nor\n6 | Pax\n7 | Rio\n8 | Sol\nbikes: maker | bike\n6 | Swift\n7 | Trail 9\n5 | Hill\n6 | Dart",
+      "a": "Pax",
+      "no": {
+       "6": "stops-at-the-id",
+       "Sol": "reads-the-wrong-row",
+       "Nor": "reads-the-wrong-row"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "makers: ID | name\n5 | Nor\n6 | Pax\n7 | Rio\n8 | Sol\nbikes: maker | bike\n6 | Swift\n7 | Trail 9\n5 | Hill\n6 | Dart",
+      "a": "Swift and Dart",
+      "no": {
+       "Swift only": "reads-the-wrong-row",
+       "Trail 9 and Dart": "reads-the-wrong-row",
+       "nothing at all": "stops-at-the-id"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "makers: ID | name\n5 | Nor\n6 | Pax\n7 | Rio\n8 | Sol\nbikes: maker | bike\n6 | Swift\n7 | Trail 9\n5 | Hill\n6 | Dart",
+      "a": "nothing at all",
+      "no": {
+       "Swift and Trail 9": "reads-the-wrong-row",
+       "Trail 9": "reads-the-wrong-row",
+       "8": "stops-at-the-id"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-the-system-does-for-you",
+   "can": "job",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "job",
+    "groups": {
+     "r": "it checks what may go in",
+     "m": "it lets many work at once",
+     "f": "it finds things fast",
+     "c": "it recovers after a crash"
+    },
+    "items": [
+     {
+      "t": "A form wants a birth year. Somebody types “blue”, and it is refused.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Each member needs an ID. A second member with ID 12 is turned away.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "An order for customer 88 is refused, since there is no customer 88.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A row with an empty name does not get in.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A price of −5 is sent back with a message.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A grade of 140 is refused where the scale ends at 100.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "“31 February” is refused as a date.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A country code with nine letters is refused; two are allowed.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A seat number is refused because the same seat is listed already.",
+      "g": "r",
+      "e": {
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Two clerks change the same address in the same second. Neither change gets lost unseen.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A thousand people read the timetable while an editor changes it.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Two buyers click on the last ticket together. One gets it, the other is told: sold out.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Two tills take jars off the same stock number at once. The count is right at the end.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "Three nurses add notes to one record from three screens. All notes stay.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "While one teacher types marks, another prints the list. No mark appears half typed.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "Two players join a game with one free place. Only one gets in.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Fifty scouts sign up in one minute. No place is given twice.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Two editors correct the same line. The later one is warned that it has changed.",
+      "g": "m",
+      "e": {
+       "r": "mixes-up-the-services",
+       "f": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "One name among ten million is found in a blink.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A shop looks up an order by its number and does not read all orders.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "A search by town was slow. After an index on town it is quick.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The library finds all books by one writer without going through every row.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A phone shows the ten newest messages at once out of two hundred thousand.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The system picks the shorter of two ways to answer a question.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A map app gets the stops near one street without testing every stop.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "A plate number is typed, and the car appears at once from a list of millions.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A word is looked up in a million texts within a second.",
+      "g": "f",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "c": "mixes-up-the-services"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The power fails in the middle of a transfer. Afterwards no money is missing.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A server falls over at noon. The order confirmed at 11:59 is still there.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "A program breaks off after three of five steps. The three are undone.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A plug is pulled while a list is saved. The old list is whole after the restart.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A computer freezes while booking a seat and a meal. It holds both or neither.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "After a blackout the system reads its log and puts itself in order.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "A battery dies during an update. The half-done update leaves no trace.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "The machine restarts by itself. Every confirmed vote is still counted.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "A cable is cut in the middle of a change. The change is taken back whole.",
+      "g": "c",
+      "e": {
+       "r": "mixes-up-the-services",
+       "m": "mixes-up-the-services",
+       "f": "mixes-up-the-services"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "no-fact-twice",
+   "can": "design",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "a music club",
+      "l": "Ada, Lund, violin, room 7 / Ada, Lund, piano, room 9 / Ben, Orly, piano, room 9",
+      "f": "Ada’s town and the room for piano stand there twice",
+      "s": "members (ID, name, town); instruments (ID, name, room); lessons (member ID, instrument ID)"
+     },
+     {
+      "c": "a tool library",
+      "l": "saw 1, Mei, North Street, May 3 / saw 2, Mei, North Street, May 9 / drill, Omar, Mill Road, May 9",
+      "f": "Mei’s address stands there twice",
+      "s": "people (ID, name, street); tools (ID, name); loans (person ID, tool ID, date)"
+     },
+     {
+      "c": "a film night",
+      "l": "Salt, 95 minutes, May 2, hall / Salt, 95 minutes, May 9, barn / Zebra, 80 minutes, May 9, hall",
+      "f": "the length of Salt stands there twice",
+      "s": "films (ID, title, minutes); showings (film ID, date, place)"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "somebody keeps {c} in one long list (invented people):\n{l}",
+   "ask": "find a fact that stands there more than once ({f}) | say what goes wrong if it changes and only one of the two places is corrected | cut the list into tables: one for each kind of thing; give every row an ID | write down which column points at which table | one good answer: {s} | test it: change one fact; how many places do you have to touch? it should be one | write two rules that the database should check",
+   "watch": [
+    {
+     "see": "you use the name as the ID",
+     "means": "two people can have the same name",
+     "next": "give numbers"
+    },
+    {
+     "see": "your tables are other than the ones given",
+     "means": "there is more than one good design",
+     "next": "test it: is any fact written twice?"
+    },
+    {
+     "see": "the date or the lesson fits in no table",
+     "means": "it belongs to two things at once",
+     "next": "make a table for the link itself"
+    }
+   ],
+   "safety": "invented people only: no real names or addresses"
+  },
+  {
+   "id": "the-lost-update",
+   "can": "lost",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "n": "12 jars of honey",
+      "a": "sells 3",
+      "b": "sells 2",
+      "w": "10 or 9",
+      "r": "7"
+     },
+     {
+      "n": "20 free places",
+      "a": "gives away 4",
+      "b": "gives away 5",
+      "w": "16 or 15",
+      "r": "11"
+     },
+     {
+      "n": "30 stamps",
+      "a": "uses 10",
+      "b": "adds 6",
+      "w": "20 or 36",
+      "r": "26"
+     }
+    ]
+   },
+   "materials": "paper and pencil; two pens if you have them",
+   "setup": "a sheet on the wall says: {n}; clerk A {a}, clerk B {b}; play both, or take one with a partner",
+   "ask": "first the bad way: both read the sheet and remember the number | A works out the new number and writes it over the old one; then B does the same with the number B remembers | what does the sheet say now ({w}, whoever writes last), and what should it say ({r})? | now a rule: who wants to change the number takes the pen, reads, writes, and puts the pen back | play it again: is it right in both orders? | what does the rule cost when a hundred clerks wait? find a better rule: must they wait if they want two different numbers?",
+   "watch": [
+    {
+     "see": "it comes out right although both read first",
+     "means": "perhaps one read after the other had written",
+     "next": "read both before anyone writes"
+    },
+    {
+     "see": "you say: be more careful",
+     "means": "care does not help, for each did the sum rightly",
+     "next": "look at the moment of reading"
+    },
+    {
+     "see": "you let clerks lock only one number",
+     "means": "real systems do much the same",
+     "next": "ask what happens if two clerks each hold what the other needs"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "writing SQL": "later topics; here questions are asked in words",
+  "which product to use": "changes too fast",
+  "other kinds of database": "named on the page only"
+ },
+ "sources": [
+  "https://www.sqlite.org/transactional.html (opened)",
+  "all queries run with SQLite"
+ ],
+ "lines": {
+  "find.i1": "which books does this question find: published in 2010, with more than 100 pages?",
+  "find.i1.why": "Both conditions must hold in the same row. Only Salt passes the test.",
+  "find.i2": "which books does this question find: with exactly 120 pages?",
+  "find.i2.why": "Go down one column and test each row. Dune Map and Tin Boat pass the test.",
+  "find.i3": "which books does this question find: published after 2010?",
+  "find.i3.why": "Go down one column and test each row. Tin Boat and Zebra pass the test.",
+  "find.i4": "which books does this question find: published in 2010 or later, with fewer than 100 pages?",
+  "find.i4.why": "Both conditions must hold in the same row. Owl Night and Zebra pass the test.",
+  "find.i5": "which books does this question find: published before 2000, or with more than 150 pages, or both?",
+  "find.i5.why": "One of the two conditions is enough. Dune Map and Salt pass the test.",
+  "find.i6": "which books does this question find: published in 2015, with more than 150 pages?",
+  "find.i6.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "find.i7": "which members does this question find: from Lund, at least 14?",
+  "find.i7.why": "Both conditions must hold in the same row. Chi and Eve pass the test.",
+  "find.i8": "which members does this question find: exactly 14?",
+  "find.i8.why": "Go down one column and test each row. Ben, Dov and Eve pass the test.",
+  "find.i9": "which members does this question find: from Lund, older than 14?",
+  "find.i9.why": "Both conditions must hold in the same row. Only Chi passes the test.",
+  "find.i10": "which members does this question find: not from Lund?",
+  "find.i10.why": "Go down one column and test each row. Ben and Dov pass the test.",
+  "find.i11": "which members does this question find: from Kiel, or under 13?",
+  "find.i11.why": "One of the two conditions is enough. Ada and Dov pass the test.",
+  "find.i12": "which members does this question find: from Orly, older than 14?",
+  "find.i12.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "find.i13": "which things does this question find: red, for less than 10?",
+  "find.i13.why": "Both conditions must hold in the same row. cap and sock pass the test.",
+  "find.i14": "which things does this question find: for exactly 20?",
+  "find.i14.why": "Go down one column and test each row. bag and scarf pass the test.",
+  "find.i15": "which things does this question find: blue, for 12 or less?",
+  "find.i15.why": "Both conditions must hold in the same row. Only belt passes the test.",
+  "find.i16": "which things does this question find: blue, or for less than 5?",
+  "find.i16.why": "One of the two conditions is enough. belt, scarf and sock pass the test.",
+  "find.i17": "which things does this question find: not red, for more than 12?",
+  "find.i17.why": "Both conditions must hold in the same row. Only scarf passes the test.",
+  "find.i18": "which things does this question find: red, for more than 20?",
+  "find.i18.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "find.i19": "which trains does this question find: to Ulm, in under 60 minutes?",
+  "find.i19.why": "Both conditions must hold in the same row. Only T1 passes the test.",
+  "find.i20": "which trains does this question find: in 45 minutes or less?",
+  "find.i20.why": "Go down one column and test each row. T1, T2 and T4 pass the test.",
+  "find.i21": "which trains does this question find: to Bonn, in more than 30 minutes?",
+  "find.i21.why": "Both conditions must hold in the same row. Only T5 passes the test.",
+  "find.i22": "which trains does this question find: to Jena, or in more than 60 minutes?",
+  "find.i22.why": "One of the two conditions is enough. T4 and T5 pass the test.",
+  "find.i23": "which trains does this question find: not to Ulm, in under 60 minutes?",
+  "find.i23.why": "Both conditions must hold in the same row. T2 and T4 pass the test.",
+  "find.i24": "which trains does this question find: to Jena, in under 45 minutes?",
+  "find.i24.why": "Both conditions must hold in the same row. No row passes. An empty result is a right answer too.",
+  "join.i1": "which member borrowed Salt? give the name",
+  "join.i1.why": "Salt stands beside the number 3. In members, 3 is Chi.",
+  "join.i2": "which member borrowed Zebra? give the name",
+  "join.i2.why": "Zebra stands beside the number 1. In members, 1 is Ada.",
+  "join.i3": "which member borrowed Owl Night? give the name",
+  "join.i3.why": "Owl Night stands beside the number 3. In members, 3 is Chi.",
+  "join.i4": "which member borrowed Tin Boat? give the name",
+  "join.i4.why": "Tin Boat stands beside the number 4. In members, 4 is Dov.",
+  "join.i5": "what does the table “loans” hold for Ben?",
+  "join.i5.why": "Ben has the number 2. That number does not occur in loans.",
+  "join.i6": "what does the table “loans” hold for Chi?",
+  "join.i6.why": "Chi has the number 3. It stands beside Salt and beside Owl Night.",
+  "join.i7": "which team has the player Ida? give the name",
+  "join.i7.why": "Ida stands beside the number 2. In teams, 2 is Owls.",
+  "join.i8": "which team has the player Jon? give the name",
+  "join.i8.why": "Jon stands beside the number 4. In teams, 4 is Crows.",
+  "join.i9": "which team has the player Kim? give the name",
+  "join.i9.why": "Kim stands beside the number 2. In teams, 2 is Owls.",
+  "join.i10": "which team has the player Leo? give the name",
+  "join.i10.why": "Leo stands beside the number 1. In teams, 1 is Foxes.",
+  "join.i11": "what does the table “players” hold for Owls?",
+  "join.i11.why": "Owls has the number 2. It stands beside Ida and beside Kim.",
+  "join.i12": "what does the table “players” hold for Bears?",
+  "join.i12.why": "Bears has the number 3. That number does not occur in players.",
+  "join.i13": "which room is used for music? give the name",
+  "join.i13.why": "music stands beside the number 8. In rooms, 8 is Hall.",
+  "join.i14": "which room is used for art? give the name",
+  "join.i14.why": "art stands beside the number 6. In rooms, 6 is Studio.",
+  "join.i15": "which room is used for chess? give the name",
+  "join.i15.why": "chess stands beside the number 9. In rooms, 9 is Attic.",
+  "join.i16": "which room is used for dance? give the name",
+  "join.i16.why": "dance stands beside the number 8. In rooms, 8 is Hall.",
+  "join.i17": "what does the table “lessons” hold for Lab?",
+  "join.i17.why": "Lab has the number 7. That number does not occur in lessons.",
+  "join.i18": "what does the table “lessons” hold for Hall?",
+  "join.i18.why": "Hall has the number 8. It stands beside music and beside dance.",
+  "join.i19": "which maker makes Swift? give the name",
+  "join.i19.why": "Swift stands beside the number 6. In makers, 6 is Pax.",
+  "join.i20": "which maker makes Trail 9? give the name",
+  "join.i20.why": "Trail 9 stands beside the number 7. In makers, 7 is Rio.",
+  "join.i21": "which maker makes Hill? give the name",
+  "join.i21.why": "Hill stands beside the number 5. In makers, 5 is Nor.",
+  "join.i22": "which maker makes Dart? give the name",
+  "join.i22.why": "Dart stands beside the number 6. In makers, 6 is Pax.",
+  "join.i23": "what does the table “bikes” hold for Pax?",
+  "join.i23.why": "Pax has the number 6. It stands beside Swift and beside Dart.",
+  "join.i24": "what does the table “bikes” hold for Sol?",
+  "join.i24.why": "Sol has the number 8. That number does not occur in bikes.",
+  "job": "which service of a database system does the story show?",
+  "job.r": "A rule in the table refuses values that do not fit.",
+  "job.m": "The system puts changes that touch the same thing in order.",
+  "job.f": "An index leads to the rows, much as the index of a book does.",
+  "job.c": "A change is done as a whole or not at all, and finished changes stay.",
+  "job.r1": "The column takes numbers only.",
+  "job.r2": "The ID must occur only once.",
+  "job.r3": "A number may point only at a row that exists.",
+  "job.r4": "The table says that a name must be there.",
+  "job.r5": "The rule asks for a price of 0 or more.",
+  "job.r6": "The value lies outside the limits that the table allows.",
+  "job.r7": "The column takes real dates only.",
+  "job.r8": "The length is part of the rule.",
+  "job.r9": "Seat numbers must be different, whoever types them and whenever.",
+  "job.r10": "The second has to wait or is told that the row has changed.",
+  "job.r11": "Readers get a sound version, not one that is half changed.",
+  "job.r12": "The two clicks are treated one after the other.",
+  "job.r13": "Without order, one of the two subtractions could be lost.",
+  "job.r14": "Each change is added without wiping out the others.",
+  "job.r15": "Others see a change only when it is finished.",
+  "job.r16": "The free place is given out once, though both asked together.",
+  "job.r17": "The sign-ups are put in a row, one after another.",
+  "job.r18": "The warning keeps the first correction from being wiped out.",
+  "job.r19": "The index makes it needless to read all ten million.",
+  "job.r20": "A list sorted by number leads straight to the row.",
+  "job.r21": "The index is a second, sorted way to the same rows.",
+  "job.r22": "An index on the writer points to those rows.",
+  "job.r23": "Messages are kept in order of time, so the newest are at hand.",
+  "job.r24": "It plans the search before it begins.",
+  "job.r25": "Places are filed by area.",
+  "job.r26": "The numbers are filed in order.",
+  "job.r27": "A list of words says in which texts each one stands.",
+  "job.r28": "Taking from one and giving to the other count as one change.",
+  "job.r29": "What was confirmed had been written down safely first.",
+  "job.r30": "All five or none: that is the rule for one change.",
+  "job.r31": "The new list was not finished, so the old one counts.",
+  "job.r32": "The two belong to one change.",
+  "job.r33": "The log says what was finished and what was not.",
+  "job.r34": "What was not finished is taken back.",
+  "job.r35": "Confirmed means stored for good.",
+  "job.r36": "It could not be finished, so nothing of it stays."
+ }
+}

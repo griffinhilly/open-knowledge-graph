@@ -31,60 +31,75 @@ status: validated
 # Impressionism and Post-Impressionism
 
 ## Core Idea
-Impressionism (1860s–1880s) broke from academic painting by capturing the transient effects of light and color in the open air, sacrificing tight finish for optical immediacy. The movement was inseparable from modernity: railways, leisure culture, and photography all shaped what Impressionists chose to paint and how. Post-Impressionism is not a unified movement but a label for diverse artists (Cézanne, Van Gogh, Gauguin, Seurat) who each pushed beyond Impressionism's perceptual focus: Cézanne toward geometric structure, Van Gogh toward emotional intensity, Seurat toward scientific color theory. Cézanne's distillation of visible form into planes and cylinders directly seeds Cubism and all subsequent modern abstraction.
+The Impressionists were a group in Paris who painted the light of a moment. They hung their own shows from 1874 to 1886. Cézanne, Van Gogh, Gauguin and Seurat began with their bright color and then went four different ways. Cézanne wanted a lasting build, Van Gogh and Gauguin color for feeling and ideas, and Seurat a system of points. The name Post-Impressionism was invented in 1910, when all four were dead.
 
 ## How It's Best Learned
-Compare Monet's series paintings (Haystacks, Rouen Cathedral) to see how the same subject becomes raw material for studying light. Then study Cézanne's Mont Sainte-Victoire series to see how his analysis of form moves from perception toward structure.
+1. Look up four pictures: Monet, Impression, Sunrise; Cézanne, Mont Sainte-Victoire; Van Gogh, The Night Café; and Seurat, La Grande Jatte.
+2. Ask of each: would it be another picture an hour later? Could it have looked so? Is there a rule?
+3. Write one word for the aim under each.
+4. Add one picture by Berthe Morisot or Mary Cassatt and find its aim.
+5. Look up the year of each and draw a time line. Note where the lines overlap.
+
+If two look alike and you get stuck, compare the strokes. Are they free, slanting patches, swirling or even points?
 
 ## Common Misconceptions
-- Impressionism was scandalous when it appeared, not immediately celebrated — the Salon des Refusés was a rejection show, not an honor.
-- 'Post-Impressionism' is a retrospective grouping, not a self-identified movement; the artists involved were pursuing radically different goals.
+- “The Post-Impressionists were a group.” Roger Fry gave the name in 1910 for a show.
+- “They were a step above Monet.” Monet painted on until 1926, and other aims are not a higher step.
+- “Impressionist pictures are unfinished.” The painters wanted the open strokes.
+- “They were laughed at, so they were great.” Many who were laughed at are forgotten, and some papers praised the Impressionists.
+- “It was only men.” Berthe Morisot was in seven of the eight shows.
 
 ## Questions
 
 ```yaml
-- question: "A student claims that 'Post-Impressionism was a movement in which artists collectively agreed to push Impressionism toward greater structure and permanence.' What is wrong with this characterization?"
+- question: "A painter says: “In an hour this will be another picture.” Whose aim is that?"
   type: multiple-choice
   options:
-    - "Post-Impressionists actually rejected all structure in favor of pure emotion"
-    - "Post-Impressionism is a retrospective label applied by art historians to artists pursuing radically different and often incompatible goals — it was never a self-organized movement"
-    - "Post-Impressionists were unified by their rejection of color theory"
-    - "Post-Impressionism predates Impressionism and influenced it, not the other way around"
-  answer: 1
-  explanation: "This is the central misconception about Post-Impressionism. Cézanne sought geometric structure, Van Gogh sought emotional intensity, Gauguin sought spiritual symbolism, and Seurat sought scientific color precision — these are incompatible goals. 'Post-Impressionism' is a convenience label invented by critic Roger Fry in 1910, not a banner the artists marched under together."
-
-- question: "Cézanne's approach of reducing landscapes and still lifes to interlocking planes of color most directly seeded which subsequent development in art history?"
-  type: multiple-choice
-  options:
-    - "Fauvism's use of arbitrary, emotionally charged color divorced from observed reality"
-    - "Pointillism's systematic application of pure color dots based on optical science"
-    - "Cubism and the broader trajectory of geometric abstraction in twentieth-century modernism"
-    - "Expressionism's use of distorted forms to externalize psychological states"
+    - "Cézanne’s, who built with firm patches"
+    - "Seurat’s, who set point by point"
+    - "Monet’s, who painted the passing light"
+    - "Gauguin’s, who chose color by idea"
   answer: 2
-  explanation: "Cézanne's advice to 'treat nature by the cylinder, the sphere, the cone' and his analysis of form into interlocking planes directly inspired Picasso and Braque's development of Cubism. The other movements also connect to Post-Impressionism — Fauvism to Gauguin's color, Expressionism to Van Gogh — but Cézanne's specific contribution was geometric structural analysis that became the conceptual foundation for abstraction."
+  explanation: "The light of a moment was Monet’s subject. Cézanne looked for what stays, Seurat followed a plan and Gauguin chose colors by idea."
 
-- question: "The Impressionists were warmly received by the Paris art establishment when they first exhibited, and the Salon des Refusés was created as an honor for artists the official Salon especially admired."
-  type: true-false
-  answer: false
-  explanation: "The Salon des Refusés (1863) was a rejection show — it displayed works the official Salon had refused, and it was intended to be an embarrassment. The name 'Impressionism' itself was originally a hostile insult derived from Monet's 'Impression, Sunrise,' used by a critic to mock the paintings as unfinished sketches. The Impressionists were scandalous and controversial, not immediately celebrated."
+- question: "What does the name Post-Impressionism tell you for certain?"
+  type: multiple-choice
+  options:
+    - "That these painters came after the Impressionists"
+    - "That these painters had a club with firm rules"
+    - "That these painters were better than Monet"
+    - "That these painters disliked Monet’s work"
+  answer: 0
+  explanation: "Post means after. Roger Fry chose the name in 1910 because it says so little. There was no club, and later is not better."
 
-- question: "Photography's emergence in the 19th century contributed to Impressionism by demonstrating that mechanical reproduction could capture likeness, freeing painters to pursue what the camera could not — subjective experience of color and atmosphere."
+- question: "Van Gogh painted the walls of the Night Café red because he wanted to show a mood."
   type: true-false
   answer: true
-  explanation: "Once photography proved that a machine could accurately record appearances, painters lost their monopoly on documentary representation. This freed (and arguably pushed) painters toward what photography couldn't capture: the subjective, fleeting, atmospheric qualities of visual experience. Impressionism's focus on light and color sensation rather than precise likeness is partly a response to photography's challenge."
+  explanation: "He wrote that red and green should express terrible passions. Color can serve a feeling and not only what the eye sees."
 
-- question: "What does Monet's series paintings — the same subject (haystacks, Rouen Cathedral) painted dozens of times under different conditions — reveal about the central claim of Impressionism?"
+- question: "After 1886 Impressionism was over, because something more advanced had taken its place."
+  type: true-false
+  answer: false
+  explanation: "1886 was the year of the last group show, and Monet went on until 1926. Styles live side by side and are no ladder."
+
+- question: "Choose two of these: Cézanne, Van Gogh, Seurat. What did each want that a quick picture of the light could not give?"
   type: short-answer
-  answer: "The series paintings demonstrate that the subject itself is not what matters — light is the real subject. By painting the same haystack at dawn, noon, and dusk, in fog and in snow, Monet shows that the visual experience of a thing changes entirely with changing light. The 'subject' is just raw material; what the artist is actually capturing is a particular quality of light at a particular moment before it changes."
-  explanation: "This is the radical core of Impressionism: it shifts art from representing objects to capturing perceptual experience. The haystack is incidental; the specific blue-orange light of a winter dawn is what Monet is painting. This claim — that painting should capture the fleeting impression rather than the timeless object — is what made Impressionism revolutionary and what Post-Impressionists then pushed beyond in their own directions."
+  answer: "Cézanne: a firm build that lasts. Van Gogh: color that expresses a feeling. Seurat: a clear system of points and contrasts."
+  explanation: "They kept the bright color, and each added an aim of his own."
 ```
 
 ## Explainer
 
-If you understand how color relationships work — how complementary hues intensify each other, how warm and cool tones create spatial depth — then you already have the perceptual toolkit the Impressionists weaponized against academic painting. Before the 1860s, the French Academy demanded that paintings be finished in the studio with smooth, invisible brushwork and idealized subjects drawn from history or mythology. The Impressionists rejected all of this. Working outdoors (**plein air** painting), they applied color in visible, broken strokes directly on the canvas, allowing the viewer's eye to mix hues optically rather than blending them on the palette. Monet's series paintings — haystacks at dawn, at noon, in snow — demonstrate the radical claim at the heart of Impressionism: the subject does not matter; what matters is light itself, captured in the fleeting instant before it changes.
+Four friends are asked to photograph one tree. One waits for the light. One walks round it. One turns on a color filter that fits a mood. One lays a grid over it. Painters split in much the same way.
 
-This was not merely an aesthetic preference but a response to modernity. Railways made the countryside accessible for day trips. Leisure culture created new subjects — boating parties, café scenes, crowded boulevards. Photography had already proven that mechanical reproduction could capture likeness, freeing painters to pursue what the camera could not: the subjective experience of color and atmosphere. The Impressionists exhibited outside the official Salon system, organizing their own shows beginning in 1874. The name "Impressionism" was originally an insult, derived from Monet's *Impression, Sunrise*, and used by a hostile critic to mock the paintings as unfinished sketches.
+In Paris in 1874, thirty artists rented the rooms of a photographer and hung their own show. A critic mocked the word “impression” in one title, a word for a quick effect. The group held eight shows until 1886. Berthe Morisot showed in seven, Mary Cassatt in four and Pissarro in all of them. These Impressionists aimed to paint the light of a moment.
 
-By the 1880s, several artists who had learned from Impressionism began pushing beyond its perceptual focus, and art historians later grouped them under the label **Post-Impressionism**. This is not a unified movement — it is a convenience term for divergent experiments. Cézanne sought to reveal the underlying geometric structure of nature, reducing landscapes and still lifes to interlocking planes of color. His famous advice to "treat nature by the cylinder, the sphere, the cone" became the conceptual foundation for Cubism. Van Gogh loaded his canvases with thick, swirling paint to externalize emotional states — his cypresses writhe, his starry skies pulse. Gauguin abandoned European naturalism entirely, flattening space and using symbolic color in paintings inspired by Polynesian culture. Seurat applied color theory with scientific precision, building images from tiny dots of pure pigment in a technique called **Pointillism**.
+Others missed something. Cézanne wanted build, a firm order of shapes. Van Gogh and Gauguin wanted color for feelings and ideas. Seurat wanted a system, a set of rules.
 
-What unites these otherwise incompatible artists is a shared conviction that Impressionism, for all its revolutionary energy, had stopped too soon. Capturing a fleeting visual impression was not enough. Cézanne wanted permanence and structure; Van Gogh wanted emotional truth; Gauguin wanted spiritual meaning; Seurat wanted optical science. Each of these directions — toward structure, expression, symbolism, and systematic color — became a separate highway into twentieth-century modernism. Understanding Impressionism and Post-Impressionism together reveals the pivotal transition from art that records what the eye sees to art that investigates how and why we see at all.
+Picture one meadow and four painters. Monet asks which light it is. He paints the mist before it lifts. Cézanne asks what holds the meadow together. His slanting patches lock hill and trees into place. Van Gogh or Gauguin asks what it means to him. The green turns red, for there is a struggle on it. Seurat asks which rule to follow. He sets even points, with a little orange beside the green. It is the same meadow with four questions. All four painters had begun with the Impressionists’ bright color.
+
+In London in 1910, Roger Fry put a label on these later painters: Post-Impressionism. A label is a name added by somebody. All four were dead, and they were no club.
+
+There is a dark side. Gauguin painted Tahiti as a paradise. It was a French colony, and the people there lived otherwise.
+
+Art is no ladder. Monet painted until 1926, and his large water lilies are later than all that Van Gogh and Seurat made. Kuroda Seiki took the bright open-air color to Japan, while Van Gogh learned from Japanese prints.

@@ -1,0 +1,291 @@
+{
+ "title": "Operating systems",
+ "intro": "You are learning what the operating system does between your apps and the machine.",
+ "errors": {
+  "mixes-up-the-roles": {
+   "means": "You named another role. The roles work together, so one story can touch several.",
+   "next": "Ask: is something handed out, made simple, or kept apart?"
+  },
+  "gives-the-app-s-job-to-the-os": {
+   "means": "You gave a job of the app to the OS. Everything may seem to come from the computer.",
+   "next": "Ask whether another app would do it in another way. If so, it is the app."
+  },
+  "lets-one-run-to-the-end": {
+   "means": "You let one program finish before the next began. People often work like that.",
+   "next": "After each turn, give the core to the next program in line."
+  },
+  "forgets-who-has-finished": {
+   "means": "You gave a turn to a program that is done. The line gets shorter when one finishes.",
+   "next": "Cross out one box for each turn."
+  },
+  "slips-by-one-turn": {
+   "means": "You are one turn off. The first turn is number 1.",
+   "next": "Number the turns under your row."
+  },
+  "thinks-all-run-at-once": {
+   "means": "You said that one core runs all programs at the same moment. The turns are too quick to see.",
+   "next": "Count it as one core, one program at a time."
+  },
+  "thinks-programs-reach-the-hardware": {
+   "means": "You let an app work the device itself. From outside it looks like that.",
+   "next": "Remember the order: the app asks, and the OS does it."
+  },
+  "thinks-the-os-is-the-screen": {
+   "means": "You took windows and icons for the whole OS. That is the part you see.",
+   "next": "Think of a machine with no screen. It can have an OS too."
+  },
+  "trusts-the-os-too-far": {
+   "means": "You expected the OS to prevent every mistake. It guards programs from one another, not each from itself.",
+   "next": "Ask which wall the OS has built, and what lies inside it."
+  },
+  "swaps-two-steps": {
+   "means": "You changed the order of two steps. Some steps happen out of sight.",
+   "next": "Ask what must be known before the next step can happen."
+  },
+  "starts-at-the-end": {
+   "means": "You began at the end. The last step is the one people see.",
+   "next": "Ask who asks first."
+  }
+ },
+ "tasks": {
+  "who-does-it": {
+   "title": "Who does it?",
+   "about": "This checks that you can name what the OS does, and what an app does."
+  },
+  "whose-turn-is-it": {
+   "title": "Whose turn is it?",
+   "about": "This checks that you can follow programs that take turns on one core."
+  },
+  "behind-one-tap": {
+   "title": "Behind one tap",
+   "about": "This checks that you can put the hidden steps in order."
+  },
+  "what-follows-from-that": {
+   "title": "What follows?",
+   "about": "This checks that you can use what the OS does in new cases."
+  },
+  "you-are-the-scheduler": {
+   "title": "You hand out turns",
+   "materials": "squared paper and a pencil",
+   "setup": "Three programs want the core at the same time.\nA needs {a} boxes, B needs {b} and C needs {c}.\nRule 1: each runs to its end, A, then B, then C.\nRule 2: one box each in turn, and a finished program drops out.",
+   "say": "Draw a row of boxes for each rule and write in the letters. Note after how many boxes each program is done, and take the mean. Then compare.\nRule 1: {one}.\nRule 2: {two}.\nFor whom is each rule better? Which would you want if B is the letter you are typing? Now let each change of program cost half a box. What happens to rule 2? Find numbers where turns make the mean worse.",
+   "watch": [
+    {
+     "see": "If you get a turn too many:",
+     "means": "A finished program still stands in your line.",
+     "next": "Cross out a box for each turn."
+    },
+    {
+     "see": "If you call one rule the best:",
+     "means": "It depends on what is wanted, a short wait or little changing.",
+     "next": "Name a job for which the other rule is better."
+    },
+    {
+     "see": "If all three need the same and turns make the mean worse:",
+     "means": "That is right, since all get done late together.",
+     "next": "Say why in one sentence."
+    }
+   ]
+  },
+  "one-tap-many-helpers": {
+   "title": "One tap, many helpers",
+   "materials": "paper and a pencil",
+   "setup": "Think of a device in which this happens:\n{x}\nYou need not have the device.",
+   "say": "Write the story in six to eight steps, from the finger to the result. Behind each step, write who does it: a person, the app, the OS or a device. Mark each OS step: S for sharing, M for making simple, G for guarding. Is there at least one of each? If not, look for what you left out.\nExplain one step, to a partner or aloud, without the words “system” or “computer”. Which step would be missed without an OS, and what would happen then?",
+   "watch": [
+    {
+     "see": "If your app works the device itself:",
+     "means": "Nearly always the app asks the OS.",
+     "next": "Put a step in between."
+    },
+    {
+     "see": "If your story has no guarding:",
+     "means": "Something must decide who may use the microphone, the file or the memory.",
+     "next": "Add the check."
+    },
+    {
+     "see": "If a step fits two letters:",
+     "means": "That is common.",
+     "next": "Write both and say why."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "role": "What does the operating system do here, or is it not the OS at all? Tap one. Then tap the check mark.",
+  "role.h": "There is not enough for all at once, so the OS decides who gets what and when.",
+  "role.s": "The program gives one simple order. The OS and its driver know the device.",
+  "role.p": "A program gets no further than the OS allows.",
+  "role.a": "The app itself decides this. Another app could do it in another way.",
+  "role.r1": "Processor time is handed out in small pieces.",
+  "role.r2": "The OS decides which piece belongs to whom.",
+  "role.r3": "The printer is shared by making a line.",
+  "role.r4": "The copy job does not get the processor all the time.",
+  "role.r5": "Each gets a part of what the line can carry.",
+  "role.r6": "The OS keeps the list of what is free.",
+  "role.r7": "What is no longer needed is handed out again.",
+  "role.r8": "Time that one does not need goes to another.",
+  "role.r9": "The scarce space goes to those who need it now.",
+  "role.r10": "The app says write. How the stick does it is hidden.",
+  "role.r11": "The driver knows this one camera.",
+  "role.r12": "Programs get “moved left”, not the signals of this mouse.",
+  "role.r13": "Files are a simple picture that the OS gives.",
+  "role.r14": "It gives the same order both times.",
+  "role.r15": "The order for reading a file has stayed the same.",
+  "role.r16": "The sound order is the same on every machine with this OS.",
+  "role.r17": "The hard part is done by the OS.",
+  "role.r18": "The OS sends the sound to the device that is there.",
+  "role.r19": "The fault stays inside one program’s own space.",
+  "role.r20": "Each program has a space of its own.",
+  "role.r21": "The OS stands between the app and the device.",
+  "role.r22": "The OS checks who asks before it opens a file.",
+  "role.r23": "The memory of the kernel is closed to it.",
+  "role.r24": "Who owns the program decides who may stop it.",
+  "role.r25": "Such orders are kept for the kernel.",
+  "role.r26": "The OS asks for the right to do so.",
+  "role.r27": "The OS clears the space before it hands it on.",
+  "role.r28": "Which move is good is worked out by the chess program.",
+  "role.r29": "The brush belongs to the drawing program.",
+  "role.r30": "Its own word list decides this.",
+  "role.r31": "The sum is part of the calculator program.",
+  "role.r32": "The guess is made by the app and its maker.",
+  "role.r33": "The app changes the picture’s numbers.",
+  "role.r34": "Finding the way is the job of the map app.",
+  "role.r35": "That is a rule of the game.",
+  "role.r36": "The app has its own way to mix them.",
+  "turn.i1": "Who has the core in turn number 9? Tap one. Then tap the check mark.",
+  "turn.i1.why": "The turns: A B C A B C A B C A C.",
+  "turn.i2": "Who finishes last? Tap one. Then tap the check mark.",
+  "turn.i2.why": "The turns: A B C B C C C.",
+  "turn.i3": "After how many turns is everything done? Tap one. Then tap the check mark.",
+  "turn.i3.why": "The turns: A B C A B C B.",
+  "turn.i4": "Who is done first? Tap one. Then tap the check mark.",
+  "turn.i4.why": "The turns: A B C A C C.",
+  "turn.i5": "In which turn does A finish? Tap one. Then tap the check mark.",
+  "turn.i5.why": "The turns: A B C D A A A.",
+  "turn.i6": "Who has the core in turn number 7? Tap one. Then tap the check mark.",
+  "turn.i6.why": "The turns: A B C A B A B A B.",
+  "turn.i7": "Does the core ever work on two of them in the same turn? Tap one. Then tap the check mark.",
+  "turn.i7.why": "The turns: A B C A B A. The core is never split.",
+  "turn.i8": "Who has the core in turn number 7? Tap one. Then tap the check mark.",
+  "turn.i8.why": "The turns: A B C D A D A A.",
+  "turn.i9": "Who finishes last? Tap one. Then tap the check mark.",
+  "turn.i9.why": "The turns: A B C A B C A B C C.",
+  "turn.i10": "After how many turns is everything done? Tap one. Then tap the check mark.",
+  "turn.i10.why": "The turns: A B C D A C D A C.",
+  "turn.i11": "Who is done first? Tap one. Then tap the check mark.",
+  "turn.i11.why": "The turns: A B C A B C A B.",
+  "turn.i12": "In which turn does A finish? Tap one. Then tap the check mark.",
+  "turn.i12.why": "The turns: A B C A B A B A B.",
+  "turn.i13": "Who has the core in turn number 5? Tap one. Then tap the check mark.",
+  "turn.i13.why": "The turns: A B C A C A C A C.",
+  "turn.i14": "Does the core ever work on two of them in the same turn? Tap one. Then tap the check mark.",
+  "turn.i14.why": "The turns: A B C D B C. The core is never split.",
+  "turn.i15": "Who has the core in turn number 7? Tap one. Then tap the check mark.",
+  "turn.i15.why": "The turns: A B C D B C D B C B.",
+  "turn.i16": "Who finishes last? Tap one. Then tap the check mark.",
+  "turn.i16.why": "The turns: A B C A B C B C B.",
+  "turn.i17": "After how many turns is everything done? Tap one. Then tap the check mark.",
+  "turn.i17.why": "The turns: A B C A B C A.",
+  "turn.i18": "Who is done first? Tap one. Then tap the check mark.",
+  "turn.i18.why": "The turns: A B C D A C D A D D.",
+  "turn.i19": "In which turn does A finish? Tap one. Then tap the check mark.",
+  "turn.i19.why": "The turns: A B C A B C A B C C.",
+  "turn.i20": "Who has the core in turn number 5? Tap one. Then tap the check mark.",
+  "turn.i20.why": "The turns: A B C A C A C.",
+  "turn.i21": "Who has the core in turn number 7? Tap one. Then tap the check mark.",
+  "turn.i21.why": "The turns: A B C D B C D B D B.",
+  "turn.i22": "Who has the core in turn number 5? Tap one. Then tap the check mark.",
+  "turn.i22.why": "The turns: A B C D A B D A A.",
+  "turn.i23": "Who finishes last? Tap one. Then tap the check mark.",
+  "turn.i23.why": "The turns: A B C A B C A C A C.",
+  "turn.i24": "After how many turns is everything done? Tap one. Then tap the check mark.",
+  "turn.i24.why": "The turns: A B C A B C A C.",
+  "turn.i25": "Who is done first? Tap one. Then tap the check mark.",
+  "turn.i25.why": "The turns: A B C A C A A.",
+  "turn.i26": "In which turn does B finish? Tap one. Then tap the check mark.",
+  "turn.i26.why": "The turns: A B C D A B D A D A D.",
+  "turn.i27": "Who has the core in turn number 4? Tap one. Then tap the check mark.",
+  "turn.i27.why": "The turns: A B C B C B.",
+  "turn.i28": "Who has the core in turn number 4? Tap one. Then tap the check mark.",
+  "turn.i28.why": "The turns: A B C A B C A C A.",
+  "turn.i29": "Who has the core in turn number 8? Tap one. Then tap the check mark.",
+  "turn.i29.why": "The turns: A B C A B C A B A.",
+  "turn.i30": "Who finishes last? Tap one. Then tap the check mark.",
+  "turn.i30.why": "The turns: A B C D A B C B C B C.",
+  "turn.i31": "After how many turns is everything done? Tap one. Then tap the check mark.",
+  "turn.i31.why": "The turns: A B C D C D C D.",
+  "turn.i32": "Who is done first? Tap one. Then tap the check mark.",
+  "turn.i32.why": "The turns: A B C D B C D B C D C.",
+  "turn.i33": "In which turn does A finish? Tap one. Then tap the check mark.",
+  "turn.i33.why": "The turns: A B C A B C B B.",
+  "turn.i34": "Who has the core in turn number 6? Tap one. Then tap the check mark.",
+  "turn.i34.why": "The turns: A B C A C A C A C.",
+  "turn.i35": "Who has the core in turn number 10? Tap one. Then tap the check mark.",
+  "turn.i35.why": "The turns: A B C A B C A B C A C.",
+  "turn.i36": "Who has the core in turn number 5? Tap one. Then tap the check mark.",
+  "turn.i36.why": "The turns: A B C D A B C D A D.",
+  "save": "What happens when a file is saved? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "save.why": "The program asks, the OS checks and finds a place, the device writes, and the news travels back.",
+  "key": "How does a letter get into a text? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "key.why": "The signal goes from the key to the OS, and from the OS to the program.",
+  "start": "How does an app start? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "start.why": "It has to be found and put into memory before it can have a turn.",
+  "camera": "How does an app get at the camera for the first time? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "camera.why": "The OS stands between the app and the camera, and asks you first.",
+  "boot": "How does a computer start? Put the steps in order. Tap them in order. Then tap the check mark.",
+  "boot.why": "Each step needs the one before: no kernel, no services; no services, no sign-in.",
+  "why.i1": "Can it still have an OS? Tap one. Then tap the check mark.",
+  "why.i1.why": "Sharing, simple orders and guarding are needed without windows too. Many small devices have an OS, though not all.",
+  "why.i2": "What can happen? Tap one. Then tap the check mark.",
+  "why.i2.why": "A place in memory holds one value. The last one to write wins, and the other’s value is gone.",
+  "why.i3": "Why does the OS not stop it? Tap one. Then tap the check mark.",
+  "why.i3.why": "The OS keeps programs apart. Whether a sum inside one is right is not its business.",
+  "why.i4": "How can all seem to run? Tap one. Then tap the check mark.",
+  "why.i4.why": "The turns are far too short to notice.",
+  "why.i5": "What follows? Tap one. Then tap the check mark.",
+  "why.i5.why": "Four can run in the same moment. Twenty share the four by turns.",
+  "why.i6": "What happens to your open drawing in another app? Tap one. Then tap the check mark.",
+  "why.i6.why": "Each program has its own memory, so the fault does not spread that way.",
+  "why.i7": "What can happen? Tap one. Then tap the check mark.",
+  "why.i7.why": "The OS may still hold part of it in memory. That is why one ejects the stick first.",
+  "why.i8": "What usually happens? Tap one. Then tap the check mark.",
+  "why.i8.why": "Each OS has its own system calls and file forms. The program has to be made for it, or run with a helper.",
+  "why.i9": "What does it do itself? Tap one. Then tap the check mark.",
+  "why.i9.why": "It makes a system call. The OS and the driver do the rest.",
+  "why.i10": "What happens to the kernel? Tap one. Then tap the check mark.",
+  "why.i10.why": "The picture belongs to the part you see. The kernel works below it.",
+  "why.i11": "What does the kernel do most of the time? Tap one. Then tap the check mark.",
+  "why.i11.why": "The kernel acts when something happens: a key, a clock signal, a request. In between, the processor can rest.",
+  "why.i12": "Who decides? Tap one. Then tap the check mark.",
+  "why.i12.why": "Every request to open a file goes through the OS, and there it is checked.",
+  "why.i13": "What is a likely cause? Tap one. Then tap the check mark.",
+  "why.i13.why": "Data has to be moved to and from slower storage, or apps must be started anew.",
+  "why.i14": "What does the OS need to use it? Tap one. Then tap the check mark.",
+  "why.i14.why": "The driver knows the device. The apps go on giving the same order.",
+  "why.i15": "Why is an OS still useful? Tap one. Then tap the check mark.",
+  "why.i15.why": "A program with a bug may never hand the core on. The OS can take it back.",
+  "why.i16": "Why can that work? Tap one. Then tap the check mark.",
+  "why.i16.why": "The OS stands in between and translates the old order for the new device.",
+  "why.i17": "What has the OS done? Tap one. Then tap the check mark.",
+  "why.i17.why": "A right is given for one thing. The OS cannot tell what the app does with the sound.",
+  "why.i18": "What is true? Tap one. Then tap the check mark.",
+  "why.i18.why": "What was saved is kept by the OS. Only what was not yet saved may be lost.",
+  "why.i19": "Who gains most, compared with long task first? Tap one. Then tap the check mark.",
+  "why.i19.why": "The quick one is done after a few turns and does not wait for the long one to end.",
+  "why.i20": "What is it good for? Tap one. Then tap the check mark.",
+  "why.i20.why": "Without it, a program that never stops could keep the core.",
+  "why.i21": "Which way does the question go? Tap one. Then tap the check mark.",
+  "why.i21.why": "The OS checks whether the app may ask, and only then passes it on.",
+  "why.i22": "Who can keep it to that? Tap one. Then tap the check mark.",
+  "why.i22.why": "Only the one who hands out the turns can hold a program to a limit it does not want.",
+  "why.i23": "Why does it matter? Tap one. Then tap the check mark.",
+  "why.i23.why": "The wall is software and hardware, and both can have faults. That is why updates count.",
+  "why.i24": "What does the OS do? Tap one. Then tap the check mark.",
+  "why.i24.why": "The printer is shared: one job comes out after the other.",
+  "why.i25": "What happens? Tap one. Then tap the check mark.",
+  "why.i25.why": "The app has to ask the OS, and the OS keeps to your answer.",
+  "why.i26": "How can that be? Tap one. Then tap the check mark.",
+  "why.i26.why": "The OS takes the core back from the stuck program again and again."
+ }
+}

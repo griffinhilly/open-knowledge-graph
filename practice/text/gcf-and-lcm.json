@@ -1,0 +1,204 @@
+{
+ "title": "Greatest common factor and least common multiple",
+ "intro": "You are learning two numbers that a pair of whole numbers share. One cuts things into equal parts, and one tells when things meet again.",
+ "errors": {
+  "misses-the-common-number": {
+   "means": "You may have looked for a sum or a difference.",
+   "next": "Ask whether the answer must divide both numbers or be divided by them."
+  },
+  "sees-a-common-number-that-is-not-asked": {
+   "means": "This story needs no common number. You may expect one on this page.",
+   "next": "Tell the story in your own words, then write the calculation."
+  },
+  "forgets-the-case-of-a-factor": {
+   "means": "You may have tried pairs such as 4 and 6 only.",
+   "next": "Test 4 and 12."
+  },
+  "does-not-test-the-pair": {
+   "means": "This pair was not tried with numbers.",
+   "next": "List the factors or the multiples and look."
+  },
+  "thinks-1-does-not-count": {
+   "means": "The number 1 is easy to overlook.",
+   "next": "Remember that 1 divides every whole number."
+  },
+  "thinks-1-is-the-only-choice": {
+   "means": "A number is a factor of itself too.",
+   "next": "Note that 7 = 7 × 1, so 7 is a factor of 7."
+  },
+  "adds-the-primes": {
+   "means": "Factors are multiplied to build a number.",
+   "next": "Find which number 2 and 3 build as factors."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you named is right.",
+   "next": "Check each line by dividing."
+  },
+  "mixes-up-factor-and-multiple": {
+   "means": "You may have mixed up “factor” and “multiple.”",
+   "next": "A factor goes into the number. A multiple is what you reach when you count by it."
+  },
+  "does-not-see-the-reason": {
+   "means": "One example does not show the rule.",
+   "next": "Try three pairs and see what stays."
+  },
+  "thinks-only-the-least-works": {
+   "means": "The shortest way is not the only way.",
+   "next": "Work it out with both numbers and compare."
+  },
+  "leaves-one-number-out": {
+   "means": "You may have stopped after two numbers.",
+   "next": "Divide by each of the three."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or one of the groups is not clear yet.",
+   "next": "Say your reason aloud before you tap."
+  }
+ },
+ "tasks": {
+  "greatest-common-factor": {
+   "title": "Greatest common factor",
+   "about": "This checks that you can find the largest number that divides both."
+  },
+  "least-common-multiple": {
+   "title": "Least common multiple",
+   "about": "This checks that you can find the first number that both divide."
+  },
+  "gcf-lcm-or-neither": {
+   "title": "Which one is asked?",
+   "about": "This checks that you can tell from a story which number you need, if any."
+  },
+  "always-true-or-not": {
+   "title": "True every time?",
+   "about": "This checks that you can test claims about factors and multiples."
+  },
+  "squares-in-a-rectangle": {
+   "title": "Squares in a rectangle",
+   "materials": "squared paper and a pencil",
+   "setup": "Draw a rectangle of {a} by {b} squares.",
+   "say": "With a pencil line, cut off the largest square that fits. Do the same with the rest until squares fill it all.\nHere {s}.\nThe last square has side {g}. That is the greatest common factor of {a} and {b}.\nFill the whole rectangle with squares of side {g}. Can a larger square do it?\nWhy must the side divide both {a} and {b}?\nNow lay copies of the rectangle side by side until they make a square. Its side, {m}, is the least common multiple.\nSay what the small and the large square stand for.",
+   "watch": [
+    {
+     "see": "If squares of side 1 fill it too:",
+     "means": "That is right: 1 is a common factor, but not the greatest.",
+     "next": "Join small squares into larger ones."
+    },
+    {
+     "see": "If the last square does not fit evenly:",
+     "means": "A line may be one box off.",
+     "next": "Count the boxes of each side again."
+    },
+    {
+     "see": "If the large square is too big for your sheet:",
+     "means": "A sketch without boxes is enough.",
+     "next": "Write only the lengths on the sides."
+    },
+    {
+     "see": "If you swapped the two numbers:",
+     "means": "The names sound alike.",
+     "next": "Remember that the factor square lies inside, and the multiple square is built outward."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "story": "What does this question ask for? Tap one. Then tap the check mark.",
+  "story.g": "This story asks for the greatest common factor.",
+  "story.l": "This story asks for the least common multiple.",
+  "story.n": "This story asks for neither of them.",
+  "story.r1": "The number of kits must divide both 24 and 36. The greatest is 12.",
+  "story.r2": "The piece must fit into both lengths a whole number of times: 6 inches.",
+  "story.r3": "The side of the tile must divide 12 and 20: 4 feet.",
+  "story.r4": "Divide top and bottom by the largest number that goes into both: 14.",
+  "story.r5": "The row length must divide 32 and 40. The largest is 8.",
+  "story.r6": "Each kind is shared equally among the baskets. That works for 15 baskets at most.",
+  "story.r7": "The size must divide 27 and 36 with nothing left over: 9.",
+  "story.r8": "The number of beds divides both 24 and 56. The greatest is 8.",
+  "story.r9": "A side of 7 inches goes evenly into both edges.",
+  "story.r10": "The number must divide 15 and 25: 5, as in 5(3x + 5).",
+  "story.r11": "The time must be a multiple of 12 and of 18. The first is 36 minutes.",
+  "story.r12": "The number must be a multiple of both 8 and 10: 40.",
+  "story.r13": "It must be a multiple of 6 and of 9. The smallest is 18.",
+  "story.r14": "Both flash at common multiples of 4 and 14, first after 28 seconds.",
+  "story.r15": "Whole turns of both gears are needed. That is after 60 teeth.",
+  "story.r16": "The side is a multiple of 6 and of 10. The smallest is 30 inches.",
+  "story.r17": "You need a multiple of 6 and of 8. The first is 24.",
+  "story.r18": "The class size is a multiple of 9 and of 12: 36.",
+  "story.r19": "Both heights are multiples of their block. The first shared one is 42 cm.",
+  "story.r20": "5 and 8 share only the factor 1, so it is 5 × 8 = 40.",
+  "story.r21": "Both buses are filled at once: 12 + 18 = 30. No common number is needed.",
+  "story.r22": "Equal rows call for multiplying: 8 × 12 = 96.",
+  "story.r23": "Here you compare by subtracting: 36 − 24 = 12.",
+  "story.r24": "One amount is shared once: 30 ÷ 6 = 5.",
+  "story.r25": "Add the delay: 95 + 15 = 110 minutes.",
+  "story.r26": "The way around is 2 × (9 + 12) = 42 meters.",
+  "story.r27": "Divide the pens by the dollars: 48 ÷ 16 = 3.",
+  "story.r28": "20 ÷ 4 = 5 gaps, and one lamp more than gaps: 6.",
+  "story.r29": "The same number each day: 14 × 21 = 294.",
+  "story.r30": "Take away what is sold: 40 − 25 = 15.",
+  "claim.i1": "Which statement about the least common multiple (LCM) of two whole numbers is always true? Tap one. Then tap the check mark.",
+  "claim.i1.why": "The LCM of 4 and 12 is 12: neither 48 nor larger than both.",
+  "claim.i2": "Which pair shows that the LCM is not always the product? Tap one. Then tap the check mark.",
+  "claim.i2.why": "The LCM of 6 and 10 is 30, not 60. The other pairs share only the factor 1.",
+  "claim.i3": "What is the greatest common factor (GCF) of 8 and 15? Tap one. Then tap the check mark.",
+  "claim.i3.why": "1 divides every whole number. 8 and 15 share nothing larger.",
+  "claim.i4": "What is the GCF of 7 and 21? Tap one. Then tap the check mark.",
+  "claim.i4.why": "7 divides itself and 21. A number can be the GCF itself.",
+  "claim.i5": "How do you get the GCF from these? Tap one. Then tap the check mark.",
+  "claim.i5.why": "Take only the primes that both numbers have, as often as both have them.",
+  "claim.i6": "How do you get the LCM from these? Tap one. Then tap the check mark.",
+  "claim.i6.why": "Take each prime as often as the number that has more of it: 60.",
+  "claim.i7": "What is wrong? Tap one. Then tap the check mark.",
+  "claim.i7.why": "4 × 3 = 12 divides both. The GCF is 12.",
+  "claim.i8": "What do you tell him? Tap one. Then tap the check mark.",
+  "claim.i8.why": "24 = 3 × 8 = 2 × 12. The product 96 is common, but not the least.",
+  "claim.i9": "What is their LCM? Tap one. Then tap the check mark.",
+  "claim.i9.why": "GCF times LCM equals the product. So 216 ÷ 6 = 36.",
+  "claim.i10": "Which two numbers can they be? Tap one. Then tap the check mark.",
+  "claim.i10.why": "10 and 20 share 10, which is more than 5. 5 does not go into 12.",
+  "claim.i11": "Which two numbers can they be? Tap one. Then tap the check mark.",
+  "claim.i11.why": "4 and 6 meet at 12 already. 24 is the GCF of 48 and 72.",
+  "claim.i12": "What is their GCF? Tap one. Then tap the check mark.",
+  "claim.i12.why": "A common factor would also divide their difference, which is 1.",
+  "claim.i13": "What do they have in common? Tap one. Then tap the check mark.",
+  "claim.i13.why": "Every common multiple is a multiple of the least one.",
+  "claim.i14": "What do they have in common? Tap one. Then tap the check mark.",
+  "claim.i14.why": "Every common factor divides the greatest one.",
+  "claim.i15": "Is there a greatest common multiple of 4 and 6? Tap one. Then tap the check mark.",
+  "claim.i15.why": "12, 24, 36 and so on never end. That is why we ask for the least.",
+  "claim.i16": "Why does nobody ask for the least common factor? Tap one. Then tap the check mark.",
+  "claim.i16.why": "1 divides every whole number, so the answer would never tell you anything.",
+  "claim.i17": "What can you say about their GCF? Tap one. Then tap the check mark.",
+  "claim.i17.why": "2 divides both. It can be more: 8 and 12 share 4.",
+  "claim.i18": "What is their LCM? Tap one. Then tap the check mark.",
+  "claim.i18.why": "Two different primes share only the factor 1. So the product is the first common multiple.",
+  "claim.i19": "What happens to the GCF? Tap one. Then tap the check mark.",
+  "claim.i19.why": "The GCF of 18 and 24 is 6. Both numbers got one more factor 2.",
+  "claim.i20": "What went wrong? Tap one. Then tap the check mark.",
+  "claim.i20.why": "After 5 minutes neither clock rings. They meet at a common multiple: 30.",
+  "claim.i21": "Is that allowed? Tap one. Then tap the check mark.",
+  "claim.i21.why": "Any common multiple works. The least keeps the numbers small.",
+  "claim.i22": "What is the GCF of 12, 18 and 30? Tap one. Then tap the check mark.",
+  "claim.i22.why": "6 divides all three, and nothing larger does.",
+  "claim.i23": "What is the LCM of 2, 3 and 4? Tap one. Then tap the check mark.",
+  "claim.i23.why": "12 is the first number that 2, 3 and 4 all divide.",
+  "claim.i24": "What are the GCF and the LCM of a and b? Tap one. Then tap the check mark.",
+  "claim.i24.why": "Try 4 and 12: the GCF is 4, the LCM is 12.",
+  "claim.i25": "What do you know about the other number? Tap one. Then tap the check mark.",
+  "claim.i25.why": "8 has to go into it: 8, 16, 24 and so on.",
+  "claim.i26": "Which number can the other one not be? Tap one. Then tap the check mark.",
+  "claim.i26.why": "The LCM of 6 and 12 is 12. But 1 and 3 divide 6, so there the LCM stays 6.",
+  "claim.i27": "Is that the simplest form? Tap one. Then tap the check mark.",
+  "claim.i27.why": "The GCF of 36 and 60 is 12. Dividing by 4 leaves a factor 3 in both.",
+  "claim.i28": "How many cards are there? Tap one. Then tap the check mark.",
+  "claim.i28.why": "The number is a multiple of 12, the LCM of 4 and 6. Between 30 and 40 that is 36.",
+  "claim.i29": "What is the other one? Tap one. Then tap the check mark.",
+  "claim.i29.why": "GCF times LCM equals the product: 4 × 24 = 96, and 96 ÷ 8 = 12.",
+  "claim.i30": "Which pair can it be? Tap one. Then tap the check mark.",
+  "claim.i30.why": "8 = 2 × 2 × 2 and 9 = 3 × 3 share no prime. 6 and 9 share 3, and 7 is prime."
+ },
+ "words": {
+  "LCM of 8 and 12: Tom writes 96, because 8 × 12 = 96.": "Tom looks for the LCM of 8 and 12. He writes 96, because:\n8 × 12 = 96",
+  "2/9 + 1/6: Raj uses the denominator 54.": "Raj adds with the denominator 54:\n2/9 + 1/6"
+ }
+}

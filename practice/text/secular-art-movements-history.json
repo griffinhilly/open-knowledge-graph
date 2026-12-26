@@ -1,0 +1,204 @@
+{
+ "title": "Worldly art",
+ "intro": "You are learning about secular art, which is art not made for a faith. You ask what is shown, what it was for and who bought it.",
+ "errors": {
+  "everyday-things-no-message": {
+   "means": "Everyday things may carry a message.",
+   "next": "Look for signs that all passes: a skull, an hourglass, smoke or a wilted flower."
+  },
+  "message-everywhere": {
+   "means": "Not every apple carries a hidden message.",
+   "next": "Ask which sign in the picture says so, and if none does, leave it an apple."
+  },
+  "holy-in-plain-dress": {
+   "means": "A holy scene may wear plain clothes and sit in a plain room.",
+   "next": "Ask whether a story from a holy book is told."
+  },
+  "nature-is-holy": {
+   "means": "A solemn scene is not yet religious.",
+   "next": "Name the sign of faith."
+  },
+  "worldly-is-new": {
+   "means": "Worldly art did not begin in modern Europe.",
+   "next": "Look at Pompeii, Edo and China."
+  },
+  "one-replaced-the-other": {
+   "means": "Worldly art did not push religious art out.",
+   "next": "Look for both in the same year."
+  },
+  "lost-faith": {
+   "means": "Worldly pictures do not show that faith was lost.",
+   "next": "Ask who bought, and what hung in churches."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case gives.",
+   "next": "Stay with what is told."
+  }
+ },
+ "tasks": {
+  "holy-worldly-or-both": {
+   "title": "Holy, worldly or both?",
+   "about": "This checks that you can tell religious subjects, worldly subjects and worldly ones with a message."
+  },
+  "why-worldly-pictures": {
+   "title": "Why worldly pictures?",
+   "about": "This checks that you can test reasons given for worldly art."
+  },
+  "three-rooms": {
+   "title": "Three rooms",
+   "materials": "six slips of paper, one sheet per room, a pencil",
+   "setup": "Your show is about {t}. The six works:\n{b}",
+   "say": "Make three rooms: religious subjects, worldly ones for themselves, and worldly ones with a message. Put each slip in one.\nWhich could stand in two? What would you need to know: where it hung, who used it?\nTitle each room without “holy” or “worldly.” Add one of your own to each, from books, street or home.\nWrite one exit sentence: what does a visitor notice after all three?",
+   "watch": [
+    {
+     "see": "If one room stays almost empty:",
+     "means": "Signs may have been missed or overdone.",
+     "next": "Look for a saying, skull or wilted thing, and if none, leave it worldly."
+    },
+    {
+     "see": "If all the solemn things went into the first room:",
+     "means": "Solemn is not yet religious.",
+     "next": "Name the faith and the story."
+    },
+    {
+     "see": "If one slip fits nowhere:",
+     "means": "People made up the three rooms.",
+     "next": "Put it in the hallway and say why."
+    },
+    {
+     "see": "If a visitor might feel that a faith is mocked:",
+     "means": "Others pray before such pictures.",
+     "next": "Write the label so that a believer could read it too."
+    }
+   ]
+  },
+  "my-table-with-and-without": {
+   "title": "My table, two ways",
+   "materials": "four or five things, a cloth or a sheet of paper as ground, light from one side; pencil",
+   "setup": "Your things: {t}.",
+   "say": "Picture 1 is for itself. Arrange things to please the eye: three heights, one gap, one thing over the edge. Sketch for ten minutes.\nPicture 2 has a message: {m}. Change as little as you can: add, remove or move one thing. Sketch again.\nAsk somebody its message, or look again tomorrow. Which single thing did the work? Could picture 1 hold a message too? Title both.",
+   "watch": [
+    {
+     "see": "If picture 2 needs a written sentence to work:",
+     "means": "The old painters used words too.",
+     "next": "First try a thing that shows time, such as a wilted leaf."
+    },
+    {
+     "see": "If everything stands in a row:",
+     "means": "Then the eye has no path.",
+     "next": "Move one forward and lay one down."
+    },
+    {
+     "see": "If your message sounds like scolding:",
+     "means": "A vanitas picture, about how all passes, can be beautiful too.",
+     "next": "Make the finest thing the one that passes."
+    },
+    {
+     "see": "If others read something quite different:",
+     "means": "That happens in museums every day.",
+     "next": "Write it down, since it is part of the picture."
+    }
+   ],
+   "safety": "Use no burning candle. Use one that is out."
+  }
+ },
+ "lines": {
+  "kind": "What kind of subject is this? Tap one. Then tap the check mark.",
+  "kind.rel": "It shows a story, person or rite of a faith.",
+  "kind.wor": "Nothing in it points beyond the thing or scene.",
+  "kind.mes": "The things are of this world, but they say how one should live.",
+  "kind.r1": "It is the message to Mary, set in a room of the painter’s own time.",
+  "kind.r2": "It is the moment of his awakening.",
+  "kind.r3": "Krishna is a god, although the scene looks like country life.",
+  "kind.r4": "It is the Last Supper of Jesus.",
+  "kind.r5": "Rembrandt tells the story of the lost son from the Bible.",
+  "kind.r6": "Abraham and his son: Jews, Christians and Muslims tell this story.",
+  "kind.r7": "It belongs to a rite. What it is for decides.",
+  "kind.r8": "The god dances the end and the beginning of the world.",
+  "kind.r9": "Those are the wise men from the story of the birth of Jesus.",
+  "kind.r10": "The buyer’s reason was worldly. The subject is still religious.",
+  "kind.r11": "It is part of a practice of faith, though no god can be seen.",
+  "kind.r12": "Food as a feast for the eyes, almost 2,000 years ago.",
+  "kind.r13": "Fans bought prints like this as they buy posters today.",
+  "kind.r14": "Clara Peeters shows her skill, and herself in tiny size.",
+  "kind.r15": "A winter’s day with everything that goes on there.",
+  "kind.r16": "Mansur painted the strange animal for Jahangir in India.",
+  "kind.r17": "Hokusai shows force and form. Nothing asks for prayer.",
+  "kind.r18": "A face, a look, light on a pearl. No sign says more.",
+  "kind.r19": "Work and goods, simply shown.",
+  "kind.r20": "By title and form it is about color and order.",
+  "kind.r21": "Weather and people, seen by Hiroshige.",
+  "kind.r22": "Han Gan was famous for portraits of the emperor’s horses.",
+  "kind.r23": "All passes: that is the message of a vanitas picture.",
+  "kind.r24": "Wilting and fly recall that beauty does not last.",
+  "kind.r25": "The picture on the wall asks what has weight in the end.",
+  "kind.r26": "The words turn a funny scene into a warning: do not live like this.",
+  "kind.r27": "The words turn the harvest into a sign of death.",
+  "kind.r28": "The saying makes clear what the bubble stands for.",
+  "kind.r29": "The landscape is a lesson on how to live.",
+  "kind.r30": "It is a warning: you can take nothing with you.",
+  "kind.r31": "A fable is not faith, but it is a moral.",
+  "kind.r32": "Power, music and pleasure: the rot says how long they last.",
+  "kind.r33": "Streets are shown as a lesson for rulers. Such a painting is in the town hall of Siena.",
+  "why.i1": "What refutes this claim? Tap one. Then tap the check mark.",
+  "why.i1.why": "Pompeii was buried in the year 79. So there were still lifes over 1,500 years before.",
+  "why.i2": "What do we learn from this insult? Tap one. Then tap the check mark.",
+  "why.i2.why": "Rank and price are two things. We meet the same quarrel again in Paris around 1700.",
+  "why.i3": "Why were there so many worldly pictures in the Dutch Republic? Tap one. Then tap the check mark.",
+  "why.i3.why": "Many of those households prayed every day. They hung cows over the table all the same.",
+  "why.i4": "Did Dutch homes have only worldly pictures? Tap one. Then tap the check mark.",
+  "why.i4.why": "Banned was the picture in the church, not the story at home. Rembrandt painted many such stories.",
+  "why.i5": "What is the weak step? Tap one. Then tap the check mark.",
+  "why.i5.why": "White walls were a rule of their faith. They were not a lack of it.",
+  "why.i6": "What does the Duke of Berry’s prayer book show? Tap one. Then tap the check mark.",
+  "why.i6.why": "For them the course of the year belonged to God’s order. Our two drawers do not fit well.",
+  "why.i7": "Why was the donor painted into the holy scene? Tap one. Then tap the check mark.",
+  "why.i7.why": "Faith and pride kneel side by side. The world looks into the holy picture.",
+  "why.i8": "What did Clara Peeters hide in the jug? Tap one. Then tap the check mark.",
+  "why.i8.why": "She did so in several pictures. So we know that a woman stood before that table and painted.",
+  "why.i9": "Is there a message in this cheese? Tap one. Then tap the check mark.",
+  "why.i9.why": "Bread can stand for it, for example on an altar. Without such a sign it remains a guess.",
+  "why.i10": "What do these things say together? Tap one. Then tap the check mark.",
+  "why.i10.why": "One extinguished thing could be chance. Four in a row are a language.",
+  "why.i11": "What is odd about a costly vanitas picture? Tap one. Then tap the check mark.",
+  "why.i11.why": "The picture warns of what it is itself: a beautiful possession.",
+  "why.i12": "What did people in Edo hang up? Tap one. Then tap the check mark.",
+  "why.i12.why": "It was a market for stars and travel dreams. Europe had nothing to do with its beginning.",
+  "why.i13": "Is this Chinese landscape simply worldly? Tap one. Then tap the check mark.",
+  "why.i13.why": "The pair of words holy and worldly comes from another place. Not all art fits into it neatly.",
+  "why.i14": "What is wrong with this time line? Tap one. Then tap the check mark.",
+  "why.i14.why": "Churches order windows today, and in the Middle Ages there were tapestries with hunts.",
+  "why.i15": "What speaks against “abstract means not spiritual”? Tap one. Then tap the check mark.",
+  "why.i15.why": "She asked that the works not be shown until twenty years after her death. One need not share her belief to know her aim.",
+  "why.i16": "Why does the purpose matter? Tap one. Then tap the check mark.",
+  "why.i16.why": "For believers he may still be a god. Some temples ask for such figures back.",
+  "why.i17": "What did the printing press change? Tap one. Then tap the check mark.",
+  "why.i17.why": "With small buyers came many subjects. Both kinds lay on one table.",
+  "why.i18": "What does this court picture show? Tap one. Then tap the check mark.",
+  "why.i18.why": "He wrote about strange animals in his diary too. Portraits and flowers belonged to that court as well.",
+  "why.i19": "Are there pictures of people in Islamic art? Tap one. Then tap the check mark.",
+  "why.i19.why": "Views on this differed with time and region. “Never” is wrong in any case.",
+  "why.i20": "Did it hurt her that theorists ranked flowers so low? Tap one. Then tap the check mark.",
+  "why.i20.why": "A rule in a book and a price in a shop may say opposite things.",
+  "why.i21": "Which work would fit best over this fireplace? Tap one. Then tap the check mark.",
+  "why.i21.why": "Size, price and the family’s faith all fit. Altars were for churches of another faith.",
+  "why.i22": "What does the title change? Tap one. Then tap the check mark.",
+  "why.i22.why": "Many old pictures got their titles from dealers much later. So handle such lessons with care.",
+  "why.i23": "Why is “people became modern” a poor reason? Tap one. Then tap the check mark.",
+  "why.i23.why": "Better: households with money, plain churches, prints as models. All that can be checked.",
+  "why.i24": "What do these two share? Tap one. Then tap the check mark.",
+  "why.i24.why": "In one and the same century the one prayed and the other clapped. In both places there was the other kind too.",
+  "why.i25": "Which find would show that both lived side by side? Tap one. Then tap the check mark.",
+  "why.i25.why": "One needs both kinds, and both from that year.",
+  "why.i26": "How did the painter get out of it? Tap one. Then tap the check mark.",
+  "why.i26.why": "The full, worldly feast was too much for a Last Supper. For a dinner at Levi’s it would do.",
+  "why.i27": "What is meant by “secular”? Tap one. Then tap the check mark.",
+  "why.i27.why": "The word speaks of the work, not of what the painter believed.",
+  "why.i28": "What is true of religious art today? Tap one. Then tap the check mark.",
+  "why.i28.why": "Gerhard Richter’s window for the cathedral in Cologne dates from 2007. It is made of squares of color.",
+  "why.i29": "Which order of questions helps most? Tap one. Then tap the check mark.",
+  "why.i29.why": "Bread and wine over an altar and in a tavern are two different pictures.",
+  "why.i30": "Which sentence is the most careful? Tap one. Then tap the check mark.",
+  "why.i30.why": "It stays with the one place and the one time."
+ }
+}

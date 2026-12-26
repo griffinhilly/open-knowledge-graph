@@ -20,48 +20,77 @@ status: validated
 # Engineering Careers Overview
 
 ## Core Idea
-Engineering encompasses dozens of specialized disciplines, each applying scientific principles to different domains of human need. Civil engineers design infrastructure (bridges, roads, buildings, water systems). Mechanical engineers work with machines, vehicles, and energy systems. Electrical engineers design circuits, power systems, and electronics. Chemical engineers develop processes for manufacturing materials, pharmaceuticals, and fuels. Biomedical engineers apply engineering to medicine and biology. Aerospace, environmental, computer, industrial, and materials engineers further specialize. Most engineers work in teams, combining analytical skills with creativity and communication. Professional licensure (the PE license) certifies competence and allows engineers to take legal responsibility for public safety.
+Engineers use science, mathematics and tests to solve problems with things that can be built or run. There are many fields, such as civil, mechanical, electrical and chemical engineering. Most projects need several of them together. People come to this work in different ways, and what it needs can be learned.
 
 ## How It's Best Learned
-Invite practicing engineers from different disciplines to speak about their work. Have students research a specific discipline and present what that type of engineer does, what they study in college, and what problems they solve. Visit or virtually tour engineering workplaces -- a construction site, a manufacturing plant, a design office, a laboratory. Connect each discipline to the topics covered in this course: structural engineers use forces in structures, electrical engineers use circuit design, mechanical engineers use gear ratios and mechanisms.
+You can do this alone with paper and a pencil. A partner is welcome but not needed.
+
+1. Choose a thing near you, such as a bus, a tap or a phone.
+2. Write five questions that somebody had to answer to make it.
+3. Put a field behind each question.
+4. Look one field up in the Occupational Outlook Handbook of the Bureau of Labor Statistics, in a library or online. What do these people do, where, and with what training?
+5. Write one fact, and one thing that the fact does not say.
+6. Prepare a talk with somebody whom you and your family know and who does such work.
+
+If you are stuck, begin with what the thing must not do: break, burn, leak or hurt.
 
 ## Common Misconceptions
-- All engineers do the same thing. (Engineering disciplines are as different as medical specialties. A civil engineer designing a dam has very different daily work from a software engineer writing code or a biomedical engineer designing an artificial heart valve.)
-- Engineers only work with math and equations. (Engineers spend significant time communicating -- writing reports, presenting to clients, collaborating with teams, and explaining technical concepts to non-engineers. Communication skills are essential.)
-- You must be a genius at math to be an engineer. (Engineering requires solid math skills, but success depends more on problem-solving ability, creativity, persistence, and teamwork than on raw mathematical talent. Different engineering disciplines require different levels of mathematical sophistication.)
-- Engineers sit at desks all day. (Many engineers spend time in the field -- on construction sites, in factories, in laboratories, or at test facilities. The mix of desk, field, and lab work varies by discipline and role.)
+- “You must be a genius at math.” You need solid mathematics, and it can be learned step by step. Patience and teamwork count as well.
+- “Engineers sit alone at a desk.” Many go to sites, plants and labs, and nearly all work in teams.
+- “It is a job for men.” Women have done it all along. Mary Golda Ross is described as a founding member of a famous aircraft design group.
+- “A disability shuts you out.” Ralph Braun, a wheelchair user, designed lifts for wheelchairs and built up a company for them.
+- “Every engineer needs a license.” In the US it is needed for certain work, such as signing plans for the public. Beginners start without one.
 
 ## Questions
 
 ```yaml
-- question: "Which engineering discipline would most likely design a system to purify drinking water for a city?"
+- question: "Which field is mainly in charge of a town’s water pipes and drains?"
   type: multiple-choice
-  options: ["Mechanical engineering", "Civil/environmental engineering", "Aerospace engineering", "Computer engineering"]
-  answer: 1
-  explanation: "Water treatment plant design is primarily the domain of civil and environmental engineering. Civil engineers design the infrastructure (pipes, treatment plants, distribution systems), while environmental engineers focus on the treatment processes (filtration, disinfection, chemical treatment)."
+  options:
+    - "Civil engineering"
+    - "Mechanical engineering"
+    - "Aerospace engineering"
+    - "Computer hardware engineering"
+  answer: 0
+  explanation: "Water systems are public works, like roads and bridges. Mechanical engineers may design the pumps, and environmental engineers help to keep the water clean."
 
-- question: "A Professional Engineer (PE) license is required for most engineering jobs."
+- question: "In the United States every engineer needs a PE license from the first day at work."
   type: true-false
   answer: false
-  explanation: "A PE license is required for engineers who sign off on public works (bridges, buildings, roads) and take direct responsibility for public safety. Many engineers in manufacturing, technology, research, and other fields work under an exempt company and do not need a PE license, though having one demonstrates competence and can advance career options."
+  explanation: "Beginners start without one. The license is needed, for example, to sign and seal plans and to offer services to the public. Each state issues its own."
 
-- question: "Name two engineering disciplines that would need to collaborate on designing an electric vehicle."
+- question: "Name two fields that work together on an electric bus, and say what each one does."
   type: short-answer
-  answer: "Many disciplines would collaborate. Mechanical engineers design the drivetrain, chassis, and thermal management. Electrical engineers design the motor, battery management system, and power electronics. Materials engineers select lightweight, strong materials for the body. Industrial engineers optimize the manufacturing process. Software engineers program the vehicle's control systems. Even civil engineers are involved in designing charging infrastructure."
-  explanation: "Modern engineering projects are inherently multidisciplinary. An electric vehicle is a system of systems, each requiring specialized expertise. The ability to collaborate across disciplines -- understanding enough of other fields to communicate effectively -- is one of the most valuable engineering skills."
+  answer: "For example: electrical engineers design the motor control and the charging, and mechanical engineers design the brakes and the suspension."
+  explanation: "Other good answers: materials (a light frame), software (the control program), industrial (how it is made), civil (charging stations and roads). Any two with a fitting task are right."
 ```
 
 ## Explainer
-Engineering is not one career -- it is an entire landscape of specialties, each applying the scientific and mathematical principles you have been learning to a different domain of human need. If you have enjoyed the topics in this course, there is almost certainly an engineering discipline that matches your interests.
+Engineers have some things in common. They start with a problem. They work within limits, such as cost and safety. They make a design and test it. And people depend on what they make.
 
-**Civil engineers** design the physical infrastructure of civilization: bridges, highways, buildings, water supply systems, and sewage treatment plants. If you were fascinated by forces in structures, beam strength, and truss design, civil engineering builds directly on those foundations. Within civil engineering, structural engineers specialize in ensuring buildings and bridges can withstand their loads, while geotechnical engineers study how structures interact with the ground beneath them.
+Four large fields each ask their own kind of question:
 
-**Mechanical engineers** work with machines, energy systems, and manufactured products. If gear ratios, mechanical advantage, linkages, and hydraulics caught your attention, mechanical engineering takes those concepts to advanced levels. Mechanical engineers design everything from automobile engines to HVAC systems to medical devices to spacecraft mechanisms.
+- Civil: will this bridge carry the load?
+- Mechanical: how does this machine move?
+- Electrical: how does power reach each part?
+- Chemical: how do we turn this material into that one, in large amounts?
 
-**Electrical engineers** design circuits, power systems, communications, and electronics. If circuit design, digital signals, and control systems interested you, electrical engineering goes much deeper -- into semiconductor physics, signal processing, power generation and distribution, and integrated circuit design. Computer engineering, a close relative, focuses on hardware and the interface between hardware and software.
+Other fields include biomedical, environmental, aerospace, materials, industrial and software engineering.
 
-**Chemical engineers** design processes for manufacturing chemicals, pharmaceuticals, food products, fuels, and materials at industrial scale. If energy efficiency and thermal systems interested you, chemical engineering extends those concepts to reactors, distillation columns, and industrial-scale heat exchangers.
+Now follow one project from start to end: a van with a lift for a wheelchair. The need is that a person wants to get in without help.
 
-Several other disciplines apply engineering to specific domains: **aerospace** (aircraft and spacecraft), **biomedical** (medical devices and biological systems), **environmental** (pollution control and sustainability), **materials** (developing new materials with desired properties), **industrial** (optimizing manufacturing and supply chains), and **software** (designing complex software systems). Many modern projects -- electric vehicles, renewable energy systems, smart buildings -- require engineers from multiple disciplines working together.
+1. A mechanical engineer asks how strong the arm must be.
+2. An electrical engineer asks what drives it and what stops it in time.
+3. A materials engineer asks which steel to use.
+4. An industrial engineer asks how to make many of them.
+5. A health and safety engineer checks that nobody is hurt.
 
-Regardless of specialty, all engineers share core activities: defining problems, analyzing systems, designing solutions, testing and iterating, communicating with teams and clients, and taking responsibility for the safety and quality of their work. The **PE (Professional Engineer) license**, obtained by passing exams after several years of supervised practice, is the credential that allows engineers to sign and seal designs for public infrastructure and take legal responsibility for public safety. It represents the profession's commitment to competence and accountability.
+The people who use the lift must be asked first and last. Ralph Braun, who used a wheelchair, built such lifts and founded a company for them.
+
+There are several ways in. Published accounts tell of different routes. BLS, the US Bureau of Labor Statistics, said in 2026 that a bachelor’s degree is the usual start for engineers. For most technologists and technicians it is an associate degree, a shorter college course. Other ways exist. Jerry Lawson left college without a degree. He led the team behind an early game console with cartridges, in 1976. Mary Golda Ross studied mathematics first.
+
+In the US you need a license to sign plans for the public. It takes examinations and years of experience. Other countries have other rules.
+
+Nobody can promise you pay or a job. Numbers change, so look them up and note the year. And nobody has to decide at thirteen.
+
+You can practice with any thing near you, such as a bus or a tap. Ask what had to work, what had to be safe and who uses it. Then put a field behind each question.

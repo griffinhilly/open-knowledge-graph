@@ -1,0 +1,946 @@
+{
+ "topic": "academic-art-tradition",
+ "learner": "self",
+ "understand": {
+  "academy": "an academy is a school and a club with power: it teaches, gives prizes, and says what good art is",
+  "training": "step by step: copy prints, draw plaster casts, draw from a live model, then plan scenes with many figures; drawing came before paint",
+  "ranks": "the ranking of subjects (Félibien, 1667): history painting on top (stories from religion, myth and history), then portraits, scenes of daily life, landscape, animals, still life; the reason: people count more than things, and a story asks the most of the mind",
+  "power": "France: academy 1648, prize of Rome 1663, the Salon show with a jury; to be hung meant buyers; to be refused was a blow",
+  "doors": "the door was narrow: women hardly admitted and kept from the live model; some made it all the same: Labille-Guiard, Vigée Le Brun, Bonheur, Tanner, Edmonia Lewis outside it",
+  "others": "court academies elsewhere: Huizong’s painting house in China around 1100; European-style academies in Mexico, Brazil, Philadelphia",
+  "fair": "the training gave real skill; the trouble was one taste with the power to shut others out"
+ },
+ "can": {
+  "rank": {
+   "claim": "recognize",
+   "does": "places a picture in the ranking of the academy"
+  },
+  "system": {
+   "claim": "explain",
+   "does": "says how training, prize and show worked together, and what is wrong with a common claim"
+  },
+  "train": {
+   "claim": "produce",
+   "does": "goes through a small training from copy to thing to scene"
+  },
+  "jury": {
+   "claim": "transfer",
+   "does": "sets rules for a jury and finds what they shut out"
+  }
+ },
+ "errors": {
+  "portrait-for-story": {
+   "looks": "takes a picture of one known person for a story, or the other way round",
+   "suggests": "famous people stand in both",
+   "next": "ask: does something happen, or do we just see who it is?"
+  },
+  "daily-life-for-portrait": {
+   "looks": "takes a nameless person at work for a portrait",
+   "suggests": "one person fills the picture",
+   "next": "would the title give a name, or a job?"
+  },
+  "story-for-daily-life": {
+   "looks": "takes a scene of old stories for daily life",
+   "suggests": "the people do simple things in it",
+   "next": "is it from a tale that many know: a god, a saint, a hero, a famous day?"
+  },
+  "people-or-place": {
+   "looks": "cannot tell whether people or place are the subject",
+   "suggests": "there are figures in the landscape",
+   "next": "cover the people with your thumb: is the picture still there?"
+  },
+  "ranking-is-quality": {
+   "looks": "takes the rank of the subject for the quality of the work",
+   "suggests": "the ranking speaks as if it did",
+   "next": "could a bad battle scene stand below a good bowl of plums?"
+  },
+  "refused-means-bad": {
+   "looks": "thinks that what was refused had no skill",
+   "suggests": "the jury were experts",
+   "next": "what did the jury look for? what did it not look for?"
+  },
+  "all-academic-is-bad": {
+   "looks": "throws the whole training out",
+   "suggests": "the rebels are the heroes of most books",
+   "next": "where did the rebels learn to draw?"
+  },
+  "not-allowed-not-able": {
+   "looks": "takes “not admitted” for “not able”",
+   "suggests": "the rule is not visible in the picture",
+   "next": "who was allowed to draw from the live model?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the text gives",
+   "suggests": "fills a gap with a guess",
+   "next": "underline what the text says"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "say in your own words what each group asks for, then try the item again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-rank",
+   "can": "rank",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "rank",
+    "groups": {
+     "hist": "history painting: a well-known story",
+     "port": "portrait: who somebody is",
+     "daily": "daily life: people without names",
+     "things": "landscape or still life: places and things"
+    },
+    "items": [
+     {
+      "t": "Three brothers swear on their swords to fight for Rome.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Daniel stands calm among the lions in the pit.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Queen Cleopatra has just died on her throne.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A shepherd gives a golden apple to one of three goddesses.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "A mother and child rest under a palm on the flight to Egypt.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The general breaks down as he hears that the war is lost.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Orpheus turns round one second too early.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A saint shares his cloak with a beggar at the city gate.",
+      "g": "hist",
+      "e": {
+       "port": "portrait-for-story",
+       "daily": "story-for-daily-life",
+       "things": "people-or-place"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "The duchess in blue silk, hand on her little dog.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The artist shows herself at the easel with two of her pupils.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "Mr. Bertin, newspaper owner, sits with his hands on his knees.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The general on horseback, medals bright, no enemy in sight.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "Six directors of an orphanage look up from their account books.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "A poet at his desk, known to all by his white hair.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Grandmother Marie on her eightieth birthday, in her best collar.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The king’s son with a toy drum, painted for his aunt abroad.",
+      "g": "port",
+      "e": {
+       "hist": "portrait-for-story",
+       "daily": "daily-life-for-portrait",
+       "things": "wrong-group"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A maid pours milk by the window.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "Two men play cards in a tavern, and one of them cheats.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "Women bend down for the last ears of wheat.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "A doctor feels a pulse, and the family holds its breath.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Boys throw snowballs at a lamplighter.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "An old man teaches a boy to play the banjo.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The fishmonger laughs so that you see her missing tooth.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A tailor’s shop at midnight, five needles going.",
+      "g": "daily",
+      "e": {
+       "hist": "story-for-daily-life",
+       "port": "daily-life-for-portrait",
+       "things": "people-or-place"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Peaches, a knife and a glass half full.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Heavy clouds move over flat green land; far off, a cart.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A dead hare hangs beside copper pots.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "The bay at sunrise, mist, masts like pencil lines.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Oak trees on a hill after rain.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Tulips in a vase, with a fly on the third petal.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Snow on a village street where nobody is out.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "A skull, a watch and a candle that has just gone out.",
+      "g": "things",
+      "e": {
+       "hist": "people-or-place",
+       "port": "wrong-group",
+       "daily": "people-or-place"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-the-system-worked",
+   "can": "system",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "system",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The pupil has copied prints for a year. Now she draws heads and hands made of white plaster.",
+      "a": "Drawing a living person who holds still",
+      "no": {
+       "Painting a battle with forty riders in oil": "goes-too-far",
+       "Going back to copying only prints": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A cast of an ancient head never moves, has one color and shows light and shade clearly.",
+      "a": "One difficulty at a time",
+      "no": {
+       "Ancient people had better heads than those of today": "ranking-is-quality",
+       "Plaster was dearer than a model": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The École des Beaux-Arts taught drawing. Whoever wanted to work in oil went to the studio of a master in the city.",
+      "a": "Painting",
+      "no": {
+       "Drawing from casts": "goes-too-far",
+       "Anatomy": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Félibien, 1667: Whoever paints living beings stands above one who paints fruit. Whoever paints people stands above all others. A story with many figures asks the most.",
+      "a": "It needs figures, order and thought.",
+      "no": {
+       "It sold faster than any other kind.": "goes-too-far",
+       "It was the oldest kind of picture.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Still lifes stood at the bottom. So Chardin’s kitchen pots are poor work.”",
+      "a": "It takes the rank of the subject for the quality of the work.",
+      "no": {
+       "It forgets that Chardin could not paint people.": "goes-too-far",
+       "It forgets that pots were not in the ranking.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Joshua Reynolds painted ladies in the dress and pose of ancient goddesses.",
+      "a": "By giving a portrait the air of a great story",
+      "no": {
+       "By painting the ladies smaller than other painters did": "goes-too-far",
+       "By leaving the faces of the ladies out": "goes-too-far"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In the 19th century up to half a million people came to the Salon in Paris. Buyers trusted what hung there.",
+      "a": "No place on the wall, no buyers",
+      "no": {
+       "The jury kept the pictures that it had refused": "goes-too-far",
+       "Refused painters had to leave the city": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The jury had refused more than 2,000 works. There were loud complaints. Napoleon III had the refused works shown in rooms next door.",
+      "a": "He let the public judge for itself.",
+      "no": {
+       "He put himself on the jury.": "goes-too-far",
+       "He gave each refused painter a prize for courage.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "In 1863 crowds laughed at Manet’s picture in the show of the refused. Today it is among the most famous of its time.",
+      "a": "That taste can change",
+      "no": {
+       "That the crowd was paid to laugh": "goes-too-far",
+       "That a good picture is always laughed at first": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "History painting needed many bodies in action. One learned bodies from the live model. Women were not let into that class.",
+      "a": "The training for it was closed to them.",
+      "no": {
+       "They found stories less interesting than flowers and faces.": "not-allowed-not-able",
+       "They were not strong enough to paint on large canvases.": "not-allowed-not-able"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "1785: Adélaïde Labille-Guiard shows herself at the easel in a fine dress. Two young women look over her shoulder.",
+      "a": "Women can teach and learn this art.",
+      "no": {
+       "Pupils get in the way of a master.": "goes-too-far",
+       "Painting in a silk dress is easy.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In 1790 Labille-Guiard asked the academy to admit women without a limit. The meeting voted yes. Then other members had the vote set aside.",
+      "a": "A yes that was never put to use",
+      "no": {
+       "A no from the very first vote": "goes-too-far",
+       "A yes that opened the school to all from that day": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Her father taught her. She drew in the Louvre, in stables and at the slaughterhouse. Her Horse Fair, five meters wide, made her famous at the Salon.",
+      "a": "One could get to the Salon by another road.",
+      "no": {
+       "Everybody who wanted could enter the state school.": "not-allowed-not-able",
+       "The jury refused all pictures of animals.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The ten finalists were shut in for weeks. Each painted the same scene from an old story. The winner lived in Rome for years, paid by the state.",
+      "a": "A story scene without any help",
+      "no": {
+       "A view of Rome painted on the spot": "goes-too-far",
+       "A portrait of one of the judges": "goes-too-far"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Prizes, state orders and teaching posts went mostly to painters of history scenes.",
+      "a": "The ranking decided who could live well.",
+      "no": {
+       "The ranking was a game with no effect on anybody.": "ranking-is-quality",
+       "Painters of fruit were paid by the state as well.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "“The academy only killed talent.”",
+      "a": "Many rebels had learned to draw there or with its masters.",
+      "no": {
+       "The academy never had any pupils with talent.": "all-academic-is-bad",
+       "Talent cannot be taught, helped or harmed.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Courbet asked painters to show their own time. Géricault wrote that the schools had served thousands of average talents.",
+      "a": "One taste for all",
+      "no": {
+       "That pupils learned to draw": "all-academic-is-bad",
+       "That museums were free": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In a finished academic painting you see no brushstroke. In a sketch you see many.",
+      "a": "Work that hides how it was made",
+      "no": {
+       "Work that was done in one afternoon": "goes-too-far",
+       "Paint that was bad and had run": "goes-too-far"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Around 1100 Emperor Huizong of China had an imperial painting house. Painters were tested before they were let in.",
+      "a": "No, China had one some 460 years before Florence.",
+      "no": {
+       "Yes, since the word academy comes from Greece.": "goes-too-far",
+       "Yes, since China had painters but no tests.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In the 1780s Spain’s king had an art academy opened in Mexico City. Plaster casts of ancient statues followed across the ocean.",
+      "a": "Skill, and the taste of the rulers",
+      "no": {
+       "Statues that had been made in Mexico": "goes-too-far",
+       "An end to all art by local people": "all-academic-is-bad"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Henry Ossawa Tanner was the only Black student at the academy in Philadelphia. In Paris he studied at a private school. In 1897 the Salon gave him a medal, and the state bought his picture.",
+      "a": "More room to be judged by his work",
+      "no": {
+       "A school that asked for no drawing": "goes-too-far",
+       "A jury that took every picture": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In 1772 Zoffany painted the members of the Royal Academy in London round a live model. Angelica Kauffman and Mary Moser, founding members, hang there as two portraits.",
+      "a": "Women were not to be in the room with the model.",
+      "no": {
+       "The two had left the academy the year before.": "goes-too-far",
+       "The two had asked not to be painted.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A jury chooses 2 of every 3 pictures. All its members were trained in the same school.",
+      "a": "It sees best what it was taught to see.",
+      "no": {
+       "It sees everything, since it has many eyes.": "refused-means-bad",
+       "It sees nothing, since all juries are blind.": "all-academic-is-bad"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "“The Impressionists were refused. So they could not paint.”",
+      "a": "The jury also judged subject and finish, not skill alone.",
+      "no": {
+       "No Impressionist was ever refused by a jury.": "goes-too-far",
+       "Nobody can say whether somebody can paint.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A group of painters rented a photographer’s rooms and hung their pictures themselves.",
+      "a": "No jury stood between painters and public.",
+      "no": {
+       "No pictures were for sale there.": "goes-too-far",
+       "No visitor had to look at anything new.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Many pupils still begin with drawing from things and from models. Nobody now ranks a battle above a bowl of fruit.",
+      "a": "The training, not the ranking",
+      "no": {
+       "The ranking, not the training": "ranking-is-quality",
+       "Neither training nor models": "all-academic-is-bad"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "You are looking for a counterexample.",
+      "a": "Millet’s women in the wheat field, shown at the Salon in 1857",
+      "no": {
+       "A portrait of a banker, refused by the Salon in 1857": "refused-means-bad",
+       "A poor man who never went to the Salon at all": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A pupil complains: “I have drawn this plaster hand twenty times.”",
+      "a": "To see each time what was missed before",
+      "no": {
+       "To fill the paper that has been paid for": "goes-too-far",
+       "To make sure that all pupils are bored": "all-academic-is-bad"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "At the Salon pictures hung from knee height up to the ceiling. The best places were at eye level.",
+      "a": "Even among those accepted there were ranks.",
+      "no": {
+       "The largest pictures always hung at the bottom.": "goes-too-far",
+       "Those at the top had been hung there by mistake.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Rules are bad for art.” “No, without rules nobody learns anything.”",
+      "a": "Rules can teach, as long as one may leave them.",
+      "no": {
+       "Rules must be the same for all and for all times.": "ranking-is-quality",
+       "Rules have never helped a single artist to learn.": "all-academic-is-bad"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-small-academy",
+   "can": "train",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "a photo of a statue’s head",
+      "b": "a cup with a handle, with light from one side",
+      "c": "your own hand, holding a pencil or lying open",
+      "d": "three people who find a letter on the ground"
+     },
+     {
+      "a": "a photo of a plaster foot or hand",
+      "b": "an egg on a sheet of white paper",
+      "c": "your shoe with your foot in it",
+      "d": "somebody arrives, somebody else leaves, a third does not notice"
+     },
+     {
+      "a": "a photo of folded cloth on a statue",
+      "b": "a towel thrown over a chair",
+      "c": "your sleeve, with the arm bent",
+      "d": "two carry something heavy, one gives orders"
+     }
+    ]
+   },
+   "materials": "four sheets of paper, a pencil, an eraser, a lamp or a window",
+   "setup": "four steps, ten minutes each. Step 1: {a}",
+   "ask": "step 1, copy the picture: only outlines and the darkest shade | step 2, a thing that keeps still: {b}; squint and draw the three largest patches of light and dark first | step 3, something alive: {c} | step 4, a scene with people, stick figures allowed: {d}; decide who stands in the middle and where all are looking | lay the four side by side: what did each step teach that the next one needed? | which step would the academy have praised most? which one did you like best?",
+   "watch": [
+    {
+     "see": "the hand looks wrong",
+     "means": "nearly everybody’s does at first",
+     "next": "measure: how many times does the thumb fit into the longest finger?"
+    },
+    {
+     "see": "step 1 went best",
+     "means": "copying is easier: the picture has already turned round into flat",
+     "next": "that is why it came first"
+    },
+    {
+     "see": "all three people stand in a row",
+     "means": "then no one leads the eye",
+     "next": "move one forward and let two look at it"
+    },
+    {
+     "see": "gives up at step 3",
+     "means": "living things move",
+     "next": "draw for one minute, then again for one minute, three times"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "be-the-jury",
+   "can": "jury",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "w": "photos of pets",
+      "r": "the animal must be sharp, in the middle and look at the camera",
+      "e": "a blurred dog in full jump"
+     },
+     {
+      "w": "songs for a school evening",
+      "r": "at least three verses, a clear tune, no spoken parts",
+      "e": "a poem spoken over a drum"
+     },
+     {
+      "w": "pictures of our town",
+      "r": "recognizable buildings, blue sky, no trash",
+      "e": "the bus station in the rain at night"
+     },
+     {
+      "w": "desserts",
+      "r": "at least three layers, no crumbs, cream on top",
+      "e": "a perfect pear"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "you run a contest: {w}. Somebody proposes these rules: {r}",
+   "ask": "what do these rules reward? name one good thing about them | now this is sent in: {e}. The rules say no. Write two sentences to the maker: the reason, and what you liked | which kinds of work will nobody send in next year because of the rules? | change the rules: keep one, drop one, add one | who sits on your jury, and what have all of them in common? add one person who would see something else | last: what could a “show of the refused” look like for your contest?",
+   "watch": [
+    {
+     "see": "throws all rules out",
+     "means": "then the jury decides by mood",
+     "next": "write one question that every work must answer"
+    },
+    {
+     "see": "thinks that the odd one should win for being odd",
+     "means": "being refused proves nothing",
+     "next": "ask what it does better than the others"
+    },
+    {
+     "see": "cannot find who is shut out",
+     "means": "one does not see those who never came",
+     "next": "think of people with less time, less money or another taste"
+    },
+    {
+     "see": "the letter to the maker is harsh",
+     "means": "a refusal ends some careers",
+     "next": "begin with what you saw in it"
+    }
+   ],
+   "safety": "a game on paper; take no pictures of other people for it"
+  }
+ ],
+ "left_out": {
+  "nude study": "the page says “live model”; no task shows or asks for it",
+  "how salons and critics worked in detail": "salon-culture-and-criticism",
+  "whether the ranking was right": "not scored",
+  "art schools in many cultures": "academic-art-instruction-history",
+  "the Impressionists’ own aims": "the two Impressionism pages"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Academic_art",
+  "https://en.wikipedia.org/wiki/Hierarchy_of_genres",
+  "https://en.wikipedia.org/wiki/Salon_des_Refus%C3%A9s",
+  "https://en.wikipedia.org/wiki/Ad%C3%A9la%C3%AFde_Labille-Guiard",
+  "https://en.wikipedia.org/wiki/Prix_de_Rome",
+  "https://en.wikipedia.org/wiki/Henry_Ossawa_Tanner",
+  "https://en.wikipedia.org/wiki/Rosa_Bonheur",
+  "https://en.wikipedia.org/wiki/Women_artists",
+  "https://en.wikipedia.org/wiki/Emperor_Huizong_of_Song"
+ ],
+ "lines": {
+  "rank": "where would the old academy file this picture?",
+  "rank.hist": "A story from religion, myth or history is told.",
+  "rank.port": "It is about the looks and standing of one certain person.",
+  "rank.daily": "Nameless people do ordinary things.",
+  "rank.things": "No person is needed for this picture.",
+  "rank.r1": "It is an old Roman legend. History painting stood at the top.",
+  "rank.r2": "This is a story from the Bible. Henry Ossawa Tanner showed it at the Salon of 1896.",
+  "rank.r3": "A famous death from history. Edmonia Lewis carved it in marble.",
+  "rank.r4": "It looks like country life, but it is the myth of Paris.",
+  "rank.r5": "A quiet scene, yet a well-known one: Mary and Jesus on the run.",
+  "rank.r6": "A great moment from the past is told, not just a face.",
+  "rank.r7": "One second of a Greek myth, on which everything depends.",
+  "rank.r8": "The giver is Saint Martin. The beggar alone would be daily life.",
+  "rank.r9": "Dress and dog tell who she is and what she can afford.",
+  "rank.r10": "Adélaïde Labille-Guiard painted herself so in 1785.",
+  "rank.r11": "One certain man and his manner. Nothing happens.",
+  "rank.r12": "No battle is told. It shows a man and his rank.",
+  "rank.r13": "A group portrait: each of the six could be named.",
+  "rank.r14": "We see who he is, not what he went through.",
+  "rank.r15": "She has a name, and the picture is about her.",
+  "rank.r16": "It was sent to show how the boy looks.",
+  "rank.r17": "We learn her work, not her name.",
+  "rank.r18": "Something happens, but it is from no famous tale.",
+  "rank.r19": "They stand for all who did such work.",
+  "rank.r20": "It could be any family on any day.",
+  "rank.r21": "Street life, with nobody whom we should know.",
+  "rank.r22": "Tanner painted this quiet lesson in 1893. No names are given.",
+  "rank.r23": "A type from the market, not an ordered likeness.",
+  "rank.r24": "The work is the subject. The five have no names.",
+  "rank.r25": "A still life. Félibien put such things at the very bottom.",
+  "rank.r26": "The sky is the subject. Take the cart away, and the picture stays.",
+  "rank.r27": "Kitchen things and game are laid out for the eye.",
+  "rank.r28": "Water and light carry the picture.",
+  "rank.r29": "Pure landscape. It ranked below every picture with people.",
+  "rank.r30": "Flowers, however finely painted, ranked low. Rachel Ruysch still earned fame with them.",
+  "rank.r31": "A place without people.",
+  "rank.r32": "Things only. They speak of death, and still count as a still life.",
+  "system.i1": "What comes next in the training?",
+  "system.i1.why": "From flat to round, from still to living. Large scenes came at the end.",
+  "system.i2": "Why plaster before people?",
+  "system.i2.why": "Shade first, then breath and movement. It also trained the taste for ancient art.",
+  "system.i3": "What did pupils at the school in Paris hardly learn before 1863?",
+  "system.i3.why": "It sounds odd for an art school. Drawing was held to be the thinking part.",
+  "system.i4": "Why did history painting stand on top?",
+  "system.i4.why": "The ranking has a reason. One can understand it and still disagree.",
+  "system.i5": "What is the weak step?",
+  "system.i5.why": "People of his own time already praised Chardin. A low subject can be painted with the highest skill.",
+  "system.i6": "How could a portrait painter climb a little?",
+  "system.i6.why": "He used the ranking for his own ends.",
+  "system.i7": "Why was it a blow to be refused by the Salon?",
+  "system.i7.why": "One show was school report, newspaper and market in one.",
+  "system.i8": "What did the emperor do in 1863?",
+  "system.i8.why": "Many came to laugh. But the jury was no longer the only voice.",
+  "system.i9": "What does the laughter prove?",
+  "system.i9.why": "Much of what was laughed at then is forgotten. Laughter proves neither good nor bad.",
+  "system.i10": "Why did so few women paint history scenes?",
+  "system.i10.why": "First the door was shut. Then people said: see, no women in there.",
+  "system.i11": "What did this painting argue?",
+  "system.i11.why": "She had been a member of the academy for two years. She asked for more places for women.",
+  "system.i12": "What happened to her proposal?",
+  "system.i12.why": "More than half of a century passed, and women were still knocking.",
+  "system.i13": "What does Rosa Bonheur’s way show?",
+  "system.i13.why": "She gave herself the hard training that the school refused her.",
+  "system.i14": "What did the prize of Rome ask for?",
+  "system.i14.why": "The prize paid for what stood on top of the ranking. So the ranking fed itself.",
+  "system.i15": "How did ranking and money hang together?",
+  "system.i15.why": "An opinion becomes a power when prizes hang on it.",
+  "system.i16": "What is unfair about this sentence?",
+  "system.i16.why": "Degas and Matisse had drawn casts and models too. The training gave tools that one could turn against it.",
+  "system.i17": "What did the critics of the system really dislike?",
+  "system.i17.why": "Few of them were against skill. They were against being told what to use it for.",
+  "system.i18": "What does the smooth surface stand for?",
+  "system.i18.why": "To the jury visible strokes looked unfinished. Later painters left them on purpose.",
+  "system.i19": "Is an academy a European invention?",
+  "system.i19.why": "The first academy of art in Italy dates from 1563. Rulers elsewhere had long picked and trained painters.",
+  "system.i20": "What did a founding abroad bring with it?",
+  "system.i20.why": "Pupils learned a lot. That their own old art was not on the plan was part of the lesson as well.",
+  "system.i21": "What did Tanner find in Paris?",
+  "system.i21.why": "The same system that shut some out gave him what his own country had refused.",
+  "system.i22": "Why did two members appear only as pictures on the wall?",
+  "system.i22.why": "They were members and could still not take part in everything.",
+  "system.i23": "Which sentence describes a jury best?",
+  "system.i23.why": "More eyes with the same training do not see more kinds of things.",
+  "system.i24": "What is wrong with this proof?",
+  "system.i24.why": "Loose strokes and a picnic instead of a hero were enough for a no.",
+  "system.i25": "What was new about the show of 1874?",
+  "system.i25.why": "They paid the rent and took the risk. The group later became known as the Impressionists.",
+  "system.i26": "What do art schools of today still share with the academy?",
+  "system.i26.why": "What lost its force was the power to set one taste for all.",
+  "system.i27": "Which find would speak against “the jury refused all scenes of poor people”?",
+  "system.i27.why": "The claim says “all”. One such picture on the wall breaks it.",
+  "system.i28": "Why draw the same hand twenty times?",
+  "system.i28.why": "The hand stays as it is. What grows is the eye.",
+  "system.i29": "What does the place on the wall say?",
+  "system.i29.why": "A small picture near the ceiling was as good as refused.",
+  "system.i30": "What would you answer?",
+  "system.i30.why": "The academy shows both halves: strong training, and harm where nothing else was allowed."
+ }
+}

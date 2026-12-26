@@ -1,0 +1,827 @@
+{
+ "topic": "interior-surface-preparation-and-painting",
+ "learner": "self",
+ "understand": {
+  "age": "the first question is the age of the paint; before 1978 or unknown: no sanding or scraping before a test",
+  "order": "wash, fill, smooth, prime, paint: each step needs the one before it",
+  "why": "grease stops paint from holding; an open hole shows; a thirsty patch dries dull without primer",
+  "time": "most of the time goes into the work before the first stroke",
+  "who": "you plan, check, measure and mask on paper; sanding, ladders and old walls are for grown-ups or a certified worker"
+ },
+ "can": {
+  "skip": {
+   "claim": "recognize",
+   "does": "tells from a fault which step was left out"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "checks a painting plan and finds the step that will fail, with a reason"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the preparation of a wall in order"
+  },
+  "plan": {
+   "claim": "transfer",
+   "does": "turns a room description into a plan with times and people"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed trade",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "too-careful": {
+   "looks": "hands on or puts off something that is safe and simple",
+   "suggests": "may think that every sign in a house is an emergency",
+   "next": "write down what was seen and what changed; compare with last time"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way round",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-step-was-skipped",
+   "can": "skip",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "skip",
+    "groups": {
+     "c": "cleaning",
+     "f": "filling and smoothing",
+     "p": "primer"
+    },
+    "items": [
+     {
+      "t": "Above the stove the paint comes off in sheets.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Around the light switch the new paint rubs off, just where hands touch.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Tiny grains can be felt all over the wall.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A cobweb is stuck under the paint in the corner.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "Behind the sofa, where a candle used to burn, paint slides off a sooty patch.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A strip along the bathroom sink peels. Soap had dried there.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "The paint forms small craters, as if it ran away from a spot of furniture polish.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Hair from the dog runs through the paint along the baseboard.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The crayon wax shows as shiny spots where the paint did not stick.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "After smoothing the filler nobody wiped. Now the paint comes off with white powder on its back.",
+      "g": "c",
+      "e": {
+       "f": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "Every old nail hole throws a small shadow in the evening light.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A ridge runs around a patch like the rim of a plate.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The patch sinks in the middle like a saucer.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Scratches from the moved cupboard can still be felt with a finger.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "An open crack still runs through the fresh paint.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "The filled place stands up like a pimple.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "Lines from the putty knife stand out under the paint.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "An old paint drip is still there, now in the new color.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A dent from the door handle looks deeper under the shiny paint.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The joint between two boards is a step that you can feel.",
+      "g": "f",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "p": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "The filled spots look dull and all the rest has a soft shine.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Four coats of cream are on, and the wall still looks pink over the old red.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "New drywall looks patchy: stripes over the seams, clouds between them.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A brown water stain came through again, although the leak was repaired and the ceiling is dry.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Paint on a very glossy old door comes off with a fingernail, although the door was clean.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Marker lines come through the clean wall as pale blue ghosts.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Brown dots show over each knot in the new wood shelf.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "Bare plaster swallowed the first two coats, and the third still looks cloudy.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The wall is clean and flat, but one gallon covered only half of what the can says.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Smoke color from a former smoker's room comes through as yellow streaks after washing.",
+      "g": "p",
+      "e": {
+       "c": "mixes-up-near-ones",
+       "f": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "check-the-plan",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "plan",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Plan for a kitchen: fill holes, paint, then wash the wall.",
+      "a": "The paint near the stove",
+      "no": {
+       "The holes above the door": "mixes-up-near-ones",
+       "The floor by the window": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The home was built in 1962. Plan: sand on Friday, paint on Saturday.",
+      "a": "A lead test before any sanding",
+      "no": {
+       "Sand on Saturday, paint on Sunday": "treats-the-sign",
+       "A finer paper on Friday": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Red wall, white paint. Plan A: primer and two coats. Plan B: five coats of white.",
+      "a": "Primer blocks the red with one coat",
+      "no": {
+       "White is stronger when it is rolled on thin": "does-not-know-it-yet",
+       "Red walls repel water-based paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The filler box: “Dry in 2 hours.” The patch is dark in the middle after 3 hours.",
+      "a": "What the patch shows",
+      "no": {
+       "What the box says, to the minute": "old-rule",
+       "What the clock says": "old-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“We don't need tape and cloths. We are careful.”",
+      "a": "The carpet",
+      "no": {
+       "One hour of drying time": "does-not-know-it-yet",
+       "The shine of the paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A professional spends 6 of 8 hours before the first coat.",
+      "a": "75 percent",
+      "no": {
+       "60 percent": "wrong-number",
+       "48 percent": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A wall is washed at 4 p.m. and painted at 4.15 p.m.",
+      "a": "Water",
+      "no": {
+       "Grease": "mixes-up-near-ones",
+       "Primer": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A cloth, dripping wet, is used around an outlet.",
+      "a": "Water can reach live parts",
+      "no": {
+       "The cloth leaves lint": "goes-by-the-look",
+       "The outlet cover will turn dull": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Old tape is pulled off three weeks after painting. The paint tears.",
+      "a": "Soon after painting, as its label says",
+      "no": {
+       "After three more weeks, when it is really hard": "more-is-better",
+       "Never, it is part of the wall": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A grown-up wants to sand a bumpy ceiling from 1968.",
+      "a": "It may hold asbestos",
+      "no": {
+       "Bumps wear out the paper": "goes-by-price",
+       "A smooth ceiling echoes": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Three rooms, one weekend, two people. The plan has no drying times.",
+      "a": "They wait or paint over wet filler",
+      "no": {
+       "They finish early": "goes-by-the-look",
+       "They need more colors than there are walls": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Wall: clean, flat, already painted cream. New color: a slightly darker cream.",
+      "a": "Often not",
+      "no": {
+       "Always, or the paint falls off": "old-rule",
+       "Yes, three coats": "more-is-better"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The wall is flat, but shines like glass.",
+      "a": "A bonding primer",
+      "no": {
+       "A thicker coat": "more-is-better",
+       "A second washing with oil": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Somebody primes over greasy spots “to lock them in”.",
+      "a": "Primer and paint together",
+      "no": {
+       "Only the grease": "does-not-know-it-yet",
+       "Nothing, primer sticks to all things": "old-rule"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A patch was smoothed with a barely damp sponge instead of sandpaper.",
+      "a": "Much less dust in the air",
+      "no": {
+       "A harder patch": "more-is-better",
+       "A brighter color": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The bedroom wall has a dark, spotted corner. Plan: paint it with “anti-mold paint”.",
+      "a": "Find the damp and remove the mold",
+      "no": {
+       "Mix the paint with bleach": "stays-in-danger",
+       "Paint it twice and shut the door for a week": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "You are 12 and want to help today.",
+      "a": "Make the list and measure the walls",
+      "no": {
+       "Sand the door frame": "does-too-much",
+       "Paint above the window from a chair": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Drywall seams were filled and sanded. The dust was swept with a dry broom.",
+      "a": "Wiping it up damp",
+      "no": {
+       "Blowing it out with a fan": "stays-in-danger",
+       "Leaving it, paint binds dust": "old-rule"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The plan says: “Primer is a waste, it is only thin white paint.”",
+      "a": "It seals and grips",
+      "no": {
+       "It dries in a brighter white": "goes-by-the-look",
+       "It makes the wall thicker": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A person who is pregnant wants to help scrape the old window.",
+      "a": "To stay away from the work and the clean-up",
+      "no": {
+       "To scrape slowly": "stays-in-danger",
+       "To wear a scarf": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The estimate says: “Painting 900 dollars. Preparation not included.”",
+      "a": "What happens to holes and stains?",
+      "no": {
+       "Can I pay in cash?": "goes-by-price",
+       "Which brush do you use?": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Wash, fill, prime, paint. The holes were filled, and the primer went on at once.",
+      "a": "Drying and smoothing",
+      "no": {
+       "A second washing": "mixes-up-near-ones",
+       "A darker color": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The room smells of paint. A baby sleeps in it tonight.",
+      "a": "Another room until it is aired",
+      "no": {
+       "A thicker blanket": "does-not-know-it-yet",
+       "A candle against the smell": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The wall was built in 2019. The nail hole is new.",
+      "a": "Yes, with mask, damp wiping and you outside",
+      "no": {
+       "No, sanding is always banned": "too-careful",
+       "Yes, and you may hold the lamp": "stays-in-danger"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "prep-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "Furniture and floor are covered.",
+       "The wall is washed and rinsed.",
+       "The wall dries.",
+       "The holes are filled.",
+       "The dry filler is made smooth and wiped.",
+       "Primer goes on the filled spots.",
+       "The wall gets its first coat."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "A grown-up asks when the home was built.",
+       "A trained person tests the old paint.",
+       "The result arrives.",
+       "A certified worker makes the rough places smooth.",
+       "The room is cleaned of dust.",
+       "The walls are painted."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "The hole is wiped free of crumbs.",
+       "A thin layer of filler goes in.",
+       "The filler dries.",
+       "A second thin layer fills the dip.",
+       "The dry patch is smoothed with a barely damp sponge.",
+       "Primer covers the patch."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "plan-the-room",
+   "can": "plan",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a kitchen from 1998: grease by the stove, 6 nail holes, walls stay cream",
+      "k": "wash, dry, fill, dry, smooth, prime the spots, two coats. Drying takes longer than working"
+     },
+     {
+      "r": "a bedroom from 1964: paint peels at the window, holes from a shelf",
+      "k": "stop. First a lead test. Nobody scrapes, children stay out. The plan has two versions: with and without lead"
+     },
+     {
+      "r": "a new room from 2024: bare drywall, seams already filled and smooth",
+      "k": "wipe off dust, prime the whole wall, two coats"
+     },
+     {
+      "r": "a hall from 2010: bright red walls, crayon marks, new color white",
+      "k": "wash, fill if needed, a primer that blocks stains on the whole wall, two coats"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document; a ruler for the time line",
+   "setup": "a made-up room: {r}",
+   "ask": "write the first question that must be answered before any work | list the steps in order, and beside each step the reason in five words | draw a time line of three days with working time and drying time in two colors | beside each step write who does it: you, a grown-up, a certified worker | compare: {k} | mark the step that people would most like to skip, and write what would happen",
+   "watch": [
+    {
+     "see": "If your first line is a job and not a question",
+     "means": "The age of the paint decides about all that follows.",
+     "next": "Put “When was this painted?” on top."
+    },
+    {
+     "see": "If the time line has no gaps",
+     "means": "Drying is missing.",
+     "next": "Add the hours from the cans, or write “see the can”."
+    },
+    {
+     "see": "If primer covers all walls in every plan",
+     "means": "That can be right, but it has to have a reason.",
+     "next": "Name the reason: bare, patched, stained or a strong color."
+    },
+    {
+     "see": "If your name stands beside sanding or a ladder",
+     "means": "Those jobs belong to a grown-up.",
+     "next": "Give yourself the list, the measuring and the final look."
+    }
+   ],
+   "safety": "paper only | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. | Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample."
+  }
+ ],
+ "left_out": {
+  "strokes, load and wet edge": "paint-brush-and-roller-techniques",
+  "choosing sheen and type": "paint-product-selection-by-application",
+  "small holes in detail": "minor-wall-damage-filling-and-finishing"
+ },
+ "lines": {
+  "skip": "A fault in newly painted walls. Which step was left out or done badly?",
+  "skip.c": "dirt, grease or dust lay between wall and paint",
+  "skip.f": "the shape of the wall was not made flat first",
+  "skip.p": "the wall below was not sealed, so it drank paint or bled through",
+  "skip.w1": "cooking grease kept the paint from holding",
+  "skip.w2": "skin oil lay under it",
+  "skip.w3": "dust was painted in",
+  "skip.w4": "nobody swept the corner",
+  "skip.w5": "soot is a loose, greasy layer",
+  "skip.w6": "soap film keeps paint from bonding",
+  "skip.w7": "polish pushes wet paint aside",
+  "skip.w8": "the lower wall was not wiped",
+  "skip.w9": "wax lets paint slide off",
+  "skip.w10": "the powder lay between wall and paint",
+  "skip.w11": "paint follows the hole and does not close it",
+  "skip.w12": "the edge of the filler was not made level",
+  "skip.w13": "the filler shrank, and no second layer followed",
+  "skip.w14": "a film of paint is far too thin to fill them",
+  "skip.w15": "paint cannot bridge a gap",
+  "skip.w16": "too much filler was left and never taken down",
+  "skip.w17": "the ridges were not smoothed",
+  "skip.w18": "a drip has to be taken down, not covered",
+  "skip.w19": "shine shows every hollow",
+  "skip.w20": "the step needed a wide, thin layer of filler",
+  "skip.w21": "filler drinks more paint than the wall around it",
+  "skip.w22": "a strong old color needs a sealing coat first",
+  "skip.w23": "paper and filler take up paint in different ways",
+  "skip.w24": "an ordinary paint lets the stain pass",
+  "skip.w25": "smooth gloss needs a coat that grips",
+  "skip.w26": "the ink bleeds into ordinary paint",
+  "skip.w27": "resin from the knots stains the paint",
+  "skip.w28": "a thirsty surface has to be sealed",
+  "skip.w29": "the bare surface drank the paint",
+  "skip.w30": "only a blocking coat holds such stains back",
+  "plan.i1": "What fails first?",
+  "plan.i1.why": "grease under the paint keeps it from holding",
+  "plan.i2": "What must change?",
+  "plan.i2.why": "before 1978 the paint may hold lead, and sanding turns it into dust",
+  "plan.i3": "Why choose A?",
+  "plan.i3.why": "a sealing coat saves several coats of paint",
+  "plan.i4": "What counts?",
+  "plan.i4.why": "a deep hole or a cool room needs longer",
+  "plan.i5": "What do they lose if a tray tips over?",
+  "plan.i5.why": "covering the floor takes minutes, a ruined carpet cannot be repaired",
+  "plan.i6": "What percent is that?",
+  "plan.i6.why": "6 divided by 8 is 0.75",
+  "plan.i7": "What is still in the wall?",
+  "plan.i7.why": "paint over a damp wall can bubble and peel",
+  "plan.i8": "What is wrong?",
+  "plan.i8.why": "a grown-up wipes there with a barely damp cloth, or not at all",
+  "plan.i9": "When should it have come off?",
+  "plan.i9.why": "the film grows over the edge of the tape and tears with it",
+  "plan.i10": "What is the problem besides lead?",
+  "plan.i10.why": "a lead test does not show asbestos; a trained person takes a sample",
+  "plan.i11": "What will happen?",
+  "plan.i11.why": "drying cannot be hurried by working harder",
+  "plan.i12": "Is primer needed?",
+  "plan.i12.why": "a sound wall in a similar color usually takes paint well; the can says so",
+  "plan.i13": "What helps the paint to grip?",
+  "plan.i13.why": "some primers are made to hold on to gloss",
+  "plan.i14": "What will come off later?",
+  "plan.i14.why": "the primer has no better hold on grease than paint has",
+  "plan.i15": "What is the gain?",
+  "plan.i15.why": "filler dust can hold silica and irritates the lungs",
+  "plan.i16": "What has to come before?",
+  "plan.i16.why": "paint over mold peels, and the mold goes on growing",
+  "plan.i17": "Which job is yours?",
+  "plan.i17.why": "planning and measuring count, and they are safe",
+  "plan.i18": "What is better?",
+  "plan.i18.why": "a dry broom throws the fine dust back into the air",
+  "plan.i19": "What does primer do that paint does not?",
+  "plan.i19.why": "primers are made to bond and to even out how the wall drinks",
+  "plan.i20": "What does EPA advise?",
+  "plan.i20.why": "lead dust harms unborn children and small children most",
+  "plan.i21": "What is the best question?",
+  "plan.i21.why": "paint over holes and stains looks bad after a week",
+  "plan.i22": "What was skipped?",
+  "plan.i22.why": "soft filler shrinks later, and its ridges stay",
+  "plan.i23": "What is the better plan?",
+  "plan.i23.why": "the can says how long to air; small children wait longest",
+  "plan.i24": "May a grown-up smooth the filler with fine paper?",
+  "plan.i24.why": "new paint and new filler hold no lead, but the dust still harms lungs",
+  "order1": "A greasy kitchen wall with nail holes, in a home from 2005",
+  "order1.why": "clean before filling, flat before sealing, sealed before color",
+  "order2": "A bedroom in a home from 1955",
+  "order2.why": "nothing makes dust until the test is back",
+  "order3": "One small nail hole in new paint",
+  "order3.why": "each layer dries before the next one covers it"
+ },
+ "sources": [
+  "https://www.epa.gov/lead/lead-safe-renovations-diyers (from SAFETY-FACTS.md)",
+  "https://archive.cdc.gov/www_cdc_gov/niosh/docs/99-113/ (opened: drywall dust irritates airways and may hold silica)",
+  "https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home (opened: paint over mold is likely to peel)",
+  "practice/SAFETY-FACTS.md: possible asbestos",
+  "from memory, please check: knots and smoke stains bleed, bonding primer on gloss"
+ ]
+}

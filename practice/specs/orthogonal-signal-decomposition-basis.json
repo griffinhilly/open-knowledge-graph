@@ -1,0 +1,1630 @@
+{
+ "topic": "orthogonal-signal-decomposition-basis",
+ "learner": "self",
+ "understand": {
+  "core": "a signal can be written as a list of numbers; it can often be built from a few fixed patterns, each taken so many times",
+  "overlap": "overlap of two lists: multiply place by place, then add; this is called the inner product or dot product",
+  "zero": "two patterns with overlap 0 are called orthogonal: neither holds any of the other",
+  "amount": "amount of a pattern in a signal: overlap of signal and pattern, divided by the overlap of the pattern with itself; this can be done one pattern at a time only if the patterns are orthogonal",
+  "back": "amounts times patterns, added place by place, give the signal back, if there are enough patterns",
+  "use": "small amounts can be left out: the signal gets shorter to store and a little less exact",
+  "later": "with sines and cosines in place of lists this becomes the Fourier series, and the sum becomes an integral: later mathematics"
+ },
+ "can": {
+  "over": {
+   "claim": "produce",
+   "does": "works out the overlap of two lists"
+  },
+  "orth": {
+   "claim": "recognize",
+   "does": "finds the pattern that has overlap 0 with a given one"
+  },
+  "amt": {
+   "claim": "produce",
+   "does": "works out how much of a pattern is in a signal"
+  },
+  "build": {
+   "claim": "produce",
+   "does": "builds the signal back from amounts and patterns"
+  },
+  "why": {
+   "claim": "explain",
+   "does": "explains why overlap 0 makes the work easy, and what goes wrong without it"
+  },
+  "pic": {
+   "claim": "transfer",
+   "does": "takes a small picture apart and leaves out the small parts"
+  }
+ },
+ "errors": {
+  "adds-without-multiplying": {
+   "looks": "adds the numbers and does not multiply them",
+   "suggests": "the lists look like a long sum",
+   "next": "write a product under each pair"
+  },
+  "loses-the-minus": {
+   "looks": "drops a minus sign",
+   "suggests": "plus and minus change from place to place",
+   "next": "positive × negative is negative; write the sign first"
+  },
+  "forgets-to-divide": {
+   "looks": "gives the overlap as the amount",
+   "suggests": "the last step is missing",
+   "next": "divide by the overlap of the pattern with itself"
+  },
+  "divides-by-the-wrong-number": {
+   "looks": "divides by another number",
+   "suggests": "the length of the list or the larger number is close at hand",
+   "next": "work out the pattern’s overlap with itself: how many ones are there?"
+  },
+  "thinks-no-common-numbers": {
+   "looks": "takes different-looking for overlap 0",
+   "suggests": "the word overlap makes one think of places in common",
+   "next": "only the sum of the products counts"
+  },
+  "mixes-up-the-amounts": {
+   "looks": "gives the amount to the wrong pattern",
+   "suggests": "the order was not kept",
+   "next": "write the amount before its pattern"
+  },
+  "adds-wrongly": {
+   "looks": "makes a slip in the sum",
+   "suggests": "several numbers at once are easy to mix up",
+   "next": "add the positive and the negative ones apart"
+  },
+  "thinks-one-set-fits-all": {
+   "looks": "thinks one set of patterns is best for everything",
+   "suggests": "one set is shown most often",
+   "next": "which signals need few patterns of this set?"
+  },
+  "thinks-overlap-makes-it-impossible": {
+   "looks": "thinks patterns that overlap cannot build a signal",
+   "suggests": "overlap 0 is praised so much",
+   "next": "it can be done, but the amounts must be found together"
+  },
+  "thinks-missing-patterns-do-not-matter": {
+   "looks": "thinks any set of orthogonal patterns can build everything",
+   "suggests": "orthogonal and enough are two things",
+   "next": "count: a list of 4 numbers needs 4 such patterns"
+  }
+ },
+ "tasks": [
+  {
+   "id": "signs-first",
+   "can": "over",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "signed",
+   "items": 10,
+   "params": {
+    "forms": [
+     "int"
+    ],
+    "ops": [
+     "×",
+     "+"
+    ],
+    "max": 9
+   }
+  },
+  {
+   "id": "multiply-then-add",
+   "can": "over",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "over",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5, −4, 5\n1, 1, −1",
+      "a": "−4",
+      "no": {
+       "−6": "adds-wrongly",
+       "−5": "adds-wrongly",
+       "−7": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "−4, −1, 2\n−1, 1, −1",
+      "a": "1",
+      "no": {
+       "−4": "adds-without-multiplying",
+       "7": "loses-the-minus",
+       "−1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "6, 3, −5\n−1, 1, −1",
+      "a": "2",
+      "no": {
+       "3": "adds-without-multiplying",
+       "14": "loses-the-minus",
+       "4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "2, −5, −5\n−1, −1, 1",
+      "a": "−2",
+      "no": {
+       "12": "loses-the-minus",
+       "2": "loses-the-minus",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "3, 5, −5\n−1, −1, 1",
+      "a": "−13",
+      "no": {
+       "−15": "adds-wrongly",
+       "−14": "adds-wrongly",
+       "−16": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "−5, −3, −5\n1, −1, 1",
+      "a": "−7",
+      "no": {
+       "−12": "adds-without-multiplying",
+       "13": "loses-the-minus",
+       "7": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "4, −3, −4\n1, 1, −1",
+      "a": "5",
+      "no": {
+       "11": "loses-the-minus",
+       "7": "adds-wrongly",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "−3, −4, 3\n−1, 1, 1",
+      "a": "2",
+      "no": {
+       "−3": "adds-without-multiplying",
+       "10": "loses-the-minus",
+       "−2": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "6, −5, −1, 2\n−1, −1, −1, 1",
+      "a": "2",
+      "no": {
+       "0": "adds-without-multiplying",
+       "14": "loses-the-minus",
+       "−2": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "−5, 3, 3, 1\n1, −1, −1, 1",
+      "a": "−10",
+      "no": {
+       "2": "adds-without-multiplying",
+       "12": "loses-the-minus",
+       "10": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "−3, −5, −4, 3\n−1, −1, 1, −1",
+      "a": "1",
+      "no": {
+       "−11": "adds-without-multiplying",
+       "15": "loses-the-minus",
+       "3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "−5, −3, 4, 3\n−1, 1, 1, 1",
+      "a": "9",
+      "no": {
+       "1": "adds-without-multiplying",
+       "−9": "loses-the-minus",
+       "7": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "6, −1, −5, 2\n−1, −1, −1, 1",
+      "a": "2",
+      "no": {
+       "0": "adds-without-multiplying",
+       "14": "loses-the-minus",
+       "4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "6, −3, 5, 2\n−2, 2, −1, 0",
+      "a": "−23",
+      "no": {
+       "−25": "adds-wrongly",
+       "−24": "adds-wrongly",
+       "−26": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "2, −5, 3, 6\n−2, −2, −1, 0",
+      "a": "3",
+      "no": {
+       "1": "adds-without-multiplying",
+       "17": "loses-the-minus",
+       "−3": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "6, −1, −1, −3\n1, 2, 1, −2",
+      "a": "9",
+      "no": {
+       "15": "loses-the-minus",
+       "11": "adds-wrongly",
+       "10": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "−4, −3, −2, 1\n1, 1, 1, −1",
+      "a": "−10",
+      "no": {
+       "−6": "adds-without-multiplying",
+       "10": "loses-the-minus",
+       "−8": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "1, 4, 1, −2\n−2, −2, 1, 0",
+      "a": "−9",
+      "no": {
+       "−11": "adds-wrongly",
+       "−10": "adds-wrongly",
+       "−12": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "−5, −5, −3, −3\n1, 2, 1, 1",
+      "a": "−21",
+      "no": {
+       "−11": "adds-without-multiplying",
+       "21": "loses-the-minus",
+       "−23": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "−5, −4, 2, −3\n2, −1, 2, 0",
+      "a": "−2",
+      "no": {
+       "18": "loses-the-minus",
+       "2": "loses-the-minus",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "1, −1, 3, −2\n−1, 2, 1, −2",
+      "a": "4",
+      "no": {
+       "1": "adds-without-multiplying",
+       "10": "loses-the-minus",
+       "−4": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "5, −3, −4, 6\n1, 2, −2, −2",
+      "a": "−5",
+      "no": {
+       "3": "adds-without-multiplying",
+       "−7": "adds-wrongly",
+       "−6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "−4, 1, 4, 1\n−2, −2, 1, −2",
+      "a": "8",
+      "no": {
+       "16": "loses-the-minus",
+       "10": "adds-wrongly",
+       "9": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "−4, −1, 1, −4\n−2, 0, −1, 1",
+      "a": "3",
+      "no": {
+       "−10": "adds-without-multiplying",
+       "13": "loses-the-minus",
+       "5": "adds-wrongly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "find-the-stranger",
+   "can": "orth",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "orth",
+    "items": [
+     {
+      "id": "i1",
+      "show": "pattern A: 1, 1, 1, 1",
+      "a": "1, −1, 0, 0",
+      "no": {
+       "1, 1, 0, 0": "loses-the-minus",
+       "0, 1, −3, 0": "thinks-no-common-numbers",
+       "0, 0, 1, 1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "pattern A: 0, 1, 0, −1",
+      "a": "1, −1, 1, −1",
+      "no": {
+       "3, 1, −1, −3": "loses-the-minus",
+       "2, −1, −1, 0": "thinks-no-common-numbers",
+       "0, 1, −1, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "pattern A: 3, 1, −1, −3",
+      "a": "1, −3, 3, −1",
+      "no": {
+       "0, 1, −3, 0": "loses-the-minus",
+       "1, −1, 1, −1": "thinks-no-common-numbers",
+       "0, 3, 1, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "pattern A: 1, −1, −1, 1",
+      "a": "1, 1, −1, −1",
+      "no": {
+       "2, −1, −1, 0": "loses-the-minus",
+       "1, 1, −2, 0": "thinks-no-common-numbers",
+       "2, 0, 0, 1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "pattern A: 0, 1, −1, 0",
+      "a": "2, −1, −1, 0",
+      "no": {
+       "1, 1, −1, −1": "loses-the-minus",
+       "0, 3, 1, 0": "thinks-no-common-numbers",
+       "1, 1, −2, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "pattern A: 1, 0, 0, −1",
+      "a": "1, −1, −1, 1",
+      "no": {
+       "1, −3, 3, −1": "loses-the-minus",
+       "2, 1, −1, −2": "thinks-no-common-numbers",
+       "1, 1, −2, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "pattern A: 1, 2, −2, −1",
+      "a": "1, −1, −1, 1",
+      "no": {
+       "1, 1, 0, 0": "loses-the-minus",
+       "2, −1, −1, 0": "thinks-no-common-numbers",
+       "2, 1, −1, −2": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "pattern A: 0, 3, 1, 0",
+      "a": "0, 1, −3, 0",
+      "no": {
+       "1, 1, −1, −1": "loses-the-minus",
+       "1, −1, 1, −1": "thinks-no-common-numbers",
+       "2, −1, −1, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "pattern A: 1, −1, 1, −1",
+      "a": "1, 1, −1, −1",
+      "no": {
+       "0, 1, −3, 0": "loses-the-minus",
+       "0, 1, −1, 0": "thinks-no-common-numbers",
+       "2, 1, −1, −2": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "pattern A: 2, 0, 0, 1",
+      "a": "1, 0, 0, −2",
+      "no": {
+       "1, 1, −2, 0": "loses-the-minus",
+       "1, −1, 0, 0": "thinks-no-common-numbers",
+       "1, 2, −2, −1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "pattern A: 2, 1, −1, −2",
+      "a": "1, 1, 1, 1",
+      "no": {
+       "1, −1, 1, −1": "loses-the-minus",
+       "3, 1, −1, −3": "thinks-no-common-numbers",
+       "1, 2, −2, −1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "pattern A: 1, 1, −1, −1",
+      "a": "0, 0, 1, −1",
+      "no": {
+       "0, 1, −1, 0": "loses-the-minus",
+       "3, 1, −1, −3": "thinks-no-common-numbers",
+       "0, 1, 0, −1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "pattern A: 2, −1, −1, 0",
+      "a": "0, 1, −1, 0",
+      "no": {
+       "1, 1, −2, 0": "loses-the-minus",
+       "1, 1, 0, 0": "thinks-no-common-numbers",
+       "1, 0, −1, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "pattern A: 0, 0, 1, 1",
+      "a": "1, −1, 1, −1",
+      "no": {
+       "0, 1, −3, 0": "loses-the-minus",
+       "2, 0, 0, 1": "thinks-no-common-numbers",
+       "1, 0, −1, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "pattern A: 1, 0, 0, −2",
+      "a": "0, 3, 1, 0",
+      "no": {
+       "1, 1, 0, 0": "loses-the-minus",
+       "0, 0, 1, −1": "thinks-no-common-numbers",
+       "1, 1, −2, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "pattern A: 1, −1, 0, 0",
+      "a": "1, 1, 1, 1",
+      "no": {
+       "0, 1, 0, −1": "loses-the-minus",
+       "1, 0, −1, 0": "thinks-no-common-numbers",
+       "2, 1, −1, −2": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "pattern A: 1, 1, 0, 0",
+      "a": "0, 0, 1, 1",
+      "no": {
+       "0, 1, −1, 0": "loses-the-minus",
+       "1, 1, 1, 1": "thinks-no-common-numbers",
+       "0, 1, 0, −1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "pattern A: 1, −3, 3, −1",
+      "a": "3, 1, −1, −3",
+      "no": {
+       "1, 0, 0, −2": "loses-the-minus",
+       "2, −1, −1, 0": "thinks-no-common-numbers",
+       "0, 1, −3, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "pattern A: 1, 1, −2, 0",
+      "a": "1, 1, 1, 1",
+      "no": {
+       "2, 1, −1, −2": "loses-the-minus",
+       "2, −1, −1, 0": "thinks-no-common-numbers",
+       "1, 1, 0, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "pattern A: 0, 0, 1, −1",
+      "a": "1, 1, −1, −1",
+      "no": {
+       "1, 0, 0, −1": "loses-the-minus",
+       "1, 0, −1, 0": "thinks-no-common-numbers",
+       "0, 1, −3, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "pattern A: 1, 1, 0, 2",
+      "a": "1, −1, 2, 0",
+      "no": {
+       "1, 0, −2, 1": "thinks-no-common-numbers",
+       "3, 0, −1, 1": "thinks-no-common-numbers",
+       "2, 2, −1, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "pattern A: 1, 0, −2, 1",
+      "a": "1, 3, 0, −1",
+      "no": {
+       "1, 1, 1, −3": "loses-the-minus",
+       "1, −2, 0, 0": "thinks-no-common-numbers",
+       "0, 1, 2, −1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "pattern A: 0, 1, 1, 1",
+      "a": "2, −1, 0, 1",
+      "no": {
+       "0, 0, 2, −1": "loses-the-minus",
+       "1, −2, 0, 0": "thinks-no-common-numbers",
+       "−1, 1, 1, 1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "pattern A: 2, 1, 0, −1",
+      "a": "1, −2, 0, 0",
+      "no": {
+       "1, 0, −2, 1": "loses-the-minus",
+       "1, 1, 1, −3": "thinks-no-common-numbers",
+       "−1, 1, 1, 1": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "pattern A: 1, 2, 3, 0",
+      "a": "2, −1, 0, 1",
+      "no": {
+       "−1, 1, 1, 1": "loses-the-minus",
+       "1, 0, −2, 1": "loses-the-minus",
+       "2, 0, −1, 0": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "pattern A: 2, 2, −1, 0",
+      "a": "1, 0, 2, 1",
+      "no": {
+       "2, −1, 0, 1": "loses-the-minus",
+       "1, −2, 0, 0": "loses-the-minus",
+       "3, 0, −1, 1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "pattern A: 1, 0, 2, 1",
+      "a": "1, 3, 0, −1",
+      "no": {
+       "3, 0, −1, 1": "loses-the-minus",
+       "1, −1, 2, 0": "thinks-no-common-numbers",
+       "2, −1, 0, 1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "pattern A: 2, 0, −1, 0",
+      "a": "0, 2, 0, 1",
+      "no": {
+       "1, −2, 0, 0": "thinks-no-common-numbers",
+       "0, 1, 2, −1": "thinks-no-common-numbers",
+       "2, 1, 0, −1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "pattern A: 1, 3, 0, −1",
+      "a": "1, 0, 2, 1",
+      "no": {
+       "2, 1, 0, −1": "thinks-no-common-numbers",
+       "3, 0, −1, 1": "loses-the-minus",
+       "0, 1, 2, −1": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "pattern A: 0, 1, 2, −1",
+      "a": "2, 2, −1, 0",
+      "no": {
+       "1, 1, 1, −3": "thinks-no-common-numbers",
+       "2, 1, 0, −1": "thinks-no-common-numbers",
+       "1, 3, 0, −1": "thinks-no-common-numbers"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-much-of-it-is-inside",
+   "can": "amt",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "amt",
+    "items": [
+     {
+      "id": "i1",
+      "show": "signal: −5, −5, −1, −1\npattern: 1, 1, −1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "−2",
+      "no": {
+       "−8": "forgets-to-divide",
+       "−3": "adds-wrongly",
+       "−4": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "signal: −1, −1, −7, −7\npattern: 1, 1, 1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "−4",
+      "no": {
+       "−16": "forgets-to-divide",
+       "4": "loses-the-minus",
+       "3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "pattern A: 1, −1, −1, 1\npattern B: 1, 1, −1, −1\ntake A −3 times and B 1 time",
+      "a": "−2, 4, 2, −4",
+      "no": {
+       "−2, −4, 2, 4": "mixes-up-the-amounts",
+       "−4, 2, 4, −2": "loses-the-minus",
+       "−2, 4, 4, −4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "signal: 1, −7, 7, −1\npattern: 1, −1, 1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "4",
+      "no": {
+       "−4": "loses-the-minus",
+       "−3": "adds-wrongly",
+       "3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "signal: 7, 7, 1, 1\npattern: 1, 1, −1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "3",
+      "no": {
+       "12": "forgets-to-divide",
+       "−3": "loses-the-minus",
+       "2": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "pattern A: 1, 1, −1, −1\npattern B: 1, −1, −1, 1\ntake A −3 times and B 2 times",
+      "a": "−1, −5, 1, 5",
+      "no": {
+       "−1, 5, 1, −5": "mixes-up-the-amounts",
+       "−5, −1, 5, 1": "loses-the-minus",
+       "1, −5, 1, 5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "signal: 0, −6, 0, 6\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "3",
+      "no": {
+       "12": "forgets-to-divide",
+       "6": "divides-by-the-wrong-number",
+       "4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "signal: 6, 6, 2, 2\npattern: 1, 1, 1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "4",
+      "no": {
+       "16": "forgets-to-divide",
+       "8": "divides-by-the-wrong-number",
+       "5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "pattern A: 1, 1, 1, 1\npattern B: 1, 1, −1, −1\ntake A 2 times and B 4 times",
+      "a": "6, 6, −2, −2",
+      "no": {
+       "6, 6, 2, 2": "mixes-up-the-amounts",
+       "−2, −2, 6, 6": "loses-the-minus",
+       "6, 6, −2, 0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "signal: 3, −3, −1, 1\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "2",
+      "no": {
+       "−2": "loses-the-minus",
+       "1": "adds-wrongly",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "signal: 2, 6, 2, 6\npattern: 1, 1, 1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "4",
+      "no": {
+       "16": "forgets-to-divide",
+       "−4": "loses-the-minus",
+       "8": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "pattern A: 1, 1, −1, −1\npattern B: 1, −1, −1, 1\ntake A −4 times and B −3 times",
+      "a": "−7, −1, 7, 1",
+      "no": {
+       "−7, 1, 7, −1": "mixes-up-the-amounts",
+       "−1, −7, 1, 7": "loses-the-minus",
+       "−7, −1, 9, 1": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "signal: −3, 1, −3, 1\npattern: 1, −1, 1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "−2",
+      "no": {
+       "2": "loses-the-minus",
+       "−1": "adds-wrongly",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "signal: −5, −3, 5, 3\npattern: 1, 1, −1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "−4",
+      "no": {
+       "−16": "forgets-to-divide",
+       "4": "loses-the-minus",
+       "−8": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "pattern A: 1, 1, −1, −1\npattern B: 1, −1, 1, −1\ntake A −4 times and B −2 times",
+      "a": "−6, −2, 2, 6",
+      "no": {
+       "−6, 2, −2, 6": "mixes-up-the-amounts",
+       "−2, −6, 6, 2": "loses-the-minus",
+       "−6, −2, 2, 8": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "signal: 6, −6, 4, −4\npattern: 1, −1, 1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "5",
+      "no": {
+       "20": "forgets-to-divide",
+       "−5": "loses-the-minus",
+       "1": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "signal: −5, −3, −5, −3\npattern: 1, 1, 1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "−4",
+      "no": {
+       "4": "loses-the-minus",
+       "−1": "adds-wrongly",
+       "−3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "pattern A: 1, 1, −1, −1\npattern B: 1, −1, −1, 1\ntake A 4 times and B −3 times",
+      "a": "1, 7, −1, −7",
+      "no": {
+       "1, −7, −1, 7": "mixes-up-the-amounts",
+       "7, 1, −7, −1": "loses-the-minus",
+       "1, 7, −1, −5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "signal: 9, −1, −9, 1\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "5",
+      "no": {
+       "20": "forgets-to-divide",
+       "−5": "loses-the-minus",
+       "10": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "signal: −5, 5, 1, −1\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "−3",
+      "no": {
+       "−12": "forgets-to-divide",
+       "−6": "divides-by-the-wrong-number",
+       "−4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "pattern A: 1, 1, −1, −1\npattern B: 1, −1, 1, −1\ntake A −3 times and B 2 times",
+      "a": "−1, −5, 5, 1",
+      "no": {
+       "−1, 5, −5, 1": "mixes-up-the-amounts",
+       "−5, −1, 1, 5": "loses-the-minus",
+       "−1, −3, 5, 1": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "signal: 1, 7, 7, 1\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "−3",
+      "no": {
+       "−12": "forgets-to-divide",
+       "3": "loses-the-minus",
+       "4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "signal: −3, 5, 5, −3\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "−4",
+      "no": {
+       "−16": "forgets-to-divide",
+       "−8": "divides-by-the-wrong-number",
+       "−5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "pattern A: 1, −1, 1, −1\npattern B: 1, −1, −1, 1\ntake A −4 times and B 3 times",
+      "a": "−1, 1, −7, 7",
+      "no": {
+       "−1, 1, 7, −7": "mixes-up-the-amounts",
+       "−7, 7, −1, 1": "loses-the-minus",
+       "−1, 1, −5, 7": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "signal: −7, 1, 1, −7\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "−4",
+      "no": {
+       "−16": "forgets-to-divide",
+       "4": "loses-the-minus",
+       "−8": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "signal: 5, 3, −5, −3\npattern: 1, 1, −1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "4",
+      "no": {
+       "16": "forgets-to-divide",
+       "8": "divides-by-the-wrong-number",
+       "5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "pattern A: 1, 1, −1, −1\npattern B: 1, 1, 1, 1\ntake A 2 times and B −1 times",
+      "a": "1, 1, −3, −3",
+      "no": {
+       "1, 1, 3, 3": "mixes-up-the-amounts",
+       "3, 3, −1, −1": "loses-the-minus",
+       "1, 3, −3, −3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "signal: 0, 0, −4, 4\npattern: 1, −1, 1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "−2",
+      "no": {
+       "2": "loses-the-minus",
+       "−1": "adds-wrongly",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "signal: −5, −3, 3, 5\npattern: 1, 1, −1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "−4",
+      "no": {
+       "−16": "forgets-to-divide",
+       "−8": "divides-by-the-wrong-number",
+       "−5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "pattern A: 1, −1, −1, 1\npattern B: 1, 1, −1, −1\ntake A 5 times and B 1 time",
+      "a": "6, −4, −6, 4",
+      "no": {
+       "6, 4, −6, −4": "mixes-up-the-amounts",
+       "4, −6, −4, 6": "loses-the-minus",
+       "6, −2, −6, 4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "signal: 3, −7, −7, 3\npattern: 1, −1, −1, 1\nthe pattern’s overlap with itself: 4",
+      "a": "5",
+      "no": {
+       "20": "forgets-to-divide",
+       "−5": "loses-the-minus",
+       "10": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "signal: 5, 1, −5, −1\npattern: 1, 1, −1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "3",
+      "no": {
+       "12": "forgets-to-divide",
+       "6": "divides-by-the-wrong-number",
+       "4": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "pattern A: 1, 1, 1, 1\npattern B: 1, −1, −1, 1\ntake A −4 times and B 2 times",
+      "a": "−2, −6, −6, −2",
+      "no": {
+       "−2, 6, 6, −2": "mixes-up-the-amounts",
+       "−6, −2, −2, −6": "loses-the-minus",
+       "−2, −6, −4, −2": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "signal: 7, −7, 1, −1\npattern: 1, −1, 1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "4",
+      "no": {
+       "16": "forgets-to-divide",
+       "−4": "loses-the-minus",
+       "3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "signal: −5, −5, 1, 1\npattern: 1, 1, −1, −1\nthe pattern’s overlap with itself: 4",
+      "a": "−3",
+      "no": {
+       "−12": "forgets-to-divide",
+       "3": "loses-the-minus",
+       "−6": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "pattern A: 1, −1, −1, 1\npattern B: 1, −1, 1, −1\ntake A 2 times and B 4 times",
+      "a": "6, −6, 2, −2",
+      "no": {
+       "6, −6, −2, 2": "mixes-up-the-amounts",
+       "−2, 2, −6, 6": "loses-the-minus",
+       "6, −6, 2, 0": "adds-wrongly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "why-zero-is-so-handy",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "why",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Patterns A and B have overlap 0. You have found that A is 3 times in the signal. Then you look for B.",
+      "a": "it stays 3",
+      "no": {
+       "it gets smaller, for B takes a part of it": "thinks-overlap-makes-it-impossible",
+       "it has to be worked out again": "thinks-overlap-makes-it-impossible"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Patterns 1, 1 and 1, 0 have overlap 1. The signal is 3, 2.",
+      "a": "2 times the first, plus 1 time the second",
+      "no": {
+       "not at all, because they overlap": "thinks-overlap-makes-it-impossible",
+       "3 times the first, plus 2 times the second": "mixes-up-the-amounts"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Signal 5, 5, 5, 5. One set holds the pattern 1, 1, 1, 1. The other set has single points such as 1, 0, 0, 0.",
+      "a": "the set with 1, 1, 1, 1",
+      "no": {
+       "the set with the single points": "thinks-one-set-fits-all",
+       "both need the same number": "thinks-one-set-fits-all"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Signal 0, 0, 7, 0. The same two sets.",
+      "a": "the set with the single points",
+      "no": {
+       "the set with 1, 1, 1, 1": "thinks-one-set-fits-all",
+       "both sets need the same number": "thinks-one-set-fits-all"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You have 1, 1, 1, 1 and 1, 1, −1, −1 and no other patterns. The signal is 1, 2, 3, 4.",
+      "a": "no: too few patterns",
+      "no": {
+       "yes: they have overlap 0": "thinks-missing-patterns-do-not-matter",
+       "yes: with large enough amounts": "thinks-missing-patterns-do-not-matter"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "In a signal the amounts are 9, 4, 0.1 and 0.1.",
+      "a": "you store half and lose a little",
+      "no": {
+       "the signal is lost": "thinks-missing-patterns-do-not-matter",
+       "nothing changes, for they are small": "thinks-missing-patterns-do-not-matter"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The overlap of signal and pattern is 0.",
+      "a": "the amount of this pattern is 0",
+      "no": {
+       "the signal consists of zeros": "thinks-no-common-numbers",
+       "the pattern is wrong": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The overlap of signal and pattern is negative.",
+      "a": "the pattern is in it upside down",
+      "no": {
+       "there is less than nothing in the signal": "loses-the-minus",
+       "you have made a mistake for sure": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Somebody doubles all numbers of a signal.",
+      "a": "each one doubles",
+      "no": {
+       "they stay as they are": "divides-by-the-wrong-number",
+       "each one grows by 2": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Pattern 2, 2 has overlap 8 with itself. The signal is 6, 6, and the overlap with the pattern is 24.",
+      "a": "8 is what one whole pattern gives",
+      "no": {
+       "8 is the larger number": "divides-by-the-wrong-number",
+       "it makes no difference: both are right": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two signals are added place by place. The first holds pattern A 2 times, the second 5 times.",
+      "a": "7 times",
+      "no": {
+       "10 times": "adds-wrongly",
+       "you cannot know": "thinks-overlap-makes-it-impossible"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A sound is recorded with a hum of one steady tone. The tone is one of the patterns.",
+      "a": "set the amount of that tone near 0",
+      "no": {
+       "make the whole recording softer": "mixes-up-the-amounts",
+       "leave out every second value": "thinks-missing-patterns-do-not-matter"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Patterns 1, 0 and 0, 1. The signal is 3, 4.",
+      "a": "3 and 4",
+      "no": {
+       "7 and 1": "adds-wrongly",
+       "4 and 3": "mixes-up-the-amounts"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Patterns 1, 1 and 1, −1. The signal is 8, 2.",
+      "a": "5 and 3",
+      "no": {
+       "8 and 2": "forgets-to-divide",
+       "10 and 6": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A picture is stored as amounts, and a few small ones are dropped.",
+      "a": "fine details that have gone",
+      "no": {
+       "a picture half as wide": "thinks-missing-patterns-do-not-matter",
+       "colors that have changed places": "mixes-up-the-amounts"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Two patterns overlap. Somebody finds each amount alone, by overlap and division.",
+      "a": "what both share is counted twice",
+      "no": {
+       "nothing goes wrong: it always works": "thinks-overlap-makes-it-impossible",
+       "both amounts come out as 0": "thinks-overlap-makes-it-impossible"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The amounts of a signal are 5, 0, 0 and 0, for four patterns of overlap 0.",
+      "a": "just like the first pattern, 5 times as large",
+      "no": {
+       "like a list 5, 0, 0, 0 in every case": "mixes-up-the-amounts",
+       "you cannot say, for three are missing": "thinks-missing-patterns-do-not-matter"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Somebody claims: patterns with overlap 0 never have a number other than 0 at the same place.",
+      "a": "1, 1 and 1, −1",
+      "no": {
+       "1, 0 and 0, 1": "thinks-no-common-numbers",
+       "1, 1 and 1, 0": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You want to build every list of 6 numbers from patterns with overlap 0.",
+      "a": "six",
+      "no": {
+       "four, as for shorter lists": "thinks-missing-patterns-do-not-matter",
+       "two: one for plus, one for minus": "thinks-missing-patterns-do-not-matter"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A signal holds the pattern 1, 1, 1, 1 five times and no other pattern.",
+      "a": "5, 5, 5, 5",
+      "no": {
+       "5, 0, 0, 0": "mixes-up-the-amounts",
+       "1, 1, 1, 5": "mixes-up-the-amounts"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A and B have overlap 0. Somebody doubles all numbers of B.",
+      "a": "still 0",
+      "no": {
+       "2": "adds-wrongly",
+       "you cannot know it": "thinks-no-common-numbers"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The amount of the pattern 1, 1, 1, 1 in a signal is 6.",
+      "a": "the mean of its numbers is 6",
+      "no": {
+       "its largest number has to be 6": "mixes-up-the-amounts",
+       "it is a list of 6 numbers": "divides-by-the-wrong-number"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The signal is 4, 4. The patterns are 1, 1 and 1, −1.",
+      "a": "0 times",
+      "no": {
+       "4 times": "loses-the-minus",
+       "8 times": "loses-the-minus"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "One amount is 0. You leave out its pattern when you build the signal back.",
+      "a": "the signal is the same as before",
+      "no": {
+       "every number comes out a little smaller": "thinks-missing-patterns-do-not-matter",
+       "the signal can no longer be built": "thinks-missing-patterns-do-not-matter"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "take-it-apart-and-put-it-back",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "9, 5, 1, −3",
+      "a": "3, 4, 0 and 2"
+     },
+     {
+      "s": "6, 0, 2, 4",
+      "a": "3, 0, 2 and 1"
+     },
+     {
+      "s": "7, 7, 1, 1",
+      "a": "4, 3, 0 and 0"
+     }
+    ]
+   },
+   "materials": "squared paper and pencil",
+   "setup": "signal: {s}; patterns: P = 1, 1, 1, 1; Q = 1, 1, −1, −1; S = 1, −1, −1, 1; T = 1, −1, 1, −1",
+   "ask": "check that each pair of patterns has overlap 0; there are six pairs | work out the overlap of the signal with each pattern and divide by 4 | you should have the amounts {a} for P, Q, S and T | build the signal back: amount times pattern, place by place | draw signal and patterns as steps on squared paper, one under the other | leave out the smallest amount that is not 0: how far is each place off?",
+   "watch": [
+    {
+     "see": "your signal does not come back",
+     "means": "a sign has got lost somewhere",
+     "next": "build it back with P alone, then add one pattern at a time"
+    },
+    {
+     "see": "one amount is 0",
+     "means": "that pattern is not in the signal",
+     "next": "leave it out and see that nothing changes"
+    },
+    {
+     "see": "you wonder what is under the steps",
+     "means": "with more and more places the steps become a curve",
+     "next": "later mathematics does this with sines and an integral"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-picture-in-four-parts",
+   "can": "pic",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "a": "8, 6",
+      "b": "4, 2",
+      "p": "5, 2, 1, 0"
+     },
+     {
+      "a": "9, 1",
+      "b": "9, 1",
+      "p": "5, 0, 4, 0"
+     },
+     {
+      "a": "7, 7",
+      "b": "1, 3",
+      "p": "4.5, 2.5, −0.5, 0.5"
+     }
+    ]
+   },
+   "materials": "squared paper and pencil",
+   "setup": "a tiny picture has two rows of two dots, 0 is black and 9 is white; top row {a}, bottom row {b}; four patterns: all the same; top against bottom (+ above, − below); left against right (+ left, − right); crosswise (+ − above, − + below)",
+   "ask": "work out the amount of each pattern: add with the signs of the pattern, then divide by 4 | you should have {p} | say in words what each amount tells about the picture | leave out the amount nearest to 0 that is not 0 (either one if two tie) and build the picture back: how much has each dot changed? | now draw a tiny picture of your own that needs only two of the patterns",
+   "watch": [
+    {
+     "see": "all amounts are the same size",
+     "means": "unusual, and dropping one would do harm",
+     "next": "find a picture for which one amount is much the largest"
+    },
+    {
+     "see": "the first amount surprises you",
+     "means": "it is the mean of the four dots",
+     "next": "check it: add and divide by 4"
+    },
+    {
+     "see": "you ask whether real pictures are stored so",
+     "means": "many are, in larger blocks and with smoother patterns",
+     "next": "that is how JPEG works, roughly"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "sines, integrals, Fourier series, Gibbs": "later mathematics; the page says so",
+  "wavelets and other sets by name": "named once on the page, not asked",
+  "projection in space": "the picture with arrows helps only those who know vectors"
+ },
+ "sources": [
+  "https://peer.asee.org/the-signals-and-systems-concept-inventory (summary only)",
+  "the saved page itself",
+  "all sums computed by script"
+ ],
+ "lines": {
+  "over.i1": "multiply place by place, then add: what is the overlap?",
+  "over.i1.why": "The products are 5, −4, −5. Together they make −4.",
+  "over.i2": "multiply place by place, then add: what is the overlap?",
+  "over.i2.why": "The products are 4, −1, −2. Together they make 1.",
+  "over.i3": "multiply place by place, then add: what is the overlap?",
+  "over.i3.why": "The products are −6, 3, 5. Together they make 2.",
+  "over.i4": "multiply place by place, then add: what is the overlap?",
+  "over.i4.why": "The products are −2, 5, −5. Together they make −2.",
+  "over.i5": "multiply place by place, then add: what is the overlap?",
+  "over.i5.why": "The products are −3, −5, −5. Together they make −13.",
+  "over.i6": "multiply place by place, then add: what is the overlap?",
+  "over.i6.why": "The products are −5, 3, −5. Together they make −7.",
+  "over.i7": "multiply place by place, then add: what is the overlap?",
+  "over.i7.why": "The products are 4, −3, 4. Together they make 5.",
+  "over.i8": "multiply place by place, then add: what is the overlap?",
+  "over.i8.why": "The products are 3, −4, 3. Together they make 2.",
+  "over.i9": "multiply place by place, then add: what is the overlap?",
+  "over.i9.why": "The products are −6, 5, 1, 2. Together they make 2.",
+  "over.i10": "multiply place by place, then add: what is the overlap?",
+  "over.i10.why": "The products are −5, −3, −3, 1. Together they make −10.",
+  "over.i11": "multiply place by place, then add: what is the overlap?",
+  "over.i11.why": "The products are 3, 5, −4, −3. Together they make 1.",
+  "over.i12": "multiply place by place, then add: what is the overlap?",
+  "over.i12.why": "The products are 5, −3, 4, 3. Together they make 9.",
+  "over.i13": "multiply place by place, then add: what is the overlap?",
+  "over.i13.why": "The products are −6, 1, 5, 2. Together they make 2.",
+  "over.i14": "multiply place by place, then add: what is the overlap?",
+  "over.i14.why": "The products are −12, −6, −5, 0. Together they make −23.",
+  "over.i15": "multiply place by place, then add: what is the overlap?",
+  "over.i15.why": "The products are −4, 10, −3, 0. Together they make 3.",
+  "over.i16": "multiply place by place, then add: what is the overlap?",
+  "over.i16.why": "The products are 6, −2, −1, 6. Together they make 9.",
+  "over.i17": "multiply place by place, then add: what is the overlap?",
+  "over.i17.why": "The products are −4, −3, −2, −1. Together they make −10.",
+  "over.i18": "multiply place by place, then add: what is the overlap?",
+  "over.i18.why": "The products are −2, −8, 1, 0. Together they make −9.",
+  "over.i19": "multiply place by place, then add: what is the overlap?",
+  "over.i19.why": "The products are −5, −10, −3, −3. Together they make −21.",
+  "over.i20": "multiply place by place, then add: what is the overlap?",
+  "over.i20.why": "The products are −10, 4, 4, 0. Together they make −2.",
+  "over.i21": "multiply place by place, then add: what is the overlap?",
+  "over.i21.why": "The products are −1, −2, 3, 4. Together they make 4.",
+  "over.i22": "multiply place by place, then add: what is the overlap?",
+  "over.i22.why": "The products are 5, −6, 8, −12. Together they make −5.",
+  "over.i23": "multiply place by place, then add: what is the overlap?",
+  "over.i23.why": "The products are 8, −2, 4, −2. Together they make 8.",
+  "over.i24": "multiply place by place, then add: what is the overlap?",
+  "over.i24.why": "The products are 8, 0, −1, −4. Together they make 3.",
+  "orth.i1": "which pattern has overlap 0 with A?",
+  "orth.i1.why": "The products 1, −1, 0, 0 add up to 0. With 1, 1, 0, 0 the sum is 2.",
+  "orth.i2": "which pattern has overlap 0 with A?",
+  "orth.i2.why": "The products 0, −1, 0, 1 add up to 0. With 3, 1, −1, −3 the sum is 4.",
+  "orth.i3": "which pattern has overlap 0 with A?",
+  "orth.i3.why": "The products 3, −3, −3, 3 add up to 0. With 0, 1, −3, 0 the sum is 4.",
+  "orth.i4": "which pattern has overlap 0 with A?",
+  "orth.i4.why": "The products 1, −1, 1, −1 add up to 0. With 2, −1, −1, 0 the sum is 4.",
+  "orth.i5": "which pattern has overlap 0 with A?",
+  "orth.i5.why": "The products 0, −1, 1, 0 add up to 0. With 1, 1, −1, −1 the sum is 2.",
+  "orth.i6": "which pattern has overlap 0 with A?",
+  "orth.i6.why": "The products 1, 0, 0, −1 add up to 0. With 1, −3, 3, −1 the sum is 2.",
+  "orth.i7": "which pattern has overlap 0 with A?",
+  "orth.i7.why": "The products 1, −2, 2, −1 add up to 0. With 1, 1, 0, 0 the sum is 3.",
+  "orth.i8": "which pattern has overlap 0 with A?",
+  "orth.i8.why": "The products 0, 3, −3, 0 add up to 0. With 1, 1, −1, −1 the sum is 2.",
+  "orth.i9": "which pattern has overlap 0 with A?",
+  "orth.i9.why": "The products 1, −1, −1, 1 add up to 0. With 0, 1, −3, 0 the sum is −4.",
+  "orth.i10": "which pattern has overlap 0 with A?",
+  "orth.i10.why": "The products 2, 0, 0, −2 add up to 0. With 1, 1, −2, 0 the sum is 2.",
+  "orth.i11": "which pattern has overlap 0 with A?",
+  "orth.i11.why": "The products 2, 1, −1, −2 add up to 0. With 1, −1, 1, −1 the sum is 2.",
+  "orth.i12": "which pattern has overlap 0 with A?",
+  "orth.i12.why": "The products 0, 0, −1, 1 add up to 0. With 0, 1, −1, 0 the sum is 2.",
+  "orth.i13": "which pattern has overlap 0 with A?",
+  "orth.i13.why": "The products 0, −1, 1, 0 add up to 0. With 1, 1, −2, 0 the sum is 3.",
+  "orth.i14": "which pattern has overlap 0 with A?",
+  "orth.i14.why": "The products 0, 0, 1, −1 add up to 0. With 0, 1, −3, 0 the sum is −3.",
+  "orth.i15": "which pattern has overlap 0 with A?",
+  "orth.i15.why": "The products 0, 0, 0, 0 add up to 0. With 1, 1, 0, 0 the sum is 1.",
+  "orth.i16": "which pattern has overlap 0 with A?",
+  "orth.i16.why": "The products 1, −1, 0, 0 add up to 0. With 0, 1, 0, −1 the sum is −1.",
+  "orth.i17": "which pattern has overlap 0 with A?",
+  "orth.i17.why": "The products 0, 0, 0, 0 add up to 0. With 0, 1, −1, 0 the sum is 1.",
+  "orth.i18": "which pattern has overlap 0 with A?",
+  "orth.i18.why": "The products 3, −3, −3, 3 add up to 0. With 1, 0, 0, −2 the sum is 3.",
+  "orth.i19": "which pattern has overlap 0 with A?",
+  "orth.i19.why": "The products 1, 1, −2, 0 add up to 0. With 2, 1, −1, −2 the sum is 5.",
+  "orth.i20": "which pattern has overlap 0 with A?",
+  "orth.i20.why": "The products 0, 0, −1, 1 add up to 0. With 1, 0, 0, −1 the sum is 1.",
+  "amt.i1": "how many times is the pattern in the signal?",
+  "amt.i1.why": "The overlap is −5, −5, 1, 1, added: −8. −8 ÷ 4 = −2.",
+  "amt.i2": "how many times is the pattern in the signal?",
+  "amt.i2.why": "The overlap is −1, −1, −7, −7, added: −16. −16 ÷ 4 = −4.",
+  "amt.i3": "add place by place: which signal comes out?",
+  "amt.i3.why": "The first place: (−3) × 1 + 1 × 1 = −2. The second: (−3) × (−1) + 1 × 1 = 4. Then go on in the same way.",
+  "amt.i4": "how many times is the pattern in the signal?",
+  "amt.i4.why": "The overlap is 1, 7, 7, 1, added: 16. 16 ÷ 4 = 4.",
+  "amt.i5": "how many times is the pattern in the signal?",
+  "amt.i5.why": "The overlap is 7, 7, −1, −1, added: 12. 12 ÷ 4 = 3.",
+  "amt.i6": "add place by place: which signal comes out?",
+  "amt.i6.why": "The first place: (−3) × 1 + 2 × 1 = −1. The second: (−3) × 1 + 2 × (−1) = −5. Then go on in the same way.",
+  "amt.i7": "how many times is the pattern in the signal?",
+  "amt.i7.why": "The overlap is 0, 6, 0, 6, added: 12. 12 ÷ 4 = 3.",
+  "amt.i8": "how many times is the pattern in the signal?",
+  "amt.i8.why": "The overlap is 6, 6, 2, 2, added: 16. 16 ÷ 4 = 4.",
+  "amt.i9": "add place by place: which signal comes out?",
+  "amt.i9.why": "The first place: 2 × 1 + 4 × 1 = 6. The second: 2 × 1 + 4 × 1 = 6. Then go on in the same way.",
+  "amt.i10": "how many times is the pattern in the signal?",
+  "amt.i10.why": "The overlap is 3, 3, 1, 1, added: 8. 8 ÷ 4 = 2.",
+  "amt.i11": "how many times is the pattern in the signal?",
+  "amt.i11.why": "The overlap is 2, 6, 2, 6, added: 16. 16 ÷ 4 = 4.",
+  "amt.i12": "add place by place: which signal comes out?",
+  "amt.i12.why": "The first place: (−4) × 1 + (−3) × 1 = −7. The second: (−4) × 1 + (−3) × (−1) = −1. Then go on in the same way.",
+  "amt.i13": "how many times is the pattern in the signal?",
+  "amt.i13.why": "The overlap is −3, −1, −3, −1, added: −8. −8 ÷ 4 = −2.",
+  "amt.i14": "how many times is the pattern in the signal?",
+  "amt.i14.why": "The overlap is −5, −3, −5, −3, added: −16. −16 ÷ 4 = −4.",
+  "amt.i15": "add place by place: which signal comes out?",
+  "amt.i15.why": "The first place: (−4) × 1 + (−2) × 1 = −6. The second: (−4) × 1 + (−2) × (−1) = −2. Then go on in the same way.",
+  "amt.i16": "how many times is the pattern in the signal?",
+  "amt.i16.why": "The overlap is 6, 6, 4, 4, added: 20. 20 ÷ 4 = 5.",
+  "amt.i17": "how many times is the pattern in the signal?",
+  "amt.i17.why": "The overlap is −5, −3, −5, −3, added: −16. −16 ÷ 4 = −4.",
+  "amt.i18": "add place by place: which signal comes out?",
+  "amt.i18.why": "The first place: 4 × 1 + (−3) × 1 = 1. The second: 4 × 1 + (−3) × (−1) = 7. Then go on in the same way.",
+  "amt.i19": "how many times is the pattern in the signal?",
+  "amt.i19.why": "The overlap is 9, 1, 9, 1, added: 20. 20 ÷ 4 = 5.",
+  "amt.i20": "how many times is the pattern in the signal?",
+  "amt.i20.why": "The overlap is −5, −5, −1, −1, added: −12. −12 ÷ 4 = −3.",
+  "amt.i21": "add place by place: which signal comes out?",
+  "amt.i21.why": "The first place: (−3) × 1 + 2 × 1 = −1. The second: (−3) × 1 + 2 × (−1) = −5. Then go on in the same way.",
+  "amt.i22": "how many times is the pattern in the signal?",
+  "amt.i22.why": "The overlap is 1, −7, −7, 1, added: −12. −12 ÷ 4 = −3.",
+  "amt.i23": "how many times is the pattern in the signal?",
+  "amt.i23.why": "The overlap is −3, −5, −5, −3, added: −16. −16 ÷ 4 = −4.",
+  "amt.i24": "add place by place: which signal comes out?",
+  "amt.i24.why": "The first place: (−4) × 1 + 3 × 1 = −1. The second: (−4) × (−1) + 3 × (−1) = 1. Then go on in the same way.",
+  "amt.i25": "how many times is the pattern in the signal?",
+  "amt.i25.why": "The overlap is −7, −1, −1, −7, added: −16. −16 ÷ 4 = −4.",
+  "amt.i26": "how many times is the pattern in the signal?",
+  "amt.i26.why": "The overlap is 5, 3, 5, 3, added: 16. 16 ÷ 4 = 4.",
+  "amt.i27": "add place by place: which signal comes out?",
+  "amt.i27.why": "The first place: 2 × 1 + (−1) × 1 = 1. The second: 2 × 1 + (−1) × 1 = 1. Then go on in the same way.",
+  "amt.i28": "how many times is the pattern in the signal?",
+  "amt.i28.why": "The overlap is 0, 0, −4, −4, added: −8. −8 ÷ 4 = −2.",
+  "amt.i29": "how many times is the pattern in the signal?",
+  "amt.i29.why": "The overlap is −5, −3, −3, −5, added: −16. −16 ÷ 4 = −4.",
+  "amt.i30": "add place by place: which signal comes out?",
+  "amt.i30.why": "The first place: 5 × 1 + 1 × 1 = 6. The second: 5 × (−1) + 1 × 1 = −4. Then go on in the same way.",
+  "amt.i31": "how many times is the pattern in the signal?",
+  "amt.i31.why": "The overlap is 3, 7, 7, 3, added: 20. 20 ÷ 4 = 5.",
+  "amt.i32": "how many times is the pattern in the signal?",
+  "amt.i32.why": "The overlap is 5, 1, 5, 1, added: 12. 12 ÷ 4 = 3.",
+  "amt.i33": "add place by place: which signal comes out?",
+  "amt.i33.why": "The first place: (−4) × 1 + 2 × 1 = −2. The second: (−4) × 1 + 2 × (−1) = −6. Then go on in the same way.",
+  "amt.i34": "how many times is the pattern in the signal?",
+  "amt.i34.why": "The overlap is 7, 7, 1, 1, added: 16. 16 ÷ 4 = 4.",
+  "amt.i35": "how many times is the pattern in the signal?",
+  "amt.i35.why": "The overlap is −5, −5, −1, −1, added: −12. −12 ÷ 4 = −3.",
+  "amt.i36": "add place by place: which signal comes out?",
+  "amt.i36.why": "The first place: 2 × 1 + 4 × 1 = 6. The second: 2 × (−1) + 4 × (−1) = −6. Then go on in the same way.",
+  "why.i1": "what happens to the 3?",
+  "why.i1.why": "B holds nothing of A. So each amount can be found alone.",
+  "why.i2": "how can it still be built?",
+  "why.i2.why": "2, 2 plus 1, 0 is 3, 2. It works, but the overlaps alone, 5 and 3, do not show the amounts.",
+  "why.i3": "which set needs fewer patterns?",
+  "why.i3.why": "5 times one pattern is enough. With single points it takes all four.",
+  "why.i4": "which set needs fewer patterns now?",
+  "why.i4.why": "One single point is enough here. No set is best for every signal.",
+  "why.i5": "can you build it exactly?",
+  "why.i5.why": "With these two, the first and second place always get the same number. Overlap 0 does not mean that there are enough.",
+  "why.i6": "what happens if you leave out the two small ones?",
+  "why.i6.why": "The small parts are missing, so the signal is a little off. Many ways of making files smaller work like this.",
+  "why.i7": "what does it say?",
+  "why.i7.why": "The products cancel out. Other patterns may be in it all the same.",
+  "why.i8": "what does it say?",
+  "why.i8.why": "Minus 2 times a pattern is 2 times the pattern with all signs turned.",
+  "why.i9": "what happens to the amounts?",
+  "why.i9.why": "Every product doubles, so every overlap doubles, and the divisor stays.",
+  "why.i10": "why do you divide by 8 and not by 2?",
+  "why.i10.why": "One pattern gives 8, so 24 stands for 3 patterns. Check: 3 × 2 = 6.",
+  "why.i11": "how often is A in the sum?",
+  "why.i11.why": "Overlaps add up, so the amounts add up too.",
+  "why.i12": "how can the hum be made smaller?",
+  "why.i12.why": "The other amounts stay as they are. A little of the wanted sound at that tone goes too.",
+  "why.i13": "which amounts do you get?",
+  "why.i13.why": "These patterns pick out one place each. The numbers of a list are amounts too.",
+  "why.i14": "which amounts do you get?",
+  "why.i14.why": "(8 + 2) ÷ 2 = 5 and (8 − 2) ÷ 2 = 3. Check: 5 + 3 = 8 and 5 − 3 = 2.",
+  "why.i15": "what would you look for in the picture?",
+  "why.i15.why": "Small amounts often belong to fine patterns.",
+  "why.i16": "what goes wrong?",
+  "why.i16.why": "With overlap, the amounts hang together and must be found together.",
+  "why.i17": "what does the signal look like?",
+  "why.i17.why": "Only one pattern is in it. The zeros say that the others are not.",
+  "why.i18": "which pair shows that this is wrong?",
+  "why.i18.why": "1 − 1 is 0, though no place is 0. The pair 1, 1 and 1, 0 has overlap 1.",
+  "orth.i21": "which pattern has overlap 0 with A?",
+  "orth.i21.why": "The products 1, −1, 0, 0 add up to 0. With 1, 0, −2, 1 the sum is 3.",
+  "orth.i22": "which pattern has overlap 0 with A?",
+  "orth.i22.why": "The products 1, 0, 0, −1 add up to 0. With 1, 1, 1, −3 the sum is −4.",
+  "orth.i23": "which pattern has overlap 0 with A?",
+  "orth.i23.why": "The products 0, −1, 0, 1 add up to 0. With 0, 0, 2, −1 the sum is 1.",
+  "orth.i24": "which pattern has overlap 0 with A?",
+  "orth.i24.why": "The products 2, −2, 0, 0 add up to 0. With 1, 0, −2, 1 the sum is 1.",
+  "orth.i25": "which pattern has overlap 0 with A?",
+  "orth.i25.why": "The products 2, −2, 0, 0 add up to 0. With −1, 1, 1, 1 the sum is 4.",
+  "orth.i26": "which pattern has overlap 0 with A?",
+  "orth.i26.why": "The products 2, 0, −2, 0 add up to 0. With 2, −1, 0, 1 the sum is 2.",
+  "orth.i27": "which pattern has overlap 0 with A?",
+  "orth.i27.why": "The products 1, 0, 0, −1 add up to 0. With 3, 0, −1, 1 the sum is 2.",
+  "orth.i28": "which pattern has overlap 0 with A?",
+  "orth.i28.why": "The products 0, 0, 0, 0 add up to 0. With 1, −2, 0, 0 the sum is 2.",
+  "orth.i29": "which pattern has overlap 0 with A?",
+  "orth.i29.why": "The products 1, 0, 0, −1 add up to 0. With 2, 1, 0, −1 the sum is 6.",
+  "orth.i30": "which pattern has overlap 0 with A?",
+  "orth.i30.why": "The products 0, 2, −2, 0 add up to 0. With 1, 1, 1, −3 the sum is 6.",
+  "why.i19": "how many patterns do you need?",
+  "why.i19.why": "As many patterns as there are numbers in the list.",
+  "why.i20": "which signal is it?",
+  "why.i20.why": "5 times 1 stands at every place.",
+  "why.i21": "what is the overlap now?",
+  "why.i21.why": "Every product doubles, and so does the sum: 2 × 0 = 0.",
+  "why.i22": "what does that say about the signal?",
+  "why.i22.why": "Add all four numbers and divide by 4: that is the mean.",
+  "why.i23": "how many times is the second pattern in it?",
+  "why.i23.why": "4 − 4 = 0. The first pattern does it alone, 4 times.",
+  "why.i24": "what happens?",
+  "why.i24.why": "0 times a pattern adds nothing anywhere."
+ }
+}

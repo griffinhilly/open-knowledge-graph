@@ -1,0 +1,175 @@
+{
+ "title": "Choosing a floor for a room",
+ "intro": "You are learning to choose a floor for what happens in a room. You also work out how much to buy. You compare and calculate; laying and cutting belong to grown-ups or a floor layer.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  }
+ },
+ "tasks": {
+  "what-strains-this-floor": {
+   "title": "What strains this floor?",
+   "about": "This checks that you can name what is hardest on the floor of a room."
+  },
+  "check-the-choice": {
+   "title": "Check the choice",
+   "about": "This checks that you can find what a floor plan leaves out."
+  },
+  "part-of-the-floor": {
+   "title": "Part of the floor",
+   "about": "This checks that you can work out a percent of an area."
+  },
+  "choose-a-floor": {
+   "title": "Choose a floor",
+   "materials": "Paper, pencil, ruler, and a calculator if you like.",
+   "setup": "The room:\n{r}",
+   "say": "Name the strain that counts most.\nChoose two floors that could work. Write one strong and one weak point for each.\nDecide, in one sentence with “because”.\nWork out area, waste and boxes, and round up.\nCompare:\n{k}\nChange one fact about the room so that the other floor wins.",
+   "watch": [
+    {
+     "see": "If your sum ends in a part of a box:",
+     "means": "Stores sell whole boxes.",
+     "next": "Round up, also when the part is small."
+    },
+    {
+     "see": "If your two floors have no weak point:",
+     "means": "Each material has one.",
+     "next": "Think of water, heat, weight and cold feet."
+    },
+    {
+     "see": "If you added 10 instead of 10 percent:",
+     "means": "Ten percent changes with the room.",
+     "next": "Take a tenth of the area."
+    },
+    {
+     "see": "If the changed fact did not change your choice:",
+     "means": "It was not about the strain that counts.",
+     "next": "Change the water, the load or the feet."
+    }
+   ],
+   "safety": "Paper only: no floor is lifted, cut or scraped. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.",
+   "values": {
+    "a bathroom, 6 by 8 feet, splashed daily; boxes hold 10 square feet; 10 percent waste": "A bathroom of 6 by 8 feet is splashed daily.\nBoxes hold 10 square feet. Waste is 10 percent.",
+    "a bedroom, 11 by 12 feet, dry, bare feet; boxes hold 20 square feet; 10 percent waste": "A dry bedroom of 11 by 12 feet is walked on with bare feet.\nBoxes hold 20 square feet. Waste is 10 percent.",
+    "an entrance, 6 by 9 feet, sand and snow; boxes hold 12 square feet; 15 percent waste for a slanted pattern": "An entrance of 6 by 9 feet gets sand and snow.\nBoxes hold 12 square feet. A slanted pattern wastes 15 percent.",
+    "a home office, 10 by 14 feet, a rolling chair, sun at noon; boxes hold 24 square feet; 10 percent waste": "A home office of 10 by 14 feet has a rolling chair and sun at noon.\nBoxes hold 24 square feet. Waste is 10 percent.",
+    "water decides: tile or vinyl. 48 square feet, plus 4.8 is 52.8: 6 boxes": "Water decides: tile or vinyl.\n48 square feet, plus 4.8, is 52.8. You need 6 boxes.",
+    "many floors fit; warmth and quiet decide. 132 square feet, plus 13.2 is 145.2: 8 boxes": "Many floors fit, so warmth and quiet decide.\n132 square feet, plus 13.2, is 145.2. You need 8 boxes.",
+    "grit and water: tile with a rough surface, or tough vinyl, and a mat. 54 square feet, plus 8.1 is 62.1: 6 boxes": "Grit and water: tile with a rough surface, or tough vinyl, and a mat.\n54 square feet, plus 8.1, is 62.1. You need 6 boxes.",
+    "rubbing and heat: a hard floor with a chair mat; ask the maker about sun. 140 square feet, plus 14 is 154: 7 boxes": "Rubbing and heat: a hard floor with a chair mat. Ask the maker about sun.\n140 square feet, plus 14, is 154. You need 7 boxes."
+   }
+  }
+ },
+ "lines": {
+  "room": "A room and its use. What strains the floor most? Tap one. Then tap the check mark.",
+  "room.u": "Liquid stands there or comes often.",
+  "room.i": "Hard grains or feet rub the surface.",
+  "room.v": "A small spot has to carry much or gets hot.",
+  "room.w1": "Puddles reach edges and seams.",
+  "room.w2": "A flood finds every gap.",
+  "room.w3": "The drops fall on the same boards each time.",
+  "room.w4": "Moisture rises from below.",
+  "room.w5": "They drip in one place for hours.",
+  "room.w6": "Some of the water always runs past.",
+  "room.w7": "It is splashed at every meal.",
+  "room.w8": "The whole floor gets wet.",
+  "room.w9": "Each winter day leaves puddles.",
+  "room.w10": "Spills are part of the job.",
+  "room.w11": "Sand grains scratch like sandpaper.",
+  "room.w12": "Many soles carry many small stones.",
+  "room.w13": "The wheels rub in one track.",
+  "room.w14": "Dust and soil are ground in with each step.",
+  "room.w15": "Claws scrape in one track.",
+  "room.w16": "Sharp chips are pushed over the floor.",
+  "room.w17": "Turning rubs harder than walking.",
+  "room.w18": "Each push drags a grain or an edge.",
+  "room.w19": "Small stones stick in the tires.",
+  "room.w20": "Hard studs scrape and scratch.",
+  "room.w21": "A large load presses on three tiny spots.",
+  "room.w22": "The load is not spread out.",
+  "room.w23": "Heat dries or softens the floor there.",
+  "room.w24": "Small wheels carry a great load.",
+  "room.w25": "The floor there gets much hotter than the rest.",
+  "room.w26": "One corner carries nearly all of it.",
+  "room.w27": "The hot metal touches one round spot.",
+  "room.w28": "The push goes through very small feet.",
+  "room.w29": "The slate plate is heavy, and the legs are few.",
+  "room.w30": "The plank gets hot and the others do not.",
+  "pick.i1": "How much flooring is needed? Tap one. Then tap the check mark.",
+  "pick.i1.why": "12 times 15 is 180, and 10 percent of 180 is 18.",
+  "pick.i2": "How many boxes? Tap one. Then tap the check mark.",
+  "pick.i2.why": "9 boxes hold only 180, and nobody sells nine tenths of a box.",
+  "pick.i3": "Why? Tap one. Then tap the check mark.",
+  "pick.i3.why": "The cut corners can seldom be used again.",
+  "pick.i4": "What is the area? Tap one. Then tap the check mark.",
+  "pick.i4.why": "120 and 20 make 140.",
+  "pick.i5": "What does the choice leave out? Tap one. Then tap the check mark.",
+  "pick.i5.why": "The core of pressed fiber swells; some makers allow damp rooms, so read the label.",
+  "pick.i6": "What will happen over the year? Tap one. Then tap the check mark.",
+  "pick.i6.why": "Moisture rises from the concrete into the wood.",
+  "pick.i7": "What does the maker's sheet warn of? Tap one. Then tap the check mark.",
+  "pick.i7.why": "Heat softens or bends plastic; the area in front of a stove needs something that cannot burn.",
+  "pick.i8": "What speaks against it? Tap one. Then tap the check mark.",
+  "pick.i8.why": "The pile soaks up each splash.",
+  "pick.i9": "When will they be sorry? Tap one. Then tap the check mark.",
+  "pick.i9.why": "The cuts at the walls use up more than expected.",
+  "pick.i10": "What would have helped? Tap one. Then tap the check mark.",
+  "pick.i10.why": "Colors and patterns change from batch to batch.",
+  "pick.i11": "What is the right order? Tap one. Then tap the check mark.",
+  "pick.i11.why": "Old tiles and their glue may hold asbestos; often a trained worker covers them instead.",
+  "pick.i12": "Which one costs less per year? Tap one. Then tap the check mark.",
+  "pick.i12.why": "3 dollars over 10 years is 30 cents a year. 6 dollars over 30 years is 20 cents.",
+  "pick.i13": "For whom is that not true? Tap one. Then tap the check mark.",
+  "pick.i13.why": "Tile is cold and hard, and cups break on it.",
+  "pick.i14": "Why does it matter soon? Tap one. Then tap the check mark.",
+  "pick.i14.why": "The crack leads water past the glaze.",
+  "pick.i15": "What does it do down there? Tap one. Then tap the check mark.",
+  "pick.i15.why": "Each step rubs the grains against the yarn.",
+  "pick.i16": "What should the family test at home? Tap one. Then tap the check mark.",
+  "pick.i16.why": "The rooms at home are the real test.",
+  "pick.i17": "How much is that in all? Tap one. Then tap the check mark.",
+  "pick.i17.why": "15 percent of 200 is 30.",
+  "pick.i18": "Which floor makes it hard? Tap one. Then tap the check mark.",
+  "pick.i18.why": "Wheels sink in and need more push.",
+  "pick.i19": "What do you ask? Tap one. Then tap the check mark.",
+  "pick.i19.why": "Taking out and the waste can cost as much as laying.",
+  "pick.i20": "Why? Tap one. Then tap the check mark.",
+  "pick.i20.why": "Boards change size with warmth and damp; better before they are laid than after.",
+  "pick.i21": "What do you type into the calculator? Tap one. Then tap the check mark.",
+  "pick.i21.why": "6 inches are half a foot.",
+  "pick.i22": "What can you see on the floor? Tap one. Then tap the check mark.",
+  "pick.i22.why": "Each batch is dyed or printed a little differently.",
+  "pick.i23": "What comes first? Tap one. Then tap the check mark.",
+  "pick.i23.why": "The floor belongs to the building.",
+  "pick.i24": "How much is lost? Tap one. Then tap the check mark.",
+  "pick.i24.why": "143 minus 100 is 43."
+ }
+}

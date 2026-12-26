@@ -1,0 +1,928 @@
+{
+ "topic": "patronage-systems-and-artistic-production",
+ "learner": "self",
+ "understand": {
+  "systems": "four systems: a court, a religious house, the state or a city, a market of many buyers; most places mixed them",
+  "shapes": "the system shapes more than the subject: size, material, how the work is shared out, how many are made, whether it is kept",
+  "who": "it also decides who gets to be an artist: guild rules, academies and courts shut most women and many others out; some systems opened a door",
+  "survive": "what we see today is what somebody kept: stone and gold for the mighty survived, painted cloth and prints were used up; so museums do not show an average",
+  "limit": "who paid explains a lot, not everything: two artists in the same post made different work",
+  "world": "examples: Mughal court workshop, Song emperor Huizong, Benin guild of casters, Edo publishers, Dutch fairs, Mexican murals, the Federal Art Project in the United States"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells which system stands behind a case"
+  },
+  "effect": {
+   "claim": "explain",
+   "does": "says what a system does to size, material, work and careers, and where the explanation stops"
+  },
+  "four": {
+   "claim": "transfer",
+   "does": "gives one subject to four payers"
+  },
+  "missing": {
+   "claim": "produce",
+   "does": "finds who is missing in a collection and asks why"
+  }
+ },
+ "errors": {
+  "court-and-state": {
+   "looks": "mixes up a ruler’s court and the state or a city",
+   "suggests": "both have power and money",
+   "next": "ask: is it one ruler’s household, or public money for the public?"
+  },
+  "market-and-order": {
+   "looks": "takes many small buyers for one patron, or the other way round",
+   "suggests": "in both cases someone pays",
+   "next": "how many people decide? one who orders, or many who buy or pass by?"
+  },
+  "faith-by-subject": {
+   "looks": "goes by a holy subject instead of asking who pays",
+   "suggests": "a saint makes one think of a church",
+   "next": "leave the subject aside: whose money is it?"
+  },
+  "payer-explains-all": {
+   "looks": "makes the payer the only reason",
+   "suggests": "it often explains a great deal",
+   "next": "compare two artists with the same payer"
+  },
+  "talent-explains-all": {
+   "looks": "explains by talent what the rules of the system explain",
+   "suggests": "the rules are not in the picture",
+   "next": "ask who was allowed to learn, to join, to sell"
+  },
+  "kept-is-all-there-was": {
+   "looks": "takes what has survived for all that was made",
+   "suggests": "museums show only what was kept",
+   "next": "ask what was thrown away, worn out or melted down"
+  },
+  "goes-too-far": {
+   "looks": "says more than the case shows",
+   "suggests": "a guess fills a gap",
+   "next": "underline what the text gives"
+  },
+  "wrong-group": {
+   "looks": "puts it in another group, with no clear pattern",
+   "suggests": "may be guessing, or the groups are not clear yet",
+   "next": "say in your own words what each group asks for, then try the item again"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-system",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "sort",
+    "groups": {
+     "court": "a ruler’s court",
+     "faith": "a religious community",
+     "state": "the state or a city",
+     "market": "a market of many buyers"
+    },
+    "items": [
+     {
+      "t": "Akbar hires over a hundred painters for his own library.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The brass casters live in a street of their own and work for the king of Benin alone.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "Emperor Huizong tests painters before they may join his house of painting.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "The king’s bride gets a painter as teacher and companion.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The duke gives his painter a salary, a horse and rooms in the castle.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A silver dinner set is made so that envoys at the king’s table fall silent.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "The prayer book has the prince’s castles on every page. He keeps it in his bedroom.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The sultan’s own weavers make a robe that nobody else may wear.",
+      "g": "court",
+      "e": {
+       "faith": "faith-by-subject",
+       "state": "court-and-state",
+       "market": "market-and-order"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "Monks save for forty years to pay for a bronze bell.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "Pilgrims’ gifts pay for a new roof and a painted wall at the shrine.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The abbess orders a book for the choir and corrects two of the notes.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "Villagers put their coins together so that the temple gets new masks for its feast.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "A mosque has its walls set with tiles in patterns and writing.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The scrolls hang in the hall where the monks sit in silence.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The synagogue has a silver crown made for its scroll.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The cathedral workshop goes on for 200 years; no bishop sees both beginning and end.",
+      "g": "faith",
+      "e": {
+       "court": "wrong-group",
+       "state": "wrong-group",
+       "market": "market-and-order"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A minister sends painters to cover school walls with the history of the land.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "In hard times a program pays thousands of artists a weekly wage.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "The town hall orders statues of justice for its courtroom.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "Taxes pay for a memorial, and citizens argue about the design.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Posters against forest fires are printed by a government office.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "A law puts one percent of the cost of each new school into art.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The post office holds a contest for a new stamp with a holy scene for the winter.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The ministry buys the prize painting for the national museum.",
+      "g": "state",
+      "e": {
+       "court": "court-and-state",
+       "faith": "faith-by-subject",
+       "market": "market-and-order"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "Ten thousand sheets with a view of the river are sold for the price of a bowl of noodles.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "The publisher drops the series: the last actor hardly sold.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "On market day saints, dogs and sea battles hang side by side on one stall.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Mary with the child, printed in thousands, is peddled from door to door.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Fans pay a few dollars each month so that she goes on drawing her comic.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Paintings of cows are out, paintings of ships are in, says the dealer.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The woodcarver makes ever more elephants, since tourists ask for them.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "At the auction, two strangers drive the price up.",
+      "g": "market",
+      "e": {
+       "court": "market-and-order",
+       "faith": "faith-by-subject",
+       "state": "wrong-group"
+      },
+      "w": "r32"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-does-the-system-do",
+   "can": "effect",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "effect",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Akbar’s book of the hero Hamza had about 1,400 large pictures on cotton. A team worked on it for some fifteen years.",
+      "a": "Only a rich court can pay that long.",
+      "no": {
+       "Only a court has enough heroes to paint.": "goes-too-far",
+       "Buyers in a market do not like pictures.": "market-and-order"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "In the Mughal workshop a senior master drew the plan, another put in the color, a third perhaps painted the faces.",
+      "a": "One picture can have three authors.",
+      "no": {
+       "Each picture took three times as long.": "goes-too-far",
+       "The faces never matched the bodies.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Merchants and craft workers bought them for their homes. A sheet cost little.",
+      "a": "A wide public pays little for each piece.",
+      "no": {
+       "The shogun had forbidden all paintings larger than a hand.": "goes-too-far",
+       "Wood blocks cannot be used more than once.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A print in Edo needed a publisher, an artist, a carver and a printer. Only the artist and the publisher are usually named on it.",
+      "a": "Four trades worked, two were named.",
+      "no": {
+       "The artist did it all, and the others watched him.": "talent-explains-all",
+       "The carver chose the subject and paid for the paper.": "market-and-order"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Sofonisba Anguissola was not allowed to study anatomy or draw from the live model. That was thought improper for a lady. She became famous for portraits.",
+      "a": "Why she did not paint large scenes with many bodies",
+      "no": {
+       "Why women have less sense for large scenes": "talent-explains-all",
+       "Why portraits need no training": "goes-too-far"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Anguissola painted King Philip II of Spain. For a long time books gave the picture to a male court painter.",
+      "a": "Her share was forgotten, and he got the credit.",
+      "no": {
+       "She had signed it with his name to earn more.": "goes-too-far",
+       "It was so bad that no one wanted it.": "talent-explains-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The Federal Art Project paid artists 23.60 dollars a week from 1935 on. It asked for no certain style. Black artists such as Jacob Lawrence and Augusta Savage took part.",
+      "a": "More people could live as artists.",
+      "no": {
+       "All artists had to paint in the same way.": "court-and-state",
+       "Only famous artists were paid from then on.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“In the museum I saw 40 kings and 2 farmers. So in those days there were hardly any farmers.”",
+      "a": "Kings could pay for portraits, farmers could not.",
+      "no": {
+       "Farmers were too busy to be counted.": "kept-is-all-there-was",
+       "Kings lived much longer than farmers.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Gold, marble and bronze from palaces have lasted. Painted cloth, straw and wood from villages have mostly rotted or been burned.",
+      "a": "What lasts is not the same as what there was.",
+      "no": {
+       "Villages made nothing that was beautiful.": "kept-is-all-there-was",
+       "Palaces were built much later than huts.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Bronze can be melted and used again, for coins or cannons.",
+      "a": "Their patron fell, and the metal was wanted.",
+      "no": {
+       "Bronze turns to dust after a hundred years.": "goes-too-far",
+       "Artists took them home when they were old.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Two painters had the same post at the same court. One painted stiff faces, the other faces that seem to breathe.",
+      "a": "The payer was the same, the hands were not.",
+      "no": {
+       "One of them must secretly have had another payer.": "payer-explains-all",
+       "The court had ordered one of them to paint stiffly.": "payer-explains-all"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "In Mexico in the 1920s a minister wanted pictures of the people’s history on public walls. Many viewers could not read.",
+      "a": "It had to be clear to all who passed by.",
+      "no": {
+       "It had to please one prince and his guests.": "court-and-state",
+       "It had to be small enough to be sold.": "market-and-order"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Rivera’s murals praised workers and mocked the rich. Orozco, paid by the same state, showed the revolution as cruel and sad.",
+      "a": "What each painter thought of it",
+      "no": {
+       "Which walls were to be painted": "goes-too-far",
+       "Who paid for the scaffold": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "In the Dutch Republic churches ordered hardly any paintings. Households bought many.",
+      "a": "Small pictures of daily life were in demand.",
+      "no": {
+       "Dutch painters had lost their faith.": "talent-explains-all",
+       "Large altars were in demand.": "faith-by-subject"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Workshop A makes walls of 20 meters. Workshop B makes pages as big as your hand.",
+      "a": "Where the works were used, not who was better",
+      "no": {
+       "That A had the better artists": "talent-explains-all",
+       "That B had no money for paint": "goes-too-far"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Lending money for interest was counted as a sin. The Medici, bankers in Florence, gave great sums for churches and art.",
+      "a": "For their souls and for their good name",
+      "no": {
+       "For the interest that the chapels would bring": "goes-too-far",
+       "For lack of anything else to buy": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A court painter has pay, rooms and rare colors. He may work for nobody else without leave.",
+      "a": "Safety against freedom",
+      "no": {
+       "Fame against talent": "talent-explains-all",
+       "Freedom against pay": "market-and-order"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A hall in the museum shows 50 painters from 1500 to 1800. Two of them are women.",
+      "a": "Who was allowed to train and to join?",
+      "no": {
+       "Which of the two painted the nicer flowers?": "goes-too-far",
+       "Why do women prefer other jobs?": "talent-explains-all"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Many women painters before 1800 were daughters of painters.",
+      "a": "They learned in the family workshop.",
+      "no": {
+       "They inherited talent, and talent needs no training.": "talent-explains-all",
+       "They were let into every guild for free.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A city orders a statue. After a protest the design is changed twice.",
+      "a": "Public money lets many people have a say.",
+      "no": {
+       "Artists cannot plan well.": "talent-explains-all",
+       "Statues have to be changed twice by law.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A singer used to play for a duke. Now she lives from many small payments online.",
+      "a": "She lost one master and won many.",
+      "no": {
+       "She lost all masters and is quite free.": "market-and-order",
+       "She lost her voice and won a duke.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Church money: strict and dull. Private money: free and fresh.”",
+      "a": "There are bold works for churches and dull ones for private rooms.",
+      "no": {
+       "Churches have never paid artists.": "goes-too-far",
+       "Private people have no taste.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A Benin plaque is brass, a metal bought from foreign traders. The king alone could give such work in order.",
+      "a": "The metal showed whose power it was.",
+      "no": {
+       "Brass was the only metal that anybody knew of.": "goes-too-far",
+       "Everyone in the city had plaques at home.": "market-and-order"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The accounts of the cathedral list stone, wine and wages: “six men, three weeks”.",
+      "a": "The clerk noted costs, not authors.",
+      "no": {
+       "The six men did not want to be paid.": "goes-too-far",
+       "The work was too simple to need skill.": "talent-explains-all"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "You are looking for a counterexample.",
+      "a": "A masterpiece painted for sale at a fair",
+      "no": {
+       "A bad picture painted for a duke": "market-and-order",
+       "A cheap picture that nobody has kept": "kept-is-all-there-was"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Around 1600 a workshop paints saints for churches. In 1650, in the same town, its grandchildren paint cheese and tulips for homes.",
+      "a": "Subject, size and price",
+      "no": {
+       "Only the name of the workshop": "goes-too-far",
+       "The talent of the family": "talent-explains-all"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Buyers in Flanders loved pictures in which one can count the hairs of a fur collar.",
+      "a": "It pays those who try for such an effect.",
+      "no": {
+       "It forbids all other kinds of paint by law.": "goes-too-far",
+       "It lets ideas come only from the buyers.": "payer-explains-all"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "A rich collector leaves 300 works to the city. Over the door stands: “Collection of Mr. H.”",
+      "a": "Giving can also buy a good name.",
+      "no": {
+       "Mr. H. had painted them himself.": "goes-too-far",
+       "The city had ordered them from him.": "court-and-state"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "You know who paid for an altar, and nothing else.",
+      "a": "“The payer may explain why it is so large.”",
+      "no": {
+       "“The payer explains everything one can see in it.”": "payer-explains-all",
+       "“It does not matter in the least who paid for it.”": "talent-explains-all"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Kyoto around 1600: screens with gold for a warlord’s castle, and ink pictures for a temple.",
+      "a": "Then the payer is the main difference.",
+      "no": {
+       "Then all works must look the same.": "payer-explains-all",
+       "Then nobody can tell them apart.": "goes-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "one-subject-four-payers",
+   "can": "four",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "s": "a river",
+      "e": "a king: his bridge, himself on it\na monastery: the river as a path to peace\na city: the new harbor, with people of all trades\na market: a sunset over water, 30 cm wide, fits every room"
+     },
+     {
+      "s": "a horse",
+      "e": "a king: rearing, under him\na monastery: the horse that carries a holy person\na city: the horses of the fire brigade\na market: a foal in a meadow"
+     },
+     {
+      "s": "bread",
+      "e": "a king: a feast on gold plates\na monastery: bread for the poor at the gate\na city: a wall picture on the grain store\na market: a loaf and a knife, so real that you smell it"
+     }
+    ]
+   },
+   "materials": "one sheet folded into four fields; pencil",
+   "setup": "your subject: {s}",
+   "ask": "write one payer into each field: a king or queen, a religious house, a city, a market | before you draw, decide for each: how large? which material? where will it be? who will see it? | sketch all four in twenty minutes; stick figures will do | compare with this only when you are done: {e} | which of the four would still exist in 400 years, and why? | which one would you like to make, and what would you have to give up for it?",
+   "watch": [
+    {
+     "see": "the four sketches show the same picture",
+     "means": "subject and payer are not the same thing",
+     "next": "ask of each payer: what do they want others to think or feel?"
+    },
+    {
+     "see": "the market picture is the worst one",
+     "means": "a habit of thought",
+     "next": "think of something you have really bought or hung up because you liked it"
+    },
+    {
+     "see": "the religious picture has no person of faith in it",
+     "means": "it need not",
+     "next": "name the use: to pray, to teach, to thank"
+    },
+    {
+     "see": "the ideas differ from the examples",
+     "means": "the examples are only one way",
+     "next": "keep yours if you can say what the payer gets from it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-is-missing",
+   "can": "missing",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "c": "the website of an art museum: any page with 20 works",
+      "q": "who made them, who is shown, who paid?",
+      "h": "the notes under each work often say for whom it was made, or: gift of"
+     },
+     {
+      "c": "the banknotes or coins of three countries",
+      "q": "who is shown, in which clothes, with which signs?",
+      "h": "pictures of them are easy to find online; a central bank’s page names the people"
+     },
+     {
+      "c": "the statues and murals in the middle of your town",
+      "q": "who is shown, who set it up, in which year?",
+      "h": "look for a plate; the town’s website may have a list"
+     },
+     {
+      "c": "the covers of 20 books on one shelf",
+      "q": "who wrote them, who drew the cover, who published them?",
+      "h": "the cover artist often stands in small print on the back or on the second page"
+     }
+    ]
+   },
+   "materials": "paper with four columns; pencil",
+   "setup": "your collection: {c}",
+   "ask": "make a table, one line per work: {q} | {h} | count: how many makers are named? how many women, how many from outside Europe and North America? write “not known” where it is not said | find the largest gap | write two possible reasons: one from the time when the works were made, one from the time when they were collected | which of the two could you check, and where? | write one sentence for the wall: what this collection does not show",
+   "watch": [
+    {
+     "see": "guesses from a name whether somebody is a woman",
+     "means": "names mislead",
+     "next": "write not known, or look it up"
+    },
+    {
+     "see": "concludes that the missing people made nothing",
+     "means": "what was not kept is not visible",
+     "next": "think of cloth, songs, wood, food and dance"
+    },
+    {
+     "see": "blames the museum only",
+     "means": "part of the gap is older",
+     "next": "separate: not allowed to learn; not bought; not shown"
+    },
+    {
+     "see": "counts and stops",
+     "means": "the numbers raise the question",
+     "next": "write one possible reason for each large gap"
+    }
+   ],
+   "safety": "look at statues from the sidewalk; type no name or address of your own into a website"
+  }
+ ],
+ "left_out": {
+  "one order and its contract, room within the terms": "art-history-patronage",
+  "academy, jury and Salon": "academic-art-tradition",
+  "the state that wants to persuade": "political-propaganda-art-history",
+  "women artists in depth": "women-artists-in-art-history"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mughal_painting",
+  "https://en.wikipedia.org/wiki/Federal_Art_Project",
+  "https://en.wikipedia.org/wiki/Mexican_muralism",
+  "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+  "https://en.wikipedia.org/wiki/Ukiyo-e",
+  "https://en.wikipedia.org/wiki/Emperor_Huizong_of_Song",
+  "https://en.wikipedia.org/wiki/Benin_Bronzes",
+  "https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting",
+  "https://en.wikipedia.org/wiki/Patronage"
+ ],
+ "lines": {
+  "sort": "whose money and wishes stand behind this work?",
+  "sort.court": "One ruler’s household pays and is served.",
+  "sort.faith": "A temple, church or other religious house pays for its own use.",
+  "sort.state": "Public money pays for something that is meant for the public.",
+  "sort.market": "Many buyers decide, each with a small purchase.",
+  "sort.r1": "The Mughal emperor keeps a workshop in his household.",
+  "sort.r2": "Their guild serves the palace.",
+  "sort.r3": "The examiner and employer is the ruler himself.",
+  "sort.r4": "Sofonisba Anguissola had such a post beside the queen of Spain.",
+  "sort.r5": "Pay in kind and rooms belong to a post in a household.",
+  "sort.r6": "The splendor serves the prince at his own table.",
+  "sort.r7": "The content is prayer, but the prince pays and owns it.",
+  "sort.r8": "Workshop, cloth and rule all belong to the ruler.",
+  "sort.r9": "The monastery orders it for its own services.",
+  "sort.r10": "The money is given to the holy place and stays there.",
+  "sort.r11": "She orders for her convent and knows what it needs.",
+  "sort.r12": "Many give, but the temple community orders one thing for its own feast.",
+  "sort.r13": "The house of prayer is built and adorned for those who pray in it.",
+  "sort.r14": "They were made for the use of the monastery.",
+  "sort.r15": "It honors the scroll that the community reads from.",
+  "sort.r16": "The church as an institution outlives every single patron.",
+  "sort.r17": "So it began in Mexico in the 1920s, with public money.",
+  "sort.r18": "That was the Federal Art Project in the United States from 1935 on.",
+  "sort.r19": "The city pays, and all who come to court will see them.",
+  "sort.r20": "Public money brings a public debate.",
+  "sort.r21": "An office orders them for everybody’s good.",
+  "sort.r22": "The rule and the money come from the public side.",
+  "sort.r23": "The scene is holy, but a public office orders it.",
+  "sort.r24": "It is bought for the public collection.",
+  "sort.r25": "Cheap prints live from many buyers.",
+  "sort.r26": "Too few buyers, no more prints.",
+  "sort.r27": "The seller offers something for every taste.",
+  "sort.r28": "The subject is holy, but each household decides whether to buy.",
+  "sort.r29": "Many small payments carry her, not one patron.",
+  "sort.r30": "He reports what buyers want this year.",
+  "sort.r31": "Passing buyers shape what he makes.",
+  "sort.r32": "Rival buyers set the price, not an agreement in advance.",
+  "effect.i1": "Why could this book be made at a court, and hardly in a market?",
+  "effect.i1.why": "No buyer at a stall waits fifteen years. A treasury can.",
+  "effect.i2": "What does working as a team do to a picture?",
+  "effect.i2.why": "The court noted such shares at times: names stand in the margin.",
+  "effect.i3": "Why are prints from Edo small and many?",
+  "effect.i3.why": "Low price and large numbers go together. The size fits the block and the home.",
+  "effect.i4": "Who did what?",
+  "effect.i4.why": "The publisher took the risk and paid. Without the carver there would be no line at all.",
+  "effect.i5": "What does this rule explain?",
+  "effect.i5.why": "The door to one kind of painting was shut. She was outstanding at what was left.",
+  "effect.i6": "What went wrong with this portrait?",
+  "effect.i6.why": "Her post was that of a lady of the queen, not of a painter. Records did not list her work.",
+  "effect.i7": "What did this system change?",
+  "effect.i7.why": "A wage in place of single sales opened the field. Some of its art centers were still segregated.",
+  "effect.i8": "What is the weak step?",
+  "effect.i8.why": "Most people then lived from farming. A collection shows who paid.",
+  "effect.i9": "Why do we know the palace better than the hut?",
+  "effect.i9.why": "Material and care decide what reaches us.",
+  "effect.i10": "What happened to many statues of bronze?",
+  "effect.i10.why": "A costly material makes a work splendid and puts it in danger.",
+  "effect.i11": "Where does “who paid” stop explaining?",
+  "effect.i11.why": "The system sets the frame. What a person does in it is not fixed.",
+  "effect.i12": "Why did this mural look different from a palace ceiling?",
+  "effect.i12.why": "The place and the public asked for large, plain scenes.",
+  "effect.i13": "What did the state not control here?",
+  "effect.i13.why": "Same payer, same program, opposite views.",
+  "effect.i14": "What does the change of buyers explain?",
+  "effect.i14.why": "What hangs over a table differs from what stands behind an altar.",
+  "effect.i15": "What does the size of the works tell us?",
+  "effect.i15.why": "A page for one reader can cost as much as a wall.",
+  "effect.i16": "Why did rich bankers pay for chapels?",
+  "effect.i16.why": "Motives can be mixed: faith, duty, fame and power.",
+  "effect.i17": "What does a post at court give, and what does it take?",
+  "effect.i17.why": "In a market it is the other way round: free to choose, and never safe.",
+  "effect.i18": "Which question helps most?",
+  "effect.i18.why": "Guilds, academies and families held the door. Later buyers for museums passed over many who had come through.",
+  "effect.i19": "How did some women get in all the same?",
+  "effect.i19.why": "Artemisia Gentileschi learned from her father. Outside such a family the way was much harder. Sofonisba Anguissola is one who found it.",
+  "effect.i20": "What does this order tell about the state as patron?",
+  "effect.i20.why": "A duke would have asked nobody. The public asks for reasons.",
+  "effect.i21": "What is lost and what is won?",
+  "effect.i21.why": "Many small patrons have wishes too. They simply leave when they are bored.",
+  "effect.i22": "What is wrong with this rule?",
+  "effect.i22.why": "One counterexample breaks an “always”. The Sistine ceiling is one.",
+  "effect.i23": "What does the material tell about the system?",
+  "effect.i23.why": "A ruler who controls a material controls a language of honor.",
+  "effect.i24": "Why do these artists have no names?",
+  "effect.i24.why": "The system kept what it needed to know.",
+  "effect.i25": "Which find would speak against “the market made art cheap and bad”?",
+  "effect.i25.why": "The claim is about the market. So the counterexample must come from the market.",
+  "effect.i26": "What changed when the payer changed?",
+  "effect.i26.why": "The hands were trained alike. The buyers were others.",
+  "effect.i27": "How can a system help new ideas along?",
+  "effect.i27.why": "Oil paint could do it. The wish of the buyers and the skill of the painters pushed each other on.",
+  "effect.i28": "What does a gift to a museum tell us?",
+  "effect.i28.why": "The gift is of use to all. It also tells later visitors what Mr. H. thought was worth keeping.",
+  "effect.i29": "Which sentence is the most careful?",
+  "effect.i29.why": "It names one feature and says how sure it is.",
+  "effect.i30": "Why compare two systems at the same time and place?",
+  "effect.i30.why": "If time and place are the same, they cannot be the reason. It is like a fair test."
+ }
+}

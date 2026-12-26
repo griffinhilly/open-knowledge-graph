@@ -1,0 +1,193 @@
+{
+ "title": "Factorials",
+ "intro": "You are learning factorials, written with an exclamation mark. They count in how many orders things can stand.",
+ "errors": {
+  "adds-instead-of-multiplying": {
+   "means": "You added choices that belong together.",
+   "next": "Picture each first choice going with every second one, and multiply."
+  },
+  "subtracts-instead-of-dividing": {
+   "means": "You may have seen a difference in the notation.",
+   "next": "Write out both products and cross out what stands in both."
+  },
+  "thinks-zero-factorial-is-zero": {
+   "means": "A zero in a product gives zero. Here there are no factors at all.",
+   "next": "Go down from 3!, dividing by 3, by 2 and by 1."
+  },
+  "lets-one-come-again": {
+   "means": "You let a placed thing be used again.",
+   "next": "Count how many are left after the first one."
+  },
+  "uses-the-rule-too-widely": {
+   "means": "The word “order” or the number of things may have suggested a factorial.",
+   "next": "Check whether each choice leaves one fewer."
+  },
+  "may-be-guessing": {
+   "means": "You may have been guessing.",
+   "next": "Try it with 1 thing and with 2 things."
+  },
+  "takes-a-factor-twice": {
+   "means": "The 6 is already inside 6!.",
+   "next": "Write out 7! in full."
+  },
+  "divides-by-the-wrong-factor": {
+   "means": "The largest factor is the one that has to go.",
+   "next": "Write 9! as 9 times something."
+  },
+  "treats-it-like-a-number": {
+   "means": "No factorial rule works that way.",
+   "next": "Work out each part on its own."
+  },
+  "underrates-the-growth": {
+   "means": "Each step multiplies by a larger number than the one before.",
+   "next": "Write the list 1, 2, 6, 24, 120 and go on."
+  },
+  "does-not-test-small-numbers": {
+   "means": "At the start the power is ahead.",
+   "next": "Make a table for n = 1 to 5."
+  },
+  "looks-at-the-last-digit-only": {
+   "means": "All the factors count here.",
+   "next": "Look for a 2 and a 5 among the factors."
+  },
+  "overlooks-hidden-factors": {
+   "means": "The number can be built from smaller factors.",
+   "next": "Split it into primes."
+  },
+  "counts-equal-things-as-different": {
+   "means": "The rule needs things that are all different.",
+   "next": "Write down every order you can see."
+  },
+  "forgets-the-condition": {
+   "means": "You may have started before you placed the fixed thing.",
+   "next": "Fill the fixed place first."
+  },
+  "does-not-work-it-out": {
+   "means": "The number felt small or large, but the size needs a count.",
+   "next": "Divide by the seconds in a day, or draw one case."
+  },
+  "expands-everything": {
+   "means": "Nearly all of it cancels, so there is no need to write it out.",
+   "next": "Write 20! as 20 × 19!."
+  },
+  "does-things-in-the-wrong-order": {
+   "means": "The mark belongs to the number or parenthesis right before it.",
+   "next": "Look at what stands directly before the mark."
+  },
+  "finds-the-wrong-slip": {
+   "means": "The line you named is right.",
+   "next": "Check each line with a calculator."
+  }
+ },
+ "tasks": {
+  "work-it-out": {
+   "title": "Work it out",
+   "about": "This checks that you can find the value of a factorial."
+  },
+  "what-cancels": {
+   "title": "What cancels?",
+   "about": "This checks that you can simplify a fraction of factorials."
+  },
+  "factorial-or-not": {
+   "title": "Factorial or not?",
+   "about": "This checks that you can tell when a factorial counts the right thing."
+  },
+  "all-the-orders": {
+   "title": "All the orders",
+   "materials": "{t}, later {k}, paper and a pencil",
+   "setup": "Put the three things in a row.",
+   "say": "Write down every order. Keep the first one fixed and change the others, so that none is missing.\nHow many are there? ({n})\nDraw a tree: three branches for the first place, two on each for the second, one for the third.\nNow add {k}. Bet how many orders there are, then find out without writing them all. ({m})\nIn how many places can {k} go in each old order?\nGo down from 3 things to 2, 1 and none. What do you divide by each time? What does that say about 0!?\nExplain in three sentences why you multiply.",
+   "watch": [
+    {
+     "see": "If some orders are missing or stand there twice:",
+     "means": "You had no fixed plan.",
+     "next": "Write all orders that begin with the first thing, then with the second."
+    },
+    {
+     "see": "If your bet for four things was 8 or 12:",
+     "means": "Most people expect fewer than there are.",
+     "next": "Give each old order four new ones."
+    },
+    {
+     "see": "If your reason is “because the rule says so”:",
+     "means": "The rule is a short form of the tree.",
+     "next": "Point at one branch and count the small branches that grow from it."
+    },
+    {
+     "see": "If you got 0 for 0!:",
+     "means": "The step from 1 to 0 would then not fit the others.",
+     "next": "Work out 1! ÷ 1."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "order.i1": "In how many orders can they stand? Tap one. Then tap the check mark.",
+  "order.i1.why": "Any of 5 comes first, then any of the 4 left, then 3, 2 and 1: 5!.",
+  "order.i2": "How many codes are there? Tap one. Then tap the check mark.",
+  "order.i2.why": "Digits may repeat, so each place has 4 choices: 4 × 4 × 4 × 4. That is not 4!.",
+  "order.i3": "What is 0!? Tap one. Then tap the check mark.",
+  "order.i3.why": "Go down the list: 3! = 6, 2! = 2, 1! = 1. You divide by 3, by 2, and then by 1.",
+  "order.i4": "In how many ways can you put nothing in order? Tap one. Then tap the check mark.",
+  "order.i4.why": "There is one empty row. That fits 0! = 1.",
+  "order.i5": "What is the shortest way to 7!? Tap one. Then tap the check mark.",
+  "order.i5.why": "To get from 6! = 720 to the next factorial, multiply by 7.",
+  "order.i6": "How do you get 8!? Tap one. Then tap the check mark.",
+  "order.i6.why": "9! = 9 × 8!. So divide by 9.",
+  "order.i7": "What is 6! / 3!, worked out rightly? Tap one. Then tap the check mark.",
+  "order.i7.why": "6 × 5 × 4 is left when 3 × 2 × 1 cancels.",
+  "order.i8": "Is that true? Tap one. Then tap the check mark.",
+  "order.i8.why": "The value of 7! = 5,040 is far larger. Factorials cannot be added inside.",
+  "order.i9": "Is that true? Tap one. Then tap the check mark.",
+  "order.i9.why": "6! = 720, but 2! × 3! = 2 × 6 = 12.",
+  "order.i10": "Which is larger: 3 to the power 10, or 10!? Tap one. Then tap the check mark.",
+  "order.i10.why": "The factorial, 10!, has the value 3,628,800. The power is 59,049.",
+  "order.i11": "For which of these numbers n is 2 to the power n larger than n!? Tap one. Then tap the check mark.",
+  "order.i11.why": "2 × 2 × 2 = 8 and 3! = 6. From n = 4 on the factorial is larger.",
+  "order.i12": "Which digit stands at its end? Tap one. Then tap the check mark.",
+  "order.i12.why": "Among the factors are 2 and 5, and 2 × 5 = 10. So the product ends in 0.",
+  "order.i13": "Which number does not divide 8!? Tap one. Then tap the check mark.",
+  "order.i13.why": "10 = 2 × 5 and 14 = 2 × 7 are in 8!. No product of numbers up to 8 holds the prime 11.",
+  "order.i14": "How many results are possible? Tap one. Then tap the check mark.",
+  "order.i14.why": "6 × 5 × 4 × 3 × 2 × 1 = 720.",
+  "order.i15": "How many results are possible? Tap one. Then tap the check mark.",
+  "order.i15.why": "6 choices, then 5. The rest does not matter: 6! / 4!.",
+  "order.i16": "In how many orders can you write them? Tap one. Then tap the check mark.",
+  "order.i16.why": "3 letters, all different: 3! = 6.",
+  "order.i17": "How many different orders can you see? Tap one. Then tap the check mark.",
+  "order.i17.why": "The two E look the same: SEE, ESE, EES. So 3! = 6 counts each order twice.",
+  "order.i18": "How many ways are there? Tap one. Then tap the check mark.",
+  "order.i18.why": "Kai’s place is fixed. The number of orders for the other three is 3! = 6.",
+  "order.i19": "How many ways are there? Tap one. Then tap the check mark.",
+  "order.i19.why": "Treat the two as one: 4! = 24 orders. Within the pair there are 2 orders: 24 × 2.",
+  "order.i20": "About how many orders are there? Tap one. Then tap the check mark.",
+  "order.i20.why": "10! = 3,628,800.",
+  "order.i21": "About how long do you need for all orders? (86,400 seconds are a day) Tap one. Then tap the check mark.",
+  "order.i21.why": "8! = 40,320 seconds, a little more than 11 hours.",
+  "order.i22": "About how long do you need? Tap one. Then tap the check mark.",
+  "order.i22.why": "12! = 479,001,600 seconds. A year has about 31.5 million.",
+  "order.i23": "What is it? Tap one. Then tap the check mark.",
+  "order.i23.why": "All factors from 19 down to 1 cancel.",
+  "order.i24": "What is it? Tap one. Then tap the check mark.",
+  "order.i24.why": "100 × 99 is left.",
+  "order.i25": "What is it, for n = 1, 2, 3 and so on? Tap one. Then tap the check mark.",
+  "order.i25.why": "The product n! = n × (n − 1)!, so n is left. For n = 1 it is 1! / 0! = 1.",
+  "order.i26": "What is it? Tap one. Then tap the check mark.",
+  "order.i26.why": "120 + 120. It is not 10!.",
+  "order.i27": "What is it? Tap one. Then tap the check mark.",
+  "order.i27.why": "The exclamation mark belongs to the 4 only: 2 × 24.",
+  "order.i28": "What is it? Tap one. Then tap the check mark.",
+  "order.i28.why": "Parentheses first: 8!.",
+  "order.i29": "Where is the mistake? Tap one. Then tap the check mark.",
+  "order.i29.why": "6 × 120 is 720. In line 3 the numbers were added.",
+  "order.i30": "What do you say? Tap one. Then tap the check mark.",
+  "order.i30.why": "A choice of shirt takes nothing away from the pants. In a factorial each choice leaves one fewer.",
+  "order.i31": "Is the number of ways 4!? Tap one. Then tap the check mark.",
+  "order.i31.why": "There are 4 ways to turn the table. So 4! = 24 counts each seating 4 times."
+ },
+ "words": {
+  "Lia writes: 6! / 3! = 2! = 2.": "Lia writes:\n6! / 3! = 2! = 2",
+  "Ben writes: 3! + 4! = 7!": "Ben writes:\n3! + 4! = 7!",
+  "Ada writes: (2 × 3)! = 2! × 3!": "Ada writes:\n(2 × 3)! = 2! × 3!"
+ }
+}

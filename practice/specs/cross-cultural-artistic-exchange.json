@@ -1,0 +1,902 @@
+{
+ "topic": "cross-cultural-artistic-exchange",
+ "learner": "self",
+ "understand": {
+  "form": "what artists took over: flat color, high viewpoint, cut-off figures, shading, perspective, bold simplified faces",
+  "both": "it went both ways: Hokusai used blue from Berlin and learned Western perspective; Castiglione painted for the Chinese emperor; Kuroda studied in Paris; Rembrandt drew after Mughal paintings",
+  "terms": "two exchanges can look alike on paper and differ in terms: who chose, who paid, who was named, who had the guns",
+  "names": "prints by Hokusai and Hiroshige reached Paris under their names; African carvers were mostly not named, although many were known at home, as Olowe of Ise was",
+  "dispute": "Benin works were taken by force in 1897; the Parthenon sculptures were removed under a permit whose reach is disputed; each side has arguments; a fair account gives both and says what is agreed",
+  "two": "a picture can be great and the way it came about unfair: both can be true"
+ },
+ "can": {
+  "sort": {
+   "claim": "recognize",
+   "does": "tells apart what was borrowed, on what terms, and what is still disputed"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "draws a fair conclusion from a case and finds what is missing"
+  },
+  "label": {
+   "claim": "produce",
+   "does": "writes a text that credits both sides"
+  },
+  "argue": {
+   "claim": "transfer",
+   "does": "puts both sides of a dispute in words their holders would accept"
+  }
+ },
+ "errors": {
+  "form-for-terms": {
+   "looks": "takes a statement on the picture for one on the conditions, or the other way round",
+   "suggests": "one sentence may touch both",
+   "next": "ask: can I see it in the picture? or do I need papers for it?"
+  },
+  "dispute-for-fact": {
+   "looks": "takes a claim of one side for an agreed fact",
+   "suggests": "it is said firmly",
+   "next": "look for somebody who would say no, and with what reason"
+  },
+  "fact-for-dispute": {
+   "looks": "takes an agreed fact for a mere claim",
+   "suggests": "the subject is disputed, so all seems to be",
+   "next": "ask what both sides sign"
+  },
+  "beauty-pays": {
+   "looks": "thinks that a great result makes the way fair",
+   "suggests": "two questions are mixed",
+   "next": "ask first: is it good? then: was it fair?"
+  },
+  "unfair-so-worthless": {
+   "looks": "throws the work out because the terms were unfair",
+   "suggests": "two questions are mixed",
+   "next": "say one sentence on the picture and one on the terms"
+  },
+  "one-way": {
+   "looks": "sees giving on one side and taking on the other only",
+   "suggests": "the best-known example hides the others",
+   "next": "look for an artist who learned in the other direction"
+  },
+  "no-name-no-artist": {
+   "looks": "thinks that where no name is written there was no artist",
+   "suggests": "the label is silent",
+   "next": "who wrote the label? who could have been asked?"
+  },
+  "goes-too-far": {
+   "looks": "says more than the case shows",
+   "suggests": "a guess fills a gap",
+   "next": "underline what the text gives"
+  }
+ },
+ "tasks": [
+  {
+   "id": "form-terms-or-dispute",
+   "can": "sort",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "sort",
+    "groups": {
+     "form": "what was borrowed: you can see it in the work",
+     "terms": "on what terms: force, money, names",
+     "open": "a claim that one side makes and another denies"
+    },
+    "items": [
+     {
+      "t": "“Van Gogh keeps the big dark tree trunk from Hiroshige’s print right across the front.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "“Degas cuts off a dancer at the edge, as some Japanese prints do.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "“The emperor’s face has light from all sides and no dark shadow.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "“The two faces on the right are cut into sharp planes, like carved masks.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "“In Hokusai’s wave the far mountain is tiny, low on the horizon.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "“Rembrandt’s drawing shows the Mughal ruler from the side, with every fold of the sash.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "“The river is one flat area of blue with no ripples.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "“Shadows and depth appear in a scene from a Mughal court painter.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "“The horses are shaded like Italian ones, on a scroll eight meters long.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "“The garden is seen from high above, and the horizon is left out.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "“Long necks and a calm oval face return in a stone head carved in Paris.”",
+      "g": "form",
+      "e": {
+       "terms": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "“In 1897 British soldiers took the city of Benin by force and carried off thousands of works.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "“The label gives the collector’s name and says ‘carver unknown’.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "“Hiroshige’s prints were sold in Paris under his name.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "“American warships stood in the bay when Japan opened its ports.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "“The emperor paid Castiglione and told him how to paint.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "“Parliament bought the marble figures from Lord Elgin for 35,000 pounds in 1816.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "“The masks came to Paris from lands that France ruled.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "“The Smithsonian signed 29 Benin works over to Nigeria in 2022.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "“The king of Ise supported Olowe, and rich families ordered doors from him.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "“Half a million visitors came, and the village where the carvers lived got nothing.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "“Kuroda went to Paris to study law, turned to painting and stayed nine years.”",
+      "g": "terms",
+      "e": {
+       "form": "form-for-terms",
+       "open": "fact-for-dispute"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "“The sculptures belong in Athens, next to the temple they were made for.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "“Elgin had full permission to take the figures off the building.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "“A world museum serves all people best, since it shows many cultures under one roof.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "“Returned works should go to the royal family of Benin.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "“Without African sculpture there would have been no Cubism.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "“Van Gogh understood Japan.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "“To copy a sacred mask is always wrong.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "“Keeping them in London saved them from ruin.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "“Museums should keep good copies and send the originals home.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "“Whoever borrows a style owes nothing, because styles belong to nobody.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "“If one museum gives its treasures back, all museums will soon stand empty.”",
+      "g": "open",
+      "e": {
+       "form": "dispute-for-fact",
+       "terms": "dispute-for-fact"
+      },
+      "w": "r33"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-is-the-fair-conclusion",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "judge",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“In 1907 Picasso discovered African art.”",
+      "a": "That Africans had made and known it for ages",
+      "no": {
+       "That Picasso also liked the circus and bullfights": "goes-too-far",
+       "That the year was a cold one": "goes-too-far"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Hokusai’s name was printed on the sheets that came to Paris. The masks in the Paris museum hung there without the name of any carver.",
+      "a": "Only one of them gave credit to the artist by name.",
+      "no": {
+       "Only one of them was made by artists.": "no-name-no-artist",
+       "Only one of them had an effect on painters.": "one-way"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Praise poems were sung about Olowe of Ise in his homeland. In Western collections his works were long labeled “unknown”.",
+      "a": "His name was known, but nobody there had asked.",
+      "no": {
+       "He had kept his name secret from the people around him.": "goes-too-far",
+       "African carvers did not work as single artists.": "no-name-no-artist"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Van Gogh copied Hiroshige. Hiroshige used blue pigment from Berlin. Kuroda learned painting in Paris and taught in Tokyo.",
+      "a": "A give and take on both sides",
+      "no": {
+       "Japan gave, Europe took, and that was all": "one-way",
+       "Europe taught Japan how to make pictures": "one-way"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Castiglione came from Milan. He had learned to paint faces with strong shadows. The Chinese emperor thought that shadows looked like dirt. The painter lit the faces evenly.",
+      "a": "The one who gave the order also set the terms for the art.",
+      "no": {
+       "The Italian had never learned to paint shadows.": "goes-too-far",
+       "China gave up its own painting for the Italian way.": "one-way"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“The painting is a masterpiece. So nobody has a right to complain about how the masks came to Paris.”",
+      "a": "It jumps from the painting to the masks.",
+      "no": {
+       "It forgets that masterpieces are rare.": "goes-too-far",
+       "It forgets that masks are not paintings.": "form-for-terms"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“The masks were taken in an unfair way. So the painting is worthless.”",
+      "a": "It judges the painting by the masks’ journey.",
+      "no": {
+       "It does not say what the painting would cost.": "goes-too-far",
+       "It should judge the masks by the painting.": "beauty-pays"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Greece: the figures were taken unlawfully from an occupied land. British Museum: they were taken with the permission of the rulers of that time, the Ottomans.",
+      "a": "Elgin’s men took them down under Ottoman rule.",
+      "no": {
+       "The permission covered everything that they did.": "dispute-for-fact",
+       "They should all be in one and the same place.": "dispute-for-fact"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The Ottoman letter to Elgin’s men exists only in a translation. The original has not been found. Its words can be read in a wide or a narrow way.",
+      "a": "Its exact meaning cannot be checked.",
+      "no": {
+       "Letters are never a proof of anything.": "goes-too-far",
+       "It proves that there was no letter at all.": "dispute-for-fact"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "You want to be fair to the side that you may not share.",
+      "a": "Millions see them there beside the art of other lands.",
+      "no": {
+       "The Greeks would not know what to do with them.": "goes-too-far",
+       "Nobody in Greece has ever asked for them.": "dispute-for-fact"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "You want to be fair to the side that you may not share.",
+      "a": "The parts of one work should be seen together.",
+      "no": {
+       "London has no museum that is good enough for marble.": "goes-too-far",
+       "Old things belong to whoever shouts the loudest.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The brass plaques of Benin decorated the king’s palace. British troops took them in 1897. Today they are in museums in many countries. Some have gone back.",
+      "a": "They were taken by force.",
+      "no": {
+       "They were sold by the king to pay for a war.": "goes-too-far",
+       "They were found in the ground by scientists.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "In 2022 Germany and the Smithsonian gave Benin works to Nigeria. In 2023 its president named the royal family as owner. A new museum had hoped to show them.",
+      "a": "To whom exactly does one give them back?",
+      "no": {
+       "Were they made in Nigeria at all?": "goes-too-far",
+       "Were they perhaps made of plastic?": "goes-too-far"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The metal in many Benin works came as rings from Portuguese traders, who had them from the Rhineland. The casting was done by a guild in Benin.",
+      "a": "The metal was foreign, the art was local.",
+      "no": {
+       "So the plaques are really German works of art.": "form-for-terms",
+       "So the Portuguese taught Benin how to cast.": "one-way"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Hiroshige’s print of a plum garden is calm: gray trunk, soft red sky. Van Gogh’s copy has a strong yellow and red. He framed it with Japanese letters that he did not understand.",
+      "a": "Louder color and a frame of letters",
+      "no": {
+       "The plum tree and the garden": "form-for-terms",
+       "A calm that the print had lacked": "form-for-terms"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Van Gogh painted Japanese signs on the orange frame round his copy. He took them from another print. Together they make no sensible text.",
+      "a": "He liked how they look and could not read them.",
+      "no": {
+       "He wanted to hide a secret message to his brother.": "goes-too-far",
+       "He had learned the language at school in Holland.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Around 1660 Rembrandt drew after paintings from India that had come to Amsterdam. He kept the poses and dress and used his own quick line.",
+      "a": "He learned by drawing; the paintings stayed whole.",
+      "no": {
+       "He bought up all the paintings and locked them away.": "goes-too-far",
+       "He told buyers that he had invented the poses.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Japan sent prints to Paris. Paris sent oil paint and art teachers to Tokyo.",
+      "a": "No, both sides learned.",
+      "no": {
+       "Yes, only Paris learned.": "one-way",
+       "Yes, only Tokyo learned.": "one-way"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A mask has a card: “Mask. West Africa. Gift of Mr. B., 1910.”",
+      "a": "Say what is known and what was never asked",
+      "no": {
+       "Take the card away so that nobody asks questions": "no-name-no-artist",
+       "Put in the name of a carver who was famous": "goes-too-far"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Hokusai’s Great Wave, 1831: blue pigment from Europe, small far mountain as in Western prints, bold outline and foam like claws. Later it hung in studios in Paris.",
+      "a": "Even the most Japanese picture has traveled.",
+      "no": {
+       "It was a European picture that was printed in Japan.": "one-way",
+       "It had no influence outside Japan.": "one-way"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A fashion house prints a sacred pattern of a small people on swimsuits.",
+      "a": "Ask first, name the source and share the gain",
+      "no": {
+       "Make the pattern smaller so that nobody can see it": "goes-too-far",
+       "Say that patterns fall from the sky": "beauty-pays"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "“Taking art in war was normal in 1897, so we need not talk about it.”",
+      "a": "To explain an act is not to excuse it, and the loss still counts.",
+      "no": {
+       "Nothing: what was normal once needs no more thought.": "beauty-pays",
+       "Nobody knew in 1897 that Benin existed.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“These primitive figures inspired our great modern masters.”",
+      "a": "It lifts one side and lowers the other.",
+      "no": {
+       "It tells the exact age of the figures.": "dispute-for-fact",
+       "It names the wood of which they are made.": "form-for-terms"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A carved door came from a palace in Nigeria around 1912.",
+      "a": "Songs, old records and families in that same town",
+      "no": {
+       "The price list of a shop for paint in Paris": "goes-too-far",
+       "A poll among visitors of the museum in London": "goes-too-far"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Kuroda, from Japan, learned in France to paint outdoors. Mary Cassatt, from America, learned in Paris from Japanese prints.",
+      "a": "Both learned abroad and made it their own.",
+      "no": {
+       "Both painted nothing but copies of others.": "beauty-pays",
+       "Both gave up the art of their own countries.": "one-way"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Case 1: a court hires a foreign master to teach new ways. Case 2: foreign rulers close the old art schools and open their own.",
+      "a": "In case 2 those who learned had no choice.",
+      "no": {
+       "In case 1 nobody learned anything new.": "goes-too-far",
+       "In both cases the art stayed as it was.": "form-for-terms"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Two paintings of the same bridge in rain: one a print from Japan, 1857, one in oil from Paris, 1887.",
+      "a": "The painter in Paris knew the print.",
+      "no": {
+       "The printer in Japan knew the painting.": "one-way",
+       "Both had stood on the bridge together.": "goes-too-far"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "You write about Picasso’s painting of 1907.",
+      "a": "“It opened a new way, and it names none of its sources.”",
+      "no": {
+       "“It opened a new way, so its sources do not matter to us now.”": "beauty-pays",
+       "“It names none of its sources, so it opened no way at all.”": "unfair-so-worthless"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Two museums cannot agree who owns a work. One sends it to the other for three years.",
+      "a": "A way to show it while the question stays open",
+      "no": {
+       "A proof that the sender was never the owner": "dispute-for-fact",
+       "A sale with a very low price": "form-for-terms"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Nobody knows who carved it.” And: “It should go home.” “No, it should stay.”",
+      "a": "Two sides give reasons for different answers.",
+      "no": {
+       "It is a thing that no human being can ever find out.": "dispute-for-fact",
+       "It is so old that it no longer matters.": "goes-too-far"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-other-side-would-sign",
+   "can": "argue",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "Should the Parthenon sculptures in London go to Athens?",
+      "a": "taken down 1801 to 1812 by Lord Elgin’s men, when the Ottoman Empire ruled Greece; sold to Britain in 1816 for 35,000 pounds; about half of what is left is in London",
+      "y": "the parts of one work belong together; the letter did not allow cutting them off the building; Greece had no say; Athens has a museum built for them",
+      "n": "they were acquired under the rulers of that time; they were saved from damage; in London they stand beside the art of other cultures, free for all; a return could be asked of every museum"
+     },
+     {
+      "q": "Should museums send the Benin works back?",
+      "a": "made by a guild of casters for the kings of Benin; taken by British troops in 1897; spread over many museums; Germany and the Smithsonian have returned some",
+      "y": "they were looted; most of the heritage is outside the country; young people there cannot see it",
+      "n": "a law forbids the British Museum to give things away; it is open who should receive them: king, state or museum; seen in many cities, they tell the world of Benin"
+     }
+    ]
+   },
+   "materials": "paper and pencil; a coin",
+   "setup": "the question: {q}\nagreed by both sides: {a}",
+   "ask": "read the best reasons. Yes: {y} | No: {n} | toss the coin: heads, you speak for yes, tails for no, whatever you think yourself | speak for one minute, using two reasons, with no insult | now say the best reason of the other side in such a way that its friend would nod | write down: which fact could change your mind? is there a third way, such as loans, shared ownership or copies? | only now decide for yourself, or stay undecided and say why",
+   "watch": [
+    {
+     "see": "makes the other side look silly",
+     "means": "then you have not yet met their best reason",
+     "next": "begin with: a friend of this view would say"
+    },
+    {
+     "see": "mixes facts and wishes",
+     "means": "both belong in a debate, but not in one bag",
+     "next": "mark each sentence: agreed, or claimed"
+    },
+    {
+     "see": "comes out where they started",
+     "means": "that is fine",
+     "next": "ask whether the reason has become better"
+    },
+    {
+     "see": "feels strongly",
+     "means": "these works matter a great deal to people on both sides",
+     "next": "say the feeling, then the reason behind it"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "name-both-sides",
+   "can": "label",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "o": "“Van Gogh, Flowering Plum Orchard. A great invention of the artist.”",
+      "x": "painted in Paris in 1887 after a print by Hiroshige of 1857; the tree and the high view come from the print; the loud color and the frame of letters are Van Gogh’s"
+     },
+     {
+      "o": "“Hokusai, The Great Wave. Pure old Japan.”",
+      "x": "printed in 1831; the blue came from Europe; the small far mountain follows Western prints; the claws of foam and the bold line are Hokusai’s; carver and printer worked with him"
+     },
+     {
+      "o": "“Lang Shining, court painter. Chinese horses.”",
+      "x": "the painter was born in Milan as Giuseppe Castiglione; he served three emperors in Beijing; shading from Italy, silk and scroll from China"
+     },
+     {
+      "o": "“Door from a palace. Africa. Artist unknown.”",
+      "x": "carved by Olowe of Ise for the palace at Ikere, Nigeria, about 1910 to 1914; high relief and long figures; praised in songs at home; shown in London in 1924"
+     }
+    ]
+   },
+   "materials": "paper and pencil, or a blank document",
+   "setup": "the old wall text: {o}\nwhat is known: {x}",
+   "ask": "write a new text of 40 to 60 words | name every person who had a share in it, and what each gave | say in one sentence on what terms: bought, ordered, learned, taken? | if you do not know, write that | use “and” where two things are true at once | read it aloud as if a grandchild of each maker stood beside you: would both be content?",
+   "watch": [
+    {
+     "see": "the text only counts borrowings",
+     "means": "then the artist’s own part is missing",
+     "next": "add one thing that is new in this work"
+    },
+    {
+     "see": "uses the word “discovered”",
+     "means": "the makers disappear in it",
+     "next": "write: saw for the first time"
+    },
+    {
+     "see": "blames or praises instead of telling",
+     "means": "the reader can judge alone",
+     "next": "give the fact, with a year"
+    },
+    {
+     "see": "the terms are not known",
+     "means": "that happens often",
+     "next": "one honest sentence is enough"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "materials and pots on the trade routes": "cultural-exchange-art-trade-routes",
+  "rule over colonies and its art schools": "art-and-colonialism",
+  "who should own the works": "never scored; card with both sides",
+  "the women in Picasso’s painting of 1907": "only the faces are mentioned"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Japonisme",
+  "https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa",
+  "https://en.wikipedia.org/wiki/Benin_Bronzes",
+  "https://en.wikipedia.org/wiki/Elgin_Marbles",
+  "https://en.wikipedia.org/wiki/Giuseppe_Castiglione_(Jesuit_painter)",
+  "https://en.wikipedia.org/wiki/Olowe_of_Ise",
+  "https://en.wikipedia.org/wiki/Picasso%27s_African_Period",
+  "https://en.wikipedia.org/wiki/Kuroda_Seiki",
+  "https://en.wikipedia.org/wiki/Mughal_painting",
+  "https://www.getty.edu/art/exhibitions/rembrandt_india/",
+  "https://vangoghmuseum.nl/en/collection/s0115V1962 (summary only)"
+ ],
+ "lines": {
+  "sort": "what kind of statement is this?",
+  "sort.form": "You could check it with the works before you.",
+  "sort.terms": "It tells how things changed hands, and who was named or paid.",
+  "sort.open": "Serious people still answer this differently.",
+  "sort.r1": "Lay print and painting side by side, and you see the same trunk.",
+  "sort.r2": "The cut can be seen in both.",
+  "sort.r3": "Castiglione learned this in China, where a shadow on a face looked like dirt.",
+  "sort.r4": "It describes how Picasso painted them in 1907.",
+  "sort.r5": "Making far things small in this way he had learned from Western pictures.",
+  "sort.r6": "Pose and dress follow a painting from India.",
+  "sort.r7": "Flat color is something to be seen, and many painters took it from prints.",
+  "sort.r8": "Keshav Das had studied European engravings.",
+  "sort.r9": "It names two things to see: Italian shading and the Chinese scroll.",
+  "sort.r10": "The high viewpoint is part of the picture itself.",
+  "sort.r11": "The likeness lies in the shapes.",
+  "sort.r12": "It says how the works left: by force. Nobody denies this.",
+  "sort.r13": "It tells who was named and who was not.",
+  "sort.r14": "Credit was given here. That is part of the terms.",
+  "sort.r15": "The trade that brought the prints began under pressure.",
+  "sort.r16": "It says who gave the orders and the money.",
+  "sort.r17": "Price and buyer are in the records.",
+  "sort.r18": "It tells under what power they changed place.",
+  "sort.r19": "It is a transfer of ownership with a date.",
+  "sort.r20": "It tells who paid the carver and who knew him.",
+  "sort.r21": "Who earns is a question of terms.",
+  "sort.r22": "It tells how he came to learn: by his own choice.",
+  "sort.r23": "Greece says so. The British Museum answers that they are rightly in London.",
+  "sort.r24": "Some scholars read the Ottoman letter so. Others say that it allowed much less.",
+  "sort.r25": "Museums say so. Critics ask why the roof is so often in the lands that took the works.",
+  "sort.r26": "In Nigeria too, people disagree: the king’s family, the state or a museum?",
+  "sort.r27": "Some say so. Others point to Cézanne and to Spanish carvings as well.",
+  "sort.r28": "He loved the prints and had never been there. Whether that is understanding is argued over.",
+  "sort.r29": "Some hold this firmly. Others say it depends on the mask, the use and the permission.",
+  "sort.r30": "One side says they were rescued. The other says they were cut from the building and harmed.",
+  "sort.r31": "This is a proposal, and it has friends and enemies.",
+  "sort.r32": "Many artists say so. Others say that at least a name is owed.",
+  "sort.r33": "It is a fear for the future. Others say that few works are claimed at all.",
+  "judge.i1": "What is missing from this wall text?",
+  "judge.i1.why": "It was new to him. The word “discovered” makes the makers disappear.",
+  "judge.i2": "Why were the two exchanges not alike?",
+  "judge.i2.why": "Both changed French painting. The names were kept in one case and lost in the other.",
+  "judge.i3": "What does this carver’s story show?",
+  "judge.i3.why": "Research later gave many works back to his name.",
+  "judge.i4": "Which picture of the exchange with Japan is right?",
+  "judge.i4.why": "Each side picked what it could use.",
+  "judge.i5": "What does the emperor’s wish show?",
+  "judge.i5.why": "Here the European is the one who adapts. Power decided, and it lay in Beijing.",
+  "judge.i6": "What is the weak step?",
+  "judge.i6.why": "That the painting is good says nothing about how the masks were got.",
+  "judge.i7": "What is the weak step?",
+  "judge.i7.why": "One can call the painting strong and the journey wrong. Both sentences stand.",
+  "judge.i8": "On what do both sides agree?",
+  "judge.i8.why": "The event is agreed. What the permission allowed is not.",
+  "judge.i9": "Why can the letter not settle the matter?",
+  "judge.i9.why": "A source with a gap leaves room for two readings.",
+  "judge.i10": "Which argument for London would a supporter really use?",
+  "judge.i10.why": "A fair account uses the best reason of a side, not an insult.",
+  "judge.i11": "Which argument for Athens would a supporter really use?",
+  "judge.i11.why": "About half of what is left is in London, much of the rest in Athens.",
+  "judge.i12": "What do we know for certain about these works?",
+  "judge.i12.why": "The taking is not in dispute. What should happen now is.",
+  "judge.i13": "Which question came up after the first returns?",
+  "judge.i13.why": "Return is not one simple step. People in the country have different claims.",
+  "judge.i14": "What does the metal say about who made these works?",
+  "judge.i14.why": "A material can be bought. The guild already cast metal before.",
+  "judge.i15": "What did Van Gogh add?",
+  "judge.i15.why": "Tree and garden stand in the print already. A copy shows what a painter was looking for.",
+  "judge.i16": "What do the letters in the frame tell us?",
+  "judge.i16.why": "Love for a style and knowledge of a culture are two things.",
+  "judge.i17": "Why did Rembrandt’s interest cost nobody anything?",
+  "judge.i17.why": "Looking and drawing take nothing away. How the paintings came to Holland is another question.",
+  "judge.i18": "Is this one-way?",
+  "judge.i18.why": "If you know only one half, you will draw only one arrow.",
+  "judge.i19": "What could a museum do best with this gap?",
+  "judge.i19.why": "An honest gap is better than a silent or an invented one.",
+  "judge.i20": "What does the picture of the wave teach?",
+  "judge.i20.why": "Hokusai learned from the West, and then the West learned from him.",
+  "judge.i21": "What would make this borrowing fairer?",
+  "judge.i21.why": "Some patterns may not be for sale at all. One learns that by asking.",
+  "judge.i22": "What speaks against “it was normal at that time”?",
+  "judge.i22.why": "To explain why something was done is not the same as calling it right.",
+  "judge.i23": "What does the word “primitive” do in an old book?",
+  "judge.i23.why": "The carvers had a long training. The word hides it.",
+  "judge.i24": "Which source would help most to find a carver’s name?",
+  "judge.i24.why": "Olowe’s name was found again because people at home had kept it.",
+  "judge.i25": "What can you say about both painters?",
+  "judge.i25.why": "What they made at last would not have come from either place alone.",
+  "judge.i26": "Why does it matter who asked for the change?",
+  "judge.i26.why": "The new style may even look the same. The terms are opposite.",
+  "judge.i27": "What does the copy prove?",
+  "judge.i27.why": "The dates give the direction. Van Gogh had such prints on his wall.",
+  "judge.i28": "Which sentence holds two truths at once?",
+  "judge.i28.why": "The word “and” keeps both. The word “so” makes one swallow the other.",
+  "judge.i29": "What is a loan?",
+  "judge.i29.why": "Some welcome loans as a first step. Others say that one should not have to borrow one’s own things.",
+  "judge.i30": "What makes a claim “disputed” and not just “unknown”?",
+  "judge.i30.why": "More facts may answer the first. The second also needs a judgment about what is right."
+ }
+}

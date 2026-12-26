@@ -751,7 +751,7 @@
   "isFunction.isNot": "In a function, every first number has exactly one second number. Which set of pairs is not a function? Tap one. Then tap the check mark.",
   "why.isFunction.is": "No first number comes up with two different second numbers. Second numbers may come up again.",
   "why.isFunction.isNot": "One first number comes up with two different second numbers. That is not allowed in a function.",
-  "angleRule.complement": "How many degrees is the angle with the question mark? Type the number.",
+  "angleRule.complement": "The two angles together make a right angle. How many degrees is the angle with the question mark? Type the number.",
   "angleRule.supplement": "How many degrees is the angle with the question mark? Type the number.",
   "angleRule.vertical": "Two straight lines cross. How many degrees is the angle with the question mark? Type the number.",
   "angleRule.around": "How many degrees is the angle with the question mark? Type the number.",

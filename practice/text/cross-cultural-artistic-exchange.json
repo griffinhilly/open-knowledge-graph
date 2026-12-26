@@ -1,0 +1,211 @@
+{
+ "title": "Art between cultures",
+ "intro": "You are learning how artists in different parts of the world learned from one another. You ask what was borrowed, and on what terms.",
+ "errors": {
+  "form-for-terms": {
+   "means": "You may be mixing up what a picture shows with how it came about.",
+   "next": "Ask whether you can see it in the work, or need papers for it."
+  },
+  "dispute-for-fact": {
+   "means": "You may be taking the claim of one side for an agreed fact.",
+   "next": "Look for somebody who would say no, and ask for their reason."
+  },
+  "fact-for-dispute": {
+   "means": "Something agreed may look disputed to you because the subject is.",
+   "next": "Ask what both sides would sign."
+  },
+  "beauty-pays": {
+   "means": "A great result does not show that the way to it was fair.",
+   "next": "Ask first whether it is good, and then whether it was fair."
+  },
+  "unfair-so-worthless": {
+   "means": "Unfair terms do not make a work poor.",
+   "next": "Say one sentence on the work and one on the terms."
+  },
+  "one-way": {
+   "means": "You may be seeing giving on one side and taking on the other only.",
+   "next": "Look for an artist who learned in the other direction."
+  },
+  "no-name-no-artist": {
+   "means": "A label with no name does not mean that there was no artist.",
+   "next": "Ask who wrote the label, and who could have been asked."
+  },
+  "goes-too-far": {
+   "means": "Your answer may say more than the case shows.",
+   "next": "Underline what the text gives, and keep to that."
+  }
+ },
+ "tasks": {
+  "form-terms-or-dispute": {
+   "title": "Form, terms or dispute?",
+   "about": "This checks that you can tell what was borrowed, on what terms, and what is still argued."
+  },
+  "what-is-the-fair-conclusion": {
+   "title": "A fair conclusion",
+   "about": "This checks that you can draw a fair conclusion from a case of exchange."
+  },
+  "the-other-side-would-sign": {
+   "title": "Argue both sides",
+   "materials": "paper and pencil; a coin",
+   "setup": "{q}\nAgreed: {a}.",
+   "say": "Yes: {y}.\nNo: {n}.\nToss a coin and argue its side for a minute, without insults. State the other side’s best reason so its friend would nod. Which fact could change your mind? A third way: loans, shared ownership, copies? Decide, or say why not.",
+   "watch": [
+    {
+     "see": "If your words make the other side look silly:",
+     "means": "You have not yet met their best reason.",
+     "next": "Begin with “A friend of this view would say.”"
+    },
+    {
+     "see": "If facts and wishes are mixed:",
+     "means": "Both belong in a debate, but not in one bag.",
+     "next": "Mark each sentence as agreed or claimed."
+    },
+    {
+     "see": "If you end where you started:",
+     "means": "That is fine.",
+     "next": "Ask whether your reason has become better."
+    },
+    {
+     "see": "If you feel strongly:",
+     "means": "These works matter a great deal to people on both sides.",
+     "next": "Say the feeling, then the reason behind it."
+    }
+   ],
+   "values": {
+    "taken down 1801 to 1812 by Lord Elgin’s men, when the Ottoman Empire ruled Greece; sold to Britain in 1816 for 35,000 pounds; about half of what is left is in London": "Lord Elgin’s men took them down, 1801 to 1812, under Ottoman rule; Britain bought them in 1816; London has about half of what is left",
+    "the parts of one work belong together; the letter did not allow cutting them off the building; Greece had no say; Athens has a museum built for them": "its parts belong together; the letter allowed no cutting; Greece had no say; Athens built them a museum",
+    "they were acquired under the rulers of that time; they were saved from damage; in London they stand beside the art of other cultures, free for all; a return could be asked of every museum": "the rulers then allowed it; it saved them from damage; London shows them free among many cultures; every museum could face claims",
+    "made by a guild of casters for the kings of Benin; taken by British troops in 1897; spread over many museums; Germany and the Smithsonian have returned some": "a guild cast them for Benin’s kings; British troops took them in 1897; many museums have them; Germany and the Smithsonian returned some",
+    "they were looted; most of the heritage is outside the country; young people there cannot see it": "they were looted; most of this heritage is abroad; young people there cannot see it",
+    "a law forbids the British Museum to give things away; it is open who should receive them: king, state or museum; seen in many cities, they tell the world of Benin": "British law stops that museum giving them away; it is not settled who should get them: king, state or museum; many cities learn of Benin from them"
+   }
+  },
+  "name-both-sides": {
+   "title": "A fair wall text",
+   "materials": "paper and pencil, or a blank document",
+   "setup": "The old wall text: {o}\nWhat is known: {x}.",
+   "say": "Write a new text of 40 to 60 words. Name everybody who had a share in the work, and what each gave. Say on what terms: bought, ordered, learned or taken? If you do not know, write that. Use “and” where two things are true. Read it aloud as if a grandchild of each maker stood beside you. Would both be content?",
+   "watch": [
+    {
+     "see": "If your text only lists what was borrowed:",
+     "means": "The artist’s own part is missing.",
+     "next": "Add one thing that is new in this work."
+    },
+    {
+     "see": "If you wrote “discovered”:",
+     "means": "That word makes the makers disappear.",
+     "next": "Write “saw for the first time.”"
+    },
+    {
+     "see": "If your text blames or praises:",
+     "means": "Your reader can judge alone.",
+     "next": "Give the fact, with a year."
+    },
+    {
+     "see": "If the terms are not known:",
+     "means": "That happens often.",
+     "next": "Write one honest sentence about it."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "sort": "What kind of statement is this? Tap one. Then tap the check mark.",
+  "sort.form": "You could check it with the works before you.",
+  "sort.terms": "It tells how things changed hands, and who was named or paid.",
+  "sort.open": "Serious people still answer this differently.",
+  "sort.r1": "Lay print and painting side by side, and you see the same trunk.",
+  "sort.r2": "The cut can be seen in both.",
+  "sort.r3": "Castiglione learned this in China, where a shadow on a face looked like dirt.",
+  "sort.r4": "It describes how Picasso painted them in 1907.",
+  "sort.r5": "Making far things small in this way he had learned from Western pictures.",
+  "sort.r6": "Pose and dress follow a painting from India.",
+  "sort.r7": "Flat color is something to be seen, and many painters took it from prints.",
+  "sort.r8": "Keshav Das had studied European engravings.",
+  "sort.r9": "It names two things to see: Italian shading and the Chinese scroll.",
+  "sort.r10": "The high viewpoint is part of the picture itself.",
+  "sort.r11": "The likeness lies in the shapes.",
+  "sort.r12": "It says how the works left: by force. Nobody denies this.",
+  "sort.r13": "It tells who was named and who was not.",
+  "sort.r14": "Credit was given here. That is part of the terms.",
+  "sort.r15": "The trade that brought the prints began under pressure.",
+  "sort.r16": "It says who gave the orders and the money.",
+  "sort.r17": "Price and buyer are in the records.",
+  "sort.r18": "It tells under what power they changed place.",
+  "sort.r19": "It is a transfer of ownership with a date.",
+  "sort.r20": "It tells who paid the carver and who knew him.",
+  "sort.r21": "Who earns is a question of terms.",
+  "sort.r22": "It tells how he came to learn: by his own choice.",
+  "sort.r23": "Greece says so. The British Museum answers that they are rightly in London.",
+  "sort.r24": "Some scholars read the Ottoman letter so. Others say that it allowed much less.",
+  "sort.r25": "Museums say so. Critics ask why the roof is so often in the lands that took the works.",
+  "sort.r26": "In Nigeria too, people disagree: the king’s family, the state or a museum?",
+  "sort.r27": "Some say so. Others point to Cézanne and to Spanish carvings as well.",
+  "sort.r28": "He loved the prints and had never been there. Whether that is understanding is argued over.",
+  "sort.r29": "Some hold this firmly. Others say it depends on the mask, the use and the permission.",
+  "sort.r30": "One side says they were rescued. The other says they were cut from the building and harmed.",
+  "sort.r31": "This is a proposal, and it has friends and enemies.",
+  "sort.r32": "Many artists say so. Others say that at least a name is owed.",
+  "sort.r33": "It is a fear for the future. Others say that few works are claimed at all.",
+  "judge.i1": "What is missing from this wall text? Tap one. Then tap the check mark.",
+  "judge.i1.why": "It was new to him. The word “discovered” makes the makers disappear.",
+  "judge.i2": "Why were the two exchanges not alike? Tap one. Then tap the check mark.",
+  "judge.i2.why": "Both changed French painting. The names were kept in one case and lost in the other.",
+  "judge.i3": "What does this carver’s story show? Tap one. Then tap the check mark.",
+  "judge.i3.why": "Research later gave many works back to his name.",
+  "judge.i4": "Which picture of the exchange with Japan is right? Tap one. Then tap the check mark.",
+  "judge.i4.why": "Each side picked what it could use.",
+  "judge.i5": "What does the emperor’s wish show? Tap one. Then tap the check mark.",
+  "judge.i5.why": "Here the European is the one who adapts. Power decided, and it lay in Beijing.",
+  "judge.i6": "What is the weak step? Tap one. Then tap the check mark.",
+  "judge.i6.why": "That the painting is good says nothing about how the masks were got.",
+  "judge.i7": "What is the weak step? Tap one. Then tap the check mark.",
+  "judge.i7.why": "One can call the painting strong and the journey wrong. Both sentences stand.",
+  "judge.i8": "On what do both sides agree? Tap one. Then tap the check mark.",
+  "judge.i8.why": "The event is agreed. What the permission allowed is not.",
+  "judge.i9": "Why can the letter not settle the matter? Tap one. Then tap the check mark.",
+  "judge.i9.why": "A source with a gap leaves room for two readings.",
+  "judge.i10": "Which argument for London would a supporter really use? Tap one. Then tap the check mark.",
+  "judge.i10.why": "A fair account uses the best reason of a side, not an insult.",
+  "judge.i11": "Which argument for Athens would a supporter really use? Tap one. Then tap the check mark.",
+  "judge.i11.why": "About half of what is left is in London, much of the rest in Athens.",
+  "judge.i12": "What do we know for certain about these works? Tap one. Then tap the check mark.",
+  "judge.i12.why": "The taking is not in dispute. What should happen now is.",
+  "judge.i13": "Which question came up after the first returns? Tap one. Then tap the check mark.",
+  "judge.i13.why": "Return is not one simple step. People in the country have different claims.",
+  "judge.i14": "What does the metal say about who made these works? Tap one. Then tap the check mark.",
+  "judge.i14.why": "A material can be bought. The guild already cast metal before.",
+  "judge.i15": "What did Van Gogh add? Tap one. Then tap the check mark.",
+  "judge.i15.why": "Tree and garden stand in the print already. A copy shows what a painter was looking for.",
+  "judge.i16": "What do the letters in the frame tell us? Tap one. Then tap the check mark.",
+  "judge.i16.why": "Love for a style and knowledge of a culture are two things.",
+  "judge.i17": "Why did Rembrandt’s interest cost nobody anything? Tap one. Then tap the check mark.",
+  "judge.i17.why": "Looking and drawing take nothing away. How the paintings came to Holland is another question.",
+  "judge.i18": "Is this one-way? Tap one. Then tap the check mark.",
+  "judge.i18.why": "If you know only one half, you will draw only one arrow.",
+  "judge.i19": "What could a museum do best with this gap? Tap one. Then tap the check mark.",
+  "judge.i19.why": "An honest gap is better than a silent or an invented one.",
+  "judge.i20": "What does the picture of the wave teach? Tap one. Then tap the check mark.",
+  "judge.i20.why": "Hokusai learned from the West, and then the West learned from him.",
+  "judge.i21": "What would make this borrowing fairer? Tap one. Then tap the check mark.",
+  "judge.i21.why": "Some patterns may not be for sale at all. One learns that by asking.",
+  "judge.i22": "What speaks against “it was normal at that time”? Tap one. Then tap the check mark.",
+  "judge.i22.why": "To explain why something was done is not the same as calling it right.",
+  "judge.i23": "What does the word “primitive” do in an old book? Tap one. Then tap the check mark.",
+  "judge.i23.why": "The carvers had a long training. The word hides it.",
+  "judge.i24": "Which source would help most to find a carver’s name? Tap one. Then tap the check mark.",
+  "judge.i24.why": "Olowe’s name was found again because people at home had kept it.",
+  "judge.i25": "What can you say about both painters? Tap one. Then tap the check mark.",
+  "judge.i25.why": "What they made at last would not have come from either place alone.",
+  "judge.i26": "Why does it matter who asked for the change? Tap one. Then tap the check mark.",
+  "judge.i26.why": "The new style may even look the same. The terms are opposite.",
+  "judge.i27": "What does the copy prove? Tap one. Then tap the check mark.",
+  "judge.i27.why": "The dates give the direction. Van Gogh had such prints on his wall.",
+  "judge.i28": "Which sentence holds two truths at once? Tap one. Then tap the check mark.",
+  "judge.i28.why": "The word “and” keeps both. The word “so” makes one swallow the other.",
+  "judge.i29": "What is a loan? Tap one. Then tap the check mark.",
+  "judge.i29.why": "Some welcome loans as a first step. Others say that one should not have to borrow one’s own things.",
+  "judge.i30": "What makes a claim “disputed” and not just “unknown”? Tap one. Then tap the check mark.",
+  "judge.i30.why": "More facts may answer the first. The second also needs a judgment about what is right."
+ }
+}

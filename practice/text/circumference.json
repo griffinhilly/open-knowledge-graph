@@ -1,0 +1,182 @@
+{
+ "title": "Circumference",
+ "intro": "You are learning how to find the distance around a circle. One number, pi, links it to the distance across.",
+ "errors": {
+  "gives-the-radius": {
+   "means": "You gave the radius, which is one step too far.",
+   "next": "Recall that “across” means the diameter."
+  },
+  "gives-the-diameter": {
+   "means": "You gave the diameter, so one step is missing.",
+   "next": "Halve it to get the radius."
+  },
+  "forgets-pi": {
+   "means": "You left out pi. The distance across was used alone.",
+   "next": "Think: around is a little more than 3 times across."
+  },
+  "uses-pi-where-it-is-not-needed": {
+   "means": "You used pi although the way around was already given.",
+   "next": "Check what you are given: the way across or the way around."
+  },
+  "thinks-pi-changes": {
+   "means": "A larger circle has a longer rim, but also a longer diameter. The ratio stays.",
+   "next": "Divide around by across for two circles."
+  },
+  "takes-3.14-for-pi": {
+   "means": "You took 3.14 as exact. It is only close to pi.",
+   "next": "Write π when the answer must be exact."
+  },
+  "takes-an-estimate-for-the-value": {
+   "means": "You took a close number as exact. Pi has endless decimals and no exact fraction.",
+   "next": "Compare 3.1428 with 3.1415."
+  },
+  "leaves-out-the-straight-side": {
+   "means": "You counted only the round part.",
+   "next": "Run a finger around the whole shape."
+  },
+  "takes-the-full-circle": {
+   "means": "Your answer holds one half circle too many or too few.",
+   "next": "Count the half circles in the shape."
+  },
+  "adds-in-the-wrong-place": {
+   "means": "You added before you multiplied, so the overlap got multiplied too.",
+   "next": "Find the way around first, then add the extra."
+  },
+  "goes-by-the-look": {
+   "means": "You judged by eye. Round shapes can look larger than they are.",
+   "next": "Work out both numbers."
+  },
+  "does-not-see-the-reason": {
+   "means": "The reason you chose is not true.",
+   "next": "Write 2 × r in the place of d."
+  }
+ },
+ "tasks": {
+  "around-from-a-drawing": {
+   "title": "Around from a drawing",
+   "about": "This checks that you can work out the distance around a circle."
+  },
+  "around-and-across": {
+   "title": "Around and across",
+   "about": "This checks that you can go between around and across, and judge claims about pi."
+  },
+  "three-and-a-bit": {
+   "title": "Three and a bit",
+   "materials": "three round things ({x}), a long strip of paper, a pencil, a ruler and a calculator if you like",
+   "setup": "Lay the strip once around each thing at its rim and mark where it meets. Keep it tight and straight.",
+   "say": "Before you measure, bet: how many times will the distance across fit into the strip?\nMeasure the strip, then the widest distance across.\nDivide around by across for each. What do the three results share?\nWhich result is farthest from 3.14? What may have gone wrong?\nMake one estimate from all three. Add all ways around, add all distances across, and divide.\nWhat would you get for a circle as large as a town?",
+   "watch": [
+    {
+     "see": "If your results lie between 3 and 3.3:",
+     "means": "That is good for paper and pencil.",
+     "next": "Measure the largest thing again, because a small slip matters less there."
+    },
+    {
+     "see": "If a result is near 6:",
+     "means": "The radius was measured, and not the diameter.",
+     "next": "Measure through the center to the other side."
+    },
+    {
+     "see": "If a result is under 3:",
+     "means": "The distance across was not the widest, or the strip was too short.",
+     "next": "Turn the ruler until the distance is largest, at the center."
+    },
+    {
+     "see": "When you expect a larger number for the larger thing:",
+     "means": "Both lengths grow together.",
+     "next": "Compare the results side by side."
+    }
+   ],
+   "safety": "Use unbroken plastic, paper or metal things, no glass. Use nothing hot."
+  },
+  "rope-around-the-world": {
+   "title": "A rope around the world",
+   "materials": "paper, a pencil and a calculator",
+   "setup": "Only in your mind: a rope lies tightly around the equator, about 40,000 kilometers. You make it longer by {n}. It stands off evenly everywhere.",
+   "say": "Bet first: could an ant pass under it? A cat?\nWork with letters:\nold length: 2 × π × r\nnew length: 2 × π × (r + g)\nWhat is the difference? You get:\n2 × π × g = {n}\nSo g is about {g}, about as much as {w}.\nWhere did the size of the earth go?\nTry a ball with radius 10 cm. Is g the same?\nExplain it to somebody who does not believe you.",
+   "watch": [
+    {
+     "see": "If you bet “a hair at most”:",
+     "means": "Most people think so, because {n} is very little beside 40,000 kilometers.",
+     "next": "Compare what is added with the radius, not with the whole."
+    },
+    {
+     "see": "If you worked out the radius of the earth first:",
+     "means": "That works, but you do not need it.",
+     "next": "Write the difference with letters."
+    },
+    {
+     "see": "If your g comes out twice as large:",
+     "means": "That is how much the diameter grows.",
+     "next": "Remember that the rope stands off on both sides."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "round.i1": "About how long is its rim? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i1.why": "The rim is about 3.14 × 25 = 78.5 cm. The distance across is the diameter.",
+  "round.i2": "About how far is it around the pool? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i2.why": "The diameter is 8 meters, so the way around is about 3.14 × 8 = 25.12 m.",
+  "round.i3": "About how thick is it straight through? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i3.why": "Around divided by pi gives across: 94.2 ÷ 3.14 is about 30 cm.",
+  "round.i4": "About how far does it go? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i4.why": "One turn lays the whole rim on the ground, about 3.14 × 70 = 219.8 cm.",
+  "round.i5": "How many turns does it make on 500 meters? Tap one. Then tap the check mark.",
+  "round.i5.why": "The rim is already given: 500 ÷ 2. Pi is not needed.",
+  "round.i6": "What do you find? Tap one. Then tap the check mark.",
+  "round.i6.why": "The ratio is the same for every circle. That ratio is pi.",
+  "round.i7": "Did she do something wrong? Tap one. Then tap the check mark.",
+  "round.i7.why": "Pi is 3.14159... A paper strip is off by a little, so the result is too.",
+  "round.i8": "Which of these is exactly the circumference of a circle with radius 5? Tap one. Then tap the check mark.",
+  "round.i8.why": "2 × 5 × π. The number 31.4 is close, since pi is a little more than 3.14.",
+  "round.i9": "What went wrong? Tap one. Then tap the check mark.",
+  "round.i9.why": "Pi times the diameter: the diameter is 12, so C = 12π.",
+  "round.i10": "What did she find? Tap one. Then tap the check mark.",
+  "round.i10.why": "The formula π × r × r counts squares inside. Around the circle it is 2 × π × 3 = 6π.",
+  "round.i11": "What happens to the circumference? Tap one. Then tap the check mark.",
+  "round.i11.why": "2 × π × (2r) is twice 2 × π × r. The area is what gets four times as large.",
+  "round.i12": "By how much does its circumference grow? Tap one. Then tap the check mark.",
+  "round.i12.why": "Here π × (d + 1) = π × d + π. So it is the same for a coin and for a planet.",
+  "round.i13": "How far does it stand off? (1 ÷ 6.28) Tap one. Then tap the check mark.",
+  "round.i13.why": "The radius grows by 1 ÷ (2 × 3.14), which is about 0.16 meter.",
+  "round.i14": "What does pi tell you? Tap one. Then tap the check mark.",
+  "round.i14.why": "A little more than three diameters go around. That makes about 6.28 radii.",
+  "round.i15": "What is the distance around the whole shape? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i15.why": "Half of the circle is about 15.7 cm. The straight side adds 10.",
+  "round.i16": "How long is one lap? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i16.why": "The two halves make one circle, about 3.14 × 50 = 157 m. Then add 80 + 80.",
+  "round.i17": "Which has the longer way around? Tap one. Then tap the check mark.",
+  "round.i17.why": "The square has 40 cm, the circle about 31.4. It fits inside the square.",
+  "round.i18": "What does that show about pi? Tap one. Then tap the check mark.",
+  "round.i18.why": "The hexagon is 6 long. The circle goes a longer way, and its diameter is 2: so more than 6 ÷ 2.",
+  "round.i19": "What is the radius? Tap one. Then tap the check mark.",
+  "round.i19.why": "The diameter is 18, and half of it is 9.",
+  "round.i20": "How far across must it be at least? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i20.why": "4 × 60 = 240 cm of edge, and 240 ÷ 3.14 is about 76.4. So 77 is enough.",
+  "round.i21": "How long must the ribbon be? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i21.why": "The way around is about 3.14 × 8 = 25.12 cm. Then add 2.",
+  "round.i22": "Compare the ways around. Tap one. Then tap the check mark.",
+  "round.i22.why": "3π + 7π = 10π. For the areas that would not hold.",
+  "round.i23": "How far does its tip travel in one hour? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i23.why": "The hand is the radius. Twice 10 times 3.14 is about 62.8 cm.",
+  "round.i24": "In which unit do you give a circumference? Tap one. Then tap the check mark.",
+  "round.i24.why": "It is a length: you could lay it out as a straight line.",
+  "round.i25": "What do you say? Tap one. Then tap the check mark.",
+  "round.i25.why": "22/7 = 3.1428..., 3.14 is a bit too small. No fraction gives pi exactly.",
+  "round.i26": "A quick estimate: a round garden is 9 meters across. About how much fence goes around it? Tap one. Then tap the check mark.",
+  "round.i26.why": "Three times across is 27, and pi is a little more than 3.",
+  "round.i27": "Why do C = 2 × π × r and C = π × d give the same? Tap one. Then tap the check mark.",
+  "round.i27.why": "Put 2 × r in the place of d: π × 2 × r.",
+  "round.i28": "Does it fit into a box that is 25 cm wide inside? Use 3.14 for pi. Tap one. Then tap the check mark.",
+  "round.i28.why": "The distance across is about 75.36 ÷ 3.14 = 24 cm.",
+  "round.i29": "Which one turns more often? Tap one. Then tap the check mark.",
+  "round.i29.why": "Its rim is half as long, so it needs twice as many turns.",
+  "round.i30": "What is the exact diameter? Tap one. Then tap the check mark.",
+  "round.i30.why": "Across is around divided by pi. 20 ÷ π is about 6.4 cm."
+ },
+ "words": {
+  "Radius 6. Omar writes: C = π × 6 = 6π.": "Radius 6. Omar writes:\nC = π × 6 = 6π",
+  "Radius 3. Eva writes: C = π × 3 × 3 = 9π.": "Radius 3. Eva writes:\nC = π × 3 × 3 = 9π"
+ }
+}

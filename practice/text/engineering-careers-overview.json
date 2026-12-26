@@ -1,0 +1,202 @@
+{
+ "title": "Engineering careers",
+ "intro": "You are learning what engineers do, which fields there are, and what a fact about the work really says.",
+ "errors": {
+  "mixes-up-the-fields": {
+   "means": "You named another field. Most things need several fields, and the question says which part is meant.",
+   "next": "Ask: is it built on the ground, does it move, does current flow, or are materials changed?"
+  },
+  "says-more-than-the-fact": {
+   "means": "You read more out of the fact than it holds. A number about many people says little about one.",
+   "next": "Underline what the fact names: who, where and when."
+  },
+  "turns-the-fact-around": {
+   "means": "You took the opposite from the fact. The words “not” and “only” are easy to skip.",
+   "next": "Say the fact in your own words first."
+  },
+  "judges-by-the-person": {
+   "means": "You tied the job to a kind of person. Pictures and films show few kinds of engineers.",
+   "next": "Ask what the work needs, then whether that can be learned."
+  },
+  "mixes-up-near-ones": {
+   "means": "You named a neighbor field. Some fields share their tools.",
+   "next": "Look for the word in the clue that belongs to one field only."
+  },
+  "does-not-know-it-yet": {
+   "means": "You may not know this field yet. Many of these fields are seldom named at school.",
+   "next": "Read the list on the page once more."
+  }
+ },
+ "tasks": {
+  "who-is-mainly-in-charge": {
+   "title": "Who is in charge?",
+   "about": "This checks that you can name the field that leads a question."
+  },
+  "less-known-fields": {
+   "title": "Less known fields",
+   "about": "This checks that you can match fields with what they do."
+  },
+  "what-the-fact-says": {
+   "title": "What the fact says",
+   "about": "This checks that you can tell what a fact shows and what it does not."
+  },
+  "who-must-be-in-the-room": {
+   "title": "Who must be there?",
+   "materials": "paper and a pencil",
+   "setup": "The task:\n{x}",
+   "say": "Write five questions that must be answered before it can be built. Behind each, write the field that would lead. One possible team:\n{f}\nAdd two people who are not engineers but must be heard, and say why. Two of your people disagree. Write what each wants, and find a way that serves both. Which question would you like best? Your answer binds you to nothing.",
+   "watch": [
+    {
+     "see": "If one field answers everything:",
+     "means": "Most things need several fields.",
+     "next": "Look for power, material, safety and cost."
+    },
+    {
+     "see": "If nobody who will use the thing is asked:",
+     "means": "That is a frequent mistake in real projects.",
+     "next": "Make one of your two people a user."
+    },
+    {
+     "see": "If your team differs from the one given:",
+     "means": "The borders between fields are not sharp.",
+     "next": "Give a reason for each member."
+    }
+   ]
+  },
+  "ten-good-minutes": {
+   "title": "Ten good minutes",
+   "materials": "paper and a pencil",
+   "setup": "Get ready for a talk with {w}. It can be a relative, a neighbor your family knows or a guest at school. With no such person near, use an interview from a library or in print.",
+   "say": "Write five questions that yes or no cannot answer. For example:\n“{q}”\nAsk about a day that went badly, and what they had to learn. Leave out pay and private life unless they bring it up. Put easy questions first. Try them on yourself or a partner. Which gets the longest answer? Afterwards, write three facts and one surprise.",
+   "safety": "Talk only with people whom you and your family know, or at school. Never meet or write to a stranger for this without a parent or teacher.",
+   "watch": [
+    {
+     "see": "If the answers are short:",
+     "means": "The question may have allowed a yes or no.",
+     "next": "Begin with “how”, “what” or “tell me about”."
+    },
+    {
+     "see": "If you ask only what you know already:",
+     "means": "That feels safe.",
+     "next": "Add one question whose answer you cannot guess."
+    },
+    {
+     "see": "If one talk shapes your whole picture:",
+     "means": "It is one person’s view.",
+     "next": "Compare it with a second one."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "field": "Several fields may help. Which one is mainly in charge of this question? Tap one. Then tap the check mark.",
+  "field.c": "Civil engineers plan and look after what is built for the public: roads, bridges, buildings, water systems.",
+  "field.m": "Mechanical engineers design machines and devices that move, or that give or use heat.",
+  "field.e": "Electrical and electronics engineers design circuits, power systems and electronic devices.",
+  "field.h": "Chemical engineers design the processes that turn raw materials into goods in large amounts.",
+  "field.r1": "Pillars carry a built structure.",
+  "field.r2": "Road and drain are planned together.",
+  "field.r3": "This branch is called geotechnical engineering, a part of civil engineering.",
+  "field.r4": "Dikes and flood walls are public works.",
+  "field.r5": "Laying out roads is transportation engineering, a part of civil engineering.",
+  "field.r6": "Water systems belong to the works of a town.",
+  "field.r7": "Checking and mending built works is part of the job.",
+  "field.r8": "Loads on buildings are a matter of structural engineering.",
+  "field.r9": "A runway is built much like a road.",
+  "field.r10": "Gears pass on motion and force.",
+  "field.r11": "It is a machine that moves.",
+  "field.r12": "Engines and heat are classic themes of this field.",
+  "field.r13": "The blades move and push the air.",
+  "field.r14": "A spring stores the push and gives it back.",
+  "field.r15": "The brake grips by moving parts.",
+  "field.r16": "A hinge is a moving joint.",
+  "field.r17": "The pump itself is a machine.",
+  "field.r18": "The lock and the joints are moving parts.",
+  "field.r19": "The current heats the wire, so the wire has to suit it.",
+  "field.r20": "Grids carry electric power.",
+  "field.r21": "An electronic amplifier does this.",
+  "field.r22": "A charging circuit measures and switches.",
+  "field.r23": "Radio waves are made and picked up by circuits.",
+  "field.r24": "A light sensor and a circuit do it.",
+  "field.r25": "Transformers do this in the power grid.",
+  "field.r26": "Sensor and chip form an electronic circuit.",
+  "field.r27": "Each point is switched by its own circuit.",
+  "field.r28": "A process with many steps changes the material.",
+  "field.r29": "Going from a glass to a plant is the heart of the field.",
+  "field.r30": "The conditions of a reaction are chosen here.",
+  "field.r31": "One material is turned into another.",
+  "field.r32": "It is a process that changes a material, with a loop.",
+  "field.r33": "Mixing at large scale is a process question.",
+  "field.r34": "Separating mixtures is a main task of the field.",
+  "field.r35": "Food plants run such processes.",
+  "field.r36": "A reaction joins them, and the process has to be steered.",
+  "others": "Which field does this? Tap one. Then tap the check mark.",
+  "others.flip": "What does this field do? Tap one. Then tap the check mark.",
+  "others.why": "Each field is named after what it works on.",
+  "others.m1": "Aerospace engineering designs aircraft, spacecraft and satellites.",
+  "others.m2": "Marine engineering designs ships and what drives them.",
+  "others.m3": "Biomedical engineering makes devices and software for medicine, such as an artificial hip.",
+  "others.m4": "Materials engineering develops and tests new metals, ceramics and plastics.",
+  "others.m5": "Industrial engineering plans ways of making things with less waste of time, energy and work.",
+  "others.m6": "Environmental engineering keeps soil, air and water clean, and cleans them up.",
+  "others.m7": "Agricultural engineering works on machines, buildings and water for farms.",
+  "others.m8": "Mining engineering plans safe ways to get ore out of the ground.",
+  "others.m9": "Petroleum engineering finds ways to get oil and gas out of deep rock.",
+  "others.m10": "Nuclear engineering works on reactors and on what becomes of their waste.",
+  "others.m11": "Computer hardware engineering designs processors and other parts inside a computer.",
+  "others.m12": "Software engineering plans, writes and tests large programs.",
+  "others.m13": "Health and safety engineering keeps people from being hurt by machines and products.",
+  "facts.i1": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i1.why": "Usual is not the same as always, and the fact promises no job.",
+  "facts.i2": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i2.why": "Many openings come up because people leave. An estimate promises nothing to one person.",
+  "facts.i3": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i3.why": "The license comes later, with experience and examinations. It is needed for certain work.",
+  "facts.i4": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i4.why": "The seal is a duty to answer for the work. It is no proof that the work is free of mistakes.",
+  "facts.i5": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i5.why": "The fact names two places and no exact share.",
+  "facts.i6": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i6.why": "It is a job of its own with its own knowledge: they build, measure and test.",
+  "facts.i7": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i7.why": "A founding member is one of several. Much of the work was secret for a long time.",
+  "facts.i8": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i8.why": "She changed her field after her first degree. One life shows that it is possible, not that it is usual.",
+  "facts.i9": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i9.why": "It tells about one person’s way. It says nothing against college.",
+  "facts.i10": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i10.why": "Knowing the problem from one’s own life helps. It is not the only way to know it.",
+  "facts.i11": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i11.why": "A film shows what its makers chose. It is no count of real engineers.",
+  "facts.i12": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i12.why": "The line names one need and leaves out others. Quiet people work well in teams too.",
+  "facts.i13": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i13.why": "Tools and habits can be changed so that all take part. Nobody has to be a wonder for that.",
+  "facts.i14": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i14.why": "Mathematics is needed and can be learned later than planned. One case shows only that it can happen.",
+  "facts.i15": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i15.why": "Five people are not all engineers. A small team does not stand for the whole field.",
+  "facts.i16": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i16.why": "Checks are a rule of the work, whoever did the first plan.",
+  "facts.i17": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i17.why": "BLS counts for the United States. A count for 2025 says nothing about later.",
+  "facts.i18": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i18.why": "A plan that nobody understands cannot be decided on. One morning tells no average.",
+  "facts.i19": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i19.why": "The word “or” opens a second way, at this company.",
+  "facts.i20": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i20.why": "In some places the title is protected by law, in others it is not.",
+  "facts.i21": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i21.why": "Forces, joints and materials come up in both. New things had to be learned as well.",
+  "facts.i22": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i22.why": "“Might like” is no plan. Not naming a job is not the same as disliking it.",
+  "facts.i23": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i23.why": "Experience is one part. The examinations are another.",
+  "facts.i24": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i24.why": "The bus needs motor, battery, frame, program and production. Shares are not named.",
+  "facts.i25": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i25.why": "He knows from practice what a good voice output needs. Many others profit from it too.",
+  "facts.i26": "What can you say for sure from this alone? Tap one. Then tap the check mark.",
+  "facts.i26.why": "Some means some. The start of a plant cannot always wait for the morning."
+ }
+}

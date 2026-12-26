@@ -1,0 +1,869 @@
+{
+ "topic": "ancient-greek-art",
+ "learner": "self",
+ "understand": {
+  "three": "three ways of making figures, with rough dates: Archaic about 650 to 480 BC, Classical about 480 to 323 BC, Hellenistic after 323 BC",
+  "shift": "contrapposto: weight on one leg, hips and shoulders slope against each other; the Kritios Boy, about 480 BC, is the earliest known case in Greek art",
+  "paint": "many statues were painted; the paint wore off",
+  "copies": "most famous bronzes are lost, melted for their metal; we know them from Roman marble copies",
+  "canon": "the Canon of Polykleitos is lost; its numbers are not known for certain",
+  "ladder": "different aims, not a climb from bad to good; Greek carvers learned from Egypt",
+  "dispute": "the Parthenon sculptures: both claims, told fairly"
+ },
+ "can": {
+  "style": {
+   "claim": "recognize",
+   "does": "places a described figure in one of three styles"
+  },
+  "know": {
+   "claim": "explain",
+   "does": "says what a find or a text allows; finds the weak step in a claim"
+  },
+  "pose": {
+   "claim": "transfer",
+   "does": "shows the shift of weight in a stick figure"
+  },
+  "sides": {
+   "claim": "produce",
+   "does": "speaks for one side of a real dispute and states the other side fairly"
+  }
+ },
+ "errors": {
+  "arch": {
+   "looks": "chooses the earlier, upright style",
+   "suggests": "may take every calm figure for early",
+   "next": "ask: do both legs carry the same weight?"
+  },
+  "clas": {
+   "looks": "chooses the balanced style",
+   "suggests": "may take every fine figure for this one",
+   "next": "look for one relaxed leg and a quiet face"
+  },
+  "hell": {
+   "looks": "chooses the later, stirred style",
+   "suggests": "may take every movement for this one",
+   "next": "look for strong feeling, twisting or an unusual subject"
+  },
+  "white": {
+   "looks": "takes the bare marble for the original look",
+   "suggests": "the statues in museums are bare",
+   "next": "ask what sun, rain and cleaning have done"
+  },
+  "copy": {
+   "looks": "mixes up the lost original and the copy",
+   "suggests": "the label often names only the first artist",
+   "next": "ask: which of the two can we touch today?"
+  },
+  "sure": {
+   "looks": "claims more than the sources say",
+   "suggests": "may fill a gap with a good story",
+   "next": "ask who wrote it down, and when"
+  },
+  "ladder": {
+   "looks": "reads the change as a climb from bad to good",
+   "suggests": "may judge by how lifelike it is",
+   "next": "ask what each figure was made for"
+  },
+  "side": {
+   "looks": "puts a claim into the wrong mouth",
+   "suggests": "may listen only to the side they like",
+   "next": "say the claim of each side aloud first"
+  }
+ },
+ "tasks": [
+  {
+   "id": "three-ways-to-stand",
+   "can": "style",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "stand",
+    "groups": {
+     "a": "upright and even (Archaic)",
+     "c": "balanced and calm (Classical)",
+     "h": "stirred and particular (Hellenistic)"
+    },
+    "items": [
+     {
+      "t": "A young man stands straight, one foot forward, the weight on both feet.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Both arms hang down close to the sides, with closed hands.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A small fixed smile, though the statue marks a grave.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Hair falls in even beads, the same on the left and on the right.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A girl in a long painted dress stands facing you and holds out a gift.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "Knees and muscles are marked by neat grooves.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Seen from the side the figure is as flat and clear as from the front.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "Two brothers look like twins: same step, same wigs of beads, same smile.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The pose reminds you strongly of Egyptian statues.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The left half could be folded onto the right half and would nearly fit.",
+      "g": "a",
+      "e": {
+       "c": "clas",
+       "h": "hell"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "One leg carries the body, the other is relaxed, and the hips tilt.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "The hip drops on one side and the shoulder drops on the other.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "An athlete ties a ribbon round his head after a win, with a quiet face.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "A discus thrower is caught at the top of his swing; his face shows no effort.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Riders in a procession look alike: young, calm, without a wrinkle.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Every part is measured against the others: finger to hand, hand to arm.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A goddess leans on her spear, her head bowed in thought.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A spear bearer seems about to take his next step.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A father shakes hands with his daughter on a gravestone; nobody weeps aloud.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "Two bronze warriors stand at ease, the weight on one leg, heads turned.",
+      "g": "c",
+      "e": {
+       "a": "arch",
+       "h": "hell"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A wounded fighter sinks down and holds himself up on one arm.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "A father and his sons struggle with snakes, mouths open.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "An old woman carries a heavy basket to market, bent and tired.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A small boy wrestles with a goose.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A boy rider leans over a galloping horse, his brow creased.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Wind presses the dress of a winged goddess against her as she lands on a ship.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "A boxer sits after the fight with a broken nose and scars.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The figure turns so much that you must walk round it to understand it.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A ruler's portrait has a double chin and tired eyes.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "An old woman, drunk, sits on the ground and hugs her wine jar.",
+      "g": "h",
+      "e": {
+       "a": "arch",
+       "c": "clas"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "what-do-we-really-know",
+   "can": "know",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "know",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Grains of red and blue were found in the folds of a marble dress.",
+      "a": "The dress had been painted in at least two colors.",
+      "no": {
+       "Marble has red and blue veins by nature.": "white",
+       "A visitor has spilled some paint on it.": "white"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "For centuries people admired Greek statues as pure white.",
+      "a": "Rain and soil had slowly worn the paint off.",
+      "no": {
+       "The Greeks washed the paint off before each feast day.": "white",
+       "Only the finest marble was left unpainted.": "white"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Bronze can be melted and used again.",
+      "a": "why few Greek bronzes are left",
+      "no": {
+       "why the Greeks preferred to work in marble": "sure",
+       "why bronze statues are always hollow": "sure"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The Spear Bearer of Polykleitos was a bronze. In the museum stands a marble figure, made in Roman times.",
+      "a": "a later copy in another material",
+      "no": {
+       "the statue that Polykleitos made himself": "copy",
+       "a Roman work that has no Greek model": "copy"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The marble copy has a tree stump beside its leg. The bronze probably had none.",
+      "a": "Marble breaks more easily at thin legs.",
+      "no": {
+       "The Romans loved trees and forests.": "sure",
+       "The Greek artist had forgotten the stump.": "copy"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Polykleitos wrote a book about proportions, the Canon. It is lost. Later writers mention it.",
+      "a": "We know its aim but not its numbers.",
+      "no": {
+       "It says that the head is one seventh of the body.": "sure",
+       "He never wrote any such book.": "sure"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Galen, a doctor, wrote about the Canon some 600 years after Polykleitos.",
+      "a": "How did he know about it?",
+      "no": {
+       "Was he a good doctor?": "sure",
+       "Did he prefer marble or bronze himself?": "sure"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“Archaic statues are stiff because the carvers had no talent.”",
+      "a": "Hair and dress are carved with great skill.",
+      "no": {
+       "They are older than the others.": "ladder",
+       "Stone is harder to carve than wood or clay is.": "ladder"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "A figure of 530 BC and one of 440 BC stand side by side.",
+      "a": "Their aims differ, so better and worse do not fit.",
+      "no": {
+       "The later one is better, because it is later and more lifelike.": "ladder",
+       "The earlier one is a failed try at the later one.": "ladder"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Vase A: black figures on red clay, lines scratched in. Vase B: red figures on a black ground, lines painted with a brush.",
+      "a": "B, since a brush can bend and swell",
+      "no": {
+       "A, since scratches are always older": "ladder",
+       "neither, since clay is too soft": "sure"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "On a vase stands: “Exekias made me.”",
+      "a": "Somebody wanted this name on the vase.",
+      "no": {
+       "Exekias dug the clay with his own hands.": "sure",
+       "The vase was a gift to Exekias.": "sure"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Black and red on one Greek vase come from the same clay. The potter let air in, shut it out, and let it in again.",
+      "a": "the fire and the air that was let in",
+      "no": {
+       "two different paints that were bought from a shop": "sure",
+       "the sun that bleached one side": "sure"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Around 1801 to 1812, men of the British Lord Elgin took about half of the sculptures left on the Parthenon.",
+      "a": "They belong with the temple and its city.",
+      "no": {
+       "They were saved from certain ruin.": "side",
+       "More visitors see them in London.": "side"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The British Museum keeps Parthenon sculptures.",
+      "a": "Elgin had a permit at the time.",
+      "no": {
+       "A foreign ruler could not give them away.": "side",
+       "They should be seen near the temple.": "side"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "In the Acropolis Museum in Athens, white plaster casts stand between brown old stones.",
+      "a": "which pieces are elsewhere",
+      "no": {
+       "which pieces the Romans carved": "copy",
+       "how white the temple once was": "white"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Both sides in the Parthenon dispute say: “We protect the sculptures.”",
+      "a": "the record of damage in both places",
+      "no": {
+       "which country you like better": "side",
+       "which side says it more loudly": "side"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "“The Greeks believed that a beautiful body shows a good person.”",
+      "a": "Which Greeks, and where is it written?",
+      "no": {
+       "Is that not true today as well?": "sure",
+       "Were the Greeks all beautiful?": "sure"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A kouros holds the pose of Egyptian statues, but stands free, without a pillar at its back.",
+      "a": "It learned from Egypt and changed the model.",
+      "no": {
+       "It was copied without a single change.": "sure",
+       "It has nothing to do with Egypt.": "sure"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A temple column swells a little in the middle.",
+      "a": "Without the swelling it looks thinner in the middle.",
+      "no": {
+       "The builders loved curved things.": "sure",
+       "The weight of the roof has slowly pressed the column out.": "sure"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "In a textbook the chapter on Greece follows the chapter on Egypt.",
+      "a": "that Egyptian art stopped when Greek art began",
+      "no": {
+       "that Egypt and Greece were in contact": "ladder",
+       "that some Egyptian art is older": "ladder"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Many Greek statues show gods and winners of games.",
+      "a": "most people who lived there",
+      "no": {
+       "everybody who could ride a horse": "sure",
+       "all people who believed in gods": "sure"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "In a city many of the workers in stone were enslaved or foreign.",
+      "a": "who we should thank for the temples",
+      "no": {
+       "how old the temples are": "ladder",
+       "which god each temple belonged to": "sure"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A young woman's statue carries the words: “I shall always be called maiden, for the gods gave me this name instead of marriage.”",
+      "a": "her grave",
+      "no": {
+       "her wedding": "sure",
+       "her shop": "sure"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A label says: “Laocoön, marble, date disputed.”",
+      "a": "Scholars have reasons for different dates.",
+      "no": {
+       "Nobody has tried to find the date.": "sure",
+       "The statue is a modern fake.": "copy"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "A statue has lost its arms. A restorer of 1800 added new ones.",
+      "a": "say which parts are new",
+      "no": {
+       "hide the change from visitors": "copy",
+       "paint the whole statue white": "white"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Somebody calls the calm face of a wounded Classical figure “unrealistic”.",
+      "a": "The calm may be the message.",
+      "no": {
+       "The artist had never seen pain.": "ladder",
+       "Faces were too hard to carve.": "ladder"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A figure stands with its weight on one leg.",
+      "a": "the slope of the hips",
+      "no": {
+       "the length of the hair": "sure",
+       "the size of the feet": "sure"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "In a figure the left hip is higher. It stands in balance and at ease.",
+      "a": "the left leg",
+      "no": {
+       "the right leg": "sure",
+       "both legs equally": "sure"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A head is 24 cm high. In one system the whole figure is 7 heads high, in another 8.",
+      "a": "24 cm",
+      "no": {
+       "1 cm": "sure",
+       "192 cm": "sure"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "“Idealism means: they made up bodies that cannot exist.”",
+      "a": "They chose and evened out what they saw.",
+      "no": {
+       "They drew exact portraits of their friends.": "sure",
+       "They had no models and worked from dreams.": "sure"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "two-lines-and-a-stick",
+   "can": "pose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "p": "somebody who waits for a bus",
+      "q": "which leg is free, and what do the arms do?"
+     },
+     {
+      "p": "a singer before the first note",
+      "q": "where does the head go to keep the balance?"
+     },
+     {
+      "p": "a goalkeeper who watches the ball far away",
+      "q": "how does it change when the ball comes near?"
+     },
+     {
+      "p": "a scarecrow and a person side by side",
+      "q": "which of the two lines stays level in the scarecrow?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "a stick figure with a head, a spine, two arms and two legs, clothed or just sticks: {p}",
+   "ask": "stand up and shift your weight from one leg to the other; feel which hip goes up | draw a first figure with weight on both feet: shoulders and hips are two level lines | draw a second one with weight on one leg: the hips slope up on that side, the shoulders slope the other way | answer: {q} | compare: which figure looks as if it could walk away? | name the first way of standing Archaic and the second contrapposto, and tell somebody why",
+   "watch": [
+    {
+     "see": "both lines slope the same way",
+     "means": "then the figure seems to fall over",
+     "next": "raise the shoulder on the side of the free leg"
+    },
+    {
+     "see": "the head hangs over the free foot",
+     "means": "the head usually stays over the carrying foot",
+     "next": "drop a line from the chin to the ground"
+    },
+    {
+     "see": "likes the even figure better",
+     "means": "it has its own strength: it looks lasting",
+     "next": "say where you would want such a figure"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "the-stones-of-the-parthenon",
+   "can": "sides",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a speaker for the Greek government",
+      "x": "the 1801 paper was not a clear permit; the temple stands in Athens; a new museum waits beside it"
+     },
+     {
+      "r": "a speaker for the British Museum",
+      "x": "Parliament looked into it in 1816 and found the purchase lawful; the pieces were cared for; many people see them beside works from the whole world"
+     },
+     {
+      "r": "a visitor who lives far from both cities",
+      "x": "what can be lent, copied or scanned, and what does a copy lack?"
+     },
+     {
+      "r": "a judge who must not decide who is right, only list what is still unclear",
+      "x": "what did the paper of 1801 say? who had the right to give it? which law counts, that of then or of now?"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the case: between 1801 and 1812 the men of Lord Elgin took about half of the sculptures that were left on the Parthenon; Athens was then ruled by the Ottoman Empire; Britain bought them in 1816; Greece asks for them back; you speak as {r}",
+   "ask": "list your three best points; these help: {x} | mark each point: a fact, a rule, or a wish | write the best point of the other side in words it would accept | speak for one minute, to a partner or into the air | last: write one question whose answer could change your mind",
+   "watch": [
+    {
+     "see": "the other side sounds stupid",
+     "means": "then its real point is missing",
+     "next": "rewrite it until it could convince a friend"
+    },
+    {
+     "see": "mixes up law and fairness",
+     "means": "something can be lawful and still seem unfair",
+     "next": "write lawful or fair beside each point"
+    },
+    {
+     "see": "says who is right at the end",
+     "means": "you may have a view",
+     "next": "add what would change it"
+    },
+    {
+     "see": "looks for the newest state of the talks",
+     "means": "good: such things change",
+     "next": "write down the date of what you read"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "who should own the Parthenon sculptures": "a contested question; claims are matched to their speakers, never scored as right",
+  "drawing the human figure": "figure-drawing-fundamentals; here only sticks",
+  "temple orders": "architectural-styles-across-history",
+  "the statues are often unclothed": "said once in the lesson; no task shows or asks for it"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ancient_Greek_sculpture",
+  "https://en.wikipedia.org/wiki/Polykleitos",
+  "https://en.wikipedia.org/wiki/Artistic_canons_of_body_proportions",
+  "https://en.wikipedia.org/wiki/Pottery_of_ancient_Greece",
+  "https://en.wikipedia.org/wiki/Elgin_Marbles",
+  "https://smarthistory.org/riace-warriors/ (search summary only)",
+  "https://en.wikipedia.org/wiki/Old_Drunkard (search summary only)",
+  "from memory, please check: tree stump as support in marble copies; boy with goose, old market woman, seated boxer, drunken old figure, discus thrower, leaning Athena, father and daughter on gravestones; words of Phrasikleia; swelling of columns; accounts of Athens naming citizens, foreigners and enslaved people; Exekias made me; restored arms of about 1800"
+ ],
+ "lines": {
+  "stand": "which of the three ways of making figures fits the description best?",
+  "stand.a": "Front view, weight on both feet, a pattern of clear forms.",
+  "stand.c": "One leg carries, the body answers, the face stays quiet.",
+  "stand.h": "Strong feeling, twisting or a subject that is not ideal.",
+  "stand.w1": "With even weight the hips stay level, although one foot is in front.",
+  "stand.w2": "The figure keeps the shape of the block of stone.",
+  "stand.w3": "This smile belongs to the style and says nothing about the mood.",
+  "stand.w4": "Pattern counts more than the fall of real hair.",
+  "stand.w5": "Front view, still, clothed: a kore, made as a gift or for a grave.",
+  "stand.w6": "The body is drawn onto the stone as a pattern.",
+  "stand.w7": "It was planned from four sides of the block.",
+  "stand.w8": "One type served for many people.",
+  "stand.w9": "Greek carvers knew them, and the first large figures stand alike.",
+  "stand.w10": "Even weight makes both halves alike.",
+  "stand.w11": "This is contrapposto, the shift of weight onto one leg.",
+  "stand.w12": "The two slopes answer each other, so the body rests.",
+  "stand.w13": "A calm moment and an ideal body, not a portrait.",
+  "stand.w14": "There is movement, but it is held in balance and the face stays calm.",
+  "stand.w15": "They show an ideal of citizens, not single persons.",
+  "stand.w16": "Polykleitos looked for beauty in such ratios.",
+  "stand.w17": "Quiet and weight on one leg go together here.",
+  "stand.w18": "The free leg trails behind, and the body stays at ease.",
+  "stand.w19": "Grief is shown by quiet gestures.",
+  "stand.w20": "One leg carries and the other rests, so hips and shoulders tilt.",
+  "stand.w21": "Pain and defeat are the subject.",
+  "stand.w22": "Twisting bodies and open mouths show terror.",
+  "stand.w23": "Age and hard work replace the ideal body.",
+  "stand.w24": "A child at play is neither hero nor god. The subject is homely and funny.",
+  "stand.w25": "Speed and strain fill the whole group.",
+  "stand.w26": "The cloth itself is in uproar.",
+  "stand.w27": "It shows what the sport has cost him.",
+  "stand.w28": "No single front view is enough.",
+  "stand.w29": "It shows this one person, not an ideal.",
+  "stand.w30": "The subject is far from ideal on purpose.",
+  "know.i1": "What follows?",
+  "know.i1.why": "Color survives where rain and cleaning did not reach. Many Greek statues were painted.",
+  "know.i2": "How did this mistake come about?",
+  "know.i2.why": "People loved what they found: bare stone. Newer finds of color corrected the picture.",
+  "know.i3": "What does this explain?",
+  "know.i3.why": "Bronze was the most honored material, and its metal kept its price.",
+  "know.i4": "What do you see?",
+  "know.i4.why": "The original is lost. The marble tells us much, but not everything.",
+  "know.i5": "Why was it added?",
+  "know.i5.why": "Stone needs a support where metal can stand alone. So the stump hints at a copy.",
+  "know.i6": "Which sentence is honest?",
+  "know.i6.why": "Later writers say that the parts should fit one another. The exact numbers are guesses.",
+  "know.i7": "What should you ask about his report?",
+  "know.i7.why": "He is a late witness. He may have had the book, or only heard of it.",
+  "know.i8": "Which fact speaks most against it?",
+  "know.i8.why": "The hand could do much. So the upright pose was wanted.",
+  "know.i9": "What may you say?",
+  "know.i9.why": "A marker on a grave and an ideal athlete have different jobs.",
+  "know.i10": "Which way makes it easier to draw bodies that turn?",
+  "know.i10.why": "Red-figure painting began about 520 BC. A scratched line can be fine too, but a brush line can grow thick and thin.",
+  "know.i11": "What does the sentence tell us for certain?",
+  "know.i11.why": "Some names belong to potters, some to painters. The word made alone does not explain who did what.",
+  "know.i12": "What made the difference?",
+  "know.i12.why": "The fine clay on the figures stayed black, and the rest turned red again.",
+  "know.i13": "Which claim is made by the Greek side?",
+  "know.i13.why": "Greece says that they were taken without a valid right and form one whole with the building.",
+  "know.i14": "Which claim is made in defense of the museum?",
+  "know.i14.why": "The museum says that he acted lawfully. The original of the permit has not been found, and scholars differ about what it allowed.",
+  "know.i15": "What do the casts show?",
+  "know.i15.why": "The gaps are filled with copies, so that visitors see what is missing.",
+  "know.i16": "What helps you to judge this one claim?",
+  "know.i16.why": "A claim about care can be checked. Who owns them is another question.",
+  "know.i17": "What should you ask first?",
+  "know.i17.why": "A people does not think with one head. Some writers said so, others mocked it.",
+  "know.i18": "Which sentence is fair to both?",
+  "know.i18.why": "Both facts count: the likeness and the difference.",
+  "know.i19": "Which explanation can be tested?",
+  "know.i19.why": "You can draw both columns and compare. A love of curves cannot be measured.",
+  "know.i20": "Which false idea may this give?",
+  "know.i20.why": "The two lived side by side for centuries. A book can only tell one after the other.",
+  "know.i21": "What do they leave out?",
+  "know.i21.why": "Farmers, enslaved people and most women seldom got a statue. Statues show what was honored.",
+  "know.i22": "What does this change?",
+  "know.i22.why": "Accounts from Athens name citizens, foreigners and enslaved people on the same work.",
+  "know.i23": "What was it probably for?",
+  "know.i23.why": "Instead of marriage: she died before it. The statue speaks for her.",
+  "know.i24": "What does “disputed” tell you?",
+  "know.i24.why": "Disputed is an honest word. It means that good arguments point in more than one direction.",
+  "know.i25": "What should the museum do at least?",
+  "know.i25.why": "Otherwise you admire the idea of 1800 as if it were Greek.",
+  "know.i26": "What is a good reply?",
+  "know.i26.why": "A quiet face shows control. Others later chose open mouths.",
+  "know.i27": "Which line in a drawing shows this first?",
+  "know.i27.why": "The side of the carrying leg is pushed up, so the line tilts.",
+  "know.i28": "Which leg carries the weight?",
+  "know.i28.why": "The leg that carries pushes its hip up.",
+  "know.i29": "How much taller is the second figure?",
+  "know.i29.why": "One head more: 8 × 24 − 7 × 24 = 24.",
+  "know.i30": "What is a better sentence?",
+  "know.i30.why": "The bodies are possible, but too perfect to be one certain person."
+ }
+}

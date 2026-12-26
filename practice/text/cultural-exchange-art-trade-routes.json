@@ -1,0 +1,207 @@
+{
+ "title": "Art on the trade routes",
+ "intro": "You are learning how materials, patterns and ways of making traveled. You also ask who set the terms of the trade.",
+ "errors": {
+  "mixes-material-and-technique": {
+   "means": "You may be mixing up a stuff and a way of working.",
+   "next": "Ask whether you could put it in a sack, which makes it a material."
+  },
+  "mixes-look-and-technique": {
+   "means": "You may be mixing up how a thing looks and how it is made.",
+   "next": "Ask whether you could learn it from a picture alone, which makes it a look."
+  },
+  "mixes-material-and-look": {
+   "means": "You may be taking the picture on a thing for its stuff.",
+   "next": "Ask what came in the ship: the stuff, or the idea for the picture."
+  },
+  "one-way-street": {
+   "means": "Ideas may not flow from just one center to the rest.",
+   "next": "Draw an arrow for each trip, and look for arrows that go back."
+  },
+  "alike-means-copied": {
+   "means": "Two things can look alike without any contact.",
+   "next": "Look for a foreign material, a date or a route."
+  },
+  "forgets-the-terms": {
+   "means": "You may be picturing the trade as a friendly swap.",
+   "next": "Ask who set the price, who had the guns and who was paid."
+  },
+  "goes-beyond-the-find": {
+   "means": "Your answer may say more than the find shows.",
+   "next": "Separate what lies on the table from what is your guess."
+  },
+  "pure-tradition": {
+   "means": "A borrowed thing can still be truly one’s own.",
+   "next": "Ask what the new makers did that nobody had done before."
+  }
+ },
+ "tasks": {
+  "what-traveled": {
+   "title": "What traveled?",
+   "about": "This checks that you can tell a material, a look and a way of making apart."
+  },
+  "what-does-the-find-prove": {
+   "title": "What does it prove?",
+   "about": "This checks that you can say what a find proves and what it does not."
+  },
+  "follow-one-thing": {
+   "title": "Follow one thing",
+   "materials": "paper, two colors, a world map to look at",
+   "setup": "The travels of {o}:\n{s}",
+   "say": "Sketch the lands, with a dot per stop. Draw an arrow per trip: one color for things, one for know-how. Note what was new at each stop. Mark where somebody lost, as by a ban. Is there one center? Tell it in four sentences, then start elsewhere.",
+   "watch": [
+    {
+     "see": "If all your arrows point to Europe:",
+     "means": "That is only the part many books know best.",
+     "next": "Look for a trip that goes elsewhere or comes back."
+    },
+    {
+     "see": "If a stop only says “copied”:",
+     "means": "Something always changes: clay, buyer, pattern or use.",
+     "next": "Ask what a visitor from the last stop would find strange."
+    },
+    {
+     "see": "If your map is not exact:",
+     "means": "It does not need to be.",
+     "next": "Check the order and the direction."
+    },
+    {
+     "see": "If you ask who was first:",
+     "means": "That is a good question with a short answer.",
+     "next": "Ask next what the others added."
+    }
+   ],
+   "values": {
+    "Java in Indonesia: patterns drawn by hand with wax, then dyed; the method is called batik\n1850s, the Netherlands: machines imitate it with resin\nin Java hardly anybody buys it\nfrom the 1880s, ports of West Africa: a great success\nwomen there use the patterns as messages\nlater: prints designed and made in Africa": "Java in Indonesia: patterns drawn by hand with wax, then dyed; the method is called batik\n1850s, the Netherlands: machines imitate it with resin\nIn Java hardly anybody buys it\nFrom the 1880s, ports of West Africa: a great success\nWomen there use the patterns as messages\nLater: prints designed and made in Africa",
+    "India: cotton painted and printed in colors that do not wash out\nfrom about 1600: Portuguese and Dutch ships bring some to Europe\naround 1680: more than a million pieces a year go to England\n1686 and 1720: France and England ban it\n1734: a French officer sends the steps of the work to France\nafter 1759: mills in France print it themselves": "India: cotton painted and printed in colors that do not wash out\nFrom about 1600: Portuguese and Dutch ships bring some to Europe\nAround 1680: more than a million pieces a year go to England\n1686 and 1720: France and England ban it\n1734: a French officer sends the steps of the work to France\nAfter 1759: mills in France print it themselves"
+   }
+  },
+  "a-traveler-at-home": {
+   "title": "A traveler at home",
+   "materials": "one thing at home; paper and pencil; if you like, a museum website",
+   "setup": "Choose {t}.",
+   "say": "Look closely: {a}\nWrite three guesses. Where might the material come from? Where the pattern? Where the way of making?\nA hint: {n}.\nLook up one of the three on a museum or encyclopedia page, and note where you read it. Mark each guess as shown, likely or only a guess.\nThen write one sentence for the thing: “I am from ..., but my pattern ...”",
+   "watch": [
+    {
+     "see": "If you take “made in” for the whole answer:",
+     "means": "That label names the last stop.",
+     "next": "Ask about the pattern and the material separately."
+    },
+    {
+     "see": "If you find nothing:",
+     "means": "Plain things travel too.",
+     "next": "Ask where cotton grows or where clay comes from."
+    },
+    {
+     "see": "If you call a likeness proof:",
+     "means": "A likeness is a guess.",
+     "next": "Look for a date or a route."
+    },
+    {
+     "see": "If your sources disagree:",
+     "means": "That is common.",
+     "next": "Write down both, and who says so."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "what": "What traveled here? Tap one. Then tap the check mark.",
+  "what.stuff": "Something you could put in a sack made the trip.",
+  "what.look": "The idea for the picture or the shape made the trip.",
+  "what.way": "The knowledge of how to do it made the trip.",
+  "what.r1": "Cobalt is the blue mineral itself. It was worth more than gold there.",
+  "what.r2": "The stone, lapis lazuli, was carried all the way.",
+  "what.r3": "Prussian blue is a pigment. Hokusai used it for his Great Wave.",
+  "what.r4": "The metal was bought. The art of casting it was already at home in Benin.",
+  "what.r5": "Only the thread traveled. The weaving was done on the spot.",
+  "what.r6": "It left as raw tusk, so neither look nor skill went with it.",
+  "what.r7": "The dye is a dried stuff called cochineal. It traveled in sacks.",
+  "what.r8": "Here the finished paper is sold. How to make it is another trip.",
+  "what.r9": "A shipload of clay is a material.",
+  "what.r10": "The metal itself changed hands.",
+  "what.r11": "The shells came by sea. The box was planned and made in Korea.",
+  "what.r12": "Clay and hands are local. The grapes came as a picture.",
+  "what.r13": "They knew the dragons from Chinese dishes.",
+  "what.r14": "The painter took over the shape of the clouds and nothing else.",
+  "what.r15": "The ship and the cup shape come from abroad. The carving is Benin work.",
+  "what.r16": "The family sent a drawing, and the painter copied it.",
+  "what.r17": "The curve is an idea for a shape.",
+  "what.r18": "Tools and paper are French. The flowers follow Indian cloth.",
+  "what.r19": "The painter liked the look of the letters and could not read them.",
+  "what.r20": "The pose was copied from an import.",
+  "what.r21": "The foreigners are a new subject. The painter works in the Japanese way.",
+  "what.r22": "The lion is a borrowed figure. Loom and wool are hers.",
+  "what.r23": "A recipe and a skill were passed on.",
+  "what.r24": "The knowledge came with people, and not by their own choice. It happened in the war of the 1590s.",
+  "what.r25": "His letters of 1734 carried the steps of the work, not the cloth.",
+  "what.r26": "Batik, drawing with wax before dyeing, is a method.",
+  "what.r27": "Shiba Kokan learned the process from a book.",
+  "what.r28": "Teachers moved to India and brought their way of working.",
+  "what.r29": "The secret in his hands was what others wanted.",
+  "what.r30": "Oil as a binder changes how one paints.",
+  "what.r31": "Brush, ink and how to handle them were taught and learned.",
+  "what.r32": "Meissen could make it only when the process was known.",
+  "what.r33": "Refugees took a working method with them.",
+  "infer.i1": "What does the wreck prove? Tap one. Then tap the check mark.",
+  "infer.i1.why": "Cargo and ship together show the trade. They say nothing on who invented what.",
+  "infer.i2": "Which of the two in this text came first? Tap one. Then tap the check mark.",
+  "infer.i2.why": "The 9th century comes long before 1300. China made a few blue-and-white dishes in the 9th century too. So the very first is hard to name.",
+  "infer.i3": "Why is “purely Chinese” not quite right for this vase? Tap one. Then tap the check mark.",
+  "infer.i3.why": "It is Chinese work, made with a foreign material and for a wide market.",
+  "infer.i4": "What makes the date sure? Tap one. Then tap the check mark.",
+  "infer.i4.why": "The words were painted on before the glaze was fired. Other vases can be compared with it.",
+  "infer.i5": "Why did Delft make blue-and-white? Tap one. Then tap the check mark.",
+  "infer.i5.why": "Delft did not have the right clay for porcelain. It used common clay under a white tin glaze.",
+  "infer.i6": "What does this turn show? Tap one. Then tap the check mark.",
+  "infer.i6.why": "Each side watched what sold.",
+  "infer.i7": "What do the two cases have in common? Tap one. Then tap the check mark.",
+  "infer.i7.why": "Local clay, local buyers and local flowers changed the model.",
+  "infer.i8": "Is this good proof of contact? Tap one. Then tap the check mark.",
+  "infer.i8.why": "Simple patterns are found again and again. One would need a route, a date or a foreign material.",
+  "infer.i9": "Which find is the best proof of contact? Tap one. Then tap the check mark.",
+  "infer.i9.why": "Porcelain could not be made there. It must have come by ship, perhaps through many hands.",
+  "infer.i10": "What can you not conclude? Tap one. Then tap the check mark.",
+  "infer.i10.why": "The figure shows a long chain of trade. What it meant to its last owner is unknown.",
+  "infer.i11": "What went wrong for the sellers? Tap one. Then tap the check mark.",
+  "infer.i11.why": "It did not even smell right. The cloth found its buyers in West Africa instead.",
+  "infer.i12": "Some call this cloth African. How can they explain it? Tap one. Then tap the check mark.",
+  "infer.i12.why": "Where a thing starts and what it becomes are two questions. Others go by the start.",
+  "infer.i13": "Why did England forbid a flower print? Tap one. Then tap the check mark.",
+  "infer.i13.why": "The Indian prints were better and brighter. That was the trouble.",
+  "infer.i14": "What do the letters from India show? Tap one. Then tap the check mark.",
+  "infer.i14.why": "Later mills in Europe printed such cloth themselves. The dyers had no share in it.",
+  "infer.i15": "Who shaped this object? Tap one. Then tap the check mark.",
+  "infer.i15.why": "The cup shape follows the buyer’s table. The figures follow the style of Benin.",
+  "infer.i16": "What do Namban screens tell us? Tap one. Then tap the check mark.",
+  "infer.i16.why": "For once the Europeans are the odd strangers in the picture.",
+  "infer.i17": "What is missing from this sentence? Tap one. Then tap the check mark.",
+  "infer.i17.why": "Some trade was free. Much of it went under the guns of armed companies.",
+  "infer.i18": "Why does the word “discovered” disturb here? Tap one. Then tap the check mark.",
+  "infer.i18.why": "It was new to Europe only. Traders from East Africa to Indonesia knew it well.",
+  "infer.i19": "What does the pearl on the crown prove? Tap one. Then tap the check mark.",
+  "infer.i19.why": "A material can pass through twenty hands. It does not bring the skill with it.",
+  "infer.i20": "Which order is right? Tap one. Then tap the check mark.",
+  "infer.i20.why": "It took many centuries. Printing and drawing changed wherever it arrived.",
+  "infer.i21": "What does the price tell? Tap one. Then tap the check mark.",
+  "infer.i21.why": "Nobody pays such a price for something that can be left out.",
+  "infer.i22": "Which wish of a buyer do you see here? Tap one. Then tap the check mark.",
+  "infer.i22.why": "The size fits the table of the buyer. The market shaped the pot.",
+  "infer.i23": "Why was the secret so well kept? Tap one. Then tap the check mark.",
+  "infer.i23.why": "Meissen guarded the secret as well. In 1717 a worker sold it to Vienna.",
+  "infer.i24": "What does a map of trade look like? Tap one. Then tap the check mark.",
+  "infer.i24.why": "Every town on it both takes and gives.",
+  "infer.i25": "What is the honest answer? Tap one. Then tap the check mark.",
+  "infer.i25.why": "To say who began is one thing. What each place added is another.",
+  "infer.i26": "What does the lacquer chest show? Tap one. Then tap the check mark.",
+  "infer.i26.why": "Japanese houses had other boxes. The rounded lid was made for export.",
+  "infer.i27": "What makes the story of the guild rules interesting? Tap one. Then tap the check mark.",
+  "infer.i27.why": "A taste that had crossed two oceans was now a local law.",
+  "infer.i28": "Which word is fairer than “influenced by”? Tap one. Then tap the check mark.",
+  "infer.i28.why": "“Influenced by” sounds as if things just happened to them. They made decisions.",
+  "infer.i29": "What is the weak step? Tap one. Then tap the check mark.",
+  "infer.i29.why": "Merchants along the road each carried it a part of the way.",
+  "infer.i30": "Why is a dated shipwreck so useful? Tap one. Then tap the check mark.",
+  "infer.i30.why": "Pots from old rubbish heaps may lie centuries apart. A wreck is one moment."
+ }
+}

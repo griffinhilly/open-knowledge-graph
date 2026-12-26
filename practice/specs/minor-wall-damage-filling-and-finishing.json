@@ -1,0 +1,803 @@
+{
+ "topic": "minor-wall-damage-filling-and-finishing",
+ "learner": "self",
+ "understand": {
+  "shrink": "filler shrinks as it dries, so two thin layers beat one thick one",
+  "flat": "the patch must be level, and its edge must run out thin",
+  "drink": "bare filler drinks paint; primer seals it",
+  "shine": "color and sheen both have to match",
+  "who": "you practice on cardboard and judge with a lamp; a real wall is for a grown-up, after the age of the paint is known"
+ },
+ "can": {
+  "why": {
+   "claim": "recognize",
+   "does": "says why a small patch can still be seen"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the step that will fail in a small repair and gives the reason"
+  },
+  "size": {
+   "claim": "produce",
+   "does": "compares fractions of an inch to judge a hole or a dip"
+  },
+  "test": {
+   "claim": "transfer",
+   "does": "runs a fair test on cardboard and writes the result"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "counts-the-missing-parts": {
+   "looks": "takes the fraction with the fewest parts missing",
+   "suggests": "may forget that the parts differ in size",
+   "next": "compare both with a half"
+  },
+  "bigger-bottom-is-bigger": {
+   "looks": "takes the fraction with the bigger bottom number",
+   "suggests": "may think that more parts means more",
+   "next": "cut one strip into 8 and one into 16 and look at a single part"
+  },
+  "looks-at-one-number": {
+   "looks": "looks at only one of the two numbers",
+   "suggests": "may read a fraction as two separate numbers",
+   "next": "ask of each fraction: is it more or less than a half?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "why-can-you-see-it",
+   "can": "why",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "see",
+    "groups": {
+     "n": "it is not level",
+     "r": "bare filler drank the paint",
+     "m": "color or shine does not match"
+    },
+    "items": [
+     {
+      "t": "The paint is even, neither dull nor shiny. In low evening light a tiny hollow throws a shadow.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "Your finger feels a small bump with your eyes shut.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A ring like the rim of a coin stands out.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "Two lines run across the patch where the knife went.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A hair-thin crack goes around the filled spot.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The middle has sunk since yesterday.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "A crumb was dragged through the wet filler and left a groove.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The torn paper around the hole curls up under the paint.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "From the side the spot looks like a flat hill.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "The patch shows the weave of the sponge as little dents.",
+      "g": "n",
+      "e": {
+       "r": "mixes-up-near-ones",
+       "m": "goes-by-the-look"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The new paint came from the very can used for the whole wall today, but the spot is dull.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "Wet paint vanished into the spot within seconds.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "After the second coat the dull spot is smaller but still there.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Ten filled holes look like ten dull freckles on a satin wall, painted all over from one can.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The painter says: “I forgot to seal the filler.”",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A level spot, the same can on wall and patch, and still a flat, chalky look.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "On the left patch primer was used, on the right one none. Only the right one is dull.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The spot looks fine when wet and goes dull as it dries.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "One coat covered the wall, but over the filler you can still see white.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The whole wall was rolled in one go. Only the filled dents look like dry chalk.",
+      "g": "r",
+      "e": {
+       "n": "mixes-up-near-ones",
+       "m": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A patch in glossy paint shines on a dull wall.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "The leftover can says eggshell. The wall is satin.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "A new can of “ivory” from another brand looks pinker.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "The wall has faded for eight years, and the spot looks fresh and dark.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "Behind the picture the wall is brighter. The spot there was painted with a sample of the faded part.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "By day the spot is invisible. Under the lamp it looks green.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The wall was painted with number 214, the patch with number 241. The spot is a little greener.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "The can was not stirred. The spot is paler, and it was primed.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "The primed spot got one coat, the wall has two. The spot is lighter, though not dull.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Smoke has yellowed the wall. The spot is clean and white.",
+      "g": "m",
+      "e": {
+       "n": "goes-by-the-look",
+       "r": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "small-repair-check",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "fill",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A nail hole was filled level on Monday. On Tuesday there is a dip.",
+      "a": "A second thin layer",
+      "no": {
+       "Rub down the wall around it": "more-is-better",
+       "Paint it four times": "treats-the-sign"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A grown-up wants to smooth filler. The home was built in 1971.",
+      "a": "Is there lead in the paint?",
+      "no": {
+       "Which paper is the finest?": "jumps-to-the-end",
+       "Will the dust stain the rug?": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Two dry patches. One was smoothed with a damp sponge, one with sandpaper.",
+      "a": "Dust in the air",
+      "no": {
+       "Water in the wall": "goes-by-the-look",
+       "A second layer of filler": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“I press all the filler in at once and save an hour.”",
+      "a": "A crack or a hollow",
+      "no": {
+       "A harder wall than before": "more-is-better",
+       "A patch that is dry sooner": "old-rule"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The hole is beside an outlet. A cousin comes with a wet knife.",
+      "a": "Stop: no wet tool there",
+      "no": {
+       "Use a longer knife": "stays-in-danger",
+       "Fill the outlet's edge too": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "A tube says: “for holes up to 1/2 inch”. The hole is 3/8 inch wide.",
+      "a": "Yes, 3/8 is less than 1/2",
+      "no": {
+       "No, 8 is more than 2": "wrong-number",
+       "No, 3 is more than 1, so it is too wide": "wrong-number"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The hole is 3/4 inch wide. The tube says up to 1/2 inch.",
+      "a": "It needs another way of repair",
+      "no": {
+       "It fits, 3/4 is close enough": "goes-by-the-look",
+       "It fits if you use two tubes": "more-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Patch and wall have the same color, but you see the patch from the side.",
+      "a": "The shine",
+      "no": {
+       "The price of both cans": "goes-by-price",
+       "The date on the cans": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Someone looks at the patch at noon, with sun straight at the wall.",
+      "a": "No shadows show the bumps",
+      "no": {
+       "The sun bleaches filler": "does-not-know-it-yet",
+       "Noon light is too yellow": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A plastic anchor still sits in the wall. Filler goes over it.",
+      "a": "A bump that comes back",
+      "no": {
+       "A stronger wall": "more-is-better",
+       "A darker patch": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The primer can says: “Not needed over filler if you use our paint.”",
+      "a": "Two patches, one with primer",
+      "no": {
+       "Trust it, the can is new": "old-rule",
+       "Ask how many cans were sold": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Dry powder filler has to be mixed. You are alone.",
+      "a": "Leave it for a grown-up",
+      "no": {
+       "Mix it by the open window": "stays-in-danger",
+       "Mix it very fast": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Dip A is 1/16 inch deep, dip B is 1/8 inch.",
+      "a": "B, an eighth is more",
+      "no": {
+       "A, sixteen is more than eight": "wrong-number",
+       "Both are the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "A test: patch A one layer, patch B two layers. A was also dried in the sun.",
+      "a": "Two things differ",
+      "no": {
+       "Patch B has more filler in it": "goes-by-the-look",
+       "Both are on cardboard": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "“The primer took ten minutes. I could have saved that.”",
+      "a": "A dull spot",
+      "no": {
+       "The second layer of filler": "mixes-up-near-ones",
+       "The washing of the wall": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A filled hole near a pipe is damp again every morning.",
+      "a": "This is about water, not filler",
+      "no": {
+       "The filler is a slow kind that needs a week": "jumps-to-the-end",
+       "The hole wants more filler": "more-is-better"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The wall has the old bumpy coating. One nail hole is in it.",
+      "a": "The coating may hold asbestos",
+      "no": {
+       "The bumps would look uneven": "goes-by-the-look",
+       "The nail may still be hot": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A thin edge, a level middle, primer, the right paint. The patch still shows as a smooth place on a dotted wall.",
+      "a": "The roller's pattern",
+      "no": {
+       "A third layer of filler": "more-is-better",
+       "A darker color": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "You rent. You find six nail holes when moving out.",
+      "a": "Read the lease, ask the landlord",
+      "no": {
+       "Fill them with toothpaste": "old-rule",
+       "Hang a calendar over them": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Filler A dries in 1 hour, filler B in 24. The shelf goes up tonight.",
+      "a": "No, it depends on the job",
+      "no": {
+       "Yes, fast is always better": "old-rule",
+       "Yes, slow filler never gets hard": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Someone paints one spot in the middle of a wall that has faded.",
+      "a": "Paint from corner to corner",
+      "no": {
+       "Paint a smaller spot": "goes-by-the-look",
+       "Paint the spot darker": "more-is-better"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The patch looks good. The dust lies on the floor. A baby crawls there.",
+      "a": "Wipe it up damp",
+      "no": {
+       "Sweep it with a dry broom": "stays-in-danger",
+       "Leave it until Sunday": "waits-too-long"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "“Small hole, small job.” The filler is new, the wall is from 1950.",
+      "a": "The old paint around the hole",
+      "no": {
+       "The new filler in the hole": "mixes-up-near-ones",
+       "The walk to the store": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Report: “Patch invisible.” The photo was taken with a flash from the front.",
+      "a": "A photo with light from the side",
+      "no": {
+       "A photo with a stronger flash": "more-is-better",
+       "A photo of another wall to compare it with": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "which-is-larger",
+   "can": "size",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "fracMore",
+   "items": 8,
+   "params": {
+    "kinds": [
+     "half",
+     "half",
+     "bottom"
+    ],
+    "max": 16
+   }
+  },
+  {
+   "id": "patch-test",
+   "can": "test",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "q": "does a second layer help?",
+      "a": "fill the dent once, to the top",
+      "b": "fill it halfway, let it dry, fill it again",
+      "k": "A may sink in the middle or crack; B may stay closer to level"
+     },
+     {
+      "q": "does a thin edge hide a patch?",
+      "a": "fill the dent and leave a steep edge",
+      "b": "fill it and spread the edge two fingers wide",
+      "k": "A shows a shadow line in light from the side; B fades out"
+     },
+     {
+      "q": "does the light change what you see?",
+      "a": "look at a filled dent with the flashlight in front",
+      "b": "look at the same dent with the flashlight low at the side",
+      "k": "From the side small ridges throw shadows. For this question both looks go to one dent"
+     },
+     {
+      "q": "does the dent have to be filled above the top?",
+      "a": "fill it exactly level",
+      "b": "fill it a little higher, and smooth it with a damp cloth when dry",
+      "k": "A may dry to a dip; B can be brought down to level"
+     }
+    ]
+   },
+   "materials": "thick cardboard with two equal dents pressed in with the end of a pencil; a paste of 2 spoons of cornstarch and 1 spoon of white school glue; an old plastic card; a flashlight",
+   "setup": "your question: {q} | way A: {a} | way B: {b}",
+   "ask": "write down what you expect | do both and let them dry until the next day | shut your eyes and feel, then look with the flashlight low at the side | write three lines: what I changed, what I saw, what I would tell a painter | compare: {k}",
+   "watch": [
+    {
+     "see": "If both patches look the same",
+     "means": "The dents may be too shallow.",
+     "next": "Press deeper dents and try again."
+    },
+    {
+     "see": "If the paste still feels cool",
+     "means": "It is damp inside.",
+     "next": "Give it another day before you judge."
+    },
+    {
+     "see": "If the cardboard has bent",
+     "means": "The water in the paste did that.",
+     "next": "Put a book beside it, not on it, and use thicker card."
+    },
+    {
+     "see": "If you would do the same at home",
+     "means": "A real wall may have old paint.",
+     "next": "Ask a grown-up when it was painted; the work on it is theirs."
+    }
+   ],
+   "safety": "cardboard and paste only, no real filler and no wall | the paste is not for eating; wash hands and table | use a flashlight, since a hot lamp can set paper on fire | Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up."
+  }
+ ],
+ "left_out": {
+  "holes over about half an inch": "drywall-patch-and-finish-techniques",
+  "tape on long seams": "drywall-repair-taping",
+  "what caused the mark": "interior-finish-damage-types-and-assessment"
+ },
+ "lines": {
+  "see": "A mended nail hole can still be seen. What is the reason?",
+  "see.n": "the shape of the surface gives it away",
+  "see.r": "no primer went on, so the paint dried dull there",
+  "see.m": "the paint on the patch is another one",
+  "see.w1": "the filler shrank, and no second layer was added",
+  "see.w2": "too much filler was left standing",
+  "see.w3": "the edge was not spread thin",
+  "see.w4": "ridges were not smoothed",
+  "see.w5": "a thick plug shrank away from the wall",
+  "see.w6": "water left the filler, and it got smaller",
+  "see.w7": "the groove needs another thin layer",
+  "see.w8": "loose edges lift the filler",
+  "see.w9": "the filler ends too steeply",
+  "see.w10": "the sponge was too wet and rubbed too hard",
+  "see.w11": "the wall was sealed, and the filler was not",
+  "see.w12": "dry filler is thirsty",
+  "see.w13": "the first coat did the work of a primer, only badly",
+  "see.w14": "every bare patch drank its share",
+  "see.w15": "sealing is the job of the primer",
+  "see.w16": "the filler took the binder out of the paint",
+  "see.w17": "the only difference is the primer",
+  "see.w18": "the liquid is sucked into the filler",
+  "see.w19": "the thirsty place leaves too little paint on top",
+  "see.w20": "same paint, same day, another base below",
+  "see.w21": "the sheen is different",
+  "see.w22": "two kinds of sheen meet",
+  "see.w23": "the same name does not mean the same color",
+  "see.w24": "the wall changed, the paint in the can did not",
+  "see.w25": "the sample came from the wrong place",
+  "see.w26": "two mixtures can match in one light and not in another",
+  "see.w27": "another number is another color",
+  "see.w28": "the pigment lay on the bottom",
+  "see.w29": "fewer coats give a weaker color",
+  "see.w30": "the wall has a film on it that the new paint lacks",
+  "fill.i1": "What now?",
+  "fill.i1.why": "filler gets smaller as it dries; the second layer fills what is missing",
+  "fill.i2": "What is the first question?",
+  "fill.i2.why": "sandpaper takes off old paint around the hole too",
+  "fill.i3": "What did the sponge avoid?",
+  "fill.i3.why": "drywall filler dust can hold silica",
+  "fill.i4": "What will the hour bring?",
+  "fill.i4.why": "the outside dries first, and the thick middle shrinks later",
+  "fill.i5": "What do you say?",
+  "fill.i5.why": "water and metal do not belong near live parts",
+  "fill.i6": "Does the tube fit?",
+  "fill.i6.why": "1/2 is the same as 4/8, and 3/8 is less than that",
+  "fill.i7": "What follows?",
+  "fill.i7.why": "3/4 is more than 2/4, which is the same as 1/2",
+  "fill.i8": "What do you compare next?",
+  "fill.i8.why": "a flat spot on a satin wall sends the light back in another way",
+  "fill.i9": "Why is that a weak test?",
+  "fill.i9.why": "light from the side makes shadows",
+  "fill.i10": "What will you see later?",
+  "fill.i10.why": "the anchor's rim stands out; a grown-up deals with it first",
+  "fill.i11": "What is the honest test?",
+  "fill.i11.why": "a side-by-side test shows whether it holds for this wall",
+  "fill.i12": "What do you do?",
+  "fill.i12.why": "the powder is dust that should not be breathed in",
+  "fill.i13": "Which one is deeper?",
+  "fill.i13.why": "the more parts an inch is cut into, the smaller each part",
+  "fill.i14": "What is unfair?",
+  "fill.i14.why": "sun and number of layers changed together",
+  "fill.i15": "What did it save?",
+  "fill.i15.why": "the spot would have drunk the paint",
+  "fill.i16": "What does that say?",
+  "fill.i16.why": "find the water first",
+  "fill.i17": "Why does nobody smooth it?",
+  "fill.i17.why": "no scraping and no sanding there; a trained person tests",
+  "fill.i18": "What is missing?",
+  "fill.i18.why": "rolled paint has tiny dots, brushed paint has not",
+  "fill.i19": "What is wise first?",
+  "fill.i19.why": "many leases say who mends and how",
+  "fill.i20": "Is A always better?",
+  "fill.i20.why": "small holes like A; wide, thin layers give more time with B",
+  "fill.i21": "How would it show less?",
+  "fill.i21.why": "a change at a corner is hard to see",
+  "fill.i22": "What is the next step for the grown-up?",
+  "fill.i22.why": "dry sweeping throws dust into the air again",
+  "fill.i23": "Which half of the job is not small?",
+  "fill.i23.why": "a test for lead comes before scraping and sanding",
+  "fill.i24": "What do you ask for?",
+  "fill.i24.why": "a flash from the front wipes out all shadows"
+ },
+ "sources": [
+  "https://dap.com/resources-support/how-to-s-tips/wall-repair/spackling-101 (opened by an earlier batch: thin layers, let each dry, prime)",
+  "https://archive.cdc.gov/www_cdc_gov/niosh/docs/99-113/ (opened: dust, silica, irritation)",
+  "practice/SAFETY-FACTS.md: old paint, possible asbestos",
+  "from memory, please check: the starch and glue paste shrinks enough to show a dip; filler up to 1/2 inch is only the figure on a made-up tube"
+ ]
+}

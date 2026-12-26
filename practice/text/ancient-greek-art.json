@@ -1,0 +1,195 @@
+{
+ "title": "Ancient Greek art",
+ "intro": "You are learning three ways Greek artists made figures. You also learn what museum statues can and cannot tell you.",
+ "errors": {
+  "arch": {
+   "means": "You may take every calm figure for an early one.",
+   "next": "Ask: do both legs carry the same weight?"
+  },
+  "clas": {
+   "means": "You may take every fine figure for a Classical one.",
+   "next": "Look for one relaxed leg and a quiet face."
+  },
+  "hell": {
+   "means": "You may take every movement for this later style.",
+   "next": "Look for strong feeling, twisting or an unusual subject."
+  },
+  "white": {
+   "means": "You may take bare marble for the original look.",
+   "next": "Ask what sun, rain and cleaning have done."
+  },
+  "copy": {
+   "means": "You may be mixing up the lost original and the copy.",
+   "next": "Ask: which of the two can we touch today?"
+  },
+  "sure": {
+   "means": "You may be claiming more than the sources say.",
+   "next": "Ask who wrote it down, and when."
+  },
+  "ladder": {
+   "means": "You may be reading the change as a climb from bad to good.",
+   "next": "Ask what each figure was made for."
+  },
+  "side": {
+   "means": "You may have put a claim into the wrong mouth.",
+   "next": "Say the claim of each side aloud first."
+  }
+ },
+ "tasks": {
+  "three-ways-to-stand": {
+   "title": "Three ways to stand",
+   "about": "This checks that you can tell the three ways of making figures apart."
+  },
+  "what-do-we-really-know": {
+   "title": "What do we know?",
+   "about": "This checks that you can tell what the sources and finds really allow."
+  },
+  "two-lines-and-a-stick": {
+   "title": "Two lines and a stick",
+   "materials": "Paper and pencil",
+   "setup": "Draw a stick figure with a head, a spine, two arms and two legs:\n{p}",
+   "say": "Stand up and shift your weight from one leg to the other. Feel which hip goes up. Draw a first figure with weight on both feet: shoulders and hips are level lines. Draw a second with weight on one leg. The hips slope up on that side, and the shoulders slope the other way. Answer this: {q}\nWhich figure looks as if it could walk away? Name the first way of standing Archaic and the second contrapposto. Tell somebody why.",
+   "watch": [
+    {
+     "see": "If both lines slope the same way:",
+     "means": "The figure seems to fall over.",
+     "next": "Raise the shoulder on the side of the free leg."
+    },
+    {
+     "see": "If the head hangs over the free foot:",
+     "means": "The head usually stays over the carrying foot.",
+     "next": "Drop a line from the chin to the ground."
+    },
+    {
+     "see": "If you like the even figure better:",
+     "means": "It has its own strength: it looks lasting.",
+     "next": "Say where you would want such a figure."
+    }
+   ]
+  },
+  "the-stones-of-the-parthenon": {
+   "title": "The Parthenon stones",
+   "materials": "Paper and pencil",
+   "setup": "Between 1801 and 1812 the men of Lord Elgin took about half of the sculptures left on the Parthenon.\nThe Ottoman Empire then ruled Athens. Britain bought them in 1816. Greece asks for them back.\nYou speak as {r}.",
+   "say": "List your three best points. These help: {x}\nMark each point: a fact, a rule or a wish. Write the best point of the other side in words it would accept. Speak for one minute, to a partner or into the air. Last, write one question whose answer could change your mind.",
+   "watch": [
+    {
+     "see": "If the other side sounds stupid:",
+     "means": "Its real point is missing.",
+     "next": "Rewrite it until it could convince a friend."
+    },
+    {
+     "see": "If you mix up law and fairness:",
+     "means": "Something can be lawful and still seem unfair.",
+     "next": "Write “lawful” or “fair” beside each point."
+    },
+    {
+     "see": "If you say who is right at the end:",
+     "means": "You may have a view.",
+     "next": "Add what would change it."
+    },
+    {
+     "see": "When you look up the newest state of the talks:",
+     "means": "Such things can change.",
+     "next": "Write down the date of what you read."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "stand": "Which of the three ways of making figures fits the description best? Tap one. Then tap the check mark.",
+  "stand.a": "Front view, weight on both feet, a pattern of clear forms.",
+  "stand.c": "One leg carries, the body answers, the face stays quiet.",
+  "stand.h": "Strong feeling, twisting or a subject that is not ideal.",
+  "stand.w1": "With even weight the hips stay level, although one foot is in front.",
+  "stand.w2": "The figure keeps the shape of the block of stone.",
+  "stand.w3": "This smile belongs to the style and says nothing about the mood.",
+  "stand.w4": "Pattern counts more than the fall of real hair.",
+  "stand.w5": "Front view, still, clothed: a kore, made as a gift or for a grave.",
+  "stand.w6": "The body is drawn onto the stone as a pattern.",
+  "stand.w7": "It was planned from four sides of the block.",
+  "stand.w8": "One type served for many people.",
+  "stand.w9": "Greek carvers knew them, and the first large figures stand alike.",
+  "stand.w10": "Even weight makes both halves alike.",
+  "stand.w11": "This is contrapposto, the shift of weight onto one leg.",
+  "stand.w12": "The two slopes answer each other, so the body rests.",
+  "stand.w13": "A calm moment and an ideal body, not a portrait.",
+  "stand.w14": "There is movement, but it is held in balance and the face stays calm.",
+  "stand.w15": "They show an ideal of citizens, not single persons.",
+  "stand.w16": "Polykleitos looked for beauty in such ratios.",
+  "stand.w17": "Quiet and weight on one leg go together here.",
+  "stand.w18": "The free leg trails behind, and the body stays at ease.",
+  "stand.w19": "Grief is shown by quiet gestures.",
+  "stand.w20": "One leg carries and the other rests, so hips and shoulders tilt.",
+  "stand.w21": "Pain and defeat are the subject.",
+  "stand.w22": "Twisting bodies and open mouths show terror.",
+  "stand.w23": "Age and hard work replace the ideal body.",
+  "stand.w24": "A child at play is neither hero nor god. The subject is homely and funny.",
+  "stand.w25": "Speed and strain fill the whole group.",
+  "stand.w26": "The cloth itself is in uproar.",
+  "stand.w27": "It shows what the sport has cost him.",
+  "stand.w28": "No single front view is enough.",
+  "stand.w29": "It shows this one person, not an ideal.",
+  "stand.w30": "The subject is far from ideal on purpose.",
+  "know.i1": "What follows?",
+  "know.i1.why": "Color survives where rain and cleaning did not reach. Many Greek statues were painted.",
+  "know.i2": "How did this mistake come about?",
+  "know.i2.why": "People loved what they found: bare stone. Newer finds of color corrected the picture.",
+  "know.i3": "What does this explain?",
+  "know.i3.why": "Bronze was the most honored material, and its metal kept its price.",
+  "know.i4": "What do you see?",
+  "know.i4.why": "The original is lost. The marble tells us much, but not everything.",
+  "know.i5": "Why was it added?",
+  "know.i5.why": "Stone needs a support where metal can stand alone. So the stump hints at a copy.",
+  "know.i6": "Which sentence is honest?",
+  "know.i6.why": "Later writers say that the parts should fit one another. The exact numbers are guesses.",
+  "know.i7": "What should you ask about his report?",
+  "know.i7.why": "He is a late witness. He may have had the book, or only heard of it.",
+  "know.i8": "Which fact speaks most against it?",
+  "know.i8.why": "The hand could do much. So the upright pose was wanted.",
+  "know.i9": "What may you say?",
+  "know.i9.why": "A marker on a grave and an ideal athlete have different jobs.",
+  "know.i10": "Which way makes it easier to draw bodies that turn?",
+  "know.i10.why": "Red-figure painting began about 520 BC. A scratched line can be fine too, but a brush line can grow thick and thin.",
+  "know.i11": "What does the sentence tell us for certain?",
+  "know.i11.why": "Some names belong to potters, some to painters. The word made alone does not explain who did what.",
+  "know.i12": "What made the difference?",
+  "know.i12.why": "The fine clay on the figures stayed black, and the rest turned red again.",
+  "know.i13": "Which claim is made by the Greek side?",
+  "know.i13.why": "Greece says that they were taken without a valid right and form one whole with the building.",
+  "know.i14": "Which claim is made in defense of the museum?",
+  "know.i14.why": "The museum says that he acted lawfully. The original of the permit has not been found, and scholars differ about what it allowed.",
+  "know.i15": "What do the casts show?",
+  "know.i15.why": "The gaps are filled with copies, so that visitors see what is missing.",
+  "know.i16": "What helps you to judge this one claim?",
+  "know.i16.why": "A claim about care can be checked. Who owns them is another question.",
+  "know.i17": "What should you ask first?",
+  "know.i17.why": "A people does not think with one head. Some writers said so, others mocked it.",
+  "know.i18": "Which sentence is fair to both?",
+  "know.i18.why": "Both facts count: the likeness and the difference.",
+  "know.i19": "Which explanation can be tested?",
+  "know.i19.why": "You can draw both columns and compare. A love of curves cannot be measured.",
+  "know.i20": "Which false idea may this give?",
+  "know.i20.why": "The two lived side by side for centuries. A book can only tell one after the other.",
+  "know.i21": "What do they leave out?",
+  "know.i21.why": "Farmers, enslaved people and most women seldom got a statue. Statues show what was honored.",
+  "know.i22": "What does this change?",
+  "know.i22.why": "Accounts from Athens name citizens, foreigners and enslaved people on the same work.",
+  "know.i23": "What was it probably for?",
+  "know.i23.why": "Instead of marriage: she died before it. The statue speaks for her.",
+  "know.i24": "What does “disputed” tell you?",
+  "know.i24.why": "Disputed is an honest word. It means that good arguments point in more than one direction.",
+  "know.i25": "What should the museum do at least?",
+  "know.i25.why": "Otherwise you admire the idea of 1800 as if it were Greek.",
+  "know.i26": "What is a good reply?",
+  "know.i26.why": "A quiet face shows control. Others later chose open mouths.",
+  "know.i27": "Which line in a drawing shows this first?",
+  "know.i27.why": "The side of the carrying leg is pushed up, so the line tilts.",
+  "know.i28": "Which leg carries the weight?",
+  "know.i28.why": "The leg that carries pushes its hip up.",
+  "know.i29": "How much taller is the second figure?",
+  "know.i29.why": "One head more: 8 × 24 − 7 × 24 = 24.",
+  "know.i30": "What is a better sentence?",
+  "know.i30.why": "The bodies are possible, but too perfect to be one certain person."
+ }
+}

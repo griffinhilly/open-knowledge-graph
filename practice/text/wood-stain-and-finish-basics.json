@@ -1,0 +1,193 @@
+{
+ "title": "Stain and finish for wood",
+ "intro": "You are learning what stain, film finishes and oils each do, and how to choose one. Oil-based products and sanding are for grown-ups.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "color-film-or-oil": {
+   "title": "Color, film or oil?",
+   "about": "This checks that you can tell stain, polyurethane and oil apart."
+  },
+  "finish-check": {
+   "title": "Check the finish",
+   "about": "This checks that you can judge a finishing plan or a result."
+  },
+  "from-bare-to-done": {
+   "title": "From bare to done",
+   "about": "This checks that you know the order of finishing, testing and cleaning up."
+  },
+  "choose-and-defend": {
+   "title": "Choose and defend",
+   "materials": "Paper and pencil. If a grown-up agrees, photos of two product labels from a store or its website.",
+   "setup": "The piece:\n{p}",
+   "say": "List what it has to stand: water, sun, knocks, food or hands.\nSay which jobs are needed: color, protection or both.\nName the kind of product and the words that its label must show.\nWrite why the second-best kind loses.\nCompare:\n{k}\nEnd with a line that says who does the work and what happens to the cloths.",
+   "watch": [
+    {
+     "see": "If you chose by color alone:",
+     "means": "The label also tells you what it can stand.",
+     "next": "Go back to your list and mark what is still open."
+    },
+    {
+     "see": "If you wrote “stain” for protection:",
+     "means": "Most indoor stains only color.",
+     "next": "Look for “clear coat needed” on the label."
+    },
+    {
+     "see": "If the losing product has no strong point:",
+     "means": "The comparison is not fair yet.",
+     "next": "Write one thing that it does better."
+    },
+    {
+     "see": "If your last line is empty:",
+     "means": "The cloths are the most forgotten danger.",
+     "next": "Write who puts them under water, and where."
+    }
+   ],
+   "safety": "Oil-based paint, stain and finish, solvents and strippers give off vapor that harms and can burn: grown-ups only, with the gloves and eye protection the label names, windows open, no flame, cigarette, heater or pilot light near, children out until it is dry. Cloths with oil-based stain, oil paint or linseed oil can catch fire by themselves. Never leave them crumpled or in a bin. At once after use a grown-up puts them under water in a metal can with a tight lid. Paper and labels only: open no can.",
+   "values": {
+    "the top of a family dining table made of new oak": "It is the top of a family dining table made of new oak.",
+    "a picture frame of new pine that hangs on a wall": "It is a picture frame of new pine that hangs on a wall.",
+    "a new cedar garden bench in full sun": "It is a new cedar garden bench in full sun.",
+    "a small wooden box for pencils that you may finish yourself": "It is a small wooden box for pencils that you may finish yourself.",
+    "stain if another shade is wanted, then a film finish: glasses and plates ask for a closed skin": "Stain if another shade is wanted, then a film finish.\nGlasses and plates ask for a closed skin.",
+    "looks decide: stain with a light finish, or an oil. It gets no water and few touches": "Looks decide: stain with a light finish, or an oil.\nThe frame gets no water and few touches.",
+    "an outdoor product with pigment: clear indoor films crack in sun and rain": "An outdoor product with pigment.\nClear indoor films crack in sun and rain.",
+    "colored pencils, or water-based stain with the AP seal and a grown-up beside you; no oil, no solvent, no spray": "Colored pencils, or water-based stain with the AP seal and a grown-up beside you.\nNo oil, no solvent and no spray."
+   }
+  }
+ },
+ "lines": {
+  "coat": "Three products for indoor wood. Which one does this describe? Tap one. Then tap the check mark.",
+  "coat.s": "It brings color into the wood.",
+  "coat.f": "It hardens into a thin layer on the surface.",
+  "coat.o": "It goes into the wood and builds no thick layer.",
+  "coat.w1": "Only the color has changed.",
+  "coat.w2": "More time lets more color in.",
+  "coat.w3": "Shades are chosen for color.",
+  "coat.w4": "Open fibers take up much more color.",
+  "coat.w5": "Pigment and dye collect where the wood is softest.",
+  "coat.w6": "This product does one job.",
+  "coat.w7": "Matching the shade is a matter of color.",
+  "coat.w8": "Color alone keeps no water out.",
+  "coat.w9": "The lines hold more pigment and stand out.",
+  "coat.w10": "Dense wood takes up little color.",
+  "coat.w11": "The layer sits on the wood.",
+  "coat.w12": "A hard layer can break away.",
+  "coat.w13": "Marks stay in a layer that hardens on top.",
+  "coat.w14": "Each coat lies on the last.",
+  "coat.w15": "A hard layer takes the wear.",
+  "coat.w16": "The layer ends there, and bare wood begins.",
+  "coat.w17": "The closed skin keeps water away from the fibers.",
+  "coat.w18": "A new layer shows where it begins.",
+  "coat.w19": "A layer needs a clean surface to hold on to.",
+  "coat.w20": "Both kinds harden into a skin.",
+  "coat.w21": "Nothing is left lying on the surface.",
+  "coat.w22": "The wood is full, and the rest cannot harden well.",
+  "coat.w23": "There is no edge of a layer to hide.",
+  "coat.w24": "Without a skin, water reaches the wood sooner.",
+  "coat.w25": "Linseed and tung are plant products.",
+  "coat.w26": "What has soaked in wears out slowly.",
+  "coat.w27": "Peeling needs a layer.",
+  "coat.w28": "It wets the fibers, and no glossy skin forms.",
+  "coat.w29": "With no layer there is nothing to flake.",
+  "coat.w30": "It takes up oxygen as it hardens and gives off heat.",
+  "fin.i1": "What is missing? Tap one. Then tap the check mark.",
+  "fin.i1.why": "Color alone keeps no water out.",
+  "fin.i2": "What would have shown this earlier? Tap one. Then tap the check mark.",
+  "fin.i2.why": "The wood's own color shines through the stain.",
+  "fin.i3": "Why? Tap one. Then tap the check mark.",
+  "fin.i3.why": "End grain is like the cut ends of a bundle of straws.",
+  "fin.i4": "Which product breaks this rule? Tap one. Then tap the check mark.",
+  "fin.i4.why": "Outdoor stains hold pigment and water repellent, and the label says so.",
+  "fin.i5": "What does this product do? Tap one. Then tap the check mark.",
+  "fin.i5.why": "Some products do both jobs in one can.",
+  "fin.i6": "What happens within a year or two? Tap one. Then tap the check mark.",
+  "fin.i6.why": "Clear films break down fast in sun and rain.",
+  "fin.i7": "What do you see and feel? Tap one. Then tap the check mark.",
+  "fin.i7.why": "Every grain of dust stays under the skin.",
+  "fin.i8": "What appears? Tap one. Then tap the check mark.",
+  "fin.i8.why": "Scratches across the fibers hold more color.",
+  "fin.i9": "What can happen? Tap one. Then tap the check mark.",
+  "fin.i9.why": "The oil gives off heat as it hardens, and a heap keeps the heat in.",
+  "fin.i10": "Who uses it, and where? Tap one. Then tap the check mark.",
+  "fin.i10.why": "The vapor can travel to a flame in the next room.",
+  "fin.i11": "What is likely? Tap one. Then tap the check mark.",
+  "fin.i11.why": "The lower coat is sealed in before it has hardened.",
+  "fin.i12": "What does the label have to say? Tap one. Then tap the check mark.",
+  "fin.i12.why": "The maker must say that the dried finish is meant for this.",
+  "fin.i13": "What evens it out next time? Tap one. Then tap the check mark.",
+  "fin.i13.why": "It fills the thirstiest parts a little, so that the color spreads evenly.",
+  "fin.i14": "What comes first? Tap one. Then tap the check mark.",
+  "fin.i14.why": "Old paint and varnish may hold lead; no sanding until it is tested.",
+  "fin.i15": "What is wrong with this comparison? Tap one. Then tap the check mark.",
+  "fin.i15.why": "Change one thing only.",
+  "fin.i16": "Which fact decides for a busy hallway? Tap one. Then tap the check mark.",
+  "fin.i16.why": "Many feet ask for a hard film; that is a trade against easy mending.",
+  "fin.i17": "When may a heavy vase stand on it? Tap one. Then tap the check mark.",
+  "fin.i17.why": "Dry, ready for a coat and hard are three different things.",
+  "fin.i18": "Is one can enough? Tap one. Then tap the check mark.",
+  "fin.i18.why": "3 times 30 is 90.",
+  "fin.i19": "Which test shows the difference? Tap one. Then tap the check mark.",
+  "fin.i19.why": "On oil the drop marks the wood sooner.",
+  "fin.i20": "What do you do with it? Tap one. Then tap the check mark.",
+  "fin.i20.why": "Its vapor harms and burns, and it never goes down a drain.",
+  "fin.i21": "What was forgotten? Tap one. Then tap the check mark.",
+  "fin.i21.why": "What the wood does not take up dries as a loose layer.",
+  "fin.i22": "What could the maker of the board change? Tap one. Then tap the check mark.",
+  "fin.i22.why": "Time decides how much color goes in; a film on top would block it.",
+  "fin.i23": "What is true? Tap one. Then tap the check mark.",
+  "fin.i23.why": "The word tells what thins it while wet, not how it behaves when hard.",
+  "fin.i24": "What does a finisher do to see dull spots and runs? Tap one. Then tap the check mark.",
+  "fin.i24.why": "Low light throws shadows behind every ridge.",
+  "order1": "A grown-up finishes a new, bare board. Tap them in order. Then tap the check mark.",
+  "order1.why": "Color goes into open wood, and the film closes it, so the film comes last.",
+  "order2": "You find the right color. Tap them in order. Then tap the check mark.",
+  "order2.why": "The final look includes the finish, so the sample gets both.",
+  "order3": "An oily cloth after work. Tap them in order. Then tap the check mark.",
+  "order3.why": "The cloth never lies in a heap between use and water."
+ }
+}

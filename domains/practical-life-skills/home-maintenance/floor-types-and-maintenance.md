@@ -22,61 +22,100 @@ status: validated
 # Floor Types and Maintenance
 
 ## Core Idea
-Different flooring materials require fundamentally different care routines, and using the wrong approach causes damage that ranges from cosmetic dulling to structural failure. Hardwood floors need dry or damp mopping with pH-neutral cleaners and periodic refinishing; excess water warps and stains them. Laminate resists scratches better than wood but its core swells irreversibly if water seeps into seams. Tile is nearly indestructible on the surface but its grout is porous and stains without sealing. Vinyl (LVP/LVT) is the most forgiving — waterproof and low-maintenance — but can be permanently dented by heavy furniture without proper padding.
+Floors that look alike can need opposite care. First find out what the floor is made of, then choose the cleaner. Water harms wood and laminate, acid harms some stone, and heat or small heavy loads harm vinyl. The care sheet from the maker has the last word.
 
 ## How It's Best Learned
-Identify what flooring you actually have (many homeowners confuse laminate for hardwood or LVP for tile), then read the manufacturer's care guide for your specific product. Test any new cleaning product in a hidden area like a closet floor before using it on a visible surface.
+You can work alone or with any partner.
+
+1. Find a place where you can see the edge of a floor: a vent, a doorway or a spare plank. Only look: lift no cover, plank or tile. Leave an old hard tile floor alone.
+2. Look for grain, a printed picture, pressed fiber, plastic or clay.
+3. Write the name of the floor and one weak point.
+4. Find the maker's care sheet, or the sheet of a similar floor. Mark the word "never".
+5. Sweep only a floor that you know is not old tile. A grown-up picks the cleaner and stays beside you for one small hidden spot. Or use a barely damp cloth with water only, where the sheet allows it.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+Never mix bleach with any other cleaner: with ammonia or an acid such as vinegar it makes poison gas.
+
+If you are stuck, write "unknown floor", clean nothing and ask a grown-up. Leave old or broken tiles alone.
 
 ## Common Misconceptions
-- Steam mops are safe for all hard floors — steam forces moisture into seams and finishes, damaging laminate cores and clouding hardwood polyurethane; they are only truly safe on sealed tile and some vinyl.
-- Vinegar is a universal natural floor cleaner — its acidity etches natural stone, dulls hardwood finish over time, and can degrade grout; pH-neutral cleaners are the safer default for most flooring.
-- Scratched hardwood floors must be fully refinished — isolated scratches can be repaired with wood filler markers or spot-sanding and recoating, saving the cost and disruption of a full refinish.
+- "Steam is safe on every hard floor." It harms wood and laminate. For vinyl and tile, the maker decides.
+- "Vinegar is natural, so it is safe." It eats dull spots into marble, limestone and travertine.
+- "Waterproof vinyl needs no wiping." Water can creep through seams and edges to the floor below.
+- "A scratched wood floor must be sanded." A marker or wax stick can often hide a small scratch. A flooring worker decides on more.
 
 ## Questions
 
 ```yaml
-- question: "A homeowner mops their laminate floor with a soaking wet mop, leaving pooled water near the seams. The planks buckle and lift permanently within a week. Why can't this be fixed the way a scratched hardwood floor could be?"
+- question: "A dripping mop left water on a laminate floor. The planks have swelled at the seams. Why can nobody sand them flat?"
   type: multiple-choice
   options:
-    - "Laminate needs to be resealed with polyurethane after any water exposure"
-    - "Laminate's fiberboard core swells irreversibly when wet, and unlike hardwood, it cannot be sanded and refinished — damaged planks must be replaced"
-    - "Steam treatment can re-flatten the buckled planks if applied quickly"
-    - "The laminate's wear layer dissolved in the water, requiring a full chemical recoating"
-  answer: 1
-  explanation: "Laminate looks like hardwood but is fundamentally different: a photographic image layer over a dense fiberboard (HDF) core. That core is highly susceptible to moisture — once water seeps through seams, the HDF absorbs it and swells, causing permanent buckling. Crucially, laminate cannot be refinished: there is no real wood layer to sand down. Hardwood, by contrast, has actual wood that can be sanded to bare surface and recoated. The irreversibility is the key insight — laminate's greatest weakness isn't getting wet, it's that the damage cannot be undone."
+    - "The top is only a printed picture on pressed fiber."
+    - "The glue under them would melt from the heat of sanding."
+    - "The foam under the planks would tear apart at once."
+    - "The planks are too hard for any sanding machine."
+  answer: 0
+  explanation: "Sanding would remove the picture. The swollen fiber does not shrink back, so the planks are replaced."
 
-- question: "A homeowner uses white vinegar diluted in water to clean their natural stone tile floors, having read that it's a safe and natural cleaner. What damage might result?"
+- question: "Which floor is damaged by vinegar water?"
   type: multiple-choice
   options:
-    - "The stone will absorb the vinegar smell permanently"
-    - "Vinegar's acidity etches the calcium carbonate in natural stone, permanently dulling and pitting the surface"
-    - "Vinegar is completely safe on all tile; the damage risk is only to grout"
-    - "The stone will discolor from vinegar's yellow tint over multiple applications"
+    - "Glazed ceramic tile"
+    - "Marble tile"
+    - "Vinyl sheet"
+    - "None, because vinegar is natural"
   answer: 1
-  explanation: "Natural stone (marble, travertine, limestone, slate) contains calcium carbonate, which reacts with acids — including the acetic acid in vinegar. The acid etches the surface, creating a dull, rough finish that cannot be reversed without professional honing and repolishing. Vinegar is one of the most common home-cleaning mistakes on stone floors precisely because it's promoted as a 'natural, safe' cleaner. pH-neutral cleaners are the correct choice for stone. The misconception that 'natural' equals safe for all surfaces is the core error."
+  explanation: "Marble consists mostly of calcium carbonate, which acids dissolve. Dull spots stay until a stone worker polishes them. Grout can suffer from acid too."
 
-- question: "Steam mops are a safe and effective cleaning method for most hard floor types, including hardwood, laminate, and tile."
+- question: "Steam mops are a good choice for wood and laminate floors."
   type: true-false
   answer: false
-  explanation: "Steam mops are only truly safe on sealed tile and some vinyl (LVP/LVT). The intense heat and moisture from steam penetrates into wood grain and laminate seams, causing hardwood polyurethane finishes to cloud and peel, and causing laminate fiberboard cores to swell. The damage is often slow and cumulative — the floor looks fine for months before visibly deteriorating — which makes the harm easy to attribute to other causes. Sealed tile can withstand steam because the ceramic surface and sealed grout don't absorb moisture the way wood-based flooring does."
+  explanation: "Heat and moisture get into seams and under the finish. The harm adds up slowly, so it is often noticed late."
 
-- question: "Luxury vinyl plank (LVP) flooring is the most forgiving common flooring material for water exposure because it is fully waterproof, unlike hardwood or laminate."
+- question: "Vinyl planks take up no water, so a puddle on them can stay overnight."
   type: true-false
-  answer: true
-  explanation: "LVP (and LVT) is made from 100% synthetic materials with no wood or fiberboard component — it genuinely does not absorb water. You can mop it freely, clean up spills without urgency, and install it in bathrooms and basements where hardwood and laminate would fail. Its weaknesses are different: heavy concentrated loads can dent it (refrigerators, piano legs), and edges can lift in areas with extreme temperature swings. Understanding each material's specific vulnerability — rather than assuming all floors need the same protection — is the key to correct maintenance."
+  answer: false
+  explanation: "The plank itself stays dry, but water creeps through seams and edges. Under the floor it can feed mold."
 
-- question: "Why is it important to correctly identify your floor type before choosing a cleaning method, and what can go wrong if you don't?"
+- question: "Why do you need to know your floor before you choose a cleaner?"
   type: short-answer
-  answer: "Each flooring material has specific vulnerabilities that make the wrong cleaning method damaging or even irreversible. Steam damages hardwood and laminate. Wet mopping warps laminate. Vinegar etches natural stone. A cleaning approach that's perfectly appropriate for one floor can permanently destroy another. Since hardwood, laminate, and LVP can look nearly identical from above, misidentifying the floor type and applying the wrong method can cause damage that ranges from dulled finish to structural warping that requires full replacement."
-  explanation: "The practical lesson is that 'floor cleaner' is not a category — it's a family of very different products and methods, each suited to specific substrates. The manufacturer's care guide is the authoritative source, because products within the same category (e.g., two different laminate brands) can have different care requirements. Testing any new cleaner in a hidden area first (inside a closet) is the safety net that catches mistakes before they're visible."
+  answer: "Each material has its own weak point. Water swells laminate, acid eats marble, and heat softens vinyl. What is right for one floor can ruin another."
+  explanation: "Laminate, vinyl and real wood can look the same from above. The edge of a plank tells them apart."
 ```
 
 ## Explainer
 
-Your household cleaning knowledge gives you the framework: different surfaces need different approaches, and the right approach for one surface can damage another. Flooring amplifies this lesson because the stakes are higher — inappropriate cleaning can permanently destroy a floor's finish, warp its structure, or void the warranty. The first step with any flooring is accurate identification, because the visual difference between hardwood, laminate, and luxury vinyl plank can be subtle, yet their care requirements diverge sharply.
+Two floors can look alike and need opposite care. So name the material first. Look at an edge, at a vent or a doorway. Only look, and lift nothing.
 
-**Hardwood floors** are solid or engineered wood with a protective polyurethane finish on top. That finish is your asset — it's what makes the floor cleanable and scratch-resistant. The enemy of hardwood is moisture: water that sits on the surface seeps into the wood grain, causing swelling, staining, and eventual warping. Clean hardwood with a barely damp mop — wrung out until almost dry — and a pH-neutral hardwood cleaner. Over years, the finish wears through in high-traffic areas and needs **refinishing**: sanding the surface down to bare wood and applying fresh polyurethane. This is expensive and disruptive, which is why protecting the finish day-to-day is worth the discipline.
+**Four floors to tell apart.**
 
-**Laminate flooring** looks remarkably similar to hardwood from a distance, but it's fundamentally different: the surface is a photographic image layer protected by a hard wear layer, over a dense fiberboard (HDF) core. That core is the vulnerability — it's highly susceptible to moisture swelling. Once water seeps through the seams (from mopping too wet, spills left too long, or steam mops), the core swells and the planks buckle permanently. Laminate cannot be refinished. Care is simpler than hardwood — dryer cleaning methods and no special cleaners — but any water exposure to seams must be avoided and dried immediately.
+- **Real wood:** the grain runs down through the board. Water can leave dark spots and swelling.
+- **Laminate:** a photo of wood lies on pressed wood fiber. The fiber swells from water and stays swollen.
+- **Vinyl:** a plastic that bends. Heat and small heavy loads mark it.
+- **Ceramic tile:** fired clay plates with joints between them. The joints, filled with grout, take up stains.
 
-**Luxury vinyl plank (LVP) and tile (LVT)** are the most forgiving modern flooring materials: 100% waterproof, scratch-resistant, and low-maintenance. You can mop them freely without worrying about moisture damage. Their weakness is dents from heavy, concentrated loads (refrigerators, piano legs) and edge lifting in areas with extreme temperature changes. **Tile** is essentially indestructible on the surface but its **grout lines** are porous and stain readily. Sealed grout resists staining; unsealed or old grout absorbs it. The care priority for tile is grout sealing every 1–3 years and prompt cleanup of anything that stains — coffee, wine, grease. When in doubt about what floor type you have, look at the edge of a plank in a closet, or check the property records or original construction documentation.
+**Stone needs care too.** Acid, such as vinegar, eats dull spots into marble, limestone, travertine and onyx. Slate and granite mostly do not react. A cleaner made for stone is still the safe choice.
+
+**Steam.** A steam mop drives heat and moisture into seams. The maker of the floor decides whether it is allowed. On wood, the wood floor association says no.
+
+**A worked example.** A floor looks like oak.
+
+1. At the vent, you see that its edge is brown pressed fiber.
+2. So it is laminate.
+3. The care sheet says to use a barely damp mop.
+4. You sweep away the grit first.
+5. A grown-up tests the cleaner in a corner of a closet.
+6. With the grown-up beside you, you wipe and dry the seams.
+
+For vinyl, put wide pads under heavy feet. Keep rubber mats off it, because rubber can stain it.
+
+**Clues that help you name a floor.** Thin gaps that open in dry winters and close in summer point to real wood. A printed knot that repeats every few planks means a print: laminate or vinyl. The edge decides: brown fiber is laminate, plastic is vinyl. A plank that bends like a thick ruler of rubber is vinyl. A cold floor with filled lines between hard plates is tile.
+
+**Clean in this order.** First name the floor and read the care sheet. Then sweep up the grit, because grit scratches like sandpaper. Never sweep old or broken tiles. A grown-up tries any cleaner in a hidden corner and stays beside you. Wipe with a barely damp mop only where the maker allows it. Wipe up a spill at once, before it creeps into seams and gaps. Do not wax tile, because the wax stays on top and gets slippery.
+
+Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.
+
+Never mix bleach with any other cleaner: with ammonia or an acid such as vinegar it makes poison gas.
+
+If you rent: tell the landlord in writing, with a dated photo; change nothing yourself.

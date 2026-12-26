@@ -1,0 +1,1701 @@
+{
+ "topic": "formal-engineering-design-cycle",
+ "learner": "self",
+ "understand": {
+  "stages": "say the problem, find out what is known, write requirements, collect ideas, choose, work out the details, build a trial piece (prototype), test, judge, and go back where needed; books name and count the stages differently",
+  "paper": "each stage leaves something written, so that others can check it",
+  "req": "a requirement says what the thing must do, with a number or a clear test, and not how it is built",
+  "must": "a must has to be met; a wish earns points; no number of points makes up for a failed must",
+  "back": "a failed test sends you back to the stage where the cause lies, and not always to the drawing",
+  "early": "a mistake found on paper usually costs less than one found in the finished thing"
+ },
+ "can": {
+  "req": {
+   "claim": "recognize",
+   "does": "tells a testable requirement from a vague wish and from a ready-made answer"
+  },
+  "stage": {
+   "claim": "recognize",
+   "does": "says from which stage a paper comes"
+  },
+  "matrix": {
+   "claim": "produce",
+   "does": "works out a decision table with musts and weights"
+  },
+  "back": {
+   "claim": "explain",
+   "does": "says to which stage a result sends you back"
+  },
+  "build": {
+   "claim": "transfer",
+   "does": "carries a small project through the stages"
+  },
+  "write": {
+   "claim": "produce",
+   "does": "writes requirements that somebody else can test"
+  }
+ },
+ "errors": {
+  "takes-a-wish-for-a-test": {
+   "looks": "takes a vague wish for something that can be tested",
+   "suggests": "good, strong and easy sound clear, but each reader means something else",
+   "next": "ask: how would two people test it and get the same answer?"
+  },
+  "takes-an-answer-for-a-need": {
+   "looks": "takes a ready-made answer for a requirement",
+   "suggests": "the idea came before the need",
+   "next": "ask what it is for: what must be reached with it?"
+  },
+  "misses-the-test": {
+   "looks": "overlooks that it can be tested",
+   "suggests": "the test may stand there without a number, as yes or no",
+   "next": "how would you check it?"
+  },
+  "mixes-up-the-stages": {
+   "looks": "names another stage",
+   "suggests": "several stages use the same words",
+   "next": "what does this paper decide or show?"
+  },
+  "forgets-the-must": {
+   "looks": "lets the points win over a failed must",
+   "suggests": "the sum looks convincing",
+   "next": "cross out what fails a must, then count"
+  },
+  "forgets-the-weights": {
+   "looks": "adds the points without the weights",
+   "suggests": "the bare points stand in the table",
+   "next": "multiply each point by the weight of its line first"
+  },
+  "adds-wrongly": {
+   "looks": "makes a slip in the sum",
+   "suggests": "many small products",
+   "next": "write one product under another"
+  },
+  "goes-back-to-the-wrong-place": {
+   "looks": "goes back to a stage that is not the cause",
+   "suggests": "building again feels like progress",
+   "next": "ask: what do we know now that we did not know before, and which paper is wrong because of it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "can-it-be-tested",
+   "can": "req",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "req",
+    "groups": {
+     "t": "a need that can be tested",
+     "w": "a need, but too vague to test",
+     "s": "an answer, not a need"
+    },
+    "items": [
+     {
+      "t": "The bench carries 300 kilograms for one hour.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "The bag weighs less than 500 grams when empty.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "The lamp should shine at least 6 hours on one charge.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "It opens with one hand in 10 seconds.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "The shelf fits through a door 80 centimeters wide.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "The tent stays dry in 30 minutes of shower, 10 liters a minute.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "All materials together should cost no more than 15 dollars.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "The sign can be read from 20 meters.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "No screw sticks out by more than 1 millimeter.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "No part fits into the test tube for small parts.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "The cart should stop within 2 meters from walking speed.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "The box survives five falls from 1 meter.",
+      "g": "t",
+      "e": {
+       "w": "misses-the-test",
+       "s": "misses-the-test"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "The bench is really strong, even when many people sit on it.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "The bag must look nice and suit both younger and older people.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "The lamp should last long enough for a normal evening.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "The box should be easy to open, also for weak hands.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "The shelf is not too big.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "The tent should keep out most of the rain in bad weather.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "It should be cheap to make and cheap to mend.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The sign should be clear to everybody who comes by.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The chair is comfortable.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "The toy is fairly safe.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "The cart should stop quickly when somebody lets go.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "The app has a modern look.",
+      "g": "w",
+      "e": {
+       "t": "takes-a-wish-for-a-test",
+       "s": "takes-a-wish-for-a-test"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "The bench must be made of oak boards, oiled twice.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "Put a zipper on the bag, on the long side at the top.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "The lamp gets a solar panel of 10 by 10 centimeters on top.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "Use four wheels of 5 centimeters under the box.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "The shelf should be held by six screws.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "The tent has a double roof.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "The sign should be painted yellow and black.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "The chair needs a cushion filled with 4 centimeters of foam.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "Glue the toy, do not screw it.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "The cart gets a bicycle brake on each of the rear wheels.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "Build the app with three round buttons at the bottom.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Use a round lid with a thread of three turns.",
+      "g": "s",
+      "e": {
+       "t": "takes-an-answer-for-a-need",
+       "w": "takes-an-answer-for-a-need"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "where-does-this-paper-come-from",
+   "can": "stage",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "stage",
+    "groups": {
+     "p": "what is the problem?",
+     "r": "what must it do?",
+     "c": "which idea do we take?",
+     "t": "does it do that?"
+    },
+    "items": [
+     {
+      "t": "“Night-shift nurses cannot read the labels in dim light.”",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "Notes from ten talks: what do people hate about the old cart?",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "“Each week, about 30 bikes fall over at the station.”",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "A photo of a puddle in front of the ramp, with a note on who has to go around.",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "“Who is it for: visitors, staff, or both?”",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A sentence that everybody signs: “We want to solve this, and not that.”",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "“Children under 1.2 meters cannot reach the tap.”",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "A list of what has gone wrong with the old door in one year.",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "“People get lost between the bus stop and the clinic.”",
+      "g": "p",
+      "e": {
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "“Letters at least 8 millimeters high.”",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A numbered list: load, price, size, weight, each with its limit.",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "“Must work from −10 to 40 degrees Celsius.”",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "“May cost at most 60 dollars, materials included.”",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "“One person can set it up in 5 minutes.”",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "Beside each line stands M for must or W for wish.",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "“Has to fit under a table 70 centimeters high.”",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "A line is crossed out: “5 kilograms” becomes “4 kilograms, as asked by the users”.",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "“No sharp edge that a finger can touch.”",
+      "g": "r",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "A table: three ideas along the top, five criteria down the side, points inside.",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "“Idea B drops out: it is too wide for the door.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "Three sketches side by side, with strong and weak points under each.",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "“We take the folding one, because it wins on weight and price.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A note: “The cheapest idea fails the load, so it is out.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "“Weight counts three times, looks count once.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "A vote with reasons on four cardboard models that nobody has tested yet.",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "“A and C have good halves. Let us join them.”",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "A page with ten ideas; seven are crossed out, each with one word why.",
+      "g": "c",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "t": "mixes-up-the-stages"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "“At 280 kilograms the left leg bent.”",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "A table: trial 1 to 5, height of fall, damage.",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "“7 of 8 users found the button within 10 seconds.”",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "A curve: temperature inside the box, hour by hour.",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "“Requirement 4 met, requirement 5 not met.”",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "A photo of a crack with a ruler beside it.",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "“The battery lasted 5 hours 40 minutes. We wanted 6 hours.”",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "“In the rain test, water came in at the seam.”",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Notes of a person who watched eight people use the trial piece.",
+      "g": "t",
+      "e": {
+       "p": "mixes-up-the-stages",
+       "r": "mixes-up-the-stages",
+       "c": "mixes-up-the-stages"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "weigh-the-ideas",
+   "can": "matrix",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "matrix",
+    "items": [
+     {
+      "id": "i1",
+      "show": "Points from 1 to 5. strength counts 1 time, weight counts 4 times, repair counts 3 times.\nA: strength 3, weight 2, repair 2\nB: strength 4, weight 1, repair 4\nC: strength 5, weight 5, repair 3",
+      "a": "C, with 34",
+      "no": {
+       "A, with 17": "adds-wrongly",
+       "B, with 20": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Points from 1 to 5. weight counts 2 times, looks counts 1 time, price counts 3 times.\nA: weight 3, looks 3, price 3\nB: weight 3, looks 1, price 2\nC: weight 1, looks 2, price 5",
+      "a": "C, with 19",
+      "no": {
+       "A, with 9": "forgets-the-weights",
+       "B, with 13": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "Points from 1 to 5. strength counts 3 times, looks counts 2 times, price counts 1 time.\nA: strength 5, looks 3, price 4\nB: strength 2, looks 2, price 5\nC: strength 2, looks 5, price 3\nMust: no sharp edges. A has one.",
+      "a": "C",
+      "no": {
+       "A": "forgets-the-must",
+       "B": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "Points from 1 to 5. repair counts 3 times, price counts 4 times, weight counts 2 times.\nA: repair 3, price 4, weight 5\nB: repair 3, price 3, weight 4\nC: repair 4, price 2, weight 5",
+      "a": "29",
+      "no": {
+       "10": "forgets-the-weights",
+       "36": "adds-wrongly",
+       "25": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Points from 1 to 5. weight counts 2 times, price counts 1 time, strength counts 4 times.\nA: weight 3, price 3, strength 1\nB: weight 5, price 1, strength 3\nC: weight 2, price 4, strength 4\nMust: no sharp edges. C has one.",
+      "a": "B",
+      "no": {
+       "C": "forgets-the-must",
+       "A": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Points from 1 to 5. weight counts 1 time, strength counts 2 times, price counts 4 times.\nA: weight 5, strength 4, price 5\nB: weight 2, strength 1, price 1\nC: weight 4, strength 4, price 4\nWith these weights A is first.",
+      "a": "A stays first",
+      "no": {
+       "C is first then": "adds-wrongly",
+       "B is first then": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Points from 1 to 5. price counts 1 time, weight counts 4 times, looks counts 2 times.\nA: price 5, weight 2, looks 2\nB: price 1, weight 3, looks 4\nC: price 4, weight 3, looks 5",
+      "a": "C, with 26",
+      "no": {
+       "A, with 17": "adds-wrongly",
+       "B, with 21": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Points from 1 to 5. looks counts 1 time, weight counts 2 times, repair counts 4 times.\nA: looks 5, weight 3, repair 2\nB: looks 1, weight 3, repair 1\nC: looks 5, weight 2, repair 4",
+      "a": "C, with 25",
+      "no": {
+       "A, with 19": "adds-wrongly",
+       "B, with 11": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Points from 1 to 5. weight counts 2 times, strength counts 3 times, repair counts 4 times.\nA: weight 3, strength 5, repair 4\nB: weight 4, strength 2, repair 3\nC: weight 1, strength 5, repair 2\nMust: no sharp edges. A has one.",
+      "a": "B",
+      "no": {
+       "A": "forgets-the-must",
+       "C": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Points from 1 to 5. strength counts 3 times, repair counts 2 times, looks counts 4 times.\nA: strength 4, repair 2, looks 4\nB: strength 4, repair 5, looks 5\nC: strength 1, repair 1, looks 4",
+      "a": "42",
+      "no": {
+       "14": "forgets-the-weights",
+       "45": "adds-wrongly",
+       "40": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Points from 1 to 5. repair counts 1 time, looks counts 3 times, price counts 2 times.\nA: repair 4, looks 5, price 5\nB: repair 5, looks 1, price 1\nC: repair 2, looks 5, price 1\nMust: no sharp edges. A has one.",
+      "a": "C",
+      "no": {
+       "A": "forgets-the-must",
+       "B": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "Points from 1 to 5. repair counts 1 time, strength counts 2 times, price counts 3 times.\nA: repair 4, strength 1, price 2\nB: repair 4, strength 3, price 2\nC: repair 1, strength 4, price 3\nWith these weights C is first.",
+      "a": "B is first then",
+      "no": {
+       "A is first then": "adds-wrongly",
+       "C stays first": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Points from 1 to 5. repair counts 2 times, weight counts 4 times, looks counts 1 time.\nA: repair 3, weight 5, looks 4\nB: repair 2, weight 3, looks 1\nC: repair 1, weight 5, looks 4",
+      "a": "A, with 30",
+      "no": {
+       "B, with 17": "adds-wrongly",
+       "C, with 26": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Points from 1 to 5. strength counts 3 times, looks counts 4 times, price counts 2 times.\nA: strength 2, looks 3, price 2\nB: strength 1, looks 4, price 5\nC: strength 3, looks 3, price 5",
+      "a": "C, with 31",
+      "no": {
+       "A, with 22": "adds-wrongly",
+       "B, with 29": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Points from 1 to 5. price counts 1 time, looks counts 3 times, strength counts 4 times.\nA: price 5, looks 3, strength 3\nB: price 5, looks 3, strength 5\nC: price 3, looks 3, strength 3\nMust: no sharp edges. B has one.",
+      "a": "A",
+      "no": {
+       "B": "forgets-the-must",
+       "C": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "Points from 1 to 5. looks counts 2 times, weight counts 4 times, strength counts 3 times.\nA: looks 1, weight 5, strength 3\nB: looks 3, weight 3, strength 4\nC: looks 1, weight 4, strength 1",
+      "a": "21",
+      "no": {
+       "6": "forgets-the-weights",
+       "17": "adds-wrongly",
+       "15": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "Points from 1 to 5. weight counts 3 times, repair counts 1 time, strength counts 2 times.\nA: weight 4, repair 4, strength 4\nB: weight 5, repair 3, strength 2\nC: weight 1, repair 5, strength 1\nMust: no sharp edges. A has one.",
+      "a": "B",
+      "no": {
+       "A": "forgets-the-must",
+       "C": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "Points from 1 to 5. repair counts 4 times, weight counts 1 time, looks counts 2 times.\nA: repair 5, weight 5, looks 4\nB: repair 3, weight 5, looks 2\nC: repair 1, weight 5, looks 2\nWith these weights A is first.",
+      "a": "A stays first",
+      "no": {
+       "B is first then": "adds-wrongly",
+       "C is first then": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Points from 1 to 5. price counts 2 times, strength counts 3 times, looks counts 4 times.\nA: price 1, strength 4, looks 2\nB: price 4, strength 5, looks 2\nC: price 5, strength 5, looks 5",
+      "a": "C, with 45",
+      "no": {
+       "A, with 22": "adds-wrongly",
+       "B, with 31": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "Points from 1 to 5. price counts 4 times, weight counts 1 time, repair counts 3 times.\nA: price 2, weight 4, repair 5\nB: price 1, weight 2, repair 2\nC: price 4, weight 1, repair 4",
+      "a": "C, with 29",
+      "no": {
+       "A, with 11": "forgets-the-weights",
+       "B, with 12": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Points from 1 to 5. price counts 3 times, looks counts 2 times, strength counts 1 time.\nA: price 1, looks 1, strength 4\nB: price 5, looks 3, strength 3\nC: price 3, looks 1, strength 4\nMust: no sharp edges. B has one.",
+      "a": "C",
+      "no": {
+       "B": "forgets-the-must",
+       "A": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Points from 1 to 5. repair counts 2 times, weight counts 3 times, looks counts 4 times.\nA: repair 3, weight 1, looks 4\nB: repair 4, weight 1, looks 2\nC: repair 3, weight 4, looks 4",
+      "a": "19",
+      "no": {
+       "7": "forgets-the-weights",
+       "36": "adds-wrongly",
+       "21": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Points from 1 to 5. strength counts 2 times, price counts 1 time, looks counts 3 times.\nA: strength 3, price 3, looks 4\nB: strength 5, price 1, looks 3\nC: strength 1, price 3, looks 1\nMust: no sharp edges. A has one.",
+      "a": "B",
+      "no": {
+       "A": "forgets-the-must",
+       "C": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "Points from 1 to 5. repair counts 2 times, looks counts 4 times, strength counts 1 time.\nA: repair 2, looks 5, strength 1\nB: repair 4, looks 4, strength 3\nC: repair 4, looks 5, strength 1\nWith these weights C is first.",
+      "a": "B is first then",
+      "no": {
+       "A is first then": "adds-wrongly",
+       "C stays first": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Points from 1 to 5. weight counts 4 times, price counts 1 time, repair counts 2 times.\nA: weight 4, price 1, repair 1\nB: weight 2, price 1, repair 4\nC: weight 2, price 1, repair 2",
+      "a": "A, with 19",
+      "no": {
+       "B, with 7": "forgets-the-weights",
+       "C, with 13": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Points from 1 to 5. looks counts 4 times, repair counts 2 times, strength counts 3 times.\nA: looks 2, repair 2, strength 4\nB: looks 5, repair 5, strength 5\nC: looks 3, repair 3, strength 1",
+      "a": "B, with 45",
+      "no": {
+       "A, with 24": "adds-wrongly",
+       "C, with 21": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "Points from 1 to 5. weight counts 3 times, price counts 1 time, strength counts 4 times.\nA: weight 5, price 2, strength 4\nB: weight 4, price 1, strength 1\nC: weight 1, price 1, strength 1\nMust: no sharp edges. A has one.",
+      "a": "B",
+      "no": {
+       "A": "forgets-the-must",
+       "C": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Points from 1 to 5. strength counts 1 time, repair counts 4 times, price counts 3 times.\nA: strength 1, repair 1, price 5\nB: strength 5, repair 4, price 3\nC: strength 3, repair 2, price 4",
+      "a": "20",
+      "no": {
+       "7": "forgets-the-weights",
+       "40": "adds-wrongly",
+       "16": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "Points from 1 to 5. price counts 2 times, repair counts 3 times, strength counts 4 times.\nA: price 1, repair 4, strength 2\nB: price 5, repair 1, strength 3\nC: price 3, repair 4, strength 4\nMust: no sharp edges. C has one.",
+      "a": "B",
+      "no": {
+       "C": "forgets-the-must",
+       "A": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Points from 1 to 5. looks counts 4 times, repair counts 1 time, weight counts 2 times.\nA: looks 5, repair 2, weight 5\nB: looks 5, repair 4, weight 2\nC: looks 2, repair 3, weight 4\nWith these weights A is first.",
+      "a": "A stays first",
+      "no": {
+       "B is first then": "adds-wrongly",
+       "C is first then": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "Points from 1 to 5. strength counts 2 times, price counts 3 times, weight counts 4 times.\nA: strength 1, price 4, weight 2\nB: strength 2, price 5, weight 3\nC: strength 3, price 5, weight 3",
+      "a": "C, with 33",
+      "no": {
+       "A, with 22": "adds-wrongly",
+       "B, with 31": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "Points from 1 to 5. weight counts 1 time, looks counts 4 times, strength counts 3 times.\nA: weight 3, looks 2, strength 1\nB: weight 2, looks 2, strength 4\nC: weight 1, looks 4, strength 2",
+      "a": "C, with 23",
+      "no": {
+       "A, with 14": "adds-wrongly",
+       "B, with 8": "forgets-the-weights"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "Points from 1 to 5. weight counts 1 time, price counts 2 times, looks counts 3 times.\nA: weight 5, price 3, looks 4\nB: weight 4, price 2, looks 1\nC: weight 3, price 2, looks 1\nMust: no sharp edges. A has one.",
+      "a": "B",
+      "no": {
+       "A": "forgets-the-must",
+       "C": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "Points from 1 to 5. strength counts 1 time, repair counts 2 times, looks counts 3 times.\nA: strength 4, repair 5, looks 4\nB: strength 1, repair 3, looks 1\nC: strength 3, repair 2, looks 5",
+      "a": "22",
+      "no": {
+       "10": "forgets-the-weights",
+       "30": "adds-wrongly",
+       "20": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "Points from 1 to 5. weight counts 2 times, price counts 3 times, looks counts 1 time.\nA: weight 3, price 3, looks 2\nB: weight 2, price 4, looks 3\nC: weight 1, price 5, looks 1\nMust: no sharp edges. B has one.",
+      "a": "C",
+      "no": {
+       "B": "forgets-the-must",
+       "A": "forgets-the-weights"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "Points from 1 to 5. strength counts 3 times, repair counts 2 times, looks counts 1 time.\nA: strength 3, repair 3, looks 2\nB: strength 1, repair 5, looks 4\nC: strength 4, repair 3, looks 2\nWith these weights C is first.",
+      "a": "B is first then",
+      "no": {
+       "A is first then": "adds-wrongly",
+       "C stays first": "adds-wrongly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "back-to-which-stage",
+   "can": "back",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "back",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The seat holds the load, but no user wants it: they needed a place to lean, not to sit.",
+      "a": "the problem",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The lamp meets all lines on the list. Still, nurses cannot use it with gloves. Gloves are not on the list.",
+      "a": "the requirements",
+      "no": {
+       "the choice of idea": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "One screw is too short and pulls out. The rest is sound.",
+      "a": "the details",
+      "no": {
+       "the problem": "goes-back-to-the-wrong-place",
+       "the choice of idea": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The scale used in the test was broken: it shows 2 kilograms with nothing on it.",
+      "a": "the test itself",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the choice of idea": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Every version with one big wheel tips over, whatever size and weight it has.",
+      "a": "the choice of idea",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The box was tested with 5 kilograms. The list says 50.",
+      "a": "the test itself",
+      "no": {
+       "the choice of idea": "goes-back-to-the-wrong-place",
+       "the details": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The shelter keeps the rain off, but it stands where nobody waits.",
+      "a": "the problem",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The hinge breaks after 900 openings. 1,000 were wanted. A thicker pin would do.",
+      "a": "the details",
+      "no": {
+       "the problem": "goes-back-to-the-wrong-place",
+       "the requirements": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Two lines on the list fight: at most 1 kilogram, and walls 2 centimeters thick in steel. Nothing can meet both.",
+      "a": "the requirements",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The folding cart is stiff to fold. All ten ways to mend the joint failed. A cart in two parts got nearly as many points.",
+      "a": "the choice of idea",
+      "no": {
+       "the test itself": "goes-back-to-the-wrong-place",
+       "the problem": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Only the inventor tested the lock, and he knows the trick.",
+      "a": "the test itself",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the choice of idea": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The ramp is right for wheelchairs. Then it turns out that the main trouble was the heavy door behind it.",
+      "a": "the problem",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the requirements": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The list says “quick to set up”. The team says it is met, the client says it is not.",
+      "a": "the requirements",
+      "no": {
+       "the test itself": "goes-back-to-the-wrong-place",
+       "the details": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The handle is fine for the right hand. For the left hand it would only have to be mirrored.",
+      "a": "the details",
+      "no": {
+       "the problem": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "Paper bags tear in the rain, in every thickness tried. Cloth was the second idea.",
+      "a": "the choice of idea",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The thermometer was held in the sun. The box seems to get too warm.",
+      "a": "the test itself",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the requirements": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The bridge model holds. But the drawing is in inches, and the workshop read centimeters.",
+      "a": "the details",
+      "no": {
+       "the problem": "goes-back-to-the-wrong-place",
+       "the choice of idea": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The game for two players works. The club had asked for one that a whole class can play.",
+      "a": "the problem",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The bottle passes the test at 20 degrees. It will be used outdoors in winter, which nobody wrote down.",
+      "a": "the requirements",
+      "no": {
+       "the choice of idea": "goes-back-to-the-wrong-place",
+       "the details": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "One of five trials failed. In that one, somebody had bumped into the table.",
+      "a": "the test itself",
+      "no": {
+       "the choice of idea": "goes-back-to-the-wrong-place",
+       "the requirements": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The wind turns every umbrella-shaped roof inside out. The flat roof came second in the table.",
+      "a": "the choice of idea",
+      "no": {
+       "the test itself": "goes-back-to-the-wrong-place",
+       "the problem": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The drawer sticks: the plan left no gap between drawer and frame.",
+      "a": "the details",
+      "no": {
+       "the requirements": "goes-back-to-the-wrong-place",
+       "the choice of idea": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "Everybody likes the new bin, yet the park is as full of litter as before: the bins were never the cause.",
+      "a": "the problem",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The alarm rings at 60 degrees as the list demands. The fire brigade says that this is too late.",
+      "a": "the requirements",
+      "no": {
+       "the details": "goes-back-to-the-wrong-place",
+       "the test itself": "goes-back-to-the-wrong-place"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-bridge-of-one-sheet",
+   "can": "build",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "carry as many sheets of paper as possible, laid flat across the middle",
+      "n": "at least 10 sheets over a gap of 20 centimeters",
+      "h": "fold it like a fan"
+     },
+     {
+      "m": "be as long as possible and carry one pencil in the middle",
+      "n": "a gap of at least 20 centimeters",
+      "h": "fold up the two long edges"
+     },
+     {
+      "m": "carry 5 pencils and use as little paper as possible",
+      "n": "a gap of 15 centimeters",
+      "h": "roll it, or make a narrow strip with folded edges"
+     }
+    ]
+   },
+   "materials": "four or five sheets of paper, some pencils, a ruler, two piles of books of equal height",
+   "setup": "build a bridge from one sheet of paper, with no glue and no tape, between two piles of books on a table; goal: {m}; must: {n}",
+   "ask": "write the problem in one sentence and the requirements in three lines, each with a number | sketch three ideas and give points for two criteria; choose | build the trial piece and test it the same way each time; write the numbers down | change one thing only and test again; three rounds | stuck: {h} | at the end write: which requirement was met, which not, and to which stage did you go back?",
+   "watch": [
+    {
+     "see": "you built before you wrote anything",
+     "means": "the usual way, and quick for a sheet of paper",
+     "next": "write the list now: does your bridge answer it?"
+    },
+    {
+     "see": "you changed three things at once",
+     "means": "you cannot tell what helped",
+     "next": "take back two of them"
+    },
+    {
+     "see": "the result jumps from trial to trial",
+     "means": "the load does not lie in the same place each time",
+     "next": "mark the middle and test three times"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "a-list-somebody-else-can-test",
+   "can": "write",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "x": "a stand that holds a book open while you eat",
+      "w": "it should be handy and not wobble"
+     },
+     {
+      "x": "a box that keeps a sandwich from being squashed",
+      "w": "strong but light"
+     },
+     {
+      "x": "a reminder for somebody who forgets to water a plant",
+      "w": "simple, and it should not annoy"
+     },
+     {
+      "x": "a cover that keeps a bike seat dry",
+      "w": "quick to put on, should last"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "wanted: {x}; the client says only: {w}",
+   "ask": "write three questions that you would ask the client | turn the wishes into five requirements; each has a number or a clear yes or no | mark each with M for must or W for wish | strike out every line that says how it is built | write behind each line how you would test it | give the list to a partner: could they test a thing they have never seen? or read it again tomorrow as if you were a stranger",
+   "watch": [
+    {
+     "see": "a line says strong, easy or nice",
+     "means": "it still needs a test",
+     "next": "ask: how much, how long, who?"
+    },
+    {
+     "see": "all lines are musts",
+     "means": "then there is nothing to weigh",
+     "next": "which one would you give up first?"
+    },
+    {
+     "see": "your numbers are guesses",
+     "means": "that is common at the start",
+     "next": "write a question mark behind them and say how you could find out"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "one official list of stages": "there is none; books differ, so the names and their number are not asked",
+  "costs of late mistakes in numbers": "the well-known factors have weak sources; the page says usually more"
+ },
+ "sources": [
+  "https://www.jpl.nasa.gov/news/mars-climate-orbiter-team-finds-likely-cause-of-loss/ (opened)",
+  "https://www.jpl.nasa.gov/edu/resources/image/engineering-design-process-flow-chart/ (summary only)",
+  "https://www.nasa.gov/seh/4-design-process (summary only)",
+  "all decision tables computed by script"
+ ],
+ "lines": {
+  "req": "this line stands in a list of requirements; what is it?",
+  "req.t": "A number or a clear yes or no lets two people come to the same result.",
+  "req.w": "Everybody would judge this in another way. It needs a number or a clear test.",
+  "req.s": "It says how to build it and leaves out what it is for.",
+  "req.r1": "Load, time and result are named.",
+  "req.r2": "A scale decides.",
+  "req.r3": "A clock decides.",
+  "req.r4": "How and how long are named.",
+  "req.r5": "A tape measure decides.",
+  "req.r6": "Water, time and result are named.",
+  "req.r7": "Add up the bill and compare.",
+  "req.r8": "The distance is named: go there and try.",
+  "req.r9": "Measure each screw.",
+  "req.r10": "Yes or no, with no number of your own needed: a standard tube is used.",
+  "req.r11": "Mark the place and measure.",
+  "req.r12": "The trial is laid down exactly.",
+  "req.r13": "Strong for a cat or for a crowd? No load is named.",
+  "req.r14": "Tastes differ, and no test is named.",
+  "req.r15": "An hour or a week? No time is named.",
+  "req.r16": "For whom, and how fast?",
+  "req.r17": "Too big for what? A measure is missing.",
+  "req.r18": "Most is no amount, and the rain is not described.",
+  "req.r19": "Cheap for a school or for a company? No sum is named.",
+  "req.r20": "From where, and who is everybody?",
+  "req.r21": "Comfort can be asked about, but no way of asking is given.",
+  "req.r22": "Fairly is just the word that must not stand there.",
+  "req.r23": "No distance and no speed are named.",
+  "req.r24": "Nobody can say how that would be measured.",
+  "req.r25": "Perhaps another wood carries the load as well. The need is missing.",
+  "req.r26": "What for? To keep things from falling out: that would be the need.",
+  "req.r27": "The need may be: works without a socket.",
+  "req.r28": "The need may be: one person can move it.",
+  "req.r29": "The need is the load. Screws are one way to carry it.",
+  "req.r30": "The need is a dry inside. The roof is one way.",
+  "req.r31": "The need may be: seen in time. Colors are one means.",
+  "req.r32": "The need may be: one can sit for an hour without pain.",
+  "req.r33": "The need may be: no loose small parts.",
+  "req.r34": "The need may be: it stops within 2 meters.",
+  "req.r35": "The need may be: a new user finds the timetable at once.",
+  "req.r36": "The need may be: it closes tightly whichever way you put it on.",
+  "stage": "a page from the file of a project; which question does it answer?",
+  "stage.p": "The paper says who lacks what, before any answer is chosen.",
+  "stage.r": "The paper lists what the thing must reach, with numbers or clear tests.",
+  "stage.c": "The paper sets ideas side by side and chooses between them.",
+  "stage.t": "The paper shows what happened when a trial piece was tested.",
+  "stage.r1": "It names who has trouble, and with what. No answer yet.",
+  "stage.r2": "Talks with users find out what is wrong.",
+  "stage.r3": "It says how large the trouble is.",
+  "stage.r4": "It records the trouble, not a remedy.",
+  "stage.r5": "Whose problem it is has to be settled first.",
+  "stage.r6": "It marks the limits of the problem.",
+  "stage.r7": "It tells who cannot do what.",
+  "stage.r8": "It shows where the trouble lies.",
+  "stage.r9": "A need is named, and no answer is in sight yet.",
+  "stage.r10": "A measure that any design has to meet.",
+  "stage.r11": "These limits hold for every idea.",
+  "stage.r12": "The range is a demand on the design.",
+  "stage.r13": "A limit on cost is a requirement too.",
+  "stage.r14": "It says what has to be reached, not how.",
+  "stage.r15": "Musts and wishes are parted before the ideas come.",
+  "stage.r16": "The place where it will be used sets the limit.",
+  "stage.r17": "A demand is changed, with its reason.",
+  "stage.r18": "Yes or no can be checked on any design.",
+  "stage.r19": "Points for ideas serve the choice.",
+  "stage.r20": "An idea is measured against a must.",
+  "stage.r21": "They are weighed against each other.",
+  "stage.r22": "The choice is written down with its reason.",
+  "stage.r23": "A must has decided between ideas.",
+  "stage.r24": "Weights are needed to compare ideas.",
+  "stage.r25": "It is about which one to go on with.",
+  "stage.r26": "A new idea comes out of the comparison.",
+  "stage.r27": "Ideas are sorted out here.",
+  "stage.r28": "It tells what happened under load.",
+  "stage.r29": "Trials and results are recorded.",
+  "stage.r30": "People have tried it, and somebody counted.",
+  "stage.r31": "It was measured on a trial piece.",
+  "stage.r32": "The results are held against the list.",
+  "stage.r33": "It records damage after a trial.",
+  "stage.r34": "A measured value stands beside the wanted one.",
+  "stage.r35": "The trial showed where it fails.",
+  "stage.r36": "Watching use is a test as well.",
+  "matrix.i1": "three ideas for a bird feeder: which one has most points with the weights?",
+  "matrix.i1.why": "A: 1 × 3 + 4 × 2 + 3 × 2 = 17; B: 1 × 4 + 4 × 1 + 3 × 4 = 20; C: 1 × 5 + 4 × 5 + 3 × 3 = 34.",
+  "matrix.i2": "three ideas for a book stand: which one has most points with the weights?",
+  "matrix.i2.why": "A: 2 × 3 + 1 × 3 + 3 × 3 = 18; B: 2 × 3 + 1 × 1 + 3 × 2 = 13; C: 2 × 1 + 1 × 2 + 3 × 5 = 19.",
+  "matrix.i3": "three ideas for a bike rack: which one do you take?",
+  "matrix.i3.why": "A fails a must and is out, whatever its points. A: 3 × 5 + 2 × 3 + 1 × 4 = 25; B: 3 × 2 + 2 × 2 + 1 × 5 = 15; C: 3 × 2 + 2 × 5 + 1 × 3 = 19.",
+  "matrix.i4": "three ideas for a lunch box: how many points does B get with the weights?",
+  "matrix.i4.why": "B: 3 × 3 + 4 × 3 + 2 × 4 = 29.",
+  "matrix.i5": "three ideas for a lunch box: which one do you take?",
+  "matrix.i5.why": "C fails a must and is out, whatever its points. A: 2 × 3 + 1 × 3 + 4 × 1 = 13; B: 2 × 5 + 1 × 1 + 4 × 3 = 23; C: 2 × 2 + 1 × 4 + 4 × 4 = 24.",
+  "matrix.i6": "three ideas for a bird feeder: what if every line counts just once?",
+  "matrix.i6.why": "Then only the bare points count: A 14, B 4, C 12. The choice does not hang on the weights.",
+  "matrix.i7": "three ideas for a bike rack: which one has most points with the weights?",
+  "matrix.i7.why": "A: 1 × 5 + 4 × 2 + 2 × 2 = 17; B: 1 × 1 + 4 × 3 + 2 × 4 = 21; C: 1 × 4 + 4 × 3 + 2 × 5 = 26.",
+  "matrix.i8": "three ideas for a bird feeder: which one has most points with the weights?",
+  "matrix.i8.why": "A: 1 × 5 + 2 × 3 + 4 × 2 = 19; B: 1 × 1 + 2 × 3 + 4 × 1 = 11; C: 1 × 5 + 2 × 2 + 4 × 4 = 25.",
+  "matrix.i9": "three ideas for a lunch box: which one do you take?",
+  "matrix.i9.why": "A fails a must and is out, whatever its points. A: 2 × 3 + 3 × 5 + 4 × 4 = 37; B: 2 × 4 + 3 × 2 + 4 × 3 = 26; C: 2 × 1 + 3 × 5 + 4 × 2 = 25.",
+  "matrix.i10": "three ideas for a rain shelter: how many points does B get with the weights?",
+  "matrix.i10.why": "B: 3 × 4 + 2 × 5 + 4 × 5 = 42.",
+  "matrix.i11": "three ideas for a desk lamp: which one do you take?",
+  "matrix.i11.why": "A fails a must and is out, whatever its points. A: 1 × 4 + 3 × 5 + 2 × 5 = 29; B: 1 × 5 + 3 × 1 + 2 × 1 = 10; C: 1 × 2 + 3 × 5 + 2 × 1 = 19.",
+  "matrix.i12": "three ideas for a bike rack: what if every line counts just once?",
+  "matrix.i12.why": "Then only the bare points count: A 7, B 9, C 8. Here the choice hangs on the weights.",
+  "matrix.i13": "three ideas for a rain shelter: which one has most points with the weights?",
+  "matrix.i13.why": "A: 2 × 3 + 4 × 5 + 1 × 4 = 30; B: 2 × 2 + 4 × 3 + 1 × 1 = 17; C: 2 × 1 + 4 × 5 + 1 × 4 = 26.",
+  "matrix.i14": "three ideas for a lunch box: which one has most points with the weights?",
+  "matrix.i14.why": "A: 3 × 2 + 4 × 3 + 2 × 2 = 22; B: 3 × 1 + 4 × 4 + 2 × 5 = 29; C: 3 × 3 + 4 × 3 + 2 × 5 = 31.",
+  "matrix.i15": "three ideas for a rain shelter: which one do you take?",
+  "matrix.i15.why": "B fails a must and is out, whatever its points. A: 1 × 5 + 3 × 3 + 4 × 3 = 26; B: 1 × 5 + 3 × 3 + 4 × 5 = 34; C: 1 × 3 + 3 × 3 + 4 × 3 = 24.",
+  "matrix.i16": "three ideas for a book stand: how many points does C get with the weights?",
+  "matrix.i16.why": "C: 2 × 1 + 4 × 4 + 3 × 1 = 21.",
+  "matrix.i17": "three ideas for a lunch box: which one do you take?",
+  "matrix.i17.why": "A fails a must and is out, whatever its points. A: 3 × 4 + 1 × 4 + 2 × 4 = 24; B: 3 × 5 + 1 × 3 + 2 × 2 = 22; C: 3 × 1 + 1 × 5 + 2 × 1 = 10.",
+  "matrix.i18": "three ideas for a desk lamp: what if every line counts just once?",
+  "matrix.i18.why": "Then only the bare points count: A 14, B 10, C 8. The choice does not hang on the weights.",
+  "matrix.i19": "three ideas for a book stand: which one has most points with the weights?",
+  "matrix.i19.why": "A: 2 × 1 + 3 × 4 + 4 × 2 = 22; B: 2 × 4 + 3 × 5 + 4 × 2 = 31; C: 2 × 5 + 3 × 5 + 4 × 5 = 45.",
+  "matrix.i20": "three ideas for a bike rack: which one has most points with the weights?",
+  "matrix.i20.why": "A: 4 × 2 + 1 × 4 + 3 × 5 = 27; B: 4 × 1 + 1 × 2 + 3 × 2 = 12; C: 4 × 4 + 1 × 1 + 3 × 4 = 29.",
+  "matrix.i21": "three ideas for a bike rack: which one do you take?",
+  "matrix.i21.why": "B fails a must and is out, whatever its points. A: 3 × 1 + 2 × 1 + 1 × 4 = 9; B: 3 × 5 + 2 × 3 + 1 × 3 = 24; C: 3 × 3 + 2 × 1 + 1 × 4 = 15.",
+  "matrix.i22": "three ideas for a rain shelter: how many points does B get with the weights?",
+  "matrix.i22.why": "B: 2 × 4 + 3 × 1 + 4 × 2 = 19.",
+  "matrix.i23": "three ideas for a desk lamp: which one do you take?",
+  "matrix.i23.why": "A fails a must and is out, whatever its points. A: 2 × 3 + 1 × 3 + 3 × 4 = 21; B: 2 × 5 + 1 × 1 + 3 × 3 = 20; C: 2 × 1 + 1 × 3 + 3 × 1 = 8.",
+  "matrix.i24": "three ideas for a book stand: what if every line counts just once?",
+  "matrix.i24.why": "Then only the bare points count: A 8, B 11, C 10. Here the choice hangs on the weights.",
+  "matrix.i25": "three ideas for a lunch box: which one has most points with the weights?",
+  "matrix.i25.why": "A: 4 × 4 + 1 × 1 + 2 × 1 = 19; B: 4 × 2 + 1 × 1 + 2 × 4 = 17; C: 4 × 2 + 1 × 1 + 2 × 2 = 13.",
+  "matrix.i26": "three ideas for a book stand: which one has most points with the weights?",
+  "matrix.i26.why": "A: 4 × 2 + 2 × 2 + 3 × 4 = 24; B: 4 × 5 + 2 × 5 + 3 × 5 = 45; C: 4 × 3 + 2 × 3 + 3 × 1 = 21.",
+  "matrix.i27": "three ideas for a book stand: which one do you take?",
+  "matrix.i27.why": "A fails a must and is out, whatever its points. A: 3 × 5 + 1 × 2 + 4 × 4 = 33; B: 3 × 4 + 1 × 1 + 4 × 1 = 17; C: 3 × 1 + 1 × 1 + 4 × 1 = 8.",
+  "matrix.i28": "three ideas for a lunch box: how many points does A get with the weights?",
+  "matrix.i28.why": "A: 1 × 1 + 4 × 1 + 3 × 5 = 20.",
+  "matrix.i29": "three ideas for a lunch box: which one do you take?",
+  "matrix.i29.why": "C fails a must and is out, whatever its points. A: 2 × 1 + 3 × 4 + 4 × 2 = 22; B: 2 × 5 + 3 × 1 + 4 × 3 = 25; C: 2 × 3 + 3 × 4 + 4 × 4 = 34.",
+  "matrix.i30": "three ideas for a bike rack: what if every line counts just once?",
+  "matrix.i30.why": "Then only the bare points count: A 12, B 11, C 9. The choice does not hang on the weights.",
+  "matrix.i31": "three ideas for a desk lamp: which one has most points with the weights?",
+  "matrix.i31.why": "A: 2 × 1 + 3 × 4 + 4 × 2 = 22; B: 2 × 2 + 3 × 5 + 4 × 3 = 31; C: 2 × 3 + 3 × 5 + 4 × 3 = 33.",
+  "matrix.i32": "three ideas for a bike rack: which one has most points with the weights?",
+  "matrix.i32.why": "A: 1 × 3 + 4 × 2 + 3 × 1 = 14; B: 1 × 2 + 4 × 2 + 3 × 4 = 22; C: 1 × 1 + 4 × 4 + 3 × 2 = 23.",
+  "matrix.i33": "three ideas for a rain shelter: which one do you take?",
+  "matrix.i33.why": "A fails a must and is out, whatever its points. A: 1 × 5 + 2 × 3 + 3 × 4 = 23; B: 1 × 4 + 2 × 2 + 3 × 1 = 11; C: 1 × 3 + 2 × 2 + 3 × 1 = 10.",
+  "matrix.i34": "three ideas for a bird feeder: how many points does C get with the weights?",
+  "matrix.i34.why": "C: 1 × 3 + 2 × 2 + 3 × 5 = 22.",
+  "matrix.i35": "three ideas for a book stand: which one do you take?",
+  "matrix.i35.why": "B fails a must and is out, whatever its points. A: 2 × 3 + 3 × 3 + 1 × 2 = 17; B: 2 × 2 + 3 × 4 + 1 × 3 = 19; C: 2 × 1 + 3 × 5 + 1 × 1 = 18.",
+  "matrix.i36": "three ideas for a bike rack: what if every line counts just once?",
+  "matrix.i36.why": "Then only the bare points count: A 8, B 10, C 9. Here the choice hangs on the weights.",
+  "back.i1": "to which stage do you go back first?",
+  "back.i1.why": "It answers a question that nobody asked. The problem was misunderstood.",
+  "back.i2": "to which stage do you go back first?",
+  "back.i2.why": "A need was left out of the list. Add it, then look at the design again.",
+  "back.i3": "to which stage do you go back first?",
+  "back.i3.why": "A small part was worked out wrongly. The idea itself is sound.",
+  "back.i4": "to which stage do you go back first?",
+  "back.i4.why": "With a broken scale the result says nothing about the thing. Test again first.",
+  "back.i5": "to which stage do you go back first?",
+  "back.i5.why": "It is not a detail that fails but the idea. Take the next idea from the table.",
+  "back.i6": "to which stage do you go back first?",
+  "back.i6.why": "The test did not ask what the list demands. Nothing is known yet.",
+  "back.i7": "to which stage do you go back first?",
+  "back.i7.why": "Nobody had asked where the trouble is. That belongs to the first stage.",
+  "back.i8": "to which stage do you go back first?",
+  "back.i8.why": "The cause is known and small: the pin.",
+  "back.i9": "to which stage do you go back first?",
+  "back.i9.why": "No drawing can solve this. The list has to be talked over with the client.",
+  "back.i10": "to which stage do you go back first?",
+  "back.i10.why": "The idea has been tried in every way. The second idea is worth going back to.",
+  "back.i11": "to which stage do you go back first?",
+  "back.i11.why": "The test was unfair. Let people try who have never seen it.",
+  "back.i12": "to which stage do you go back first?",
+  "back.i12.why": "The ramp solved a part. The problem as people live it had not been understood.",
+  "back.i13": "to which stage do you go back first?",
+  "back.i13.why": "Quick is no test. Agree on a time, and then test again.",
+  "back.i14": "to which stage do you go back first?",
+  "back.i14.why": "A change in the drawing does it. The need was on the list already.",
+  "back.i15": "to which stage do you go back first?",
+  "back.i15.why": "The material belongs to the idea, and it fails as a whole.",
+  "back.i16": "to which stage do you go back first?",
+  "back.i16.why": "The sun warmed the thermometer. Measure again in the shade.",
+  "back.i17": "to which stage do you go back first?",
+  "back.i17.why": "The numbers on the drawing need their units. The idea and the list are sound.",
+  "back.i18": "to which stage do you go back first?",
+  "back.i18.why": "The team never made sure what was wanted.",
+  "back.i19": "to which stage do you go back first?",
+  "back.i19.why": "The list lacks the cold. Add a line, and then test for it.",
+  "back.i20": "to which stage do you go back first?",
+  "back.i20.why": "The trial was disturbed. Repeat it before anything is changed.",
+  "back.i21": "to which stage do you go back first?",
+  "back.i21.why": "The shape is the idea, and the shape is the cause.",
+  "back.i22": "to which stage do you go back first?",
+  "back.i22.why": "One measure in the plan is wrong.",
+  "back.i23": "to which stage do you go back first?",
+  "back.i23.why": "The cause had been guessed and not looked at.",
+  "back.i24": "to which stage do you go back first?",
+  "back.i24.why": "The thing does what the list says. The number on the list is wrong."
+ }
+}

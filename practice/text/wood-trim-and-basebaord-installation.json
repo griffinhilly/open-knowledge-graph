@@ -1,0 +1,179 @@
+{
+ "title": "Planning trim and baseboard",
+ "intro": "You are learning how trim meets at corners and how to make a cutting list. You measure, draw and test with cardboard; saws and nailers belong to a trained grown-up.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  }
+ },
+ "tasks": {
+  "which-joint-goes-here": {
+   "title": "Which joint goes here?",
+   "about": "This checks that you can choose the joint for a corner or an end."
+  },
+  "measure-and-join": {
+   "title": "Measure and join",
+   "about": "This checks that you can judge angles, lengths and safe steps for trim."
+  },
+  "half-the-corner": {
+   "title": "Half the corner",
+   "about": "This checks that you can find half of an angle, or the whole from one half."
+  },
+  "cutting-list": {
+   "title": "Make a cutting list",
+   "materials": "Paper, pencil and ruler. Cardboard strips, scissors and a shoe box for the corners.",
+   "setup": "A made-up room:\n{r}",
+   "say": "Draw the room from above and number the walls.\nList wall, length, left end and right end.\nAdd up, add 10 percent, divide by 8.\nCompare:\n{k}\nFit two cardboard strips around a box corner. Which angle has each?\nWhat must the cutter measure again?",
+   "watch": [
+    {
+     "see": "If you forgot the door:",
+     "means": "Baseboard stops at the frame.",
+     "next": "Take the width of the door away."
+    },
+    {
+     "see": "If all ends are called “45”:",
+     "means": "That fits only outer corners of 90 degrees.",
+     "next": "Write the kind of joint, and the measured angle."
+    },
+    {
+     "see": "If the number of boards is exact:",
+     "means": "A real room needs whole pieces that fit the walls.",
+     "next": "Try to place the lengths on the boards with a drawing."
+    },
+    {
+     "see": "If your cardboard has a gap:",
+     "means": "The corner of the box may not be square either.",
+     "next": "Change the angle a little and note it."
+    }
+   ],
+   "safety": "Cardboard and scissors only: no saw, no nailer and no wall. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Pulling off old painted trim makes such dust too, so the same rule holds for it.",
+   "values": {
+    "11 by 13 feet, one door of 3 feet in a short wall, four hollow corners": "The room is 11 by 13 feet.\nA short wall has one door of 3 feet. There are four hollow corners.",
+    "8 by 9 feet, one door of 2.5 feet, a pillar of 1 by 1 foot standing in a corner, so that one outside corner is added": "The room is 8 by 9 feet and has one door of 2.5 feet.\nA pillar of 1 by 1 foot stands in a corner, so one outside corner is added.",
+    "14 by 15 feet, two doors of 3 feet each, four hollow corners": "The room is 14 by 15 feet.\nIt has two doors of 3 feet each and four hollow corners.",
+    "6 by 7 feet, one door of 2.5 feet, a cupboard that covers 4 feet of one wall": "The room is 6 by 7 feet and has one door of 2.5 feet.\nA cupboard covers 4 feet of one wall.",
+    "48 minus 3 is 45 feet. Plus 10 percent: 49.5 feet. Boards of 8 feet: at least 7; the list may need more, since pieces do not always fit": "48 minus 3 is 45 feet. Plus 10 percent makes 49.5 feet.\nYou need at least 7 boards of 8 feet.\nThe list may need more, since pieces do not always fit.",
+    "58 minus 6 is 52 feet. Plus 10 percent: 57.2 feet. At least 8 boards of 8 feet, and joints on the long walls": "58 minus 6 is 52 feet. Plus 10 percent makes 57.2 feet.\nYou need at least 8 boards of 8 feet, with joints on the long walls.",
+    "26 minus 2.5 minus 4 is 19.5 feet. Plus 10 percent: 21.45 feet. At least 3 boards of 8 feet. Square ends at the cupboard": "26 minus 2.5 minus 4 is 19.5 feet. Plus 10 percent makes 21.45 feet.\nYou need at least 3 boards of 8 feet, with square ends at the cupboard.",
+    "34 minus 2.5 is 31.5 feet; the pillar does not change the distance around: it takes away as much as it adds. Plus 10 percent: 34.65 feet. At least 5 boards of 8 feet. One outside miter": "34 minus 2.5 is 31.5 feet.\nThe pillar does not change the distance around: it takes away as much as it adds.\nPlus 10 percent makes 34.65 feet, so at least 5 boards of 8 feet.\nThere is one outside miter."
+   }
+  }
+ },
+ "lines": {
+  "jnt": "A place where two pieces of shaped baseboard, or a board and something else, meet. What do carpenters mostly use? Tap one. Then tap the check mark.",
+  "jnt.o": "Two slanted ends meet, so that the front shows no cut end.",
+  "jnt.i": "One piece runs into the corner, and the next is cut to its shape.",
+  "jnt.x": "The board stops flat against something, or its end is hidden.",
+  "jnt.w1": "The corner points at you.",
+  "jnt.w2": "Each turn goes around an outer edge.",
+  "jnt.w3": "The pattern runs around each turn.",
+  "jnt.w4": "Both pieces are cut at a slant.",
+  "jnt.w5": "The board turns around two outer edges.",
+  "jnt.w6": "Each piece takes half of the angle.",
+  "jnt.w7": "It points out into the room.",
+  "jnt.w8": "All four corners point outward.",
+  "jnt.w9": "The strip turns an outer edge.",
+  "jnt.w10": "Slanted cuts hide the ends.",
+  "jnt.w11": "The corner points away from you.",
+  "jnt.w12": "You can put a broom into this corner.",
+  "jnt.w13": "It is hollow.",
+  "jnt.w14": "Each of them is hollow.",
+  "jnt.w15": "Two walls close in on it.",
+  "jnt.w16": "Both walls look into the room.",
+  "jnt.w17": "They point away from the room.",
+  "jnt.w18": "A cut that follows the shape hides such movement.",
+  "jnt.w19": "A shaped cut forgives a corner that is not square.",
+  "jnt.w20": "Things fit into a hollow corner.",
+  "jnt.w21": "The frame is thicker, so the end is covered from view.",
+  "jnt.w22": "The next piece will cover it.",
+  "jnt.w23": "Its end stands flat against the side.",
+  "jnt.w24": "Both ends meet something flat.",
+  "jnt.w25": "Nothing has to match.",
+  "jnt.w26": "The stone hides the cut.",
+  "jnt.w27": "Both ends stand flat against something.",
+  "jnt.w28": "The stair's side is thicker.",
+  "jnt.w29": "There is no pattern to carry on.",
+  "jnt.w30": "Such corner blocks exist to make slanted cuts needless.",
+  "trim.i1": "What angle does each piece of a miter take? Tap one. Then tap the check mark.",
+  "trim.i1.why": "Two equal parts make up the corner.",
+  "trim.i2": "What will you see? Tap one. Then tap the check mark.",
+  "trim.i2.why": "94 divided by 2 is 47, so 2 degrees are missing on each side.",
+  "trim.i3": "What does each piece take? Tap one. Then tap the check mark.",
+  "trim.i3.why": "Half of 130 is 65; 45 is right only for a corner of 90.",
+  "trim.i4": "What disproves this fastest? Tap one. Then tap the check mark.",
+  "trim.i4.why": "One counterexample is enough.",
+  "trim.i5": "What does the plan need? Tap one. Then tap the check mark.",
+  "trim.i5.why": "Joints in long walls lie over a stud.",
+  "trim.i6": "How much baseboard, without waste? Tap one. Then tap the check mark.",
+  "trim.i6.why": "All the way around is 50, and there is no board at the door.",
+  "trim.i7": "How many boards at least? Tap one. Then tap the check mark.",
+  "trim.i7.why": "51.7 feet are needed, and 6 boards are only 48.",
+  "trim.i8": "What now? Tap one. Then tap the check mark.",
+  "trim.i8.why": "Two different numbers mean that at least one is wrong.",
+  "trim.i9": "What comes first? Tap one. Then tap the check mark.",
+  "trim.i9.why": "Pulling off painted trim breaks paint into dust and chips.",
+  "trim.i10": "What did they miss? Tap one. Then tap the check mark.",
+  "trim.i10.why": "Drywall alone hardly holds a nail.",
+  "trim.i11": "Why is that a bad spot? Tap one. Then tap the check mark.",
+  "trim.i11.why": "Cables run beside the studs near outlets; a detector for live cables comes first.",
+  "trim.i12": "What does everybody do? Tap one. Then tap the check mark.",
+  "trim.i12.why": "Gas: no switch, no phone inside, no searching.",
+  "trim.i13": "What will show after a winter? Tap one. Then tap the check mark.",
+  "trim.i13.why": "The two pieces move; a tight fit is better than filler.",
+  "trim.i14": "What do they do? Tap one. Then tap the check mark.",
+  "trim.i14.why": "End grain drinks much more than the face.",
+  "trim.i15": "What is that good for? Tap one. Then tap the check mark.",
+  "trim.i15.why": "Cardboard is cheap, and it shows the real corner.",
+  "trim.i16": "Which one can be saved? Tap one. Then tap the check mark.",
+  "trim.i16.why": "You can take wood away, but not add it.",
+  "trim.i17": "What is the rule for the grown-up? Tap one. Then tap the check mark.",
+  "trim.i17.why": "Hands stay at least 6 inches from the blade.",
+  "trim.i18": "What was forgotten? Tap one. Then tap the check mark.",
+  "trim.i18.why": "It can still shoot; the nose never points at a person.",
+  "trim.i19": "Why does it look better than an open miter? Tap one. Then tap the check mark.",
+  "trim.i19.why": "Both joints move, but one hides it.",
+  "trim.i20": "What is missing? Tap one. Then tap the check mark.",
+  "trim.i20.why": "84 inches with two outside miters is another piece than 84 with square ends.",
+  "trim.i21": "What is half of it? Tap one. Then tap the check mark.",
+  "trim.i21.why": "Some saws count from the square cut and would show 30; the manual tells how to read the scale.",
+  "trim.i22": "What do carpenters add? Tap one. Then tap the check mark.",
+  "trim.i22.why": "Small round strips follow the floor better.",
+  "trim.i23": "Do they fit? Tap one. Then tap the check mark.",
+  "trim.i23.why": "8 feet are 96 inches, and each cut takes a little too.",
+  "trim.i24": "What is your part? Tap one. Then tap the check mark.",
+  "trim.i24.why": "A good list prevents most mistakes; the machines belong to a trained grown-up."
+ }
+}

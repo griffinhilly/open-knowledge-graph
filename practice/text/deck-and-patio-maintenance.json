@@ -1,0 +1,199 @@
+{
+ "title": "Caring for decks and patios",
+ "intro": "You are learning what holds a deck up and how to spot danger from the ground. You also plan surface care. A soft, rotten or moving part means everybody off, and a professional comes.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "You may have treated something safe and simple as an emergency.",
+   "next": "Write down what was seen and what changed. Compare with last time."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  },
+  "adds-two-sides": {
+   "means": "You may have added the two sides.",
+   "next": "Draw the first row. Ask how many rows like it there are."
+  },
+  "one-row-off": {
+   "means": "You may have counted one row or column too many or too few.",
+   "next": "Touch each row and say how many so far."
+  }
+ },
+ "tasks": {
+  "off-care-or-fine": {
+   "title": "Off, care or fine?",
+   "about": "This checks that you can tell a danger from ordinary care and from nothing at all."
+  },
+  "care-or-harm": {
+   "title": "Care or harm?",
+   "about": "This checks that you can judge what helps a deck or patio and what does harm."
+  },
+  "how-big-is-the-surface": {
+   "title": "How big is it?",
+   "about": "This checks that you can work out the area of a surface."
+  },
+  "inspection-note": {
+   "title": "Write the inspection note",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "A made-up report:\n{d}",
+   "say": "Write a note to a professional in five lines.\nSay what, how old, how large, what was seen and what is still unknown.\nUnderline the finding that decides what happens first.\nWrite who may walk on it until then.\nCompare:\n{k}\nShorten the note so that it fits on a phone screen.",
+   "watch": [
+    {
+     "see": "If the area comes first in a note about a loose deck:",
+     "means": "Danger goes before numbers.",
+     "next": "Put the finding that can hurt someone on top."
+    },
+    {
+     "see": "If you wrote “it is rotten” from a picture:",
+     "means": "A picture shows dark wood, not rot.",
+     "next": "Write what is seen, and ask for a check."
+    },
+    {
+     "see": "If “what is unknown” is empty:",
+     "means": "Nobody has looked under the deck yet.",
+     "next": "Write that down."
+    },
+    {
+     "see": "If you planned a cleaner for wood from before 2004:",
+     "means": "It may set arsenic free.",
+     "next": "Write: no cleaner, no sanding, ask first."
+    }
+   ],
+   "safety": "Paper only. A deck that sags, sways or pulls away from the house, or has a soft or rotten post, stair, joist, railing or ledger board: everybody stays off it and out from under it until a professional has inspected and repaired it. Outdoor wood built before 2004 may be treated with arsenic (CCA). Do not sand it, do not power-wash it, use no bleach, deck cleaner, stripper or brightener on it, and never burn it. Wash your hands after touching it.",
+   "values": {
+    "a wooden deck from 2014, 9 by 14 feet, firm; water soaks in at once; leaves in one corner": "A firm wooden deck from 2014 measures 9 by 14 feet.\nWater soaks in at once. Leaves lie in one corner.",
+    "a raised deck from 1995, 12 by 12 feet; a gap of one inch at the house wall; the boards look new": "A raised deck from 1995 measures 12 by 12 feet.\nThere is a gap of one inch at the house wall. The boards look new.",
+    "a paver patio, 9 by 16 feet; sand missing in 12 joints; one stone stands half an inch high": "A patio of pavers measures 9 by 16 feet.\nSand is missing in 12 joints. One stone stands half an inch high.",
+    "a composite deck from 2020, 8 by 15 feet; green film in the shade; the railing is loose": "A composite deck from 2020 measures 8 by 15 feet.\nThere is green film in the shade. The railing is loose.",
+    "126 square feet; a grown-up cleans it, lets it dry and seals it; no danger seen from the ground": "The area is 126 square feet. A grown-up cleans it, lets it dry and seals it. No danger is seen from the ground.",
+    "144 square feet, but that does not matter now: everybody off and out from under, a professional comes first; the wood may hold arsenic": "The area is 144 square feet, but that does not matter now. Everybody stays off and out from under, and a professional comes first. The wood may hold arsenic.",
+    "144 square feet; reset the stone, refill the joints in dry weather; until then mark the stone": "The area is 144 square feet. A grown-up resets the stone and refills the joints in dry weather. Until then, mark the stone.",
+    "120 square feet; railing first: everybody off until a professional has fixed it; then a grown-up washes it; nothing to seal": "The area is 120 square feet. The railing comes first: everybody stays off until a professional has fixed it. Then a grown-up washes the deck. There is nothing to seal."
+   }
+  }
+ },
+ "lines": {
+  "deck": "A finding on a deck or patio. What does it call for? Tap one. Then tap the check mark.",
+  "deck.o": "A part that holds people up may give way.",
+  "deck.c": "The surface needs cleaning, sealing or filling before it gets worse.",
+  "deck.n": "This is how the material looks or behaves.",
+  "deck.w1": "The frame or its joints no longer hold it stiff.",
+  "deck.w2": "The board that ties it to the house is letting go.",
+  "deck.w3": "A loose railing is one of the most common ways to fall.",
+  "deck.w4": "A post that crumbles cannot carry its load.",
+  "deck.w5": "Soft wood has rotted and can break under the next step.",
+  "deck.w6": "A beam or joist bends under the load.",
+  "deck.w7": "Bolts and wood are failing at the most important joint.",
+  "deck.w8": "A split beam can break without another warning.",
+  "deck.w9": "Nails can pull out, so a professional checks how it is held.",
+  "deck.w10": "The ledger board is rotten.",
+  "deck.w11": "The protection has worn off.",
+  "deck.w12": "Algae grow on damp wood; shoes slip on it.",
+  "deck.w13": "Sun has worn the surface.",
+  "deck.w14": "Water gets in and freezes.",
+  "deck.w15": "Stones shift when nothing holds them.",
+  "deck.w16": "Roots and wet soil open the joint further.",
+  "deck.w17": "They keep the wood damp.",
+  "deck.w18": "Toes catch on it; it can be reset.",
+  "deck.w19": "The path takes the wear first.",
+  "deck.w20": "The wood under a pot never dries.",
+  "deck.w21": "They are there so that water runs off.",
+  "deck.w22": "The protection still works.",
+  "deck.w23": "Wood swells and shrinks.",
+  "deck.w24": "Fresh wood changes color with time.",
+  "deck.w25": "Dark boards heat up; shoes on.",
+  "deck.w26": "The surface weathers unevenly.",
+  "deck.w27": "Knots hold resin and are denser.",
+  "deck.w28": "Stone and concrete take up a little water.",
+  "deck.w29": "A fresh report by a professional counts.",
+  "deck.w30": "Ants on the way to food do no harm to concrete.",
+  "care.i1": "What has nobody looked at? Tap one. Then tap the check mark.",
+  "care.i1.why": "Ledger board, joists and posts rot out of sight.",
+  "care.i2": "What comes before? Tap one. Then tap the check mark.",
+  "care.i2.why": "Sealer does not hold on dirt or on damp wood.",
+  "care.i3": "What stands against using it? Tap one. Then tap the check mark.",
+  "care.i3.why": "Such wood gets no cleaner, no bleach, no sanding and no pressure washer.",
+  "care.i4": "What does the jet do? Tap one. Then tap the check mark.",
+  "care.i4.why": "The surface turns rough and wears out faster.",
+  "care.i5": "What does it tell you? Tap one. Then tap the check mark.",
+  "care.i5.why": "Salts travel with the water and stay behind when it dries.",
+  "care.i6": "Why is it nothing for home use? Tap one. Then tap the check mark.",
+  "care.i6.why": "Splashes and vapor do harm, and with bleach it makes poison gas.",
+  "care.i7": "What happens in it? Tap one. Then tap the check mark.",
+  "care.i7.why": "Water takes up about 9 percent more room as ice.",
+  "care.i8": "What is still needed? Tap one. Then tap the check mark.",
+  "care.i8.why": "Dirt that stays damp feeds mold, but there is nothing to seal.",
+  "care.i9": "How many cans for two coats? Tap one. Then tap the check mark.",
+  "care.i9.why": "120 times 2 is 240, more than one can and less than two.",
+  "care.i10": "How much is left to seal? Tap one. Then tap the check mark.",
+  "care.i10.why": "168 minus 12 is 156.",
+  "care.i11": "What do you do? Tap one. Then tap the check mark.",
+  "care.i11.why": "Nobody goes under a deck that may fall.",
+  "care.i12": "What now? Tap one. Then tap the check mark.",
+  "care.i12.why": "The post is rotten and may not hold.",
+  "care.i13": "Which message helps? Tap one. Then tap the check mark.",
+  "care.i13.why": "A clear note in writing starts the repair.",
+  "care.i14": "What is the wise order? Tap one. Then tap the check mark.",
+  "care.i14.why": "A crowd is the heaviest load that a deck ever sees.",
+  "care.i15": "What does the bag probably say? Tap one. Then tap the check mark.",
+  "care.i15.why": "Rain can wash it out before it sets.",
+  "care.i16": "What is the safe choice for the grown-up? Tap one. Then tap the check mark.",
+  "care.i16.why": "Two products can react, also on a wet floor.",
+  "care.i17": "Why does that matter? Tap one. Then tap the check mark.",
+  "care.i17.why": "Rot needs damp wood.",
+  "care.i18": "Which one is more likely to rot? Tap one. Then tap the check mark.",
+  "care.i18.why": "Rot fungi need wet wood; sun grays the surface.",
+  "care.i19": "What is wise? Tap one. Then tap the check mark.",
+  "care.i19.why": "A real danger is a reason to stay off, not to pay on the spot.",
+  "care.i20": "What is the danger with old treated wood? Tap one. Then tap the check mark.",
+  "care.i20.why": "Wood treated before 2004 may hold arsenic.",
+  "care.i21": "What builds up? Tap one. Then tap the check mark.",
+  "care.i21.why": "The gas has no smell and kills; engines run far outside only.",
+  "care.i22": "Which one needs sealing? Tap one. Then tap the check mark.",
+  "care.i22.why": "Drops mean that the water stays out.",
+  "care.i23": "What is better? Tap one. Then tap the check mark.",
+  "care.i23.why": "Dust from concrete can hold silica.",
+  "care.i24": "What does a professional look for there? Tap one. Then tap the check mark.",
+  "care.i24.why": "Wood that touches wet soil rots first."
+ }
+}

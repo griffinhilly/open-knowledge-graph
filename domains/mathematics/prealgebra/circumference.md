@@ -19,61 +19,99 @@ status: validated
 # Circumference of Circles
 
 ## Core Idea
-Circumference is the distance around a circle. The formulas are C = pi * d (pi times the diameter) or equivalently C = 2 * pi * r (two times pi times the radius). The constant pi (approximately 3.14159) is the ratio of any circle's circumference to its diameter — this ratio is always the same regardless of the circle's size. Pi is irrational, meaning its decimal representation never terminates or repeats. Understanding circumference introduces students to this fundamental constant and to the geometry of curved shapes.
+The “circumference” is the distance around a circle. Divide it by the distance across through the center, the “diameter.” You get the same number for every circle: pi (π), about 3.14. So C = π × d, and since d is twice the radius r, also C = 2 × π × r. Pi has endless decimals without a repeating pattern, so 3.14 is close but not exact.
 
 ## How It's Best Learned
-Have students measure the circumference and diameter of several circular objects (cans, plates, wheels) and compute the ratio — they will discover it is always approximately 3.14. This builds ownership of the concept rather than imposing the formula. Practice computing circumference given radius or diameter. Emphasize the relationship between radius and diameter (d = 2r). Use pi = 3.14 or the pi key on a calculator.
+1. Wrap a strip of paper once around a can and mark it. Measure the strip and the distance across. Use things that are not hot and not made of glass.
+2. Divide around by across. Do it with two more things. Expect results a little above 3.
+3. Draw a circle with its radius and its diameter. Write down which one is given before you use a formula.
+4. Work out C for a diameter of 10: it is exactly 10π, or about 31.4.
+5. Go backward. The way around is 62.8, so the way across is about 62.8 ÷ 3.14 = 20.
+
+Say which answer you want: an exact one keeps π, and an estimate uses 3.14 or the π key. If you are stuck, estimate first: three times across and a bit more.
 
 ## Common Misconceptions
-- Confusing radius and diameter (using one when the formula calls for the other).
-- Squaring pi or squaring the diameter in the circumference formula (mixing up circumference and area formulas).
-- Thinking pi = 3.14 exactly rather than understanding it is an approximation.
+- “Radius 6, so C = 6π.” The formula with d needs the diameter, which is 12. So C = 12π.
+- “C = π × r².” That is the area. Around the circle nothing is squared, and the unit is cm, not square cm.
+- “Pi is 3.14.” That is rounded from 3.14159... The fraction 22/7 is close too, and not exact.
+- “A larger circle has a larger pi.” Around and across grow together.
+- “Twice the radius gives four times the circumference.” It gives twice. It is the area that gets four times as large.
 
 ## Questions
 
 ```yaml
-- question: "A student is asked to find the circumference of a circle with radius 6 cm. She uses the formula C = π × d and substitutes 6 for d, getting C = 6π cm. Is her answer correct?"
+- question: "Omar wants the circumference of a circle with radius 6 cm. He writes C = π × 6 = 6π. What should he have written?"
   type: multiple-choice
   options:
-    - "Yes — both formulas give the same answer, so substituting either r or d produces 6π"
-    - "No — she substituted the radius where the formula requires the diameter; the correct answer is 12π cm"
-    - "No — she should have used C = 2πr, and that formula gives C = 36π cm"
-    - "Yes — for a circle with radius 6, the diameter is also 6"
+    - "6π is right"
+    - "12π"
+    - "36π"
+    - "3π"
   answer: 1
-  explanation: "C = πd requires the diameter, not the radius. The diameter is twice the radius, so d = 2 × 6 = 12 cm. The correct answer is C = π × 12 = 12π cm. Alternatively, using C = 2πr directly: C = 2 × π × 6 = 12π cm. Both formulas give the same answer because they express the same relationship — but you must use the right measurement in each formula. The most common error is plugging the radius into C = πd."
+  explanation: "C = π × d, and d = 2 × 6 = 12, so C = 12π. Writing 6π puts the radius in the place of the diameter. 36π is the number for the area. 3π halves where the radius has to be doubled."
 
 - question: "You measure the circumference and diameter of three circular objects: a coin, a dinner plate, and a bicycle wheel. You then compute C ÷ d for each. What should you find?"
   type: multiple-choice
   options:
-    - "A different ratio for each object, since larger circles have a larger ratio"
-    - "A ratio close to 3.14159 for each object, because this ratio is constant for all circles"
-    - "A ratio equal to the radius of each circle"
-    - "A ratio of exactly 3.14 for each, because π equals 3.14"
+    - "A larger ratio for a larger object, since its circle is larger"
+    - "About 3.14 for each, since the ratio is the same for all circles"
+    - "A ratio that is equal to the radius of each of the three circles"
+    - "Exactly 3.14 for each, because pi is exactly the number 3.14"
   answer: 1
-  explanation: "Pi is defined as the ratio C/d, and this ratio is the same for every circle regardless of size. This is a discovered fact of geometry, not a human convention. A coin and a bicycle wheel have vastly different sizes but identical C/d ratios — approximately 3.14159. Note that 3.14 is only an approximation; the true value of π is irrational and never terminates or repeats exactly. This universality is what makes π a fundamental constant rather than a circle-specific measurement."
+  explanation: "Pi is the ratio C ÷ d, and it is the same for every circle, large or small. It is a fact about circles, not something people agreed on. 3.14 is only an approximation: the decimals of π never end and never repeat."
 
 - question: "The ratio of circumference to diameter is the same for every circle, regardless of its size."
   type: true-false
   answer: true
-  explanation: "This is the fundamental property that defines π. No matter how large or small the circle, C/d = π ≈ 3.14159. This can be verified empirically by measuring real circular objects and computing the ratio — it is always approximately the same value. Pi is a fixed constant of geometry, not a variable that depends on circle size. This is why it appears in both circumference formulas: the ratio is always π, so C = π × d."
+  explanation: "A larger circle is an enlarged copy of a smaller one. Around and across grow by the same factor, so their ratio stays. That ratio is π, about 3.14. You can test it with a can and a plate."
 
 - question: "The circumference of a circle with radius 5 cm is 5π cm."
   type: true-false
   answer: false
-  explanation: "The circumference is C = 2πr = 2 × π × 5 = 10π cm. Equivalently, the diameter is d = 2r = 10 cm, so C = πd = 10π cm. The answer 5π would result from forgetting to multiply by 2 — either using C = πr (incorrect formula) or using the radius where the diameter belongs. This is the most common circumference error: confusing radius and diameter in the formula."
+  explanation: "The radius is 5 cm, so the diameter is 10 cm and the circumference is 10π cm. Whoever writes 5π has put the radius in the place of the diameter."
 
-- question: "Explain why the formulas C = πd and C = 2πr give identical results for any circle. What is the relationship that makes them equivalent?"
+- question: "Why do C = π × d and C = 2 × π × r always give the same result?"
   type: short-answer
-  answer: "The diameter of a circle is always exactly twice its radius: d = 2r. Substituting this into C = πd gives C = π(2r) = 2πr, which is exactly the other formula. They express the same relationship in terms of different measurements of the same circle. If you know the radius, use C = 2πr. If you know the diameter, use C = πd. Both arrive at the same circumference because the two formulas are algebraically identical."
-  explanation: "The equivalence is algebraic, not coincidental. The underlying truth is C/d = π for every circle, which gives C = πd. Since d = 2r always, substituting yields C = 2πr. Students sometimes think the two formulas are different rules — they are one rule expressed two ways depending on which circle measurement you start with."
+  answer: "The diameter is twice the radius, d = 2 × r. Put 2 × r in the place of d, and π × d becomes π × 2 × r."
+  explanation: "It is one rule written in two ways. Use the one that fits the length you know. With radius 5 and diameter 10, both give 10π."
 ```
 
 ## Explainer
 
-**Circumference** is simply the distance you would walk if you followed the edge of a circle all the way around. If you unwrapped that edge and laid it flat, it would form a straight line segment — and that length is the circumference. The question is: how long is that line compared to the circle's size?
+Picture a round pond. You can walk around it, or walk straight across. How much longer is the way around? A little more than three times.
 
-The key discovery is that the ratio of circumference to diameter is always the same, no matter how big or small the circle. A bicycle wheel three feet across has a circumference exactly pi times three feet. A coin a quarter-inch across has a circumference exactly pi times a quarter inch. The constant pi (approximately 3.14159) is built into the geometry of circles — it is not something humans invented or chose, but a fixed fact of mathematics. This is why pi appears in both formulas: C = pi × d (using diameter) and C = 2 × pi × r (using radius). Since the diameter is always twice the radius (d = 2r), these two formulas say exactly the same thing.
+Measure a can, a plate or a wheel. Divide the distance around by the distance across. You always get about 3.14. That number is called “pi,” written π. You can test this yourself with a strip of paper. Wrap it once around the can and mark it. Then see how often the distance across fits into it. It fits three times, with a little left over.
 
-To use the formulas, you just need to know which measurement you have. If you know the diameter, multiply by pi. If you know the radius, multiply by 2 and then by pi. For example, a circle with radius 5 cm has circumference C = 2 × pi × 5 = 10pi ≈ 31.4 cm. A circle with diameter 10 cm gives C = pi × 10 = 10pi — the same answer, because a radius of 5 cm means a diameter of 10 cm.
+Why is it always the same? A larger circle is an enlarged copy of a smaller one. The way around and the way across are enlarged by the same factor, so their ratio does not move.
 
-Pi is an **irrational number**, which means its decimal expansion goes on forever without repeating: 3.14159265358979... Using 3.14 is an approximation that is good enough for most purposes. When a problem asks for an exact answer, leave it in terms of pi (write "10pi" rather than "31.4"). When a problem asks for a decimal approximation, use 3.14 or the pi key on your calculator. These two circumference formulas are the foundation for more advanced circle geometry — the area formula A = pi × r² uses the same ingredients, and arc length (a portion of circumference) extends the same idea to parts of circles.
+The distance around is the “circumference,” C. The distance across through the center is the “diameter,” d. So:
+
+C = π × d
+
+The “radius,” r, goes from the center to the edge. It is half of the diameter. So also:
+
+C = 2 × π × r
+
+An answer such as 10π is exact. The number 31.4 is rounded, because pi is 3.14159... without end. Say which one you give.
+
+Worked example. A bicycle wheel has a radius of 35 cm. How far does it go in one turn, and how many turns make 1 kilometer?
+
+The diameter is:
+
+2 × 35 = 70 cm
+
+One turn lays the whole rim on the ground, so the wheel goes exactly 70π cm. With 3.14 that is about:
+
+3.14 × 70 = 219.8 cm
+
+That is about 2.2 meters. A kilometer is 1,000 meters:
+
+1,000 ÷ 2.198 is about 455
+
+So the wheel turns about 455 times. Check the first step with a rough number: 3 × 70 = 210, which is close to 219.8.
+
+You can also work backward. A tree trunk measures 94.2 cm around. It is about this thick:
+
+94.2 ÷ 3.14 = 30 cm
+
+Do not mix this up with the area of a circle, π × r × r. The area counts the squares inside. The circumference is a length, like a string laid around the edge. So its unit is cm or m, never square cm.

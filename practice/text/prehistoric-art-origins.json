@@ -1,0 +1,198 @@
+{
+ "title": "The first art",
+ "intro": "You are learning about the oldest pictures and carvings. You learn to keep apart what is found, what follows and what is imagined.",
+ "errors": {
+  "meaning": {
+   "means": "You may have trusted a sentence because it sounds sure.",
+   "next": "Ask: could a camera or a laboratory show this?"
+  },
+  "doubt": {
+   "means": "You may think that nothing so old can be known.",
+   "next": "Ask: what object or date does the sentence rest on?"
+  },
+  "against": {
+   "means": "You may be mixing up “not proven” and “proven wrong”.",
+   "next": "Name the find that would contradict it."
+  },
+  "toofar": {
+   "means": "You may be filling a gap with a good story.",
+   "next": "Cross out each word that nobody measured."
+  },
+  "date": {
+   "means": "You may be reading “at least” as “exactly”, or the date backward.",
+   "next": "Draw a line and mark where the work can lie."
+  },
+  "place": {
+   "means": "You may know the caves of one region only.",
+   "next": "Put each find on a map and add the year when it was dated."
+  },
+  "skill": {
+   "means": "You may be judging by age.",
+   "next": "Name one choice that the maker made."
+  }
+ },
+ "tasks": {
+  "found-or-imagined": {
+   "title": "Found or imagined?",
+   "about": "This checks that you can tell findings, ideas and contradicted claims apart."
+  },
+  "what-does-the-find-allow": {
+   "title": "What may you say?",
+   "about": "This checks that you can say what a date, a layer or a place allows."
+  },
+  "one-wall-three-columns": {
+   "title": "One wall, three columns",
+   "materials": "Paper and pencil, or a blank document",
+   "setup": "What the wall or object looks like:\n{w}",
+   "say": "Make three columns: “I see”, “it follows” and “I imagine”. Put at least three sentences into the first and two into each of the others. Think about this: {h}\nWrite a museum label of 40 words that uses only the first two columns. Read it to a partner, or aloud to yourself. Which word still claims too much?",
+   "watch": [
+    {
+     "see": "If a purpose stands in your first column:",
+     "means": "That is easy to do, since it feels like seeing.",
+     "next": "Ask: would a camera record it?"
+    },
+    {
+     "see": "If your middle column is empty:",
+     "means": "It is the hardest one.",
+     "next": "Use what lies under or over something, or what must have been carried in."
+    },
+    {
+     "see": "If your label is full of “perhaps”:",
+     "means": "Caution is good, but the reader wants to know something.",
+     "next": "Begin with what is certain."
+    },
+    {
+     "see": "If your third column holds a good story:",
+     "means": "Imagining is allowed there.",
+     "next": "Keep it, and mark it as yours."
+    }
+   ]
+  },
+  "a-meter-of-time": {
+   "title": "A meter of time",
+   "materials": "A paper strip 100 cm long, for example four sheets cut and taped together; ruler; pencil",
+   "setup": "The strip is 100,000 years, so 1 cm is 1,000 years. The right end is today. These go on it:\n{a}\n{b}\n{c}\n{d}",
+   "say": "For each place, divide the years by 1,000 and measure from the right end. Mark finds that say “at least” with an arrow toward older times. Answer: {q}\nMark your own life: it is thinner than the pencil line. Beside each find, write the year when you looked up the date. Dates of rock art change.",
+   "watch": [
+    {
+     "see": "If you measure from the left end:",
+     "means": "The numbers mean years ago.",
+     "next": "Put your finger on today and count back."
+    },
+    {
+     "see": "When the last two marks lie close together:",
+     "means": "On this scale they are recent.",
+     "next": "Write the names above and below the line."
+    },
+    {
+     "see": "If you call the left end the beginning of art:",
+     "means": "It is only the end of your strip.",
+     "next": "Write “older finds possible” there."
+    }
+   ],
+   "safety": "Cut away from your hand with the scissors, sitting down."
+  }
+ },
+ "lines": {
+  "kind": "What kind of sentence is this? Tap one. Then tap the check mark.",
+  "kind.f": "It rests on an object, a count or a dating.",
+  "kind.i": "It says why something was made, and nobody wrote that down.",
+  "kind.x": "At least one find contradicts it.",
+  "kind.w1": "The material can be looked at and tested.",
+  "kind.w2": "The pieces were counted by the people who joined them.",
+  "kind.w3": "The hours were counted while the copy was made with stone tools.",
+  "kind.w4": "Somebody counted the animals that can be named.",
+  "kind.w5": "The red traces on the stone were tested for seven years.",
+  "kind.w6": "Two shells with the old mixture were dug up.",
+  "kind.w7": "The age of the crust is measured in a laboratory.",
+  "kind.w8": "You can see which line crosses over which.",
+  "kind.w9": "The shape of the color shows how it got there.",
+  "kind.w10": "The worn spots can be seen on the shells.",
+  "kind.w11": "Tiny samples of the color were tested.",
+  "kind.w12": "The place of the find was written down.",
+  "kind.w13": "It may be so, but no painter left us a reason.",
+  "kind.w14": "It is one theory, built on comparisons with later peoples.",
+  "kind.w15": "The figure shows what it looks like, not what people believed about it.",
+  "kind.w16": "A hand is there; what it was meant to say is lost.",
+  "kind.w17": "It would fit some caves, but nothing proves it.",
+  "kind.w18": "Some scholars argue for it, others are not convinced.",
+  "kind.w19": "Hard to reach is a finding; holy is a reading of it.",
+  "kind.w20": "We have the figures, but no word about their use.",
+  "kind.w21": "The order in which people looked is not known.",
+  "kind.w22": "That is possible too, and just as hard to prove.",
+  "kind.w23": "It would explain some walls, but it cannot be tested yet.",
+  "kind.w24": "That they were worn is likely; what they said about people is a guess.",
+  "kind.w25": "Older ones have been dated in Indonesia and South Africa.",
+  "kind.w26": "The pictures are tens of thousands of years older than farming.",
+  "kind.w27": "A lion with a human body never stood in front of anybody.",
+  "kind.w28": "The colors found there are reds, yellows, browns and blacks.",
+  "kind.w29": "At Lascaux people lived mainly on reindeer, yet horses fill the walls.",
+  "kind.w30": "Carved figures, beads and engraved stones are left as well.",
+  "kind.w31": "Early finds lie in Africa and Asia, far from each other.",
+  "kind.w32": "Pigment was ground, mixed and stored before it was used.",
+  "kind.w33": "The copy took weeks of work.",
+  "kind.w34": "The dates there fall into two times, thousands of years apart.",
+  "kind.w35": "Beads with worn holes have been found.",
+  "kind.w36": "A paint mixture in shells is about 100,000 years old.",
+  "infer.i1": "How old is the stencil?",
+  "infer.i1.why": "The stencil was there before the crust grew on it. So the crust gives the smallest possible age.",
+  "infer.i2": "Which was made first?",
+  "infer.i2.why": "What lies underneath was there first, as with stickers on a box.",
+  "infer.i3": "What exactly was dated?",
+  "infer.i3.why": "The test dates the wood. Old charcoal could be picked up and used later.",
+  "infer.i4": "What is the best remark?",
+  "infer.i4.why": "New finds and new ways of dating have changed the answer. That is why you name the year of a record.",
+  "infer.i5": "Which sentence will still be true after the next find?",
+  "infer.i5.why": "A record holds only until an older work is found or dated.",
+  "infer.i6": "What do some scholars conclude?",
+  "infer.i6.why": "If the date holds, somebody else was there: Neanderthals. The dates are still argued about.",
+  "infer.i7": "What does this tell us about the carver?",
+  "infer.i7.why": "Nobody meets such a being. It had to be put together in the mind.",
+  "infer.i8": "What follows?",
+  "infer.i8.why": "It was put together from many pieces, and some are missing. The age is not touched by this doubt.",
+  "infer.i9": "What does it show?",
+  "infer.i9.why": "The bulge is in the right place, so it was chosen.",
+  "infer.i10": "What is certain?",
+  "infer.i10.why": "Nobody gets there by chance, and it is dark. Why they came is another question.",
+  "infer.i11": "Which explanation must be ruled out first?",
+  "infer.i11.why": "What is left is not the same as what was made.",
+  "infer.i12": "What can you say?",
+  "infer.i12.why": "A gap on the map may mean that nobody has looked yet.",
+  "infer.i13": "What does that mean for our picture of early art?",
+  "infer.i13.why": "Stone, bone and ivory survive. So museums show those.",
+  "infer.i14": "Which claim needs the most proof?",
+  "infer.i14.why": "A simple idea can be found twice. A link between far places needs evidence.",
+  "infer.i15": "What does the copy allow?",
+  "infer.i15.why": "Warm damp breath feeds mold. In the copy it does no harm.",
+  "infer.i16": "Which label is fair and true?",
+  "infer.i16.why": "It says what is known and admits what is not. The other two add a judgment or a story.",
+  "infer.i17": "Which question tests the claim?",
+  "infer.i17.why": "It is an idea about the purpose. So ask what it rests on.",
+  "infer.i18": "What does this do to the idea of hunting magic?",
+  "infer.i18.why": "A theory should also explain the pictures that do not fit.",
+  "infer.i19": "What could explain it simply?",
+  "infer.i19.why": "Try the simple reason first: most people hold a tool in the right hand.",
+  "infer.i20": "What is the risk with very old pictures?",
+  "infer.i20.why": "They may have been signs, tools or prayers. Our word can hide that.",
+  "infer.i21": "Which is closer to our time, and by how much?",
+  "infer.i21.why": "40,000 − 25,000 = 15,000. A smaller number of years ago means closer to us.",
+  "infer.i22": "Which sentence fits?",
+  "infer.i22.why": "36,000 − 22,000 = 14,000. That is seven times the time from the year 1 to today.",
+  "infer.i23": "What does this do to the idea that art grew steadily from bad to good?",
+  "infer.i23.why": "The older work is not the simpler one. Style changes; it does not climb a ladder.",
+  "infer.i24": "Which is an idea, not a finding?",
+  "infer.i24.why": "Eight legs can be counted. Movement is a good idea about them, but still an idea.",
+  "infer.i25": "What is the weak point?",
+  "infer.i25.why": "Hand sizes give a likelihood, not a proof, for a single hand.",
+  "infer.i26": "What does this suggest?",
+  "infer.i26.why": "Nobody carries a load far without a reason. The reason itself stays open.",
+  "infer.i27": "How would you mend the sentence?",
+  "infer.i27.why": "A new guess is no better than the old one. Say what is open.",
+  "infer.i28": "Which age does not fit?",
+  "infer.i28.why": "The range runs from 38,000 to 42,000 years.",
+  "infer.i29": "Which sentence is an observation?",
+  "infer.i29.why": "Size can be measured. Toy and charm are uses that we only imagine.",
+  "infer.i30": "What can their knowledge give us?",
+  "infer.i30.why": "They can speak for their own tradition. They cannot speak for people in Ice Age France."
+ }
+}

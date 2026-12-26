@@ -1,0 +1,183 @@
+{
+ "title": "Stain and sealer for decks and fences",
+ "intro": "You are learning why coats on outdoor wood fail. You also choose a stain and plan how much to buy. Stain, cleaner and pressure washer are for grown-ups.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  }
+ },
+ "tasks": {
+  "why-did-the-coat-fail": {
+   "title": "Why did it fail?",
+   "about": "This checks that you can find the main reason a coat on outdoor wood went wrong."
+  },
+  "weigh-the-stain": {
+   "title": "Weigh the stain",
+   "about": "This checks that you can compare stains and plans and find the weak point."
+  },
+  "part-of-the-coverage": {
+   "title": "Part of the coverage",
+   "about": "This checks that you can work out a percent, such as lost coverage."
+  },
+  "buying-plan": {
+   "title": "Plan the buying",
+   "materials": "Paper and pencil, and a calculator if you like.",
+   "setup": "The job:\n{j}",
+   "say": "Draw the surface with its measures.\nWork out the area for all coats.\nFind the coverage that you plan with. Divide by it, and round up to whole cans.\nAdd three lines: what must be true of the weather, of the wood, and of the cloths afterward.\nCompare:\n{k}\nWrite what would change if the wood were twice as rough.",
+   "watch": [
+    {
+     "see": "If you rounded down:",
+     "means": "The last boards stay bare.",
+     "next": "Part of a can means one more can."
+    },
+    {
+     "see": "If you forgot the second side of a fence:",
+     "means": "Rain and sun reach both.",
+     "next": "Double the area."
+    },
+    {
+     "see": "If you took the percent from the area:",
+     "means": "It is the coverage that shrinks.",
+     "next": "Take the percent from the number on the can."
+    },
+    {
+     "see": "If the line about cloths is missing:",
+     "means": "Oily cloths can catch fire by themselves.",
+     "next": "Write: under water, metal can, tight lid, a grown-up."
+    }
+   ],
+   "safety": "Paper only: grown-ups handle stain, cleaner and pressure washer. Cloths with oil-based stain, oil paint or linseed oil can catch fire by themselves. Never leave them crumpled or in a bin. At once after use a grown-up puts them under water in a metal can with a tight lid. Outdoor wood built before 2004 may be treated with arsenic (CCA). Do not sand it, do not power-wash it, use no bleach, deck cleaner, stripper or brightener on it, and never burn it. Wash your hands after touching it.",
+   "values": {
+    "a deck of 12 by 16 feet from 2016, smooth boards, two coats; the can covers 200 square feet": "A deck of 12 by 16 feet from 2016 has smooth boards.\nIt gets two coats.\nThe can covers 200 square feet.",
+    "a fence 40 feet long and 6 feet high from 2010, both sides, one coat, rough wood; the label says 250, plan with 20 percent less": "A fence from 2010 is 40 feet long and 6 feet high.\nThe wood is rough. Both sides get one coat.\nThe label says 250 square feet. Plan with 20 percent less.",
+    "a deck of 10 by 16 feet from 2018 with a stair hole of 3 by 4 feet, two coats, weathered wood; the label says 200, plan with 30 percent less": "A deck of 10 by 16 feet from 2018 has a stair hole of 3 by 4 feet.\nThe wood is weathered. It gets two coats.\nThe label says 200 square feet. Plan with 30 percent less.",
+    "a deck of 9 by 12 feet from 1999, one coat; the can covers 150 square feet": "A deck of 9 by 12 feet from 1999 gets one coat.\nThe can covers 150 square feet.",
+    "192 square feet, two coats are 384. 384 divided by 200 is 1.92: 2 cans": "The area is 192 square feet. Two coats are 384.\n384 divided by 200 is 1.92, so you need 2 cans.",
+    "240 times 2 is 480. 250 minus 50 is 200. 480 by 200 is 2.4: 3 cans": "240 times 2 is 480. 250 minus 50 is 200.\n480 divided by 200 is 2.4, so you need 3 cans.",
+    "160 minus 12 is 148, two coats are 296. 200 minus 60 is 140. 296 by 140 is about 2.1: 3 cans": "160 minus 12 is 148. Two coats are 296.\n200 minus 60 is 140.\n296 divided by 140 is about 2.1, so you need 3 cans.",
+    "108 square feet: 1 can. But the wood may hold arsenic: no sanding, no cleaner, no pressure, and hands are washed": "The area is 108 square feet, so 1 can is enough.\nThe wood may hold arsenic: no sanding, no cleaner, no pressure washer. Wash your hands after touching it."
+   }
+  }
+ },
+ "lines": {
+  "coat": "A stained deck or fence has gone wrong. What is the main reason? Tap one. Then tap the check mark.",
+  "coat.a": "Dirt, water or an old coat kept the stain out.",
+  "coat.b": "Sun, rain, cold or haste spoiled the drying.",
+  "coat.c": "The stain or the quantity did not fit the wood.",
+  "coat.w1": "Living mildew was covered and not removed.",
+  "coat.w2": "The old coat closed the wood.",
+  "coat.w3": "Grease keeps stain out.",
+  "coat.w4": "Water still filled the fibers.",
+  "coat.w5": "Loose layers were left on.",
+  "coat.w6": "The spots were not cleaned.",
+  "coat.w7": "The smooth factory face did not let it in.",
+  "coat.w8": "Algae lay between coat and wood.",
+  "coat.w9": "The soap was left in the fibers.",
+  "coat.w10": "Dust was stained in.",
+  "coat.w11": "The coat had not dried.",
+  "coat.w12": "Heat takes the liquid away too fast.",
+  "coat.w13": "The edges dried within minutes.",
+  "coat.w14": "Water settled on it before it was dry.",
+  "coat.w15": "The label names a lowest temperature.",
+  "coat.w16": "Dry to the touch is not hard.",
+  "coat.w17": "The day was not calm.",
+  "coat.w18": "The first coat had no time.",
+  "coat.w19": "Too little dry time was left in the day.",
+  "coat.w20": "The edge dried during the break.",
+  "coat.w21": "With no pigment, sunlight reaches the wood.",
+  "coat.w22": "It was not made for sun and rain.",
+  "coat.w23": "Solid stain covers like paint.",
+  "coat.w24": "There was too little stain.",
+  "coat.w25": "The wood could not take up so much.",
+  "coat.w26": "A hard clear film does not follow the wood outdoors.",
+  "coat.w27": "The products do not fit together.",
+  "coat.w28": "It was not made for feet.",
+  "coat.w29": "Rough wood drinks more.",
+  "coat.w30": "Dark surfaces heat up more.",
+  "pick.i1": "Which kind fits? Tap one. Then tap the check mark.",
+  "pick.i1.why": "It lets the grain through and wears away slowly.",
+  "pick.i2": "Which kind hides most? Tap one. Then tap the check mark.",
+  "pick.i2.why": "It holds the most pigment, and it can peel later.",
+  "pick.i3": "What does it not stop? Tap one. Then tap the check mark.",
+  "pick.i3.why": "Without pigment the wood turns gray, though water still runs off for a while.",
+  "pick.i4": "How much is that? Tap one. Then tap the check mark.",
+  "pick.i4.why": "25 percent of 200 is 50, and 200 minus 50 is 150.",
+  "pick.i5": "How many cans? Tap one. Then tap the check mark.",
+  "pick.i5.why": "280 times 2 is 560. Three cans hold 450, and four hold 600.",
+  "pick.i6": "How large is the area? Tap one. Then tap the check mark.",
+  "pick.i6.why": "60 times 5 is 300, and there are two sides.",
+  "pick.i7": "What does that say about staining now? Tap one. Then tap the check mark.",
+  "pick.i7.why": "The old protection still works, so there is no need and no way in.",
+  "pick.i8": "What is wrong with the test? Tap one. Then tap the check mark.",
+  "pick.i8.why": "Give both boards the same place.",
+  "pick.i9": "What has to change? Tap one. Then tap the check mark.",
+  "pick.i9.why": "The wood may hold arsenic. A grown-up may use a penetrating stain without that work.",
+  "pick.i10": "What must never happen? Tap one. Then tap the check mark.",
+  "pick.i10.why": "Brightener is an acid, and acid with bleach makes poison gas.",
+  "pick.i11": "Where does this fail? Tap one. Then tap the check mark.",
+  "pick.i11.why": "What stays on top gets sticky or peels.",
+  "pick.i12": "What is the rule? Tap one. Then tap the check mark.",
+  "pick.i12.why": "Products work in different ways.",
+  "pick.i13": "What does a grown-up do now? Tap one. Then tap the check mark.",
+  "pick.i13.why": "The heat means that it has begun to react with air.",
+  "pick.i14": "Which one is less work to renew? Tap one. Then tap the check mark.",
+  "pick.i14.why": "Loose strips have to come off first.",
+  "pick.i15": "What comes before scraping? Tap one. Then tap the check mark.",
+  "pick.i15.why": "Old outdoor coats may hold lead, and flakes fall into the soil.",
+  "pick.i16": "What will the neighbor find? Tap one. Then tap the check mark.",
+  "pick.i16.why": "Mist travels; a brush or a calm day avoids it.",
+  "pick.i17": "What does a strong jet leave behind? Tap one. Then tap the check mark.",
+  "pick.i17.why": "The soft grain is washed out; the jet can also cut skin.",
+  "pick.i18": "Which side fades first? Tap one. Then tap the check mark.",
+  "pick.i18.why": "The south side gets more sunlight.",
+  "pick.i19": "With which number do you plan? Tap one. Then tap the check mark.",
+  "pick.i19.why": "Rough wood drinks more, so the low number is safer.",
+  "pick.i20": "What do you still not know? Tap one. Then tap the check mark.",
+  "pick.i20.why": "Only weeks outside can show that.",
+  "pick.i21": "What do you add to the plan? Tap one. Then tap the check mark.",
+  "pick.i21.why": "The sums and the forecast decide much of the result.",
+  "pick.i22": "What should be checked for safety? Tap one. Then tap the check mark.",
+  "pick.i22.why": "Some outdoor coats get slick; makers offer ones for walking.",
+  "pick.i23": "Which costs less per year? Tap one. Then tap the check mark.",
+  "pick.i23.why": "45 divided by 2 is 22.50, and 60 divided by 4 is 15.",
+  "pick.i24": "What comes first? Tap one. Then tap the check mark.",
+  "pick.i24.why": "A soft rail may break when you lean on it."
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "title": "Reading marks on walls and ceilings",
+ "intro": "You are learning to read a mark on a wall or ceiling and to ask what caused it. You look, photograph and describe; you do not scrape, poke or pick.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "jumps-to-the-end": {
+   "means": "You may have named a cause or a repair before the check.",
+   "next": "Ask which quick look would tell two causes apart."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "waits-too-long": {
+   "means": "You may be putting off something that gets worse by itself.",
+   "next": "Ask what water, weight or weather does to it in a year."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "You may have treated something safe and simple as an emergency.",
+   "next": "Write down what was seen and what changed. Compare with last time."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "knock-movement-or-water": {
+   "title": "Knock, movement or water?",
+   "about": "This checks that you can name what a mark points to."
+  },
+  "what-does-it-prove": {
+   "title": "What does it prove?",
+   "about": "This checks that you can tell what a sign shows and what it does not."
+  },
+  "from-sign-to-repair": {
+   "title": "From sign to repair",
+   "about": "This checks that you know the order from seeing a mark to mending it."
+  },
+  "damage-report": {
+   "title": "Write a damage report",
+   "materials": "Paper and pencil, or a blank document.",
+   "setup": "A made-up case:\n{c}",
+   "say": "Write a report with three headings: “seen”, “guess” and “next”.\nUnder “seen” stands only what a camera or a ruler could show.\nUnder “guess”, write one other cause that would also fit, and the sign that would rule it out.\nSay who does the next step.\nCompare:\n{k}\nCut your report to 60 words.",
+   "watch": [
+    {
+     "see": "If a cause has slipped into “seen”:",
+     "means": "A camera cannot show a cause.",
+     "next": "Move it to “guess”."
+    },
+    {
+     "see": "If you have only one possible cause:",
+     "means": "The first idea may be wrong.",
+     "next": "Ask what else could leave the same mark."
+    },
+    {
+     "see": "If your next step is “paint it”:",
+     "means": "That hides the sign and keeps the cause.",
+     "next": "Name the check that comes first."
+    },
+    {
+     "see": "If the numbers are missing:",
+     "means": "Nobody can compare later.",
+     "next": "Add the width and the dates."
+    }
+   ],
+   "safety": "Paper only. If a ceiling sags, bulges or drips: do not touch it, keep everybody out from under it, stay away from lights and switches near the water, and call a grown-up, who calls a professional. Do not touch or pick at peeling paint or a bumpy ceiling: they may hold lead or asbestos.",
+   "values": {
+    "a yellow ring on a bedroom ceiling, 5 inches wide in March and 9 inches in April, right below a bathroom": "A yellow ring on a bedroom ceiling lies right below a bathroom.\nIt was 5 inches wide in March and 9 inches in April.",
+    "a hairline crack from the corner of a door, the same width in January and July": "A hairline crack runs from the corner of a door.\nIt had the same width in January and July.",
+    "a crack in a basement wall that runs level, 1/4 inch wide, with one side standing out": "A level crack in a basement wall is 1/4 inch wide.\nOne side stands out.",
+    "paint in curls on a bathroom ceiling, a fan that does not turn, no stain above": "Paint hangs in curls on a bathroom ceiling.\nThe fan does not turn. There is no stain above.",
+    "Seen: a ring that grew by 4 inches in a month. Guess: a pipe or a seal upstairs. Next: a plumber, soon": "Seen: a ring that grew by 4 inches in a month.\nGuess: a pipe or a seal upstairs.\nNext: a plumber, soon.",
+    "Seen: a thin crack that does not grow. Guess: wood that moves with the seasons. Next: look again in half a year": "Seen: a thin crack that does not grow.\nGuess: wood that moves with the seasons.\nNext: look again in half a year.",
+    "Seen: a wide crack with a step. Guess: soil pressing from outside. Next: an engineer, now": "Seen: a wide crack with a step.\nGuess: soil pressing from outside.\nNext: an engineer, now.",
+    "Seen: curls, and a broken fan. Guess: steam. Next: the fan is repaired, the age of the paint is checked, then painting": "Seen: curls, and a broken fan.\nGuess: steam.\nNext: the fan is repaired, the age of the paint is checked, and then painting."
+   }
+  }
+ },
+ "lines": {
+  "dmg": "A sign on an inside wall or ceiling. What does it point to first? Tap one. Then tap the check mark.",
+  "dmg.k": "Something hit, scraped or pierced the surface.",
+  "dmg.v": "Parts of the house swell, shrink or settle, and the surface gives way.",
+  "dmg.w": "Moisture has reached the surface or the wall behind it.",
+  "dmg.w1": "The handle strikes there each time the door swings open.",
+  "dmg.w2": "The pattern matches the screws of the shelf.",
+  "dmg.w3": "Furniture rubbed there again and again.",
+  "dmg.w4": "The hook pulled off the top layer.",
+  "dmg.w5": "Corners get hit when things are carried past.",
+  "dmg.w6": "The hammer missed the nail and struck the wall.",
+  "dmg.w7": "Too much weight pulled the anchor from the drywall.",
+  "dmg.w8": "The tires touched the wall.",
+  "dmg.w9": "The frame was pushed along the wall.",
+  "dmg.w10": "The tape pulled harder than the paint could hold.",
+  "dmg.w11": "Corners of openings are weak spots when wood swells and shrinks.",
+  "dmg.w12": "Dry winter air shrinks the wood, and summer swells it again.",
+  "dmg.w13": "The seam opened when the sheets moved.",
+  "dmg.w14": "Drywall nails have worked loose as the studs dried.",
+  "dmg.w15": "The wood has shrunk across its width.",
+  "dmg.w16": "The opening has gone out of square; an engineer should look.",
+  "dmg.w17": "One part of the wall has sunk or lifted; an engineer should look.",
+  "dmg.w18": "Fresh lumber dries and settles.",
+  "dmg.w19": "Stiff filler cannot follow the movement.",
+  "dmg.w20": "The two parts have shifted; an engineer should look.",
+  "dmg.w21": "Water carries stains outward and leaves them at the edge.",
+  "dmg.w22": "Steam got behind the film and broke its hold.",
+  "dmg.w23": "Drywall softens when it stays wet.",
+  "dmg.w24": "Water has collected behind the film.",
+  "dmg.w25": "The glue between paper and core let go in the damp.",
+  "dmg.w26": "Moist air turns to water on the cold wall, and mold starts there.",
+  "dmg.w27": "Rain or melting snow gets in above.",
+  "dmg.w28": "Wood fibers swell when water stands on the floor.",
+  "dmg.w29": "Water came through the wall and left its salts behind.",
+  "dmg.w30": "The pattern follows the use of the shower.",
+  "prove.i1": "What was left out? Tap one. Then tap the check mark.",
+  "prove.i1.why": "As long as water comes, the stain returns; after that a stain-blocking primer is needed.",
+  "prove.i2": "What do you know? Tap one. Then tap the check mark.",
+  "prove.i2.why": "A dry stain tells about the past, not about the next storm.",
+  "prove.i3": "What matters most? Tap one. Then tap the check mark.",
+  "prove.i3.why": "Growth is a stronger sign than width alone; an engineer should look.",
+  "prove.i4": "Which fact speaks against it? Tap one. Then tap the check mark.",
+  "prove.i4.why": "Wood moves with the seasons, and thin surfaces crack there.",
+  "prove.i5": "What would make the photo useful? Tap one. Then tap the check mark.",
+  "prove.i5.why": "Only a measure and a date let you compare later.",
+  "prove.i6": "What is the first thing? Tap one. Then tap the check mark.",
+  "prove.i6.why": "Wet drywall is heavy and can fall; a grown-up calls a professional.",
+  "prove.i7": "What do you do? Tap one. Then tap the check mark.",
+  "prove.i7.why": "Paint from before 1978 may hold lead, and flakes and dust are the danger.",
+  "prove.i8": "Why does nobody scrape it? Tap one. Then tap the check mark.",
+  "prove.i8.why": "Nobody can tell by looking; a trained person takes a sample.",
+  "prove.i9": "What does the place tell you? Tap one. Then tap the check mark.",
+  "prove.i9.why": "Under a bathroom think of pipes, along an outside wall think of rain.",
+  "prove.i10": "Why do both together count more? Tap one. Then tap the check mark.",
+  "prove.i10.why": "One sign can have many causes, two that fit together leave fewer.",
+  "prove.i11": "Who deals with it? Tap one. Then tap the check mark.",
+  "prove.i11.why": "That is 16 square feet, more than the EPA mark of about 10.",
+  "prove.i12": "How urgent is it? Tap one. Then tap the check mark.",
+  "prove.i12.why": "Nails that work loose are common as studs dry.",
+  "prove.i13": "What will happen? Tap one. Then tap the check mark.",
+  "prove.i13.why": "Primer covers a stain; it stops no water.",
+  "prove.i14": "What does softness add to the picture? Tap one. Then tap the check mark.",
+  "prove.i14.why": "Dry drywall is hard; a soft one has taken up water.",
+  "prove.i15": "What is wrong with the sentence? Tap one. Then tap the check mark.",
+  "prove.i15.why": "Say what was seen, then what it may mean.",
+  "prove.i16": "Who should see it? Tap one. Then tap the check mark.",
+  "prove.i16.why": "Width and a step between the sides are warning signs.",
+  "prove.i17": "What do you write down? Tap one. Then tap the check mark.",
+  "prove.i17.why": "A gap that comes back to the same width is not growing.",
+  "prove.i18": "What would end it? Tap one. Then tap the check mark.",
+  "prove.i18.why": "The handle still hits the wall; stop the cause.",
+  "prove.i19": "Which clue comes first? Tap one. Then tap the check mark.",
+  "prove.i19.why": "Moist air stays in the room and gets behind the film.",
+  "prove.i20": "What must be known before that? Tap one. Then tap the check mark.",
+  "prove.i20.why": "Cables, pipes, lead and asbestos all matter before any cut.",
+  "prove.i21": "What does the smell suggest? Tap one. Then tap the check mark.",
+  "prove.i21.why": "A musty smell often comes from mold, which needs moisture.",
+  "prove.i22": "What helps most? Tap one. Then tap the check mark.",
+  "prove.i22.why": "The owner has to find the water; dates show how fast it grows.",
+  "prove.i23": "Which one comes first? Tap one. Then tap the check mark.",
+  "prove.i23.why": "Water goes on doing damage while the others wait.",
+  "prove.i24": "What is a fair thing to do? Tap one. Then tap the check mark.",
+  "prove.i24.why": "You look at walls to learn, not to judge homes.",
+  "order1": "A brown stain shows on the ceiling. Tap them in order. Then tap the check mark.",
+  "order1.why": "The source is stopped and the ceiling is dry before anything covers the stain.",
+  "order2": "You follow a thin crack for half a year. Tap them in order. Then tap the check mark.",
+  "order2.why": "Two measurements at the same mark show growth, one shows nothing.",
+  "order3": "From mark to plan. Tap them in order. Then tap the check mark.",
+  "order3.why": "What you saw comes before what you think, and the cause before the repair."
+ }
+}

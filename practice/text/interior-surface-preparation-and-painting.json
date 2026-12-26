@@ -1,0 +1,201 @@
+{
+ "title": "Getting a wall ready for paint",
+ "intro": "You are learning the work that comes before paint: asking how old it is, then washing, filling, smoothing and priming. You plan, check and measure; sanding, ladders and old walls are for grown-ups or a certified worker.",
+ "errors": {
+  "mixes-up-near-ones": {
+   "means": "You may have mixed up two names or two jobs that sit close together.",
+   "next": "Write both down. Note one thing that only one of them does."
+  },
+  "treats-the-sign": {
+   "means": "You may have mended what can be seen and left the cause.",
+   "next": "Ask why it happened. Then ask why once more."
+  },
+  "more-is-better": {
+   "means": "You may think that more force, product or size always helps.",
+   "next": "Ask where the extra goes."
+  },
+  "old-rule": {
+   "means": "You may be following a rule of thumb that does not fit this case.",
+   "next": "Read the label, the manual or the estimate for this very case."
+  },
+  "does-not-know-it-yet": {
+   "means": "This may be new to you, or it may have been a guess.",
+   "next": "Look it up in the lesson and say it in your own words."
+  },
+  "goes-by-the-look": {
+   "means": "You may be going by how it looks.",
+   "next": "Ask what nobody can see here, and what would show it."
+  },
+  "stays-in-danger": {
+   "means": "Your step may leave someone in danger.",
+   "next": "Ask who could get hurt, and what moves them away from the danger."
+  },
+  "does-too-much": {
+   "means": "This job may belong to a grown-up or a licensed professional.",
+   "next": "Ask what the worst outcome could be, and who is trained for it."
+  },
+  "wrong-number": {
+   "means": "You may have used a wrong size, unit or step.",
+   "next": "Write each number with its unit. Then do the sum again."
+  },
+  "goes-by-price": {
+   "means": "The price alone may have decided it for you.",
+   "next": "Write beside each price what is in it and what is not."
+  },
+  "too-careful": {
+   "means": "You may have treated something safe and simple as an emergency.",
+   "next": "Write down what was seen and what changed. Compare with last time."
+  },
+  "starts-at-the-end": {
+   "means": "You may have tapped the steps from last to first.",
+   "next": "Ask what must be true before this step can happen."
+  },
+  "swaps-two-steps": {
+   "means": "You may know the steps but not yet what each one needs.",
+   "next": "For each step, ask what must be done before it."
+  }
+ },
+ "tasks": {
+  "which-step-was-skipped": {
+   "title": "Which step was skipped?",
+   "about": "This checks that you can trace a fault in new paint to the step that was missed."
+  },
+  "check-the-plan": {
+   "title": "Check the plan",
+   "about": "This checks that you can find what is wrong in a painting plan."
+  },
+  "prep-in-order": {
+   "title": "Put the steps in order",
+   "about": "This checks that you know the order of getting a wall ready."
+  },
+  "plan-the-room": {
+   "title": "Plan the room",
+   "materials": "Paper and pencil, or a blank document, and a ruler for the time line.",
+   "setup": "A made-up room:\n{r}",
+   "say": "Write the first question that must be answered before any work.\nList the steps in order, with the reason for each in five words.\nDraw a time line of three days, with working time and drying time in two colors.\nBeside each step, write who does it: you, a grown-up or a certified worker.\nCompare:\n{k}\nMark the step that people most like to skip, and write what would happen.",
+   "watch": [
+    {
+     "see": "If your first line is a job and not a question:",
+     "means": "The age of the paint decides about all that follows.",
+     "next": "Put “When was this painted?” on top."
+    },
+    {
+     "see": "If the time line has no gaps:",
+     "means": "Drying is missing.",
+     "next": "Add the hours from the cans, or write “see the can”."
+    },
+    {
+     "see": "If primer covers all walls in every plan:",
+     "means": "That can be right, but it has to have a reason.",
+     "next": "Name the reason: bare, patched, stained or a strong color."
+    },
+    {
+     "see": "If your name stands beside sanding or a ladder:",
+     "means": "Those jobs belong to a grown-up.",
+     "next": "Give yourself the list, the measuring and the final look."
+    }
+   ],
+   "safety": "Paper only. Before any sanding, scraping, planing or cutting of painted wood or walls: if the home was built before 1978, or nobody knows, the paint may hold lead. No sanding, scraping, planing or cutting until it is tested. If it is lead paint, or not tested, EPA advises a lead-safe certified contractor. Children and pregnant women stay away from the work and the clean-up. Old wall filler, bumpy ceilings, old floor tiles and their glue, and pipe wrap may hold asbestos. Nobody can tell by looking, and a lead test does not show it. Do not sand, scrape, drill, break or sweep it; a trained professional takes the sample.",
+   "values": {
+    "a kitchen from 1998: grease by the stove, 6 nail holes, walls stay cream": "A kitchen from 1998 has grease by the stove and 6 nail holes.\nThe walls stay cream.",
+    "a bedroom from 1964: paint peels at the window, holes from a shelf": "A bedroom from 1964 has paint peeling at the window.\nA shelf has left holes.",
+    "a new room from 2024: bare drywall, seams already filled and smooth": "A new room from 2024 has bare drywall.\nIts seams are already filled and smooth.",
+    "a hall from 2010: bright red walls, crayon marks, new color white": "A hall from 2010 has bright red walls and crayon marks.\nThe new color is white.",
+    "wash, dry, fill, dry, smooth, prime the spots, two coats. Drying takes longer than working": "Wash, dry, fill, dry, smooth, prime the spots, two coats.\nDrying takes longer than working.",
+    "stop. First a lead test. Nobody scrapes, children stay out. The plan has two versions: with and without lead": "Stop. A lead test comes first.\nNobody scrapes, and children stay out.\nThe plan has two versions: with lead and without it.",
+    "wipe off dust, prime the whole wall, two coats": "Wipe off dust, prime the whole wall, then two coats.",
+    "wash, fill if needed, a primer that blocks stains on the whole wall, two coats": "Wash, and fill if needed.\nPut a primer that blocks stains on the whole wall, then two coats."
+   }
+  }
+ },
+ "lines": {
+  "skip": "A fault in newly painted walls. Which step was left out or done badly? Tap one. Then tap the check mark.",
+  "skip.c": "Dirt, grease or dust lay between wall and paint.",
+  "skip.f": "The shape of the wall was not made flat first.",
+  "skip.p": "The wall below was not sealed, so it drank paint or bled through.",
+  "skip.w1": "Cooking grease kept the paint from holding.",
+  "skip.w2": "Skin oil lay under it.",
+  "skip.w3": "Dust was painted in.",
+  "skip.w4": "Nobody swept the corner.",
+  "skip.w5": "Soot is a loose, greasy layer.",
+  "skip.w6": "Soap film keeps paint from bonding.",
+  "skip.w7": "Polish pushes wet paint aside.",
+  "skip.w8": "The lower wall was not wiped.",
+  "skip.w9": "Wax lets paint slide off.",
+  "skip.w10": "The powder lay between wall and paint.",
+  "skip.w11": "Paint follows the hole and does not close it.",
+  "skip.w12": "The edge of the filler was not made level.",
+  "skip.w13": "The filler shrank, and no second layer followed.",
+  "skip.w14": "A film of paint is far too thin to fill them.",
+  "skip.w15": "Paint cannot bridge a gap.",
+  "skip.w16": "Too much filler was left and never taken down.",
+  "skip.w17": "The ridges were not smoothed.",
+  "skip.w18": "A drip has to be taken down, not covered.",
+  "skip.w19": "Shine shows every hollow.",
+  "skip.w20": "The step needed a wide, thin layer of filler.",
+  "skip.w21": "Filler drinks more paint than the wall around it.",
+  "skip.w22": "A strong old color needs a sealing coat first.",
+  "skip.w23": "Paper and filler take up paint in different ways.",
+  "skip.w24": "An ordinary paint lets the stain pass.",
+  "skip.w25": "Smooth gloss needs a coat that grips.",
+  "skip.w26": "The ink bleeds into ordinary paint.",
+  "skip.w27": "Resin from the knots stains the paint.",
+  "skip.w28": "A thirsty surface has to be sealed.",
+  "skip.w29": "The bare surface drank the paint.",
+  "skip.w30": "Only a blocking coat holds such stains back.",
+  "plan.i1": "What fails first? Tap one. Then tap the check mark.",
+  "plan.i1.why": "Grease under the paint keeps it from holding.",
+  "plan.i2": "What must change? Tap one. Then tap the check mark.",
+  "plan.i2.why": "Before 1978 the paint may hold lead, and sanding turns it into dust.",
+  "plan.i3": "Why choose A? Tap one. Then tap the check mark.",
+  "plan.i3.why": "A sealing coat saves several coats of paint.",
+  "plan.i4": "What counts? Tap one. Then tap the check mark.",
+  "plan.i4.why": "A deep hole or a cool room needs longer.",
+  "plan.i5": "What do they lose if a tray tips over? Tap one. Then tap the check mark.",
+  "plan.i5.why": "Covering the floor takes minutes, a ruined carpet cannot be repaired.",
+  "plan.i6": "What percent is that? Tap one. Then tap the check mark.",
+  "plan.i6.why": "6 divided by 8 is 0.75.",
+  "plan.i7": "What is still in the wall? Tap one. Then tap the check mark.",
+  "plan.i7.why": "Paint over a damp wall can bubble and peel.",
+  "plan.i8": "What is wrong? Tap one. Then tap the check mark.",
+  "plan.i8.why": "A grown-up wipes there with a barely damp cloth, or not at all.",
+  "plan.i9": "When should it have come off? Tap one. Then tap the check mark.",
+  "plan.i9.why": "The film grows over the edge of the tape and tears with it.",
+  "plan.i10": "What is the problem besides lead? Tap one. Then tap the check mark.",
+  "plan.i10.why": "A lead test does not show asbestos; a trained person takes a sample.",
+  "plan.i11": "What will happen? Tap one. Then tap the check mark.",
+  "plan.i11.why": "Drying cannot be hurried by working harder.",
+  "plan.i12": "Is primer needed? Tap one. Then tap the check mark.",
+  "plan.i12.why": "A sound wall in a similar color usually takes paint well; the can says so.",
+  "plan.i13": "What helps the paint to grip? Tap one. Then tap the check mark.",
+  "plan.i13.why": "Some primers are made to hold on to gloss.",
+  "plan.i14": "What will come off later? Tap one. Then tap the check mark.",
+  "plan.i14.why": "The primer has no better hold on grease than paint has.",
+  "plan.i15": "What is the gain? Tap one. Then tap the check mark.",
+  "plan.i15.why": "Filler dust can hold silica and irritates the lungs.",
+  "plan.i16": "What has to come before? Tap one. Then tap the check mark.",
+  "plan.i16.why": "Paint over mold peels, and the mold goes on growing.",
+  "plan.i17": "Which job is yours? Tap one. Then tap the check mark.",
+  "plan.i17.why": "Planning and measuring count, and they are safe.",
+  "plan.i18": "What is better? Tap one. Then tap the check mark.",
+  "plan.i18.why": "A dry broom throws the fine dust back into the air.",
+  "plan.i19": "What does primer do that paint does not? Tap one. Then tap the check mark.",
+  "plan.i19.why": "Primers are made to bond and to even out how the wall drinks.",
+  "plan.i20": "What does EPA advise? Tap one. Then tap the check mark.",
+  "plan.i20.why": "Lead dust harms unborn children and small children most.",
+  "plan.i21": "What is the best question? Tap one. Then tap the check mark.",
+  "plan.i21.why": "Paint over holes and stains looks bad after a week.",
+  "plan.i22": "What was skipped? Tap one. Then tap the check mark.",
+  "plan.i22.why": "Soft filler shrinks later, and its ridges stay.",
+  "plan.i23": "What is the better plan? Tap one. Then tap the check mark.",
+  "plan.i23.why": "The can says how long to air; small children wait longest.",
+  "plan.i24": "May a grown-up smooth the filler with fine paper? Tap one. Then tap the check mark.",
+  "plan.i24.why": "New paint and new filler hold no lead, but the dust still harms lungs.",
+  "order1": "A greasy kitchen wall with nail holes, in a home from 2005. Tap them in order. Then tap the check mark.",
+  "order1.why": "Clean before filling, flat before sealing, sealed before color.",
+  "order2": "A bedroom in a home from 1955. Tap them in order. Then tap the check mark.",
+  "order2.why": "Nothing makes dust until the test is back.",
+  "order3": "One small nail hole in new paint. Tap them in order. Then tap the check mark.",
+  "order3.why": "Each layer dries before the next one covers it."
+ }
+}

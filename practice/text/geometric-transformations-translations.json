@@ -1,0 +1,223 @@
+{
+ "title": "Translations: sliding shapes",
+ "intro": "You are learning to slide shapes on a grid. In a translation every point moves the same way and the same distance.",
+ "errors": {
+  "loses-the-minus": {
+   "means": "You may have gone right or up although the move was left or down.",
+   "next": "Mark the start, then follow the direction in words."
+  },
+  "thinks-a-slide-changes-size": {
+   "means": "A slide changes the place only, never the size.",
+   "next": "Compare one side before and after."
+  },
+  "takes-a-flip-or-turn-for-a-slide": {
+   "means": "A flip or a turn also moves a shape, but not every point the same way.",
+   "next": "Check whether all points go the same way."
+  },
+  "sees-a-flip-in-a-minus": {
+   "means": "The rule x − 4 only goes left. It takes −x to flip.",
+   "next": "Try the rule on (1, 0) and (2, 0)."
+  },
+  "thinks-a-flip-changes-size": {
+   "means": "The image looks different, but its size is the same.",
+   "next": "Measure one side after the move."
+  },
+  "takes-times-for-plus": {
+   "means": "Times moves far points farther, so it is no slide.",
+   "next": "Try the rule on (1, 1) and (3, 1)."
+  },
+  "sends-every-point-to-one-place": {
+   "means": "You may have read the move as a target.",
+   "next": "Read it as how far to go, not where to end."
+  },
+  "adds-against-the-direction": {
+   "means": "The directions of the two moves may have been left out.",
+   "next": "Trace both ways with a finger."
+  },
+  "does-not-test-the-claim": {
+   "means": "One point is enough to check this.",
+   "next": "Choose a point and do the move."
+  },
+  "moves-some-points-only": {
+   "means": "A slide takes all the points along.",
+   "next": "Move each corner."
+  },
+  "counts-boxes-for-units": {
+   "means": "One box is not always one unit.",
+   "next": "Read two numbers on the axis."
+  },
+  "measures-the-gap": {
+   "means": "The space between the two shapes is not the slide.",
+   "next": "Follow one corner to its own image."
+  },
+  "adds-the-two-parts": {
+   "means": "That adds up to the way along the grid lines.",
+   "next": "Draw the straight line between start and end."
+  },
+  "looks-at-one-number-only": {
+   "means": "The other part of the move counts too.",
+   "next": "Draw both parts."
+  },
+  "turns-one-part-only": {
+   "means": "Both numbers belong to the move.",
+   "next": "Do x first, then y."
+  },
+  "takes-one-step-only": {
+   "means": "You took one step, but several seconds pass.",
+   "next": "Write down where it is after each second."
+  },
+  "multiplies-too-often": {
+   "means": "Doing + 2 three times gives + 6.",
+   "next": "Do the move three times, one after the other."
+  },
+  "asks-for-more-than-needed": {
+   "means": "One point fixes a slide, although a turn needs more.",
+   "next": "Ask where B goes if A goes 3 right."
+  },
+  "wrong-group": {
+   "means": "You may be guessing, or one of the groups is not clear yet.",
+   "next": "Say your reason aloud before you tap."
+  }
+ },
+ "tasks": {
+  "where-does-it-land": {
+   "title": "Where does it land?",
+   "about": "This checks that you can slide a point on the grid."
+  },
+  "read-the-rule": {
+   "title": "Read the rule",
+   "about": "This checks that you can tell from a rule whether a shape slides."
+  },
+  "find-undo-join": {
+   "title": "Find, undo, join",
+   "about": "This checks that you can find a slide, undo it and join two slides."
+  },
+  "slide-it-and-check": {
+   "title": "Slide it and check",
+   "materials": "squared paper, a pencil and thin paper to trace on",
+   "setup": "Draw axes in the middle of the sheet, 10 steps each way. Near the middle, draw {x} with corners on the grid. Write down the corners.",
+   "say": "Move each corner {v}, first with numbers only. Then draw the image.\nTrace the first shape and slide the tracing without turning it. Does it cover the image?\nMeasure two sides in both. What stays?\nJoin each corner to its image. How do these lines lie?\nSlide the image on, {w}. Which single slide leads from the first shape to the last? ({z})\nSay why two points stay equally far apart when both get the same numbers added.",
+   "watch": [
+    {
+     "see": "If one corner is off and the shape looks bent:",
+     "means": "A sign slipped at that corner.",
+     "next": "Follow that corner with a finger."
+    },
+    {
+     "see": "If you have to turn the tracing to make it fit:",
+     "means": "Then it is not a slide.",
+     "next": "Check the corners again."
+    },
+    {
+     "see": "If you found the single slide by measuring only:",
+     "means": "That is good, and there is a quicker way.",
+     "next": "Add the two right and left parts, then the two up and down parts."
+    },
+    {
+     "see": "If your reason is “because it is the same shape”:",
+     "means": "That is the thing you want to show.",
+     "next": "Add one number to two points and find the difference now."
+    }
+   ]
+  }
+ },
+ "lines": {
+  "rule": "A rule tells where each point of a shape goes. What does this rule do to the shape? Tap one. Then tap the check mark.",
+  "rule.s": "This rule slides the shape.",
+  "rule.f": "This rule flips or turns the shape.",
+  "rule.z": "This rule changes the size or form.",
+  "rule.r1": "Every point goes 3 right and 2 down.",
+  "rule.r2": "Every point goes 4 left.",
+  "rule.r3": "Every point goes 7 up.",
+  "rule.r4": "Half a step right and half a step up is a slide too.",
+  "rule.r5": "Every point goes 1 left and 9 down.",
+  "rule.r6": "5 + x is the same as x + 5. Every point goes 5 right and 2 up.",
+  "rule.r7": "Two moves in a row: 6 left and 2 right make 4 left.",
+  "rule.r8": "Far, but the same way for every point.",
+  "rule.r9": "Adding x to −8 is the same as x − 8. The x itself keeps its sign, so nothing is flipped.",
+  "rule.r10": "Here x − (−3) is x + 3: every point goes 3 right.",
+  "rule.r11": "Points on the right land on the left: a mirror on the y-axis.",
+  "rule.r12": "What was above lands below: a mirror on the x-axis.",
+  "rule.r13": "The point (1, 0) lands on (0, 1): a mirror along the line y = x.",
+  "rule.r14": "A half turn around (0, 0).",
+  "rule.r15": "The point (1, 0) lands on (0, 1), and (0, 1) on (−1, 0): a quarter turn.",
+  "rule.r16": "The point (0, 1) lands on (1, 0), and (1, 0) on (0, −1): a quarter turn clockwise.",
+  "rule.r17": "0 lands on 4 and 4 on 0: a mirror along the line x = 2.",
+  "rule.r18": "0 lands on 6 and 6 on 0: a mirror along the line y = 3.",
+  "rule.r19": "The point (1, 0) lands on (0, −1): a mirror along the line y = −x.",
+  "rule.r20": "A half turn around the point (1, 0).",
+  "rule.r21": "A side of length 1 becomes 2. Both directions double.",
+  "rule.r22": "Everything becomes half as long.",
+  "rule.r23": "It gets three times as wide and keeps its height.",
+  "rule.r24": "It gets twice as tall and keeps its width.",
+  "rule.r25": "The point (0, 0) stays, and (0, 1) goes to (1, 1): the shape leans over.",
+  "rule.r26": "The + 1 and − 3 slide it, but the 2 doubles every length.",
+  "rule.r27": "It is pressed flat to a quarter of its height.",
+  "rule.r28": "All lengths become five times as long.",
+  "rule.r29": "It slides to the right, and its height doubles.",
+  "rule.r30": "Every point lands on the x-axis. The shape is pressed into a line.",
+  "slide.i1": "Which slide is it? Tap one. Then tap the check mark.",
+  "slide.i1.why": "From 3 to −2 is 5 left. From −2 to 2 is 4 up.",
+  "slide.i2": "Where does B(−3, 0) land? Tap one. Then tap the check mark.",
+  "slide.i2.why": "The slide is 5 right and 2 down. From (−3, 0) that leads to (2, −2).",
+  "slide.i3": "Where was P? Tap one. Then tap the check mark.",
+  "slide.i3.why": "Go back: 3 right and 5 down from (4, 1).",
+  "slide.i4": "How long are the sides now? Tap one. Then tap the check mark.",
+  "slide.i4.why": "Every point moves in the same way, so the distances between points stay.",
+  "slide.i5": "Which single slide does the same? Tap one. Then tap the check mark.",
+  "slide.i5.why": "3 − 7 = −4 and −1 + 4 = 3.",
+  "slide.i6": "What happens to the result? Tap one. Then tap the check mark.",
+  "slide.i6.why": "You only add numbers, and a + b is b + a.",
+  "slide.i7": "What does it do? Tap one. Then tap the check mark.",
+  "slide.i7.why": "The first number is left or right. The 0 says no move up or down.",
+  "slide.i8": "What does she get? Tap one. Then tap the check mark.",
+  "slide.i8.why": "In a slide every point moves. Here the shape is pulled wider.",
+  "slide.i9": "Can it end up as a mirror letter? Tap one. Then tap the check mark.",
+  "slide.i9.why": "All points move the same way, so left stays left within the letter.",
+  "slide.i10": "How do A′, B′, C′ run? Tap one. Then tap the check mark.",
+  "slide.i10.why": "A slide keeps the direction. A mirror reverses it.",
+  "slide.i11": "How does the new line lie? Tap one. Then tap the check mark.",
+  "slide.i11.why": "The new line goes through (0, 4) and (2, 7). It climbs just as steeply.",
+  "slide.i12": "What do you see? Tap one. Then tap the check mark.",
+  "slide.i12.why": "The point (0, 0) lands on (2, 3), which is on the line. It slides along itself.",
+  "slide.i13": "What is true of the two joining lines in a slide? Tap one. Then tap the check mark.",
+  "slide.i13.why": "Each point goes the same way and the same distance.",
+  "slide.i14": "What does it do with (5, 1)? Tap one. Then tap the check mark.",
+  "slide.i14.why": "The slide is 0 and 0, and it is the same for every point.",
+  "slide.i15": "What did he mix up? Tap one. Then tap the check mark.",
+  "slide.i15.why": "A′ stands at height 9. From 2 to 9 it is 7 up.",
+  "slide.i16": "By how much does x change? Tap one. Then tap the check mark.",
+  "slide.i16.why": "3 boxes of 5 units each. Look at the scale on the axes first.",
+  "slide.i17": "Is that the length of the slide? Tap one. Then tap the check mark.",
+  "slide.i17.why": "The slide is the way of a single point.",
+  "slide.i18": "Which slide is it? Tap one. Then tap the check mark.",
+  "slide.i18.why": "The center is at (2, 2).",
+  "slide.i19": "How far does each point travel in a straight line? Tap one. Then tap the check mark.",
+  "slide.i19.why": "The two parts are the short sides of a right triangle: 36 + 64 = 100, and 10 × 10 = 100.",
+  "slide.i20": "Which slide undoes it? Tap one. Then tap the check mark.",
+  "slide.i20.why": "Both parts have to be turned around.",
+  "slide.i21": "Which slide also leaves the endless pattern as it is? Tap one. Then tap the check mark.",
+  "slide.i21.why": "18 is 3 times 6. Whole numbers of repeats fit, in both directions.",
+  "slide.i22": "What is x? Tap one. Then tap the check mark.",
+  "slide.i22.why": "Here x − 4 = −1, so x = 3.",
+  "slide.i23": "Where is it after 4 seconds? Tap one. Then tap the check mark.",
+  "slide.i23.why": "4 × (−3) = −12 and 4 × 1 = 4.",
+  "slide.i24": "Which of these is a slide in daily life? Tap one. Then tap the check mark.",
+  "slide.i24.why": "Every point of the drawer goes the same way and the same distance.",
+  "slide.i25": "What do you say? Tap one. Then tap the check mark.",
+  "slide.i25.why": "Lengths and angles stay in a slide, so the area stays as well.",
+  "slide.i26": "Which rule does it in one go? Tap one. Then tap the check mark.",
+  "slide.i26.why": "Three times 2 and three times −5.",
+  "slide.i27": "Which one is it? Tap one. Then tap the check mark.",
+  "slide.i27.why": "A and B went 3 left and 4 up. So C′ must be (−2, 7).",
+  "slide.i28": "How many points do you need, with their images, to know a slide? Tap one. Then tap the check mark.",
+  "slide.i28.why": "One point shows how far and which way. All the others do the same.",
+  "slide.i29": "Which slide takes side AB onto side DC? Tap one. Then tap the check mark.",
+  "slide.i29.why": "A(0, 0) goes to D(2, 3), and B(5, 0) goes to C(7, 3).",
+  "slide.i30": "What are the new center and radius? Tap one. Then tap the check mark.",
+  "slide.i30.why": "The center goes 4 left and 2 up. The radius is a length, so it stays."
+ },
+ "words": {
+  "A square with corners (0, 0), (4, 0), (4, 4), (0, 4) slides so that its center lands on (0, 0).": "A square with corners (0, 0), (4, 0), (4, 4), (0, 4) slides. Its center lands on (0, 0)."
+ }
+}

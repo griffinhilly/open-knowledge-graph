@@ -1,0 +1,837 @@
+{
+ "topic": "drywall-repair-taping",
+ "learner": "self",
+ "understand": {
+  "tape": "tape bridges a seam; filler alone cracks there",
+  "layers": "about 6, 10 and 12 inches wide: each coat wider and thinner",
+  "dry": "each coat dries through, from gray to white, before the next",
+  "light": "a lamp held flat to the wall shows every ridge before paint makes it permanent",
+  "who": "you practice on cardboard and inspect; real seams, sanding and ceilings are for professionals or trained grown-ups"
+ },
+ "can": {
+  "stage": {
+   "claim": "recognize",
+   "does": "tells from a fault in which stage of the work it began"
+  },
+  "judge": {
+   "claim": "explain",
+   "does": "finds the wrong step in a seam and gives the reason"
+  },
+  "order": {
+   "claim": "produce",
+   "does": "puts the coats of a seam in order"
+  },
+  "model": {
+   "claim": "transfer",
+   "does": "draws the slope of a seam to scale and explains why width hides height"
+  }
+ },
+ "errors": {
+  "mixes-up-near-ones": {
+   "looks": "chooses something close to the right one",
+   "suggests": "may mix up two names or two jobs",
+   "next": "write both down and note one thing that only one of them does"
+  },
+  "jumps-to-the-end": {
+   "looks": "names a cause or a repair before the check",
+   "suggests": "may want to be done",
+   "next": "ask: which quick look would tell two causes apart?"
+  },
+  "treats-the-sign": {
+   "looks": "mends what can be seen and leaves the cause",
+   "suggests": "may take the sign for the fault",
+   "next": "ask why it happened, then ask why once more"
+  },
+  "more-is-better": {
+   "looks": "chooses more force, more product or a bigger size",
+   "suggests": "may think that more always helps",
+   "next": "ask: where does the extra go?"
+  },
+  "old-rule": {
+   "looks": "follows a rule of thumb that does not fit here",
+   "suggests": "has probably heard it often",
+   "next": "read the label, the manual or the estimate for this very case"
+  },
+  "does-not-know-it-yet": {
+   "looks": "chooses an answer that does not fit",
+   "suggests": "may be new to this, or a guess",
+   "next": "look it up in the lesson and say it in your own words"
+  },
+  "goes-by-the-look": {
+   "looks": "goes by how it looks",
+   "suggests": "may think that what matters can be seen",
+   "next": "ask: what can nobody see here, and what would show it?"
+  },
+  "stays-in-danger": {
+   "looks": "chooses a step that leaves someone in danger",
+   "suggests": "may not see yet who could get hurt",
+   "next": "ask: who could get hurt here, and what moves them away from the danger?"
+  },
+  "does-too-much": {
+   "looks": "takes on a job that belongs to a grown-up or a licensed trade",
+   "suggests": "may want to help or to save money, or may not see the danger",
+   "next": "ask: what is the worst thing that could happen here, and who is trained for it?"
+  },
+  "waits-too-long": {
+   "looks": "puts off something that gets worse by itself",
+   "suggests": "may look at today and not at next month",
+   "next": "ask: what does water, weight or weather do to this in a year?"
+  },
+  "wrong-number": {
+   "looks": "takes a number that does not fit",
+   "suggests": "may have used the wrong size, unit or step",
+   "next": "write each number with its unit, then do the sum again"
+  },
+  "goes-by-price": {
+   "looks": "lets the price decide alone",
+   "suggests": "may see only the number at the bottom",
+   "next": "write beside each price what is in it and what is not"
+  },
+  "starts-at-the-end": {
+   "looks": "taps the steps from last to first",
+   "suggests": "may have read the task the other way round",
+   "next": "ask: what must be true before this step can happen?"
+  },
+  "swaps-two-steps": {
+   "looks": "changes the place of two steps",
+   "suggests": "may know the steps and not what each one needs",
+   "next": "for each step ask: what must be done before it?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "which-stage-went-wrong",
+   "can": "stage",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "seam",
+    "groups": {
+     "t": "with the tape",
+     "h": "a coat had no time to dry",
+     "w": "coats too narrow or uneven"
+    },
+    "items": [
+     {
+      "t": "Long blisters under the paper can be pushed in with a finger.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "The paper comes off the wall in one strip, clean on its back.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "A crack runs exactly down the middle of the seam. No strip was put in.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "In the corner the strip hangs like a bridge and does not reach the wall.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A fold in the paper can be felt under all the coats.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "The strip ends an inch before the ceiling, and a crack begins there.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Two pieces of paper cross on top of each other and make a thick knot.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "The tape lies two inches beside the joint.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "The edge of the strip has curled up and shows through.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Mesh was used with ordinary drying compound, and the joint has cracked. The maker names another compound for mesh.",
+      "g": "t",
+      "e": {
+       "h": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "The sanding block tore out soft crumbs.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "After painting, the seam sank slowly over two weeks.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "The surface is white, but a scratch in the corner shows gray below.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Three coats were put on between breakfast and dinner in a cold house. Fine cracks cover them.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "The second coat pulled up the first one and rolled it into lumps.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "Primer and paint went on the same evening. Bubbles have formed over the seam.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A knife left deep grooves in a coat that seemed firm.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "The heater ran all night, and the skin dried. The inside is like putty.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "Primer was rolled over dark patches. They show as stains.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The worker wrote no times on the wall and guessed. The third coat slid off.",
+      "g": "h",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "w": "mixes-up-near-ones"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A hump runs from floor to ceiling like a flat speed bump.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "In side light you see a hard line, three inches from the seam.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "Every coat was six inches wide.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "Two ridges run beside the strip like train tracks.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "The middle was scraped so hard that the paper shows.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "Hollows and hills change every foot.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "The last coat was as thick as a coin.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "One side runs out ten inches, the other only two.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "Under the lamp from the front all is fine. With a flashlight held flat to the wall, a ridge appears.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "A small knife was used for the last, widest coat. It left seven stripes side by side.",
+      "g": "w",
+      "e": {
+       "t": "mixes-up-near-ones",
+       "h": "mixes-up-near-ones"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "seam-sense",
+   "can": "judge",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "tap",
+    "items": [
+     {
+      "id": "i1",
+      "show": "A long crack returns in the same seam. It was filled three times without tape.",
+      "a": "A bridge across the seam",
+      "no": {
+       "A harder kind of filler": "more-is-better",
+       "A thicker layer of paint": "more-is-better"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“Mesh sticks by itself, so it is always better.”",
+      "a": "It cracks less easily",
+      "no": {
+       "It needs no compound": "does-not-know-it-yet",
+       "It is thicker and hides the seam": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The coats are 6, 10 and 12 inches wide.",
+      "a": "6 inches",
+      "no": {
+       "12 inches": "wrong-number",
+       "24 inches": "wrong-number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A seam stands 1/16 inch high. Slope A is 3 inches long, slope B 6 inches.",
+      "a": "B, it is only half as steep",
+      "no": {
+       "A, since it ends sooner": "goes-by-the-look",
+       "Both, the height is the same": "wrong-number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The top coat is dry at 5 p.m. The bag says 24 hours. The coat went on at noon.",
+      "a": "Wait until noon tomorrow",
+      "no": {
+       "Sand it now, very gently": "jumps-to-the-end",
+       "Paint now, sand later": "swaps-two-steps"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Paint goes on before the lamp test. Then ridges show.",
+      "a": "Paint has to be repaired too",
+      "no": {
+       "Paint makes lamps weaker": "does-not-know-it-yet",
+       "The lamp damages fresh paint": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "A hole has no board behind it. Someone puts tape and compound across.",
+      "a": "Board on both sides to hold on to",
+      "no": {
+       "A brighter color": "goes-by-the-look",
+       "A second roll of tape laid on top of the first": "more-is-better"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "A worker sands a ceiling seam from 1970.",
+      "a": "A test for asbestos and lead",
+      "no": {
+       "A brighter lamp": "goes-by-the-look",
+       "A longer pole, so that nobody needs a ladder": "jumps-to-the-end"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Three rooms were sanded. White dust lies on toys in the hall.",
+      "a": "Closing off the work area",
+      "no": {
+       "Buying new toys for the hall": "does-not-know-it-yet",
+       "Opening the toy box": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "Coat two is thin and wide, and coat three is thin and wider still.",
+      "a": "It would not cover the tape and level the seam",
+      "no": {
+       "It would dry too slowly": "does-not-know-it-yet",
+       "It would hide the seam too well": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "Inside corner: the paper is folded along its middle line.",
+      "a": "It fits into both walls",
+      "no": {
+       "It makes the tape twice as strong": "more-is-better",
+       "It shows which side is up": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A friend stands under the ceiling lamp, looks at the seam and sees nothing.",
+      "a": "Close to the wall, light running along it",
+      "no": {
+       "Straight at the wall from far away": "goes-by-the-look",
+       "Behind the head": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A finished seam looks like a wave each winter and flat each summer.",
+      "a": "Something behind the board moves",
+      "no": {
+       "The paint was too cheap": "goes-by-price",
+       "The lamp in the room has been changed": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The compound box: “setting type, hard in 45 minutes”. Another: “drying type, ready mixed”.",
+      "a": "A chemical change with water",
+      "no": {
+       "The heat of the hand": "does-not-know-it-yet",
+       "Only the air in the room": "mixes-up-near-ones"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A learner of 13 wants to try taping.",
+      "a": "Two pieces of cardboard on a table",
+      "no": {
+       "The hall ceiling": "stays-in-danger",
+       "The oldest wall in the house": "stays-in-danger"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The first coat was so thin that the paper shows dry spots.",
+      "a": "The paper comes loose there",
+      "no": {
+       "The paper gets stronger as it dries": "more-is-better",
+       "The seam turns yellow": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The estimate: “Tape and one coat: 200 dollars.”",
+      "a": "The seam will show",
+      "no": {
+       "The seam will be perfect": "goes-by-price",
+       "The room will be larger": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "On Monday the seam is gray in the middle and white at the edge.",
+      "a": "There is still water in it",
+      "no": {
+       "The coat is of poor quality": "jumps-to-the-end",
+       "The board is gray there": "goes-by-the-look"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "Someone smooths dry, new compound with a barely damp sponge.",
+      "a": "It washes the compound out",
+      "no": {
+       "It makes too little dust": "mixes-up-near-ones",
+       "It turns the board blue": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A crack in a taped seam gets wider each month. A door beside it sticks.",
+      "a": "An engineer",
+      "no": {
+       "A painter with more tape": "treats-the-sign",
+       "Nobody, tape will hold it": "waits-too-long"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Side A of a corner is worked. Side B follows an hour later.",
+      "a": "The knife would cut into fresh A",
+      "no": {
+       "B would get jealous of A": "does-not-know-it-yet",
+       "A dries only if B is empty": "does-not-know-it-yet"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The butt ends of two boards have no hollow for the tape.",
+      "a": "Spread the coats much wider",
+      "no": {
+       "Use no tape there": "old-rule",
+       "Press the boards apart": "does-too-much"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A video says: “No sanding at all with our trick!” The lamp is never shown.",
+      "a": "A look with light from the side",
+      "no": {
+       "A longer video": "goes-by-the-look",
+       "The price of the trick": "goes-by-price"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The seam is done, dry and flat, but unpainted compound shows white.",
+      "a": "Primer",
+      "no": {
+       "Another strip of tape": "more-is-better",
+       "Wax": "does-not-know-it-yet"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "coats-in-order",
+   "can": "order",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "stepOrder",
+   "items": 6,
+   "params": {
+    "lines": [
+     {
+      "id": "order1",
+      "steps": [
+       "A thin bed of compound is spread over the joint.",
+       "Paper tape is pressed into the wet bed.",
+       "The first coat dries until it is white.",
+       "A second coat goes on, about 10 inches wide.",
+       "It dries, and a third, thin coat runs 12 inches wide.",
+       "A lamp is held flat to the wall.",
+       "Primer goes on."
+      ]
+     },
+     {
+      "id": "order2",
+      "steps": [
+       "Nobody touches the crack.",
+       "A trained person takes samples of paint and compound.",
+       "The laboratory reports.",
+       "A certified worker closes off the room.",
+       "The loose tape is taken out.",
+       "New tape and thin coats go on."
+      ]
+     },
+     {
+      "id": "order3",
+      "steps": [
+       "Two pieces of cardboard are laid edge to edge.",
+       "They are held together from below with tape.",
+       "A thin bed of paste is spread over the joint.",
+       "A strip of paper is pressed into the paste.",
+       "The paste dries overnight.",
+       "A wider layer goes on.",
+       "A flashlight from the side shows the ridges."
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "slope-on-paper",
+   "can": "model",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "h": "1/16 inch",
+      "w": "6, 10 and 14 inches",
+      "k": "the last slope is 7 inches long on each side. Seven inches are 112 sixteenths, so it rises 1 in 112"
+     },
+     {
+      "h": "1/8 inch",
+      "w": "6, 10 and 12 inches",
+      "k": "the slope is 6 inches long, and 6 inches are 48 eighths: it rises 1 in 48, twice as steep as for a seam of 1/16"
+     },
+     {
+      "h": "1/16 inch",
+      "w": "8, 8 and 8 inches",
+      "k": "the slope is only 4 inches long. Four inches are 64 sixteenths: it rises 1 in 64"
+     },
+     {
+      "h": "1/8 inch",
+      "w": "10, 16 and 24 inches",
+      "k": "the slope is 12 inches long, and 12 inches are 96 eighths: it rises 1 in 96. A higher seam needs wider coats"
+     }
+    ]
+   },
+   "materials": "paper, pencil and ruler; a book, a strip of stiff paper and a flashlight if you want to test it",
+   "setup": "a seam stands {h} above the wall | the coats are {w} wide, with the seam in the middle",
+   "ask": "how far does the widest coat reach on each side? | how many times does the height go into that length? write it as “rises 1 in ...” | draw the slope with the height made ten times larger | compare: {k} | finish the rule: the higher the seam, the ... | test it: lay stiff paper from the edge of a thin book to the table, once short and once long, and look with a flashlight from the side",
+   "watch": [
+    {
+     "see": "If you used the full width as the slope",
+     "means": "The seam sits in the middle.",
+     "next": "Take half of the width."
+    },
+    {
+     "see": "If the fractions got mixed up",
+     "means": "Eighths are larger than sixteenths.",
+     "next": "Count how many of them fit into one inch."
+    },
+    {
+     "see": "If your drawing looks almost flat",
+     "means": "That is the idea of the wide coats.",
+     "next": "Write how much larger you drew the height."
+    },
+    {
+     "see": "If your rule names only the number of coats",
+     "means": "Width does the hiding.",
+     "next": "Say what width does to the slope."
+    }
+   ],
+   "safety": "paper, book and flashlight only | use a flashlight, since a hot lamp can set paper on fire | no compound, no knife, no wall in this task"
+  }
+ ],
+ "left_out": {
+  "which hole needs which repair": "drywall-patch-and-finish-techniques",
+  "nail holes and paint match": "minor-wall-damage-filling-and-finishing",
+  "cutting and hanging boards": "a professional"
+ },
+ "lines": {
+  "seam": "A fault in a finished drywall seam. Where did it begin?",
+  "seam.t": "the tape was placed badly, or it does not hold",
+  "seam.h": "the next step came while the compound was still damp",
+  "seam.w": "the shape was not spread wide and flat",
+  "seam.w1": "there is no compound behind the paper there",
+  "seam.w2": "it never bonded with the first coat",
+  "seam.w3": "nothing bridges the two boards",
+  "seam.w4": "it was not folded and pressed into the corner",
+  "seam.w5": "it was not smoothed flat at the start",
+  "seam.w6": "the last inch was left without a bridge",
+  "seam.w7": "overlapping strips add height",
+  "seam.w8": "it covers board and not the joint",
+  "seam.w9": "too little compound was under the edge",
+  "seam.w10": "mesh and compound have to fit together",
+  "seam.w11": "damp compound tears",
+  "seam.w12": "the coats went on shrinking below",
+  "seam.w13": "white outside does not mean dry inside",
+  "seam.w14": "cold compound needs much more time",
+  "seam.w15": "the first coat was still soft",
+  "seam.w16": "water was still coming out of the compound",
+  "seam.w17": "it was firm on top only",
+  "seam.w18": "the dry skin locked the water in",
+  "seam.w19": "the dark patches were damp",
+  "seam.w20": "it was put on wet compound",
+  "seam.w21": "all coats stop at the same place",
+  "seam.w22": "the edge was not drawn out thin",
+  "seam.w23": "the slope stays short and steep",
+  "seam.w24": "the knife left lines at its ends",
+  "seam.w25": "too little was left on top",
+  "seam.w26": "the knife was held at changing angles",
+  "seam.w27": "the last coat should be the thinnest",
+  "seam.w28": "the short side makes a step",
+  "seam.w29": "nobody checked the shape with light from the side",
+  "seam.w30": "a wide coat needs a wide knife",
+  "tap.i1": "What was missing each time?",
+  "tap.i1.why": "the two boards move, and filler alone cannot hold them together",
+  "tap.i2": "What speaks for paper tape?",
+  "tap.i2.why": "Paper stretches less, so the joint resists cracks better. Mesh needs the setting kind of compound.",
+  "tap.i3": "How far does the last one reach on each side of the seam?",
+  "tap.i3.why": "half of 12 lies on each side",
+  "tap.i4": "Which one is harder to see?",
+  "tap.i4.why": "the same height over twice the length",
+  "tap.i5": "What does the worker do?",
+  "tap.i5.why": "dry on top is not dry inside",
+  "tap.i6": "Why is that the expensive order?",
+  "tap.i6.why": "before the primer, one thin layer would have done",
+  "tap.i7": "What does the tape lack?",
+  "tap.i7.why": "tape joins boards, it does not replace them",
+  "tap.i8": "What should have come first?",
+  "tap.i8.why": "old compound may hold asbestos, and a lead test does not show it",
+  "tap.i9": "What was not done?",
+  "tap.i9.why": "dust from compound can hold silica and travels far",
+  "tap.i10": "Why not one coat, thin and wide, right away?",
+  "tap.i10.why": "the layers build a low slope step by step",
+  "tap.i11": "What is the fold for?",
+  "tap.i11.why": "a flat strip would round off the corner",
+  "tap.i12": "How should the lamp be held?",
+  "tap.i12.why": "light that skims the surface makes shadows",
+  "tap.i13": "What does that hint at?",
+  "tap.i13.why": "a professional looks at the frame and at damp",
+  "tap.i14": "What makes the setting kind hard?",
+  "tap.i14.why": "it hardens like plaster, even in damp air; the dry powder is dust, and a grown-up mixes it",
+  "tap.i15": "What is a good first wall?",
+  "tap.i15.why": "no dust, no height, no old paint",
+  "tap.i16": "What follows?",
+  "tap.i16.why": "paper needs a wet bed all over",
+  "tap.i17": "What is likely?",
+  "tap.i17.why": "tape and one coat are only the beginning, so ask about the other coats",
+  "tap.i18": "What does the gray tell you?",
+  "tap.i18.why": "most compound gets lighter as it dries",
+  "tap.i19": "Why not a dripping one?",
+  "tap.i19.why": "too much water softens the compound and the paper",
+  "tap.i20": "Who should look?",
+  "tap.i20.why": "the house may be moving there",
+  "tap.i21": "Why do many workers wait with B until A is dry?",
+  "tap.i21.why": "one dry side guides the knife",
+  "tap.i22": "What does the worker do?",
+  "tap.i22.why": "the tape stands higher there, so the slope has to be longer",
+  "tap.i23": "What would you ask for?",
+  "tap.i23.why": "only side light shows whether the trick works",
+  "tap.i24": "What is the last step before color?",
+  "tap.i24.why": "bare compound drinks paint and would dry dull",
+  "order1": "A professional finishes a seam between two new boards",
+  "order1.why": "tape lies in a wet bed, and each coat dries before a wider one follows",
+  "order2": "An old seam has cracked, home from 1966",
+  "order2.why": "no dust before the tests",
+  "order3": "You make a practice seam on a table",
+  "order3.why": "the model follows the order of the real work"
+ },
+ "sources": [
+  "https://www.usg.com/content/dam/USG_Marketing_Communications/united_states/product_promotional_materials/finished_assets/matching-joint-compound-with-proper-joint-tape-white-paper-en-usa-J2140.pdf (summary only: paper joints stronger; mesh with setting-type compound)",
+  "https://www.finehomebuilding.com/project-guides/drywall/whats-the-difference-paper-and-fiberglass-mesh-drywall-tape (summary only)",
+  "https://archive.cdc.gov/www_cdc_gov/niosh/docs/99-113/ (opened)",
+  "from memory, please check: coat widths 6, 10, 12 inches (also on the present page), butt joints need wider coats",
+  "https://www.finehomebuilding.com/project-guides/drywall/whats-the-difference-paper-and-fiberglass-mesh-drywall-tape (opened by the first checker: mesh is stronger at the final load, but stretches and cracks sooner; setting-type compound with mesh; the USG paper says the same in the search summary, so never simply \"paper is stronger\")"
+ ]
+}

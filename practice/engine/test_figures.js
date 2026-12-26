@@ -47,7 +47,7 @@ module.exports = (PG, K) => { // K: the kit of test_algebra.js
     translate: Mv(([x, y], t) => { const [a, b] = step(t); return [x + a, y + b]; }, ([x, y], t) => { const [a, b] = step(t); return { 'goes-the-wrong-way': [[x - a, y - b]], 'swaps-x-and-y': [[x + b, y + a]], 'loses-the-minus': [[x + abs(a), y + abs(b)]] }; }),
     reflectX: Mv(([x, y]) => [x, -y], ([x, y]) => ({ 'mixes-up-the-two-axes': [[-x, y]], 'changes-both-signs': [[-x, -y]], 'swaps-x-and-y': [[y, x]] })),
     reflectY: Mv(([x, y]) => [-x, y], ([x, y]) => ({ 'mixes-up-the-two-axes': [[x, -y]], 'changes-both-signs': [[-x, -y]], 'swaps-x-and-y': [[y, x]] })),
-    reflectDiagonal: Mv(([x, y]) => turn([x, -y], 90) /* a turn after a flip */, ([x, y]) => ({ 'mixes-up-the-two-axes': [[-x, y]], 'changes-both-signs': [[-y, -x], [-x, -y]] })),
+    reflectDiagonal: Mv(([x, y]) => turn([x, -y], 90) /* a turn after a flip */, ([x, y]) => ({ 'mixes-up-the-two-axes': [[-x, y], [x, -y]], 'changes-both-signs': [[-y, -x], [-x, -y]] })),
     quarterTurn: Mv((p) => turn(p, 90), (p) => ({ 'turns-the-wrong-way': [turn(p, -90)], 'swaps-x-and-y': [[p[1], p[0]]], 'turns-too-far': [turn(p, 180)] })),
     halfTurn: Mv((p) => turn(p, 180), (p) => ({ 'changes-one-sign-only': [[-p[0], p[1]]], 'swaps-x-and-y': [[p[1], p[0]]], 'turns-not-far-enough': [turn(p, 90)] })),
     dilate: Mv((p, t) => p.map((v) => v * ev(t.say.vars.k)), ([x, y], t) => { const k = ev(t.say.vars.k); return { 'adds-instead-of-multiplying': [[x + k, y + k]], 'changes-one-number-only': [[x * k, y]], 'divides-instead-of-multiplying': [[x / k, y / k]] }; }),
@@ -103,7 +103,7 @@ module.exports = (PG, K) => { // K: the kit of test_algebra.js
     complement: A(([a]) => 90 - a, ([a]) => ({ 'uses-the-wrong-total': [180 - a], 'thinks-the-parts-are-equal': [a] }), { fresh: 100 }),
     supplement: A(([a]) => 180 - a, ([a]) => ({ 'uses-the-wrong-total': [other(a)], 'thinks-the-parts-are-equal': [a] })),
     vertical: equal, corresponding: equal, alternate: equal,
-    around: A(([a, b]) => 360 - a - b, ([a, b]) => ({ 'uses-the-wrong-total': [180 - a - b], 'forgets-to-subtract': [a + b], 'leaves-one-out': [360 - a] }), { rare: ['uses-the-wrong-total'] }),
+    around: A(([a, b]) => 360 - a - b, ([a, b]) => ({ 'uses-the-wrong-total': [180 - a - b], 'forgets-to-subtract': [a + b], 'leaves-one-out': [360 - a, 360 - b] }), { rare: ['uses-the-wrong-total'] }),
     triangle: A(([a, b]) => 180 - a - b, ([a, b]) => ({ 'forgets-to-subtract': [a + b], 'uses-the-wrong-total': [360 - a - b], 'leaves-one-out': [180 - a, 180 - b] })),
     exterior: A(([a, b]) => 180 - (180 - a - b), ([a, b]) => ({ 'gives-the-angle-inside': [180 - a - b], 'leaves-one-out': [180 - a, 180 - b] })),
     isoTop: A(([a]) => 180 - a - a, ([a]) => ({ 'leaves-one-out': [180 - a], 'thinks-all-angles-are-equal': [a], 'mixes-up-top-and-base-angle': [(180 - 2 * a) / 2] }), { fresh: 100 }),
@@ -196,8 +196,8 @@ module.exports = (PG, K) => { // K: the kit of test_algebra.js
     boxMedian: Da(boxOf, (v) => v[2], (v) => ({ 'takes-the-middle-of-the-box': [(v[1] + v[3]) / 2], 'takes-the-middle-of-the-whole-plot': [(v[0] + v[4]) / 2], 'reads-the-edge-of-the-box': [v[1], v[3]] })),
     boxRange: Da(boxOf, (v) => v[4] - v[0], (v) => ({ 'measures-the-box-only': [v[3] - v[1]], 'takes-the-greatest-number': [v[4]], 'starts-at-the-box': [v[4] - v[1]] })),
     boxIqr: Da(boxOf, (v) => v[3] - v[1], (v) => ({ 'gives-the-range': [v[4] - v[0]], 'gives-the-median': [v[2]], 'measures-half-the-box': [v[3] - v[2]] })),
-    stemMedian: Da(leaves, mid, (v) => ({ 'gives-the-mean': [v.reduce((a, b) => a + b, 0) / v.length], 'reads-the-leaf-only': [mid(v) % 10], 'counts-one-place-too-many': [v[Math.floor(v.length / 2) + 1]], 'takes-one-of-the-two-middle-numbers': [v[v.length / 2 - 1]] })),
-    stemRange: Da(leaves, (v) => v[v.length - 1] - v[0], (v) => { const d = v.map((x) => x % 10); return { 'reads-the-leaf-only': [Math.max(...d) - Math.min(...d)], 'takes-the-greatest-number': [Math.max(...v)], 'gives-how-many-there-are': [v.length] }; }),
+    stemMedian: Da(leaves, mid, (v) => ({ 'gives-the-mean': [v.reduce((a, b) => a + b, 0) / v.length], 'reads-the-leaf-only': [mid(v) % 10], 'counts-one-place-too-many': [v[Math.floor(v.length / 2) + 1]], 'takes-one-of-the-two-middle-numbers': [v[v.length / 2 - 1], v[v.length / 2]] })),
+    stemRange: Da(leaves, (v) => v[v.length - 1] - v[0], (v) => { const d = v.map((x) => x % 10); return { 'reads-the-leaf-only': [d[d.length - 1] - d[0]], 'takes-the-greatest-number': [Math.max(...v)], 'gives-how-many-there-are': [v.length] }; }),
   });
   T.figuresComplete = () => { for (const g of Object.keys(F)) assert(T[g] || all[g], g + ' has no test'); assert(is && run && listed); };
   return T;

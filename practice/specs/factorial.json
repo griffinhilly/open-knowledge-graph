@@ -1,0 +1,585 @@
+{
+ "topic": "factorial",
+ "learner": "self",
+ "understand": {
+  "def": "n! is the product of all whole numbers from n down to 1",
+  "count": "n! counts the orders of n different things: each place leaves one choice fewer",
+  "step": "n! = n × (n − 1)!",
+  "zero": "0! = 1: it fits the pattern, and there is one way to order nothing",
+  "cancel": "in a fraction of factorials the equal factors cancel: 10! / 8! = 10 × 9",
+  "limits": "it does not fit when things may repeat, look alike, or when choices do not use each other up"
+ },
+ "can": {
+  "value": {
+   "claim": "produce",
+   "does": "works out a factorial, with a small number added or taken away"
+  },
+  "cancel": {
+   "claim": "produce",
+   "does": "simplifies a fraction of two factorials"
+  },
+  "think": {
+   "claim": "transfer",
+   "does": "sees when a story asks for a factorial and when not; finds slips"
+  },
+  "tree": {
+   "claim": "explain",
+   "does": "lists all orders and explains why the numbers are multiplied"
+  }
+ },
+ "errors": {
+  "adds-instead-of-multiplying": {
+   "looks": "adds the numbers",
+   "suggests": "may have mixed up choices that belong together with a sum",
+   "next": "each first choice can go with every second one: so multiply"
+  },
+  "subtracts-instead-of-dividing": {
+   "looks": "subtracts the two numbers",
+   "suggests": "may see a difference in the notation",
+   "next": "write out both products and cross out what stands in both"
+  },
+  "thinks-zero-factorial-is-zero": {
+   "looks": "takes 0! for 0 or for nothing",
+   "suggests": "zero in a product usually gives zero, but here there are no factors at all",
+   "next": "go down from 3!: divide by 3, by 2, by 1"
+  },
+  "lets-one-come-again": {
+   "looks": "lets the same thing come twice",
+   "suggests": "a thing that is placed cannot be placed again",
+   "next": "how many are left after the first?"
+  },
+  "uses-the-rule-too-widely": {
+   "looks": "uses a factorial where it does not fit",
+   "suggests": "the word order or the number of things may suggest it",
+   "next": "does each choice leave one fewer?"
+  },
+  "may-be-guessing": {
+   "looks": "gives a value without a reason",
+   "suggests": "may be guessing",
+   "next": "try it with 1 and with 2 things"
+  },
+  "takes-a-factor-twice": {
+   "looks": "uses a factor twice",
+   "suggests": "the 6 is already inside 6!",
+   "next": "write out 7!"
+  },
+  "divides-by-the-wrong-factor": {
+   "looks": "divides by a factor that has to stay",
+   "suggests": "the largest factor has to go",
+   "next": "write 9! as 9 times something"
+  },
+  "treats-it-like-a-number": {
+   "looks": "joins the numbers and keeps the exclamation mark",
+   "suggests": "that works for no factorial rule",
+   "next": "work out each part on its own"
+  },
+  "underrates-the-growth": {
+   "looks": "expects a much smaller number",
+   "suggests": "each step multiplies by a larger number than the one before",
+   "next": "write the list 1, 2, 6, 24, 120 and go on"
+  },
+  "does-not-test-small-numbers": {
+   "looks": "does not try small numbers",
+   "suggests": "at the start the power is ahead",
+   "next": "make a table for n = 1 to 5"
+  },
+  "looks-at-the-last-digit-only": {
+   "looks": "looks at the last digit of 12 only",
+   "suggests": "all factors count",
+   "next": "are there a 2 and a 5 among the factors?"
+  },
+  "overlooks-hidden-factors": {
+   "looks": "looks for the number itself among the factors",
+   "suggests": "it can be built from smaller ones",
+   "next": "split it into primes"
+  },
+  "counts-equal-things-as-different": {
+   "looks": "counts orders that look the same",
+   "suggests": "the rule needs different things",
+   "next": "write them all down"
+  },
+  "forgets-the-condition": {
+   "looks": "forgets the condition in the story",
+   "suggests": "may have started at once",
+   "next": "fill the fixed place first"
+  },
+  "does-not-work-it-out": {
+   "looks": "estimates without a calculation",
+   "suggests": "the number feels small or large",
+   "next": "divide by the seconds in a day, or draw one case"
+  },
+  "expands-everything": {
+   "looks": "wants to multiply everything out",
+   "suggests": "nearly all of it cancels",
+   "next": "write 20! as 20 × 19!"
+  },
+  "does-things-in-the-wrong-order": {
+   "looks": "takes the exclamation mark for the whole, or only for a part",
+   "suggests": "it belongs to the number or parenthesis right before it",
+   "next": "what stands directly before the mark?"
+  },
+  "finds-the-wrong-slip": {
+   "looks": "names a line that is right",
+   "suggests": "may have trusted a feeling",
+   "next": "check each line with a calculator"
+  }
+ },
+ "tasks": [
+  {
+   "id": "work-it-out",
+   "can": "value",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "counting",
+   "items": 8,
+   "params": {
+    "forms": [
+     "factorial"
+    ]
+   }
+  },
+  {
+   "id": "what-cancels",
+   "can": "cancel",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "counting",
+   "items": 8,
+   "params": {
+    "forms": [
+     "over"
+    ]
+   }
+  },
+  {
+   "id": "factorial-or-not",
+   "can": "think",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "order",
+    "items": [
+     {
+      "id": "i1",
+      "show": "5 books stand side by side on a shelf.",
+      "a": "120",
+      "no": {
+       "15": "adds-instead-of-multiplying",
+       "25": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "A code has 4 places. Each place can be any of the digits 1, 2, 3, 4, also twice.",
+      "a": "256",
+      "no": {
+       "24": "uses-the-rule-too-widely",
+       "16": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i3",
+      "a": "1",
+      "no": {
+       "0": "thinks-zero-factorial-is-zero",
+       "It has no value.": "thinks-zero-factorial-is-zero"
+      }
+     },
+     {
+      "id": "i4",
+      "a": "in 1 way",
+      "no": {
+       "in 0 ways": "thinks-zero-factorial-is-zero",
+       "in 2 ways": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "You know that 6! = 720.",
+      "a": "7 × 720",
+      "no": {
+       "720 + 7": "adds-instead-of-multiplying",
+       "7 × 6 × 720": "takes-a-factor-twice"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "9! = 362,880",
+      "a": "362,880 ÷ 9",
+      "no": {
+       "362,880 ÷ 8": "divides-by-the-wrong-factor",
+       "362,880 − 9": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "Lia writes: 6! / 3! = 2! = 2.",
+      "a": "120",
+      "no": {
+       "2": "cancels-the-exclamation-marks",
+       "3": "subtracts-instead-of-dividing"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "Ben writes: 3! + 4! = 7!",
+      "a": "No, 6 + 24 is only 30.",
+      "no": {
+       "Yes, 3 + 4 is 7.": "treats-it-like-a-number",
+       "No, it is 3! × 4! = 7!.": "treats-it-like-a-number"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Ada writes: (2 × 3)! = 2! × 3!",
+      "a": "No, 720 is not 12.",
+      "no": {
+       "Yes, multiplying works.": "treats-it-like-a-number",
+       "No, both are 0.": "may-be-guessing"
+      }
+     },
+     {
+      "id": "i10",
+      "a": "10!",
+      "no": {
+       "3 to the power 10": "underrates-the-growth",
+       "They are equal.": "underrates-the-growth"
+      }
+     },
+     {
+      "id": "i11",
+      "a": "n = 3",
+      "no": {
+       "n = 5": "does-not-test-small-numbers",
+       "n = 10": "does-not-test-small-numbers"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "12!",
+      "a": "0",
+      "no": {
+       "2": "looks-at-the-last-digit-only",
+       "1": "looks-at-the-last-digit-only"
+      }
+     },
+     {
+      "id": "i13",
+      "a": "11",
+      "no": {
+       "10": "overlooks-hidden-factors",
+       "14": "overlooks-hidden-factors"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "6 runners, one after the other over the line, no ties.",
+      "a": "720",
+      "no": {
+       "21": "adds-instead-of-multiplying",
+       "36": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "6 runners. Only first and second place count.",
+      "a": "30",
+      "no": {
+       "720": "uses-the-rule-too-widely",
+       "36": "lets-one-come-again"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The letters of the word CAT.",
+      "a": "6",
+      "no": {
+       "9": "multiplies-the-two-numbers",
+       "3": "ignores-the-exclamation-mark"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The letters of the word SEE.",
+      "a": "3",
+      "no": {
+       "6": "counts-equal-things-as-different",
+       "9": "multiplies-the-two-numbers"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "4 friends sit in a row. Kai always sits at the left end.",
+      "a": "6",
+      "no": {
+       "24": "forgets-the-condition",
+       "12": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "5 friends stand in a row. Ana and Bo must stand side by side.",
+      "a": "48",
+      "no": {
+       "24": "stops-one-step-early",
+       "120": "forgets-the-condition"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A playlist has 10 songs. A player shuffles them.",
+      "a": "more than 3 million",
+      "no": {
+       "about one hundred": "underrates-the-growth",
+       "about ten thousand": "underrates-the-growth"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "You try one order of 8 cards every second, day and night.",
+      "a": "about half a day",
+      "no": {
+       "about a minute": "underrates-the-growth",
+       "about a year": "does-not-work-it-out"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Now it is 12 cards, one order a second.",
+      "a": "about 15 years",
+      "no": {
+       "about one day": "underrates-the-growth",
+       "about 18 hours": "underrates-the-growth"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "20! / 19!",
+      "a": "20",
+      "no": {
+       "1": "subtracts-instead-of-dividing",
+       "too large to work out": "expands-everything"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "100! / 98!",
+      "a": "9,900",
+      "no": {
+       "2": "subtracts-instead-of-dividing",
+       "100": "cancels-the-wrong-number-of-factors"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "n! / (n − 1)!",
+      "a": "n",
+      "no": {
+       "1": "subtracts-instead-of-dividing",
+       "n − 1": "cancels-the-wrong-number-of-factors"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "5! + 5!",
+      "a": "240",
+      "no": {
+       "3,628,800": "treats-it-like-a-number",
+       "10": "ignores-the-exclamation-mark"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "2 × 4!",
+      "a": "48",
+      "no": {
+       "40,320": "does-things-in-the-wrong-order",
+       "8": "ignores-the-exclamation-mark"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "(2 × 4)!",
+      "a": "40,320",
+      "no": {
+       "48": "does-things-in-the-wrong-order",
+       "8": "ignores-the-exclamation-mark"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "5! = 120\nLine 1: 6! = 6 × 5!\nLine 2: = 6 × 120\nLine 3: = 126",
+      "a": "Line 3",
+      "no": {
+       "Line 1": "finds-the-wrong-slip",
+       "Line 2": "finds-the-wrong-slip"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "Sam: 3 shirts, 3 pants and 3 hats give 3! outfits.",
+      "a": "No, it is 3 × 3 × 3 = 27.",
+      "no": {
+       "Yes, there are three threes.": "uses-the-rule-too-widely",
+       "No, it is 3 + 3 + 3 = 9.": "adds-instead-of-multiplying"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "4 people sit around a round table. Turning the whole table gives the same seating. Left and right neighbors count as different.",
+      "a": "No, fewer: 4! / 4 = 6.",
+      "no": {
+       "Yes, 4 people make 4! ways.": "uses-the-rule-too-widely",
+       "No, more: a circle has no end.": "does-not-work-it-out"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "all-the-orders",
+   "can": "tree",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "t": "three slips of paper with A, B, C",
+      "n": "6",
+      "m": "24",
+      "k": "D"
+     },
+     {
+      "t": "a cup, a spoon and a key",
+      "n": "6",
+      "m": "24",
+      "k": "a pen"
+     },
+     {
+      "t": "three books",
+      "n": "6",
+      "m": "24",
+      "k": "a fourth book"
+     },
+     {
+      "t": "a red, a blue and a green pencil",
+      "n": "6",
+      "m": "24",
+      "k": "a yellow pencil"
+     }
+    ]
+   },
+   "materials": "{t}; later {k}; paper and pencil",
+   "setup": "put the three things in a row",
+   "ask": "write down every order; use a plan so that none is missing: keep the first place fixed and change the others | how many are there? ({n}) | draw a tree: three branches for the first place, two on each for the second, one for the third | now add {k}: bet how many orders there are, then find out without writing them all ({m}) | in how many places can {k} go in each of the old orders? | go down: from 3 things to 2, to 1, to none: by what do you divide each time? what does that say about 0!? | explain in three sentences why you multiply and do not add",
+   "watch": [
+    {
+     "see": "some orders are missing or stand there twice",
+     "means": "there was no fixed plan",
+     "next": "write all orders that begin with the first thing, then with the second"
+    },
+    {
+     "see": "the bet for four things is 8 or 12",
+     "means": "most people expect less",
+     "next": "each old order gives four new ones"
+    },
+    {
+     "see": "the reason is “because the rule says so”",
+     "means": "the rule is a short form of the tree",
+     "next": "point at one branch: how many small branches grow from it?"
+    },
+    {
+     "see": "0! comes out as 0",
+     "means": "then the step from 1 to 0 would not fit the others",
+     "next": "1! ÷ 1 is 1"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "permutations of some out of many": "topic permutations; two items as a first look",
+  "combinations": "own topic",
+  "letters that repeat, as a formula": "later"
+ },
+ "sources": [
+  "https://www.pdx.edu/student-academic-support-services/node/552",
+  "https://arxiv.org/abs/2103.10777v5"
+ ],
+ "lines": {
+  "order.i1": "In how many orders can they stand?",
+  "order.i1.why": "Any of 5 comes first, then any of the 4 left, then 3, 2 and 1: 5!.",
+  "order.i2": "How many codes are there?",
+  "order.i2.why": "Digits may repeat, so each place has 4 choices: 4 × 4 × 4 × 4. That is not 4!.",
+  "order.i3": "What is 0!?",
+  "order.i3.why": "Go down the list: 3! = 6, 2! = 2, 1! = 1. You divide by 3, by 2, and then by 1.",
+  "order.i4": "In how many ways can you put nothing in order?",
+  "order.i4.why": "There is one empty row. That fits 0! = 1.",
+  "order.i5": "What is the shortest way to 7!?",
+  "order.i5.why": "To get from 6! = 720 to the next factorial, multiply by 7.",
+  "order.i6": "How do you get 8!?",
+  "order.i6.why": "9! = 9 × 8!. So divide by 9.",
+  "order.i7": "What is 6! / 3!, worked out rightly?",
+  "order.i7.why": "6 × 5 × 4 is left when 3 × 2 × 1 cancels.",
+  "order.i8": "Is that true?",
+  "order.i8.why": "The value of 7! = 5,040 is far larger. Factorials cannot be added inside.",
+  "order.i9": "Is that true?",
+  "order.i9.why": "6! = 720, but 2! × 3! = 2 × 6 = 12.",
+  "order.i10": "Which is larger: 3 to the power 10, or 10!?",
+  "order.i10.why": "The factorial, 10!, has the value 3,628,800. The power is 59,049.",
+  "order.i11": "For which of these numbers n is 2 to the power n larger than n!?",
+  "order.i11.why": "2 × 2 × 2 = 8 and 3! = 6. From n = 4 on the factorial is larger.",
+  "order.i12": "Which digit stands at its end?",
+  "order.i12.why": "Among the factors are 2 and 5, and 2 × 5 = 10. So the product ends in 0.",
+  "order.i13": "Which number does not divide 8!?",
+  "order.i13.why": "10 = 2 × 5 and 14 = 2 × 7 are in 8!. No product of numbers up to 8 holds the prime 11.",
+  "order.i14": "How many results are possible?",
+  "order.i14.why": "6 × 5 × 4 × 3 × 2 × 1 = 720.",
+  "order.i15": "How many results are possible?",
+  "order.i15.why": "6 choices, then 5. The rest does not matter: 6! / 4!.",
+  "order.i16": "In how many orders can you write them?",
+  "order.i16.why": "3 letters, all different: 3! = 6.",
+  "order.i17": "How many different orders can you see?",
+  "order.i17.why": "The two E look the same: SEE, ESE, EES. So 3! = 6 counts each order twice.",
+  "order.i18": "How many ways are there?",
+  "order.i18.why": "Kai’s place is fixed. The number of orders for the other three is 3! = 6.",
+  "order.i19": "How many ways are there?",
+  "order.i19.why": "Treat the two as one: 4! = 24 orders. Within the pair there are 2 orders: 24 × 2.",
+  "order.i20": "About how many orders are there?",
+  "order.i20.why": "10! = 3,628,800.",
+  "order.i21": "About how long do you need for all orders? (86,400 seconds are a day)",
+  "order.i21.why": "8! = 40,320 seconds, a little more than 11 hours.",
+  "order.i22": "About how long do you need?",
+  "order.i22.why": "12! = 479,001,600 seconds. A year has about 31.5 million.",
+  "order.i23": "What is it?",
+  "order.i23.why": "All factors from 19 down to 1 cancel.",
+  "order.i24": "What is it?",
+  "order.i24.why": "100 × 99 is left.",
+  "order.i25": "What is it, for n = 1, 2, 3 and so on?",
+  "order.i25.why": "The product n! = n × (n − 1)!, so n is left. For n = 1 it is 1! / 0! = 1.",
+  "order.i26": "What is it?",
+  "order.i26.why": "120 + 120. It is not 10!.",
+  "order.i27": "What is it?",
+  "order.i27.why": "The exclamation mark belongs to the 4 only: 2 × 24.",
+  "order.i28": "What is it?",
+  "order.i28.why": "Parentheses first: 8!.",
+  "order.i29": "Where is the mistake?",
+  "order.i29.why": "6 × 120 is 720. In line 3 the numbers were added.",
+  "order.i30": "What do you say?",
+  "order.i30.why": "A choice of shirt takes nothing away from the pants. In a factorial each choice leaves one fewer.",
+  "order.i31": "Is the number of ways 4!?",
+  "order.i31.why": "There are 4 ways to turn the table. So 4! = 24 counts each seating 4 times."
+ }
+}

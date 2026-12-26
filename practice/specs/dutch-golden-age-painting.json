@@ -1,0 +1,945 @@
+{
+ "topic": "dutch-golden-age-painting",
+ "learner": "self",
+ "understand": {
+  "market": "in the Dutch Republic of the 1600s citizens bought paintings on an open market",
+  "kinds": "portraits, everyday scenes, views, still lifes, and still some stories",
+  "money": "the wealth came from grain, fish, cloth and shipping, and also from conquest and slavery",
+  "name": "the name Golden Age is debated",
+  "real": "looking real is not the same as being a record; rooms and bunches were arranged",
+  "signs": "some pictures carry a lesson (vanitas), others perhaps not; scholars debate",
+  "names": "Judith Leyster was forgotten and found again; the servant in a portrait often has no name"
+ },
+ "can": {
+  "kind": {
+   "claim": "recognize",
+   "does": "names the kind of picture from a description"
+  },
+  "behind": {
+   "claim": "explain",
+   "does": "tests stories and readings with facts and numbers; finds the counterexample"
+  },
+  "still": {
+   "claim": "transfer",
+   "does": "builds a still life of today that says something"
+  },
+  "whose": {
+   "claim": "produce",
+   "does": "writes an exhibition text that names art and wealth, violence included"
+  }
+ },
+ "errors": {
+  "hist": {
+   "looks": "chooses the story picture",
+   "suggests": "may take any group of people for a story",
+   "next": "ask: is it a known story from the Bible, a myth or the past?"
+  },
+  "port": {
+   "looks": "chooses the portrait",
+   "suggests": "may take any person for a portrait",
+   "next": "ask: was somebody paid to show this very person?"
+  },
+  "genre": {
+   "looks": "chooses the everyday scene",
+   "suggests": "may take any room for one",
+   "next": "ask: do nameless people do something ordinary?"
+  },
+  "land": {
+   "looks": "chooses the view of land, town or sea",
+   "suggests": "may look at the background only",
+   "next": "ask: is the place itself the subject?"
+  },
+  "still": {
+   "looks": "chooses the still life",
+   "suggests": "may look at one object only",
+   "next": "ask: are there people who act?"
+  },
+  "money": {
+   "looks": "explains the wealth by one cause",
+   "suggests": "may have heard only one side",
+   "next": "list grain, ships, trade, conquest and slavery, and ask what each brought"
+  },
+  "code": {
+   "looks": "reads a lesson into every object",
+   "suggests": "may have learned one list of symbols",
+   "next": "ask for support outside the picture"
+  },
+  "bare": {
+   "looks": "says that the picture has no meaning beyond what it shows",
+   "suggests": "may trust the lifelike look",
+   "next": "look for a skull, a watch or a text"
+  },
+  "number": {
+   "looks": "counts or compares wrongly",
+   "suggests": "may have skipped a step",
+   "next": "write the numbers under one another"
+  },
+  "legend": {
+   "looks": "repeats a story that the evidence does not support",
+   "suggests": "good stories travel faster than corrections",
+   "next": "ask which paper or test shows it"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-hangs-on-the-wall",
+   "can": "kind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "ask": "type",
+    "groups": {
+     "h": "a story from the Bible, a myth or the past",
+     "p": "a portrait",
+     "g": "an everyday scene (genre)",
+     "l": "a view of land, town, sea or a building",
+     "s": "a still life"
+    },
+    "items": [
+     {
+      "t": "A father hugs his ragged son who has come home; an elder brother looks on.",
+      "g": "h",
+      "e": {
+       "p": "port",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w1"
+     },
+     {
+      "t": "An angel stops the hand of an old man on a mountain.",
+      "g": "h",
+      "e": {
+       "p": "port",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w2"
+     },
+     {
+      "t": "Rebels of an ancient tribe swear an oath over a sword.",
+      "g": "h",
+      "e": {
+       "p": "port",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w3"
+     },
+     {
+      "t": "A small boat with Jesus and his friends is tossed by a storm.",
+      "g": "h",
+      "e": {
+       "p": "port",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w4"
+     },
+     {
+      "t": "A young man with a harp plays before a gloomy king.",
+      "g": "h",
+      "e": {
+       "p": "port",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w5"
+     },
+     {
+      "t": "A blind father blesses the wrong son.",
+      "g": "h",
+      "e": {
+       "p": "port",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w6"
+     },
+     {
+      "t": "Five cloth inspectors and their servant look up from an account book, each face different.",
+      "g": "p",
+      "e": {
+       "h": "hist",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w7"
+     },
+     {
+      "t": "A woman in black with a white collar; her age and the year are painted beside her.",
+      "g": "p",
+      "e": {
+       "h": "hist",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w8"
+     },
+     {
+      "t": "A company of guards marches out; eighteen men paid for their places.",
+      "g": "p",
+      "e": {
+       "h": "hist",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w9"
+     },
+     {
+      "t": "Two panels of one size: a man looks to the right, a woman to the left.",
+      "g": "p",
+      "e": {
+       "h": "hist",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w10"
+     },
+     {
+      "t": "A painter paints his own face with a brush in his hand.",
+      "g": "p",
+      "e": {
+       "h": "hist",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w11"
+     },
+     {
+      "t": "A doctor explains an arm to seven listeners; all their names are known.",
+      "g": "p",
+      "e": {
+       "h": "hist",
+       "g": "genre",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w12"
+     },
+     {
+      "t": "A maid pours milk into a bowl by a window.",
+      "g": "g",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w13"
+     },
+     {
+      "t": "Children play with a cat on the kitchen floor.",
+      "g": "g",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w14"
+     },
+     {
+      "t": "Men play cards in an inn, and one hides an ace.",
+      "g": "g",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w15"
+     },
+     {
+      "t": "A woman reads a letter, and a map hangs behind her.",
+      "g": "g",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w16"
+     },
+     {
+      "t": "A school class where nearly nobody listens to the teacher.",
+      "g": "g",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w17"
+     },
+     {
+      "t": "A mother combs her child's hair at the open door.",
+      "g": "g",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "l": "land",
+       "s": "still"
+      },
+      "w": "w18"
+     },
+     {
+      "t": "A river with a mill under a sky that fills two thirds of the picture.",
+      "g": "l",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "s": "still"
+      },
+      "w": "w19"
+     },
+     {
+      "t": "The roofs of Delft across the water, some in shadow, some in sun.",
+      "g": "l",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "s": "still"
+      },
+      "w": "w20"
+     },
+     {
+      "t": "A frozen canal with dozens of tiny skaters.",
+      "g": "l",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "s": "still"
+      },
+      "w": "w21"
+     },
+     {
+      "t": "Ships lean in the wind before a low coast.",
+      "g": "l",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "s": "still"
+      },
+      "w": "w22"
+     },
+     {
+      "t": "The empty white inside of a church with tall pillars.",
+      "g": "l",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "s": "still"
+      },
+      "w": "w23"
+     },
+     {
+      "t": "A sandy road, two oaks and a cloud.",
+      "g": "l",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "s": "still"
+      },
+      "w": "w24"
+     },
+     {
+      "t": "A cheese, a knife, a half-peeled lemon on a cloth.",
+      "g": "s",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "l": "land"
+      },
+      "w": "w25"
+     },
+     {
+      "t": "A skull, a watch and a candle that has gone out.",
+      "g": "s",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "l": "land"
+      },
+      "w": "w26"
+     },
+     {
+      "t": "Tulips, roses and lilies that never bloom in the same month stand in one vase.",
+      "g": "s",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "l": "land"
+      },
+      "w": "w27"
+     },
+     {
+      "t": "A shell from the Indian Ocean beside a Chinese bowl and a silver cup.",
+      "g": "s",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "l": "land"
+      },
+      "w": "w28"
+     },
+     {
+      "t": "A dead hare and two birds hang on a nail.",
+      "g": "s",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "l": "land"
+      },
+      "w": "w29"
+     },
+     {
+      "t": "Books, a globe and a violin lie on a table; the chair is empty.",
+      "g": "s",
+      "e": {
+       "h": "hist",
+       "p": "port",
+       "g": "genre",
+       "l": "land"
+      },
+      "w": "w30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "behind-the-shine",
+   "can": "behind",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "ask": "behind",
+    "items": [
+     {
+      "id": "i1",
+      "show": "In the Dutch Republic few churches ordered paintings, and there was no king.",
+      "a": "citizens with some money",
+      "no": {
+       "only kings from other countries": "money",
+       "nobody, so painters gave up": "money"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "Many paintings were made before a buyer was known.",
+      "a": "It might find no buyer at all.",
+      "no": {
+       "The buyer might want it larger.": "number",
+       "The church might forbid it.": "legend"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "A common estimate: 1.3 million paintings in the 20 years after 1640.",
+      "a": "65,000",
+      "no": {
+       "26,000,000": "number",
+       "6,500": "number"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "A painter gets 1,600 guilders for a group of guards. The 16 men pay equal shares.",
+      "a": "100 guilders",
+      "no": {
+       "1,584 guilders": "number",
+       "160 guilders": "number"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "Grain from the Baltic, fish, cloth, ships, spices from Asia, sugar grown by enslaved people in the Americas.",
+      "a": "It had many sources, some violent.",
+      "no": {
+       "It came from hard work and thrift alone.": "money",
+       "It came from conquest and slavery alone.": "money"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "Dutch ships carried more than 550,000 enslaved people to the Americas.",
+      "a": "It is part of the money behind them.",
+      "no": {
+       "Painters worked on these ships.": "legend",
+       "Every painting shows it.": "code"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "In 1621 Dutch troops killed or drove away nearly all the people of the Banda Islands to control nutmeg.",
+      "a": "at what price in lives it came",
+      "no": {
+       "that it smells good": "bare",
+       "that it came from far away": "bare"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "In 2019 the Amsterdam Museum stopped using the name “Golden Age” for the whole century.",
+      "a": "It tells the story of the winners.",
+      "no": {
+       "The century had no gold.": "legend",
+       "The paintings had faded.": "legend"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "Others want to keep the name “Golden Age”.",
+      "a": "It names a high point of art.",
+      "no": {
+       "Nobody had to suffer at that time.": "money",
+       "All museums must use one name.": "legend"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "A flower painting shows a tulip of April beside a rose of June.",
+      "a": "The bunch was made from studies.",
+      "no": {
+       "The flowers were forced to bloom.": "legend",
+       "The painter did not know flowers.": "bare"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "A still life has a skull, a watch and wilted flowers.",
+      "a": "It reminds us that life is short.",
+      "no": {
+       "It is an advertisement for watches.": "bare",
+       "It shows what lies on a doctor’s desk.": "legend"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "A painting shows a woman who pours milk. A book says: “The milk means purity, the bread means Christ, the nail means pain.”",
+      "a": "What supports each of these?",
+      "no": {
+       "Which is the best of the three?": "code",
+       "Why does the book not name the jug?": "code"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "A picture of a wild household carries a written proverb on a sheet of paper.",
+      "a": "strong, the picture says it itself",
+      "no": {
+       "weak, since rooms are often untidy": "bare",
+       "none, since proverbs are no art": "bare"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "“Vermeer used a camera obscura.” No such thing was found in the list of his belongings.",
+      "a": "It is possible, but not proven.",
+      "no": {
+       "It is proven by the bright dots.": "legend",
+       "It is impossible.": "legend"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A camera obscura is a dark box with a lens that throws a picture onto a screen.",
+      "a": "choosing, placing, mixing, painting",
+      "no": {
+       "nothing, the box paints": "legend",
+       "only the frame": "legend"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The Night Watch hung under dark varnish for a long time. Later it was cleaned.",
+      "a": "The scene takes place by day.",
+      "no": {
+       "It had been painted at night.": "legend",
+       "It was by another painter.": "legend"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The Night Watch was cut on all four sides in 1715 to fit a wall.",
+      "a": "judging its balance",
+      "no": {
+       "naming the captain": "legend",
+       "saying what it is made of": "bare"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "In 1893 a painting sold as a Frans Hals was found to bear the sign of Judith Leyster, a J and L with a star.",
+      "a": "A more famous name hid it.",
+      "no": {
+       "She had borrowed his sign.": "legend",
+       "She had never signed.": "legend"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "After this find, more paintings were given back to Leyster.",
+      "a": "No, only our knowledge did.",
+      "no": {
+       "Yes, since a woman painted them.": "legend",
+       "Yes, since their price went up.": "money"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A portrait has a black servant at the edge who offers fruit to a rich family. He has no name in the title.",
+      "a": "search the records for who he was",
+      "no": {
+       "cut this part from the photograph": "bare",
+       "call him a symbol of fruit": "code"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "Judith Leyster was let into the painters' guild of Haarlem about 1633.",
+      "a": "She could run a workshop.",
+      "no": {
+       "She got her colors as a gift.": "legend",
+       "She had to stop painting.": "legend"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Prices were low, and many people painted.",
+      "a": "They did other work as well.",
+      "no": {
+       "They became rich quickly.": "money",
+       "They worked only for princes.": "money"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "In 1672 France invaded, and the market for paintings broke down.",
+      "a": "It needs buyers and peace.",
+      "no": {
+       "It gets better in war.": "legend",
+       "It is not about money.": "money"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A painter only paints cows, another only ships at sea.",
+      "a": "Buyers knew where to go.",
+      "no": {
+       "The guild allowed one animal each.": "legend",
+       "Cows were easy to sell in ports.": "legend"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "Two pictures of one church: the first is a drawing made on the spot, the second a painting with fewer people and higher pillars.",
+      "a": "A lifelike painting may be arranged.",
+      "no": {
+       "The church had been rebuilt.": "legend",
+       "The drawing is a fake.": "legend"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "Black clothes in portraits look plain. But deep black cloth cost a lot.",
+      "a": "modest and rich at once",
+      "no": {
+       "poor and proud of it": "bare",
+       "in mourning, always": "code"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "A Protestant church is whitewashed, without images. In Utrecht about 40 in 100 people were still Catholic around 1650.",
+      "a": "Everybody there was Protestant.",
+      "no": {
+       "Some paintings were made for Catholics.": "money",
+       "Many churches had no paintings.": "bare"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "Someone calls Rembrandt's late rough brushwork careless.",
+      "a": "Step back and look again.",
+      "no": {
+       "Count the brushstrokes.": "number",
+       "Look up his age.": "legend"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "A room in a painting has a map, a carpet on the table and a marble floor. Few houses in Delft had marble floors.",
+      "a": "made it grander",
+      "no": {
+       "measured the floor wrongly": "number",
+       "painted a room in Italy": "legend"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "A family of four each wants a full figure for 50 guilders, or a head only for 20.",
+      "a": "120 guilders",
+      "no": {
+       "30 guilders": "number",
+       "80 guilders": "number"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "a-still-life-of-now",
+   "can": "still",
+   "mode": "MAKE",
+   "judge": "nobody",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "m": "time passes",
+      "o": "a used-up pen, an old ticket, a leaf that has dried"
+     },
+     {
+      "m": "things come from far away",
+      "o": "a banana sticker, a shirt label, a pack of spice"
+     },
+     {
+      "m": "someone has just left",
+      "o": "an open book, a chair turned aside, a half-eaten apple"
+     },
+     {
+      "m": "plenty",
+      "o": "far too many of one thing: caps, pencils, cards"
+     }
+    ]
+   },
+   "materials": "five things from the room, a table, a sheet as background, a lamp or a window; paper and pencil or a camera",
+   "setup": "the message: {m}; things that could help: {o}",
+   "ask": "choose at most five things | let light come from one side only | place them so that the most important one is not in the middle | draw or photograph it | ask a partner what they read in it; alone: write the message on a slip, hide it, look again tomorrow | find out where one of the things was made and by whom, as far as the label tells; what can the picture not show about it?",
+   "watch": [
+    {
+     "see": "the message is read at once from a written word",
+     "means": "then the word did the work",
+     "next": "cover the word and try again"
+    },
+    {
+     "see": "nobody finds the message",
+     "means": "the things are too private",
+     "next": "take one thing that everybody connects with it"
+    },
+    {
+     "see": "they find another message",
+     "means": "pictures without a text stay open",
+     "next": "write it down; perhaps it is better than yours"
+    }
+   ],
+   "safety": "a lamp that does not get hot; no burning candle, no broken glass; no photographs of other people without asking them"
+  },
+  {
+   "id": "whose-golden-age",
+   "can": "whose",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 3,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "r": "a grain merchant in Amsterdam",
+      "f": "trade with the Baltic made you rich, and your walls are full of paintings"
+     },
+     {
+      "r": "a painter with six children",
+      "f": "prices are low, and in 1672 nobody buys"
+     },
+     {
+      "r": "a person from the Banda Islands who survived 1621",
+      "f": "your people were killed or driven away for nutmeg"
+     },
+     {
+      "r": "a curator who must write the sign at the door",
+      "f": "some visitors love the old name, others feel that it leaves them out"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "the words over the exhibition: “The Golden Age”; you look at them as {r}; what you know: {f}",
+   "ask": "write three sentences this person might say, without jokes and without insults | do the same for one more person from the list or of your own | write a title and a text of 50 words for the exhibition that neither hides the paintings nor the people | check: does the text name where the money came from? does it say who was enslaved, by whom? | read it aloud; which word would you still change?",
+   "watch": [
+    {
+     "see": "the text says only that everything was terrible",
+     "means": "then the visitor does not learn why these paintings are looked at",
+     "next": "add one sentence on what the painters could do"
+    },
+    {
+     "see": "the text speaks of trade and leaves it there",
+     "means": "trade in people and conquest are hidden in the word",
+     "next": "say it plainly in one sentence"
+    },
+    {
+     "see": "slaves stands where a person is meant",
+     "means": "enslaved people says that somebody did this to them",
+     "next": "try the sentence both ways and listen"
+    },
+    {
+     "see": "the topic is close to your own family",
+     "means": "you do not have to play a part",
+     "next": "write as the curator, or stop here"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "should the name Golden Age be used": "debated; the reasons are matched, not scored",
+  "light and shadow as a skill": "light-and-shadow",
+  "arranging a still life as a skill": "still-life-composition",
+  "trade routes and art": "page on trade routes, another batch",
+  "the surgeon with the arm": "named in one line only"
+ },
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dutch_Golden_Age_painting",
+  "https://en.wikipedia.org/wiki/Dutch_Golden_Age",
+  "https://en.wikipedia.org/wiki/Johannes_Vermeer",
+  "https://en.wikipedia.org/wiki/Judith_Leyster",
+  "https://en.wikipedia.org/wiki/The_Night_Watch",
+  "https://en.wikipedia.org/wiki/Vanitas",
+  "https://en.wikipedia.org/wiki/Memento_mori",
+  "https://en.wikipedia.org/wiki/Syndics_of_the_Drapers%27_Guild",
+  "from memory, please check: painters with second jobs; Vermeer dealt in paintings; servants of African descent in portraits and museums looking for their names; Rembrandt painting of the rebels; Saenredam changing churches between drawing and painting; costly black cloth; marble floors rare in Delft; story titles by Rembrandt"
+ ],
+ "lines": {
+  "type": "which kind of picture is described?",
+  "type.h": "A known story is told.",
+  "type.p": "It shows certain people who wanted or paid for it.",
+  "type.g": "Nameless people do ordinary things.",
+  "type.l": "The place is the subject.",
+  "type.s": "Things are the subject, and nobody acts.",
+  "type.w1": "It is the story of the lost son from the Bible.",
+  "type.w2": "It is the story of Abraham and Isaac.",
+  "type.w3": "An event from the time of the Romans is told, as in Rembrandt's work for the town hall.",
+  "type.w4": "The sea is there, but the Gospel story is the subject.",
+  "type.w5": "David plays for Saul.",
+  "type.w6": "Isaac and Jacob, from the first book of the Bible.",
+  "type.w7": "These officials ordered the picture together. The servant was painted with them.",
+  "type.w8": "Age and year were noted for a certain person.",
+  "type.w9": "It looks like a story, but it is a group portrait.",
+  "type.w10": "A couple had itself painted as a pair.",
+  "type.w11": "A self-portrait is a portrait too.",
+  "type.w12": "The surgeons of the town paid to be shown.",
+  "type.w13": "Nobody was meant to know her name.",
+  "type.w14": "It could be any family.",
+  "type.w15": "A type of scene that everybody knew.",
+  "type.w16": "We are not told who she is or who wrote.",
+  "type.w17": "Jan Steen liked such noisy scenes.",
+  "type.w18": "An ordinary moment, without names.",
+  "type.w19": "The people in the boat are tiny.",
+  "type.w20": "The town itself is the subject.",
+  "type.w21": "No single person counts. It is a view of winter.",
+  "type.w22": "Pictures of the sea were a branch of their own.",
+  "type.w23": "The building is shown, not a service.",
+  "type.w24": "Nothing happens. The land is enough.",
+  "type.w25": "Such pictures were called little breakfasts.",
+  "type.w26": "The things speak of time and death. The type is called vanitas.",
+  "type.w27": "The bunch was put together in the workshop.",
+  "type.w28": "Costly things from far away show wealth and trade.",
+  "type.w29": "Hunted animals were a type of still life.",
+  "type.w30": "Somebody has left, and only things remain.",
+  "behind.i1": "Who bought most of the paintings?",
+  "behind.i1.why": "Merchants, bakers and brewers hung paintings in their homes.",
+  "behind.i2": "What risk did the painter take?",
+  "behind.i2.why": "On an open market you guess what people will like.",
+  "behind.i3": "About how many is that per year?",
+  "behind.i3.why": "1,300,000 : 20 = 65,000. It is an estimate, not a count.",
+  "behind.i4": "How much is one share?",
+  "behind.i4.why": "1,600 : 16 = 100.",
+  "behind.i5": "Which sentence about the wealth fits?",
+  "behind.i5.why": "The grain trade was very large. Conquest and slavery were part of it too. Both belong in the text.",
+  "behind.i6": "Why does this belong in a lesson on paintings?",
+  "behind.i6.why": "Most pictures do not show it. That silence is worth a question.",
+  "behind.i7": "What does a nutmeg in a still life not tell you?",
+  "behind.i7.why": "A picture shows the thing and leaves out its road.",
+  "behind.i8": "What was its reason?",
+  "behind.i8.why": "It was golden for some. For many others it was not.",
+  "behind.i9": "Which reason do they give?",
+  "behind.i9.why": "Many use the name and add what was dark about it. The debate is about a word and what it hides.",
+  "behind.i10": "What do we learn about the painter's work?",
+  "behind.i10.why": "Drawings of single flowers were combined.",
+  "behind.i11": "Which reading is well supported?",
+  "behind.i11.why": "Several signs point the same way, and such pictures were called vanitas at the time or soon after.",
+  "behind.i12": "What would you ask?",
+  "behind.i12.why": "Perhaps she simply pours milk. Scholars disagree about hidden lessons in such scenes.",
+  "behind.i13": "How strong is the reading as a lesson?",
+  "behind.i13.why": "A text inside the picture is the best support you can get.",
+  "behind.i14": "Which sentence is fair?",
+  "behind.i14.why": "Some effects look like those of a lens. Papers about it are missing.",
+  "behind.i15": "What would still be Vermeer's own work if he had used one?",
+  "behind.i15.why": "The box gives a faint picture. It does not choose the light or the moment.",
+  "behind.i16": "What did people find out?",
+  "behind.i16.why": "The name is a mistake that stayed.",
+  "behind.i17": "What must we be careful with today?",
+  "behind.i17.why": "Two men on the left are gone. The middle is not where it was planned.",
+  "behind.i18": "What had happened to her name?",
+  "behind.i18.why": "A false Hals signature lay over her sign. Her work had been known in her lifetime.",
+  "behind.i19": "Did the pictures get better on that day?",
+  "behind.i19.why": "What we see depends on the pictures. What we think depends on the label too.",
+  "behind.i20": "What can a museum do?",
+  "behind.i20.why": "Several museums now look for such names and put them on the label.",
+  "behind.i21": "Why did this matter?",
+  "behind.i21.why": "A guild decided who might run a workshop.",
+  "behind.i22": "What follows for many painters?",
+  "behind.i22.why": "Some kept an inn or sold tulips. Vermeer dealt in paintings and died in debt.",
+  "behind.i23": "What does this show about art?",
+  "behind.i23.why": "People in fear do not buy landscapes.",
+  "behind.i24": "Why was this useful on a full market?",
+  "behind.i24.why": "A specialist works fast and is known for one thing.",
+  "behind.i25": "What does the difference show?",
+  "behind.i25.why": "Looking real is an effect that takes planning.",
+  "behind.i26": "How may a buyer have read such a portrait?",
+  "behind.i26.why": "Plain cut and costly dye could say two things together.",
+  "behind.i27": "Which sentence is wrong?",
+  "behind.i27.why": "One counterexample is enough, and here are thousands.",
+  "behind.i28": "Which test helps?",
+  "behind.i28.why": "From a distance the rough strokes join into skin and gold.",
+  "behind.i29": "What may the painter have done?",
+  "behind.i29.why": "The look is exact, and the room is partly wish.",
+  "behind.i30": "What does the family save with heads?",
+  "behind.i30.why": "4 × 50 = 200, 4 × 20 = 80, and 200 − 80 = 120."
+ }
+}

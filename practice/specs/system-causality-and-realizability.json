@@ -1,0 +1,1769 @@
+{
+ "topic": "system-causality-and-realizability",
+ "learner": "self",
+ "understand": {
+  "core": "a system takes in values one after another and gives out values; it is causal if each output uses only values that have come in already, now or earlier",
+  "live": "a live system must be causal: nobody can use a value that has not come yet",
+  "store": "with a recording all values lie there, so a rule may look ahead",
+  "delay": "a rule that looks a few steps ahead can be made to work live: it waits those steps, and the answer comes late by the same time",
+  "limit": "no waiting helps a rule that needs the whole rest of the signal while the signal still goes on",
+  "apart": "causal says when, not how good: a causal rule may be wrong, slow, or grow without end; a rule that looks ahead may be calm and steady",
+  "later": "impulse response, transfer functions and the link between size and phase need mathematics that comes later"
+ },
+ "can": {
+  "rule": {
+   "claim": "recognize",
+   "does": "tells whether a rule uses now only, the past too, or a value still to come"
+  },
+  "wait": {
+   "claim": "produce",
+   "does": "works out how long a live version must wait"
+  },
+  "mean": {
+   "claim": "produce",
+   "does": "works out running means that look back and that look both ways"
+  },
+  "claim": {
+   "claim": "explain",
+   "does": "tests general claims with an example"
+  },
+  "strip": {
+   "claim": "explain",
+   "does": "plays a live system with a strip of paper"
+  },
+  "story": {
+   "claim": "transfer",
+   "does": "finds waiting and looking ahead in devices"
+  }
+ },
+ "errors": {
+  "takes-the-past-for-the-future": {
+   "looks": "takes an earlier value for a later one",
+   "suggests": "n − 1 and n + 1 look alike",
+   "next": "put n = 10 and read off which step is meant"
+  },
+  "misses-one-look-ahead": {
+   "looks": "overlooks one value that is still to come",
+   "suggests": "most of the rule looks back",
+   "next": "one value from later is enough: check each"
+  },
+  "misses-the-memory": {
+   "looks": "overlooks that an earlier value is used",
+   "suggests": "words such as so far or since hide the past",
+   "next": "ask: could the system do it if it forgot everything at once?"
+  },
+  "waits-for-the-past": {
+   "looks": "counts steps back as waiting",
+   "suggests": "the longer reach catches the eye",
+   "next": "only steps ahead cost time"
+  },
+  "counts-one-too-many": {
+   "looks": "is one step off",
+   "suggests": "the present step gets counted as well",
+   "next": "count the jumps from now to the last value needed"
+  },
+  "answers-too-early": {
+   "looks": "gives the answer before the last value is in",
+   "suggests": "the answer belongs to an earlier step",
+   "next": "when does the last value that is needed arrive?"
+  },
+  "looks-the-wrong-way": {
+   "looks": "takes the values from the wrong side",
+   "suggests": "back and ahead are mixed up",
+   "next": "mark the place, then point to the values of the rule"
+  },
+  "forgets-to-divide": {
+   "looks": "gives the sum",
+   "suggests": "the last step is missing",
+   "next": "divide by the number of values"
+  },
+  "adds-wrongly": {
+   "looks": "makes a slip in the sum",
+   "suggests": "several numbers at once are easy to mix up",
+   "next": "add once more in another order"
+  },
+  "mixes-up-causal-and-good": {
+   "looks": "takes causal for right, calm or useful",
+   "suggests": "the words are met together",
+   "next": "ask only: when was each value known?"
+  },
+  "thinks-waiting-heals-all": {
+   "looks": "thinks that waiting makes every rule work live",
+   "suggests": "it does so for many rules",
+   "next": "how far ahead does the rule look? is there an end?"
+  },
+  "thinks-recordings-are-magic": {
+   "looks": "mixes up a stored signal with a live one",
+   "suggests": "the same rule is asked twice",
+   "next": "does the value exist already when it is needed?"
+  }
+ },
+ "tasks": [
+  {
+   "id": "what-does-the-rule-need",
+   "can": "rule",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 1,
+   "gen": "sortInto",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "rule",
+    "groups": {
+     "n": "only the value of now",
+     "p": "also earlier values, none from later",
+     "f": "a value that is still to come"
+    },
+    "items": [
+     {
+      "t": "out(n) = 3 × in(n)",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r1"
+     },
+     {
+      "t": "out(n) = in(n) + 5",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r2"
+     },
+     {
+      "t": "out(n) = in(n) × in(n)",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r3"
+     },
+     {
+      "t": "out(n) = 10 − in(n)",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r4"
+     },
+     {
+      "t": "Show the temperature now, in Fahrenheit instead of Celsius.",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r5"
+     },
+     {
+      "t": "A lamp is lit while the button is held down.",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r6"
+     },
+     {
+      "t": "Every sound comes out twice as strong, at once.",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r7"
+     },
+     {
+      "t": "If the value is over 100 now, write 100; if not, write the value.",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r8"
+     },
+     {
+      "t": "A mirror shows what stands before it.",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r9"
+     },
+     {
+      "t": "The screen turns red while the speed is above 50.",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r10"
+     },
+     {
+      "t": "A picture is shown in gray instead of color, dot by dot.",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r11"
+     },
+     {
+      "t": "out(n) = in(n) ÷ 2",
+      "g": "n",
+      "e": {
+       "p": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r12"
+     },
+     {
+      "t": "out(n) = in(n) + in(n − 1)",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r13"
+     },
+     {
+      "t": "out(n) = in(n − 3)",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r14"
+     },
+     {
+      "t": "out(n) = the mean of in(n), in(n − 1), in(n − 2)",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r15"
+     },
+     {
+      "t": "out(n) = in(n) − in(n − 1)",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r16"
+     },
+     {
+      "t": "Show the highest value so far today.",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r17"
+     },
+     {
+      "t": "A counter shows how many people have come in since nine.",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r18"
+     },
+     {
+      "t": "An echo: the sound now, and softly the sound of half a second ago.",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r19"
+     },
+     {
+      "t": "The lamp goes out ten seconds after the last movement.",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r20"
+     },
+     {
+      "t": "The total rain of the last seven days.",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r21"
+     },
+     {
+      "t": "out(n) = out(n − 1) + in(n)",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r22"
+     },
+     {
+      "t": "A player shows the picture of one minute ago.",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r23"
+     },
+     {
+      "t": "A step counter shows the steps of this hour so far.",
+      "g": "p",
+      "e": {
+       "n": "misses-the-memory",
+       "f": "takes-the-past-for-the-future"
+      },
+      "w": "r24"
+     },
+     {
+      "t": "out(n) = in(n + 1)",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r25"
+     },
+     {
+      "t": "out(n) = the mean of in(n − 1), in(n), in(n + 1)",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r26"
+     },
+     {
+      "t": "out(n) = in(n) + in(n − 5) + in(n + 2)",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r27"
+     },
+     {
+      "t": "out(n) = in(n + 4) − in(n)",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r28"
+     },
+     {
+      "t": "Mark the highest value of the whole day, already at noon.",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r29"
+     },
+     {
+      "t": "Play a sentence backward while it is being spoken.",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r30"
+     },
+     {
+      "t": "Turn the music down one second before each bang.",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r31"
+     },
+     {
+      "t": "Ring the bell five minutes before the first guest arrives, whenever that will be.",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r32"
+     },
+     {
+      "t": "The mean of yesterday, today and tomorrow, shown today.",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r33"
+     },
+     {
+      "t": "Say after each word how many words the speech will have.",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r34"
+     },
+     {
+      "t": "out(n) = in(2n), for n = 1, 2, 3, …",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r35"
+     },
+     {
+      "t": "Underline a word if the next word is a name.",
+      "g": "f",
+      "e": {
+       "n": "misses-one-look-ahead",
+       "p": "misses-one-look-ahead"
+      },
+      "w": "r36"
+     }
+    ]
+   }
+  },
+  {
+   "id": "how-long-must-it-wait",
+   "can": "wait",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "wait",
+    "items": [
+     {
+      "id": "i1",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 1.",
+      "a": "at step 21",
+      "no": {
+       "at step 20": "answers-too-early",
+       "at step 22": "waits-for-the-past",
+       "at step 23": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "The answer for step n uses the values from step n − 5 to step n + 6.",
+      "a": "12 milliseconds",
+      "no": {
+       "14 milliseconds": "counts-one-too-many",
+       "22 milliseconds": "waits-for-the-past",
+       "24 milliseconds": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "The answer for step n uses the values from step n − 3 to step n + 1.",
+      "a": "5",
+      "no": {
+       "4": "counts-one-too-many",
+       "1": "misses-the-memory",
+       "6": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 5.",
+      "a": "for step 20",
+      "no": {
+       "for step 25": "answers-too-early",
+       "for step 19": "counts-one-too-many",
+       "for step 18": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "The answer for step n uses the values from step n − 5 to step n + 3.",
+      "a": "the answer comes 3 steps late",
+      "no": {
+       "the answer comes 5 steps late": "waits-for-the-past",
+       "nothing: it can answer at once": "misses-one-look-ahead",
+       "the answer comes 9 steps late": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 2.",
+      "a": "nothing: the values are there",
+      "no": {
+       "2 steps, as in a live signal": "thinks-recordings-are-magic",
+       "1 step, for the past": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "The answer for step n uses the values from step n − 5 to step n + 6.",
+      "a": "at step 36",
+      "no": {
+       "at step 30": "answers-too-early",
+       "at step 37": "counts-one-too-many",
+       "at step 38": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 6.",
+      "a": "60 milliseconds",
+      "no": {
+       "10 milliseconds": "waits-for-the-past",
+       "70 milliseconds": "counts-one-too-many",
+       "80 milliseconds": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 5.",
+      "a": "7",
+      "no": {
+       "6": "counts-one-too-many",
+       "5": "misses-the-memory",
+       "4": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "The answer for step n uses the values from step n − 4 to step n + 6.",
+      "a": "for step 24",
+      "no": {
+       "for step 30": "answers-too-early",
+       "for step 26": "waits-for-the-past",
+       "for step 23": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "The answer for step n uses the values from step n − 3 to step n + 5.",
+      "a": "the answer comes 5 steps late",
+      "no": {
+       "the answer comes 3 steps late": "waits-for-the-past",
+       "nothing: it can answer at once": "misses-one-look-ahead",
+       "the answer comes 9 steps late": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 5.",
+      "a": "nothing: the values are there",
+      "no": {
+       "5 steps, as in a live signal": "thinks-recordings-are-magic",
+       "2 steps, for the past": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "The answer for step n uses the values from step n − 6 to step n + 2.",
+      "a": "at step 27",
+      "no": {
+       "at step 25": "answers-too-early",
+       "at step 26": "counts-one-too-many",
+       "at step 19": "looks-the-wrong-way"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "The answer for step n uses the values from step n − 6 to step n + 3.",
+      "a": "6 milliseconds",
+      "no": {
+       "12 milliseconds": "waits-for-the-past",
+       "4 milliseconds": "counts-one-too-many",
+       "5 milliseconds": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "The answer for step n uses the values from step n − 3 to step n + 5.",
+      "a": "9",
+      "no": {
+       "8": "counts-one-too-many",
+       "10": "counts-one-too-many",
+       "11": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 6.",
+      "a": "for step 19",
+      "no": {
+       "for step 25": "answers-too-early",
+       "for step 24": "waits-for-the-past",
+       "for step 20": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 3.",
+      "a": "the answer comes 3 steps late",
+      "no": {
+       "the answer comes 2 steps late": "waits-for-the-past",
+       "nothing: it can answer at once": "misses-one-look-ahead",
+       "the answer comes 6 steps late": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 4.",
+      "a": "nothing: the values are there",
+      "no": {
+       "4 steps, as in a live signal": "thinks-recordings-are-magic",
+       "1 step, for the past": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "The answer for step n uses the values from step n − 5 to step n + 1.",
+      "a": "at step 11",
+      "no": {
+       "at step 10": "answers-too-early",
+       "at step 5": "looks-the-wrong-way",
+       "at step 9": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 1.",
+      "a": "5 milliseconds",
+      "no": {
+       "10 milliseconds": "waits-for-the-past",
+       "15 milliseconds": "waits-for-the-past",
+       "4 milliseconds": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 6.",
+      "a": "8",
+      "no": {
+       "9": "counts-one-too-many",
+       "13": "waits-for-the-past",
+       "10": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 3.",
+      "a": "for step 9",
+      "no": {
+       "for step 12": "answers-too-early",
+       "for step 8": "counts-one-too-many",
+       "for step 7": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 2.",
+      "a": "the answer comes 2 steps late",
+      "no": {
+       "the answer comes 1 step late": "waits-for-the-past",
+       "nothing: it can answer at once": "misses-one-look-ahead",
+       "the answer comes 4 steps late": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "The answer for step n uses the values from step n − 5 to step n + 6.",
+      "a": "nothing: the values are there",
+      "no": {
+       "6 steps, as in a live signal": "thinks-recordings-are-magic",
+       "5 steps, for the past": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "The answer for step n uses the values from step n − 4 to step n + 5.",
+      "a": "at step 25",
+      "no": {
+       "at step 20": "answers-too-early",
+       "at step 24": "waits-for-the-past",
+       "at step 26": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "The answer for step n uses the values from step n − 4 to step n + 5.",
+      "a": "50 milliseconds",
+      "no": {
+       "60 milliseconds": "counts-one-too-many",
+       "90 milliseconds": "waits-for-the-past",
+       "100 milliseconds": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "The answer for step n uses the values from step n − 5 to step n + 3.",
+      "a": "9",
+      "no": {
+       "8": "counts-one-too-many",
+       "10": "counts-one-too-many",
+       "11": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 1.",
+      "a": "for step 29",
+      "no": {
+       "for step 28": "waits-for-the-past",
+       "for step 27": "counts-one-too-many",
+       "for step 26": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "The answer for step n uses the values from step n − 6 to step n + 1.",
+      "a": "the answer comes 1 step late",
+      "no": {
+       "the answer comes 6 steps late": "waits-for-the-past",
+       "nothing: it can answer at once": "misses-one-look-ahead",
+       "the answer comes 8 steps late": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 6.",
+      "a": "nothing: the values are there",
+      "no": {
+       "6 steps, as in a live signal": "thinks-recordings-are-magic",
+       "1 step, for the past": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 6.",
+      "a": "at step 31",
+      "no": {
+       "at step 25": "answers-too-early",
+       "at step 32": "counts-one-too-many",
+       "at step 33": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "The answer for step n uses the values from step n − 3 to step n + 1.",
+      "a": "10 milliseconds",
+      "no": {
+       "9 milliseconds": "counts-one-too-many",
+       "8 milliseconds": "counts-one-too-many",
+       "7 milliseconds": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "The answer for step n uses the values from step n − 3 to step n + 2.",
+      "a": "6",
+      "no": {
+       "5": "counts-one-too-many",
+       "2": "misses-the-memory",
+       "7": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "The answer for step n uses the values from step n − 1 to step n + 3.",
+      "a": "for step 7",
+      "no": {
+       "for step 10": "answers-too-early",
+       "for step 9": "waits-for-the-past",
+       "for step 8": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "The answer for step n uses the values from step n − 5 to step n + 1.",
+      "a": "the answer comes 1 step late",
+      "no": {
+       "the answer comes 5 steps late": "waits-for-the-past",
+       "nothing: it can answer at once": "misses-one-look-ahead",
+       "the answer comes 7 steps late": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "The answer for step n uses the values from step n − 2 to step n + 6.",
+      "a": "nothing: the values are there",
+      "no": {
+       "6 steps, as in a live signal": "thinks-recordings-are-magic",
+       "2 steps, for the past": "waits-for-the-past"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "slide-the-window",
+   "can": "mean",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 2,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "mean",
+    "items": [
+     {
+      "id": "i1",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 14, 20, 19, 0, 1, 14, 4",
+      "a": "13",
+      "no": {
+       "39": "forgets-to-divide",
+       "14": "adds-wrongly",
+       "19": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 12, 17, 2, 13, 0, 3, 1",
+      "a": "5",
+      "no": {
+       "4": "adds-wrongly",
+       "2": "forgets-to-divide",
+       "3": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 17, 2, 2, 1, 17, 12, 16",
+      "a": "15",
+      "no": {
+       "10": "looks-the-wrong-way",
+       "45": "forgets-to-divide",
+       "16": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 15, 7, 6, 15, 18, 13, 18",
+      "a": "13",
+      "no": {
+       "39": "forgets-to-divide",
+       "14": "adds-wrongly",
+       "15": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 17, 6, 12, 3, 6, 19, 20",
+      "a": "7",
+      "no": {
+       "15": "looks-the-wrong-way",
+       "6": "adds-wrongly",
+       "5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 9, 20, 10, 10, 20, 13, 6",
+      "a": "10",
+      "no": {
+       "7": "looks-the-wrong-way",
+       "30": "looks-the-wrong-way",
+       "9": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 8, 19, 3, 11, 11, 4, 3",
+      "a": "11",
+      "no": {
+       "33": "forgets-to-divide",
+       "12": "adds-wrongly",
+       "13": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 2, 0, 1, 11, 15, 14, 8",
+      "a": "9",
+      "no": {
+       "4": "looks-the-wrong-way",
+       "27": "forgets-to-divide",
+       "10": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 20, 14, 15, 7, 3, 17, 15",
+      "a": "9",
+      "no": {
+       "8": "adds-wrongly",
+       "7": "forgets-to-divide",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 12, 13, 18, 14, 3, 11, 5",
+      "a": "15",
+      "no": {
+       "45": "forgets-to-divide",
+       "16": "adds-wrongly",
+       "14": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 13, 17, 3, 19, 14, 1, 4",
+      "a": "13",
+      "no": {
+       "12": "looks-the-wrong-way",
+       "11": "adds-wrongly",
+       "10": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 4, 0, 3, 16, 18, 0, 4",
+      "a": "13",
+      "no": {
+       "2": "looks-the-wrong-way",
+       "19": "looks-the-wrong-way",
+       "12": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 4, 5, 9, 14, 4, 2, 17",
+      "a": "6",
+      "no": {
+       "9": "looks-the-wrong-way",
+       "18": "forgets-to-divide",
+       "7": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 7, 14, 0, 13, 14, 13, 12",
+      "a": "9",
+      "no": {
+       "27": "forgets-to-divide",
+       "10": "adds-wrongly",
+       "13": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 3, 9, 9, 3, 14, 13, 6",
+      "a": "10",
+      "no": {
+       "7": "looks-the-wrong-way",
+       "9": "adds-wrongly",
+       "8": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 0, 9, 20, 8, 11, 2, 6",
+      "a": "7",
+      "no": {
+       "13": "looks-the-wrong-way",
+       "21": "forgets-to-divide",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 12, 11, 19, 9, 2, 1, 0",
+      "a": "10",
+      "no": {
+       "30": "forgets-to-divide",
+       "11": "adds-wrongly",
+       "12": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 14, 16, 10, 12, 16, 18, 0",
+      "a": "2",
+      "no": {
+       "4": "looks-the-wrong-way",
+       "1": "adds-wrongly",
+       "0": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 15, 8, 0, 1, 3, 18, 5",
+      "a": "3",
+      "no": {
+       "9": "forgets-to-divide",
+       "2": "adds-wrongly",
+       "1": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 7, 4, 2, 3, 15, 11, 18",
+      "a": "3",
+      "no": {
+       "9": "forgets-to-divide",
+       "4": "adds-wrongly",
+       "5": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 14, 14, 20, 3, 4, 1, 9",
+      "a": "9",
+      "no": {
+       "16": "looks-the-wrong-way",
+       "27": "forgets-to-divide",
+       "8": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 7, 18, 7, 9, 14, 16, 13",
+      "a": "10",
+      "no": {
+       "9": "adds-wrongly",
+       "8": "adds-wrongly",
+       "7": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 6, 5, 10, 19, 9, 1, 13",
+      "a": "7",
+      "no": {
+       "21": "forgets-to-divide",
+       "8": "adds-wrongly",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 17, 11, 1, 1, 15, 5, 12",
+      "a": "14",
+      "no": {
+       "10": "looks-the-wrong-way",
+       "13": "adds-wrongly",
+       "12": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i25",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 16, 3, 6, 15, 2, 14, 5",
+      "a": "8",
+      "no": {
+       "24": "forgets-to-divide",
+       "7": "adds-wrongly",
+       "6": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i26",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 12, 19, 9, 20, 4, 18, 15",
+      "a": "11",
+      "no": {
+       "16": "looks-the-wrong-way",
+       "14": "looks-the-wrong-way",
+       "33": "forgets-to-divide"
+      }
+     },
+     {
+      "id": "i27",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 19, 7, 13, 18, 20, 16, 19",
+      "a": "17",
+      "no": {
+       "51": "forgets-to-divide",
+       "18": "adds-wrongly",
+       "19": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i28",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 1, 7, 4, 1, 8, 14, 5",
+      "a": "4",
+      "no": {
+       "3": "adds-wrongly",
+       "2": "adds-wrongly",
+       "1": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i29",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 11, 3, 10, 11, 12, 16, 4",
+      "a": "11",
+      "no": {
+       "13": "looks-the-wrong-way",
+       "33": "forgets-to-divide",
+       "10": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i30",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 10, 10, 0, 13, 18, 15, 2",
+      "a": "13",
+      "no": {
+       "14": "adds-wrongly",
+       "15": "adds-wrongly",
+       "16": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i31",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 1, 15, 13, 17, 20, 17, 9",
+      "a": "15",
+      "no": {
+       "18": "looks-the-wrong-way",
+       "14": "adds-wrongly",
+       "13": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i32",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 14, 12, 3, 9, 14, 10, 18",
+      "a": "8",
+      "no": {
+       "24": "forgets-to-divide",
+       "7": "adds-wrongly",
+       "6": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i33",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 9, 4, 9, 7, 20, 3, 4",
+      "a": "12",
+      "no": {
+       "36": "forgets-to-divide",
+       "13": "adds-wrongly",
+       "14": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i34",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 18, 14, 6, 7, 4, 2, 5",
+      "a": "9",
+      "no": {
+       "27": "forgets-to-divide",
+       "10": "adds-wrongly",
+       "8": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i35",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 7, 19, 0, 5, 7, 3, 12",
+      "a": "8",
+      "no": {
+       "4": "looks-the-wrong-way",
+       "5": "looks-the-wrong-way",
+       "7": "adds-wrongly"
+      }
+     },
+     {
+      "id": "i36",
+      "show": "step: 1, 2, 3, 4, 5, 6, 7\nvalue: 12, 20, 20, 6, 17, 8, 11",
+      "a": "11",
+      "no": {
+       "9": "looks-the-wrong-way",
+       "23": "looks-the-wrong-way",
+       "12": "adds-wrongly"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "test-the-claim",
+   "can": "claim",
+   "mode": "CHECK",
+   "judge": "screen",
+   "medium": "screen",
+   "level": 3,
+   "gen": "askAbout",
+   "items": 9,
+   "params": {
+    "silent": true,
+    "ask": "claim",
+    "items": [
+     {
+      "id": "i1",
+      "show": "“A system that never blows up is causal.”",
+      "a": "the mean of yesterday, today and tomorrow",
+      "no": {
+       "a counter that adds up all visitors": "mixes-up-causal-and-good",
+       "a lamp that is lit while a button is held": "mixes-up-causal-and-good"
+      }
+     },
+     {
+      "id": "i2",
+      "show": "“A causal system always stays calm.”",
+      "a": "out(n) = 2 × out(n − 1) + in(n)",
+      "no": {
+       "out(n) = in(n + 1)": "mixes-up-causal-and-good",
+       "out(n) = in(n) ÷ 2": "mixes-up-causal-and-good"
+      }
+     },
+     {
+      "id": "i3",
+      "show": "“If only one of ten values lies ahead, the rule is still causal.”",
+      "a": "out(n) = in(n − 8) + in(n + 1)",
+      "no": {
+       "out(n) = in(n − 8) + in(n)": "misses-one-look-ahead",
+       "out(n) = in(n) + in(n)": "misses-one-look-ahead"
+      }
+     },
+     {
+      "id": "i4",
+      "show": "“A causal rule knows only the present.”",
+      "a": "the highest value so far",
+      "no": {
+       "a value from the next step": "misses-the-memory",
+       "the present value times two": "misses-the-memory"
+      }
+     },
+     {
+      "id": "i5",
+      "show": "“Rules that look ahead are useless.”",
+      "a": "smoothing a finished recording",
+      "no": {
+       "guessing the next coin toss": "thinks-recordings-are-magic",
+       "a live talk with no delay at all": "thinks-recordings-are-magic"
+      }
+     },
+     {
+      "id": "i6",
+      "show": "“Waiting makes any rule work live.”",
+      "a": "the mean of a signal that never ends",
+      "no": {
+       "the mean of three values next to one another": "thinks-waiting-heals-all",
+       "the value of two steps later": "thinks-waiting-heals-all"
+      }
+     },
+     {
+      "id": "i7",
+      "show": "“Whoever says today what tomorrow brings uses the future.”",
+      "a": "a forecast made from past weather",
+      "no": {
+       "tomorrow’s real temperature, shown today": "takes-the-past-for-the-future",
+       "a report on tomorrow, written the day after": "takes-the-past-for-the-future"
+      }
+     },
+     {
+      "id": "i8",
+      "show": "“A delay always comes from slow machines.”",
+      "a": "a mean that needs the next two values",
+      "no": {
+       "a mean of the last two values": "counts-one-too-many",
+       "a rule that doubles the present value": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i9",
+      "show": "“A causal system gives right answers.”",
+      "a": "a clock that adds one step too few each day",
+      "no": {
+       "a clock that is always right": "mixes-up-causal-and-good",
+       "a clock that shows the news of the week to come": "mixes-up-causal-and-good"
+      }
+     },
+     {
+      "id": "i10",
+      "show": "“The present value alone is enough for each causal rule.”",
+      "a": "the change since the last step",
+      "no": {
+       "the double of this value": "misses-the-memory",
+       "the change up to the next step": "misses-the-memory"
+      }
+     },
+     {
+      "id": "i11",
+      "show": "“The longer the memory, the longer the wait.”",
+      "a": "the mean of the last 100 values",
+      "no": {
+       "the mean of the next 100 values": "waits-for-the-past",
+       "a rule without memory": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i12",
+      "show": "“If a rule cannot run live, nobody can work it out.”",
+      "a": "a song played backward from a file",
+      "no": {
+       "a song played backward while it is sung": "thinks-recordings-are-magic",
+       "a song played forward while it is sung": "thinks-recordings-are-magic"
+      }
+     },
+     {
+      "id": "i13",
+      "show": "Live captions show a word a moment after it is spoken. Sometimes they correct the word before.",
+      "a": "the next word helped to understand it",
+      "no": {
+       "the program knew the word before it was spoken": "takes-the-past-for-the-future",
+       "old words use up the memory": "misses-the-memory"
+      }
+     },
+     {
+      "id": "i14",
+      "show": "Two programs clean a noisy voice. One works on a call, the other on a stored file.",
+      "a": "the one with the file",
+      "no": {
+       "the one on the call": "thinks-recordings-are-magic",
+       "both the same": "thinks-recordings-are-magic"
+      }
+     },
+     {
+      "id": "i15",
+      "show": "A rule needs the next value. On a call, one step lasts 20 milliseconds.",
+      "a": "let the sound come 20 milliseconds late",
+      "no": {
+       "use a faster computer": "thinks-waiting-heals-all",
+       "use the value of 20 milliseconds ago as the next one": "takes-the-past-for-the-future"
+      }
+     },
+     {
+      "id": "i16",
+      "show": "A thermostat turns the heating on when the last three readings are all below 18.",
+      "a": "yes: the readings are there already",
+      "no": {
+       "no: three readings are too many": "waits-for-the-past",
+       "no: the room gets warm only later": "mixes-up-causal-and-good"
+      }
+     },
+     {
+      "id": "i17",
+      "show": "A program marks the best goal of a match while the match is still on.",
+      "a": "which goal is the best so far",
+      "no": {
+       "which goal will be the best of all": "answers-too-early",
+       "nothing at all before the end": "misses-the-memory"
+      }
+     },
+     {
+      "id": "i18",
+      "show": "A rule uses in(n) and in(n + 2). Somebody renames the answer and says: this is now for step n + 2.",
+      "a": "it answers two steps late, but it can run live",
+      "no": {
+       "it can now see two steps ahead": "takes-the-past-for-the-future",
+       "nothing: a rule like this one still cannot run live": "misses-one-look-ahead"
+      }
+     },
+     {
+      "id": "i19",
+      "show": "A traffic light stays green longer because more cars have arrived in the last minute.",
+      "a": "values from before now",
+      "no": {
+       "values of the next minute": "takes-the-past-for-the-future",
+       "no values at all": "misses-the-memory"
+      }
+     },
+     {
+      "id": "i20",
+      "show": "A film editor makes the music softer just before a door slams.",
+      "a": "the film is stored, so the slam is known",
+      "no": {
+       "the ear hears the slam in advance": "takes-the-past-for-the-future",
+       "the computer is fast enough": "thinks-waiting-heals-all"
+      }
+     },
+     {
+      "id": "i21",
+      "show": "A rule needs values up to 50 steps ahead. A game sends 100 steps a second.",
+      "a": "half a second of delay",
+      "no": {
+       "no delay, for games are fast": "answers-too-early",
+       "fifty seconds of delay": "counts-one-too-many"
+      }
+     },
+     {
+      "id": "i22",
+      "show": "Somebody says: my phone finished my word before I did, so it knows the future.",
+      "a": "it guessed from words used before",
+      "no": {
+       "it read the word before it was typed": "takes-the-past-for-the-future",
+       "it waited until the word was there": "answers-too-early"
+      }
+     },
+     {
+      "id": "i23",
+      "show": "A robot stops when its sensor sees a wall.",
+      "a": "the reading of now",
+      "no": {
+       "the reading of the next second": "takes-the-past-for-the-future",
+       "all readings of the day": "waits-for-the-past"
+      }
+     },
+     {
+      "id": "i24",
+      "show": "A bank works out the mean balance of March.",
+      "a": "when March is over",
+      "no": {
+       "on the first of March": "answers-too-early",
+       "never, for time goes on": "thinks-waiting-heals-all"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "the-paper-window",
+   "can": "strip",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "v": "4, 8, 6, 2, 10, 6, 2",
+      "r": "this one, the one before and the one after",
+      "o": "6, 5.3, 6, 6, 6",
+      "d": "one step"
+     },
+     {
+      "v": "3, 3, 9, 6, 0, 3, 6",
+      "r": "this one and the two before",
+      "o": "5, 6, 5, 3, 3",
+      "d": "none"
+     },
+     {
+      "v": "1, 5, 3, 7, 2, 6, 4",
+      "r": "this one and the two after",
+      "o": "3, 5, 4, 5, 4",
+      "d": "two steps"
+     }
+    ]
+   },
+   "materials": "paper, scissors or a ruler for a clean tear, pencil",
+   "setup": "write the values {v} in a row on a strip and cover them all with a second sheet; the sheet moves on by one value at each step; the rule: the mean of {r}",
+   "ask": "uncover one value at a time and never lift the sheet | after each step ask: for which place can I give the answer now? | write the answer down together with the step at which it was ready | compare: {o}; the answers come late by: {d} | now take the sheet away: which answers could you give at once if all values lay open? | change the rule so that it needs no waiting; what gets worse or better in the row of answers?",
+   "watch": [
+    {
+     "see": "you have an answer before the values are there",
+     "means": "you guessed or peeked",
+     "next": "write a question mark until the last value is uncovered"
+    },
+    {
+     "see": "the first and last places have no answer",
+     "means": "right: a neighbor is missing there",
+     "next": "say how you would treat the ends"
+    },
+    {
+     "see": "your row is smoother than the values",
+     "means": "that is what a mean does",
+     "next": "find the place where a jump has been flattened"
+    }
+   ],
+   "safety": ""
+  },
+  {
+   "id": "who-is-allowed-to-wait",
+   "can": "story",
+   "mode": "DO",
+   "judge": "adult",
+   "medium": "adult",
+   "level": 2,
+   "gen": "adultCard",
+   "params": {
+    "slots": {},
+    "rows": [
+     {
+      "d": "captions under a live talk"
+     },
+     {
+      "d": "a hearing aid"
+     },
+     {
+      "d": "the replay of a goal with music under it"
+     },
+     {
+      "d": "a phone call through a noisy station"
+     }
+    ]
+   },
+   "materials": "paper and pencil",
+   "setup": "take this: {d}",
+   "ask": "write down what goes in and what comes out | find one thing that would get better if the system could look half a second ahead | would half a second of delay be all right here? for whom not? | decide: answer at once, wait a little, or work on the recording; give your reason in two sentences | name a thing that would never work live, however long one waits",
+   "watch": [
+    {
+     "see": "you say that a faster computer solves it",
+     "means": "speed does not bring values that have not come",
+     "next": "which value is missing, and when does it come?"
+    },
+    {
+     "see": "you cannot say how long is too long",
+     "means": "it depends on the use",
+     "next": "think of two people who talk at once because of the delay"
+    },
+    {
+     "see": "all your answers say wait",
+     "means": "for a hearing aid that would be bad: lips and sound fall apart",
+     "next": "find a case with no time to wait"
+    }
+   ],
+   "safety": ""
+  }
+ ],
+ "left_out": {
+  "impulse response, transfer functions, Kramers-Kronig": "need integrals and complex numbers; the page says that they come later",
+  "how large a delay people notice": "depends on the use; no number is asked"
+ },
+ "sources": [
+  "https://peer.asee.org/the-signals-and-systems-concept-inventory (summary only)",
+  "the saved page itself",
+  "all tables computed by script"
+ ],
+ "lines": {
+  "rule": "in(n) is the value that comes in at step n; out(n) is the answer meant for step n; what does the rule need?",
+  "rule.n": "It needs neither memory nor waiting.",
+  "rule.p": "All values have come in already, so it can run live if it remembers.",
+  "rule.f": "Live, this value does not exist yet. The rule must wait or work on a recording.",
+  "rule.r1": "Both sides speak of step n.",
+  "rule.r2": "5 is a fixed number and not a value of the signal.",
+  "rule.r3": "The same value is used twice.",
+  "rule.r4": "Taking away from 10 needs no other step.",
+  "rule.r5": "Turning one value over needs that value alone.",
+  "rule.r6": "It looks at the button at this moment.",
+  "rule.r7": "Each value is doubled by itself.",
+  "rule.r8": "One look at the present value decides.",
+  "rule.r9": "It keeps nothing (leaving the tiny travel time of light aside).",
+  "rule.r10": "It asks only how fast it is now.",
+  "rule.r11": "Each dot is worked out from its own color.",
+  "rule.r12": "Halving needs just this one value.",
+  "rule.r13": "n − 1 is one step ago.",
+  "rule.r14": "It hands on what came three steps ago.",
+  "rule.r15": "Two values lie behind, none ahead.",
+  "rule.r16": "The change since the last step needs the last step.",
+  "rule.r17": "So far means: up to now.",
+  "rule.r18": "It adds up what has happened already.",
+  "rule.r19": "The old sound has to be kept for a while.",
+  "rule.r20": "It remembers when the last movement was.",
+  "rule.r21": "Seven days that are over.",
+  "rule.r22": "The last output holds everything from before.",
+  "rule.r23": "That picture was stored.",
+  "rule.r24": "It adds each step to those before.",
+  "rule.r25": "n + 1 is the next step.",
+  "rule.r26": "One of the three has not come yet.",
+  "rule.r27": "Two are known, but n + 2 is not.",
+  "rule.r28": "It needs a value from four steps later.",
+  "rule.r29": "A higher one may come in the afternoon.",
+  "rule.r30": "The last word comes first, and nobody has said it yet.",
+  "rule.r31": "It has to know of the bang in advance.",
+  "rule.r32": "The arrival is not known yet.",
+  "rule.r33": "Tomorrow’s value is missing today.",
+  "rule.r34": "The number is known only at the end.",
+  "rule.r35": "At step 3 it needs step 6.",
+  "rule.r36": "The next word has to be there first.",
+  "wait.i1": "live, when is the answer for step 20 ready at the earliest?",
+  "wait.i1.why": "The last value it needs comes at step 20 + 1 = 21. The 2 steps back cost no time.",
+  "wait.i2": "one step lasts 2 milliseconds; how late is the live answer?",
+  "wait.i2.why": "It has to wait 6 steps: 6 × 2 = 12 milliseconds.",
+  "wait.i3": "how many values go into each answer?",
+  "wait.i3.why": "3 from before, 1 from after, and the one of now: 3 + 1 + 1 = 5.",
+  "wait.i4": "at step 25 of a live signal: for which step can you give the newest answer?",
+  "wait.i4.why": "It needs 5 steps more than its own. 25 − 5 = 20.",
+  "wait.i5": "what has to happen so that it can run live?",
+  "wait.i5.why": "After waiting 3 steps, the last value needed is in. Looking back costs memory, not time.",
+  "wait.i6": "the signal is stored already, steps 1 to 60; what must you wait for before you answer step 30?",
+  "wait.i6.why": "In a recording, step 32 lies there already. Only a live signal makes you wait.",
+  "wait.i7": "live, when is the answer for step 30 ready at the earliest?",
+  "wait.i7.why": "The last value it needs comes at step 30 + 6 = 36. The 5 steps back cost no time.",
+  "wait.i8": "one step lasts 10 milliseconds; how late is the live answer?",
+  "wait.i8.why": "It has to wait 6 steps: 6 × 10 = 60 milliseconds.",
+  "wait.i9": "how many values go into each answer?",
+  "wait.i9.why": "1 from before, 5 from after, and the one of now: 1 + 5 + 1 = 7.",
+  "wait.i10": "at step 30 of a live signal: for which step can you give the newest answer?",
+  "wait.i10.why": "It needs 6 steps more than its own. 30 − 6 = 24.",
+  "wait.i11": "what has to happen so that it can run live?",
+  "wait.i11.why": "After waiting 5 steps, the last value needed is in. Looking back costs memory, not time.",
+  "wait.i12": "the signal is stored already, steps 1 to 60; what must you wait for before you answer step 25?",
+  "wait.i12.why": "In a recording, step 30 lies there already. Only a live signal makes you wait.",
+  "wait.i13": "live, when is the answer for step 25 ready at the earliest?",
+  "wait.i13.why": "The last value it needs comes at step 25 + 2 = 27. The 6 steps back cost no time.",
+  "wait.i14": "one step lasts 2 milliseconds; how late is the live answer?",
+  "wait.i14.why": "It has to wait 3 steps: 3 × 2 = 6 milliseconds.",
+  "wait.i15": "how many values go into each answer?",
+  "wait.i15.why": "3 from before, 5 from after, and the one of now: 3 + 5 + 1 = 9.",
+  "wait.i16": "at step 25 of a live signal: for which step can you give the newest answer?",
+  "wait.i16.why": "It needs 6 steps more than its own. 25 − 6 = 19.",
+  "wait.i17": "what has to happen so that it can run live?",
+  "wait.i17.why": "After waiting 3 steps, the last value needed is in. Looking back costs memory, not time.",
+  "wait.i18": "the signal is stored already, steps 1 to 60; what must you wait for before you answer step 20?",
+  "wait.i18.why": "In a recording, step 24 lies there already. Only a live signal makes you wait.",
+  "wait.i19": "live, when is the answer for step 10 ready at the earliest?",
+  "wait.i19.why": "The last value it needs comes at step 10 + 1 = 11. The 5 steps back cost no time.",
+  "wait.i20": "one step lasts 5 milliseconds; how late is the live answer?",
+  "wait.i20.why": "It has to wait 1 step: 1 × 5 = 5 milliseconds.",
+  "wait.i21": "how many values go into each answer?",
+  "wait.i21.why": "1 from before, 6 from after, and the one of now: 1 + 6 + 1 = 8.",
+  "wait.i22": "at step 12 of a live signal: for which step can you give the newest answer?",
+  "wait.i22.why": "It needs 3 steps more than its own. 12 − 3 = 9.",
+  "wait.i23": "what has to happen so that it can run live?",
+  "wait.i23.why": "After waiting 2 steps, the last value needed is in. Looking back costs memory, not time.",
+  "wait.i24": "the signal is stored already, steps 1 to 60; what must you wait for before you answer step 30?",
+  "wait.i24.why": "In a recording, step 36 lies there already. Only a live signal makes you wait.",
+  "wait.i25": "live, when is the answer for step 20 ready at the earliest?",
+  "wait.i25.why": "The last value it needs comes at step 20 + 5 = 25. The 4 steps back cost no time.",
+  "wait.i26": "one step lasts 10 milliseconds; how late is the live answer?",
+  "wait.i26.why": "It has to wait 5 steps: 5 × 10 = 50 milliseconds.",
+  "wait.i27": "how many values go into each answer?",
+  "wait.i27.why": "5 from before, 3 from after, and the one of now: 5 + 3 + 1 = 9.",
+  "wait.i28": "at step 30 of a live signal: for which step can you give the newest answer?",
+  "wait.i28.why": "It needs 1 step more than its own. 30 − 1 = 29.",
+  "wait.i29": "what has to happen so that it can run live?",
+  "wait.i29.why": "After waiting 1 step, the last value needed is in. Looking back costs memory, not time.",
+  "wait.i30": "the signal is stored already, steps 1 to 60; what must you wait for before you answer step 25?",
+  "wait.i30.why": "In a recording, step 31 lies there already. Only a live signal makes you wait.",
+  "wait.i31": "live, when is the answer for step 25 ready at the earliest?",
+  "wait.i31.why": "The last value it needs comes at step 25 + 6 = 31. The 2 steps back cost no time.",
+  "wait.i32": "one step lasts 10 milliseconds; how late is the live answer?",
+  "wait.i32.why": "It has to wait 1 step: 1 × 10 = 10 milliseconds.",
+  "wait.i33": "how many values go into each answer?",
+  "wait.i33.why": "3 from before, 2 from after, and the one of now: 3 + 2 + 1 = 6.",
+  "wait.i34": "at step 10 of a live signal: for which step can you give the newest answer?",
+  "wait.i34.why": "It needs 3 steps more than its own. 10 − 3 = 7.",
+  "wait.i35": "what has to happen so that it can run live?",
+  "wait.i35.why": "After waiting 1 step, the last value needed is in. Looking back costs memory, not time.",
+  "wait.i36": "the signal is stored already, steps 1 to 60; what must you wait for before you answer step 20?",
+  "wait.i36.why": "In a recording, step 26 lies there already. Only a live signal makes you wait.",
+  "mean.i1": "the rule: the mean of this value and the two before it; what comes out for step 4?",
+  "mean.i1.why": "20 + 19 + 0 = 39, and 39 ÷ 3 = 13. Live, this is known at once.",
+  "mean.i2": "the rule: the mean of this value, the one before and the one after; what comes out for step 4?",
+  "mean.i2.why": "2 + 13 + 0 = 15, and 15 ÷ 3 = 5. Live, this is known at step 5.",
+  "mean.i3": "the rule: the mean of this value and the two after it; what comes out for step 5?",
+  "mean.i3.why": "17 + 12 + 16 = 45, and 45 ÷ 3 = 15. Live, this is known at step 7.",
+  "mean.i4": "the rule: the mean of this value, the one before and the one after; what comes out for step 4?",
+  "mean.i4.why": "6 + 15 + 18 = 39, and 39 ÷ 3 = 13. Live, this is known at step 5.",
+  "mean.i5": "the rule: the mean of this value and the two before it; what comes out for step 5?",
+  "mean.i5.why": "12 + 3 + 6 = 21, and 21 ÷ 3 = 7. Live, this is known at once.",
+  "mean.i6": "the rule: this value minus the one before; what comes out for step 5?",
+  "mean.i6.why": "20 − 10 = 10. Both values are known at step 5.",
+  "mean.i7": "the rule: the mean of this value and the two before it; what comes out for step 4?",
+  "mean.i7.why": "19 + 3 + 11 = 33, and 33 ÷ 3 = 11. Live, this is known at once.",
+  "mean.i8": "the rule: the mean of this value, the one before and the one after; what comes out for step 4?",
+  "mean.i8.why": "1 + 11 + 15 = 27, and 27 ÷ 3 = 9. Live, this is known at step 5.",
+  "mean.i9": "the rule: the mean of this value and the two after it; what comes out for step 4?",
+  "mean.i9.why": "7 + 3 + 17 = 27, and 27 ÷ 3 = 9. Live, this is known at step 6.",
+  "mean.i10": "the rule: the mean of this value, the one before and the one after; what comes out for step 3?",
+  "mean.i10.why": "13 + 18 + 14 = 45, and 45 ÷ 3 = 15. Live, this is known at step 4.",
+  "mean.i11": "the rule: the mean of this value and the two before it; what comes out for step 4?",
+  "mean.i11.why": "17 + 3 + 19 = 39, and 39 ÷ 3 = 13. Live, this is known at once.",
+  "mean.i12": "the rule: this value minus the one before; what comes out for step 4?",
+  "mean.i12.why": "16 − 3 = 13. Both values are known at step 4.",
+  "mean.i13": "the rule: the mean of this value and the two before it; what comes out for step 3?",
+  "mean.i13.why": "4 + 5 + 9 = 18, and 18 ÷ 3 = 6. Live, this is known at once.",
+  "mean.i14": "the rule: the mean of this value, the one before and the one after; what comes out for step 4?",
+  "mean.i14.why": "0 + 13 + 14 = 27, and 27 ÷ 3 = 9. Live, this is known at step 5.",
+  "mean.i15": "the rule: the mean of this value and the two after it; what comes out for step 4?",
+  "mean.i15.why": "3 + 14 + 13 = 30, and 30 ÷ 3 = 10. Live, this is known at step 6.",
+  "mean.i16": "the rule: the mean of this value, the one before and the one after; what comes out for step 5?",
+  "mean.i16.why": "8 + 11 + 2 = 21, and 21 ÷ 3 = 7. Live, this is known at step 6.",
+  "mean.i17": "the rule: the mean of this value and the two before it; what comes out for step 5?",
+  "mean.i17.why": "19 + 9 + 2 = 30, and 30 ÷ 3 = 10. Live, this is known at once.",
+  "mean.i18": "the rule: this value minus the one before; what comes out for step 4?",
+  "mean.i18.why": "12 − 10 = 2. Both values are known at step 4.",
+  "mean.i19": "the rule: the mean of this value and the two before it; what comes out for step 4?",
+  "mean.i19.why": "8 + 0 + 1 = 9, and 9 ÷ 3 = 3. Live, this is known at once.",
+  "mean.i20": "the rule: the mean of this value, the one before and the one after; what comes out for step 3?",
+  "mean.i20.why": "4 + 2 + 3 = 9, and 9 ÷ 3 = 3. Live, this is known at step 4.",
+  "mean.i21": "the rule: the mean of this value and the two after it; what comes out for step 3?",
+  "mean.i21.why": "20 + 3 + 4 = 27, and 27 ÷ 3 = 9. Live, this is known at step 5.",
+  "mean.i22": "the rule: the mean of this value, the one before and the one after; what comes out for step 4?",
+  "mean.i22.why": "7 + 9 + 14 = 30, and 30 ÷ 3 = 10. Live, this is known at step 5.",
+  "mean.i23": "the rule: the mean of this value and the two before it; what comes out for step 3?",
+  "mean.i23.why": "6 + 5 + 10 = 21, and 21 ÷ 3 = 7. Live, this is known at once.",
+  "mean.i24": "the rule: this value minus the one before; what comes out for step 5?",
+  "mean.i24.why": "15 − 1 = 14. Both values are known at step 5.",
+  "mean.i25": "the rule: the mean of this value and the two before it; what comes out for step 4?",
+  "mean.i25.why": "3 + 6 + 15 = 24, and 24 ÷ 3 = 8. Live, this is known at once.",
+  "mean.i26": "the rule: the mean of this value, the one before and the one after; what comes out for step 4?",
+  "mean.i26.why": "9 + 20 + 4 = 33, and 33 ÷ 3 = 11. Live, this is known at step 5.",
+  "mean.i27": "the rule: the mean of this value and the two after it; what comes out for step 3?",
+  "mean.i27.why": "13 + 18 + 20 = 51, and 51 ÷ 3 = 17. Live, this is known at step 5.",
+  "mean.i28": "the rule: the mean of this value, the one before and the one after; what comes out for step 3?",
+  "mean.i28.why": "7 + 4 + 1 = 12, and 12 ÷ 3 = 4. Live, this is known at step 4.",
+  "mean.i29": "the rule: the mean of this value and the two before it; what comes out for step 5?",
+  "mean.i29.why": "10 + 11 + 12 = 33, and 33 ÷ 3 = 11. Live, this is known at once.",
+  "mean.i30": "the rule: this value minus the one before; what comes out for step 4?",
+  "mean.i30.why": "13 − 0 = 13. Both values are known at step 4.",
+  "mean.i31": "the rule: the mean of this value and the two before it; what comes out for step 4?",
+  "mean.i31.why": "15 + 13 + 17 = 45, and 45 ÷ 3 = 15. Live, this is known at once.",
+  "mean.i32": "the rule: the mean of this value, the one before and the one after; what comes out for step 3?",
+  "mean.i32.why": "12 + 3 + 9 = 24, and 24 ÷ 3 = 8. Live, this is known at step 4.",
+  "mean.i33": "the rule: the mean of this value and the two after it; what comes out for step 3?",
+  "mean.i33.why": "9 + 7 + 20 = 36, and 36 ÷ 3 = 12. Live, this is known at step 5.",
+  "mean.i34": "the rule: the mean of this value, the one before and the one after; what comes out for step 3?",
+  "mean.i34.why": "14 + 6 + 7 = 27, and 27 ÷ 3 = 9. Live, this is known at step 4.",
+  "mean.i35": "the rule: the mean of this value and the two before it; what comes out for step 4?",
+  "mean.i35.why": "19 + 0 + 5 = 24, and 24 ÷ 3 = 8. Live, this is known at once.",
+  "mean.i36": "the rule: this value minus the one before; what comes out for step 5?",
+  "mean.i36.why": "17 − 6 = 11. Both values are known at step 5.",
+  "claim.i1": "which example shows that this is wrong?",
+  "claim.i1.why": "This mean stays within its values, yet it needs tomorrow. Calm and causal are two things.",
+  "claim.i2": "which example shows that this is wrong?",
+  "claim.i2.why": "It uses only the past, and yet it doubles again and again. (in(n + 1) is not causal.)",
+  "claim.i3": "which example shows that this is wrong?",
+  "claim.i3.why": "That one value has not come when it is needed.",
+  "claim.i4": "which example shows that this is wrong?",
+  "claim.i4.why": "It uses the past as well and is causal.",
+  "claim.i5": "which example shows that this is wrong?",
+  "claim.i5.why": "In a finished recording the later values are there.",
+  "claim.i6": "which example shows that this is wrong?",
+  "claim.i6.why": "The rule needs all values, and they never have all come.",
+  "claim.i7": "which example shows that this is wrong?",
+  "claim.i7.why": "A forecast is worked out from the past. That is why it can be wrong.",
+  "claim.i8": "which example shows that this is wrong?",
+  "claim.i8.why": "Even the fastest machine has to wait until those values have come.",
+  "claim.i9": "which example shows that this is wrong?",
+  "claim.i9.why": "It uses only what is known and is wrong all the same.",
+  "claim.i10": "which example shows that this is wrong?",
+  "claim.i10.why": "It has to remember the last value.",
+  "claim.i11": "which example shows that this is wrong?",
+  "claim.i11.why": "A hundred old values are there at once. It has long memory and no wait.",
+  "claim.i12": "which example shows that this is wrong?",
+  "claim.i12.why": "With a file it is easy: the end is there.",
+  "claim.i13": "why?",
+  "claim.i13.why": "The program guesses at once and uses what comes later to correct.",
+  "claim.i14": "which one can use more?",
+  "claim.i14.why": "For the file, the later sound is there as well. On a call, waiting would disturb the talk.",
+  "claim.i15": "what is a good way out?",
+  "claim.i15.why": "Speed does not bring a value that has not come. A short delay does.",
+  "claim.i16": "is it causal?",
+  "claim.i16.why": "It looks back. That the room gets warm later is what it brings about, not what it uses.",
+  "claim.i17": "what can it really say?",
+  "claim.i17.why": "So far uses only the past. Of all needs the end.",
+  "claim.i18": "what has changed?",
+  "claim.i18.why": "At step n + 2 both values are there. The price is the delay.",
+  "claim.i19": "which values does it use?",
+  "claim.i19.why": "It counts what has come. What will come it can only guess.",
+  "claim.i20": "why can the editor do that?",
+  "claim.i20.why": "In a finished film one can look ahead.",
+  "claim.i21": "what would the player notice?",
+  "claim.i21.why": "50 of 100 steps are half a second, and in a game that is long.",
+  "claim.i22": "what is right?",
+  "claim.i22.why": "A guess from the past is causal, and it is wrong now and then.",
+  "claim.i23": "what does it need for that?",
+  "claim.i23.why": "The wall is seen now. Seen in good time, it leaves room to stop.",
+  "claim.i24": "when can it be done?",
+  "claim.i24.why": "The last value needed comes on the last day of March. Then the waiting has an end."
+ }
+}
